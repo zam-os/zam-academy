@@ -16,12 +16,16 @@ The start page is „Dein Versuchslabor“: a drawn house with four rooms, one p
 1. **Entdecken:** set or touch a picture that answers at once, for example turn the Earth, change the colour of a lamp, bend an arm or hold a magnet over a mixture.
 2. **Verstehen:** three or four short pieces with one idea each, and the key rule. „Alles noch einmal lesen“ opens the full text.
 3. **Werkstatt:** three rounds, for example sort, put in order, find in a picture, set an experiment, build a sentence or lead a dialogue.
-4. **Üben:** at least three tasks per level, with a tip on Level 1 and in new situations on Level 2.
-5. **Zeigen:** write freely, then compare with a possible solution. The app does not grade free writing.
+4. In **Üben** the quick check and two tasks have tips. Two optional bonus tasks follow in the same row. The first attempt has no tip. A wrong answer unlocks help.
+5. In **Zeigen** learners write a text and compare it with a model. A second text is optional. The app saves both drafts separately and does not grade them.
 
-The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. A later wrong click takes nothing away, and lessons finished before version 0.1 still count. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
+The three stars represent the workshop, required tasks and bonus. Complete the three workshop goals and all three required tasks to put the experiment on the shelf. The page announces completion even if the workshop comes last. Bonus tasks and writing are optional. A later mistake never takes a star away. Completion records practice and does not change FSRS mastery in ZAM.
 
-The package has 96 workshop rounds, 96 tasks on Level 1 (the quick check of each lesson as before, plus two new tasks), 97 new tasks on Level 2 and 64 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off.
+Across 32 lessons there are 96 workshop goals, 96 required tasks, 64 bonus tasks and 64 writing prompts with models. Every drag also works by tapping and with the keyboard. A calm view switches movement off.
+
+In the light and shadow lesson the guided question now specifies a visible shadow image. A screen is needed to show that image. The region in shadow still exists when the screen moves away.
+
+Earlier completions and both drafts carry over. A full former advanced set covers the required tasks. Individual answers from that set count towards the bonus star, including retired tasks. Only the same question can appear solved in the bonus row. New bonus answers never complete a partial old set.
 
 | Folder | Content |
 | --- | --- |

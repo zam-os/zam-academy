@@ -80,8 +80,10 @@ Dein Fortschritt bleibt im Browser gespeichert.
 
 Jede Lektion hat fünf Schritte:
 Entdecken, Verstehen, Werkstatt, Üben und Zeigen.
-Beim Üben wählst du Level 1 (mit Tipp) oder Level 2 (ohne Tipp).
-Eine Lektion ist fertig, wenn du die Werkstatt und ein Level geschafft hast.
+Beim Üben kommen der Schnellcheck und zwei Aufgaben mit Tipp. Hast du
+außerdem alle drei Ziele der Werkstatt erreicht, ist die Lektion fertig.
+Zwei schwierigere Bonusaufgaben sind freiwillig. Hilfe bekommst du dort
+erst nach einem Fehlversuch. Bei „Zeigen“ kannst du einen zweiten Text schreiben.
 
 Behalten mit ZAM: Die Zelle "Natur und Technik 5 Mittelschule (ZAM Academy)"
 hält, was du hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

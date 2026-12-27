@@ -203,7 +203,6 @@ describe("offline progress and links", () => {
     for (const l of LESSONS)
       expect(parseTrainingDeepLink(`#lesson=${l.id}&level=2`)).toEqual({
         lessonId: l.id,
-        level: 2,
       });
     expect(parseTrainingDeepLink("#lesson=%3Cscript%3E&level=3")).toEqual({});
     expect(
@@ -211,7 +210,7 @@ describe("offline progress and links", () => {
         "#lesson=nt5-trennverfahren&level=2",
         "?lesson=nt5-licht-und-schatten&level=1",
       ),
-    ).toEqual({ lessonId: "nt5-trennverfahren", level: 2 });
+    ).toEqual({ lessonId: "nt5-trennverfahren" });
   });
 });
 

@@ -37,7 +37,9 @@ assert.match(
   instructions,
   /Entdecken, Verstehen, Werkstatt, Üben und Zeigen/,
 );
-assert.match(instructions, /Level 1 .* oder Level 2/);
+assert.match(instructions, /Schnellcheck und zwei Aufgaben mit Tipp/);
+assert.match(instructions, /Zwei schwierigere Bonusaufgaben sind freiwillig/);
+assert.doesNotMatch(instructions, /Level/i);
 assert.doesNotMatch(instructions, /GPG|GESCHICHTE|REALSCHULE|🌱|🦅|Oben in der App/);
 for (const starter of ["Start-Mac.command", "start-linux.sh"])
   execFileSync("sh", ["-n", join(root, "release", name, starter)]);

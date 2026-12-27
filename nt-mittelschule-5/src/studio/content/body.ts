@@ -3,7 +3,7 @@
 import { foodWay, torso } from "../scenes/body";
 import { CUBES, day, lunchBox, meal, risks, sugarGuess } from "../scenes/daily";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mixer, place, spot, tap, tune } from "./make";
 
 const SYSTEMS: Control[] = [{ id: "a", label: "Organsystem", stops: ["Atmung", "Blutkreislauf", "Verdauung", "Nerven"] }];
 const systems: StudioLesson = {
@@ -90,17 +90,27 @@ const systems: StudioLesson = {
 	],
 	tip: "Wer holt etwas aus der Lunge und etwas aus dem Darm ab?",
 	slips: ["Die Speiseröhre transportiert nur Nahrung zum Magen.", "Knochen stützen. Sie liefern keinen Sauerstoff."],
-	practice: {
-		1: [
-			choice("begriff", "Was ist ein Organsystem?", "mehrere Organe mit einer gemeinsamen Aufgabe", [["ein besonders großes Organ", "Ein einzelnes Organ ist noch kein System."], ["alle Knochen zusammen", "Das wäre das Skelett."]], "Magen und Darm zum Beispiel arbeiten zusammen bei der Verdauung.", "System heißt: Mehrere arbeiten zusammen."),
-			tap("nerven", "Was gehört zum Nervensystem?", ["Gehirn", "Rückenmark", "Magen", "Nerven"], [0, 1, 3], "Der Magen gehört zur Verdauung.", "Eines davon verdaut."),
-		],
-		2: [
-			choice("aufregung", "Vor dem Referat klopft Janas Herz, obwohl sie still sitzt. Welches System gab den Befehl?", "das Nervensystem", [["das Verdauungssystem", "Magen und Darm geben dem Herzen keine Befehle."], ["das Skelett", "Knochen senden keine Befehle."]], "Das Gehirn meldet Aufregung, das Herz schlägt schneller."),
-			tap("wandern", "Mila wandert bergauf. Welche Systeme arbeiten?", ["Atmungssystem", "Blutkreislaufsystem", "Nervensystem", "gar keines"], [0, 1, 2], "Der Körper arbeitet immer im Team."),
-			choice("strohhalm", "Du atmest nur durch einen Strohhalm und sollst rennen. Warum schaffst du es nicht lange?", "Den Muskeln fehlt Sauerstoff.", [["Den Muskeln fehlen Knochen.", "Die Knochen sind noch da."], ["Der Magen bekommt keine Luft.", "Der Magen braucht zum Rennen keine Luft."]], "Durch den Halm kommt zu wenig Luft in die Lunge."),
-		],
-	},
+	practice: [
+		choice("begriff", "Was ist ein Organsystem?", "mehrere Organe mit einer gemeinsamen Aufgabe", [["ein besonders großes Organ", "Ein einzelnes Organ ist noch kein System."], ["alle Knochen zusammen", "Das wäre das Skelett."]], "Magen und Darm zum Beispiel arbeiten zusammen bei der Verdauung.", "System heißt: Mehrere arbeiten zusammen."),
+		tap("nerven", "Was gehört zum Nervensystem?", ["Gehirn", "Rückenmark", "Magen", "Nerven"], [0, 1, 3], "Der Magen gehört zur Verdauung.", "Eines davon verdaut."),
+	],
+	bonus: [
+		choice(
+			"aufregung",
+			"Vor dem Referat klopft Janas Herz, obwohl sie still sitzt. Welches System gab den Befehl?",
+			"das Nervensystem",
+			[["das Blutkreislaufsystem", "Das Herz führt die Reaktion aus. Welches System steuert solche Reaktionen?"], ["das Atmungssystem", "Auch die Atmung kann sich verändern. Wer steuert das Zusammenspiel der Organe?"]],
+			"Das Nervensystem steuert das Herz auch ohne bewussten Befehl. Bei Aufregung kann es den Herzschlag beschleunigen, obwohl Jana sich kaum bewegt.",
+		),
+		bonusTap(
+			"atemluft",
+			"Mia zeichnet zwei Pfeile für den Gasaustausch in der Lunge. Einer zeigt in den Körper hinein, der andere hinaus. Welche zwei Beschriftungen stimmen?",
+			["Sauerstoff hinein", "Nährstoffe aus der Luft hinein", "Kohlenstoffdioxid hinaus", "Unverdauliche Reste hinaus"],
+			[0, 2],
+			"Die Lunge nimmt Sauerstoff aus der Luft auf und gibt Kohlenstoffdioxid an die Luft ab. Nährstoffe nimmt der Körper über den Verdauungstrakt auf.",
+			"Unterscheide den Weg der Atemluft vom Weg der Nahrung.",
+		),
+	],
 	jobs: ["Was macht ein Organsystem beim Treppensteigen?", "Warum reicht gutes Essen allein nicht?"],
 	starts: ["Ein Organsystem ist …", "Beim Treppensteigen steuert …", "Das Blut bringt …"],
 	topic: "vier Organsysteme im Team",
@@ -190,17 +200,28 @@ const healthyDay: StudioLesson = {
 	],
 	tip: "Such etwas Kleines, das an jedem Schultag geht.",
 	slips: ["Wer 20 Stunden wach bleibt, macht den Körper müde und krank.", "Ungewaschene Hände bringen Keime zum Essen."],
-	practice: {
-		1: [
-			choice("schlaf", "Wie viel Schlaf brauchst du mit elf Jahren?", "etwa 9 bis 11 Stunden", [["etwa 5 bis 6 Stunden", "Dann bist du am nächsten Tag müde."], ["etwa 15 Stunden", "So lange schlafen nur Babys."]], "Im Schlaf lernt das Gehirn weiter und der Körper erholt sich.", "Rechne: von 21 Uhr bis 7 Uhr."),
-			tap("haende", "Wann wäschst du dir die Hände?", ["vor dem Essen", "nach der Toilette", "nur am Sonntag", "nach dem Naseputzen"], [0, 1, 3], "Einmal in der Woche reicht nicht.", "Einmal pro Woche ist zu wenig."),
-		],
-		2: [
-			choice("wecker", "Ben muss um 6:30 Uhr aufstehen und will 10 Stunden schlafen. Wann soll das Licht ausgehen?", "um 20:30 Uhr", [["um 22:30 Uhr", "Das wären nur 8 Stunden."], ["um 18:30 Uhr", "Das wären 12 Stunden."]], "Von 20:30 Uhr bis 6:30 Uhr sind es 10 Stunden."),
-			choice("regen", "Mila will sich täglich bewegen. Heute regnet es stark. Was passt am besten?", "10 Minuten drinnen tanzen oder hüpfen", [["die Woche ausfallen lassen", "Eine kleine Form geht fast immer."], ["am Samstag alles nachholen", "Der Körper braucht regelmäßig Bewegung."]], "Eine feste Gewohnheit hat auch einen Regenplan."),
-			tap("sitzen", "Du machst eine Stunde Hausaufgaben. Was tut dir gut?", ["zwischendurch aufstehen", "das Fenster öffnen", "nebenbei Videos schauen", "etwas Wasser trinken"], [0, 1, 3], "Videos nebenbei lenken ab und sind keine Pause."),
-		],
-	},
+	practice: [
+		choice("schlaf", "Wie viel Schlaf brauchst du mit elf Jahren?", "etwa 9 bis 11 Stunden", [["etwa 5 bis 6 Stunden", "Dann bist du am nächsten Tag müde."], ["etwa 15 Stunden", "So lange schlafen nur Babys."]], "Im Schlaf lernt das Gehirn weiter und der Körper erholt sich.", "Rechne: von 21 Uhr bis 7 Uhr."),
+		tap("haende", "Wann wäschst du dir die Hände?", ["vor dem Essen", "nach der Toilette", "nur am Sonntag", "nach dem Naseputzen"], [0, 1, 3], "Einmal in der Woche reicht nicht.", "Einmal pro Woche ist zu wenig."),
+	],
+	bonus: [
+		bonusTap(
+			"pausen",
+			"Tarek startet um 15 Uhr einen Timer. Er klingelt alle 20 Minuten für eine Bildschirmpause. Zu welchen zwei Zeiten klingelt er noch vor 16 Uhr?",
+			["15:20 Uhr", "15:40 Uhr", "15:30 Uhr", "16:00 Uhr"],
+			[0, 1],
+			"Um 15:20 Uhr und um 15:40 Uhr sind jeweils 20 weitere Minuten vergangen. Um 16 Uhr ist die Lernzeit schon zu Ende. Die Pausen unterbrechen die Bildschirmzeit.",
+			"Gehe ab 15 Uhr in Schritten von 20 Minuten vor. Zähle nur Zeiten vor dem Ende.",
+		),
+		bonusTap(
+			"erholung",
+			"Mila zeichnet, wie Schlaf dem Gehirn hilft und Bewegung das Herz stärkt. Welche zwei Wirkungen kann sie bei Muskeln und Knochen ergänzen?",
+			["Schlaf hilft den Muskeln, sich zu erholen.", "Schlaf ersetzt die tägliche Bewegung für die Knochen.", "Bewegung stärkt auch die Knochen.", "Bewegung ersetzt die Erholung nach dem Sport."],
+			[0, 2],
+			"Im Schlaf erholen sich die Muskeln. Tägliche Bewegung im Freien stärkt auch die Knochen. Der Körper braucht sowohl Belastung als auch Erholung.",
+			"Welche Aufgabe hat Ruhe nach dem Sport und was wird außerdem beim Bewegen belastet?",
+		),
+	],
 	jobs: ["Nenne drei gesunde Gewohnheiten und wie leicht sie fallen.", "Kann Timo seinen Plan durchhalten?"],
 	starts: ["Leicht fällt mir …", "Schwer ist es, …", "Damit es klappt, …"],
 	topic: "Timos leerer Akku",
@@ -290,17 +311,27 @@ const digestion: StudioLesson = {
 	],
 	tip: "Denk an die gefaltete Wand mit dem roten Blutgefäß.",
 	slips: ["In der Speiseröhre ist das Essen noch gar nicht zerlegt.", "Am Ende sind nur noch Reste übrig."],
-	practice: {
-		1: [
-			choice("dick", "Was macht der Dickdarm?", "Er holt Wasser zurück.", [["Er kaut die Nahrung.", "Das machen die Zähne."], ["Er macht Magensaft.", "Der entsteht im Magen."]], "Aus dem flüssigen Rest wird Wasser ins Blut zurückgeholt.", "Denk an die blauen Tropfen."),
-			tap("saft", "Wo wirken Verdauungssäfte auf das Essen?", ["Mund", "Magen", "Dünndarm", "Luftröhre"], [0, 1, 2], "In die Luftröhre darf nie Essen kommen.", "Eine Antwort gehört zur Atmung."),
-		],
-		2: [
-			choice("falten", "Warum ist die Wand des Dünndarms so stark gefaltet?", "So ist viel mehr Fläche für Nährstoffe da.", [["Damit das Essen stecken bleibt.", "Es soll weiterwandern."], ["Damit er in den Magen passt.", "Der Dünndarm liegt hinter dem Magen."]], "Mehr Fläche heißt: Mehr Nährstoffe kommen ins Blut."),
-			tap("danach", "Welche Stationen kommen erst nach dem Magen?", ["Dünndarm", "Speiseröhre", "Dickdarm", "Enddarm"], [0, 2, 3], "Die Speiseröhre führt vom Mund zum Magen."),
-			choice("brot", "Kau Brot sehr lange. Es schmeckt süß! Warum?", "Der Speichel baut Stärke zu Zucker ab.", [["Im Brot war Zucker versteckt.", "Das klappt auch mit Brot ohne Zucker."], ["Die Zähne machen Zucker.", "Zähne zerkleinern nur."]], "Die Verdauung beginnt schon im Mund."),
-		],
-	},
+	practice: [
+		choice("dick", "Was macht der Dickdarm?", "Er holt Wasser zurück.", [["Er kaut die Nahrung.", "Das machen die Zähne."], ["Er macht Magensaft.", "Der entsteht im Magen."]], "Aus dem flüssigen Rest wird Wasser ins Blut zurückgeholt.", "Denk an die blauen Tropfen."),
+		tap("saft", "Wo wirken Verdauungssäfte auf das Essen?", ["Mund", "Magen", "Dünndarm", "Luftröhre"], [0, 1, 2], "In die Luftröhre darf nie Essen kommen.", "Eine Antwort gehört zur Atmung."),
+	],
+	bonus: [
+		choice(
+			"bewegung",
+			"Ein Stück Brot gelangt auch im Liegen vom Mund in den Magen. Warum muss es für diesen Weg nicht einfach nach unten fallen?",
+			"Muskelwellen der Speiseröhre schieben den Bissen weiter.",
+			[["Der Speichel zieht den Bissen bis in den Magen.", "Speichel macht den Bissen gleitfähig. Woher kommt die Kraft für den Transport?"], ["Der Magensaft drückt ihn durch die Speiseröhre.", "Den Magensaft erreicht der Bissen erst am Ende dieses Weges."]],
+			"Muskelwellen in der Speiseröhre schieben den Bissen in den Magen. Diese Bewegung funktioniert auch im Liegen.",
+		),
+		bonusTap(
+			"mundarbeit",
+			"Der erste Bissen Brot ist noch im Mund. Welche zwei Veränderungen haben schon begonnen?",
+			["Die Magensäure durchmischt das Brot.", "Die Zähne zerkleinern das Brot.", "Der Speichel beginnt, Stärke abzubauen.", "Die Darmwand nimmt Nährstoffe auf."],
+			[1, 2],
+			"Die Zähne zerkleinern das Brot in kleine Stücke. Der Speichel beginnt schon im Mund, die Stärke abzubauen. Magen und Darm kommen erst später.",
+			"Prüfe, welche zwei Helfer beim Kauen direkt im Mund arbeiten.",
+		),
+	],
 	jobs: ["Verfolge ein Käsebrot durch vier Organe.", "Warum macht Schlingen Bauchdrücken?"],
 	starts: ["Im Mund wird das Brot …", "Danach knetet …", "Im Dünndarm …"],
 	topic: "die Reise eines Apfels",
@@ -403,17 +434,27 @@ const nutrients: StudioLesson = {
 	],
 	tip: "Gesucht ist der schnelle Treibstoff. Was isst du vor dem Sport?",
 	slips: ["Farbstoffe machen nur bunt.", "Spurenelemente sind wichtig, liefern aber keine Energie."],
-	practice: {
-		1: [
-			choice("eiweiss", "Wofür braucht dein Körper Eiweiße vor allem?", "als Baustoff für Muskeln", [["als Farbe für die Haut", "Dafür sorgen die Pigmente."], ["als Ersatz für Wasser", "Wasser kann nichts ersetzen."]], "Eiweiße bauen Muskeln und Gewebe auf.", "Denk ans Wachsen."),
-			tap("energie", "Welche drei liefern Energie?", ["Kohlenhydrate", "Wasser", "Fette", "Eiweiße"], [0, 2, 3], "Wasser transportiert, liefert aber keine Energie.", "Eines davon kommt aus dem Hahn."),
-		],
-		2: [
-			choice("baer", "Bären fressen sich im Herbst dick. Welcher Nährstoff hilft ihnen im Winter?", "Fett als Energiespeicher", [["Vitamin C als Speicher", "Vitamine liefern keine Energie."], ["Wasser als Heizung", "Wasser liefert keine Energie."]], "Fett speichert viel Energie und schützt vor Kälte."),
-			choice("knochen", "Jonas mag keine Milch. Welchen Stoff für die Knochen muss er anders bekommen, etwa aus Brokkoli?", "den Mineralstoff Calcium", [["den Farbstoff Rot", "Knochen brauchen keinen Farbstoff."], ["das Spurenelement Zucker", "Zucker ist ein Kohlenhydrat."]], "Calcium macht Knochen fest. Es steckt auch in grünem Gemüse."),
-			tap("fruehstueck", "Haferflocken, Joghurt, Beeren und Nüsse: Was steckt darin?", ["Kohlenhydrate", "Eiweiße", "nur Farbstoffe", "Fette und Vitamine"], [0, 1, 3], "So ein Frühstück hat von allem etwas."),
-		],
-	},
+	practice: [
+		choice("eiweiss", "Wofür braucht dein Körper Eiweiße vor allem?", "als Baustoff für Muskeln", [["als Farbe für die Haut", "Dafür sorgen die Pigmente."], ["als Ersatz für Wasser", "Wasser kann nichts ersetzen."]], "Eiweiße bauen Muskeln und Gewebe auf.", "Denk ans Wachsen."),
+		tap("energie", "Welche drei liefern Energie?", ["Kohlenhydrate", "Wasser", "Fette", "Eiweiße"], [0, 2, 3], "Wasser transportiert, liefert aber keine Energie.", "Eines davon kommt aus dem Hahn."),
+	],
+	bonus: [
+		choice(
+			"baer",
+			"Bären fressen sich im Herbst dick. Welcher Nährstoff hilft ihnen im Winter?",
+			"Fett als Energiespeicher",
+			[["Eiweiß als Baustoff", "Baustoffe helfen beim Aufbau von Gewebe. Für den Winter geht es hier um einen Vorrat."], ["Kohlenhydrate für schnelle Energie", "Gesucht ist ein Speicher für eine lange Zeit, keine schnelle Energiequelle."]],
+			"Fett dient als Energiespeicher. Davon kann der Bär im Winter zehren. Die Fettschicht schützt ihn zusätzlich vor Kälte.",
+		),
+		bonusTap(
+			"mineralien",
+			"Für eine Ausstellung über Mineralstoffe und Spurenelemente braucht Mia zwei passende Schilder. Welche stimmen?",
+			["Calcium für feste Knochen", "Vitamin C als Transportmittel im Blut", "Eiweiß als Mineralstoff für die Knochen", "Eisen für den Sauerstofftransport"],
+			[0, 3],
+			"Calcium stärkt als Mineralstoff die Knochen. Das Spurenelement Eisen hilft beim Sauerstofftransport im Blut. Eiweiß ist ein Baustoff, aber kein Mineralstoff.",
+			"Suche den Stoff für das Skelett und den Stoff, der beim Transport von Sauerstoff hilft.",
+		),
+	],
 	jobs: ["Welche Nährstoffe stecken im Mittagessen?", "Warum ersetzt das bunte Getränk kein Obst?"],
 	starts: ["Die Kartoffeln liefern …", "Im Quark steckt …", "Der Salat bringt …"],
 	topic: "vier Lampen und ein Teller",
@@ -502,17 +543,26 @@ const eating: StudioLesson = {
 	],
 	tip: "Zähl die Würfel im Bild: Was machen sie mit deinen Zähnen?",
 	slips: ["Auch flüssiger Zucker landet im Blut.", "Viel Zucker schützt nicht, er erhöht das Risiko."],
-	practice: {
-		1: [
-			tap("folgen", "Was kann zu viel Zucker auf Dauer fördern?", ["Karies", "Übergewicht", "bessere Augen", "Diabetes Typ 2"], [0, 1, 3], "Von Zucker werden die Augen nicht besser.", "Drei Krankheiten hast du gerade kennengelernt."),
-			choice("durst", "Was ist der beste Durstlöscher für jeden Tag?", "Wasser", [["Limonade", "Darin steckt sehr viel Zucker."], ["Energydrink", "Er enthält viel Zucker und Koffein."]], "Wasser löscht Durst ganz ohne Zucker.", "Es kommt aus der Leitung."),
-		],
-		2: [
-			type("rechnung", "Ein Stück Würfelzucker wiegt 3 g. In einem Becher Joghurt stecken 24 g Zucker. Wie viele Stück sind das?", ["8", "8 Stück", "acht"], "24 geteilt durch 3 ist 8."),
-			choice("vergleich", "Zwei Müslis: A hat 28 g, B hat 6 g Zucker pro 100 g. Welches ist für jeden Tag besser?", "Müsli B", [["Müsli A", "A hat mehr als viermal so viel Zucker."], ["Beide sind gleich gut.", "Vergleiche die Zahlen pro 100 g."]], "Der Vergleich pro 100 g ist immer fair."),
-			choice("fest", "Ben isst auf dem Geburtstag zwei Stück Torte. Wie bewertest du das?", "In Ordnung, es ist eine Ausnahme.", [["Davon wird Ben sofort krank.", "Einmal macht nicht krank."], ["Das sollte Ben jeden Tag so machen.", "Dann wäre es eine schlechte Gewohnheit."]], "Entscheidend ist, was du an den meisten Tagen isst."),
-		],
-	},
+	practice: [
+		tap("folgen", "Was kann zu viel Zucker auf Dauer fördern?", ["Karies", "Übergewicht", "bessere Augen", "Diabetes Typ 2"], [0, 1, 3], "Von Zucker werden die Augen nicht besser.", "Drei Krankheiten hast du gerade kennengelernt."),
+		choice("durst", "Was ist der beste Durstlöscher für jeden Tag?", "Wasser", [["Limonade", "Darin steckt sehr viel Zucker."], ["Energydrink", "Er enthält viel Zucker und Koffein."]], "Wasser löscht Durst ganz ohne Zucker.", "Es kommt aus der Leitung."),
+	],
+	bonus: [
+		bonusType(
+			"rechnung",
+			"Ein Stück Würfelzucker wiegt 3 g. In einem Becher Joghurt stecken 24 g Zucker. Wie viele Stück sind das?",
+			["8", "8 Stück", "acht"],
+			"8 Stück entsprechen 24 g Zucker, weil jedes Stück 3 g wiegt und 8 mal 3 genau 24 ergibt.",
+			"Wie oft passen 3 g in die angegebene Zuckermenge?",
+		),
+		choice(
+			"wochenplan",
+			"Nele sieht, dass Ben beim Schulfest ein Stück Kuchen isst. Was müsste sie wissen, bevor sie seine Essgewohnheiten beurteilen kann?",
+			"Wie er sich an vielen gewöhnlichen Tagen ernährt",
+			[["Wie groß das einzelne Stück beim Fest war", "Die Menge an einem Festtag verrät noch nichts über die vielen anderen Tage."], ["Welche Kuchen die anderen Gäste gewählt haben", "Deren Wahl beschreibt nicht Bens Gewohnheiten."]],
+			"Erst viele gewöhnliche Tage zeigen, wie Ben sich regelmäßig ernährt. Ein einzelnes Stück Kuchen auf einem Fest verrät wenig über seine Gewohnheiten.",
+		),
+	],
 	jobs: ["Nenne Folgen und drei Verbesserungen für die Pause.", "Stimmt die Werbung auf dem Müsliriegel?"],
 	starts: ["Auf Dauer drohen …", "Statt Limonade …", "In meine Box kommt …"],
 	topic: "16 Stück Würfelzucker",

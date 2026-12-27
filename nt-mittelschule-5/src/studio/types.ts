@@ -1,4 +1,3 @@
-import type { Level } from "../model/types";
 import type { Who } from "./people";
 import type { Picture } from "./scenes/picture";
 
@@ -192,6 +191,7 @@ export interface TapTask {
 	answers: number[];
 	explain: string;
 	tip?: string;
+	retry?: string;
 }
 /** A single word or number typed by the child. */
 export interface TypeTask {
@@ -201,8 +201,12 @@ export interface TypeTask {
 	answers: string[];
 	explain: string;
 	tip?: string;
+	retry?: string;
 }
-export type PracticeTask = ChoiceTask | TapTask | TypeTask;
+export type PracticeTask = (ChoiceTask | TapTask | TypeTask) & {
+	/** Optional visual representation of the data given in the question. */
+	diagram?: Picture;
+};
 
 export interface Spot extends Target {
 	ask: string;
@@ -256,15 +260,16 @@ export interface StudioLesson {
 	found: string;
 	pieces: Piece[];
 	rounds: [Round, Round, Round];
-	/** Help for the quick check on level 1. */
+	/** Help for the quick check. */
 	tip: string;
 	/** What each wrong answer of the quick check mixes up. */
 	slips: [string, string];
-	/** Further tasks; level 1 starts with the lesson's own quick check. */
-	practice: Record<Level, PracticeTask[]>;
-	/** What to do in the last step, in short, for level 1 and 2. */
+	/** Two guided tasks follow the quick check, then two optional challenges. */
+	practice: [PracticeTask, PracticeTask];
+	bonus: [PracticeTask, PracticeTask];
+	/** Short prompts for the main and optional texts. */
 	jobs: [string, string];
-	/** Beginnings of sentences that help on level 1. */
+	/** Beginnings of sentences for the main text. */
 	starts: string[];
 	/** The topic in a few words, for the list of lessons. */
 	topic: string;

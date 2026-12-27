@@ -22,7 +22,6 @@ export interface LabState {
 	arrival?: Lesson;
 	open: string;
 	notice: string;
-	levelSelect: string;
 }
 const [WIDTH, HEIGHT] = [420, 460];
 
@@ -136,7 +135,7 @@ export function labHtml(state: LabState): string {
 	const ready = lessons.filter((l) => done(l.id));
 	return `${state.notice}
 	<section class="journey"><div class="journey-text">${greeting(state)}<button type="button" class="button accent" id="continue">${call} →</button>${next ? `<p class="next">Nächste Lektion: ${esc(studioLesson(next.id).topic)}</p>` : ""}</div>${map(state)}</section>
-	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Räume zeigen</button>${state.levelSelect}</div>
+	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Räume zeigen</button></div>
 	<div class="stages">${stages
 		.map((stage) => {
 			const own = lessons.filter((l) => l.lb === stage.lb);

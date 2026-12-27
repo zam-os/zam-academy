@@ -1,8 +1,9 @@
 // Lernbereich 3, second part: skeleton, spine, joints and muscles, and what
 // keeps a back healthy.
+import { canal } from "../scenes/bonus";
 import { ANGLES, armPull, bones, discs, eggTest, healthy, joint, joints, pullAt, satchelScale, WEIGHTS } from "../scenes/body";
 import type { Control, StudioLesson } from "../types";
-import { choice, mixer, place, spot, tap, tune, type } from "./make";
+import { bonusTap, bonusType, choice, mixer, place, spot, tap, tune } from "./make";
 
 const skeleton: StudioLesson = {
 	id: "nt5-skelett-aufbau",
@@ -80,17 +81,27 @@ const skeleton: StudioLesson = {
 	],
 	tip: "Leg eine Hand auf die Rippen und atme tief ein. Was spürst du?",
 	slips: ["Das Gehirn liegt im Schädel.", "Das sind Knochen, keine Organe."],
-	practice: {
-		1: [
-			choice("gehirn", "Welcher Teil des Skeletts schützt das Gehirn?", "der Schädel", [["das Becken", "Das Becken ist viel weiter unten."], ["die Rippen", "Sie schützen Herz und Lunge."]], "Der Schädel umschließt das Gehirn wie ein Helm.", "Klopf dir vorsichtig an den Kopf."),
-			tap("aufgaben", "Welche Aufgaben hat das Skelett?", ["stützen", "schützen", "verdauen", "Muskeln Halt geben"], [0, 1, 3], "Verdaut wird in Magen und Darm.", "Eine Antwort gehört zu Magen und Darm."),
-		],
-		2: [
-			choice("gips", "Jonas hat den Arm gebrochen. Nach Wochen im Gips ist der Knochen wieder ganz. Was zeigt das?", "Knochen leben und können heilen.", [["Knochen sind tot wie Steine.", "Ein Stein wächst nicht zusammen."], ["Der Gips klebt den Knochen.", "Der Gips hält ihn nur ruhig."]], "Blutgefäße versorgen den Knochen, und er wächst zusammen."),
-			choice("leicht", "Knochen sind innen leicht gebaut. Welcher Vorteil ist das?", "Du kannst dich leichter bewegen.", [["Du gehst im Wasser unter.", "Das wäre kein Vorteil und stimmt auch nicht."], ["Sie brechen schneller.", "Außen sind sie trotzdem sehr hart."]], "Außen hart, innen leicht: stabil und beweglich zugleich."),
-			tap("rumpf", "Welche gehören zum Rumpf?", ["Rippen", "Fußknochen", "Wirbelsäule", "Brustbein"], [0, 2, 3], "Der Fuß gehört zu den Gliedmaßen."),
-		],
-	},
+	practice: [
+		choice("gehirn", "Welcher Teil des Skeletts schützt das Gehirn?", "der Schädel", [["das Becken", "Das Becken ist viel weiter unten."], ["die Rippen", "Sie schützen Herz und Lunge."]], "Der Schädel umschließt das Gehirn wie ein Helm.", "Klopf dir vorsichtig an den Kopf."),
+		tap("aufgaben", "Welche Aufgaben hat das Skelett?", ["stützen", "schützen", "verdauen", "Muskeln Halt geben"], [0, 1, 3], "Verdaut wird in Magen und Darm.", "Eine Antwort gehört zu Magen und Darm."),
+	],
+	bonus: [
+		bonusTap(
+			"knochenbau",
+			"Ein Bauklotz ist durchgehend aus schwerem Stein. Welche zwei Unterschiede erklären, warum ein echter Knochen gut zum Körper passt?",
+			["Innen ist er leicht gebaut.", "Blutgefäße versorgen ihn.", "Sein Inneres ist vollständig leer.", "Nur Muskeln brauchen eine Blutversorgung."],
+			[0, 1],
+			"Im Inneren ist der Knochen leicht gebaut. Das spart Gewicht. Blutgefäße versorgen ihn, denn ein Knochen besteht aus lebendem Gewebe.",
+			"Was macht einen Knochen leicht? Woran erkennst du, dass er lebt?",
+		),
+		choice(
+			"rumpfkiste",
+			"Im Skelettmodell sind Becken, Schultergürtel und ein Oberarmknochen übrig. Welcher Teil gehört in die Kiste für Gliedmaßen?",
+			"Der Oberarmknochen",
+			[["Das Becken", "Das Becken trägt die Beine. Zu welchem Teil des Skeletts gehört es selbst?"], ["Der Schultergürtel", "Der Schultergürtel verbindet die Arme mit dem Rumpf. Gehört er selbst zum Arm?"]],
+			"Der Oberarmknochen gehört zum Arm und damit zu den Gliedmaßen. Becken und Schultergürtel gehören zum Rumpf.",
+		),
+	],
 	jobs: ["Nenne die drei Teile und erkläre Stützen und Schützen.", "Wozu ein Helm, wenn der Schädel hart ist?"],
 	starts: ["Das Skelett besteht aus …", "Stützen heißt zum Beispiel, …", "Schützen heißt zum Beispiel, …"],
 	topic: "Knochen stützen und schützen",
@@ -177,17 +188,26 @@ const spine: StudioLesson = {
 	],
 	tip: "Was hat die Feder, was der Stab nicht hat? Und was liegt zwischen den Wirbeln?",
 	slips: ["Genau das wäre der Stab: Er gibt nicht nach.", "Wirbelsäule und Becken sind fest verbunden."],
-	practice: {
-		1: [
-			choice("form", "Welche Form hat die Wirbelsäule von der Seite?", "ein doppeltes S", [["eine gerade Linie", "So sieht sie nur von vorn aus."], ["ein Kreis", "Dann könntest du nicht stehen."]], "Die Doppel-S-Form federt wie eine Feder.", "Schau dir das Modell mit dem heilen Ei an."),
-			tap("teile", "Was gehört zur Wirbelsäule?", ["Wirbel", "Bandscheiben", "Rippen", "Wirbelkanal"], [0, 1, 3], "Die Rippen gehören zum Brustkorb.", "Eines davon schützt Herz und Lunge."),
-		],
-		2: [
-			tap("federn", "Was federt mit, wenn du vom Kasten springst?", ["Bandscheiben", "gebeugte Knie", "Zehennägel", "Doppel-S-Form"], [0, 1, 3], "Alles, was nachgibt, dämpft den Stoß."),
-			choice("rad", "Ein Mountainbike hat eine Federgabel. Welchem Teil des Rückens gleicht sie?", "der Doppel-S-Form mit den Bandscheiben", [["dem Rückenmark", "Das Rückenmark leitet Signale."], ["dem Schädel", "Der Schädel ist hart und gibt nicht nach."]], "Beide fangen Stöße von unten ab."),
-			choice("laehmung", "Warum darf man Verletzte nach einem Sturz auf den Rücken nicht einfach hochziehen?", "Das Rückenmark könnte verletzt werden.", [["Der Magen könnte leer werden.", "Damit hat der Rücken nichts zu tun."], ["Die Rippen könnten schmelzen.", "Knochen schmelzen nicht."]], "Verschobene Wirbel können das Rückenmark quetschen. Darum: 112 rufen!"),
-		],
-	},
+	practice: [
+		choice("form", "Welche Form hat die Wirbelsäule von der Seite?", "ein doppeltes S", [["eine gerade Linie", "So sieht sie nur von vorn aus."], ["ein Kreis", "Dann könntest du nicht stehen."]], "Die Doppel-S-Form federt wie eine Feder.", "Schau dir das Modell mit dem heilen Ei an."),
+		tap("teile", "Was gehört zur Wirbelsäule?", ["Wirbel", "Bandscheiben", "Rippen", "Wirbelkanal"], [0, 1, 3], "Die Rippen gehören zum Brustkorb.", "Eines davon schützt Herz und Lunge."),
+	],
+	bonus: [
+		{ ...bonusType(
+			"wirbelmodell",
+			"Das Bild zeigt einen Stapel aus Modellwirbeln. Die Öffnungen liegen genau übereinander. Welcher Teil der Wirbelsäule entsteht so? Schreibe den Fachbegriff.",
+			["Wirbelkanal", "der Wirbelkanal", "ein Wirbelkanal", "Spinalkanal", "Rückenmarkskanal"],
+			"Die Öffnungen der Wirbel bilden zusammen den Wirbelkanal. In diesem geschützten Gang liegt das empfindliche Rückenmark.",
+			"Gesucht ist der Hohlraum, nicht das, was in ihm liegt.",
+		), diagram: canal },
+		choice(
+			"blick",
+			"Nele will testen, wie die Form der Wirbelsäule Stöße abfedert. Welcher Vergleich macht den Einfluss der Form am deutlichsten?",
+			"Gleiche Stöße auf zwei Drähte, die sich nur in der Form unterscheiden",
+			[["Gleiche Stöße auf einen Holzstab und auf eine gebogene Metallfeder", "Neben der Form ändert sich auch das Material. Was könnte die Wirkung noch erklären?"], ["Verschieden starke Stöße auf zwei gleich gebogene Drähte", "Hier unterscheidet sich die Stärke des Stoßes. Unterscheiden sich auch die Formen?"]],
+			"Ein gerader und ein doppelt gebogener Draht gleicher Art erhalten gleiche Stöße. So ändert Nele nur die Form und kann ihre Wirkung auf das Abfedern vergleichen.",
+		),
+	],
 	jobs: ["Erkläre den Versuch mit Stab und Feder.", "Warum bist du morgens größer als abends?"],
 	starts: ["Der gerade Stab …", "Die Doppel-S-Form …", "Die Bandscheiben …"],
 	topic: "der Eiertest",
@@ -275,17 +295,27 @@ const moving: StudioLesson = {
 	],
 	tip: "Denk an ein Seil. Was kann es, was kann es nicht?",
 	slips: ["Beide sind Muskeln, und beide haben Sehnen.", "Fast alle Gelenke haben Gegenspieler."],
-	practice: {
-		1: [
-			choice("sehne", "Was verbindet einen Muskel mit dem Knochen?", "eine Sehne", [["eine Bandscheibe", "Bandscheiben liegen zwischen Wirbeln."], ["eine Ader", "In Adern fließt Blut."]], "Sehnen sind zäh und übertragen den Zug.", "Du spürst eine hinten über der Ferse."),
-			tap("gelenk", "Was gehört zu einem Gelenk?", ["Knorpel", "Gelenkschmiere", "Magensaft", "Gelenkkapsel"], [0, 1, 3], "Magensaft gehört zur Verdauung.", "Eines davon ist sauer und liegt im Bauch."),
-		],
-		2: [
-			choice("bein", "Du streckst das Knie, um einen Ball zu schießen. Welcher Muskel zieht?", "der Muskel vorn am Oberschenkel", [["der Muskel hinten am Oberschenkel", "Er beugt das Knie."], ["beide drücken gleichzeitig", "Muskeln können nicht drücken."]], "Vorn strecken, hinten beugen: wieder zwei Gegenspieler."),
-			type("roboter", "Du baust einen Roboterfinger mit Fäden. Wie viele Fäden braucht er mindestens, um sich zu beugen und zu strecken?", ["2", "zwei", "zwei Fäden", "2 Fäden"], "Ein Faden kann nur ziehen. Einer beugt, der andere streckt."),
-			choice("tuer", "Der Ellbogen ist ein Scharniergelenk. Warum kannst du deine Hand trotzdem im Kreis führen?", "Weil die Schulter mithilft.", [["Weil der Ellbogen eine Kugel ist.", "Er kann nur beugen und strecken."], ["Weil Knochen biegsam sind.", "Knochen biegen sich nicht."]], "Das Kugelgelenk der Schulter bewegt den ganzen Arm."),
-		],
-	},
+	practice: [
+		choice("sehne", "Was verbindet einen Muskel mit dem Knochen?", "eine Sehne", [["eine Bandscheibe", "Bandscheiben liegen zwischen Wirbeln."], ["eine Ader", "In Adern fließt Blut."]], "Sehnen sind zäh und übertragen den Zug.", "Du spürst eine hinten über der Ferse."),
+		tap("gelenk", "Was gehört zu einem Gelenk?", ["Knorpel", "Gelenkschmiere", "Magensaft", "Gelenkkapsel"], [0, 1, 3], "Magensaft gehört zur Verdauung.", "Eines davon ist sauer und liegt im Bauch."),
+	],
+	bonus: [
+		choice(
+			"greifarm",
+			"Ein Modellarm soll sich am oberen Ende in viele Richtungen bewegen und in der Mitte nur beugen und strecken. Welche Gelenke passen von oben nach unten?",
+			"Kugelgelenk und Scharniergelenk",
+			[["Scharniergelenk und Kugelgelenk", "Damit wäre das obere Gelenk auf eine Bewegungsebene beschränkt."], ["Kugelgelenk und Sattelgelenk", "Das untere Gelenk soll nur beugen und strecken. Ein Sattelgelenk erlaubt auch seitliche Bewegungen."]],
+			"Oben erlaubt das Kugelgelenk viele Richtungen wie an der Schulter. In der Mitte genügt ein Scharniergelenk zum Beugen und Strecken wie am Ellbogen.",
+		),
+		bonusTap(
+			"gleiten",
+			"Im Gelenkmodell reiben die Knochenenden direkt aufeinander. Welche zwei fehlenden Bestandteile helfen im Körper beim Gleiten?",
+			["Sehne", "Glatter Knorpel", "Gegenspieler des Muskels", "Gelenkschmiere"],
+			[1, 3],
+			"Glatter Knorpel bedeckt die Gelenkflächen. Gelenkschmiere lässt sie leicht aneinander vorbeigleiten. Zusammen vermindern sie die Reibung.",
+			"Suche die glatte Schicht auf den Gelenkflächen und die Flüssigkeit dazwischen.",
+		),
+	],
 	jobs: ["Beschreibe, wie du eine Flasche hebst und abstellst.", "Wozu braucht ein Gelenk Knorpel und Schmiere?"],
 	starts: ["Beim Anheben zieht …", "Der Gegenspieler …", "Der Ellbogen ist ein …"],
 	topic: "Muskeln als Gegenspieler",
@@ -379,17 +409,27 @@ const posture: StudioLesson = {
 	],
 	tip: "Woher kommt die Kraft: aus dem Rücken oder aus den Beinen?",
 	slips: ["Ein Ruck mit rundem Rücken belastet die Bandscheiben stark.", "Einseitig ziehen belastet nur eine Seite."],
-	practice: {
-		1: [
-			choice("ranzen", "Wie trägst du den Ranzen richtig?", "mit beiden Gurten, eng am Rücken", [["mit einem Gurt, schön locker", "So hängt das Gewicht an einer Seite."], ["am Griff in der Hand", "Dann zieht das Gewicht nur an einer Seite."]], "So verteilt sich das Gewicht auf beide Schultern.", "Denk an Mila im Bild."),
-			tap("sport", "Welche Sportarten schonen die Gelenke?", ["Schwimmen", "Radfahren", "ständig von der Mauer springen", "Turnen"], [0, 1, 3], "Harte Sprünge belasten die Gelenke.", "Eines davon ist kein Sport, sondern ein harter Stoß."),
-		],
-		2: [
-			type("prozent", "Jonas wiegt 45 kg. Wie viel Kilogramm sind 10 % davon?", ["4,5", "4,5 kg", "4,5 Kilogramm"], "Ein Zehntel von 45 kg sind 4,5 kg."),
-			choice("koffer", "Du musst zwei schwere Einkäufe tragen. Wie belastest du den Rücken am wenigsten?", "in jeder Hand eine gleich schwere Tasche", [["beide Taschen links", "Dann ziehst du schief zur Seite."], ["beide Taschen weit vor dem Körper", "Je weiter weg, desto schwerer für den Rücken."]], "Gleichmäßig und nah am Körper ist am besten."),
-			choice("muskeln", "Warum hilft Turnen gegen einen krummen Rücken?", "Starke Rumpfmuskeln halten die Wirbelsäule aufrecht.", [["Turnen macht Knochen weich.", "Bewegung macht Knochen eher fester."], ["Turnen macht den Ranzen leichter.", "Der Ranzen wiegt gleich viel."]], "Muskeln stützen die Wirbelsäule wie Seile einen Mast."),
-		],
-	},
+	practice: [
+		choice("ranzen", "Wie trägst du den Ranzen richtig?", "mit beiden Gurten, eng am Rücken", [["mit einem Gurt, schön locker", "So hängt das Gewicht an einer Seite."], ["am Griff in der Hand", "Dann zieht das Gewicht nur an einer Seite."]], "So verteilt sich das Gewicht auf beide Schultern.", "Denk an Mila im Bild."),
+		tap("sport", "Welche Sportarten schonen die Gelenke?", ["Schwimmen", "Radfahren", "ständig von der Mauer springen", "Turnen"], [0, 1, 3], "Harte Sprünge belasten die Gelenke.", "Eines davon ist kein Sport, sondern ein harter Stoß."),
+	],
+	bonus: [
+		bonusType(
+			"ausgleich",
+			"In der linken Tasche sind 4 kg, in der rechten 2 kg. Wie viel muss von links nach rechts umgepackt werden, damit beide gleich schwer sind?",
+			["1", "1 kg", "1 Kilogramm", "ein Kilo", "ein Kilogramm", "eins", "1 Kilo"],
+			"1 kg wechselt die Seite. Links bleiben 3 kg und rechts sind dann auch 3 kg. So verteilt sich das Gewicht gleichmäßig.",
+			"Jedes umgepackte Kilo macht die eine Seite leichter und die andere genauso viel schwerer.",
+		),
+		bonusTap(
+			"lernplatz",
+			"Nele sitzt beim Lernen lange in derselben Haltung. Welche zwei Änderungen bringen Abwechslung in die Belastung ihres Rückens?",
+			["Während der ganzen Lernzeit steif aufrecht sitzen", "Sich immer auf denselben Arm stützen", "Zwischendurch aufstehen und sich strecken", "Die Sitzhaltung öfter wechseln"],
+			[2, 3],
+			"Wer aufsteht und sich streckt, unterbricht das Sitzen. Ein Wechsel der Sitzhaltung verteilt die Belastung anders. So bleibt der Rücken nicht lange in derselben Position.",
+			"Überlege, welche Vorschläge Bewegung in den Lernalltag bringen.",
+		),
+	],
 	jobs: ["Nenne zwei Haltungsschäden und vier Regeln dagegen.", "Ist der Ranzen mit 8,2 kg zu schwer?"],
 	starts: ["Ein Rundrücken entsteht, wenn …", "Beim Heben …", "Beim Lernen …"],
 	topic: "drei Rücken und ihre Tricks",
