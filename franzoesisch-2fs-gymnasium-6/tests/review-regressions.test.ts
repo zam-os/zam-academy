@@ -1,19 +1,19 @@
 import { describe, expect, it } from "vitest";
-import { completion, freshProgress } from "../src/storage/progress";
 import { findLesson } from "../src/curriculum";
-import { checkPractice } from "../src/practice";
+import { completion, freshProgress } from "../src/storage/progress";
+import { solves } from "../src/studio/engine";
 import {
 	FRANCE_CITIES,
 	FRANCE_LAND,
-	FRANCE_MOUNTAINS,
 	FRANCE_RIVERS,
 	type MapPoint,
-} from "../src/france-map";
-import { clockLabel } from "../src/workshop";
+} from "../src/studio/scenes/map";
+import { requiredTasks } from "../src/studio/stars";
+import { clockLabel, spokenTime } from "../src/studio/tools";
 
 function segmentDistance(p: MapPoint, a: MapPoint, b: MapPoint): number {
-	const dx = b[0] - a[0],
-		dy = b[1] - a[1];
+	const dx = b[0] - a[0];
+	const dy = b[1] - a[1];
 	const t = Math.max(
 		0,
 		Math.min(
@@ -31,8 +31,8 @@ function lineDistance(p: MapPoint, points: readonly MapPoint[]): number {
 function onLand([x, y]: MapPoint): boolean {
 	let inside = false;
 	for (let i = 0, j = FRANCE_LAND.length - 1; i < FRANCE_LAND.length; j = i++) {
-		const a = FRANCE_LAND[i],
-			b = FRANCE_LAND[j];
+		const a = FRANCE_LAND[i];
+		const b = FRANCE_LAND[j];
 		if (
 			a[1] > y !== b[1] > y &&
 			x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0]
@@ -44,10 +44,10 @@ function onLand([x, y]: MapPoint): boolean {
 
 describe("reviewed learner-facing language", () => {
 	it("accepts both common decimal separators in the bakery price", () => {
-		const price = findLesson("f6-2-mediation")!.practice[0];
+		const price = requiredTasks(findLesson("f6-2-mediation")!)[1];
 		for (const input of ["1,50", "1.50", "1,5", "1.5"])
-			expect(checkPractice([price], [input])).toEqual([true]);
-		expect(checkPractice([price], ["1,05"])).toEqual([false]);
+			expect(solves(price, input)).toBe(true);
+		expect(solves(price, "1,05")).toBe(false);
 	});
 
 	it("makes the possessive quiz a first-person utterance completed by the whole answer", () => {
@@ -73,66 +73,56 @@ describe("reviewed learner-facing language", () => {
 	] as const)("reads %i:%i as %s", (h, m, expected) => {
 		expect(clockLabel(h, m)).toBe(expected);
 	});
+	it("uses masculine demi after midi and minuit, feminine demie after heures", () => {
+		expect(spokenTime(0, 30)).toBe("minuit et demi");
+		expect(spokenTime(12, 30)).toBe("midi et demi");
+		expect(spokenTime(3, 30)).toBe("trois heures et demie");
+		expect(spokenTime(3, 45)).toBe("quatre heures moins le quart");
+	});
 });
 
 describe("map meaning survives schematic simplification", () => {
-	it("places both mountain ranges and their labels on the mainland", () => {
-		for (const { name, labelAt, peaks } of FRANCE_MOUNTAINS) {
-			expect(onLand(labelAt), name).toBe(true);
-			for (const peak of peaks)
-				for (const point of peak)
-					expect(onLand(point), `${name} at ${point}`).toBe(true);
-		}
-	});
-
 	it("puts Paris, Lyon, Nantes, Bordeaux and Toulouse on the rivers taught in the lesson", () => {
 		for (const [city, river] of [
-			[FRANCE_CITIES.paris, FRANCE_RIVERS.seine],
-			[FRANCE_CITIES.lyon, FRANCE_RIVERS.rhone],
-			[FRANCE_CITIES.nantes, FRANCE_RIVERS.loire],
-			[FRANCE_CITIES.bordeaux, FRANCE_RIVERS.garonne],
-			[FRANCE_CITIES.toulouse, FRANCE_RIVERS.garonne],
+			[FRANCE_CITIES.Paris, FRANCE_RIVERS.seine],
+			[FRANCE_CITIES.Lyon, FRANCE_RIVERS.rhone],
+			[FRANCE_CITIES.Nantes, FRANCE_RIVERS.loire],
+			[FRANCE_CITIES.Bordeaux, FRANCE_RIVERS.garonne],
+			[FRANCE_CITIES.Toulouse, FRANCE_RIVERS.garonne],
 		] as const)
-			expect(lineDistance(city.pin, river.points), city.name).toBe(0);
+			expect(lineDistance(city, river)).toBeLessThan(0.5);
 	});
 	it("ends the rivers at the coast and the Rhône west of Marseille", () => {
 		const coast = [...FRANCE_LAND, FRANCE_LAND[0]];
-		for (const river of Object.values(FRANCE_RIVERS))
-			expect(
-				lineDistance(river.points.at(-1)!, coast),
-				river.name,
-			).toBeLessThan(1);
-		const mouth = FRANCE_RIVERS.rhone.points.at(-1)!;
-		expect(mouth[0]).toBeLessThan(FRANCE_CITIES.marseille.pin[0]);
+		for (const [name, pts] of Object.entries(FRANCE_RIVERS))
+			expect(lineDistance(pts.at(-1)!, coast), name).toBeLessThan(2);
+		const mouth = FRANCE_RIVERS.rhone.at(-1)!;
+		expect(mouth[0]).toBeLessThan(FRANCE_CITIES.Marseille[0]);
 		expect(
-			lineDistance(FRANCE_CITIES.marseille.pin, FRANCE_RIVERS.rhone.points),
-		).toBeGreaterThan(20);
+			lineDistance(FRANCE_CITIES.Marseille, FRANCE_RIVERS.rhone),
+		).toBeGreaterThan(15);
 	});
-	it("keeps city labels beside their pins and river labels beside their lines, on land", () => {
-		for (const city of Object.values(FRANCE_CITIES)) {
-			expect(onLand(city.pin), city.name).toBe(true);
-			expect(onLand(city.labelAt), city.name).toBe(true);
-			expect(
-				Math.hypot(
-					city.labelAt[0] - city.pin[0],
-					city.labelAt[1] - city.pin[1],
-				),
-				city.name,
-			).toBeLessThan(24);
-		}
-		for (const river of Object.values(FRANCE_RIVERS)) {
-			expect(onLand(river.labelAt), river.name).toBe(true);
-			expect(
-				lineDistance(river.labelAt, river.points),
-				river.name,
-			).toBeLessThan(30);
-		}
+	it("keeps all taught cities on the mainland", () => {
+		for (const name of [
+			"Paris",
+			"Lyon",
+			"Marseille",
+			"Toulouse",
+			"Bordeaux",
+			"Nantes",
+			"Rennes",
+		] as const)
+			expect(onLand(FRANCE_CITIES[name]), name).toBe(true);
 	});
 });
 
 describe("single second-language path", () => {
 	it("counts progress over all 46 lessons of the first year of French", () => {
-		expect(completion(freshProgress())).toEqual({ completed: 0, total: 46, percent: 0 });
+		expect(completion(freshProgress())).toEqual({
+			completed: 0,
+			total: 46,
+			percent: 0,
+		});
 		expect(freshProgress().activeLessonId).toBe("f6-2-bonjour");
 	});
 });

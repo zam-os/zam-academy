@@ -1,12 +1,10 @@
-import type { Level } from "../types";
-
 export const ZAM_ACADEMY_APP_URL =
 	"https://academy.zam-os.org/franzoesisch-2fs-gymnasium-6/";
 export const ZAM_CELL_ID = "zam-academy:franzoesisch-2fs-gymnasium-6";
 export const lessonLink = (id: string): string =>
 	`${ZAM_ACADEMY_APP_URL}#lesson=${encodeURIComponent(id)}`;
 
-/** Navigation must not resurrect an old query-string lesson after a reload. */
+/** Navigation strips old lesson/level query parameters after opening. */
 export function trainingBaseUrl(pathname: string, search: string): string {
 	const params = new URLSearchParams(search);
 	params.delete("lesson");
@@ -15,21 +13,16 @@ export function trainingBaseUrl(pathname: string, search: string): string {
 	return `${pathname}${query ? `?${query}` : ""}`;
 }
 
+/** Accepts legacy links with &level=1 or &level=2 and opens the lesson. */
 export function parseTrainingDeepLink(
 	hash: string,
 	search = "",
-): { lessonId?: string; level?: Level } {
+): { lessonId?: string } {
 	const params = new URLSearchParams(
 		[hash.replace(/^#/, ""), search.replace(/^\?/, "")]
 			.filter(Boolean)
 			.join("&"),
 	);
 	const lessonId = params.get("lesson")?.trim();
-	const level = params.get("level");
-	return {
-		...(lessonId && /^[a-z0-9-]{1,64}$/.test(lessonId) ? { lessonId } : {}),
-		...(level === "1" || level === "2"
-			? { level: Number(level) as Level }
-			: {}),
-	};
+	return lessonId && /^[a-z0-9-]{1,64}$/.test(lessonId) ? { lessonId } : {};
 }
