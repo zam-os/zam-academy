@@ -2,7 +2,7 @@
 // a flat with there is and there are, pets and their plurals.
 import { FLAT, farm, flat, haveGot, openHouse, ROOMS, toBe } from "../scenes/edinburgh";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, talk, tap, type } from "./make";
+import { c, choice, mark, mixer, place, spot, talk, tap } from "./make";
 
 const family: StudioLesson = {
 	id: "e5-family",
@@ -123,7 +123,7 @@ const family: StudioLesson = {
 		"*She* ist die Person selbst. Vor einem Nomen klingt es anders.",
 		"*Its* gehört zu *it*, zum Beispiel zu einem Tier.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Ein Foto zeigt Tom mit seiner Schwester. Welcher Satz passt?",
@@ -132,13 +132,7 @@ const family: StudioLesson = {
 				["This is Tom and her sister.", "Der Besitzer ist Tom, also *he* und *his*."],
 				["This is Tom and he sister.", "*He* ist die Person. Vor *sister* steht *his*."],
 			],
-			"Es zählt der Besitzer: Tom ist *he*, also *his*.",
-		),
-		type(
-			"t2",
-			"Der Bruder deiner Mutter ist dein *___*.",
-			["uncle"],
-			"*Uncle* heißt Onkel.",
+			"Es zählt der Besitzer: Tom ist *he*, also *This is Tom and his sister.*",
 		),
 		tap(
 			"t3",
@@ -146,16 +140,6 @@ const family: StudioLesson = {
 			["It’s", "a cat.", "It’s", "name is Luna."],
 			[2],
 			"Vor *name* steht *its*, ohne Apostroph. *It’s a cat* stimmt.",
-		),
-		choice(
-			"t4",
-			"Anna und Tom zeigen auf ihr Haus. Was sagen sie?",
-			"This is our house.",
-			[
-				["This is their house.", "Das sagt jemand, der über Anna und Tom spricht."],
-				["This is my house.", "Das sagt nur eine Person allein."],
-			],
-			"Zwei sprechen über sich: *we* und *our*.",
 		),
 	],
 	again: "Die Sätze über die Familie noch einmal lesen",
@@ -281,39 +265,23 @@ const being: StudioLesson = {
 		"*I’m* steht nie allein am Ende.",
 		"Zu *I* gehört *am*, nicht *are*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Jemand fragt: *Is Peter your friend?* Du sagst ja. Wie?",
-			"Yes, he is.",
+			"b1",
+			"Mia fragt: *Are you and Sam at home?* Du bist mit Sam zu Hause. Wie antwortest du?",
+			"Yes, we are.",
 			[
-				["Yes, he’s.", "Nach *Yes* bleibt *is* ganz ausgeschrieben."],
-				["Yes, Peter are.", "Peter ist *he*, dazu gehört *is*."],
+				["Yes, we’re.", "Nach *Yes* bleibt die Form von *to be* ganz ausgeschrieben."],
+				["Yes, you are.", "*You and Sam* seid ihr beide. Wenn du für euch sprichst, sagst du *we*."],
 			],
-			"*Yes, he is*: Person und Verb, beides ausgeschrieben.",
+			"*You and Sam* wird in der Antwort zu *we*, und nach *Yes* bleibt *are* lang: *Yes, we are.*",
 		),
 		tap(
-			"t2",
-			"Ein Teil passt nicht zur Person. Tipp ihn an.",
-			["My friends", "is", "in the garden."],
-			[1],
-			"*My friends* sind *they*, also *are*.",
-		),
-		type(
-			"t3",
-			"Mach eine Frage daraus: *She is your sister.* → *___ she your sister?*",
-			["Is"],
-			"Bei der Frage steht *Is* vor *she*.",
-		),
-		choice(
-			"t4",
-			"Welcher Satz sagt: Wir sind nicht müde?",
-			"We aren’t tired.",
-			[
-				["We isn’t tired.", "Zu *we* gehört *are*."],
-				["We not are tired.", "*Not* steht hinter *are*, nicht davor."],
-			],
-			"*We are not* wird zu *we aren’t*.",
+			"b2",
+			"In Sams Zettel über seine Familie stecken zwei Fehler bei *to be*. Tipp beide Stellen an.",
+			["Mia and I", "am", "at home today.", "Our dog", "are", "in the garden."],
+			[1, 4],
+			"*Am* und *are* sind falsch: *Mia and I* sind *we* (*are*), und *Our dog* ist ein Tier (*is*).",
 		),
 	],
 	again: "Die Sätze mit *to be* noch einmal lesen",
@@ -438,7 +406,7 @@ const having: StudioLesson = {
 		"*Got* gehört nicht in die Kurzantwort.",
 		"Es fehlt *have*. *Got* allein reicht nicht.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Seine Schwester hat keinen Hund. Wie heißt das?",
@@ -447,30 +415,20 @@ const having: StudioLesson = {
 				["His sister haven’t got a dog.", "Die Schwester ist *she*, also *hasn’t*."],
 				["His sister has not a dog.", "Es fehlt *got*: *has not got*."],
 			],
-			"*His sister* ist *she*: *hasn’t got*.",
-		),
-		type(
-			"t2",
-			"Ergänze die Kurzantwort: *Has Anna got a brother? – Yes, she ___.*",
-			["has"],
-			"Die Antwort wiederholt *has*.",
+			"*His sister* ist *she*, und zu *hasn’t* gehört *got*: *His sister hasn’t got a dog.*",
 		),
 		tap(
-			"t3",
-			"Welches Wort muss weg? Tipp es an.",
-			["Have you got a pet?", "Yes,", "I", "have", "got."],
-			[4],
-			"In der Kurzantwort steht kein *got*: *Yes, I have.*",
-		),
-		choice(
-			"t4",
-			"Du möchtest wissen, ob deine Freunde ein Spiel haben. Was fragst du?",
-			"Have they got a game?",
+			"b1",
+			"In zwei Sätzen mit *have got* steckt ein Fehler. Tipp beide Sätze an.",
 			[
-				["Has they got a game?", "Zu *they* gehört *have*."],
-				["They have got a game?", "Bei der Frage steht *have* vorn."],
+				"Mia and Sam has got a balloon.",
+				"Has Tom got a bike? – No, he hasn’t.",
+				"Have your friends got a dog? – Yes, they’ve.",
+				"Our house has got a small garden.",
+				"We haven’t got a computer.",
 			],
-			"Bei der Frage steht *have* vor *they*.",
+			[0, 2],
+			"*Mia and Sam has got a balloon.* braucht *have got* (*they*), und nach *Yes* wird nicht verkürzt: *Yes, they have.*",
 		),
 	],
 	again: "Die Sätze mit *have got* noch einmal lesen",
@@ -599,39 +557,29 @@ const homeLesson: StudioLesson = {
 		"*Are* braucht mehrere Dinge. Hier steht *a sofa*.",
 		"Nach *is* folgt nur ein Ding, also *a sofa*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Auf dem Foto stehen ein Tisch und davor drei Stühle. Welcher Satz passt?",
-			"In the picture there are three chairs.",
+			"b1",
+			"Du möchtest wissen, ob im Wohnzimmer Bilder hängen. Wie fragst du richtig?",
+			"Are there any pictures in the living room?",
 			[
-				["In the picture there is three chairs.", "Drei Stühle sind mehrere: *there are*."],
-				["In the picture there have three chairs.", "„Es gibt“ heißt nicht *have*, sondern *there is* oder *there are*."],
+				["There are any pictures in the living room?", "Bei einer Frage tauschen die ersten beiden Wörter den Platz."],
+				["Is there any pictures in the living room?", "*Pictures* ist Mehrzahl. Dazu passt *Is* nicht."],
 			],
-			"Mehrere Stühle: *there are*.",
-		),
-		type(
-			"t2",
-			"Ergänze: *___ there a sofa in the living room?*",
-			["Is"],
-			"Ein Sofa, eine Frage: *Is there …?*",
+			"Für eine Frage im Plural tauschen *Are* und *there* den Platz: *Are there any pictures in the living room?*",
 		),
 		tap(
-			"t3",
-			"In welchem Teil steckt der Fehler?",
-			["Our flat is small.", "There is", "two bedrooms", "and one bathroom."],
-			[1],
-			"*Two bedrooms* sind mehrere: *There are*.",
-		),
-		choice(
-			"t4",
-			"In welchem Raum passt dieser Satz? *There is a table and there are four chairs. We have breakfast here.*",
-			"~in der Küche",
+			"b2",
+			"In Mias Text über die Wohnung stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["~im Bad", "Im *bathroom* wäschst du dich."],
-				["~im Schlafzimmer", "Im *bedroom* steht das Bett."],
+				"In the picture there is a big sofa.",
+				"There have two chairs in the kitchen.",
+				"There aren’t a television in the bedroom.",
+				"Is there a desk in your room?",
+				"There aren’t any cupboards in the bathroom.",
 			],
-			"Frühstück am Tisch: Das passt zur *kitchen*.",
+			[1, 2],
+			"*There have two chairs in the kitchen.* braucht *There are* (nicht *have*), und *There aren’t a television in the bedroom.* braucht *There isn’t*, weil es nur ein Fernseher ist.",
 		),
 	],
 	again: "Die Beschreibung der Wohnung noch einmal lesen",
@@ -771,7 +719,7 @@ const pets: StudioLesson = {
 		"Ein s anzuhängen klappt hier nicht. Das Wort ist eine Ausnahme.",
 		"So heißt nur eine einzige.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Auf dem Schild steht: *Please look after your dog.* Was sollst du tun?",
@@ -782,19 +730,6 @@ const pets: StudioLesson = {
 			],
 			"*Look after* heißt „sich kümmern um“ oder „aufpassen auf“.",
 		),
-		type(
-			"t2",
-			"Schreib die Mehrzahl: *one baby, two ___*",
-			["babies"],
-			"Vor dem y steht ein Konsonant: *babies*.",
-		),
-		tap(
-			"t3",
-			"Eine Mehrzahl ist falsch. Tipp sie an.",
-			["three boys", "two mouses", "five sheep", "four boxes"],
-			[1],
-			"Richtig ist *two mice*.",
-		),
 		choice(
 			"t4",
 			"Welcher Satz passt zu einem Teich mit zehn Fischen?",
@@ -803,7 +738,7 @@ const pets: StudioLesson = {
 				["There is ten fish.", "Zehn sind mehrere: *there are*."],
 				["There are ten fishs.", "*Fish* bleibt in der Mehrzahl gleich."],
 			],
-			"*Ten* zeigt die Mehrzahl, *fish* bleibt *fish*.",
+			"*Ten* zeigt die Mehrzahl (*There are*), und *fish* bleibt ohne s: *There are ten fish.*",
 		),
 	],
 	again: "Die Sätze über Tiere noch einmal lesen",

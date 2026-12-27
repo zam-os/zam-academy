@@ -2,7 +2,7 @@
 // America, a short report to listen to, and Mia's postcard.
 import { CAPITALS, capitalsMap, EAST_SPOTS, eastCoast, islands, LINES, lionStory, londonCard, northAmerica, onAir, REGIONS, SIGHTS, thames } from "../scenes/london";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, talk, tap, type } from "./make";
+import { c, choice, mark, mixer, place, spot, talk, tap } from "./make";
 
 const uk: StudioLesson = {
 	id: "e5-uk",
@@ -106,7 +106,7 @@ const uk: StudioLesson = {
 		"England und die Republik Irland sind nicht zusammen ein Staat.",
 		"*London* ist eine Stadt auf dieser Insel.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du fährst von Belfast nach Dublin. Was passiert?",
@@ -115,13 +115,7 @@ const uk: StudioLesson = {
 				["~Du bleibst im UK.", "Dublin gehört nicht zum *UK*."],
 				["~Du musst auf eine andere Insel.", "Beide Städte liegen auf derselben Insel."],
 			],
-			"Belfast gehört zum *UK*, Dublin zur *Republic of Ireland*.",
-		),
-		type(
-			"t2",
-			"Ergänze: *Cardiff is the ___ of Wales.* (Hauptstadt)",
-			["capital"],
-			"Hauptstadt heißt *capital*.",
+			"Belfast gehört zum *UK*, Dublin zur *Republic of Ireland*: Du kommst auf derselben Insel in einen anderen Staat.",
 		),
 		tap(
 			"t3",
@@ -129,16 +123,6 @@ const uk: StudioLesson = {
 			["Edinburgh", "Belfast", "Cardiff", "Dublin", "London"],
 			[1, 3],
 			"Belfast und Dublin liegen auf der Insel *Ireland*.",
-		),
-		choice(
-			"t4",
-			"Welcher Satz stimmt?",
-			"The UK has got four countries.",
-			[
-				["Great Britain has got four countries.", "Auf der Insel sind es drei."],
-				["The UK is an island.", "Zum *UK* gehört auch ein Teil der Nachbarinsel."],
-			],
-			"*England, Scotland, Wales, Northern Ireland*: vier Länder.",
 		),
 	],
 	again: "Die Sätze über die Inseln noch einmal lesen",
@@ -260,39 +244,29 @@ const london: StudioLesson = {
 		"Die Hauptstadt von Schottland ist *Edinburgh*.",
 		"Der Fluss heißt *Thames*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Eine Freundin fragt: *Is the Tower of London a clock tower?*",
-			"No, it’s an old castle.",
+			"b1",
+			"Eine Freundin fragt: *Is the Tower of London a clock tower?* Was antwortest du?",
+			"No, it’s a historic castle. Big Ben is the bell in the clock tower.",
 			[
-				["Yes, it’s Big Ben.", "Das sind zwei verschiedene Orte."],
-				["No, it’s a river.", "Der Fluss ist die *Thames*."],
+				["Yes, the Tower of London is the clock tower with Big Ben.", "Das Wort *Tower* verwirrt leicht: Die beiden Gebäude sind verschiedene Orte."],
+				["No, it’s the palace where the king lives.", "Der Wohnsitz des Königs ist ein anderer der drei Orte in London."],
 			],
-			"Der *Tower of London* ist eine Burg.",
-		),
-		type(
-			"t2",
-			"Ergänze: *In the ___ I can see a red boat.* (Bild)",
-			["picture", "photo"],
-			"So beginnt die Bildbeschreibung.",
+			"Der *Tower of London* ist eine alte Burg (*historic castle*), *Big Ben* ist die Glocke im Uhrturm und *Buckingham Palace* ist der Palast.",
 		),
 		tap(
-			"t3",
-			"Welches Wort ist falsch?",
-			["Buckingham Palace", "is", "a", "bell."],
-			[3],
-			"Buckingham Palace ist ein *palace*. *Big Ben* ist die Glocke.",
-		),
-		choice(
-			"t4",
-			"Welcher Satz beschreibt mehrere Dinge richtig?",
-			"There are two boats on the river.",
+			"b2",
+			"In einem Text über London stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["There is two boats on the river.", "Zwei Boote: *there are*."],
-				["Two boats there on the river.", "Hier fehlt das Verb."],
+				"London is on the River Thames.",
+				"The Tower of London is the residence of the monarch.",
+				"Big Ben is the nickname of a great bell.",
+				"In the picture there is three boats on the river.",
+				"Buckingham Palace is a palace in London.",
 			],
-			"Mehrere Dinge: *there are*.",
+			[1, 3],
+			"*The Tower of London* ist eine alte Burg (nicht der Wohnsitz des Monarchen, das ist *Buckingham Palace*), und bei *three boats* steht *there are* statt *there is*.",
 		),
 	],
 	again: "Die Sätze über London noch einmal lesen",
@@ -413,22 +387,16 @@ const america: StudioLesson = {
 		"New York City ist sehr groß, aber nicht die Hauptstadt.",
 		"Das ist die Hauptstadt von Kanada.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Du fährst mit dem Auto von *Washington, D.C.* nach *Alaska*. Durch welches Land kommst du?",
-			"Canada",
+			"b1",
+			"Du fährst mit dem Auto von *Washington, D.C.* nach *Alaska*. Durch welches Land musst du unterwegs?",
+			"~durch Kanada",
 			[
-				["Mexico", "Mexiko liegt im Süden."],
-				["Ireland", "Irland liegt auf der anderen Seite des Atlantiks."],
+				["~durch kein anderes Land, nur durch die USA", "*Alaska* gehört zu den *USA*, hängt aber nicht mit den *Lower 48* zusammen."],
+				["~durch Mexiko", "Mexiko liegt im Süden. *Alaska* liegt ganz im Nordwesten."],
 			],
-			"Zwischen den *Lower 48* und *Alaska* liegt *Canada*.",
-		),
-		type(
-			"t2",
-			"Ergänze: *There are 50 ___ in the USA.* (Staaten)",
-			["states"],
-			"Staat heißt *state*, in der Mehrzahl mit s.",
+			"Zwischen den *Lower 48* und *Alaska* liegt *Canada*, also fährst du durch Kanada.",
 		),
 		tap(
 			"t3",
@@ -436,16 +404,6 @@ const america: StudioLesson = {
 			["Alaska", "Florida", "Hawaii", "Texas"],
 			[0, 2],
 			"*Alaska* und *Hawaii* hängen nicht mit den anderen zusammen.",
-		),
-		choice(
-			"t4",
-			"Jemand sagt: *Ottawa is in the USA.* Was antwortest du?",
-			"No, it’s the capital of Canada.",
-			[
-				["Yes, it’s near New York.", "Es liegt in einem anderen Land."],
-				["No, it’s in Alaska.", "Ottawa liegt im Osten, in Kanada."],
-			],
-			"*Ottawa* ist die Hauptstadt von *Canada*.",
 		),
 	],
 	again: "Die Sätze über Nordamerika noch einmal lesen",
@@ -555,39 +513,26 @@ const listening: StudioLesson = {
 		"Schwarz kommt im Bericht nicht vor.",
 		"Von einem Pferd ist keine Rede.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Du hörst: *Hello! Today I show you my room. My bed is blue and there is a big desk.* Worum geht es?",
-			"~um ein Zimmer",
+			"b2",
+			"Du hörst: *My fish lives in the pond in our garden. It can swim very well in the water.* Du kennst *pond* nicht. Was ist ein *pond* wohl?",
+			"~ein Teich",
 			[
-				["~um die Farbe Blau", "Blau ist nur eine Einzelheit."],
-				["~um eine Schule", "Einen *desk* gibt es auch zu Hause."],
+				["~ein Blumenbeet im Garten", "*In our garden* passt zwar, aber *fish*, *swim* und *water* zeigen Wasser."],
+				["~ein Käfig für Tiere", "*Lives in* klingt nach einem Gehege, aber *fish*, *swim* und *water* gehören ins Wasser."],
 			],
-			"*Today I show you my room*: Das ist das Thema.",
-		),
-		tap(
-			"t2",
-			"Welches Wort nennt die Farbe?",
-			["Tom’s", "dog", "is", "brown", "and", "very", "big."],
-			[3],
-			"*Brown* heißt braun.",
+			"Die Wörter drumherum (*fish*, *swim*, *water*, *garden*) zeigen es: Ein *pond* ist ein Teich.",
 		),
 		choice(
-			"t3",
-			"Du hörst: *The cat is on the wall. She can’t get down.* Das Wort *wall* kennst du nicht. Was hilft?",
-			"~Weiterhören: Die Katze kommt nicht herunter.",
+			"b1",
+			"Du hörst: *Today we talk about my dog. It is small and brown. It can’t find its ball, so it is sad.* Was stimmt?",
+			"~Thema: ein Hund; Detail: Er ist traurig.",
 			[
-				["~Aufhören und warten", "Dann verpasst du die Hilfe."],
-				["~Nur auf dieses eine Wort hören", "Das Wort allein hilft dir nicht."],
+				["~Thema: die Farbe Braun; Detail: Er ist glücklich.", "Braun ist nur eine Einzelheit, und *sad* ist das Gegenteil von *happy*."],
+				["~Thema: ein Ball; Detail: Er ist groß.", "Achte auf *talk about …* für das Thema und auf *small*."],
 			],
-			"*Get down* heißt „herunterkommen“. *Wall* ist also etwas Hohes: eine Mauer.",
-		),
-		type(
-			"t4",
-			"Du hörst: *It is five years old and it lives in the kitchen.* Wo lebt das Tier? *In the …*",
-			["kitchen", "in the kitchen", "the kitchen"],
-			"*Kitchen* heißt Küche.",
+			"*Today we talk about my dog* nennt das Thema (ein Hund), und *it is sad* nennt das Gefühl als Detail (traurig).",
 		),
 	],
 	again: "Den Hörtext lesen",
@@ -698,7 +643,7 @@ const reading: StudioLesson = {
 		"Der Zoo gehört zur Geschichte, nicht zur Postkarte.",
 		"Ottawa ist die Hauptstadt von Kanada. Die Karte nennt eine andere Stadt.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Dear Grandma, we are in Wales. It is raining. Dad is sleeping. Love, Tom.* Was stimmt?",
@@ -707,30 +652,17 @@ const reading: StudioLesson = {
 				["~Tom schläft.", "*Dad is sleeping*: Der Vater schläft."],
 				["~Oma ist in Wales.", "Die Karte geht an Oma. In Wales sind Tom und seine Familie."],
 			],
-			"*It is raining*: Es regnet gerade.",
-		),
-		type(
-			"t2",
-			"*Dear Lucy, I am in Dublin. It is cold. See you, Jack.* Wer schreibt?",
-			["Jack"],
-			"Der Name unter dem Gruß verrät es.",
-		),
-		tap(
-			"t3",
-			"Welcher Teil beantwortet die Frage *Where?*",
-			["Yesterday", "we", "saw a fox", "in the park."],
-			[3],
-			"*Where* fragt nach dem Ort: *in the park*.",
+			"*We are in Wales. It is raining.* zeigt: Es regnet in Wales. (*Dad* schläft, und Oma bekommt die Karte.)",
 		),
 		choice(
-			"t4",
-			"*The dog is under the table. It is eating Tom’s sandwich.* Warum ist Tom wohl sauer?",
-			"~Sein Essen ist weg.",
+			"b1",
+			"*Dear Anna, at the zoo the dog is eating Ben’s sandwich! Ben is not happy. Love, Lucy.* Wer hat das Sandwich verloren, und wer schreibt?",
+			"~Ben hat das Sandwich verloren, und Lucy schreibt.",
 			[
-				["~Der Hund schläft.", "*It is eating*: Er frisst gerade."],
-				["~Der Tisch ist weg.", "Der Hund sitzt darunter."],
+				["~Anna hat das Sandwich verloren, und Ben schreibt.", "Oben steht, an wen die Karte geht, und ganz unten, wer sie schreibt."],
+				["~Ben hat das Sandwich verloren, und Anna schreibt.", "*Dear Anna* ist die Anrede oben. Wer unterschreibt ganz am Ende?"],
 			],
-			"Der Text sagt es nicht direkt. Du hast mitgedacht!",
+			"*Ben’s sandwich* gehört Ben, und *Love, Lucy* ganz unten zeigt, dass Lucy die Karte schreibt.",
 		),
 	],
 	again: "Die Postkarte und die Geschichte noch einmal lesen",
