@@ -4,6 +4,7 @@ import { checkCases } from "../practice";
 import type { Lesson } from "../types";
 import { studioLesson } from "./content";
 import { FORMER_LEVEL_1, FORMER_LEVEL_2 } from "./former-level";
+import { held } from "./rich";
 import type { ChoiceTask, PracticeTask } from "./types";
 
 export interface Evidence {
@@ -32,21 +33,21 @@ export function requiredTasks(lesson: Lesson): PracticeTask[] {
 	const quick: ChoiceTask = {
 		kind: "choice",
 		id: "quiz",
-		question: lesson.quiz.question,
-		answer: lesson.quiz.answer,
-		wrong: lesson.quiz.wrong,
-		explain: lesson.quiz.explanation,
-		tip: studio.tips[0],
+		question: held(lesson.quiz.question),
+		answer: held(lesson.quiz.answer),
+		wrong: lesson.quiz.wrong.map(held),
+		explain: held(lesson.quiz.explanation),
+		tip: held(studio.tips[0]),
 	};
 	const cases = lesson.cases.map(
 		(item, i): ChoiceTask => ({
 			kind: "choice",
 			id: `case-${i}`,
-			question: item.prompt,
-			answer: item.answer,
-			wrong: item.options.filter((option) => option !== item.answer),
-			explain: item.feedback,
-			tip: studio.tips[i + 1],
+			question: held(item.prompt),
+			answer: held(item.answer),
+			wrong: item.options.filter((option) => option !== item.answer).map(held),
+			explain: held(item.feedback),
+			tip: held(studio.tips[i + 1]),
 		}),
 	);
 	return [quick, ...cases, studio.own];
