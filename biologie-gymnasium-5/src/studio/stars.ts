@@ -3,6 +3,7 @@
 import type { Lesson } from "../model/types";
 import { studioLesson } from "./content";
 import { FORMER_LEVEL_2 } from "./former-level";
+import { held } from "./rich";
 import type { ChoiceTask, PracticeTask } from "./types";
 
 export interface Evidence {
@@ -33,12 +34,12 @@ export function requiredTasks(lesson: Lesson): PracticeTask[] {
 	const quick: ChoiceTask = {
 		kind: "choice",
 		id: "quiz",
-		question: lesson.quiz.question,
-		answer: lesson.quiz.answer,
-		wrong: lesson.quiz.wrong,
-		hints: studio.slips,
-		explain: lesson.quiz.explanation,
-		tip: studio.tip,
+		question: held(lesson.quiz.question),
+		answer: held(lesson.quiz.answer),
+		wrong: lesson.quiz.wrong.map(held),
+		hints: studio.slips.map(held),
+		explain: held(lesson.quiz.explanation),
+		tip: held(studio.tip),
 	};
 	return [quick, ...studio.practice];
 }

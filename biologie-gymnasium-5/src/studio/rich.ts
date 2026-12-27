@@ -42,3 +42,8 @@ export const praise = (explain: string): string =>
 /** One tappable place in a text; a tiny word gets a wider button. */
 export const segmentClass = (text: string, marked = false): string =>
 	`segment${plain(text).trim().length < 3 ? " tiny" : ""}${marked ? " marked" : ""}`;
+/** A number stays on one line with its unit or its noun: "3 cm", "3 Kammern", "5. Versuch". */
+export const held = (text: string): string =>
+	text
+		.replace(/(\d) (?=(?:mm|cm²|cm|m|km\/h|kg|g|mg|mL|kJ|dB|s|€|°C|%)(?!\p{L}))/gu, "$1\u00a0")
+		.replace(/(\d\.?) (?=\p{Lu})/gu, "$1\u00a0");

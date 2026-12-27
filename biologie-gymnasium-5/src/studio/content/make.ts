@@ -2,6 +2,7 @@
 // solution; mixed() lays them out differently, the same way every time.
 import { hash } from "../engine";
 import type { Who } from "../people";
+import { held } from "../rich";
 import type { Picture } from "../scenes/picture";
 import type {
 	Card,
@@ -162,12 +163,6 @@ export const tune = (
 	orders: orders.map(([text, fits, hint]) => ({ text, fits, hint })),
 	done,
 });
-
-/** A number stays on one line with its unit or its noun: "3 cm", "3 Kammern", "5. Versuch". */
-const held = (text: string): string =>
-	text
-		.replace(/(\d) (?=(?:mm|cm²|cm|m|km\/h|kg|g|mg|mL|kJ|dB|s|€|°C|%)(?!\p{L}))/gu, "$1\u00a0")
-		.replace(/(\d\.?) (?=\p{Lu})/gu, "$1\u00a0");
 
 type WrongRow = [text: string, hint: string];
 export const choice = (

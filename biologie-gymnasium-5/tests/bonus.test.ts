@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
 import { findLesson, LESSONS } from "../src/curriculum";
-import { studioLesson } from "../src/studio/content";
 import { laidOut, optionsOf, solves } from "../src/studio/engine";
 import { FORMER_LEVEL_2 } from "../src/studio/former-level";
 import {
@@ -90,7 +89,7 @@ describe("one row of tasks", () => {
 	it("keeps a number on one line with its unit or its noun", () => {
 		const torn = /\d (mm|cm²?|km\/h|m|kg|m?g|mL|kJ|dB|s|€|°C|%)(?!\p{L})|\d\.? \p{Lu}/u;
 		for (const lesson of LESSONS)
-			for (const task of [...studioLesson(lesson.id).practice, ...bonusTasks(lesson)])
+			for (const task of taskRow(lesson))
 				expect(JSON.stringify({ ...task, answers: [] })).not.toMatch(torn);
 	});
 	it("does not give the answer away by its length or its place", () => {
