@@ -215,3 +215,21 @@ export const type = (
 	explain,
 	...(tip ? { tip } : {}),
 });
+
+/** These tasks offer their help only after an unsuccessful attempt. */
+export const bonusTap = (
+	id: string,
+	question: string,
+	segments: string[],
+	answers: number[],
+	explain: string,
+	retry: string,
+): TapTask => ({ ...tap(id, question, segments, answers, explain), retry });
+
+export const bonusType = (
+	id: string,
+	question: string,
+	answers: string[],
+	explain: string,
+	retry: string,
+): TypeTask => ({ ...type(id, question, answers, explain), retry });
