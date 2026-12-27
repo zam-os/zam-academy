@@ -1,6 +1,6 @@
 # German packages for Bavarian Mittelschule Grades 5 and 6
 
-Checked against the live LehrplanPLUS on 2026-11-12. These are two independent learning packages with separate browser keys and cells. The app teaches through explanations, original short texts, two checked case decisions per lesson and writing tasks on two levels. ZAM supplies spaced repetition through the cell; it does not import the app's self-assessment as mastery.
+Checked against the live LehrplanPLUS on 2026-11-12. These are two independent learning packages with separate browser keys and cells. The app teaches through explanations, original short texts, two checked case decisions per lesson and writing tasks (Grade 6 on two levels, Grade 5 in one row of tasks with a voluntary bonus). ZAM supplies spaced repetition through the cell; it does not import the app's self-assessment as mastery.
 
 | Package | Lessons | Cards | Official expectations | In-app method implemented | Supported with additional practice |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -26,7 +26,7 @@ Grade 6 adds an original detective listening story, evidence-based figure/space 
 
 Correct quick checks and two correct submitted decisions are required. The two writing levels keep separate drafts and confirmations. Editing a draft invalidates only its own confirmation. A model comparison opens after a minimum amount of text, and the learner checks three criteria before confirming. This measures completed practice and self-assessment, not the quality of a free response. Cross-tab merging preserves unrelated work, explicit wrong resubmissions and the relationship between a comparison and its exact draft.
 
-Since package version 0.1 the paragraph above describes Grade 6 and the older rule of Grade 5. Grade 5 now teaches in five steps with a picture that reacts, three workshop rounds and checked tasks on both levels ([concept](plans/2026-12-24-grade-5-upgrade-concept.md)). A Grade 5 lesson is complete on a level after the three rounds and all tasks of that level; in the area *Schreiben* the learner's own text and its model comparison are required as well. Lessons completed under the older rule stay complete.
+Since package version 0.1 the paragraph above describes Grade 6 and the older rule of Grade 5. Grade 5 now teaches in five steps with a picture that reacts, three workshop rounds and checked tasks ([concept](plans/2026-12-24-grade-5-upgrade-concept.md)). Since version 0.2 Grade 5 has no levels: every lesson has one row with the quick check, three tasks with a tip and two voluntary bonus tasks. A Grade 5 lesson is complete after the three rounds and the required tasks; in the area *Schreiben* one text of the learner's own and its model comparison are required as well. The second text is voluntary. Lessons completed under an older rule stay complete.
 
 Local recordings use the installed German computer voice Anna for the original fable (about 20 seconds) and detective story (about 24 seconds); both have transcripts. Grade 5 also retains the reference shell's local library announcement. The offline builds embed these assets as data URLs. They contain no teacher videos or third-party embeds. Adding teacher videos is a later step under the package standard.
 
@@ -50,7 +50,7 @@ node scripts/check-curriculum.mjs
 npm run package:zip
 ```
 
-The Grade 5 suite passes 100 tests; Grade 6 passes 105. Curriculum verification reports 71 and 76 rows respectively, with no missing text and matching source hashes. `package:zip` builds the self-contained HTML, creates Windows/macOS/Linux starters and compares the ZIP's exact HTML bytes. Its buffer is sized from the actual HTML so bundled audio above Node's default output-buffer size does not break verification.
+The Grade 5 suite passes 988 tests (version 0.2); Grade 6 passes 105. Curriculum verification reports 71 and 76 rows respectively, with no missing text and matching source hashes. `package:zip` builds the self-contained HTML, creates Windows/macOS/Linux starters and compares the ZIP's exact HTML bytes. Its buffer is sized from the actual HTML so bundled audio above Node's default output-buffer size does not break verification.
 
 At the repository root:
 
@@ -62,7 +62,7 @@ node scripts/build-catalog.mjs /tmp/zam-ms-german-catalog.json
 
 The registry/catalog/package-discovery tests pass 56 tests. `zam-core@0.54.0`, the version pinned in CI, installs all cells, including the 102- and 104-item additions. The catalog builder accepts both additions without a mapping approval and produces 53 published cell entries.
 
-Each package also provides `npm run test:browser`. With a dedicated Chrome profile and remote debugging on port 9441, it opens the built file directly, checks all lesson titles, interactive cases and level-specific prompts, captures each lesson on both levels in light and dark themes, opens and checks every displayed model comparison, and checks path/reference views. It tests real completion on both levels, persistence after reload, local audio decoding, mobile layout and the ZAM dialog. It fails on app exceptions or external network requests. Grade 5 checks 204 lesson states and Grade 6 checks 208. Screenshots and a JSON report go to a temporary folder. The package README documents setup and the optional artifact directory. These automated and visual checks are not a substitute for classroom evaluation or an independent pre-merge review.
+Each package also provides `npm run test:browser`. With a dedicated Chrome profile and remote debugging on port 9441, it opens the built file directly, checks all lesson titles, interactive cases and prompts, captures both texts of each lesson in light and dark themes, opens and checks every displayed model comparison, and checks path/reference views. It confirms both texts of a lesson, tests persistence after reload, local audio decoding, mobile layout and the ZAM dialog. It fails on app exceptions or external network requests. Grade 5 checks 204 lesson states and Grade 6 checks 208. Screenshots and a JSON report go to a temporary folder. The package README documents setup and the optional artifact directory. These automated and visual checks are not a substitute for classroom evaluation or an independent pre-merge review.
 
 ## Review follow-up (2026-11-12)
 
