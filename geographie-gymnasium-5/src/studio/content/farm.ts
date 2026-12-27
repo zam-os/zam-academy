@@ -535,7 +535,7 @@ const regions: StudioLesson = {
 			"Die Milch aus dem Allgäu kommt vom Hof über mehrere Stationen in den Laden. Welche zwei Wege sind direkte Schritte der Lieferkette aus der Lektion?",
 			["Hof zum Großhandel", "Hof zur Molkerei", "Großhandel zum Laden", "Laden zur Molkerei"],
 			[1, 2],
-			"Vom Hof gelangt die Milch zur Molkerei. Nach der Verarbeitung geht sie zum Großhandel und von dort zum Laden. Der erste und der letzte Weg sind also direkte Schritte.",
+			"Vom Hof geht die Milch direkt zur Molkerei. Nach der Verarbeitung kommt sie zum Großhandel. Vom Großhandel geht sie direkt zum Laden. Auf beiden gewählten Wegen liegt keine weitere Station dazwischen.",
 			"Wer verarbeitet die Milch vor dem Großhandel? Wer verkauft sie am Schluss?",
 		),
 	],

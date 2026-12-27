@@ -210,7 +210,7 @@ const reasons: Record<string, string[]> = {
 	"bayern-naturraum/route": ["Chiemsee und Münchner Ebene", "Alpenvorland", "Großer Arber und Fichtelgebirge", "Ostbayerischen Mittelgebirge"],
 	"profil/laenge": ["850 geteilt durch 50", "17 cm"],
 	"wetter-messen/luecke": ["3 mal 9", "Abzug von 6 und 8", "13 °C"],
-	"agrarraeume/lieferung": ["Vom Hof", "zur Molkerei", "zum Großhandel", "zum Laden"],
+	"agrarraeume/lieferung": ["Vom Hof geht die Milch direkt zur Molkerei", "zum Großhandel", "Vom Großhandel geht sie direkt zum Laden", "keine weitere Station"],
 	"oeko-konventionell/flaeche": ["24 geteilt durch 4", "6 Hektar", "4 Hektar", "2 Hektar"],
 	"verwaltung/w1": ["71 Landkreise", "25 kreisfreie Städte", "keinem Landkreis", "96"],
 	"verdichtungsraeume/dichte": ["6000 geteilt durch 3", "2000", "9000 geteilt durch 9", "1000", "A ist deshalb dunkler"],
