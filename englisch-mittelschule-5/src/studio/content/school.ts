@@ -114,7 +114,7 @@ const day: StudioLesson = {
 		"Von einem Bus ist im Bericht keine Rede.",
 		"Die Schule liegt in Leeds, also in England.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Im Hörtext klingelt plötzlich ein Handy. Was machst du?",
@@ -123,20 +123,14 @@ const day: StudioLesson = {
 				["~Sofort aufhören zu hören.", "Dann verpasst du den Rest."],
 				["~Jedes Geräusch aufschreiben.", "Wichtig sind Zahlen, Namen und Orte."],
 			],
-			"Ein Geräusch stört nur kurz. Die Schlüsselwörter helfen weiter.",
+			"Nebengeräusche stören nur kurz: Ruhig bleiben und auf das nächste bekannte Wort achten hilft dir weiter.",
 		),
 		tap(
 			"t2",
 			"Was ist an Oakwood School anders als an den meisten Schulen in Bayern? Tipp zwei Dinge an.",
 			["They wear a uniform.", "They have a break.", "Lessons start at nine.", "They learn Maths."],
 			[0, 2],
-			"Uniform und Beginn um neun sind anders. Pause und Mathe gibt es auch bei dir.",
-		),
-		type(
-			"t3",
-			"Ergänze: *We eat lunch in the school ___.*",
-			["canteen"],
-			"*Canteen* ist die Mensa.",
+			"*They wear a uniform.* und *Lessons start at nine.* sind anders als an den meisten Schulen in Bayern (Pause und Mathe gibt es auch bei dir).",
 		),
 	],
 	again: "Den Bericht noch einmal lesen",
@@ -266,7 +260,7 @@ const clock: StudioLesson = {
 		"Das ist zu deutsch gedacht: *half to* sagt man nicht.",
 		"*Quarter past ten* ist 10:15.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Deine Freundin schreibt: *Let’s meet at half past three.* Wann bist du da?",
@@ -275,20 +269,7 @@ const clock: StudioLesson = {
 				["~um halb drei", "*Half past three* heißt: halb nach drei."],
 				["~um Viertel nach drei", "Das wäre *quarter past three*."],
 			],
-			"*Half past three* ist 3:30, also halb vier.",
-		),
-		type(
-			"t2",
-			"Schreib in Worten: 4:45 ist *quarter to ___*.",
-			["five", "5"],
-			"Viertel vor zählt zur nächsten Stunde: *five*.",
-		),
-		tap(
-			"t3",
-			"Ein Teil ist falsch. Tipp ihn an.",
-			["On Tuesday", "we have PE", "on ten o’clock."],
-			[2],
-			"Vor der Uhrzeit steht *at*: *at ten o’clock*.",
+			"*Half past three* heißt „halb nach drei“ (3:30 / 15:30 Uhr), also um halb vier.",
 		),
 		choice(
 			"t4",
@@ -298,7 +279,7 @@ const clock: StudioLesson = {
 				["~30 Minuten", "Um acht wäre es eine halbe Stunde. Der Bus fährt früher."],
 				["~45 Minuten", "*Quarter to eight* ist 7:45."],
 			],
-			"*Quarter to eight* ist 7:45. Es bleiben 15 Minuten.",
+			"*Quarter to eight* ist 7:45 Uhr – von 7:30 bis 7:45 bleiben genau 15 Minuten.",
 		),
 	],
 	again: "Den Stundenplan noch einmal lesen",
@@ -413,7 +394,7 @@ const way: StudioLesson = {
 		"Das ist der kleinste Balken.",
 		"Mit dem Rad kommen nur fünf.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du fährst mit dem Zug zu deiner Tante. Wie sagst du das?",
@@ -422,13 +403,7 @@ const way: StudioLesson = {
 				["I go to my aunt by the train.", "Nach *by* steht kein *the*."],
 				["I go to my aunt on train.", "*On* steht nur vor *foot*."],
 			],
-			"Fahrzeuge stehen mit *by* und ohne Artikel.",
-		),
-		type(
-			"t2",
-			"Ergänze: *My school is near my house. I go on ___.*",
-			["foot"],
-			"Zu Fuß heißt *on foot*.",
+			"Vor Verkehrsmitteln steht *by* ohne Artikel: *I go to my aunt by train.* (*on* steht nur vor *foot*).",
 		),
 		choice(
 			"t3",
@@ -438,14 +413,7 @@ const way: StudioLesson = {
 				["~Die Schule ist heute geschlossen.", "*Crossing* heißt Übergang, nicht geschlossen."],
 				["~Hier hält der Schulbus.", "Von einem Bus steht nichts auf dem Schild."],
 			],
-			"*Slow* heißt langsam, *crossing* ist ein Übergang.",
-		),
-		tap(
-			"t4",
-			"Welche zwei Teile gehören auf deinen Stichwortzettel?",
-			["11 on foot", "Hello, everyone, today I want to tell you about …", "me: by bus"],
-			[0, 2],
-			"Auf den Zettel kommen nur kurze Stichworte.",
+			"*Slow* heißt „langsam“, *school crossing* ist ein Schulübergang: Fahrt langsam, hier gehen Kinder über die Straße.",
 		),
 	],
 	again: "Die Zahlen und Schilder noch einmal lesen",
@@ -566,7 +534,7 @@ const profile: StudioLesson = {
 		"*Rabbit* und *book* sind gewöhnliche Nomen. Sie bleiben klein.",
 		"Diese Wörter sind nur als Überschrift im Steckbrief groß.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Auf einem Formular steht *Last name*. Was trägst du ein?",
@@ -575,20 +543,14 @@ const profile: StudioLesson = {
 				["~deinen Vornamen", "Der Vorname heißt *first name*."],
 				["~den Namen deines Haustiers", "Haustiere stehen bei *pets*."],
 			],
-			"*Last name* und *surname* bedeuten beide Nachname.",
+			"*Last name* und *surname* bedeuten beide Nachname – du trägst deinen Nachnamen ein.",
 		),
 		tap(
 			"t2",
 			"Welche zwei Wörter sind falsch geschrieben?",
 			["swiming", "drawing", "football", "rabit", "music"],
 			[0, 3],
-			"Richtig sind *swimming* und *rabbit*, beide mit doppeltem Buchstaben.",
-		),
-		type(
-			"t3",
-			"Du hast kein Haustier. Ergänze das Feld: *Pets: ___ pets*",
-			["no"],
-			"*No pets* heißt keine Haustiere.",
+			"*Swiming* und *rabit* sind falsch geschrieben – richtig sind *swimming* und *rabbit* mit doppeltem Konsonanten.",
 		),
 	],
 	again: "Lenas Steckbrief noch einmal lesen",
@@ -708,29 +670,23 @@ const web: StudioLesson = {
 		"Das sind Schulfächer: *subjects*.",
 		"Das sind Personen: *people*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Du baust ein Wortnetz zu *pets*. Welcher Ast passt am besten?",
-			"animals: dog, cat, rabbit",
-			[
-				["days: Monday, Friday", "Wochentage haben mit Haustieren nichts zu tun."],
-				["numbers: one, two", "Zahlen gehören zu einem anderen Thema."],
-			],
-			"*Dog, cat, rabbit* sind Haustiere.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"Welche zwei Wörter gehören nicht in das Netz HOBBIES?",
 			["swimming", "ruler", "reading", "football", "uncle"],
 			[1, 4],
-			"*Ruler* ist ein Ding, *uncle* eine Person.",
+			"*Ruler* (Lineal, Schulsache) und *uncle* (Onkel, Familie) gehören nicht ins Wortnetz HOBBIES.",
 		),
-		type(
-			"t3",
-			"Ergänze: Eine Lernkarte heißt auf Englisch *flash___*.",
-			["card", "cards"],
-			"*Flashcard* heißt Lernkarte.",
+		choice(
+			"b1",
+			"Du willst neue Wörter mit Lernkarten (*flashcards*) sicher behalten. Was steht am besten auf einer Karte?",
+			"~vorn das englische Wort, hinten die deutsche Bedeutung und ein Beispielsatz",
+			[
+				["~zehn Wörter dicht untereinander auf einer Seite", "Zu viele Wörter auf einer Karte kann man nicht gezielt einzeln abfragen."],
+				["~nur das englische Wort ohne Übersetzung und ohne Beispiel", "Ohne Bedeutung auf der Rückseite kannst du dich nicht selbst prüfen."],
+			],
+			"Eine gute Lernkarte zeigt vorn das englische Wort und hinten die deutsche Bedeutung mit einem kurzen Beispielsatz – so prüfst du dich aktiv.",
 		),
 	],
 	again: "Das Wortnetz und den Sprachvergleich noch einmal lesen",
@@ -845,29 +801,19 @@ const reading: StudioLesson = {
 		"*a.m.* heißt vormittags. Auf dem Plakat steht *p.m.*",
 		"Einen Wochentag findest du auf dem Plakat nicht.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Auf einem Plakat steht: *FLEA MARKET, Sunday 9 a.m., Station Square*. Wo ist der Flohmarkt?",
-			"at Station Square",
-			[
-				["at 9 a.m.", "Das ist die Zeit, nicht der Ort."],
-				["on Sunday", "Das ist der Tag, nicht der Ort."],
-			],
-			"*Square* ist ein Platz, also der Ort.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"Du möchtest nur wissen, wann das Kino beginnt. Welche zwei Teile helfen dir?",
 			["The Lost Dog", "Friday", "tickets £5", "7 p.m.", "sweets and drinks"],
 			[1, 3],
-			"Tag und Uhrzeit beantworten *When?*",
+			"*Friday* (Wochentag) und *7 p.m.* (Uhrzeit) beantworten die Frage *When?*",
 		),
 		type(
 			"t3",
 			"*Call Sue before 6 p.m.* Bis wie viel Uhr kannst du anrufen? Schreib nur die Zahl wie auf einer deutschen Uhr.",
 			["18", "18 Uhr"],
-			"6 p.m. ist 18 Uhr.",
+			"*p.m.* steht für Nachmittag und Abend: 6 + 12 = 18 Uhr (*18*).",
 		),
 	],
 	again: "Die Verkaufsanzeige noch einmal lesen",

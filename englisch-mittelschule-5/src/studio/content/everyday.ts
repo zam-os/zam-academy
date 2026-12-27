@@ -123,7 +123,7 @@ const family: StudioLesson = {
 		"Lucy ist Hannahs Zwilling. Ihr Alter sagt Hannah nicht.",
 		"Mr Green ist ein erwachsener Mann von nebenan.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*My father’s sister is Karin.* Wer ist Karin für dich?",
@@ -132,30 +132,14 @@ const family: StudioLesson = {
 				["my grandmother", "Oma ist die Mutter deines Vaters."],
 				["my sister", "Sie ist die Schwester deines Vaters, nicht deine."],
 			],
-			"Die Schwester deines Vaters ist deine Tante: *aunt*.",
+			"Die Schwester deines Vaters ist deine Tante (*my aunt*).",
 		),
 		tap(
 			"t2",
 			"Welche zwei Personen sind *grandparents*?",
 			["mother", "grandfather", "uncle", "grandmother", "neighbour"],
 			[1, 3],
-			"*Grandfather* und *grandmother* sind zusammen die *grandparents*.",
-		),
-		type(
-			"t3",
-			"Ergänze: *My mother and my father are my ___.*",
-			["parents"],
-			"*Parents* heißt Eltern.",
-		),
-		choice(
-			"t4",
-			"Jemand sagt sehr schnell: *… my best friend Max plays football …* Was hast du sicher verstanden?",
-			"~Es geht um einen Freund namens Max.",
-			[
-				["~Es geht um den Bruder Max.", "Das Schlüsselwort ist *friend*, nicht *brother*."],
-				["~Es geht um den Nachbarn.", "Das Wort *neighbour* kommt nicht vor."],
-			],
-			"*Best friend* und *Max* sind die Schlüsselwörter.",
+			"*Grandfather* (Großvater) und *grandmother* (Großmutter) sind zusammen die *grandparents* (Großeltern).",
 		),
 	],
 	again: "Hannahs Nachricht noch einmal lesen",
@@ -289,29 +273,26 @@ const garden: StudioLesson = {
 		"*Under* heißt unter. Schau, was neben dem Fahrrad steht.",
 		"Vor dem Hund ist nur Wiese.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Dein Heft liegt zwischen zwei Büchern. Was sagst du?",
-			"It is between the books.",
+	bonus: [
+		tap(
+			"b1",
+			"In fünf Sätzen über ein Zimmer stecken zwei Fehler bei den Ortswörtern. Tipp beide Sätze an.",
 			[
-				["It is next to the books.", "*Next to* heißt nur neben. Es liegt aber in der Mitte."],
-				["It is into the books.", "*Into* passt nur zu einer Bewegung."],
+				"The lamp is on the desk.",
+				"My schoolbag is under the chair.",
+				"The cat jumps on front of the sofa.",
+				"The poster hangs behind the bed.",
+				"The dog runs between the door.",
 			],
-			"Zwei Bücher, eins links und eins rechts: *between*.",
+			[2, 4],
+			"„Vor“ heißt *in front of* (nicht *on front of*), und *between* braucht zwei Dinge (z. B. *between the door and the window*), nicht nur eines.",
 		),
 		tap(
 			"t2",
 			"Welche zwei Sätze zeigen eine Bewegung?",
 			["Luna runs into the kitchen.", "The ball is under the bed.", "The dog jumps into the car.", "A photo is on the wall."],
 			[0, 2],
-			"*Into* zeigt: Jemand geht oder springt hinein.",
-		),
-		type(
-			"t3",
-			"Das Buch liegt auf dem Tisch: *The book is ___ the desk.*",
-			["on"],
-			"Auf einer Fläche heißt es *on*.",
+			"*Luna runs into the kitchen.* und *The dog jumps into the car.* zeigen mit *into* eine Bewegung hinein (*under* und *on* nennen ruhige Orte).",
 		),
 	],
 	again: "Die Beschreibung von Toms Garten noch einmal lesen",
@@ -437,7 +418,7 @@ const daily: StudioLesson = {
 		"„Machen“ heißt hier nicht *make*.",
 		"*Take* heißt nehmen.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Deine Familie isst mittags warm, Sophies Familie abends. Welcher Satz passt?",
@@ -446,20 +427,20 @@ const daily: StudioLesson = {
 				["Sophie’s lunch is wrong.", "Falsch ist keine der Gewohnheiten. Vergleiche nur."],
 				["We make a hot lunch at six.", "Mittags ist nicht sechs Uhr, und bei Mahlzeiten steht *have*."],
 			],
-			"So vergleichst du freundlich: *We …, but Sophie …*",
-		),
-		type(
-			"t2",
-			"Ergänze das Verb: *At six we ___ dinner.*",
-			["have", "eat"],
-			"Bei Mahlzeiten steht meist *have*.",
+			"*We have a hot lunch, but Sophie has a hot dinner.* vergleicht beide Gewohnheiten sachlich und nutzt *have*/*has* für Mahlzeiten.",
 		),
 		tap(
-			"t3",
-			"Ein Teil ist falsch. Tipp ihn an.",
-			["In the evening", "I make", "my homework."],
-			[1],
-			"Es heißt *I do my homework*.",
+			"b1",
+			"In fünf Sätzen über Sophies Tag stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"In the morning I take up at seven o’clock.",
+				"For breakfast I have toast with honey.",
+				"At school I have a cheese sandwich for lunch.",
+				"In the afternoon I make my homework.",
+				"At six o’clock we have dinner together.",
+			],
+			[0, 3],
+			"Aufstehen heißt *get up* (nicht *take up*), und Hausaufgaben machen heißt *do my homework* (nicht *make my homework*).",
 		),
 	],
 	again: "Sophies Tag noch einmal lesen",
@@ -590,29 +571,13 @@ const numbers: StudioLesson = {
 		"Bei 40 fällt das u weg: *forty*.",
 		"Das ist 84. Zehner und Einer sind verdreht.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Jemand ruft: *Thirteen pounds, please!* Was legst du hin?",
-			"£13",
-			[
-				["£30", "30 heißt *thirty*. Hier hörst du *-teen*."],
-				["£3", "3 heißt *three*."],
-			],
-			"*Thirteen* ist 13, *thirty* ist 30.",
-		),
-		type(
-			"t2",
-			"Schreib 73 als englisches Wort.",
-			["seventy-three"],
-			"*seventy-three*, mit Bindestrich.",
-		),
+	bonus: [
 		tap(
 			"t3",
 			"Du hast £10. Welche zwei Dinge kannst du dir einzeln leisten?",
 			["backpack: £28", "pencil case: £6", "dictionary: £12", "ruler: 90 p"],
 			[1, 3],
-			"£6 und 90 p sind weniger als £10.",
+			"*pencil case: £6* und *ruler: 90 p* kosten jeweils weniger als £10 (*£28* und *£12* sind teurer).",
 		),
 		choice(
 			"t4",
@@ -622,7 +587,7 @@ const numbers: StudioLesson = {
 				["fifty pence", "*Fifty* ist 50. Rechne 100 − 85."],
 				["five pence", "Rechne noch einmal: 100 − 85."],
 			],
-			"100 − 85 = 15: *fifteen pence*.",
+			"£1 sind 100 p; 100 − 85 = 15, also *fifteen pence*.",
 		),
 	],
 	again: "Die Preisliste noch einmal lesen",
@@ -750,35 +715,26 @@ const shopping: StudioLesson = {
 		"Hier sind die beiden Wörter vertauscht.",
 		"*Money* ist nicht zählbar.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Ihr plant eine Klassenparty. Wie fragst du nach der Zahl der Kinder?",
-			"How many children are there?",
-			[
-				["How much children are there?", "Kinder kannst du zählen."],
-				["How many money is there?", "Du fragst nach Kindern, nicht nach Geld."],
-			],
-			"*Children* ist zählbar: *How many*.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"Welche zwei Wörter passen zu *much*?",
 			["apples", "food", "books", "water", "tickets"],
 			[1, 3],
-			"*Food* und *water* sind nicht zählbar.",
+			"*Food* und *water* sind unzählbar und stehen mit *much* (*apples*, *books* und *tickets* sind zählbar im Plural und stehen mit *many*).",
 		),
-		type(
-			"t3",
-			"Ergänze: *Excuse me, how ___ is this T-shirt?*",
-			["much"],
-			"Du fragst nach dem Preis: *How much*.",
-		),
-		type(
-			"t4",
-			"Ergänze ein Wort: *We need a lot ___ apples.*",
-			["of"],
-			"*A lot of* besteht aus drei Wörtern.",
+		tap(
+			"b1",
+			"In fünf Sätzen vom Markt stecken zwei Fehler bei *much*, *many* und *a lot of*. Tipp beide Sätze an.",
+			[
+				"There isn’t many milk in the bottle.",
+				"We have got a lot of apples.",
+				"How many eggs do we need?",
+				"How much is the orange juice?",
+				"We haven’t got much tomatoes.",
+			],
+			[0, 4],
+			"*Milk* ist unzählbar (*much milk*, nicht *many milk*), und *tomatoes* sind zählbar im Plural (*many tomatoes*, nicht *much tomatoes*).",
 		),
 	],
 	again: "Das Gespräch am Marktstand noch einmal lesen",
@@ -900,39 +856,22 @@ const amounts: StudioLesson = {
 		"*Bananas* ist Mehrzahl, also *Are there*.",
 		"*Aren’t* und *no* verneinen doppelt.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Du bietest deinem Gast Tee an. Was sagst du?",
+			"b1",
+			"Du bietest deinem Gast höflich Tee an. Was sagst du?",
 			"Would you like some tea?",
 			[
-				["There is no tea.", "Damit sagst du, dass kein Tee da ist."],
-				["Look at that tea!", "Damit zeigst du nur auf Tee."],
+				["Would you like any tea?", "*Any* steht bei normalen Fragen – bei einem höflichen Angebot gilt die Ausnahme."],
+				["Would you like no tea?", "Mit *no* verneinst du – du möchtest aber Tee anbieten."],
 			],
-			"Bei einem Angebot steht *some*, auch in der Frage.",
+			"Bei einem höflichen Angebot steht auch in der Frage *some*: *Would you like some tea?*",
 		),
 		type(
 			"t2",
 			"Sag es mit einem Wort: *There isn’t any bread* bedeutet *There is ___ bread.*",
 			["no"],
-			"*No* ersetzt *not … any*.",
-		),
-		tap(
-			"t3",
-			"In welchen zwei Sätzen ist das Ding weit weg?",
-			["This pen is blue.", "Look at that bus over there.", "I like this book in my bag.", "That shop across the street is new."],
-			[1, 3],
-			"*That* zeigt auf etwas weiter weg.",
-		),
-		choice(
-			"t4",
-			"Was fehlt? *Have you got ___ pets?*",
-			"any",
-			[
-				["no", "*No* verneint. Du möchtest aber fragen."],
-				["this", "*This* zeigt auf ein einziges Ding."],
-			],
-			"In Fragen steht *any*.",
+			"*No* ersetzt *not … any*: *There is no bread.*",
 		),
 	],
 	again: "Den Blick in den Kühlschrank noch einmal lesen",

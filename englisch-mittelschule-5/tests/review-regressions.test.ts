@@ -4,7 +4,7 @@ import mapping from "../replaces-de-by.json";
 import { findLesson, LESSONS } from "../src/curriculum";
 import { studioLesson } from "../src/studio/content";
 import { solves } from "../src/studio/engine";
-import { practiceTasks } from "../src/studio/stars";
+import { requiredTasks } from "../src/studio/stars";
 
 describe("reviewed learner-facing language and curriculum rules", () => {
 	it("distinguishes language subjects from general school subjects in capitalisation", () => {
@@ -72,7 +72,7 @@ describe("reviewed learner-facing language and curriculum rules", () => {
 
 describe("short answers", () => {
 	it("accept standard time and lunch variants and reject invalid answers", () => {
-		const [, clock] = practiceTasks(findLesson("e5m-timetable-clock")!, 1);
+		const [, clock] = requiredTasks(findLesson("e5m-timetable-clock")!);
 		for (const accepted of [
 			"quarter to nine",
 			"a quarter to nine",
@@ -83,7 +83,7 @@ describe("short answers", () => {
 		for (const rejected of ["quarter past nine", "half past eight", ""])
 			expect(solves(clock, rejected)).toBe(false);
 
-		const [, up, lunch] = practiceTasks(findLesson("e5m-meals-daily-routine")!, 1);
+		const [, up, lunch] = requiredTasks(findLesson("e5m-meals-daily-routine")!);
 		expect(solves(up, "get")).toBe(true);
 		for (const accepted of ["fruit", "water"])
 			expect(solves(lunch, accepted)).toBe(true);

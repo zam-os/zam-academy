@@ -119,13 +119,7 @@ const hobby: StudioLesson = {
 		"Hier fehlt ein m, und das e ist noch da.",
 		"Bei Lena heißt es *likes*, und *ride* braucht ein *-ing*.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Setze *write* richtig ein: *Ben likes ___ stories.*",
-			["writing"],
-			"Das stumme e fällt weg: *writing*.",
-		),
+	bonus: [
 		choice(
 			"t2",
 			"Dein Freund räumt nicht gern auf. Was sagst du?",
@@ -134,14 +128,7 @@ const hobby: StudioLesson = {
 				["He dislike tidying his room.", "Bei *he* fehlt ein s."],
 				["He dislikes tidy his room.", "Nach *dislikes* braucht das Verb ein *-ing*."],
 			],
-			"*He dislikes* und dann die *-ing*-Form.",
-		),
-		tap(
-			"t3",
-			"Welche zwei Verben verdoppeln den letzten Buchstaben?",
-			["sit", "play", "read", "stop", "dance"],
-			[0, 3],
-			"*Sitting* und *stopping* haben einen kurzen Vokal.",
+			"Bei *he* steht das s (*He dislikes*), und nach *dislikes* folgt die *-ing*-Form (*tidying*): *He dislikes tidying his room.*",
 		),
 		choice(
 			"t4",
@@ -151,7 +138,7 @@ const hobby: StudioLesson = {
 				["I like swim.", "*Swim* ist ein Verb und braucht *-ing*."],
 				["I like play.", "*Play* ist ein Verb und braucht *-ing*."],
 			],
-			"*Football* ist ein Nomen. Es braucht kein *-ing*.",
+			"*Football* ist ein Nomen und steht ohne *-ing*: *I like football.* (*swim* und *play* sind Verben und brauchen *-ing*).",
 		),
 	],
 	again: "Die Hobbys von Sam und Mia noch einmal lesen",
@@ -276,7 +263,7 @@ const wishes: StudioLesson = {
 		"Das Verb steht wie im Deutschen am Ende. Es gehört hinter *I*.",
 		"Nach *want* fehlt *to*, und *because am I* klingt wie eine Frage.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du bestellst höflich ein Eis. Was sagst du?",
@@ -285,20 +272,20 @@ const wishes: StudioLesson = {
 				["I want an ice cream!", "Das ist verständlich, klingt aber fordernd."],
 				["I like an ice cream.", "*I like* heißt nur, dass du Eis magst."],
 			],
-			"*I’d like …, please* ist der höfliche Weg.",
-		),
-		type(
-			"t2",
-			"Ergänze das Bindewort: *We stay at home ___ it is cold.*",
-			["because"],
-			"Die Kälte ist der Grund: *because*.",
+			"Mit *I’d like an ice cream, please.* bestellst du höflich (*I like* heißt nur „ich mag“, *I want* klingt fordernd).",
 		),
 		tap(
-			"t3",
-			"Ein Teil ist falsch. Tipp ihn an.",
-			["Leo wants to", "goes to the cinema", "because he likes films."],
-			[1],
-			"Nach *to* steht die Grundform: *wants to go*.",
+			"b1",
+			"In fünf Sätzen über Wünsche und Gründe stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"I’d like to visit Cardiff one day.",
+				"Leo wants to goes to the cinema.",
+				"We stay at home because it is cold.",
+				"I like football, but I dislike swimming.",
+				"Mia is happy because she a new bike has.",
+			],
+			[1, 4],
+			"Nach *wants to* steht die Grundform (*wants to go*), und nach *because* bleibt die Reihenfolge Subjekt vor Verb (*because she has a new bike*).",
 		),
 	],
 	again: "Die Pläne fürs Wochenende noch einmal lesen",
@@ -418,7 +405,7 @@ const festivals: StudioLesson = {
 		"*Christmas crackers* sind Knallbonbons an Weihnachten.",
 		"Nudeln gab es in der Schulmensa in Leeds.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Deine Austauschfamilie schreibt: *Come in early November and bring a warm jacket!* Welches Fest ist gemeint?",
@@ -427,20 +414,14 @@ const festivals: StudioLesson = {
 				["Pancake Day", "*Pancake Day* ist im Februar oder März."],
 				["Christmas Day", "Weihnachten ist Ende Dezember."],
 			],
-			"Anfang November wird draußen gefeiert.",
+			"Anfang November (am 5. November) wird draußen am Feuer *Bonfire Night* gefeiert.",
 		),
 		tap(
 			"t2",
 			"Was ist an Weihnachten in vielen britischen Familien anders als in Deutschland?",
 			["They have presents.", "They open presents on 25 December.", "They meet grandparents."],
 			[1],
-			"In Deutschland gibt es Geschenke oft schon am 24. Dezember.",
-		),
-		type(
-			"t3",
-			"Ergänze: *We make ___ with lemon and sugar.*",
-			["pancakes", "a pancake"],
-			"Am *Pancake Day* gibt es *pancakes*.",
+			"*They open presents on 25 December.* ist der Unterschied: In Großbritannien gibt es die Geschenke am 25. Dezember, in Deutschland oft schon am 24. Dezember.",
 		),
 	],
 	again: "Den Festkalender noch einmal lesen",
@@ -560,7 +541,7 @@ const inviting: StudioLesson = {
 		"Die Becher stehen auf Olivers eigener Einkaufsliste.",
 		"Um den Kuchen kümmert sich Oliver.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"In einer Einladung steht: *Come to my party on Sunday at 2 p.m. Love, Ella.* Was fehlt?",
@@ -569,20 +550,7 @@ const inviting: StudioLesson = {
 				["~die Uhrzeit", "Da steht *2 p.m.*"],
 				["~der Tag", "Da steht *Sunday*."],
 			],
-			"Ohne Adresse findet niemand hin.",
-		),
-		tap(
-			"t2",
-			"Welche zwei Zeilen passen an das Ende einer Einladung?",
-			["Dear Leo,", "See you soon!", "12 paper cups", "Best wishes, Ruby"],
-			[1, 3],
-			"Am Ende stehen Gruß und Name.",
-		),
-		type(
-			"t3",
-			"Ergänze die Anrede: *___ Mia, please come to my party!*",
-			["Dear", "Hi", "Hello"],
-			"In einem Brief steht meist *Dear*.",
+			"Tag (*Sunday*) und Uhrzeit (*2 p.m.*) stehen in der Einladung, aber der Ort fehlt.",
 		),
 		choice(
 			"t4",
@@ -592,7 +560,7 @@ const inviting: StudioLesson = {
 				["~am Donnerstag zur Party kommen", "*Write back* heißt zurückschreiben."],
 				["~einen Donnerstag lang schreiben", "*By* heißt bis."],
 			],
-			"*By Thursday* bedeutet: spätestens am Donnerstag.",
+			"*Write back* heißt „zurückschreiben“ und *by Thursday* heißt „bis spätestens Donnerstag“: bis Donnerstag antworten.",
 		),
 	],
 	again: "Olivers Einladung noch einmal lesen",
@@ -704,7 +672,7 @@ const mediation: StudioLesson = {
 		"Der Apfelkuchen steht auf der Tafel am Imbiss, nicht in der Notiz.",
 		"14 Pfund kostet das Angebot am Imbiss.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Am Museum steht: *Closed on Mondays.* Deine Oma möchte am Montag hin. Was sagst du?",
@@ -713,20 +681,13 @@ const mediation: StudioLesson = {
 				["~Das Museum heißt Montag, Oma.", "*Closed* heißt geschlossen."],
 				["~Montags kostet es nichts, Oma.", "Vom Preis steht nichts auf dem Schild."],
 			],
-			"Sag Oma genau das, was für ihren Plan wichtig ist.",
-		),
-		tap(
-			"t2",
-			"Dein Vater fragt nur: „Wann fährt der Bus?“ Welcher Teil hilft ihm?",
-			["Bus 12 to the castle", "leaves at 9:40", "tickets £4", "no dogs, please"],
-			[1],
-			"*Leaves* heißt fährt ab. Mehr will er nicht wissen.",
+			"*Closed on Mondays* heißt „montags geschlossen“: Du gibst Oma sinngemäß genau diese Info („Montags ist das Museum zu, Oma.“).",
 		),
 		type(
 			"t3",
 			"Opa nimmt zweimal *Apple pie* für je £3. Wie viele Pfund zahlt er? Schreib die Zahl.",
 			["6", "sechs", "6 Pfund"],
-			"2 · 3 = 6.",
+			"Zweimal £3 ergibt 2 · 3 = 6 Pfund (*6*).",
 		),
 	],
 	again: "Die Preistafel und die Notiz noch einmal lesen",
@@ -855,7 +816,7 @@ const poems: StudioLesson = {
 		"Der gelbe Vogel gehört nicht in das Rätsel. Lies noch einmal die Farbe.",
 		"Eine Maus lebt auch bei uns, und sie ist klein.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Welches Wort passt? *I have got a little hen. She lays an egg for my friend …*",
@@ -864,20 +825,14 @@ const poems: StudioLesson = {
 				["Tom", "*Tom* klingt am Ende anders als *hen*."],
 				["Sue", "*Sue* klingt am Ende anders als *hen*."],
 			],
-			"*Hen* und *Ben* reimen sich.",
+			"*Hen* und *Ben* reimen sich (beide enden auf /-en/).",
 		),
 		tap(
 			"t2",
 			"Welche zwei Wörter reimen sich?",
 			["green", "blue", "seen", "said", "say"],
 			[0, 2],
-			"*Green* und *seen* enden gleich.",
-		),
-		type(
-			"t3",
-			"Ergänze die letzte Zeile des Rätsels: *I am green and I can jump. What ___ I?*",
-			["am"],
-			"Die Frage heißt immer *What am I?*",
+			"*Green* (/ɡriːn/) und *seen* (/siːn/) reimen sich (*said* /sed/ und *say* /seɪ/ klingen verschieden).",
 		),
 	],
 	again: "Das Gedicht und das Rätsel noch einmal lesen",
