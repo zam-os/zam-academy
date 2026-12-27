@@ -1,4 +1,4 @@
-export type Level = 1 | 2;
+export type WritingSlot = 1 | 2;
 
 /** The three parts of the shared research worksheet in Lernbereich 7. */
 export type ProjectStep = "question" | "evidence" | "judgment";
@@ -36,7 +36,7 @@ export interface Lesson {
 	takeaway: string;
 	sourceIds: string[];
 	quiz: Check;
-	tasks: Record<Level, WrittenTask>;
+	tasks: Record<WritingSlot, WrittenTask>;
 	/** This lesson works on one part of the research worksheet. */
 	projectStep?: ProjectStep;
 }
