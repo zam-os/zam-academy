@@ -317,7 +317,7 @@ const ladder: StudioLesson = {
 		tap("t1", "Was ist typisch für das *Alpenvorland*?", ["Seen", "Hügel", "Meeresküste", "von Gletschern geformt"], [0, 1, 3], "Die Küste liegt weit im Norden.", "Es liegt vor den Bergen, nicht am Meer."),
 	],
 	bonus: [
-		bonusType("rueckfahrt", "Auf Malins Rückfahrt von der Zugspitze über München nach Hamburg fehlt eine Station im Reisetagebuch. Welches Gebirge besucht sie zwischen Alpenvorland und Tiefland?",
+		bonusType("rueckfahrt", "Malin besucht die vier Stationen aus „Entdecken“ in umgekehrter Reihenfolge. Von der Zugspitze geht es über München nach Hamburg. Welches Gebirge fehlt zwischen Alpenvorland und Tiefland?",
 			["Harz", "der Harz", "im Harz"], "Der Harz ist die fehlende Station im Mittelgebirgsraum. Von München im Alpenvorland geht es nach Norden durch den Harz und weiter nach Hamburg ins Tiefland.",
 			"Gehe die Großlandschaften diesmal vom Süden nach Norden durch."),
 		choice("hoehenprofil", "Auf einer Reise nach Süden zeigt das Höhenprofil mitten im Mittelgebirge einen tiefen Einschnitt. Was lässt sich daraus schließen?",

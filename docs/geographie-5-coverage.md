@@ -26,7 +26,7 @@ Every displayed source was fetched and its actual title read. The initial LfU pa
 
 In each of the 31 lessons, the quick check and two guided tasks follow the three workshop goals. Finishing the workshop and all three required tasks earns a passport stamp. Learners can skip the two bonus tasks and go straight to the writing desk. Both drafts remain available, with the original second prompt offered as a voluntary second text.
 
-Of the 62 bonus questions, 10 keep their question and answer from version 0.1 and 52 have new identifiers. Learners can, for example, use an atlas grid to locate a hut or compare two height profiles to distinguish height from steepness. Help appears after an incorrect answer. The tests in `tests/bonus.test.ts` derive 16 answers from prompts or lesson material and use a hand-written key for the other 46.
+Of the 62 bonus questions, 10 keep their question and answer from version 0.1 and 52 have new identifiers. Learners can, for example, use an atlas grid to locate a hut or compare two height profiles to distinguish height from steepness. Help appears after an incorrect answer. The tests in `tests/bonus.test.ts` derive 17 answers from prompts or lesson material and use a hand-written key for the other 45.
 
 The path, task row and passport share the same completion rules. A complete earlier set still satisfies the required tasks. Partial answers still count towards their star. A new bonus answer cannot finish an earlier set. Both versions use the same local storage entry.
 

@@ -34,3 +34,20 @@ export const slopes: Picture = {
 	${profile("A", 800, 900, GREEN)}${profile("B", 200, 400, BROWN)}
 	${label(400, 355, "1 km", BLUE)}`,
 };
+
+// Print the colour names in both keys so that hue is never the only cue.
+const entry = (x: number, y: number, colour: "Grün" | "Gelb", meaning: string) =>
+	at(x, y, `<rect x="-168" y="-30" width="336" height="60" rx="14" fill="${colour === "Grün" ? "#a4db8b" : "#ffda65"}"/>
+		${label(0, 0, colour)}${label(0, 65, meaning)}`);
+
+export const mapKeys: Picture = {
+	label: "A · Höhe. Grün bedeutet tiefes Land, Gelb bedeutet hohes Land. B · Nutzung. Grün bedeutet Wald, Gelb bedeutet Grünland.",
+	art: `<rect width="800" height="400" fill="#fffdf6"/>
+		<path d="M400 0V400" stroke="#958e83" stroke-width="4"/>
+		${label(200, 46, "A · Höhe", BLUE)}
+		${entry(200, 120, "Grün", "tiefes Land")}
+		${entry(200, 282, "Gelb", "hohes Land")}
+		${label(600, 46, "B · Nutzung", BLUE)}
+		${entry(600, 120, "Grün", "Wald")}
+		${entry(600, 282, "Gelb", "Grünland")}`,
+};

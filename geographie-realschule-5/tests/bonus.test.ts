@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import secondSetIds from "./fixtures/v0.1-level2-ids.json";
 import { LESSONS } from "../src/curriculum";
 import type { Lesson } from "../src/model/types";
 import {
@@ -35,6 +36,20 @@ const point = (s: string) => {
 };
 type Solve = (task: PracticeTask, lesson: Lesson) => string[];
 const calculated: Record<string, Solve> = {
+	"karten/gruen": ({ question, diagram }) => {
+		const [, a, b] = /Karte A (\p{L}+) und auf Karte B (\p{L}+)/u.exec(question)!;
+		const labels = [...diagram!.art.matchAll(/<text [^>]+>([^<]+)<\/text>/g)].map((m) => m[1]);
+		const lookup = (start: number, colour: string) => {
+			const key = labels.slice(start, start + 5);
+			const pos = key.findIndex((s) => s.toLowerCase() === colour);
+			expect([1, 3]).toContain(pos);
+			const meaning = key[pos + 1];
+			expect(diagram!.label).toContain(key[pos] + " bedeutet " + meaning);
+			return meaning;
+		};
+		expect([labels[0], labels[5]]).toEqual(["A · Höhe", "B · Nutzung"]);
+		return ["A zeigt " + lookup(0, a) + ", B zeigt " + lookup(5, b) + "."];
+	},
 	"atlas/suchweg": ({ question }) => {
 		const [, col, row] = / ([A-D])(\d)“/.exec(question)!;
 		expect(question).toContain("eine Spalte rechts und zwei Zeilen tiefer");
@@ -129,6 +144,7 @@ const calculated: Record<string, Solve> = {
 		const [regions, stops] = order.split("Beispiel: ");
 		const names = stops.replace(".", "").split(", ");
 		const between = regions.split(": ")[1].split(".")[0].split(", ");
+		expect(question).toContain("vier Stationen aus „Entdecken“");
 		expect(question).toContain("zwischen Alpenvorland und Tiefland");
 		const index = between.indexOf("Alpenvorland") - 1;
 		expect(between[index - 1]).toContain("Tiefland");
@@ -167,10 +183,6 @@ const readings: Record<string, Key> = {
 	"medien/schulplan": [
 		["Senkrechtluftbild vom Schulgelände", "Stadtplan mit Straßennamen"],
 		["Senkrecht", "Namen"], ["Senkrechtluftbild", "Dachs", "Stadtplan", "Straßenname"],
-	],
-	"karten/gruen": [
-		["A zeigt tiefes Land, B zeigt Grünland."],
-		["tiefes Land", "Bodennutzung"], ["A kann tiefes Land", "B Grünland", "Höhe", "Nutzung"],
 	],
 	"karten/radplan": [
 		["Fahrradständer übernehmen", "Parkende Autos weglassen"],
@@ -233,7 +245,7 @@ const readings: Record<string, Key> = {
 		["auseinander", "aufeinander zu", "Plattengrenzen"], ["mögliche Plattengrenze", "Häufung", "Zeichen allein"],
 	],
 	"platten/japan": [
-		["Das Bild passt zu Japan.", "Es kann dort Erdbeben und Vulkane geben."],
+		["Das passiert vor Japan.", "Es kann dort Erdbeben und Vulkane geben."],
 		["Japan", "taucht ab", "Vulkane und Erdbeben"], ["Japan", "aufeinander zu", "Abtauchen", "Erdbeben und Vulkane"],
 	],
 	"gesteine/gesteinsweg": [
@@ -338,6 +350,7 @@ const readings: Record<string, Key> = {
 };
 
 const reasons: Record<string, string[]> = {
+	"karten/gruen": ["Grün steht auf Karte A für tiefes Land", "Gelb auf Karte B für Grünland", "Höhe", "Nutzung"],
 	"atlas/suchweg": ["C4", "von Zeile 2 über 3 zu 4"],
 	"sonnensystem/flug": ["Mars, Jupiter und Saturn"],
 	"erdbewegungen/w1": ["Frühling", "Erdachse", "länger", "kürzer"],
@@ -422,17 +435,8 @@ describe("one row in every lesson", () => {
 	});
 });
 
-// Reconstruct v0.1 saves independently of the current content. The old
-// second set always had three tasks except for the four on erosion.
-const oldSets: [string, string][] = [
-	["c2 c3 t2", "geographie karten leben satelliten orientierung forschungsreisen lebensraeume platten naturrisiken grosslandschaften themenkarten schutzgebiete lebensqualitaet quellen urteil"],
-	["c2 t2 w1", "medien erdbewegungen erdgeschichte umwelt deutschland bayern stadt"],
-	["c2 c3 t1", "atlas"],
-	["c1 c2 t2", "sonnensystem weltkarte"],
-	["c2 c3 w1", "gradnetz gesteine exkursion aktuelle-frage"],
-	["c2 c3 w2", "massstab"],
-	["c2 c3 c4 t2", "abtragung"],
-];
+// The fixture is a direct export of practiceTasks(lesson, 2) at 7538a77b.
+const oldSets: Record<string, string[]> = secondSetIds;
 const unchanged = [
 	"geographie/c3", "atlas/c2", "erdbewegungen/w1", "erdgeschichte/w1",
 	"massstab/c2", "orientierung/c3", "deutschland/w1", "themenkarten/c2",
@@ -443,7 +447,7 @@ describe("v0.1 evidence", () => {
 	it.each(LESSONS)("$id preserves every subset across answers, saves and tab merges", (lesson) => {
 		const { id } = lesson;
 		const { bonus } = studioLesson(id);
-		const old = oldSets.find(([, ids]) => ids.split(" ").includes(id.slice(4)))![0].split(" ");
+		const old = oldSets[id];
 		for (const task of bonus)
 			expect(old.includes(task.id)).toBe(unchanged.includes(keyOf(lesson, task)));
 

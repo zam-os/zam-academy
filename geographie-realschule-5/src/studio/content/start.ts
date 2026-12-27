@@ -1,5 +1,5 @@
 // Lernbereich 1: how geography asks, and the tools it looks with.
-import { atlasGrid } from "../scenes/bonus";
+import { atlasGrid, mapKeys } from "../scenes/bonus";
 import { atlas, ATLAS_TOWNS, field, meadow, media, toMap } from "../scenes/place";
 import type { Control, StudioLesson } from "../types";
 import { bonusTap, bonusType, c, choice, mark, mixer, place, spot, tap, tune, type } from "./make";
@@ -292,12 +292,15 @@ const drawing: StudioLesson = {
 		choice("c1", "Leonie macht aus einem zackigen Gebäude ein glattes Rechteck. Was tut sie?", "Sie vereinfacht.", [["Sie wählt aus.", "Beim Auswählen lässt sie Dinge ganz weg."], ["Sie misst nach.", "Hier wird nichts gemessen."]], "Beim Vereinfachen werden Formen glatter.", "Die Form wird einfacher."),
 	],
 	bonus: [
-		choice("gruen", "Dieselbe Wiese ist auf Karte A grün und auf Karte B gelb. A zeigt Höhen, B die Nutzung. Welches Paar passt zu den beiden Legenden?",
-			"A zeigt tiefes Land, B zeigt Grünland.",
-			[
-				["A zeigt Grünland, B zeigt tiefes Land.", "Prüfe, welche Karte die Höhe zeigt."],
-				["A zeigt Wald, B zeigt Grünland.", "Die Farbe auf A beschreibt eine Höhe. Ob dort Bäume stehen, sagt sie nicht."],
-			], "A kann tiefes Land zeigen und B Grünland. Die Höhe und die Nutzung beschreiben verschiedene Eigenschaften derselben Wiese."),
+		{
+			...choice("gruen", "Dieselbe Fläche ist auf Karte A grün und auf Karte B gelb. Was erfährst du aus den beiden Legenden?",
+				"A zeigt tiefes Land, B zeigt Grünland.",
+				[
+					["A zeigt tiefes Land, B zeigt Wald.", "Hast du in beiden Legenden bei Grün nachgesehen? Prüfe die Farbe auf Karte B."],
+					["A zeigt hohes Land, B zeigt Grünland.", "Welche Farbe hat die Fläche auf Karte A? Lies dazu die linke Legende."],
+				], "Grün steht auf Karte A für tiefes Land, Gelb auf Karte B für Grünland. A zeigt die Höhe, B die Nutzung derselben Fläche."),
+			diagram: mapKeys,
+		},
 		bonusTap("radplan", "Welche zwei Schritte gehören zum *Auswählen*, wenn aus einem Luftbild ein Radwegplan wird?",
 			["Umriss des Sees glätten", "Fahrradständer übernehmen", "Schule durch ein Zeichen ersetzen", "Parkende Autos weglassen"],
 			[1, 3], "Du wählst aus, wenn du Fahrradständer übernimmst und parkende Autos weglässt. Glätten und Zeichen setzen ändern die Darstellung.",

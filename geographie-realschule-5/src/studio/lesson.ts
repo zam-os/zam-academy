@@ -781,9 +781,10 @@ class LessonApp {
 				this.burst(box);
 			}
 			box.querySelector("#to-bonus")?.addEventListener("click", () => {
-				place.task = practiceTasks(lesson).findIndex((task) =>
-					isBonus(lesson, task) && !taskSolved(progress, lesson, task),
+				const next = practiceTasks(lesson).findIndex((task) =>
+					isBonus(lesson, task) && !taskSolved(this.progress, lesson, task),
 				);
+				place.task = next < 0 ? requiredTasks(lesson).length : next;
 				this.open("practice");
 			});
 			return;
