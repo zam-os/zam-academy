@@ -23,7 +23,6 @@ export interface JourneyState {
 	arrival?: Lesson;
 	open: string;
 	notice: string;
-	levelSelect: string;
 }
 /** The islands stand 44 units from the left and 6 from the top of the sea. */
 const [LEFT, TOP, WIDTH, HEIGHT] = [44, 6, 400, 412];
@@ -94,7 +93,7 @@ export function journeyHtml(state: JourneyState): string {
 	const cards = lessons.filter((l) => done(l.id)).reverse();
 	return `${state.notice}
 	<section class="journey"><div class="journey-text">${greeting(state)}<button type="button" class="button accent" id="continue">${call} →</button>${next ? `<p class="next">${STOPS[next.stage].name}: <span lang="en">${title(next.title)}</span></p>` : ""}</div>${map(state)}</section>
-	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Orte zeigen</button>${state.levelSelect}</div>
+	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Orte zeigen</button></div>
 	<div class="stages">${stages
 		.map((stage) => {
 			const own = of(stage.id);

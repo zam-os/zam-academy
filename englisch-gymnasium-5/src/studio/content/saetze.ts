@@ -2,7 +2,7 @@
 // clauses with because, when and that, and words that only look German.
 import { joined, twins, whoSees, wordOrder } from "../scenes/belfast";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, shunt, talk, tap, type } from "./make";
+import { c, choice, mark, mixer, place, shunt, talk, tap } from "./make";
 
 const order: StudioLesson = {
 	id: "e5-word-order",
@@ -105,7 +105,7 @@ const order: StudioLesson = {
 		"Dann stünde das Objekt ganz vorn: *A book reads Anna*. Das Buch liest nicht.",
 		"Mit dem Verb beginnt kein Aussagesatz.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Wie sagst du: Am Samstag besuchen wir Oma?",
@@ -114,7 +114,7 @@ const order: StudioLesson = {
 				["On Saturday visit we Grandma.", "Vor dem Verb muss die Person stehen."],
 				["We on Saturday visit Grandma.", "Die Zeit steht ganz vorn oder ganz hinten, nicht vor dem Verb."],
 			],
-			"Zeit, dann Person, dann Verb.",
+			"Zeit, dann Person, dann Verb: *On Saturday we visit Grandma.*",
 		),
 		tap(
 			"t2",
@@ -122,22 +122,6 @@ const order: StudioLesson = {
 			["Sam", "meets his friends", "on Mondays", "at the pool."],
 			[2, 3],
 			"Der Ort kommt vor der Zeit: *at the pool on Mondays*.",
-		),
-		type(
-			"t3",
-			"Verneine den Satz: *My brother likes milk.* → *My brother ___ like milk.*",
-			["doesn’t", "doesn't", "does not"],
-			"*My brother* ist *he*, also *doesn’t*.",
-		),
-		choice(
-			"t4",
-			"Welcher Satz ist richtig verneint?",
-			"The dog isn’t in the house.",
-			[
-				["The dog doesn’t is in the house.", "*Is* braucht kein *does*."],
-				["The dog not is in the house.", "*Not* steht nach *is*."],
-			],
-			"Bei *is* hängst du *not* direkt an.",
 		),
 	],
 	again: "Die Beispielsätze noch einmal lesen",
@@ -262,29 +246,16 @@ const questions: StudioLesson = {
 		"*Do* kann nicht vor *who* stehen.",
 		"Wenn *who* das Subjekt ist, fällt *does* weg.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Jemand im Haus singt jeden Morgen. Was fragst du?",
-			"Who sings every morning?",
+			"b1",
+			"*Anna sees Tom.* Du möchtest nach Tom fragen (Wen sieht Anna?). Welche Frage stimmt?",
+			"Who does Anna see?",
 			[
-				["Who does sing every morning?", "Du suchst das Subjekt. Dann steht kein *does*."],
-				["Whose sings every morning?", "*Whose* fragt nach einem Besitzer."],
+				["Who sees Anna?", "Dann fragst du, wer Anna sieht. Gesucht ist aber, wen Anna sieht."],
+				["Who does Anna sees?", "Das s steckt schon in *does*. Danach steht die Grundform."],
 			],
-			"„Wer singt?“ fragt nach dem Subjekt.",
-		),
-		type(
-			"t2",
-			"Ergänze: *Who ___ Tom know?* (Wen kennt Tom?)",
-			["does"],
-			"Tom ist das Subjekt, *who* das Objekt. Darum *does*.",
-		),
-		tap(
-			"t3",
-			"Welcher Teil ist falsch?",
-			["Does", "your sister", "likes", "cats?"],
-			[2],
-			"Nach *does* steht die Grundform: *like*.",
+			"*Anna* ist das Subjekt und *Tom* das Objekt, darum brauchst du *does* und die Grundform: *Who does Anna see?*",
 		),
 		choice(
 			"t4",
@@ -294,7 +265,7 @@ const questions: StudioLesson = {
 				["Who is this bike?", "Ein Fahrrad ist kein „wer“."],
 				["Who’s bike is this?", "*Who’s* heißt *who is*."],
 			],
-			"Nach dem Besitzer fragst du mit *whose*.",
+			"Nach dem Besitzer fragst du mit *whose* (nicht *who’s* = *who is*): *Whose bike is this?*",
 		),
 	],
 	again: "Die Fragen noch einmal lesen",
@@ -413,7 +384,7 @@ const clauses: StudioLesson = {
 		"*When* antwortet auf „wann?“.",
 		"*That* heißt „dass“.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Verbinde: *Anna is tired. She goes to bed.*",
@@ -422,30 +393,20 @@ const clauses: StudioLesson = {
 				["Anna is tired because she goes to bed.", "Jetzt sind Grund und Folge vertauscht."],
 				["Anna goes to bed because she tired is.", "Das Verb steht direkt nach *she*."],
 			],
-			"Der Grund steht nach *because*: Sie ist müde.",
+			"Der Grund steht nach *because* mit Subjekt vor Verb: *Anna goes to bed because she is tired.*",
 		),
 		tap(
-			"t2",
-			"Hinter welchem Teil fehlt ein Komma?",
-			["When I get home", "I", "do my homework."],
-			[0],
-			"Steht der *when*-Teil vorn, folgt ein Komma.",
-		),
-		type(
-			"t3",
-			"Ergänze: *Sam says ___ he likes pizza.*",
-			["that"],
-			"Nach *says* kommt „dass“: *that*.",
-		),
-		choice(
-			"t4",
-			"Was heißt: Ich lese, wenn ich müde bin?",
-			"I read when I am tired.",
+			"b1",
+			"In Mias Text mit *when*, *because* und *that* stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["I read when I tired am.", "Nach *when* bleibt die Reihenfolge: Person, dann Verb."],
-				["I read that I am tired.", "*That* heißt „dass“."],
+				"When I get home, I feed Snow.",
+				"I know, that London is big.",
+				"We stay inside because it is raining.",
+				"When home I get, I read a book.",
+				"Tom says that he has got a rabbit.",
 			],
-			"*When* in der Mitte, ohne Komma.",
+			[1, 3],
+			"Vor *that* steht im Englischen kein Komma (*I know that London is big.*), und nach *When* folgt erst das Subjekt, dann das Verb (*When I get home, …*).",
 		),
 	],
 	again: "Die verbundenen Sätze noch einmal lesen",
@@ -571,7 +532,7 @@ const awareness: StudioLesson = {
 		"So klingt es, aber genau das ist die Falle.",
 		"„Bedeuten“ heißt *to mean*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Deine Freundin gewinnt bei einer Verlosung. Was sagst du?",
@@ -582,28 +543,18 @@ const awareness: StudioLesson = {
 			],
 			"„Du hast Glück“ heißt *You are lucky*.",
 		),
-		type(
-			"t2",
-			"Ergänze: *My sister wants to ___ a doctor.* (werden)",
-			["become", "be"],
-			"„Werden“ heißt *become*. Auch *be* ist hier möglich.",
-		),
 		tap(
-			"t3",
-			"Welches Wort passt nicht?",
-			["I", "drive", "my bike", "to school."],
-			[1],
-			"Ein Fahrrad fährst du mit *ride*.",
-		),
-		choice(
-			"t4",
-			"Du schreibst einen sorgfältigen Text. Welche Langform gehört zu *I don’t*?",
-			"I do not",
+			"b1",
+			"In zwei Sätzen steckt ein falscher Freund. Tipp beide Sätze an.",
 			[
-				["I not do", "*Not* steht nach *do*."],
-				["I am not", "Das ist die Langform von *I’m not*."],
+				"What does this word mean?",
+				"I mean that London is great.",
+				"My brother wants to become a teacher.",
+				"On my birthday I become many presents.",
+				"My mum drives a red car to work.",
 			],
-			"*Don’t* ist kurz für *do not*.",
+			[1, 3],
+			"*I mean that London is great.* braucht *I think* (meinen), und *On my birthday I become many presents.* braucht *I get* (bekommen), denn *become* heißt „werden“.",
 		),
 	],
 	again: "Die Wortpaare noch einmal lesen",

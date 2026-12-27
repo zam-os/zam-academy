@@ -2,11 +2,11 @@ import { describe, expect, it } from "vitest";
 import { findLesson } from "../src/curriculum";
 import { solves } from "../src/studio/engine";
 import { studioLesson } from "../src/studio/content";
-import { practiceTasks } from "../src/studio/stars";
+import { requiredTasks } from "../src/studio/stars";
 
 describe("reviewed learner-facing language", () => {
 	it("asks for the spoken time in words and still rejects bare digits", () => {
-		const [, first, second] = practiceTasks(findLesson("e5-time")!, 1);
+		const [, first, second] = requiredTasks(findLesson("e5-time")!);
 		expect([solves(first, "past"), solves(second, "to")]).toEqual([true, true]);
 		expect([solves(first, "7.30"), solves(second, "7.45")]).toEqual([false, false]);
 	});

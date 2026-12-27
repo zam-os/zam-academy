@@ -128,29 +128,18 @@ const hello: StudioLesson = {
 		"Hier stecken Begrüßung und Abschied in einem Satz.",
 		"So lehnst du ein Angebot ab. Außerdem steht Mrs Taylor vor dir.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Deine Gastmutter fragt: *Would you like some tea?* Du magst keinen Tee. Was sagst du?",
-			"No, thank you.",
-			[
-				["No!", "Das klingt schroff. Hier fehlt der höfliche Teil."],
-				["Yes, please.", "Dann bekommst du Tee."],
-			],
-			"*No, thank you* lehnt freundlich ab.",
-		),
+	bonus: [
 		tap(
-			"t2",
-			"Tom stellt sich vor. Welcher Teil passt nicht?",
-			["Goodbye,", "Mrs Taylor.", "I am Tom.", "Nice to meet you."],
-			[0],
-			"Am Anfang steht *Hello*. *Goodbye* ist ein Abschied.",
-		),
-		type(
-			"t3",
-			"Sam fragt: *How are you?* Ergänze: *I am ___, thanks. And you?*",
-			["fine", "good", "well", "very well"],
-			"*I am fine, thanks* ist die übliche Antwort.",
+			"b1",
+			"Tom trifft Mrs Taylor. Welche zwei Antworten passen nicht?",
+			[
+				"Good morning, Tom. – Hello, Mrs Taylor.",
+				"How are you? – I am Tom, thanks.",
+				"Would you like a biscuit? – No, please.",
+				"Goodbye, Tom. – Goodbye, Mrs Taylor.",
+			],
+			[1, 2],
+			"Auf *How are you?* antwortest du *I am fine, thanks*, nicht mit deinem Namen. Ein höfliches Nein heißt *No, thank you*, nicht *No, please*.",
 		),
 		choice(
 			"t4",
@@ -293,39 +282,29 @@ const classroomTalk: StudioLesson = {
 		"*Don’t* verbietet es. Dann bliebe das Buch zu.",
 		"Eine Bitte braucht die Grundform *open*, nicht *opening*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Mrs Taylor sagt: *Let’s play a game.* Wer spielt mit?",
-			"~alle zusammen",
+			"b1",
+			"Du verstehst eine Aufgabe nicht und möchtest, dass Mrs Taylor sie noch einmal erklärt. Welcher Satz ist fehlerfrei und höflich?",
+			"Sorry, I don’t understand. Can you say that again, please?",
 			[
-				["~nur Mrs Taylor", "*Let’s* schließt alle ein, die zuhören."],
-				["~niemand", "Ein Verbot wäre *Don’t play*."],
+				["Sorry, I understand not. Can you say that again, please?", "Im Englischen steht *not* nicht einfach hinter *understand*."],
+				["I don’t understand. Say that again!", "Die Wörter stimmen, aber als Befehl ohne *Sorry* und *please* klingt es zu einer Lehrerin unhöflich."],
 			],
-			"*Let’s* heißt „lasst uns“.",
-		),
-		type(
-			"t2",
-			"In der Bücherei soll niemand telefonieren. Ergänze: *___ use your phone.*",
-			["Don’t", "Don't", "Do not"],
-			"Ein Verbot beginnt mit *Don’t*.",
+			"*Sorry, I don’t understand. Can you say that again, please?* verneint richtig mit *don’t* und bleibt mit *Sorry* und *please* höflich.",
 		),
 		tap(
-			"t3",
-			"Ein Wort hat die falsche Form. Tipp es an.",
-			["Please", "listening", "to the dialogue."],
-			[1],
-			"Richtig ist die Grundform: *Please listen to the dialogue.*",
-		),
-		choice(
-			"t4",
-			"Du hast die Hausaufgabe nicht verstanden. Was sagst du?",
-			"Sorry, can you say that again, please?",
+			"b2",
+			"Auf einem Plakat für den Englischraum stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["Don’t say that again.", "Damit verbietest du die Wiederholung."],
-				["Let’s say goodbye.", "Damit verabschiedest du dich."],
+				"Please listen to your partner.",
+				"No talk in class!",
+				"Let’s reads the text.",
+				"Sit down, please.",
+				"Don’t run in the room.",
 			],
-			"*Sorry* und *please* machen die Frage höflich.",
+			[1, 2],
+			"*No talk in class!* und *Let’s reads the text.* sind falsch: Ein Verbot braucht *Don’t* (*Don’t talk*), und nach *Let’s* steht die Grundform ohne s (*Let’s read*).",
 		),
 	],
 	again: "Die Sätze aus dem Unterricht noch einmal lesen",
@@ -460,7 +439,7 @@ const numbers: StudioLesson = {
 		"*st* gehört zur 1. Die 22 endet auf 2.",
 		"*th* bleibt nur bei 11, 12 und 13. Die 22 endet auf 2.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Auf dem Ticket steht *the thirteenth of June*. Wann ist das Konzert?",
@@ -469,20 +448,7 @@ const numbers: StudioLesson = {
 				["~am 30. Juni", "Das wäre *the thirtieth*."],
 				["~am 3. Juni", "Das wäre *the third*."],
 			],
-			"*Thirteenth* kommt von *thirteen*, also 13.",
-		),
-		type(
-			"t2",
-			"Schreib kurz mit Ziffern und Endung: *twenty-third*",
-			["23rd"],
-			"*Third* endet auf rd, also *23rd*.",
-		),
-		tap(
-			"t3",
-			"Eine Endung ist falsch. Tipp sie an.",
-			["1st", "12nd", "20th", "31st"],
-			[1],
-			"Richtig ist *12th*. 11, 12 und 13 behalten *th*.",
+			"*Thirteenth* kommt von *thirteen* (13), also ist das Konzert am 13. Juni.",
 		),
 		type(
 			"t4",
@@ -621,29 +587,13 @@ const time: StudioLesson = {
 		"*Quarter past seven* ist 7:15.",
 		"*Half to* gibt es nicht. Bei halb steht immer *past*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Der Film beginnt *at half past six*. Wann musst du da sein?",
-			"~um halb sieben",
-			[
-				["~um halb sechs", "*Half past six* heißt: eine halbe Stunde nach sechs."],
-				["~um Viertel nach sechs", "Das wäre *quarter past six*."],
-			],
-			"*Half past six* ist 6:30, also halb sieben.",
-		),
-		type(
-			"t2",
-			"Schreib das fehlende Wort: 10:45 ist *quarter to ___*.",
-			["eleven", "11"],
-			"*To* zählt zur nächsten Stunde: *eleven*.",
-		),
+	bonus: [
 		tap(
 			"t3",
 			"Ein Wort ist falsch. Tipp es an.",
 			["On", "Monday", "I get up", "in", "seven o’clock."],
 			[3],
-			"Vor der Uhrzeit steht *at*: *at seven o’clock*.",
+			"*In* ist falsch: Vor der Uhrzeit steht *at* (*at seven o’clock*).",
 		),
 		choice(
 			"t4",
@@ -770,7 +720,7 @@ const world: StudioLesson = {
 		"Es gibt viele richtige Aussprachen, zum Beispiel in London, Dublin und New York.",
 		"Mia spricht weiter Deutsch und Kenji weiter Japanisch.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du schreibst einem Kind in Kanada. Welche zwei Sprachen gelten dort im ganzen Land?",
@@ -781,28 +731,20 @@ const world: StudioLesson = {
 			],
 			"In Kanada gelten Englisch und Französisch.",
 		),
-		type(
-			"t2",
-			"Ein Kind aus Spanien und eines aus Polen spielen zusammen online. Ergänze: *They use ___ in the game.* (Weltsprache)",
-			["English"],
-			"Sprachen schreibst du groß: *English*.",
-		),
 		tap(
-			"t3",
-			"Welcher Teil behauptet zu viel?",
-			["English is a world language,", "many people learn it", "and everybody speaks it."],
-			[2],
-			"*Everybody* meint alle Menschen. *Many people* wäre richtig.",
-		),
-		choice(
-			"t4",
-			"Du brauchst für ein Plakat eine aktuelle Zahl. Was machst du?",
-			"~Ich öffne eine gute Quelle und notiere sie dazu.",
+			"b1",
+			"Der Brief beginnt britisch: *My favourite colour is blue.* Welche zwei Wörter passen nicht zur britischen Schreibweise?",
 			[
-				["~Ich schätze eine möglichst große Zahl.", "Geschätzte Zahlen sind erfunden."],
-				["~Ich nehme die Zahl, die am besten klingt.", "Eine Zahl braucht einen Beleg."],
+				"My",
+				"favorite",
+				"day is Friday.",
+				"My jeans are the same",
+				"color.",
+				"I’ve got black",
+				"trousers.",
 			],
-			"Erst öffnen, dann lesen, dann mit Quelle aufschreiben.",
+			[1, 4],
+			"*Favorite* und *color* sind amerikanische Schreibweisen. Britisch schreibt man *favourite* und *colour* mit u.",
 		),
 	],
 	again: "Den Text über Englisch noch einmal lesen",
