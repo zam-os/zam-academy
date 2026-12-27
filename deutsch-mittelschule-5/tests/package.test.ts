@@ -11,6 +11,7 @@ import {
 	confirmWriting,
 	freshProgress,
 	isComplete,
+	isWritten,
 	loadProgress,
 	parseProgress,
 	recordQuizAnswer,
@@ -173,11 +174,11 @@ describe("Curriculum and publication contract", () => {
 			expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
 			expect(l.tasks[1].model).not.toBe(l.tasks[2].model);
 			expect(l.tasks[1].criteria).not.toEqual(l.tasks[2].criteria);
-			for (const level of [1, 2] as const) {
-				expect(l.tasks[level].criteria).toHaveLength(3);
-				expect(new Set(l.tasks[level].criteria).size).toBe(3);
-				expect(l.tasks[level].prompt.length).toBeGreaterThan(35);
-				expect(canReview(l.tasks[level].model)).toBe(true);
+			for (const text of [1, 2] as const) {
+				expect(l.tasks[text].criteria).toHaveLength(3);
+				expect(new Set(l.tasks[text].criteria).size).toBe(3);
+				expect(l.tasks[text].prompt.length).toBeGreaterThan(35);
+				expect(canReview(l.tasks[text].model)).toBe(true);
 			}
 			const a = cell.atoms.find((a) => a.slug === l.id);
 			if (!a) throw new Error("Missing atom");
@@ -218,7 +219,7 @@ describe("Curriculum and publication contract", () => {
 	});
 });
 
-describe("Honest progress and separate writing levels", () => {
+describe("Honest progress and two separate texts", () => {
 	const l = LESSONS[0];
 	function completed() {
 		const p = freshProgress();
@@ -237,18 +238,15 @@ describe("Honest progress and separate writing levels", () => {
 		const p = completed();
 		expect(isComplete(p, l.id)).toBe(true);
 		expect(completion(p)).toEqual({ completed: 1, total: COUNT });
-		p.level = 2;
-		expect(isComplete(p, l.id)).toBe(false);
-		p.level = 1;
 		recordQuizAnswer(p, l.id, false);
 		expect(isComplete(p, l.id)).toBe(false);
 		recordQuizAnswer(p, l.id, true);
 		submitCaseAnswers(p, l.id, ["wrong", l.cases[1].answer]);
 		expect(isComplete(p, l.id)).toBe(false);
 	});
-	it("invalidates only the edited level and rejects a stale comparison", () => {
+	it("invalidates only the edited text and rejects a stale comparison", () => {
 		const p = completed();
-		updateDraft(p, l.id, 2, "Ein eigenständiger neuer Entwurf auf Level zwei.");
+		updateDraft(p, l.id, 2, "Ein eigenständiger Entwurf für den zweiten Text.");
 		confirmWriting(p, l.id, 2, p.drafts[writingKey(l.id, 2)]);
 		const old = p.drafts[writingKey(l.id, 1)];
 		updateDraft(
@@ -258,8 +256,8 @@ describe("Honest progress and separate writing levels", () => {
 			"Ein überarbeiteter Entwurf braucht einen neuen Vergleich.",
 		);
 		expect(confirmWriting(p, l.id, 1, old)).toBe(false);
-		expect(isComplete(p, l.id, 1)).toBe(false);
-		expect(isComplete(p, l.id, 2)).toBe(true);
+		expect(isWritten(p, l.id, 1)).toBe(false);
+		expect(isWritten(p, l.id, 2)).toBe(true);
 		expect(parseProgress(JSON.stringify(p))).toEqual(p);
 	});
 	it("requires a substantial draft and all three self-check criteria", () => {
@@ -281,14 +279,12 @@ describe("Honest progress and separate writing levels", () => {
 	it("filters unknown and malformed evidence", () => {
 		const p = parseProgress(
 			JSON.stringify({
-				level: 7,
 				quizDone: [l.id, l.id, "unknown"],
 				cases: { [l.id]: ["<script>", 123] },
 				drafts: { unknown: "x" },
 				writingDone: ["unknown"],
 			}),
 		);
-		expect(p.level).toBe(1);
 		expect(p.quizDone).toEqual([l.id]);
 		expect(p.cases[l.id]).toEqual(["", ""]);
 		expect(p.writingDone).toEqual([]);
@@ -313,7 +309,7 @@ describe("Navigation and escaped text", () => {
 	it("uses fragment precedence, validates ids and supports query links", () => {
 		expect(
 			parseTrainingDeepLink(`#lesson=${id}&level=2`, `?lesson=other&level=1`),
-		).toEqual({ lessonId: id, level: 2 });
+		).toEqual({ lessonId: id });
 		expect(parseTrainingDeepLink("", `?lesson=${id}`)).toEqual({
 			lessonId: id,
 		});
@@ -341,10 +337,10 @@ describe("Learner-language and corrected examples", () => {
 		...l.quiz.wrong,
 		l.quiz.explanation,
 		...l.cases.flatMap((c) => [c.prompt, ...c.options, c.feedback]),
-		...([1, 2] as const).flatMap((level) => [
-			l.tasks[level].prompt,
-			l.tasks[level].model,
-			...l.tasks[level].criteria,
+		...([1, 2] as const).flatMap((text) => [
+			l.tasks[text].prompt,
+			l.tasks[text].model,
+			...l.tasks[text].criteria,
 		]),
 		l.extension ?? "",
 	]);
@@ -357,10 +353,10 @@ describe("Learner-language and corrected examples", () => {
 	});
 	it("keeps model-email sign-offs consistent with the taught letter convention", () => {
 		for (const l of LESSONS)
-			for (const level of [1, 2] as const) {
-				expect(l.tasks[level].model).not.toMatch(/(?:Viele|Liebe) Grüße,/);
-				if (/(?:Viele|Liebe) Grüße\n/.test(l.tasks[level].model))
-					expect(l.tasks[level].model).toMatch(/\n(?:Viele|Liebe) Grüße\n\S/);
+			for (const text of [1, 2] as const) {
+				expect(l.tasks[text].model).not.toMatch(/(?:Viele|Liebe) Grüße,/);
+				if (/(?:Viele|Liebe) Grüße\n/.test(l.tasks[text].model))
+					expect(l.tasks[text].model).toMatch(/\n(?:Viele|Liebe) Grüße\n\S/);
 			}
 	});
 	it("keeps cited grammatical forms distinct from surrounding case grammar", () => {

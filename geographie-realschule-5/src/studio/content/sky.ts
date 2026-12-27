@@ -2,7 +2,7 @@
 import { ages, forest, habitable, planets, satellites, shells, zoom } from "../scenes/space";
 import { dayNight, HALVES, SEASONS, seasonAt, seasons } from "../scenes/sun";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, place, spot, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mark, place, spot, tap, tune, type } from "./make";
 
 const home: StudioLesson = {
 	id: "geo-sonnensystem",
@@ -86,17 +86,21 @@ const home: StudioLesson = {
 	],
 	tip: "Welches der drei macht sein Licht selbst?",
 	slips: ["Die Erde wird von der Sonne beleuchtet.", "Der Mond wirft nur Sonnenlicht zurück."],
-	practice: {
-		1: [
-			tap("t1", "Tippe auf alle *Planeten*.", ["Mars", "Sonne", "Venus", "Mond", "Jupiter"], [0, 2, 4], "Mars, Venus und Jupiter kreisen um die Sonne.", "Planeten kreisen um die Sonne."),
-			type("w1", "Der wievielte Planet von der Sonne aus ist die Erde? Der …", ["dritte", "3.", "3", "drei"], "Merkur, Venus, Erde: Sie ist der dritte Planet.", "Zähle Merkur, Venus und so weiter."),
-		],
-		2: [
-			choice("c1", "Auf einer Zeichnung sind Sonne und Erde fast gleich groß. Was heißt das?", "Die Zeichnung ist nicht maßstabsgetreu.", [["Sie sind wirklich fast gleich groß.", "In Wirklichkeit ist die Sonne viel größer."], ["Die Erde ist gerade besonders nah.", "Der Abstand ändert die echte Größe nicht."]], "Oft zeigt eine Zeichnung nur die Reihenfolge. Echte Größen brauchst du als Zahlen."),
-			tap("t2", "Was *kreist um die Sonne*?", ["die Erde", "die Milchstraße", "Asteroiden", "Neptun"], [0, 2, 3], "Die Milchstraße ist viel größer: In ihr liegt unser Sonnensystem."),
-			choice("c2", "Warum sehen wir den Mond leuchten?", "Er wirft Sonnenlicht zurück.", [["Er brennt wie eine Kerze.", "Auf dem Mond brennt nichts."], ["Er ist ein kleiner Stern.", "Sterne leuchten selbst. Der Mond nicht."]], "Der Mond wird von der Sonne beleuchtet."),
-		],
-	},
+	practice: [
+		tap("t1", "Tippe auf alle *Planeten*.", ["Mars", "Sonne", "Venus", "Mond", "Jupiter"], [0, 2, 4], "Mars, Venus und Jupiter kreisen um die Sonne.", "Planeten kreisen um die Sonne."),
+		type("w1", "Der wievielte Planet von der Sonne aus ist die Erde? Der …", ["dritte", "3.", "3", "drei"], "Merkur, Venus, Erde: Sie ist der dritte Planet.", "Zähle Merkur, Venus und so weiter."),
+	],
+	bonus: [
+		bonusType("flug", "Eine Sonde startet bei der Erde und fliegt nach außen. Sie überquert erst die Bahn des Mars, dann noch zwei Planetenbahnen. Zu welchem Planeten gehört die letzte der drei Bahnen?",
+			["Saturn", "Saturnbahn", "Saturns", "die Saturnbahn", "die Bahn des Saturn", "die Bahn des Saturns"], "Saturn kommt zuletzt. Von der Erde aus folgen nach außen Mars, Jupiter und Saturn.",
+			"Suche den Mars in der Reihenfolge von innen nach außen. Zähle von dort zwei Bahnen weiter."),
+		choice("begleiter", "Im Modell kreist Planet A um die Sonne. Körper B kreist um A. Welche Erklärung passt zu den Bahnen und zum Licht?",
+			"Planet A und sein Mond B werfen Licht zurück.",
+			[
+				["A leuchtet selbst, weil ein Mond um ihn kreist.", "Ein Begleiter macht aus seinem Planeten keinen Stern."],
+				["B ist ein zweiter Planet, weil er mit A um die Sonne reist.", "Achte darauf, um welchen Körper B im Modell direkt kreist."],
+			], "A ist ein Planet und B sein Mond, weil B um A kreist. Beide werfen Licht der Sonne zurück. Die Sonne leuchtet selbst."),
+	],
 	jobs: ["Ordne Sonne, Erde, Erdmond und Milchstraße ein. Wie hängen sie zusammen?", "Auf einer Zeichnung sind Erde und Sonne fast gleich groß. Wie liest du sie richtig?"],
 	starts: ["Die Sonne ist …", "Die Erde kreist …", "Das alles liegt in …"],
 	topic: "Erde, Sonnensystem und Milchstraße",
@@ -196,17 +200,21 @@ const moving: StudioLesson = {
 	],
 	tip: "Die Achse steht schräg, aber nur ein wenig. Denk an den Globus im Klassenzimmer.",
 	slips: ["Bei 90° würde die Achse in der Bahnebene liegen.", "Ohne Neigung gäbe es keine Jahreszeiten."],
-	practice: {
-		1: [
-			choice("c1", "Wie lange braucht die Erde für eine Drehung um sich selbst?", "etwa 24 Stunden", [["etwa einen Monat", "So lange braucht ungefähr der Mond um die Erde."], ["etwa ein Jahr", "So lange braucht sie um die Sonne."]], "Eine Drehung ergibt einen Tag und eine Nacht.", "Denk an Tag und Nacht."),
-			tap("t1", "Was gilt im *Juni* in Bayern?", ["Die Tage sind lang.", "Die Strahlen fallen steil ein.", "Der Norden ist weggeneigt."], [0, 1], "Der Norden neigt sich zur Sonne: lange Tage, steile Strahlen.", "Im Juni beginnt bei uns der Sommer."),
-		],
-		2: [
-			choice("c2", "„Im Sommer ist es warm, weil die Erde näher an der Sonne ist.“ Was spricht dagegen?", "Nord und Süd haben zur selben Zeit verschiedene Jahreszeiten.", [["Die Erde bewegt sich gar nicht.", "Sie umläuft die Sonne in etwa einem Jahr."], ["Die Sonne ist im Sommer größer.", "Die Sonne bleibt gleich groß."]], "Wäre der Abstand schuld, hätte die ganze Erde gleichzeitig Sommer."),
-			type("w1", "In Bayern ist Herbst. Welche Jahreszeit hat gerade Australien?", ["Frühling", "Frühjahr"], "Auf der anderen Halbkugel ist es genau umgekehrt."),
-			tap("t2", "Warum ist es im Sommer wärmer?", ["Die Tage sind länger.", "Die Strahlen treffen steiler auf.", "Die Sonne brennt stärker."], [0, 1], "Mehr Stunden Licht und steilere Strahlen: Zusammen wird es wärmer."),
-		],
-	},
+	practice: [
+		choice("c1", "Wie lange braucht die Erde für eine Drehung um sich selbst?", "etwa 24 Stunden", [["etwa einen Monat", "So lange braucht ungefähr der Mond um die Erde."], ["etwa ein Jahr", "So lange braucht sie um die Sonne."]], "Eine Drehung ergibt einen Tag und eine Nacht.", "Denk an Tag und Nacht."),
+		tap("t1", "Was gilt im *Juni* in Bayern?", ["Die Tage sind lang.", "Die Strahlen fallen steil ein.", "Der Norden ist weggeneigt."], [0, 1], "Der Norden neigt sich zur Sonne: lange Tage, steile Strahlen.", "Im Juni beginnt bei uns der Sommer."),
+	],
+	bonus: [
+		bonusType("w1", "In Bayern ist Herbst. Welche Jahreszeit hat gerade Australien?",
+			["Frühling", "Frühjahr"], "In Australien ist Frühling. Wegen der schrägen Erdachse werden die Tage im Süden länger, während sie bei uns im Herbst kürzer werden.",
+			"Australien liegt auf der Südhalbkugel. Dort endet gerade der Winter, wenn bei uns der Sommer endet."),
+		choice("erdmodell", "Du lässt eine Modell-Erde mit *aufrechter Achse* um die Lampe laufen und sich drehen. Was passiert in Bayern bei gleichbleibendem Abstand zur Lampe?",
+			"Tag und Nacht wechseln, die Tageslänge bleibt gleich.",
+			[
+				["Die Tageslänge wechselt, weil die Erde um die Lampe läuft.", "Prüfe, ob sich der Norden auf dieser Bahn einmal stärker zum Licht neigt."],
+				["Es bleibt immer Tag, weil die Achse nicht mehr geneigt ist.", "Drehe die Kugel. Bleibt Bayern dabei auf der hellen Seite?"],
+			], "Tag und Nacht wechseln durch die Drehung. Ohne Neigung wird Bayern auf der ganzen Bahn täglich gleich lange beleuchtet."),
+	],
 	jobs: ["Erkläre: Bei uns ist Sommer, in Australien Winter. Wie kann das sein?", "Jemand sagt: Im Sommer ist die Erde näher an der Sonne. Prüfe das."],
 	starts: ["Die Erdachse steht …", "Im Juni neigt sich …", "Darum treffen die Strahlen …"],
 	topic: "Tag und Nacht, Sommer und Winter",
@@ -293,17 +301,22 @@ const alive: StudioLesson = {
 	],
 	tip: "Suche die Antwort, in der mehrere Bedingungen vorkommen.",
 	slips: ["Merkur ist aus Gestein und trotzdem kein Ort für Leben.", "Der Mond ist gleich weit weg wie die Erde und hat kein Meer."],
-	practice: {
-		1: [
-			tap("t1", "Was braucht Leben, wie wir es kennen?", ["flüssiges Wasser", "einen Ring", "Energie", "passende Temperaturen"], [0, 2, 3], "Wasser, Energie und Temperatur müssen zusammenpassen.", "Was brauchen Pflanzen und Tiere?"),
-			choice("c1", "Was tut die Lufthülle der Erde?", "Sie hält Wärme und fängt einen Teil der Strahlung ab.", [["Sie erzeugt das Sonnenlicht.", "Licht erzeugt die Sonne selbst."], ["Sie hält den Mond fest.", "Mit dem Mond hat die Luft nichts zu tun."]], "Ohne Lufthülle wären die Tage sehr heiß und die Nächte eiskalt.", "Denk an eine Decke und einen Schirm."),
-		],
-		2: [
-			choice("c2", "Der Mond ist etwa so weit von der Sonne weg wie die Erde. Warum gibt es dort kein Meer?", "Er hat fast keine Lufthülle.", [["Er ist zu weit weg von der Sonne.", "Sein Abstand ist fast derselbe wie unserer."], ["Dort scheint nie die Sonne.", "Die Sonne beleuchtet auch den Mond."]], "Ohne Lufthülle kann Wasser an der Oberfläche nicht flüssig bleiben."),
-			tap("t2", "Welche Schlüsse sind *zu schnell*?", ["Gestein, also Leben", "Eis, also gefrorenes Wasser", "Luft, also bewohnt"], [0, 2], "Ein einzelnes Merkmal beweist kein Leben."),
-			choice("c3", "Warum sollen wir sorgsam mit der Erde umgehen?", "Menschen verändern Lebensräume und Lufthülle.", [["Die Erde ist unzerstörbar.", "Lebensräume können sich stark verändern."], ["Wir können leicht umziehen.", "Wir kennen keinen zweiten Planeten, auf dem wir leben könnten."]], "Wir kennen nur diesen einen belebten Planeten."),
-		],
-	},
+	practice: [
+		tap("t1", "Was braucht Leben, wie wir es kennen?", ["flüssiges Wasser", "einen Ring", "Energie", "passende Temperaturen"], [0, 2, 3], "Wasser, Energie und Temperatur müssen zusammenpassen.", "Was brauchen Pflanzen und Tiere?"),
+		choice("c1", "Was tut die Lufthülle der Erde?", "Sie hält Wärme und fängt einen Teil der Strahlung ab.", [["Sie erzeugt das Sonnenlicht.", "Licht erzeugt die Sonne selbst."], ["Sie hält den Mond fest.", "Mit dem Mond hat die Luft nichts zu tun."]], "Ohne Lufthülle wären die Tage sehr heiß und die Nächte eiskalt.", "Denk an eine Decke und einen Schirm."),
+	],
+	bonus: [
+		choice("eisfund", "Eine Sonde misst Sonnenlicht und findet Wassereis. Welche Meldung bleibt bei den Messungen?",
+			"Es gibt Energie und gefrorenes Wasser. Ob Wasser dort flüssig bleibt, ist offen.",
+			[
+				["Wo Licht auf Eis trifft, gibt es auch flüssiges Wasser.", "Weißt du, wie warm es an der Fundstelle wird?"],
+				["Das Eis zeigt, dass es dort früher Leben gab.", "Wassereis kann auch ohne Lebewesen entstehen."],
+			], "Licht liefert Energie und das Eis ist gefrorenes Wasser. Ob es flüssiges Wasser gibt, zeigen die Messungen nicht. Dafür fehlen Angaben zu den Bedingungen."),
+		bonusTap("vergleich", "Im Modell kannst du den Abstand zum Stern und die Lufthülle ändern. Welche zwei Planeten zeigen dir, wie allein die Lufthülle die Temperatur verändert?",
+			["A liegt nah am Stern und hat keine Lufthülle.", "B hat einen mittleren Abstand und keine Lufthülle.", "C liegt weit weg und hat eine sehr dichte Lufthülle.", "D hat einen mittleren Abstand und eine sehr dichte Lufthülle."],
+			[1, 3], "Vergleiche B und D. Beide liegen in mittlerer Entfernung, aber B hat keine Lufthülle und D eine sehr dichte. Bei anderem Abstand würde sich auch die zugeführte Sonnenenergie ändern.",
+			"Welche andere Einstellung im Modell verändert die Temperatur ebenfalls? Halte sie gleich."),
+	],
 	jobs: ["Erkläre drei Bedingungen, die Leben auf der Erde möglich machen.", "Eine Sonde findet Eis. Darf in der Zeitung „Leben gefunden“ stehen? Prüfe."],
 	starts: ["Lebewesen brauchen …", "Die Sonne liefert …", "Die Lufthülle …"],
 	topic: "Warum es auf der Erde Leben gibt",
@@ -386,17 +399,22 @@ const orbit: StudioLesson = {
 	],
 	tip: "Ein Satellit kann beobachten. Vorhersagen und Retten kann er nicht allein.",
 	slips: ["Erdbeben lassen sich nicht auf den Tag genau vorhersagen.", "Ein Satellit misst, er räumt keine Gefahren weg."],
-	practice: {
-		1: [
-			tap("t1", "Wobei helfen Satelliten?", ["Wetterbericht", "Haare föhnen", "Standort finden", "Wälder beobachten"], [0, 2, 3], "Wetter, Standort und Wälder: Das alles geht von oben.", "Was braucht einen Blick von oben oder ein Signal?"),
-			choice("c1", "Was ist *Weltraumschrott*?", "Trümmer und alte Teile auf Umlaufbahnen", [["Steine auf dem Mond", "Mondsteine kreisen nicht um die Erde."], ["Sternschnuppen", "Sternschnuppen sind verglühende Körnchen aus dem All."]], "Kaputte Satelliten und Raketenteile fliegen weiter um die Erde.", "Denk an Dinge, die Menschen dort zurücklassen."),
-		],
-		2: [
-			choice("c2", "Zwei Waldbilder: eines vom Januar, eines vom Juli. Worauf musst du achten?", "Im Winter fehlen vielen Bäumen die Blätter.", [["Im Juli gibt es keine Bäume.", "Im Juli sind die Bäume grün."], ["Satelliten fliegen nur im Winter.", "Sie kreisen das ganze Jahr."]], "Vergleiche am besten Bilder aus derselben Jahreszeit."),
-			tap("t2", "Welche Angaben im Vortrag musst du *belegen*?", ["Name und Starttermin der Mission", "deine Lieblingsfarbe", "Ergebnisse der Messungen"], [0, 2], "Namen, Termine und Ergebnisse brauchen eine aktuelle Quelle."),
-			choice("c3", "Warum plant man das Ende einer Mission schon vor dem Start?", "Damit keine neuen Trümmer entstehen.", [["Damit der Satellit schneller fliegt.", "Mit der Geschwindigkeit hat das nichts zu tun."], ["Damit es schönere Fotos gibt.", "Die Bilder werden dadurch nicht besser."]], "Ein alter Satellit kann gezielt abstürzen und verglühen oder weit weg geparkt werden."),
-		],
-	},
+	practice: [
+		tap("t1", "Wobei helfen Satelliten?", ["Wetterbericht", "Haare föhnen", "Standort finden", "Wälder beobachten"], [0, 2, 3], "Wetter, Standort und Wälder: Das alles geht von oben.", "Was braucht einen Blick von oben oder ein Signal?"),
+		choice("c1", "Was ist *Weltraumschrott*?", "Trümmer und alte Teile auf Umlaufbahnen", [["Steine auf dem Mond", "Mondsteine kreisen nicht um die Erde."], ["Sternschnuppen", "Sternschnuppen sind verglühende Körnchen aus dem All."]], "Kaputte Satelliten und Raketenteile fliegen weiter um die Erde.", "Denk an Dinge, die Menschen dort zurücklassen."),
+	],
+	bonus: [
+		bonusTap("waldvergleich", "Ein Satellit soll zeigen, ob ein Laubwald in fünf Jahren kleiner wurde. Welche zwei Aufnahmen passen am besten zusammen?",
+			["Nordhang, Juli 2020, Farbfoto", "Südhang, Juli 2025, Farbfoto", "Nordhang, Januar 2025, Farbfoto", "Nordhang, Juli 2025, Farbfoto", "Nordhang, Juli 2025, Wärmebild"],
+			[0, 3], "Die Farbfotos vom Nordhang stammen aus dem Juli 2020 und dem Juli 2025. Ort, Jahreszeit und Methode stimmen überein. So vergleichst du die Waldfläche fair.",
+			"Halte Ort, Jahreszeit und Messmethode gleich. Nur das Jahr soll wechseln."),
+		choice("missionsende", "Nach der letzten Messung bleibt ein Satellit ohne Steuerung auf seiner Bahn. Welches Risiko gehört in den Bericht zum Missionsende?",
+			"Bei einem Zusammenstoß können Trümmer weitere Satelliten treffen.",
+			[
+				["Die Gefahr für andere Satelliten endet mit der Messung, weil das Gerät dann abgeschaltet ist.", "Auch ein ausgeschalteter Satellit bewegt sich weiter."],
+				["Trümmer gefährden nur Satelliten, die vom selben Ort gestartet sind.", "Entscheidend ist, ob sich die Bahnen kreuzen. Was sagt dir der Startort darüber?"],
+			], "Der Satellit bleibt nach der Messung auf seiner Bahn. Ein Zusammenstoß kann Trümmer erzeugen, die weitere Satelliten treffen. Deshalb plant man das Ende mit."),
+	],
 	jobs: ["Beschreibe Nutzen und Risiko einer Mission, die Wälder beobachtet.", "Plane drei Folien zu einer echten Mission. Welche Angaben musst du belegen?"],
 	starts: ["Der Satellit zeigt …", "Das nützt, weil …", "Ein Risiko ist …"],
 	topic: "Was Satelliten für uns tun",
@@ -486,17 +504,21 @@ const deep: StudioLesson = {
 	],
 	tip: "Beginne dort, wo wir leben, und grabe nach unten.",
 	slips: ["Der Kern liegt innen, nicht außen.", "Luft, Meer und Mond sind keine Schalen des Erdinneren."],
-	practice: {
-		1: [
-			choice("c1", "In welchem Abschnitt lebten Dinosaurier?", "im Erdmittelalter", [["im Erdaltertum", "Damals gab es Fische, aber noch keine Dinosaurier."], ["in der Erdneuzeit", "Da waren die großen Dinosaurier schon ausgestorben."]], "Das Erdmittelalter dauerte bis vor etwa 66 Millionen Jahren.", "Schau noch einmal auf das Bild mit dem Langhals."),
-			tap("t1", "Tippe auf die drei *Schalen der Erde*.", ["Kruste", "Wolke", "Mantel", "Kern"], [0, 2, 3], "Von außen nach innen: Kruste, Mantel, Kern.", "Eine der vier schwebt darüber."),
-		],
-		2: [
-			choice("c2", "Ein Plakat zeigt Erdaltertum, Erdmittelalter und Erdneuzeit als drei gleich große Stücke. Was könntest du falsch verstehen?", "dass alle drei gleich lang gedauert haben", [["dass es drei Erden gab", "Gezeigt werden Zeiten, keine Planeten."], ["dass die Zeit rückwärts läuft", "Die Reihenfolge stimmt ja."]], "Ohne Jahreszahlen oder Maßstab täuscht die gleiche Größe."),
-			tap("t2", "Was stimmt für den *Erdmantel*?", ["Er liegt zwischen Kruste und Kern.", "Er ist ein flüssiger Ozean.", "Er verformt sich sehr langsam."], [0, 2], "Der Mantel ist größtenteils festes Gestein."),
-			type("w1", `Auf einer Linie steht 1 cm für 100 Millionen Jahre. Wie viele Zentimeter lang ist die ganze Erdgeschichte?`, ["46", "46 cm", "sechsundvierzig"], "4 600 Millionen Jahre geteilt durch 100 Millionen Jahre ergibt 46."),
-		],
-	},
+	practice: [
+		choice("c1", "In welchem Abschnitt lebten Dinosaurier?", "im Erdmittelalter", [["im Erdaltertum", "Damals gab es Fische, aber noch keine Dinosaurier."], ["in der Erdneuzeit", "Da waren die großen Dinosaurier schon ausgestorben."]], "Das Erdmittelalter dauerte bis vor etwa 66 Millionen Jahren.", "Schau noch einmal auf das Bild mit dem Langhals."),
+		tap("t1", "Tippe auf die drei *Schalen der Erde*.", ["Kruste", "Wolke", "Mantel", "Kern"], [0, 2, 3], "Von außen nach innen: Kruste, Mantel, Kern.", "Eine der vier schwebt darüber."),
+	],
+	bonus: [
+		bonusType("w1", "Auf einer Linie steht 1 cm für 100 Millionen Jahre. Wie viele Zentimeter lang ist die ganze Erdgeschichte?",
+			["46", "46 cm", "sechsundvierzig"], "Die Linie ist etwa 46 cm lang. Die Erde ist rund 4 600 Millionen Jahre alt. 4 600 geteilt durch 100 ergibt 46.",
+			"Schreibe das Erdalter in Millionen Jahren auf. Wie viele Abschnitte zu je 100 Millionen Jahren sind das?"),
+		choice("modellfehler", "Ein Bild zeigt die Erdschalen, ein zweites die Erdzeitalter. Ben sagt, der dicke Mantel müsse das längste Zeitalter sein. Welche Korrektur passt?",
+			"Der Mantel ist eine Schale. Die Erdfrühzeit dauert auf der Zeitlinie am längsten.",
+			[
+				["Der Kern ist am tiefsten und deshalb das längste Zeitalter.", "Die Tiefe im Schalenbild ist keine Zeitangabe."],
+				["Die Erdneuzeit dauert am längsten, weil wir noch darin leben.", "Vergleiche die Länge der Zeitabschnitte, nicht ihr Ende."],
+			], "Der Mantel ist eine Schale. Nur die Zeitlinie zeigt die Dauer. Dort nimmt die Erdfrühzeit den größten Teil ein.")
+	],
 	jobs: ["Vergleiche zwei Modelle: die Zeitlinie der Erdgeschichte und das Schalenbild der Erde.", "Eine Erduhr teilt drei Zeitalter in gleich große Stücke. Was kann man falsch verstehen?"],
 	starts: ["Die Zeitlinie zeigt …", "Das Schalenbild zeigt …", "Bei beiden prüfe ich …"],
 	topic: "Wie alt die Erde ist, wie sie aufgebaut ist",

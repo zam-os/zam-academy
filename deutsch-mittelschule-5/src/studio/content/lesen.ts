@@ -14,7 +14,7 @@ import {
 	twoAfternoons,
 } from "../scenes/archiv";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, tap } from "./make";
+import { c, choice, mark, mixer, place, tap, write } from "./make";
 
 const lesespuren: StudioLesson = {
 	id: "d5-lesespuren",
@@ -128,41 +128,37 @@ const lesespuren: StudioLesson = {
 		"Denk an die Wochentage: Dienstag, Mittwoch, Donnerstag.",
 		"„Übrig“ heißt: Es ist noch etwas da.",
 	],
-	practice: {
-		1: [
-			tap(
-				"where",
-				"Welche Stelle beantwortet die Frage „Wo gebe ich mein Buch ab?“",
-				["Dienstag:", "Bücher", "in der Aula", "abgeben."],
-				[2],
-				"„Wo“ fragt nach dem Ort. Der Ort ist die Aula.",
-				"Such einen Ort, keinen Tag.",
-			),
-		],
-		2: [
-			choice(
-				"arrow",
-				"„Der Igel sucht im Herbst einen Laubhaufen. Dort schläft er bis zum Frühling. Dann geht er wieder auf Futtersuche.“ Welche Lesespur passt?",
-				"Laubhaufen suchen → schlafen → Futter suchen",
-				["schlafen → Laubhaufen suchen → Futter suchen", "Futter suchen → schlafen → Laubhaufen suchen"],
-				"Die Wörter „im Herbst“, „bis zum Frühling“ und „dann“ geben die Reihenfolge vor.",
-			),
-			choice(
-				"word",
-				"„Der Bach war versiegt. Wir liefen trocken über die Steine.“ Was heißt „versiegt“?",
-				"Er führte kein Wasser mehr.",
-				["Er war sehr laut.", "Er war zugefroren."],
-				"„Trocken über die Steine“ verrät es: Da ist kein Wasser mehr.",
-			),
-			tap(
-				"open",
-				"„Am Freitag zeigt die Klasse 5b ihr Theaterstück.“ Welche zwei Fragen bleiben offen?",
-				["Welche Klasse spielt?", "Um wie viel Uhr geht es los?", "An welchem Tag ist es?", "Was kostet der Eintritt?"],
-				[1, 3],
-				"Klasse und Tag stehen im Satz. Uhrzeit und Eintritt fehlen.",
-			),
-		],
-	},
+	own: tap(
+		"where",
+		"Welche Stelle beantwortet die Frage „Wo gebe ich mein Buch ab?“",
+		["Dienstag:", "Bücher", "in der Aula", "abgeben."],
+		[2],
+		"„Wo“ fragt nach dem Ort. Der Ort ist die Aula.",
+		"Such einen Ort, keinen Tag.",
+	),
+	bonus: [
+		choice(
+			"dry",
+			"„Der Bach war versiegt. Der Boden darin war staubig und rissig.“\nWas heißt „versiegt“?",
+			"Er führte kein Wasser mehr.",
+			["Er war zugefroren.", "Er war schmutziger als sonst."],
+			"Staubig und rissig wird der Boden nur ohne Wasser. Bei Frost wäre dort Eis, und schmutziges Wasser wäre immer noch nass.",
+			"Lies den zweiten Satz genau. Wie fühlt sich der Boden an?",
+		),
+		tap(
+			"open",
+			"„Am Freitag zeigt die Klasse 5b ihr Theaterstück.“\nWelche zwei Fragen bleiben offen?",
+			[
+				"Welche Klasse spielt?",
+				"Um wie viel Uhr geht es los?",
+				"An welchem Tag ist es?",
+				"Was kostet der Eintritt?",
+			],
+			[1, 3],
+			"Uhrzeit und Eintritt fehlen. Klasse und Tag stehen im Satz: die 5b, am Freitag.",
+			"Leg den Finger auf die Stelle, die antwortet. Bei zwei Fragen gibt es keine.",
+		),
+	],
 };
 
 const textsorten: StudioLesson = {
@@ -279,41 +275,40 @@ const textsorten: StudioLesson = {
 		"In Märchen geschehen Wunder.",
 		"Lies noch einmal die Erklärung zum Gedicht: Was muss sein, was kann sein?",
 	],
-	practice: {
-		1: [
-			choice(
-				"lesson",
-				"Die Krähe prahlt und verliert ihr Futter. Welche Lehre passt?",
-				"Wer nur mit sich angibt, übersieht leicht etwas Wichtiges.",
-				["Krähen fressen gern Nüsse.", "Füchse können nicht fliegen."],
-				"Eine Lehre gilt auch für Menschen. Die beiden anderen Sätze sind Sachinformationen.",
-				"Welcher Satz könnte auch einem Menschen helfen?",
-			),
-		],
-		2: [
-			choice(
-				"both",
-				"Welcher Satz über einen Igel gehört in einen Sachtext?",
-				"Igel suchen ihre Nahrung meistens nachts.",
-				["Der Igel schwor, nie wieder zu lügen.", "Der Igel öffnete die goldene Tür."],
-				"Nur dieser Satz informiert über wirkliche Igel.",
-			),
-			tap(
-				"tale",
-				"Welche zwei Stellen sprechen für ein Märchen?",
-				["Ein Mädchen ging in den Wald.", "Der Brunnen flüsterte ihren Namen.", "Es war kühl.", "Drei Prüfungen musste sie bestehen."],
-				[1, 3],
-				"Ein flüsternder Brunnen ist ein Wunder, und Prüfungen sind typisch für Märchen.",
-			),
-			choice(
-				"poem",
-				"„Regen auf dem Dach. / Ich zähle Tropfen / bis zum Schlaf.“ Ist das ein Gedicht?",
-				"Ja, es hat Verse und ein Bild, auch ohne Reim.",
-				["Nein, denn es reimt sich nicht.", "Nein, denn es ist zu kurz."],
-				"Ein Reim ist möglich, aber nicht nötig. Auch kurze Gedichte sind Gedichte.",
-			),
-		],
-	},
+	own: choice(
+		"lesson",
+		"Die Krähe prahlt und verliert ihr Futter. Welche Lehre passt?",
+		"Wer nur mit sich angibt, übersieht leicht etwas Wichtiges.",
+		["Krähen fressen gern Nüsse.", "Füchse können nicht fliegen."],
+		"Eine Lehre gilt auch für Menschen. Die beiden anderen Sätze sind Sachinformationen.",
+		"Welcher Satz könnte auch einem Menschen helfen?",
+	),
+	bonus: [
+		tap(
+			"strays",
+			"In einen Sachtext über Füchse sind zwei Sätze aus einer Fabel geraten. Welche?",
+			[
+				"Füchse fressen Mäuse und Beeren.",
+				"„Ich bin klüger als ihr alle“, sagte der Fuchs.",
+				"Ihre Jungen kommen im Frühjahr zur Welt.",
+				"Da schämte sich der Fuchs und teilte seine Beute.",
+			],
+			[1, 3],
+			"Ein Fuchs, der prahlt oder sich schämt, verhält sich wie ein Mensch. Das gehört in eine Fabel. Nahrung und Junge beschreiben wirkliche Füchse.",
+			"Wo benimmt sich der Fuchs wie ein Mensch?",
+		),
+		choice(
+			"stag",
+			"„Ein sprechender Hirsch gab der Müllerstochter drei Aufgaben. Als sie alle gelöst hatte, wurde er ein Prinz.“\nWarum ist das eher ein Märchen als eine Fabel?",
+			"Es gibt Prüfungen und eine Verwandlung.",
+			[
+				"Ein Tier spricht, und das gibt es nur im Märchen.",
+				"In einer Fabel kommen nie Menschen vor.",
+			],
+			"Prüfungen und Wunder wie die Verwandlung sind typisch für Märchen. Auch in Fabeln sprechen Tiere, und Menschen können dort ebenfalls vorkommen.",
+			"Welche Merkmale von Märchen kennst du? Such zwei davon im Text.",
+		),
+	],
 };
 
 const klang: StudioLesson = {
@@ -468,41 +463,34 @@ const klang: StudioLesson = {
 		"Reimwörter stehen hier am Ende der Verse.",
 		"Lies die Verse laut: erst „Klack!“, dann „still“.",
 	],
-	practice: {
-		1: [
-			tap(
-				"verse",
-				"„Klack! Ein Kiesel springt und lacht, / dann wird es still in dieser Nacht.“ Tippe die zwei Reimwörter an.",
-				["Klack", "lacht", "still", "Nacht"],
-				[1, 3],
-				"„lacht“ und „Nacht“ klingen vom a an gleich.",
-				"Schau auf die letzten Wörter der beiden Verse.",
-			),
-		],
-		2: [
-			choice(
-				"image",
-				"„Der Wind klopft ans Fenster und will herein.“ Was macht das Bild mit dem Wind?",
-				"Es lässt ihn wie einen Menschen handeln.",
-				["Es nennt seine genaue Geschwindigkeit.", "Es macht ihn zu einem Reimwort."],
-				"Klopfen und hineinwollen, das tun sonst Menschen.",
-			),
-			tap(
-				"sound",
-				"Welche zwei Wörter sind lautmalerisch?",
-				["summen", "blau", "zischen", "Tisch"],
-				[0, 2],
-				"„summen“ klingt wie eine Biene, „zischen“ wie heißer Dampf.",
-			),
-			choice(
-				"effect",
-				"„Alles schläft. / Rumms! / Alles wach.“ Wie wirkt das Wort „Rumms“?",
-				"Es schreckt auf, weil es zuvor ganz ruhig war.",
-				["Es beruhigt.", "Es sorgt für einen Reim."],
-				"Der Gegensatz macht die Wirkung: erst Stille, dann ein lautes Geräusch.",
-			),
-		],
-	},
+	own: tap(
+		"verse",
+		"„Klack! Ein Kiesel springt und lacht,\ndann wird es still in dieser Nacht.“\nTippe die zwei Reimwörter an.",
+		["Klack", "lacht", "still", "Nacht"],
+		[1, 3],
+		"„lacht“ und „Nacht“ klingen vom a an gleich.",
+		"Schau auf die letzten Wörter der beiden Verse.",
+	),
+	bonus: [
+		write(
+			"rhyme",
+			"„Der Regen trommelt auf das Dach.\nKein Kind schläft ein, sie sind noch …“\nWelches Reimwort fehlt?",
+			["wach"],
+			"„Wach“ reimt sich auf „Dach“ und passt zum Sinn: Wer nicht schläft, ist wach.",
+			"Das Wort reimt sich auf „Dach“ und ist das Gegenteil von „schlafend“.",
+		),
+		choice(
+			"effect",
+			"„Alles schläft.\nRumms!\nAlles wach.“\nWie wirkt das Wort „Rumms“?",
+			"Es schreckt auf, weil es zuvor ganz ruhig war.",
+			[
+				"Es beruhigt, weil es allein in einer Zeile steht.",
+				"Es macht die Strophe rund, weil es sich reimt.",
+			],
+			"Der Gegensatz macht die Wirkung: erst Stille, dann ein lautes Geräusch. „Rumms“ reimt sich hier auf kein anderes Wort.",
+			"Lies die drei Zeilen laut. Was passiert bei „Rumms“?",
+		),
+	],
 };
 
 const lesetagebuch: StudioLesson = {
@@ -623,41 +611,35 @@ const lesetagebuch: StudioLesson = {
 		"Such den Satz, in dem jemand sagt, wie er etwas findet.",
 		"Beim Austausch dürfen beide verschiedener Meinung sein.",
 	],
-	practice: {
-		1: [
-			tap(
-				"own",
-				"Tippe die zwei Sätze an, die einen Eindruck zeigen.",
-				["Ich musste laut lachen.", "Der Hund bellt.", "Das Kapitel war mir zu lang.", "Amira geht in den Garten."],
-				[0, 2],
-				"Lachen und „zu lang“ sagen etwas über dich als Leserin oder Leser.",
-				"In welchen Sätzen geht es um dich?",
-			),
-		],
-		2: [
-			choice(
-				"recommend",
-				"Welche Empfehlung ist gut begründet?",
-				"„Lies es, wenn du Tiere magst. Im ersten Kapitel wartet Amira eine Stunde neben dem Hund.“",
-				["„Lies es, es ist einfach super.“", "„Lies es, es hat 180 Seiten.“"],
-				"Die Stelle zeigt, warum das Buch zu Tierfreunden passt.",
-			),
-			choice(
-				"choose",
-				"Du magst kurze, lustige Texte. Wie prüfst du, ob ein Buch passt?",
-				"Ich lese den Klappentext und eine Seite Probe.",
-				["Ich nehme das Buch mit dem schönsten Umschlag.", "Ich zähle die Bilder."],
-				"Erst beim Lesen merkst du, wie erzählt wird und ob es dich zum Lachen bringt.",
-			),
-			choice(
-				"entry",
-				"„Kapitel 3 war spannend.“ Was fehlt diesem Eintrag?",
-				"das Ereignis, das spannend war",
-				["die Farbe des Umschlags", "die Meinung eines anderen Kindes"],
-				"Ohne das Ereignis weißt du später nicht mehr, was dich gefesselt hat.",
-			),
-		],
-	},
+	own: tap(
+		"own",
+		"Tippe die zwei Sätze an, die einen Eindruck zeigen.",
+		["Ich musste laut lachen.", "Der Hund bellt.", "Das Kapitel war mir zu lang.", "Amira geht in den Garten."],
+		[0, 2],
+		"Lachen und „zu lang“ sagen etwas über dich als Leserin oder Leser.",
+		"In welchen Sätzen geht es um dich?",
+	),
+	bonus: [
+		choice(
+			"recommend",
+			"Welche Empfehlung ist gut begründet?",
+			"„Lies es, wenn du Tiere magst. Im ersten Kapitel wartet Amira eine Stunde neben dem Hund.“",
+			[
+				"„Lies es, wenn du Tiere magst. Ich finde das Buch einfach super, und meine Schwester auch.“",
+				"„Lies es, denn am Ende bleibt der Hund für immer bei Amira.“",
+			],
+			"Das Beispiel aus dem ersten Kapitel zeigt, warum das Buch zu Tierfreunden passt. „Einfach super“ ist kein Beispiel, und das Ende verrätst du nicht.",
+			"Eine gute Empfehlung nennt ein Beispiel und verrät nicht das Ende.",
+		),
+		choice(
+			"event",
+			"„Kapitel 3: Ich war richtig aufgeregt, weil es so spannend war.“\nWas fehlt diesem Eintrag?",
+			"das Ereignis, das spannend war",
+			["die Fundstelle, also das Kapitel", "der eigene Eindruck beim Lesen"],
+			"Ohne das Ereignis weißt du später nicht mehr, was dich gefesselt hat. Die Fundstelle „Kapitel 3“ und dein Eindruck stehen schon da.",
+			"Such im Eintrag: Fundstelle, Ereignis, Eindruck. Was findest du nicht?",
+		),
+	],
 };
 
 const sachtext: StudioLesson = {
@@ -788,41 +770,40 @@ const sachtext: StudioLesson = {
 		"Such die Zeile „Donnerstag“ und geh nach rechts.",
 		"Kritisch heißt: Jemand findet etwas nicht gut und sagt, warum.",
 	],
-	practice: {
-		1: [
-			choice(
-				"fun",
-				"„Wenigstens spare ich mir damit die Hanteln.“ Wozu steht der Satz in der Schülerzeitung?",
-				"Er soll zum Schmunzeln bringen.",
-				["Er soll Hanteln verkaufen.", "Er soll den Termin ändern."],
-				"Ein Buch mit 400 Seiten ist schwer. Aus dieser Übertreibung entsteht der Witz.",
-				"Stell dir vor, wie jemand mit dem dicken Buch turnt.",
-			),
-		],
-		2: [
-			tap(
-				"table",
-				"Plan: Montag – Chor – Raum 3. Mittwoch – Theater – Aula. Welche zwei Aussagen stimmen?",
-				["Der Chor singt in Raum 3.", "Das Theater ist am Montag.", "Am Mittwoch ist die Aula belegt.", "Der Chor singt in der Aula."],
-				[0, 2],
-				"Lies jede Zeile für sich: Chor, Montag, Raum 3. Theater, Mittwoch, Aula.",
-			),
-			choice(
-				"purpose",
-				"„Unser Pausenhof hat nur eine einzige Bank. Das reicht nicht für 300 Kinder.“ Welche Absicht hat der Text?",
-				"Er kritisiert etwas und nennt einen Grund.",
-				["Er lädt zu einem Fest ein.", "Er erzählt eine lustige Geschichte."],
-				"„Das reicht nicht“ zeigt die Kritik. Die Zahlen begründen sie.",
-			),
-			choice(
-				"turn",
-				"„Der Büchertausch ist am Dienstag.“ Wie wird daraus eine Aufforderung?",
-				"„Komm am Dienstag und tausch dein Buch!“",
-				["„Am Dienstag findet der Büchertausch statt.“", "„War der Büchertausch am Dienstag?“"],
-				"„Komm“ und „tausch“ sprechen dich direkt an.",
-			),
-		],
-	},
+	own: choice(
+		"fun",
+		"„Wenigstens spare ich mir damit die Hanteln.“\nWozu steht der Satz in der Schülerzeitung?",
+		"Er soll zum Schmunzeln bringen.",
+		["Er soll Hanteln verkaufen.", "Er soll den Termin ändern."],
+		"Ein Buch mit 400 Seiten ist schwer. Aus dieser Übertreibung entsteht der Witz.",
+		"Stell dir vor, wie jemand mit dem dicken Buch turnt.",
+	),
+	bonus: [
+		tap(
+			"rows",
+			"Montag – Chor – Raum\u00a03 – 14\u00a0Uhr\nMittwoch – Theater – Aula – 15\u00a0Uhr\nDonnerstag – Schach – Raum\u00a03 – 15\u00a0Uhr\nWelche zwei Aussagen stimmen?",
+			[
+				"Raum 3 wird an zwei Tagen gebraucht.",
+				"Chor und Schach beginnen zur gleichen Zeit.",
+				"Theater und Schach beginnen zur gleichen Zeit.",
+				"Am Donnerstag ist die Aula belegt.",
+			],
+			[0, 2],
+			"Raum 3 steht bei Montag und bei Donnerstag. Theater und Schach beginnen beide um 15 Uhr, der Chor schon um 14 Uhr. Die Aula ist am Mittwoch belegt.",
+			"Vergleiche die Zeilen miteinander: zuerst die Räume, dann die Uhrzeiten.",
+		),
+		choice(
+			"purpose",
+			"„Unser Pausenhof hat nur eine einzige Bank. Das reicht nicht für 300 Kinder.“\nWelche Absicht hat der Text?",
+			"Er kritisiert etwas und nennt einen Grund.",
+			[
+				"Er informiert nur darüber, wie viele Bänke es gibt.",
+				"Er fordert alle auf, eine Bank zu bauen.",
+			],
+			"„Das reicht nicht“ zeigt die Kritik, und die Zahlen begründen sie. Eine Aufforderung wie „Baut mit!“ steht nicht da.",
+			"Achte auf „nur“ und „reicht nicht“.",
+		),
+	],
 };
 
 const medienwahl: StudioLesson = {
@@ -943,41 +924,38 @@ const medienwahl: StudioLesson = {
 		"Jetzt geht es nicht um Fakten, sondern um einen schönen Abend.",
 		"Denk daran, wie du dich bei schneller Musik fühlst.",
 	],
-	practice: {
-		1: [
-			tap(
-				"criteria",
-				"Welche zwei Angaben helfen dir, wenn du nur 20 Minuten Zeit hast?",
-				["Dauer", "Farbe des Covers", "Beginn", "Name des Senders"],
-				[0, 2],
-				"Dauer und Beginn zeigen, ob das Angebot in deine Zeit passt.",
-				"Es geht um die Zeit.",
-			),
-		],
-		2: [
-			choice(
-				"trailer",
-				"Ein Trailer zeigt nur Explosionen. Im Film geht es um eine Freundschaft. Was lernst du daraus?",
-				"Ein Trailer zeigt ausgewählte Stellen und nicht den ganzen Film.",
-				["Trailer zeigen immer das Ende.", "Filme über Freundschaft sind langweilig."],
-				"Der Trailer soll Lust machen. Eine Inhaltsangabe sagt dir mehr.",
-			),
-			choice(
-				"small",
-				"Deine Schwester ist sechs und mag Tiere. Was schlägst du ihr vor?",
-				"die Zeitschrift gemeinsam ansehen",
-				["das Interview ab 9 Jahren allein hören", "ein Lexikon für Erwachsene"],
-				"Bilder helfen ihr beim Verstehen, und du kannst ihr vorlesen.",
-			),
-			choice(
-				"effect",
-				"„Ich wollte nur kurz schauen, und plötzlich war eine Stunde um.“ Was nimmst du dir für morgen vor?",
-				"Ich lege vorher fest, was ich ansehe und wann Schluss ist.",
-				["Ich schaue morgen einfach schneller.", "Ich schalte den Ton ab."],
-				"Mit einem Ziel und einem Ende entscheidest du selbst.",
-			),
-		],
-	},
+	own: tap(
+		"criteria",
+		"Welche zwei Angaben helfen dir, wenn du nur 20 Minuten Zeit hast?",
+		["Dauer", "Farbe des Covers", "Beginn", "Name des Senders"],
+		[0, 2],
+		"Dauer und Beginn zeigen, ob das Angebot in deine Zeit passt.",
+		"Es geht um die Zeit.",
+	),
+	bonus: [
+		choice(
+			"bedtime",
+			"Deine Schwester ist sechs, mag Tiere und geht um halb acht ins Bett. Was schlägst du für heute Abend vor?",
+			"die Zeitschrift mit Bildern und Quiz",
+			[
+				"den Film ab 6 Jahren, Beginn 19 Uhr, Dauer 65 Minuten",
+				"das Interview ab 9 Jahren, Dauer 7 Minuten",
+			],
+			"Die Zeitschrift könnt ihr vor dem Schlafen ansehen. Der Film endet erst um 20:05 Uhr, und das Interview ist für ältere Kinder gemacht.",
+			"Prüfe bei jedem Angebot zwei Dinge: das Alter und das Ende.",
+		),
+		choice(
+			"trailer",
+			"Ein Trailer zeigt nur Explosionen. Im Film geht es um eine Freundschaft. Was lernst du daraus?",
+			"Ein Trailer zeigt ausgewählte Stellen und nicht den ganzen Film.",
+			[
+				"Ein Trailer fasst immer die ganze Handlung vom Anfang bis zum Ende zusammen.",
+				"Ein Film mit Explosionen kann nicht von Freundschaft handeln.",
+			],
+			"Der Trailer soll Lust machen und zeigt nur ausgesuchte Stellen. Worum es geht, sagt dir eher eine Inhaltsangabe.",
+			"Wozu wird ein Trailer gemacht?",
+		),
+	],
 };
 
 const recherche: StudioLesson = {
@@ -1094,41 +1072,38 @@ const recherche: StudioLesson = {
 		"Gute Suchwörter stammen aus deiner Frage.",
 		"An Feiertagen gilt oft etwas Besonderes. Wer weiß das zuerst?",
 	],
-	practice: {
-		1: [
-			tap(
-				"date",
-				"Welche zwei Angaben brauchst du, um einen Treffer zu prüfen?",
-				["wer ihn geschrieben hat", "wie bunt die Seite ist", "von wann er ist", "wie lang er ist"],
-				[0, 2],
-				"Verfasser und Datum zeigen, ob du der Angabe trauen kannst.",
-				"Denk an die beiden Prüffragen.",
-			),
-		],
-		2: [
-			choice(
-				"conflict",
-				"Zwei Seiten nennen verschiedene Zeiten für das Schulfest: der Elternbrief von gestern und ein Beitrag aus dem letzten Jahr. Was gilt?",
-				"der Elternbrief, denn er ist aktuell und kommt von der Schule",
-				["der ältere Beitrag, denn er stand zuerst da", "die Zeit genau in der Mitte"],
-				"Neuer und zuständig: Beides spricht für den Elternbrief.",
-			),
-			choice(
-				"igel",
-				"„Welche Igelart lebt bei uns?“ Wo fängst du in der Bücherei an?",
-				"im Tierlexikon unter „Igel“",
-				["in einem Märchenbuch mit einem Igel", "in der Zeitung von heute"],
-				"Ein Lexikon informiert über wirkliche Tiere und ist nach Stichwörtern geordnet.",
-			),
-			tap(
-				"keywords",
-				"„Wie alt kann eine Schildkröte werden?“ Welche zwei Suchwörter nimmst du?",
-				["Schildkröte", "kann", "Alter", "eine"],
-				[0, 2],
-				"Tier und Thema reichen. „kann“ und „eine“ stehen in fast jedem Text.",
-			),
-		],
-	},
+	own: tap(
+		"date",
+		"Welche zwei Angaben brauchst du, um einen Treffer zu prüfen?",
+		["wer ihn geschrieben hat", "wie bunt die Seite ist", "von wann er ist", "wie lang er ist"],
+		[0, 2],
+		"Verfasser und Datum zeigen, ob du der Angabe trauen kannst.",
+		"Denk an die beiden Prüffragen.",
+	),
+	bonus: [
+		choice(
+			"three",
+			"Wann beginnt das Schulfest? Du findest drei Angaben. Worauf verlässt du dich?",
+			"Elternbrief der Schule von gestern: 15 Uhr",
+			[
+				"Internetseite der Schule vom letzten Jahr: 14 Uhr",
+				"Klassenchat von heute: „Ich glaube, um 16 Uhr.“",
+			],
+			"Der Elternbrief ist neu und kommt von der Schule. Die Internetseite ist veraltet, und im Chat vermutet nur jemand etwas.",
+			"Stell beide Prüffragen: Wer sagt das? Und von wann ist es?",
+		),
+		choice(
+			"trace",
+			"Du hast im Lexikon etwas über Igel gefunden. Mit welcher Notiz können andere die Stelle nachprüfen?",
+			"„Das große Tierlexikon“, Seite 42, Stichwort „Igel“",
+			[
+				"ein dickes Buch über Tiere, Stadtbücherei, zweites Regal",
+				"Tierlexikon, hat viele Fotos",
+			],
+			"Mit Titel, Seite und Stichwort findet jeder die Stelle wieder. In einem Regal stehen viele dicke Bücher, und Lexika mit Fotos gibt es viele.",
+			"Stell dir vor, du sollst die Stelle in fünf Minuten wiederfinden.",
+		),
+	],
 };
 
 const medienzeit: StudioLesson = {
@@ -1260,41 +1235,36 @@ const medienzeit: StudioLesson = {
 		"„Nacheinander“ heißt: Du zählst zusammen.",
 		"Was war am Montag das Problem? Schau auf das Heft.",
 	],
-	practice: {
-		1: [
-			choice(
-				"same",
-				"Mira hört 30 Minuten Musik und malt dabei. Wie viel Zeit ist vergangen?",
-				"30 Minuten",
-				["60 Minuten", "15 Minuten"],
-				"Beides passiert gleichzeitig. Du zählst die Zeit nur einmal.",
-				"Achte auf das Wort „dabei“.",
-			),
-		],
-		2: [
-			tap(
-				"rule",
-				"Welche zwei Regeln kannst du am Abend prüfen?",
-				["Ich höre um 18 Uhr auf.", "Ich nutze weniger.", "Nach jedem Video mache ich eine Pause.", "Ich passe irgendwie auf."],
-				[0, 2],
-				"Uhrzeit und Pause kann man nachprüfen. „Weniger“ und „irgendwie“ sind zu ungenau.",
-			),
-			choice(
-				"purpose",
-				"Jo schaut 20 Minuten ein Video, um Origami zu falten. Lina schaut 20 Minuten, weil ihr langweilig ist. Was vergleichst du?",
-				"den Zweck und wie es beiden danach geht",
-				["nur die Minuten, denn die sind gleich", "welches Kind besser ist"],
-				"Gleiche Zeit, anderer Zweck. Ein Protokoll bewertet keine Kinder.",
-			),
-			choice(
-				"tired",
-				"Im Protokoll steht dreimal: „Film bis 21:30 Uhr, morgens müde.“ Welche Änderung passt?",
-				"früher anfangen und um 20 Uhr aufhören",
-				["am Morgen einen Film schauen", "den Film ohne Ton ansehen"],
-				"Das Problem ist die späte Uhrzeit. Genau dort setzt die Änderung an.",
-			),
-		],
-	},
+	own: choice(
+		"same",
+		"Mira hört 30 Minuten Musik und malt dabei. Wie viel Zeit ist vergangen?",
+		"30 Minuten",
+		["60 Minuten", "15 Minuten"],
+		"Beides passiert gleichzeitig. Du zählst die Zeit nur einmal.",
+		"Achte auf das Wort „dabei“.",
+	),
+	bonus: [
+		write(
+			"minutes",
+			"Lina hört 15 Minuten eine Geschichte.\nDanach spielt sie 40 Minuten am Tablet.\nBeim Spielen läuft 20 Minuten Musik.\nWie viele Minuten sind insgesamt vergangen?",
+			["55", "55 Minuten", "55 min", "55 Min"],
+			"15 + 40 = 55 Minuten. Die Musik läuft während des Spielens und kommt nicht dazu.",
+			"Was geschieht nacheinander, was gleichzeitig? Gleichzeitiges zählst du nur einmal.",
+		),
+		tap(
+			"rule",
+			"Welche zwei Regeln kannst du am Abend prüfen?",
+			[
+				"Ich höre um 18 Uhr auf.",
+				"Ich nutze weniger.",
+				"Nach jedem Video mache ich eine Pause.",
+				"Ich passe besser auf.",
+			],
+			[0, 2],
+			"18 Uhr und die Pause nach jedem Video kann man nachprüfen. „Weniger“ und „besser“ sind zu ungenau.",
+			"Bei welcher Regel kann jemand klar „ja“ oder „nein“ sagen?",
+		),
+	],
 };
 
 const chat: StudioLesson = {
@@ -1413,41 +1383,38 @@ const chat: StudioLesson = {
 		"Welche Antwort würde dir an Jos Stelle helfen?",
 		"Mehrdeutig heißt: Man kann es verschieden verstehen.",
 	],
-	practice: {
-		1: [
-			choice(
-				"clear",
-				"Emre schreibt: „Na super.“ Du weißt nicht, wie er das meint. Was schreibst du?",
-				"„Freust du dich oder ärgerst du dich?“",
-				["„Dann lass es halt!“", "„Du bist immer so gemein.“"],
-				"Die Frage klärt, was gemeint ist. Die anderen Antworten machen gleich einen Streit daraus.",
-				"Frag nach, statt zu raten.",
-			),
-		],
-		2: [
-			choice(
-				"witness",
-				"In der Gruppe wird Lina jeden Tag ausgelacht. Was hilft ihr am meisten?",
-				"nicht mitmachen, ihr schreiben und eine erwachsene Person einweihen",
-				["die Gruppe stumm schalten und nichts sagen", "genauso gemein zurückschreiben"],
-				"Lina braucht Unterstützung. Hilfe holen ist kein Petzen.",
-			),
-			tap(
-				"teacher",
-				"„Hey, wann ist die Probe, brauch das schnell.“ Was fehlt in der Nachricht an die Lehrerin?",
-				["eine Anrede mit Namen", "ein lustiges Bild", "ein Gruß am Ende", "drei Ausrufezeichen"],
-				[0, 2],
-				"Anrede und Gruß gehören dazu. Dann klingt auch die Frage freundlich.",
-			),
-			choice(
-				"group",
-				"Vom Klassenfest gibt es ein Gruppenfoto mit acht Kindern. Du willst es in den Chat stellen. Was machst du zuerst?",
-				"alle fragen, die darauf zu sehen sind",
-				["die Kinder fragen, die ich mag", "es posten und abwarten, ob sich jemand beschwert"],
-				"Jedes Kind auf dem Foto entscheidet für sich selbst.",
-			),
-		],
-	},
+	own: choice(
+		"clear",
+		"Emre schreibt: „Na super.“ Du weißt nicht, wie er das meint. Was schreibst du?",
+		"„Freust du dich oder ärgerst du dich?“",
+		["„Dann lass es halt!“", "„Du bist immer so gemein.“"],
+		"Die Frage klärt, was gemeint ist. Die anderen Antworten machen gleich einen Streit daraus.",
+		"Frag nach, statt zu raten.",
+	),
+	bonus: [
+		choice(
+			"witness",
+			"In der Gruppe wird Lina jeden Tag ausgelacht. Was hilft ihr am meisten?",
+			"ihr beistehen und eine erwachsene Person einweihen",
+			[
+				"die Gruppe verlassen und niemandem davon erzählen",
+				"den anderen genauso gemein antworten",
+			],
+			"Lina braucht Unterstützung, und Hilfe holen ist kein Petzen. Wer schweigt oder gemein antwortet, beendet den Angriff nicht.",
+			"Lina soll nicht allein bleiben. Wer kann den Angriff beenden?",
+		),
+		choice(
+			"seven",
+			"Du willst ein Gruppenfoto mit acht Kindern in den Chat stellen. Sieben sind einverstanden, Lina nicht. Was machst du?",
+			"Ich stelle dieses Foto nicht in den Chat.",
+			[
+				"Ich stelle es hinein, denn die Mehrheit ist dafür.",
+				"Ich stelle es hinein und nenne Linas Namen nicht.",
+			],
+			"Jedes Kind entscheidet selbst über sein Bild. Eine Mehrheit kann das nicht für Lina tun, und auch ohne Namen erkennt man sie.",
+			"Wer entscheidet über Linas Bild?",
+		),
+	],
 };
 
 const werbung: StudioLesson = {
@@ -1584,41 +1551,35 @@ const werbung: StudioLesson = {
 		"Aufwerten heißt: etwas besser klingen lassen.",
 		"Was siehst du als Erstes, wenn du die Anzeige anschaust?",
 	],
-	practice: {
-		1: [
-			tap(
-				"adj",
-				"„Der weltbeste Rucksack: 20 Liter, zwei Fächer, einfach magisch!“ Welche zwei Teile sind Glitzer?",
-				["weltbeste", "20 Liter", "zwei Fächer", "einfach magisch"],
-				[0, 3],
-				"Liter und Fächer kannst du nachprüfen. „Weltbeste“ und „magisch“ nicht.",
-				"Was kannst du messen oder zählen? Das ist kein Glitzer.",
-			),
-		],
-		2: [
-			choice(
-				"star",
-				"In einer Anzeige trinkt eine berühmte Sportlerin Saft. Was soll das bewirken?",
-				"Du sollst den Saft mit ihrem Erfolg verbinden.",
-				["Es beweist, dass der Saft schnell macht.", "Es zeigt, wie viel Obst im Saft ist."],
-				"Das Gefühl springt vom Star auf das Produkt über. Ein Beweis ist das nicht.",
-			),
-			choice(
-				"honest",
-				"Du wirbst ehrlich für ein Heft. Welcher Satz enthält ein Adjektiv und eine prüfbare Angabe?",
-				"„Ein praktisches Heft mit 32 linierten Seiten.“",
-				["„Das Heft, das dein Leben verändert.“", "„Kauf es, kauf es, kauf es!“"],
-				"„Praktisch“ wirbt, und die 32 Seiten kann jeder nachzählen.",
-			),
-			choice(
-				"free",
-				"„Nur noch heute!“ steht über einem Angebot. Was ist der Trick?",
-				"Du sollst dich schnell entscheiden, ohne nachzudenken.",
-				["Du sollst dir viel Zeit lassen.", "Du sollst den Preis vergleichen."],
-				"Zeitdruck verhindert, dass du in Ruhe prüfst.",
-			),
-		],
-	},
+	own: tap(
+		"adj",
+		"„Der weltbeste Rucksack: 20 Liter, zwei Fächer, einfach magisch!“\nWelche zwei Teile sind Glitzer?",
+		["weltbeste", "20 Liter", "zwei Fächer", "einfach magisch"],
+		[0, 3],
+		"Liter und Fächer kannst du nachprüfen. „Weltbeste“ und „magisch“ nicht.",
+		"Was kannst du messen oder zählen? Das ist kein Glitzer.",
+	),
+	bonus: [
+		choice(
+			"star",
+			"In einer Anzeige trinkt eine berühmte Sportlerin Saft. Was soll das bewirken?",
+			"Du sollst den Saft mit ihrem Erfolg verbinden.",
+			[
+				"Es beweist, dass der Saft beim Sport schnell macht.",
+				"Es zeigt, wie viel Obst im Saft ist.",
+			],
+			"Das gute Gefühl springt vom Star auf das Produkt über. Ein Beweis ist das nicht, und über das Obst erfährst du nichts.",
+			"Was weißt du nach dem Bild wirklich über den Saft? Und was fühlst du?",
+		),
+		choice(
+			"honest",
+			"Du wirbst ehrlich für ein Heft. Welcher Satz enthält ein lobendes Adjektiv und eine prüfbare Angabe?",
+			"„Ein praktisches Heft mit 32 Seiten.“",
+			["„Ein tolles Heft, einfach einzigartig.“", "„Ein Heft mit 32 Seiten und Rand.“"],
+			"„Praktisch“ lobt das Heft, und die 32 Seiten kann jeder nachzählen. Den anderen Sätzen fehlt entweder die prüfbare Angabe oder das Adjektiv.",
+			"Such in jedem Satz beides: ein Lob und etwas zum Nachzählen.",
+		),
+	],
 };
 
 const realitaet: StudioLesson = {
@@ -1737,41 +1698,38 @@ const realitaet: StudioLesson = {
 		"Möglich heißt: Es könnte so geschehen.",
 		"Eine Serie erzählt etwas. Wer gibt dir eine sichere Auskunft?",
 	],
-	practice: {
-		1: [
-			tap(
-				"fiction",
-				"Welche zwei Teile sind erfunden?",
-				["ein Zirkus in der Stadt", "ein Elefant, der rechnen und reden kann", "Popcorn am Eingang", "ein Zelt, das nachts davonläuft"],
-				[1, 3],
-				"Zirkus und Popcorn gibt es wirklich. Reden kann kein Elefant, und Zelte laufen nicht.",
-				"Such, was in Wirklichkeit niemand tun kann.",
-			),
-		],
-		2: [
-			choice(
-				"photo",
-				"Du siehst ein Bild: Ein Hai schwimmt durch eine Einkaufsstraße. Es sieht echt aus. Was denkst du?",
-				"Das Bild kann gemacht sein. Ich prüfe, woher es kommt.",
-				["Es sieht echt aus, also stimmt es.", "Haie gibt es gar nicht."],
-				"Bilder lassen sich verändern. Haie gibt es, aber die Quelle musst du prüfen.",
-			),
-			choice(
-				"mix",
-				"„In München steht ein Turm. Um Mitternacht steigt er von seinem Sockel und tanzt.“ Was stimmt?",
-				"Der Ort ist möglich, das Tanzen ist erfunden.",
-				["Alles ist erfunden, auch München.", "Alles ist möglich, denn München gibt es."],
-				"Prüfe jeden Teil einzeln: Stadt und Turm können echt sein, das Tanzen nicht.",
-			),
-			choice(
-				"unknown",
-				"„In dieser Bücherei stehen 40 000 Bücher.“ In welches Fach gehört der Satz?",
-				"nachprüfen, denn die Zahl könnte stimmen",
-				["erfunden, denn die Zahl ist groß", "möglich, also ist sie wahr"],
-				"Möglich heißt noch nicht wahr. Die Bücherei kennt die richtige Zahl.",
-			),
-		],
-	},
+	own: tap(
+		"fiction",
+		"Welche zwei Teile sind erfunden?",
+		["ein Zirkus in der Stadt", "ein Elefant, der rechnen und reden kann", "Popcorn am Eingang", "ein Zelt, das nachts davonläuft"],
+		[1, 3],
+		"Zirkus und Popcorn gibt es wirklich. Reden kann kein Elefant, und Zelte laufen nicht.",
+		"Such, was in Wirklichkeit niemand tun kann.",
+	),
+	bonus: [
+		choice(
+			"photo",
+			"Du siehst ein Bild: Ein Hai schwimmt durch eine Einkaufsstraße. Es sieht echt aus. Was denkst du?",
+			"Das Bild kann gemacht sein. Ich prüfe, woher es kommt.",
+			[
+				"Es sieht echt aus, also ist es so passiert.",
+				"Haie gibt es wirklich, also stimmt bestimmt auch das Bild.",
+			],
+			"Bilder lassen sich verändern. Dass es Haie gibt, beweist noch nicht, dass dieser Hai dort war.",
+			"Was beweist ein Bild, das echt aussieht?",
+		),
+		choice(
+			"unknown",
+			"„In dieser Bücherei stehen 40 000 Bücher.“\nIn welches Fach gehört der Satz?",
+			"nachprüfen, denn die Zahl könnte stimmen",
+			[
+				"erfunden, denn die Zahl ist viel zu groß",
+				"wahr, denn so viele Bücher sind möglich",
+			],
+			"Möglich heißt noch nicht wahr, und groß heißt nicht erfunden. Die Bücherei kennt die richtige Zahl.",
+			"Ist etwas schon wahr, nur weil es möglich ist?",
+		),
+	],
 };
 
 const hoerspiel: StudioLesson = {
@@ -1902,41 +1860,35 @@ const hoerspiel: StudioLesson = {
 		"Lies dir beide Tonpläne leise vor.",
 		"Konkret heißt: Man weiß, welche Stelle gemeint ist.",
 	],
-	practice: {
-		1: [
-			tap(
-				"tension",
-				"Welche zwei Mittel machen eine Kellerszene spannender?",
-				["ein tropfender Wasserhahn", "ein fröhliches Lied", "eine Pause vor dem Lichtschalter", "lautes Kichern"],
-				[0, 2],
-				"Einzelne Tropfen und eine Pause lassen die Zuhörenden lauschen.",
-				"Was macht die Szene leise und unsicher?",
-			),
-		],
-		2: [
-			choice(
-				"print",
-				"Im Hörspiel hört man: „Hui, platsch, brrr!“ Wie sagst du es in einem Buch?",
-				"„Lina sprang vom Steg ins eiskalte Wasser.“",
-				["„Lina machte ein Geräusch.“", "„Hui, platsch, brrr!“ genügt."],
-				"Im Buch müssen Wörter den Ort und die Handlung zeigen.",
-			),
-			choice(
-				"voice",
-				"Der Satz „Du bist ja schon da“ soll enttäuscht klingen. Welche Anweisung passt?",
-				"langsam sprechen und am Ende leiser werden",
-				["hoch und schnell sprechen", "den Satz singen"],
-				"Eine Stimme, die absinkt, klingt nicht nach Freude.",
-			),
-			choice(
-				"order",
-				"Schritte – ? – „Miau“. Womit wird die Szene komisch statt unheimlich?",
-				"mit einem lauten Niesen",
-				["mit langer Stille", "mit leisem Knarren"],
-				"Das Niesen überrascht und passt nicht zum Schleichen. Darüber lacht man.",
-			),
-		],
-	},
+	own: tap(
+		"tension",
+		"Welche zwei Mittel machen eine Kellerszene spannender?",
+		["ein tropfender Wasserhahn", "ein fröhliches Lied", "eine Pause vor dem Lichtschalter", "lautes Kichern"],
+		[0, 2],
+		"Einzelne Tropfen und eine Pause lassen die Zuhörenden lauschen.",
+		"Was macht die Szene leise und unsicher?",
+	),
+	bonus: [
+		choice(
+			"print",
+			"Im Hörspiel hört man: „Hui, platsch, brrr!“ Wie sagst du es in einem Buch?",
+			"„Lina sprang vom Steg ins eiskalte Wasser.“",
+			[
+				"„Lina machte drei laute Geräusche.“",
+				"„Lina war mit ihrer Familie am See, und es war schön.“",
+			],
+			"Im Buch müssen Wörter zeigen, was man im Hörspiel hört: den Sprung, das Wasser und die Kälte.",
+			"Was passiert bei „hui“, was bei „platsch“ und was bei „brrr“?",
+		),
+		choice(
+			"voice",
+			"Der Satz „Du bist ja schon da“ soll enttäuscht klingen. Welche Anweisung passt?",
+			"langsam sprechen und am Ende leiser werden",
+			["hoch und schnell sprechen und dabei lächeln", "das Wort „schon“ jubeln"],
+			"Eine Stimme, die langsamer und leiser wird, klingt nicht nach Freude. Hoch, schnell oder jubelnd klingt sie begeistert.",
+			"Sprich den Satz laut, als hättest du dich auf jemand anderen gefreut.",
+		),
+	],
 };
 
 export const LESEN = [

@@ -10,7 +10,7 @@ import {
 	wordMachine,
 } from "../scenes/korrektorat";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, tap } from "./make";
+import { c, choice, mark, mixer, place, tap, write } from "./make";
 
 const sprachwahl: StudioLesson = {
 	id: "d5-sprachwahl",
@@ -141,41 +141,34 @@ const sprachwahl: StudioLesson = {
 		"Was muss man wissen, um hinzufinden?",
 		"Schließ die Augen. Was siehst du bei diesem Satz?",
 	],
-	practice: {
-		1: [
-			tap(
-				"fillers",
-				"„Also, ähm, die Bücher liegen, halt, im Regal.“ Welche Teile lässt du beim Schreiben weg?",
-				["Also, ähm,", "die Bücher", "liegen,", "halt,", "im Regal."],
-				[0, 3],
-				"„Also, ähm“ und „halt“ sind Füllwörter. Übrig bleibt: „Die Bücher liegen im Regal.“",
-				"Such die Wörter, die nur eine Pause füllen.",
-			),
-		],
-		2: [
-			choice(
-				"head",
-				"Du schreibst der Schulleitung wegen des Windes am Fenster. Welcher Satz passt?",
-				"„Bei starkem Wind schlägt das Fenster in Raum 12 zu.“",
-				["„Boah, das Fenster knallt voll!“", "„Der Wind heulte wie ein hungriger Wolf.“"],
-				"Die Schulleitung braucht eine klare Mitteilung mit Ort und Problem.",
-			),
-			choice(
-				"compare",
-				"Welcher Vergleich macht den Wind in einer Erzählung am anschaulichsten?",
-				"„Der Wind zerrte am Vorhang wie ein ungeduldiger Hund an der Leine.“",
-				["„Der Wind war wie Wind.“", "„Der Wind war sehr stark.“"],
-				"Man spürt das Ziehen und Zerren. Die anderen Sätze zeigen kein Bild.",
-			),
-			choice(
-				"word",
-				"Im Sachbuch steht: „Die Pfütze verdunstet in der Sonne.“ Du kennst das Wort nicht. Was tust du?",
-				"Ich schaue auf den Satz und schlage das Wort nach.",
-				["Ich lasse das Wort einfach weg.", "Ich denke mir eine Bedeutung aus."],
-				"Die Sonne ist schon ein Hinweis. Das Nachschlagewerk gibt dir Sicherheit.",
-			),
-		],
-	},
+	own: tap(
+		"fillers",
+		"„Also, ähm, die Bücher liegen, halt, im Regal.“\nWelche Teile lässt du beim Schreiben weg?",
+		["Also, ähm,", "die Bücher", "liegen,", "halt,", "im Regal."],
+		[0, 3],
+		"„Also, ähm“ und „halt“ sind Füllwörter. Übrig bleibt: „Die Bücher liegen im Regal.“",
+		"Such die Wörter, die nur eine Pause füllen.",
+	),
+	bonus: [
+		choice(
+			"head",
+			"Du schreibst der Schulleitung wegen des Windes am Fenster. Welcher Satz passt?",
+			"„Bei starkem Wind schlägt das Fenster in Raum 12 zu.“",
+			[
+				"„In Raum 12 ist irgendwas mit dem Fenster, und das nervt.“",
+				"„Der Wind heulte wie ein hungriger Wolf am Fenster.“",
+			],
+			"Die Schulleitung braucht eine klare Mitteilung mit Ort und Problem. „Irgendwas“ ist zu ungenau, und der Vergleich passt in eine Erzählung.",
+			"Was muss die Schulleitung wissen, um zu helfen?",
+		),
+		write(
+			"term",
+			"Eine Pfütze wird in der Sonne nach und nach gasförmig. Ergänze das Fachwort: „Das Wasser …“",
+			["verdunstet", "Das Wasser verdunstet.", "Das Wasser verdunstet"],
+			"„Das Wasser verdunstet“ sagt genau, was geschieht: Es wird nach und nach gasförmig. „Das Wasser geht weg“ wäre zu ungenau.",
+			"Das Fachwort beginnt mit „ver-“.",
+		),
+	],
 };
 
 const wortarten: StudioLesson = {
@@ -338,41 +331,31 @@ const wortarten: StudioLesson = {
 		"Frag: Was macht die Katze?",
 		"Such das Wort, das du durch „die Katze“ ersetzen kannst.",
 	],
-	practice: {
-		1: [
-			tap(
-				"nouns",
-				"Tippe die beiden Nomen an.",
-				["Der", "Hund", "holt", "den", "nassen", "Ball."],
-				[1, 5],
-				"„Hund“ und „Ball“ haben einen Artikel: „der Hund“, „der Ball“.",
-				"Vor welche Wörter passt „der“, „die“ oder „das“?",
-			),
-		],
-		2: [
-			choice(
-				"sort",
-				"„Unser alter Hund schnarcht.“ Welche Reihenfolge stimmt?",
-				"Possessivpronomen, Adjektiv, Nomen, Verb",
-				["Personalpronomen, Adjektiv, Nomen, Verb", "Artikel, Verb, Nomen, Adjektiv"],
-				"„Unser“ zeigt, wem der Hund gehört. „Alter“ beschreibt ihn, „schnarcht“ sagt, was er tut.",
-			),
-			choice(
-				"idea",
-				"Warum ist „Mut“ ein Nomen, obwohl man Mut nicht anfassen kann?",
-				"Es benennt einen Gedanken oder ein Gefühl: „der Mut“.",
-				["Es beschreibt, wie jemand ist.", "Es sagt, was jemand tut."],
-				"Auch Gedanken und Gefühle bekommen Namen. Das Adjektiv dazu heißt „mutig“.",
-			),
-			tap(
-				"wordkind",
-				"Tippe das Adjektiv und das Verb an.",
-				["Meine", "wilde", "Katze", "jagt", "sie."],
-				[1, 3],
-				"„Wilde“ beschreibt die Katze, „jagt“ sagt, was sie tut.",
-			),
-		],
-	},
+	own: tap(
+		"nouns",
+		"Tippe die beiden Nomen an.",
+		["Der", "Hund", "holt", "den", "nassen", "Ball."],
+		[1, 5],
+		"„Hund“ und „Ball“ haben einen Artikel: „der Hund“, „der Ball“.",
+		"Vor welche Wörter passt „der“, „die“ oder „das“?",
+	),
+	bonus: [
+		choice(
+			"sort",
+			"„Unser alter Hund schnarcht.“\nWelche Reihenfolge stimmt?",
+			"Possessivpronomen, Adjektiv, Nomen, Verb",
+			["Personalpronomen, Adjektiv, Nomen, Verb", "Artikel, Verb, Nomen, Adjektiv"],
+			"„Unser“ zeigt, wem der Hund gehört. „Alter“ beschreibt ihn, „Hund“ ist das Nomen, und „schnarcht“ sagt, was er tut.",
+			"Fang mit „unser“ an: Steht es für jemanden, oder zeigt es, wem etwas gehört?",
+		),
+		write(
+			"replace",
+			"„Der Hund sucht den Ball.“\nErsetze beide Nomen mit ihren Artikeln durch Personalpronomen.",
+			["Er sucht ihn."],
+			"„Er“ steht für „der Hund“ und „ihn“ für „den Ball“. Der Satz heißt: „Er sucht ihn.“",
+			"Wer sucht? Beginne mit „Er“. Welches kurze Wort steht für „den Ball“?",
+		),
+	],
 };
 
 const faelle: StudioLesson = {
@@ -502,41 +485,31 @@ const faelle: StudioLesson = {
 		"Frag nach dem Besitzer: … Napf?",
 		"Frag: Was füllt das Kind?",
 	],
-	practice: {
-		1: [
-			choice(
-				"help",
-				"„Lina hilft dem Bruder.“ Mit welcher Frage findest du „dem Bruder“?",
-				"Wem hilft Lina?",
-				["Wen hilft Lina?", "Wessen hilft Lina?"],
-				"„Helfen“ verlangt den Dativ: Wem hilft Lina? Dem Bruder.",
-				"Achte auf den Artikel „dem“.",
-			),
-		],
-		2: [
-			tap(
-				"dative",
-				"„Die Lehrerin leiht der Schülerin das Buch der Freundin.“ Tippe die Gruppe im Dativ an.",
-				["Die Lehrerin", "leiht", "der Schülerin", "das Buch", "der Freundin."],
-				[2],
-				"Wem leiht sie es? Der Schülerin (dem Schüler). „Der Freundin“ ist ein Genitiv: Wessen Buch?",
-			),
-			choice(
-				"bag",
-				"„Das Kind trägt die Tasche.“ Mit dem Hunde-Trick heißt es: „Das Kind trägt …“",
-				"den Hund, also Akkusativ",
-				["dem Hund, also Dativ", "der Hund, also Nominativ"],
-				"Wen oder was trägt das Kind? Den Hund. Also steht „die Tasche“ im Akkusativ.",
-			),
-			choice(
-				"follow",
-				"„Die Katze folgt der Maus.“ In welchem Fall steht „der Maus“?",
-				"Dativ, denn: Wem folgt sie?",
-				["Nominativ, denn: Wer folgt?", "Genitiv, denn: Wessen folgt sie?"],
-				"Ersatzprobe: „Die Katze folgt dem Hund.“ An „dem“ erkennst du den Dativ.",
-			),
-		],
-	},
+	own: choice(
+		"help",
+		"„Lina hilft dem Bruder.“\nMit welcher Frage findest du „dem Bruder“?",
+		"Wem hilft Lina?",
+		["Wen hilft Lina?", "Wessen hilft Lina?"],
+		"„Helfen“ verlangt den Dativ: Wem hilft Lina? Dem Bruder.",
+		"Achte auf den Artikel „dem“.",
+	),
+	bonus: [
+		tap(
+			"dative",
+			"„Die Lehrerin leiht der Schülerin das Buch der Freundin.“\nTippe die Gruppe im Dativ an.",
+			["Die Lehrerin", "leiht", "der Schülerin", "das Buch", "der Freundin."],
+			[2],
+			"Wem leiht sie es? Der Schülerin (dem Schüler). „Der Freundin“ ist ein Genitiv: Wessen Buch?",
+			"Frag im ganzen Satz: Wem leiht die Lehrerin das Buch?",
+		),
+		write(
+			"dogtrick",
+			"„Die Katze folgt der Maus.“\nMach den Hunde-Trick: Ersetze „der Maus“ durch den Hund und schreib den Satz auf.",
+			["Die Katze folgt dem Hund."],
+			"Es heißt „dem Hund“. An „dem“ erkennst du den Dativ, also steht auch „der Maus“ im Dativ: Wem folgt sie?",
+			"Sprich den Satz laut. Heißt es „der“, „des“, „dem“ oder „den Hund“?",
+		),
+	],
 };
 
 const pronomen: StudioLesson = {
@@ -645,41 +618,32 @@ const pronomen: StudioLesson = {
 		"Es geht um Miras eigenes Heft.",
 		"Wem hilft Jo? Wen sieht Jo? Hier brauchst du „Wem?“.",
 	],
-	practice: {
-		1: [
-			tap(
-				"both",
-				"Tippe die zwei Personalpronomen an.",
-				["Wir", "suchen", "deinen", "Hund.", "Hast", "du", "Leckerli?"],
-				[0, 5],
-				"„Wir“ und „du“ stehen für Personen. „Deinen“ zeigt, wem der Hund gehört.",
-				"Welche Wörter stehen für jemanden?",
-			),
-		],
-		2: [
-			choice(
-				"clear",
-				"„Nuri leiht Tom sein Lineal.“ Das Lineal gehört Nuri. Welche Fassung ist eindeutig?",
-				"„Nuri leiht Tom das eigene Lineal.“",
-				["„Er leiht ihm sein Lineal.“", "„Nuri leiht ihm seins.“"],
-				"„Das eigene“ bezieht sich auf Nuri. In den anderen Sätzen bleibt offen, wem das Lineal gehört.",
-			),
-			choice(
-				"case",
-				"„Amira ist krank. Ich besuche … und bringe … Suppe.“",
-				"sie – ihr",
-				["ihr – sie", "sie – sie"],
-				"Wen besuche ich? Sie. Wem bringe ich Suppe? Ihr.",
-			),
-			choice(
-				"form",
-				"Welches Wort zeigt auf etwas Bestimmtes?",
-				"„Dieses Buch suche ich.“ → dieses",
-				["„Mein Buch ist weg.“ → mein", "„Ich lese gern.“ → ich"],
-				"„Dieses“ ist ein Demonstrativpronomen. „Mein“ zeigt Zugehörigkeit, „ich“ steht für eine Person.",
-			),
-		],
-	},
+	own: tap(
+		"both",
+		"Tippe die zwei Personalpronomen an.",
+		["Wir", "suchen", "deinen", "Hund.", "Hast", "du", "Leckerli?"],
+		[0, 5],
+		"„Wir“ und „du“ stehen für Personen. „Deinen“ zeigt, wem der Hund gehört.",
+		"Welche Wörter stehen für jemanden?",
+	),
+	bonus: [
+		choice(
+			"clear",
+			"„Nuri leiht Tom sein Lineal.“\nDas Lineal gehört Nuri. Welche Fassung ist eindeutig?",
+			"„Nuri leiht Tom das eigene Lineal.“",
+			["„Er leiht ihm sein Lineal.“", "„Nuri leiht ihm seins.“"],
+			"„Das eigene“ bezieht sich auf Nuri. In den anderen Sätzen bleibt offen, wem das Lineal gehört.",
+			"Lies jede Fassung, als hättest du den ersten Satz nie gesehen.",
+		),
+		choice(
+			"case",
+			"„Amira ist krank. Ich besuche … und bringe … Suppe.“\nWas passt in die Lücken?",
+			"sie – ihr",
+			["ihr – sie", "sie – sie"],
+			"Wen besuche ich? Sie. Wem bringe ich Suppe? Ihr.",
+			"Frag bei jeder Lücke: Wen? Oder wem?",
+		),
+	],
 };
 
 const adjektive: StudioLesson = {
@@ -804,41 +768,34 @@ const adjektive: StudioLesson = {
 		"Such auf der Messkarte das Alter von Milo und Luna.",
 		"Welche Zentimeterzahl ist die kleinste?",
 	],
-	practice: {
-		1: [
-			choice(
-				"comp",
-				"Wie heißt der Komparativ von „warm“?",
-				"wärmer",
-				["warmer", "am wärmsten"],
-				"Aus a wird ä. „Am wärmsten“ ist schon die Höchststufe.",
-				"Setz ein: Heute ist es … als gestern.",
-			),
-		],
-		2: [
-			tap(
-				"right",
-				"Welche zwei Sätze sind richtig?",
-				["Mein Rad ist schneller als deins.", "Mein Rad ist schneller wie deins.", "Ich bin so müde wie du.", "Ich bin so müde als du."],
-				[0, 2],
-				"Unterschied: „schneller als“. Gleich: „so müde wie“.",
-			),
-			choice(
-				"order",
-				"Ari springt 3,10 m, Mira 3,40 m, Tom 3,10 m. Welche Beschreibung stimmt?",
-				"Mira springt am weitesten, Tom springt so weit wie Ari.",
-				["Tom springt weiter als Ari, Mira am weitesten.", "Ari springt am weitesten, Mira so weit wie Tom."],
-				"3,40 m ist der größte Wert. Tom und Ari haben beide 3,10 m.",
-			),
-			choice(
-				"none",
-				"Welches Adjektiv kann man nicht sinnvoll steigern?",
-				"viereckig",
-				["mutig", "leise"],
-				"Etwas ist viereckig oder nicht. „Viereckiger“ gibt es nicht.",
-			),
-		],
-	},
+	own: choice(
+		"comp",
+		"Wie heißt der Komparativ von „warm“?",
+		"wärmer",
+		["warmer", "am wärmsten"],
+		"Aus a wird ä. „Am wärmsten“ ist schon die Höchststufe.",
+		"Setz ein: Heute ist es … als gestern.",
+	),
+	bonus: [
+		write(
+			"compare",
+			"Milo ist 38 cm hoch, Keks 31 cm. Vergleiche die beiden mit dem Adjektiv „klein“. Beginne mit „Keks ist …“.",
+			["Keks ist kleiner als Milo."],
+			"Es gibt einen Unterschied, also brauchst du den Komparativ und „als“: „Keks ist kleiner als Milo.“",
+			"Bei einem Unterschied steht der Komparativ. Welches Wort folgt darauf?",
+		),
+		choice(
+			"order",
+			"Ari springt 3,10 m, Mira 3,40 m, Tom 3,10 m. Welche Beschreibung stimmt?",
+			"Mira springt am weitesten, Tom springt so weit wie Ari.",
+			[
+				"Tom springt weiter als Ari, aber Mira springt am weitesten.",
+				"Ari springt am weitesten, Mira so weit wie Tom.",
+			],
+			"3,40 m ist der größte Wert. Tom und Ari haben beide 3,10 m.",
+			"Schreib die drei Weiten der Größe nach auf. Welche sind gleich?",
+		),
+	],
 };
 
 const zeitformen: StudioLesson = {
@@ -950,41 +907,34 @@ const zeitformen: StudioLesson = {
 		"„Laufen“ gehört zu den Verben, die sich stark ändern.",
 		"Das Partizip von „lesen“ beginnt mit „ge-“.",
 	],
-	practice: {
-		1: [
-			choice(
-				"write",
-				"Wie heißt das Präteritum von „ich schreibe“?",
-				"ich schrieb",
-				["ich schreibte", "ich habe geschrieben"],
-				"Aus ei wird ie. „Ich habe geschrieben“ ist Perfekt.",
-				"Stell „Gestern“ davor, und nimm nur ein Verbwort.",
-			),
-		],
-		2: [
-			tap(
-				"parts",
-				"Tippe die beiden Teile des Prädikats an.",
-				["Wir", "haben", "gestern", "ein Eis", "gegessen."],
-				[1, 4],
-				"„Haben“ ist finit, „gegessen“ ist das Partizip. Zusammen bilden sie das Perfekt.",
-			),
-			choice(
-				"tense",
-				"Du schreibst für die Pausenpost eine Gruselgeschichte. Welcher Satz passt am besten?",
-				"„Die Tür knarrte, und das Licht ging aus.“",
-				["„Die Tür hat geknarrt, und das Licht geht aus.“", "„Die Tür knarrt, und das Licht ging aus.“"],
-				"Beide Verben stehen im Präteritum. In den anderen Sätzen springt die Zeit.",
-			),
-			choice(
-				"three",
-				"Welche Reihe zeigt Präsens, Präteritum und Perfekt von „kommen“?",
-				"wir kommen – wir kamen – wir sind gekommen",
-				["wir kommen – wir kommten – wir haben gekommen", "wir kamen – wir kommen – wir sind gekommen"],
-				"„Kommen“ bildet das Perfekt mit „sein“, und das Präteritum heißt „kamen“.",
-			),
-		],
-	},
+	own: choice(
+		"write",
+		"Wie heißt das Präteritum von „ich schreibe“?",
+		"ich schrieb",
+		["ich schreibte", "ich habe geschrieben"],
+		"Aus ei wird ie. „Ich habe geschrieben“ ist Perfekt.",
+		"Stell „Gestern“ davor, und nimm nur ein Verbwort.",
+	),
+	bonus: [
+		choice(
+			"tense",
+			"Du schreibst für die Pausenpost eine Gruselgeschichte. Welcher Satz passt am besten?",
+			"„Die Tür knarrte, und das Licht ging aus.“",
+			[
+				"„Die Tür hat geknarrt, und das Licht geht aus.“",
+				"„Die Tür knarrt, und das Licht ging aus.“",
+			],
+			"„Knarrte“ und „ging“ stehen beide im Präteritum. In den anderen Sätzen springt die Zeit.",
+			"Bestimme in jedem Satz beide Verben. Stehen sie in derselben Zeit?",
+		),
+		write(
+			"perfect",
+			"Setz den Satz ins Perfekt: „Wir kommen nach Hause.“",
+			["Wir sind nach Hause gekommen."],
+			"„Kommen“ bildet das Perfekt mit „sein“: „Wir sind nach Hause gekommen.“ „Sind“ ist finit, „gekommen“ ist das Partizip.",
+			"Das Perfekt hat zwei Teile. Brauchst du hier „haben“ oder „sein“?",
+		),
+	],
 };
 
 const wortbildung: StudioLesson = {
@@ -1116,41 +1066,31 @@ const wortbildung: StudioLesson = {
 		"Wo steht „-bar“: vor oder hinter „les“?",
 		"Es heißt „der Hof“, aber „die Tür“.",
 	],
-	practice: {
-		1: [
-			tap(
-				"lead",
-				"Welche zwei Wörter gehören zur Wortfamilie „fahren“?",
-				["Fahrer", "Reise", "Abfahrt", "rasen"],
-				[0, 2],
-				"Beide enthalten den Stamm „fahr“. „Reise“ und „rasen“ haben nur eine ähnliche Bedeutung.",
-				"Such den Stamm „fahr“.",
-			),
-		],
-		2: [
-			choice(
-				"swap",
-				"Was ist der Unterschied zwischen „Hausschuh“ und „Schuhhaus“?",
-				"Das eine ist ein Schuh, das andere ein Haus.",
-				["Beide bedeuten dasselbe.", "Das eine ist ein Nomen, das andere ein Adjektiv."],
-				"Das Grundwort steht hinten. Es bestimmt, worum es geht.",
-			),
-			choice(
-				"article",
-				"Welcher Artikel passt zu „Apfelbaumblatt“?",
-				"das, denn das Grundwort ist „Blatt“",
-				["der, denn am Anfang steht „Apfel“", "der, denn in der Mitte steht „Baum“"],
-				"Bei drei Teilen gilt dasselbe: Der letzte Teil entscheidet.",
-			),
-			choice(
-				"spell",
-				"Warum schreibt man „verlaufen“ mit v?",
-				"Weil „ver-“ ein Präfix vor „laufen“ ist.",
-				["Weil jedes Wort mit f am Anfang v bekommt.", "Weil „laufen“ ein Verb ist."],
-				"Nimm „ver-“ weg: „laufen“ bleibt übrig. Das Präfix schreibst du immer mit v.",
-			),
-		],
-	},
+	own: tap(
+		"lead",
+		"Welche zwei Wörter gehören zur Wortfamilie „fahren“?",
+		["Fahrer", "Reise", "Abfahrt", "rasen"],
+		[0, 2],
+		"Beide enthalten den Stamm „fahr“. „Reise“ und „rasen“ haben nur eine ähnliche Bedeutung.",
+		"Such den Stamm „fahr“.",
+	),
+	bonus: [
+		choice(
+			"article",
+			"Welcher Artikel passt zu „Apfelbaumblatt“?",
+			"das, denn hinten steht „Blatt“",
+			["der, denn am Anfang steht „Apfel“", "der, denn in der Mitte steht „Baum“"],
+			"Auch bei drei Teilen entscheidet der letzte: das Blatt, also das Apfelbaumblatt.",
+			"Das Grundwort steht immer an derselben Stelle. An welcher?",
+		),
+		write(
+			"snow",
+			"Etwas ist so weiß wie Schnee. Bilde daraus ein einziges Adjektiv.",
+			["schneeweiß"],
+			"„Schnee“ und „weiß“ ergeben „schneeweiß“. Das Grundwort ist ein Adjektiv, deshalb schreibst du das Wort klein.",
+			"Denk an „eiskalt“. Schreibst du so ein Wort groß oder klein?",
+		),
+	],
 };
 
 const satzbau: StudioLesson = {
@@ -1290,41 +1230,37 @@ const satzbau: StudioLesson = {
 		"Bei einer Aufforderung steht das Verb vorne, und es gibt kein „du“.",
 		"Der Nebensatz steckt mitten im Hauptsatz.",
 	],
-	practice: {
-		1: [
-			tap(
-				"finite",
-				"Tippe die beiden finiten Verben an.",
-				["Sami", "friert,", "weil", "er", "keine Jacke", "hat."],
-				[1, 5],
-				"„Friert“ steht an zweiter Stelle im Hauptsatz, „hat“ am Ende des Nebensatzes.",
-				"Eins steht im Hauptsatz, eins ganz am Ende.",
-			),
-		],
-		2: [
-			choice(
-				"because",
-				"Wie heißt der Satz mit „weil“? „Wir bleiben im Zelt, denn es donnert laut.“",
-				"„Wir bleiben im Zelt, weil es laut donnert.“",
-				["„Wir bleiben im Zelt, weil es donnert laut.“", "„Wir bleiben im Zelt weil, es laut donnert.“"],
-				"Nach „weil“ kommt ein Nebensatz. Das finite Verb steht am Ende, das Komma vor „weil“.",
-			),
-			choice(
-				"relative",
-				"Welcher Satz schiebt die Information „Der Weg war steil“ richtig ein?",
-				"„Der Weg, der steil war, führte zum See.“",
-				["„Der Weg der steil war führte zum See.“", "„Der Weg, war steil, führte zum See.“"],
-				"Der Relativsatz beginnt mit „der“, endet mit dem Verb und steht zwischen zwei Kommas.",
-			),
-			tap(
-				"kinds",
-				"Welche zwei Sätze sind Satzreihen?",
-				["Mira paddelt, Jo steuert.", "Als es dunkel wurde, kehrten wir um.", "Es war kalt, doch keiner fror.", "Wir sangen, während wir liefen."],
-				[0, 2],
-				"In beiden stehen zwei Hauptsätze nebeneinander. Bei „als“ und „während“ beginnt ein Nebensatz.",
-			),
-		],
-	},
+	own: tap(
+		"finite",
+		"Tippe die beiden finiten Verben an.",
+		["Sami", "friert,", "weil", "er", "keine Jacke", "hat."],
+		[1, 5],
+		"„Friert“ steht an zweiter Stelle im Hauptsatz, „hat“ am Ende des Nebensatzes.",
+		"Eins steht im Hauptsatz, eins ganz am Ende.",
+	),
+	bonus: [
+		write(
+			"join",
+			"Verbinde die Sätze mit „weil“: „Wir bleiben im Zelt. Es donnert laut.“",
+			[
+				"Wir bleiben im Zelt, weil es laut donnert.",
+				"Weil es laut donnert, bleiben wir im Zelt.",
+			],
+			"Im Nebensatz steht das finite Verb am Ende: „Wir bleiben im Zelt, weil es laut donnert.“ Ein Komma trennt die beiden Teile.",
+			"Prüfe zwei Dinge: Steht das Verb im weil-Satz am Ende? Hast du an das Komma gedacht?",
+		),
+		choice(
+			"relative",
+			"Welcher Satz schiebt die Information „Der Weg war steil“ richtig ein?",
+			"„Der Weg, der steil war, führte zum See.“",
+			[
+				"„Der Weg der steil war, führte zum See.“",
+				"„Der Weg, der war steil, führte zum See.“",
+			],
+			"Der Relativsatz endet mit dem Verb und steht zwischen zwei Kommas. Bei „Der Weg der steil war“ fehlt nach „Weg“ das Komma, und bei „der war steil“ steht das Verb nicht am Ende.",
+			"Zähle die Kommas. Such danach das Verb im eingeschobenen Satz.",
+		),
+	],
 };
 
 export const SPRACHE = [

@@ -20,7 +20,7 @@ const JOINTS = [
 export const narrow = (text: string): string =>
 	JOINTS.reduce(
 		(html, [head, tail]) => html.replace(head + tail, `${head}&shy;${tail}`),
-		rich(text),
+		rich(text).replace(/1 : \d{1,3}(?: \d{3})+/g, (scale) => scale.replaceAll(" ", "\u00a0")),
 	);
 /** The same text without marks, as it can be read on the page. */
 export const plain = (text: string): string => units(text).replace(/\*/g, "");
