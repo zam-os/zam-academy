@@ -118,29 +118,27 @@ const worship: StudioLesson = {
 		"Es geht gerade um eine Gegenleistung: *ut dēs*.",
 		"Die Römer glaubten, dass Götter Gebete hören. Darum opferten sie.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Eine Bäuerin verspricht Ceres einen Kuchen, wenn es regnet. Welcher Satz passt?",
-			"Dō ut dēs.",
-			[
-				["Post scrīptum.", "Das steht unter Briefen."],
-				["Caput mundī.", "Das ist ein Name für Rom."],
-			],
-			"Gabe und Gegengabe gehören zusammen.",
+	bonus: [
+		tap(
+			"t2",
+			"Tipp den Ort des Opfers an.",
+			["Sacerdōs", "ante templum", "ad āram", "dōna", "dat."],
+			[1, 2],
+			"*Ante templum* (vor dem Tempel) und *ad āram* (am Altar) nennen den Ort des Opfers – geopfert wurde draußen, nicht in der *cella*.",
 		),
-		tap("t2", "Tipp den Ort des Opfers an.", ["Sacerdōs", "ante templum", "ad āram", "dōna", "dat."], [1, 2], "Vor dem Tempel, am Altar."),
-		choice(
-			"t3",
-			"Der Konsul will losziehen. Was macht der Augur?",
-			"~Er beobachtet Vögel und deutet sie.",
+		tap(
+			"b1",
+			"In fünf Aussagen über die römische Religion stecken zwei Fehler. Tipp beide an.",
 			[
-				["~Er schließt den Tempel ab.", "Er sucht nach Zeichen der Götter."],
-				["~Er kämpft in der Arena.", "Dort kämpfen Gladiatoren."],
+				"~Vor wichtigen Entscheidungen deutete der *augur* Flug und Rufe der Vögel.",
+				"~In großer Not fragten die Römer auch Orakel.",
+				"~Der *augur* achtete nicht auf den Himmel, sondern zog nur Lose.",
+				"~Im Gebet versprach man eine Gabe für Hilfe (*dō ut dēs*).",
+				"~Beim Opfer reichten stille Gefühle; der genaue Wortlaut war egal.",
 			],
-			"Ohne günstige Zeichen fing man nichts Wichtiges an.",
+			[2, 4],
+			"Der *augur* beobachtete den Himmel (Vogelflug und Rufe), und im römischen Ritual kam es genau auf die richtigen Worte und Handlungen an.",
 		),
-		type("t4", "Welches Tier steckt in *auspicium*? (deutsches Wort)", ["Vogel", "der Vogel"], "*Avis* heißt „Vogel“."),
 	],
 	again: "Opfer noch einmal ansehen",
 	jobs: [
@@ -268,7 +266,7 @@ const olympians: StudioLesson = {
 		"Sie jagt mit Pfeil und Bogen, nicht mit der Eule.",
 		"Ihr Vogel ist die Taube.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Eine Münze zeigt eine Frau mit Pfau. Wer ist es?",
@@ -277,19 +275,14 @@ const olympians: StudioLesson = {
 				["Cerēs", "Sie trägt Ähren."],
 				["Vesta", "Zu ihr gehört das Herdfeuer."],
 			],
-			"Der Pfau ist das Tier der Juno.",
+			"Der Pfau ist das Erkennungszeichen der *Iūnō* (*Cerēs* trägt Ähren, zu *Vesta* gehört das ewige Herdfeuer).",
 		),
-		type("t2", "Wie heißt Zeus bei den Römern? (deutsch oder lateinisch)", ["Iuppiter", "Jupiter", "Juppiter"], "Der höchste Gott, mit Blitz und Adler."),
-		tap("t3", "Tipp die drei Gottheiten vom Kapitol an.", ["Iuppiter", "Mārs", "Iūnō", "Volcānus", "Minerva"], [0, 2, 4], "Jupiter, Juno und Minerva bilden die Trias."),
-		choice(
-			"t4",
-			"Ein Kaufmann will gute Geschäfte machen. Wem opfert er am ehesten?",
-			"~dem Gott mit den Flügelschuhen",
-			[
-				["~dem Gott mit dem Dreizack", "Er ist für das Meer zuständig."],
-				["~der Göttin mit dem Bogen", "Sie ist für die Jagd zuständig."],
-			],
-			"Merkur beschützte auch die Kaufleute.",
+		tap(
+			"t3",
+			"Tipp die drei Gottheiten vom Kapitol an.",
+			["Iuppiter", "Mārs", "Iūnō", "Volcānus", "Minerva"],
+			[0, 2, 4],
+			"*Iuppiter*, *Iūnō* und *Minerva* bildeten zusammen die Kapitolinische Trias im Haupttempel auf dem Kapitol.",
 		),
 	],
 	again: "Statuen noch einmal ansehen",
@@ -408,7 +401,7 @@ const shadows: StudioLesson = {
 		"Im Tempel legte man Gaben auf den Altar, nicht in den Mund.",
 		"Mit dem Circus hat ein Grab nichts zu tun.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Ein Bauer bei Regensburg findet einen Stein mit „D M“. Was ist es wahrscheinlich?",
@@ -417,20 +410,15 @@ const shadows: StudioLesson = {
 				["~ein Meilenstein", "Darauf stünden Entfernungen."],
 				["~eine Sonnenuhr", "Darauf stünden Stundenlinien."],
 			],
-			"*Dīs Mānibus*: Auch bei uns lebten Römer.",
+			"*D. M.* steht für *Dīs Mānibus* („den Totengeistern“) und kennzeichnet einen römischen Grabstein.",
 		),
-		tap("t2", "Tipp an, wie Charon die Schatten hinüberbringt.", ["Charōn", "animās", "nāviculā suā", "trāns flūmen", "portat."], [2], "*Nāviculā suā*: mit seinem Kahn. Ein Ablativ des Mittels."),
-		choice(
-			"t3",
-			"Warum freuten sich Tote nach römischer Vorstellung über Leser am Grab?",
-			"~Wer den Namen las, erinnerte sich an sie.",
-			[
-				["~Die Leser bezahlten Eintritt.", "Die Gräber standen frei an der Straße."],
-				["~Die Leser bewachten das Tor.", "Das Tor bewacht der Hund in der Sage."],
-			],
-			"Gelesen zu werden hieß: nicht vergessen sein.",
+		tap(
+			"t2",
+			"Tipp an, wie Charon die Schatten hinüberbringt.",
+			["Charōn", "animās", "nāviculā suā", "trāns flūmen", "portat."],
+			[2],
+			"*Nāviculā suā* („mit seinem kleinen Kahn“) steht im Ablativ des Mittels und antwortet auf „womit?“.",
 		),
-		type("t4", "Wie viele Köpfe hat der Hund am Tor? (lateinisches Zahlwort im Nominativ, Maskulinum)", ["trēs"], "*Trēs*: drei. Im Text steht der Ablativ *tribus*."),
 	],
 	again: "Stationen noch einmal ansehen",
 	jobs: [
@@ -546,7 +534,7 @@ const heroes: StudioLesson = {
 		"Karthago erreicht er erst später. Und das Forum gab es noch nicht.",
 		"Der Sonnenwagen gehört in eine andere Sage.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Welche Tat zeigt *virtūs*?",
@@ -555,20 +543,14 @@ const heroes: StudioLesson = {
 				["~Aeneas nimmt seinen Sohn an die Hand.", "Das zeigt *pietās*."],
 				["~Dido lädt Aeneas zum Essen ein.", "Das ist Gastfreundschaft."],
 			],
-			"*Virtūs* heißt Tapferkeit und Tatkraft.",
+			"*Virtūs* bedeutet Tapferkeit und Tatkraft im Kampf (Herkules gegen den Löwen); Aeneas’ Fürsorge für seinen Sohn zeigt *pietās*.",
 		),
-		tap("t2", "Tipp an, woher Aeneas den Vater rettete.", ["Aenēās", "ē Trōiā", "patrem", "et fīlium", "servāvit."], [1], "*Ē Trōiā*: aus Troja."),
-		choice(
-			"t3",
-			"Wer ist die Mutter des Aeneas?",
-			"Venus",
-			[
-				["Iūnō", "Juno war im Gegenteil böse auf Aeneas."],
-				["Dīdō", "Dido war die Königin von Karthago."],
-			],
-			"Darum nannten sich die Julier Nachfahren einer Göttin.",
+		type(
+			"t4",
+			"In welcher Landschaft Italiens landet Aeneas? (ein Name)",
+			["Latium"],
+			"Aeneas erreicht nach seiner Irrfahrt die Landschaft *Latium* – von ihrem Namen stammt das Wort „Latein“.",
 		),
-		type("t4", "In welcher Landschaft Italiens landet Aeneas? (ein Name)", ["Latium"], "Von *Latium* kommt das Wort „Latein“."),
 	],
 	again: "Reise noch einmal ansehen",
 	jobs: [
@@ -678,7 +660,7 @@ const founding: StudioLesson = {
 		"Homer erzählte von Troja, aber auf Griechisch und nicht von Rom.",
 		"Die beiden kommen in Sagen vor. Geschrieben haben sie nichts.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Lupa Rōmulum et Remum servāvit.* Wer hat wen gerettet?",
@@ -687,19 +669,17 @@ const founding: StudioLesson = {
 				["~Die Zwillinge die Wölfin", "*Lupa* ist Nominativ."],
 				["~Der Hirte die Wölfin", "Ein Hirte kommt in diesem Satz nicht vor."],
 			],
-			"*Rōmulum et Remum* ist Akkusativ.",
+			"*Lupa* steht im Nominativ (Subjekt: die Wölfin), *Rōmulum et Remum* im Akkusativ (Objekt: die Zwillinge).",
 		),
-		type("t2", "In welchem Jahr v. Chr. wurde Rom nach der Sage gegründet? (Zahl)", ["753"], "„Sieben-fünf-drei: Rom schlüpft aus dem Ei.“"),
-		tap("t3", "Tipp den Infinitiv an.", ["Rōmulus", "urbem", "condere", "volēbat."], [2], "*Condere* heißt „gründen“."),
 		choice(
-			"t4",
-			"Warum glauben wir Livius nicht alles?",
-			"~Er lebte Jahrhunderte nach Romulus.",
+			"b1",
+			"Titus Livius berichtet über Romulus und die sieben Könige. Warum gilt sein Bericht heute nicht als sicherer Augenzeugenbericht?",
+			"~Er lebte Jahrhunderte später, und aus der Frühzeit Roms gab es kaum Aufzeichnungen.",
 			[
-				["~Er schrieb auf Griechisch.", "Livius schrieb auf Latein."],
-				["~Er war der letzte König.", "Er war Geschichtsschreiber."],
+				["~Er schrieb auf Griechisch und kannte die Sagen nur aus Übersetzungen.", "Livius schrieb auf Latein (*Ab urbe conditā*)."],
+				["~Er dichtete nur ein Versepos über Aeneas und ließ die Könige aus.", "Das Versepos *Aeneis* schrieb Vergil, nicht Livius."],
 			],
-			"Aus so alter Zeit gab es kaum Aufzeichnungen.",
+			"Livius lebte rund sieben Jahrhunderte nach der sagenhaften Gründung Roms (753 v. Chr.) und konnte sich nicht auf zeitgenössische Augenzeugen stützen.",
 		),
 	],
 	again: "Bilder noch einmal ansehen",

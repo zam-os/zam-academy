@@ -10,7 +10,7 @@ import {
 	waxTablet,
 } from "../scenes/forum";
 import type { StudioLesson } from "../types";
-import { c, choice, mixer, place, talk, tap, tune, type } from "./make";
+import { c, choice, mixer, place, talk, tap, tune } from "./make";
 
 const senate: StudioLesson = {
 	id: "l5-senat-werte",
@@ -119,29 +119,24 @@ const senate: StudioLesson = {
 		"Spiele kosten Geld, zeigen aber noch keine Fürsorge.",
 		"Ein starker Körper allein ist kein Wert. Es geht um das Handeln.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Marcus hat versprochen zu helfen und kommt trotz Regen. Welchen Wert zeigt er?",
+			"b1",
+			"Marcus hat einem Freund Hilfe versprochen und hält sein Wort trotz Regen. Welchen römischen Wert zeigt er vor allem?",
 			"fidēs",
 			[
-				["pietās", "Es geht hier nicht um Götter, Eltern oder Staat."],
-				["senātus", "Das ist kein Wert, sondern der Rat."],
+				["pietās", "*Pietās* betrifft das Pflichtgefühl gegenüber Göttern, Eltern und Staat – hier geht es um ein Versprechen."],
+				["virtūs", "*Virtūs* meint vor allem Tapferkeit und Tatkraft – hier zählt die Verlässlichkeit."],
 			],
-			"Er hält, was er versprochen hat.",
+			"*Fidēs* steht für Treue und Verlässlichkeit: Man hält, was man versprochen hat.",
 		),
-		tap("t2", "Wem gilt die Achtung? Tipp die zwei Wörter an, die nach *ergā* stehen.", ["Pietātem", "ergā", "deōs", "et", "parentēs", "servāmus."], [2, 4], "*Ergā* (gegenüber) steht mit dem Akkusativ."),
-		choice(
-			"t3",
-			"Warum hatte der Senat so großes Gewicht?",
-			"~Dort saßen Männer mit viel Erfahrung.",
-			[
-				["~Er trainierte die Gladiatoren.", "Das geschah in eigenen Schulen."],
-				["~Er war der Tempel des Jupiter.", "Der Tempel stand auf dem Kapitol."],
-			],
-			"Ihr Rat zählte, auch wenn das Volk die Gesetze beschloss.",
+		tap(
+			"t2",
+			"Wem gilt die Achtung? Tipp die zwei Wörter an, die nach *ergā* stehen.",
+			["Pietātem", "ergā", "deōs", "et", "parentēs", "servāmus."],
+			[2, 4],
+			"*Deōs* (Götter) und *parentēs* (Eltern) stehen im Akkusativ nach *ergā* („gegenüber“) und nennen zwei Richtungen der *pietās*.",
 		),
-		type("t4", "Von welchem Wort kommt *virtūs*? (lateinisch, „Mann“)", ["vir"], "*Vir* heißt „Mann“."),
 	],
 	again: "Szenen noch einmal ansehen",
 	jobs: [
@@ -259,8 +254,7 @@ const names: StudioLesson = {
 		"Ein Spitzname wäre eher der dritte Name, das *cognōmen*.",
 		"Titel für Siege gab es auch, aber sie standen weiter hinten.",
 	],
-	transfer: [
-		type("t1", "Wie hieß die Tochter von *P. Licinius Crassus*? (ein Name)", ["Licinia"], "Der Familienname mit *-a*."),
+	bonus: [
 		choice(
 			"t2",
 			"*Quīntus Fabius Māximus*: Welcher Teil ist das *cognōmen*?",
@@ -269,19 +263,21 @@ const names: StudioLesson = {
 				["Quīntus", "Das ist der Vorname."],
 				["Fabius", "Das ist der Familienname."],
 			],
-			"*Māximus* heißt „der Größte“: ein Beiname.",
+			"*Māximus* („der Größte“) ist das *cognōmen* (Beiname); *Quīntus* ist das *praenōmen*, *Fabius* das *nōmen gentīle*.",
 		),
-		choice(
-			"t3",
-			"Warum brauchte man Beinamen?",
-			"~Es gab nur wenige Vornamen, viele hießen gleich.",
+		tap(
+			"b1",
+			"In fünf Aussagen über die römische *familia* und Namen stecken zwei Fehler. Tipp beide an.",
 			[
-				["~Beinamen waren Geheimnamen.", "Jeder durfte sie kennen."],
-				["~Der Kaiser verlangte es.", "Beinamen gab es schon viel früher."],
+				"~Zur *familia* gehörten nur Eltern und Kinder, nie Haussklaven.",
+				"~Der *pater familiās* leitete rechtlich den ganzen Haushalt.",
+				"~Die Abkürzung *C.* stand beim Vornamen für *Gāius*.",
+				"~Zwei Töchter unterschied man oft mit *Māior* und *Minor*.",
+				"~Auch Frauen trugen meist alle drei *tria nōmina*.",
 			],
-			"Merkmale wie rote Haare halfen beim Unterscheiden.",
+			[0, 4],
+			"Zur römischen *familia* gehörten auch die Haussklaven (nicht nur Eltern und Kinder), und Frauen trugen meist die weibliche Form des Familiennamens statt der *tria nōmina*.",
 		),
-		tap("t4", "Tipp den Familiennamen an.", ["Gāius", "Iūlius", "Caesar"], [1], "*Iūlius* ist der Name der Familie."),
 	],
 	again: "Familie noch einmal ansehen",
 	jobs: [
@@ -400,7 +396,7 @@ const slaves: StudioLesson = {
 		"Freilassung ist das Gegenteil von Zwang.",
 		"Von einer Verbannung ist hier keine Rede.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Syrus wird im Krieg gefangen und in Rom verkauft. Was ist er vor dem Gesetz?",
@@ -409,19 +405,14 @@ const slaves: StudioLesson = {
 				["~ein freier Bürger", "Bürger wird er höchstens nach einer Freilassung."],
 				["~ein Senator", "Senatoren waren freie, reiche Bürger."],
 			],
-			"So hart war das römische Recht.",
+			"Nach römischem Recht waren Sklaven unfrei und galten rechtlich als Besitz ihres Herrn (nicht als Bürger oder Senatoren).",
 		),
-		tap("t2", "Tipp die zwei Verben an, die sagen, was gebildete Sklaven tun.", ["Multī servī", "in agrīs", "labōrant;", "aliī", "docent", "et", "scrībunt."], [4, 6], "*Docent et scrībunt*: Sie unterrichten und schreiben."),
-		type("t3", "*Manūmissiō*: Welcher Körperteil steckt darin? (deutsches Wort)", ["Hand", "die Hand"], "*Manus* heißt „Hand“."),
-		choice(
-			"t4",
-			"Warum lehnen wir Gladiatorenkämpfe ab, auch wenn nicht jeder starb?",
-			"~Menschen wurden zur Unterhaltung in Lebensgefahr gebracht.",
-			[
-				["~Die Kämpfe waren zu kurz.", "Die Dauer ist nicht das Problem."],
-				["~Die Schulen waren zu teuer.", "Es geht um die Würde der Menschen, nicht um Geld."],
-			],
-			"Jeder Mensch hat Würde. Das gilt heute als Recht.",
+		tap(
+			"t2",
+			"Tipp die zwei Verben an, die sagen, was gebildete Sklaven tun.",
+			["Multī servī", "in agrīs", "labōrant;", "aliī", "docent", "et", "scrībunt."],
+			[4, 6],
+			"*Docent* (sie unterrichten) und *scrībunt* (sie schreiben) nennen die Aufgaben gebildeter Haussklaven – im Gegensatz zu *labōrant* auf dem Feld.",
 		),
 	],
 	again: "Vier Orte noch einmal ansehen",
@@ -546,7 +537,7 @@ const school: StudioLesson = {
 		"Kugelschreiber und Holzpapier gab es noch nicht.",
 		"In Marmor meißelte man nur Inschriften, keine Übungen.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Welches deutsche Wort kommt von *stilus*?",
@@ -555,9 +546,8 @@ const school: StudioLesson = {
 				["~Stiel", "Der Besenstiel sieht nur ähnlich aus. Das Wort hat eine andere Herkunft."],
 				["~still", "„Still“ ist ein deutsches Wort."],
 			],
-			"Wer gut mit dem Griffel schrieb, hatte einen guten Stil.",
+			"Vom Schreibgriffel *stilus* stammt das Wort „Stil“ (Art zu schreiben); „Stiel“ und „still“ haben eine andere Herkunft.",
 		),
-		tap("t2", "Tipp das Wort für „mit dem Griffel“ an.", ["Discipula", "stilō", "in tabulā", "scrībit."], [1], "*Stilō*: Ablativ des Mittels."),
 		choice(
 			"t3",
 			"Ein Mann ohne Bürgerrecht will eine *toga* anziehen. Was gilt?",
@@ -566,9 +556,8 @@ const school: StudioLesson = {
 				["~Das ist erlaubt, wenn er reich ist.", "Geld reicht nicht. Es kommt auf das Bürgerrecht an."],
 				["~Das ist Pflicht.", "Nur Bürger durften die Toga tragen."],
 			],
-			"Die Toga war das Zeichen der Bürger.",
+			"Die weiße *toga* war das Ehrenkleid männlicher römischer Bürger – ohne Bürgerrecht war sie verboten, unabhängig vom Reichtum.",
 		),
-		type("t4", "Wie heißt das Hemd, das alle Römer trugen? (lateinisch)", ["tunica"], "Männer, Frauen, Kinder und Sklaven trugen die *tunica*."),
 	],
 	again: "Wachstafel noch einmal ansehen",
 	jobs: [
@@ -688,8 +677,7 @@ const time: StudioLesson = {
 		"Das ist der Tag der Kalenden.",
 		"Der letzte Tag im Monat hatte keinen eigenen Namen.",
 	],
-	transfer: [
-		type("t1", "Auf welchen Tag fallen die Nonen im Oktober? (Zahl)", ["7", "7."], "Der Oktober ist eine Ausnahme: am 7. statt am 5."),
+	bonus: [
 		choice(
 			"t2",
 			"Ein Fest dauert zwei römische Stunden. Wann feiert man länger?",
@@ -698,7 +686,7 @@ const time: StudioLesson = {
 				["~im Dezember", "Dann ist eine Stunde nur 45 Minuten lang."],
 				["~immer gleich lang", "Die Stunden änderten sich mit dem Tag."],
 			],
-			"Zweimal 75 Minuten sind mehr als zweimal 45.",
+			"Weil der helle Tag immer in zwölf Stunden geteilt wurde, dauerte eine Stunde im Sommer (Juni) deutlich länger als im Winter (Dezember).",
 		),
 		choice(
 			"t3",
@@ -708,9 +696,8 @@ const time: StudioLesson = {
 				["~0 a. u. c.", "Ein Jahr null gab es nicht. Und die Zeit läuft weiter."],
 				["~752 a. u. c.", "Die Römer zählten ab der Gründung vorwärts."],
 			],
-			"Ein Jahr nach dem ersten kommt das zweite.",
+			"Vor Christus werden die Jahreszahlen kleiner, *ab urbe conditā* größer: Ein Jahr nach 753 v. Chr. (1 a. u. c.) ist 752 v. Chr. = 2 a. u. c.",
 		),
-		tap("t4", "Tipp die zwei Wörter an, die sagen, wann.", ["Discipulī", "secundā", "hōrā", "in lūdum", "veniunt."], [1, 2], "*Secundā hōrā*: Ablativ der Zeit."),
 	],
 	again: "Sonnenstunden noch einmal ansehen",
 	jobs: [

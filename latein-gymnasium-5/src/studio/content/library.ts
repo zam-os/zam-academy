@@ -115,7 +115,7 @@ const overview: StudioLesson = {
 		"Ein Wörterbuch hilft später. Zuerst brauchst du den Überblick.",
 		"Raten hilft nicht. Der Text selbst gibt dir Hinweise.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Überschrift: *Dē magistrō sevērō*. Welche Wörter erwartest du im Text?",
@@ -124,20 +124,15 @@ const overview: StudioLesson = {
 				["nāvis, mare, ventus", "Das wäre ein Text über eine Seereise."],
 				["gladius, hostis, pugnāre", "Das wäre ein Text über einen Krieg."],
 			],
-			"*Magister* ist der Lehrer. Das Thema ist die Schule.",
+			"*Magister* (Lehrer) weist auf das Sachfeld Schule (*schola, discipulī, tabula*) – nicht auf Seefahrt oder Krieg.",
 		),
-		tap("t2", "Tipp die Eigennamen an.", ["Mārcus", "cum sorōre", "in hortum", "venit.", "Ibi", "Quīntum", "videt."], [0, 5], "Eigennamen schreibt man groß, auch mitten im Satz."),
-		choice(
-			"t3",
-			"Im Text stehen *nāvis*, *mare* und *ventus*. Was heißt *Nauta īnsulam petit*?",
-			"~Der Seemann steuert die Insel an.",
-			[
-				["~Der Seemann bittet die Insel.", "Inseln kann man nicht bitten."],
-				["~Der Seemann verlangt eine Insel.", "Das Thema ist eine Seereise."],
-			],
-			"Das Sachfeld „Seefahrt“ verrät die Bedeutung.",
+		tap(
+			"t2",
+			"Tipp die Eigennamen an.",
+			["Mārcus", "cum sorōre", "in hortum", "venit.", "Ibi", "Quīntum", "videt."],
+			[0, 5],
+			"*Mārcus* und *Quīntum* sind Eigennamen (Personen); *Ibi* („dort“) steht nur wegen des Satzanfangs groß.",
 		),
-		type("t4", "*Hodiē amīcī in Circum veniunt.* Welches Wort beantwortet „Wann?“", ["hodiē"], "*Hodiē* heißt „heute“."),
 	],
 	again: "Text noch einmal lesen",
 	jobs: [
@@ -251,19 +246,14 @@ const checking: StudioLesson = {
 		"*In forō* ist Ablativ und antwortet auf „wo?“. „Auf dem Forum“ stimmt also.",
 		"Futur II hieße *salūtāverint*. *-ērunt* zeigt das Perfekt.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Fīlium pater vocat.* Was stimmt?",
-			"~Der Vater ruft den Sohn.",
-			[
-				["~Der Sohn ruft den Vater.", "*Fīlium* ist Akkusativ, also das Objekt."],
-				["~Der Vater rief den Sohn.", "*Vocat* ist Präsens."],
-			],
-			"Das Objekt steht vorn, das Subjekt danach.",
+	bonus: [
+		tap(
+			"t2",
+			"*Crās amīcus epistulam mittet.* Tipp den Fehler im Entwurf an.",
+			["~Morgen", "~wird", "~der Freund", "~Briefe", "~schicken."],
+			[3],
+			"*Epistulam* steht im Akkusativ Singular („einen Brief“), nicht im Plural („Briefe“).",
 		),
-		tap("t2", "*Crās amīcus epistulam mittet.* Tipp den Fehler im Entwurf an.", ["~Morgen", "~wird", "~der Freund", "~Briefe", "~schicken."], [3], "*Epistulam* ist Singular: einen Brief."),
-		type("t3", "*Puellae cantant.* Entwurf: „Das Mädchen singt.“ Schreib den Satz richtig.", ["Die Mädchen singen", "Mädchen singen"], "*-ae* und *-nt*: beides Plural."),
 		choice(
 			"t4",
 			"*Videō puerum currere.* Was stimmt?",
@@ -272,7 +262,7 @@ const checking: StudioLesson = {
 				["~Ich sehe den Jungen und laufe.", "*Currere* ist Infinitiv. Der Junge läuft, nicht du."],
 				["~Der Junge sieht, dass ich laufe.", "*Videō* heißt „ich sehe“."],
 			],
-			"Akkusativ und Infinitiv werden zum „dass“-Satz.",
+			"*Puerum currere* ist ein AcI nach *videō*: *puerum* wird Subjekt im „dass“-Satz („dass der Junge läuft“).",
 		),
 	],
 	again: "Prüfsatz noch einmal ansehen",
@@ -381,7 +371,7 @@ const speech: StudioLesson = {
 		"So hat Marcus am Anfang gelesen. Alle hatten Fragezeichen über dem Kopf.",
 		"Die letzte Silbe wird in längeren lateinischen Wörtern nicht betont.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Avus videt puerōs venīre.* Wo passt eine kleine Pause?",
@@ -390,20 +380,18 @@ const speech: StudioLesson = {
 				["~nach *puerōs*", "*Puerōs venīre* gehört zusammen."],
 				["~nach *avus*", "*Avus videt* gehört hier zusammen."],
 			],
-			"Die Pause steht vor dem AcI.",
+			"Die Sprechpause steht vor der Sinneinheit des AcI (*puerōs venīre*), also nach *videt*.",
 		),
-		tap("t2", "Tipp die betonte Silbe an.", ["im", "pe", "rā", "tor"], [2], "Das ā in der vorletzten Silbe ist lang."),
 		choice(
-			"t3",
-			"„Ich finde den Satz gut.“ Was fehlt dieser Stellungnahme?",
-			"~eine Begründung",
+			"b1",
+			"Eine Mitschülerin schreibt zu *Pāx optima rērum est*: „Der Text lobt den Frieden. Ich finde das gut.“ Was fehlt zu einer begründeten Stellungnahme?",
+			"~eine eigene Begründung mit Beispiel aus Antike oder Gegenwart",
 			[
-				["~ein Fremdwort", "Schwierige Wörter machen eine Meinung nicht besser."],
-				["~eine Überschrift", "Wichtiger ist, warum du das findest."],
+				["~eine wörtliche Wiederholung des lateinischen Satzes", "Die Textaussage hat sie schon genannt – zum Urteil fehlt das „Warum?“."],
+				["~eine Liste aller Vokabeln und Fälle aus dem Satz", "Grammatikbestimmung gehört zum Übersetzen, nicht zur Stellungnahme."],
 			],
-			"Mit „weil“ wird aus einer Meinung ein Urteil.",
+			"Eine begründete Stellungnahme verbindet Textaussage, Beispiel (Antike oder Heute) und ein eigenes Urteil mit Begründung („weil …“).",
 		),
-		type("t4", "*Avus gaudet, sī puerī veniunt.* Vor welchem Wort holst du Luft?", ["sī"], "Mit *sī* beginnt der Nebensatz."),
 	],
 	again: "Text noch einmal lesen",
 	jobs: [
@@ -527,18 +515,7 @@ const learning: StudioLesson = {
 		"Einmal lesen reicht nicht: Dann liegen die Steine durcheinander.",
 		"Ohne Genitiv weißt du bei *rēx* oder *nox* nicht, wie es weitergeht.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Heute ist Sonntag, am Freitag ist die Schulaufgabe. Was hilft am meisten?",
-			"~jeden Tag zehn Minuten üben",
-			[
-				["~am Donnerstag zwei Stunden lesen", "Einmal lang hält schlechter als oft und kurz."],
-				["~am Freitag früh im Bus blättern", "Das ist zu spät für fünf Reihen Steine."],
-			],
-			"Verteilt lernen hält länger.",
-		),
-		tap("t2", "Wobei arbeitet dein Kopf am meisten? Tipp zwei Wege an.", ["~Formen zudecken und aufsagen", "~still überfliegen", "~sich abfragen lassen", "~das Buch unters Kissen legen"], [0, 2], "Wer sich erinnern muss, lernt."),
+	bonus: [
 		choice(
 			"t3",
 			"Du suchst *mīsit* im Verzeichnis. Wo schaust du nach?",
@@ -547,9 +524,18 @@ const learning: StudioLesson = {
 				["mīles", "Das ist der Soldat."],
 				["miser", "Das heißt „unglücklich“."],
 			],
-			"*Mīsit* ist Perfekt von *mittere*. Verben stehen beim Infinitiv.",
+			"*Mīsit* ist die 3. Person Singular Perfekt von *mittere* – im Wörterverzeichnis stehen Verben unter ihrem Infinitiv.",
 		),
-		type("t4", "Welches deutsche Wort hilft dir, *nox, noctis* zu behalten?", ["Nacht", "die Nacht", "nachts", "nächtlich"], "*Nox, noctis* und „Nacht“ sind verwandt."),
+		choice(
+			"b1",
+			"Du übst mit dem Karteikasten und weißt die Stammformen von *mittere* in Fach 3 nicht mehr. Was machst du mit der Karte?",
+			"~Sie wandert zurück in Fach 1, damit du sie bald wieder aktiv abrufst.",
+			[
+				["~Sie bleibt in Fach 3 liegen bis kurz vor der Schulaufgabe.", "In Fach 3 wiederholst du zu selten – unsichere Karten brauchen kurze Abstände."],
+				["~Sie wandert weiter in Fach 4, weil du gleich nachgesehen hast.", "Nachsehen ersetzt kein eigenes Erinnern – nur gewusste Karten rücken vor."],
+			],
+			"Eine nicht gewusste Karte kommt im Karteikasten zurück in Fach 1, damit du die schwere Form bald wieder aktiv abrufst.",
+		),
 	],
 	again: "Lernregeln noch einmal lesen",
 	jobs: [
@@ -675,7 +661,7 @@ const together: StudioLesson = {
 		"Wer nur schimpft, hilft niemandem. Was war gut, was geht besser?",
 		"Schweigen gibt dem Team keinen Hinweis.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Ein Kind steht mit einer Lanze da, das andere mit einem Hammer. Wen stellen sie dar?",
@@ -684,19 +670,13 @@ const together: StudioLesson = {
 				["Iuppiter et Iūnō", "Ihre Zeichen sind Blitz und Pfau."],
 				["Rōmulus et Remus", "Zu ihnen passen Wölfin und Vögel."],
 			],
-			"Mars trägt die Lanze, Vulcanus den Hammer.",
+			"Lanze (*Mārs*) und Hammer (*Volcānus*) sind die Zeichen der beiden Götter im Standbild (*Iuppiter*/*Iūnō*: Blitz/Pfau).",
 		),
-		tap("t2", "Tipp die Rückmeldung an, die weiterhilft.", ["~Das war blöd.", "~Eure Gesichter waren toll, steht nur noch etwas ruhiger.", "~Weiß nicht."], [1], "Erst ein Lob, dann ein genauer Tipp."),
-		type("t3", "Übersetze den Bildtitel: *Lupa puerōs servat.*", ["Die Wölfin rettet die Jungen", "Eine Wölfin rettet die Jungen", "Die Wölfin rettet die Buben", "Eine Wölfin rettet die Buben", "Die Wölfin rettet die Kinder", "Eine Wölfin rettet die Kinder", "Die Wölfin rettet die Knaben", "Die Wölfin rettet Jungen", "Eine Wölfin rettet Jungen"], "*Lupa* ist Subjekt, *puerōs* Akkusativ Plural."),
-		choice(
-			"t4",
-			"Freiarbeit an Stationen: Wann nimmst du das Lösungsblatt?",
-			"~nach dem eigenen Versuch",
-			[
-				["~bevor du anfängst", "Dann übst du nur Abschreiben."],
-				["~gar nicht", "Dann merkst du deine Fehler nicht."],
-			],
-			"Erst versuchen, dann vergleichen, dann verstehen.",
+		type(
+			"t3",
+			"Übersetze den Bildtitel: *Lupa puerōs servat.*",
+			["Die Wölfin rettet die Jungen", "Eine Wölfin rettet die Jungen", "Die Wölfin rettet die Buben", "Eine Wölfin rettet die Buben", "Die Wölfin rettet die Kinder", "Eine Wölfin rettet die Kinder", "Die Wölfin rettet die Knaben", "Eine Wölfin rettet die Knaben", "Die Wölfin rettet Jungen", "Eine Wölfin rettet Jungen"],
+			"*Lupa* (Nominativ Singular) ist Subjekt, *puerōs* (Akkusativ Plural) Objekt, *servat* Präsens: „Die Wölfin rettet die Jungen.“",
 		),
 	],
 	again: "Projektideen noch einmal lesen",

@@ -120,8 +120,7 @@ const parts: StudioLesson = {
 		"Das Subjekt kann überall stehen. Links steht oft etwas anderes.",
 		"Präpositionen und Adjektive klärst du erst am Schluss.",
 	],
-	transfer: [
-		tap("t1", "Tipp das Subjekt an.", ["Canem", "in", "hortō", "servus", "quaerit."], [3], "*Servus* ist Nominativ: Der Sklave sucht den Hund."),
+	bonus: [
 		choice(
 			"t2",
 			"*Rēgīnae nūntius dōna portat.* Wem bringt der Bote Geschenke?",
@@ -130,9 +129,8 @@ const parts: StudioLesson = {
 				["~dem Boten", "*Nūntius* ist das Subjekt: Er bringt."],
 				["~den Geschenken", "*Dōna* ist das, was er bringt."],
 			],
-			"*Rēgīnae* ist hier Dativ.",
+			"*Nūntius* ist Subjekt (Nominativ), *dōna* Akkusativobjekt, und *rēgīnae* steht hier im Dativ Singular („der Königin“).",
 		),
-		type("t3", "Welches Satzglied ist *magister* in *Pater meus magister est*? (ein Wort)", ["Prädikatsnomen"], "Bei *esse* steht ein Prädikatsnomen im Nominativ."),
 		choice(
 			"t4",
 			"Wonach fragst du zuletzt?",
@@ -141,7 +139,7 @@ const parts: StudioLesson = {
 				["~nach dem Subjekt", "Danach fragst du gleich nach dem Prädikat."],
 				["~nach dem Prädikat", "Damit fängst du an."],
 			],
-			"Erst das Gerüst, dann die Einzelheiten.",
+			"Im Abfrageschema klärst du zuerst Prädikat, Subjekt und Objekte – erst zuletzt fragst du nach Adverbialen (Ort, Zeit) und Attributen.",
 		),
 	],
 	again: "Fragen noch einmal lesen",
@@ -268,8 +266,7 @@ const government: StudioLesson = {
 		"*Amīcī* kann Genitiv sein. Mit *iuvāre* steht er aber nicht.",
 		"*Amīcō* passt zu *cum*. Bei *iuvāre* denkst du besser an „unterstützen“.",
 	],
-	transfer: [
-		type("t1", "Ergänze *silva*: *Puerī in ___ currunt.* (Wohin?)", ["silvam"], "Wohin? Akkusativ."),
+	bonus: [
 		choice(
 			"t2",
 			"Was heißt „ohne den Vater“?",
@@ -278,18 +275,14 @@ const government: StudioLesson = {
 				["sine patrem", "*Sine* steht mit dem Ablativ."],
 				["sine patris", "*Patris* ist Genitiv."],
 			],
-			"*Sine* gehört zur Ablativ-Mannschaft.",
+			"Die Präposition *sine* verlangt immer den Ablativ: *sine patre* („ohne den Vater“).",
 		),
-		tap("t3", "Welche zwei Wörter gehören zusammen?", ["Multōs", "in", "forō", "amīcōs", "vidēmus."], [0, 3], "*Multōs amīcōs*: beide Akkusativ Plural."),
-		choice(
-			"t4",
-			"*Līberī mātrem iuvant.* Was heißt das?",
-			"~Die Kinder helfen der Mutter.",
-			[
-				["~Die Mutter hilft den Kindern.", "*Mātrem* ist das Objekt."],
-				["~Die Kinder gehorchen der Mutter.", "Das wäre *mātrī pārent*."],
-			],
-			"*Iuvāre* mit Akkusativ, auf Deutsch mit Dativ.",
+		tap(
+			"t3",
+			"Welche zwei Wörter gehören zusammen?",
+			["Multōs", "in", "forō", "amīcōs", "vidēmus."],
+			[0, 3],
+			"*Multōs* und *amīcōs* stehen getrennt (Sperrung), gehören aber durch ihre gemeinsame Endung *-ōs* (Akkusativ Plural maskulin) zusammen.",
 		),
 	],
 	again: "Beispiele noch einmal lesen",
@@ -409,19 +402,13 @@ const three: StudioLesson = {
 		"Das ist zu wörtlich. So sagt das niemand auf Deutsch.",
 		"Dann stünde *Mārcus* im Nominativ. Hier steht aber *Mārcō*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Vōbīs pulchra vīlla est.* Was heißt das?",
-			"~Ihr habt ein schönes Landhaus.",
-			[
-				["~Euer Landhaus ist schön.", "Das wäre *vīlla vestra pulchra est*."],
-				["~Ihr seid ein schönes Landhaus.", "*Vōbīs* ist Dativ, nicht Nominativ."],
-			],
-			"„Euch ist“ wird „ihr habt“.",
+	bonus: [
+		type(
+			"t2",
+			"Ergänze „ich habe“ mit einem Wort: *___ duo frātrēs sunt.*",
+			["Mihi"],
+			"Beim Dativ des Besitzers steht der Besitzer im Dativ vor *esse*: *Mihi duo frātrēs sunt.* („Ich habe zwei Brüder.“).",
 		),
-		type("t2", "Ergänze „ich habe“ mit einem Wort: *___ duo frātrēs sunt.*", ["Mihi"], "„Mir sind zwei Brüder.“"),
-		tap("t3", "Welche zwei Wörter sagen, wie lange?", ["Rōmānī", "sex", "diēs", "nāvigant."], [1, 2], "*Sex diēs*: sechs Tage lang."),
 		choice(
 			"t4",
 			"*Hortus rēgīnae est.* Was heißt das?",
@@ -430,7 +417,7 @@ const three: StudioLesson = {
 				["~Der Garten ist eine Königin.", "*Rēgīnae* ist kein Nominativ."],
 				["~Die Königin ist im Garten.", "Das wäre *rēgīna in hortō est*."],
 			],
-			"Ob Genitiv oder Dativ: Der Garten gehört ihr.",
+			"Ob als Genitiv der Zugehörigkeit oder Dativ des Besitzers: *rēgīnae est* heißt hier „Der Garten gehört der Königin“.",
 		),
 	],
 	again: "Beispiele noch einmal lesen",
@@ -552,7 +539,7 @@ const instrument: StudioLesson = {
 		"Freude ist kein Werkzeug. Frag anders.",
 		"*Gaudiō* nennt keinen Zeitpunkt.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Aquā flammam exstinguunt.* Welche Frage passt zu *aquā*?",
@@ -561,7 +548,7 @@ const instrument: StudioLesson = {
 				["~Wann?", "Wasser ist kein Zeitpunkt."],
 				["~Warum?", "Wasser ist kein Gefühl, sondern hier ein Mittel."],
 			],
-			"Sie löschen die Flamme mit Wasser.",
+			"*Aquā* ist ein Ablativ des Mittels ohne Präposition („womit?“): Sie löschen die Flamme mit Wasser.",
 		),
 		choice(
 			"t2",
@@ -571,10 +558,8 @@ const instrument: StudioLesson = {
 				["amīcā", "Bei Personen steht *cum* dabei."],
 				["cum amīcam", "*Cum* steht mit dem Ablativ."],
 			],
-			"Eine Person begleitet: *cum* und Ablativ.",
+			"Bei einer begleitenden Person steht *cum* + Ablativ (*cum amīcā*); der bloße Ablativ steht nur bei Sachen als Mittel.",
 		),
-		tap("t3", "Welche zwei Wörter nennen einen Zeitpunkt?", ["Decimō", "annō", "mīlitēs", "gladiīs", "pugnant."], [0, 1], "*Decimō annō*: im zehnten Jahr."),
-		type("t4", "Übersetze *dolōre* (von *dolor*, Schmerz): *Puer dolōre clāmat.* Der Junge schreit vor ___.", ["Schmerz", "Schmerzen"], "Ablativ des Grundes: vor Schmerz."),
 	],
 	again: "Beispiele noch einmal lesen",
 	jobs: [
@@ -695,7 +680,7 @@ const clauses: StudioLesson = {
 		"„Nachdem“ heißt *postquam*.",
 		"„Falls“ heißt *sī*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Dum pater dormit, puerī tacent.* Wann schweigen die Jungen?",
@@ -704,10 +689,8 @@ const clauses: StudioLesson = {
 				["~nachdem der Vater geschlafen hat", "Das wäre *postquam*."],
 				["~obwohl der Vater schläft", "Das wäre *quamquam*."],
 			],
-			"*Dum* heißt „während“.",
+			"*Dum* leitet einen gleichzeitigen Temporalsatz ein („während“): während der Vater schläft (*postquam* = nachdem, *quamquam* = obwohl).",
 		),
-		type("t2", "Ergänze „wenn“: *___ tacētis, magister gaudet.*", ["Sī"], "*Sī* leitet eine Bedingung ein."),
-		tap("t3", "Tipp das Wort an, das den Nebensatz einleitet.", ["Cīvēs", "gaudent,", "quia", "pāx", "est."], [2], "*Quia* heißt „weil“."),
 		choice(
 			"t4",
 			"Welche Frage erwartet ein Nein?",
@@ -716,7 +699,7 @@ const clauses: StudioLesson = {
 				["Nōnne equus currit?", "*Nōnne* erwartet ein Ja."],
 				["Curritne equus?", "*-ne* fragt offen."],
 			],
-			"*Num* heißt „etwa?“.",
+			"Die Fragepartikel *num* („etwa?“) erwartet ein Nein (*nōnne* erwartet ein Ja, angehängtes *-ne* fragt offen).",
 		),
 	],
 	again: "Beispiele noch einmal lesen",
@@ -842,8 +825,14 @@ const reported: StudioLesson = {
 		"„Ich höre“ wäre *audiō*. Hier steht *audīvī*.",
 		"Für „gerade“ bräuchte es *clāmāre*.",
 	],
-	transfer: [
-		tap("t1", "Tipp die beiden Teile des AcI an.", ["Pater", "gaudet", "fīlium", "valēre."], [2, 3], "*Fīlium valēre*: dass der Sohn gesund ist."),
+	bonus: [
+		tap(
+			"t1",
+			"Tipp die beiden Teile des AcI an.",
+			["Pater", "gaudet", "fīlium", "valēre."],
+			[2, 3],
+			"*Fīlium* (Subjektsakkusativ) und *valēre* (Infinitiv) bilden den AcI nach *gaudet*: dass der Sohn gesund ist.",
+		),
 		choice(
 			"t2",
 			"*Putō Iūliam librum lēgisse.* Wer hat gelesen?",
@@ -852,18 +841,7 @@ const reported: StudioLesson = {
 				["~ich", "Ich glaube es nur."],
 				["~das Buch", "Das Buch wurde gelesen. Es ist das Objekt im AcI."],
 			],
-			"*Iūliam* ist der Akkusativ, der zum Subjekt wird.",
-		),
-		type("t3", "Übersetze: *Videō amīcōs venīre.* Ich sehe, dass die Freunde ___.", ["kommen"], "Gleichzeitig: kommen."),
-		choice(
-			"t4",
-			"Nach welchem Verb steht oft ein AcI?",
-			"nārrāre",
-			[
-				["currere", "Laufen gehört nicht zu den Kopfverben."],
-				["portāre", "Tragen gehört nicht zu den Kopfverben."],
-			],
-			"*Nārrāre* (erzählen) ist ein Verb des Sagens.",
+			"Im AcI wird *Iūliam* zum Subjekt („Julia“), während *librum* das Objekt bleibt und „ich“ nur Subjekt zu *putō* ist.",
 		),
 	],
 	again: "Beispiele noch einmal lesen",

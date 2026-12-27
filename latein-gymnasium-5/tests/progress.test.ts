@@ -118,12 +118,10 @@ describe("two open tabs", () => {
 		markSyntheticRecitation(first.progress, id);
 		first.save();
 		stale.progress.activeLessonId = plainId;
-		stale.progress.level = 2;
 		stale.save();
 		expect(loadProgress().drafts[key]).toBe(firstText);
 		expect(isComplete(loadProgress(), id)).toBe(true);
 		expect(stale.progress.activeLessonId).toBe(plainId);
-		expect(stale.progress.level).toBe(2);
 	});
 
 	it("joins work on different drafts without treating stale drafts as edits", () => {
@@ -187,19 +185,17 @@ describe("two open tabs", () => {
 		});
 	});
 
-	it("adopts a storage event without changing this tab's lesson or level", () => {
+	it("adopts a storage event without changing this tab's active lesson", () => {
 		const baseline = freshProgress();
 		const own = structuredClone(baseline);
 		const stored = freshProgress();
 		own.activeLessonId = plainId;
-		own.level = 2;
 		updateDraft(stored, id, 1, firstText);
 		stored.writingDone.push(key);
 		const merged = mergeProgress(stored, own, baseline);
 		expect(merged.drafts[key]).toBe(firstText);
 		expect(merged.writingDone).toContain(key);
 		expect(merged.activeLessonId).toBe(plainId);
-		expect(merged.level).toBe(2);
 	});
 
 	it("keeps an unsaved local edit while receiving unrelated storage changes", () => {

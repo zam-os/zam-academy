@@ -122,7 +122,7 @@ const firstTwo: StudioLesson = {
 		"So enden männliche Wörter wie *amīcus*. *Templum* ist sächlich.",
 		"Das a am Ende täuscht. *Templa* kommt von *templum*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Puerī agricolam vident.* Wer sieht wen?",
@@ -131,19 +131,13 @@ const firstTwo: StudioLesson = {
 				["~Der Bauer sieht die Jungen.", "*Agricolam* steht im Akkusativ: Er wird gesehen."],
 				["~Die Jungen sehen die Bauern.", "*Agricolam* ist Singular: ein Bauer."],
 			],
-			"*-ī* ist hier Nominativ Plural, *-am* Akkusativ Singular.",
+			"*Puerī* (*-ī*) ist Nominativ Plural („die Jungen“), *agricolam* (*-am*) Akkusativ Singular („den Bauern“): Die Jungen sehen den Bauern.",
 		),
-		type("t2", "Ergänze *ager* im Akkusativ Singular: *Agricola ___ videt.*", ["agrum"], "Der Stamm heißt *agr-*, dazu kommt *-um*."),
-		tap("t3", "Tipp das Akkusativobjekt an.", ["Amīcī", "dominae", "dōna", "portant."], [2], "*Dōna* ist sächlich, Akkusativ Plural: „Geschenke“."),
-		choice(
-			"t4",
-			"Was heißt „den Seeleuten“, also wem?",
-			"nautīs",
-			[
-				["nautās", "Das ist der Akkusativ: „die Seeleute“."],
-				["nautārum", "Das ist der Genitiv: „der Seeleute“."],
-			],
-			"Im Dativ Plural endet *nauta* auf *-īs*.",
+		type(
+			"t2",
+			"Ergänze *ager* im Akkusativ Singular: *Agricola ___ videt.*",
+			["agrum"],
+			"Bei *ager, agrī* fällt das *e* im Stamm weg (*agr-*); mit *-um* entsteht der Akkusativ Singular *agrum*.",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -257,8 +251,7 @@ const third: StudioLesson = {
 		"Hänge die Endung an den Stamm, nicht an den Nominativ. Und *corpus* ist sächlich.",
 		"*-ōs* gehört zu Wörtern wie *amīcus*.",
 	],
-	transfer: [
-		type("t1", "Bilde den Nominativ Plural von *mīles, mīlitis*.", ["mīlitēs"], "Stamm *mīlit-* und Endung *-ēs*."),
+	bonus: [
 		choice(
 			"t2",
 			"*Nautae ___ amant.* (das Meer)",
@@ -267,18 +260,20 @@ const third: StudioLesson = {
 				["marem", "*Mare* ist sächlich. Akkusativ und Nominativ sind gleich."],
 				["marī", "Das ist Dativ oder Ablativ."],
 			],
-			"Sächlich: Nominativ gleich Akkusativ.",
+			"*Mare, maris* ist sächlich (i-Stamm): Nominativ und Akkusativ Singular lauten gleich (*mare*, nicht *marem*).",
 		),
-		tap("t3", "Welches Wort steht im Genitiv?", ["Vōx", "patris", "clāra", "est."], [1], "*Patris* heißt „des Vaters“."),
-		choice(
-			"t4",
-			"Welche Form heißt „der Schiffe“, also wessen?",
-			"nāvium",
+		tap(
+			"b1",
+			"In fünf Sätzen mit Wörtern der 3. Deklination stecken zwei Formenfehler. Tipp beide Sätze an.",
 			[
-				["nāvum", "*Nāvis* ist wie *cīvis*: Es fehlt ein i."],
-				["nāvōrum", "*-ōrum* gehört zu Wörtern wie *amīcus*."],
+				"Mīlitēs urbem dēfendunt.",
+				"Cīvēs rēxem salūtant.",
+				"Nāvēs in marī nāvigant.",
+				"Vōx patris clāra est.",
+				"Vōx cīvum in forō clāra est.",
 			],
-			"*Nāvis, nāvis* hat zwei gleich lange Formen, also *-ium*.",
+			[1, 4],
+			"Bei *rēx, rēgis* lautet der Stamm *rēg-* (*rēgem*, nicht *rēxem*), und *cīvis, cīvis* ist ein i-Stamm mit Genitiv Plural *-ium* (*cīvium*, nicht *cīvum*).",
 		),
 	],
 	again: "Beispiele noch einmal lesen",
@@ -383,19 +378,17 @@ const fourthFifth: StudioLesson = {
 		"Der Dativ Singular endet auf *-uī*, der Genitiv Plural auf *-uum*.",
 		"Im Nominativ Singular ist das u kurz. Und nur der Akkusativ endet auf *-um*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"*Exercitūs pugnant.* Wer kämpft?",
-			"~mehrere Heere",
+			"b1",
+			"Im Satz *Dux exercitūs in campō videt.* steht *exercitūs* mit langem *-ūs*. Welcher Fall passt zum Verb *videt* (Singular)?",
+			"~Akkusativ Plural („er sieht die Heere“)",
 			[
-				["~ein Heer", "Das wäre *exercitus pugnat*. Schau auch auf das Verb."],
-				["~niemand", "*Pugnant* heißt „sie kämpfen“."],
+				["~Nominativ Plural („die Heere sehen“)", "Das Verb *videt* steht im Singular – Subjekt ist *dux*, nicht mehrere Heere."],
+				["~Genitiv Singular („des Heeres“)", "Dann würde *videt* ein Akkusativobjekt fehlen – wen sieht der Anführer?"],
 			],
-			"Langes *-ūs* und das Verb im Plural: Es sind mehrere.",
+			"Da *dux* das Subjekt im Singular zu *videt* ist, kann *exercitūs* hier nur Akkusativ Plural sein („Der Anführer sieht die Heere“).",
 		),
-		type("t2", "Bilde den Akkusativ Singular von *rēs*.", ["rem"], "Wie bei *diem*: Der Akkusativ endet auf *-em*."),
-		tap("t3", "Welches Wort steht im Ablativ?", ["Senātus", "dē", "rē", "agit."], [2], "*Dē* steht mit dem Ablativ: *rē*."),
 		choice(
 			"t4",
 			"Welches Wort ist weiblich?",
@@ -404,7 +397,7 @@ const fourthFifth: StudioLesson = {
 				["senātus", "*Senātus* ist männlich, wie fast alle Wörter mit u."],
 				["exercitus", "*Exercitus* ist männlich."],
 			],
-			"*Manus dextra* ist die rechte Hand.",
+			"Fast alle Wörter der u-Deklination sind männlich, *manus* („die Hand“, z. B. *manus dextra*) ist eine wichtige weibliche Ausnahme.",
 		),
 	],
 	again: "Beispiele noch einmal lesen",
@@ -538,28 +531,29 @@ const match: StudioLesson = {
 		"Hier hast du auf den gleichen Klang gehört. *Poēta* ist aber männlich.",
 		"Das Adjektiv stimmt. Aber *poēta* dekliniert man wie *domina*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Welche Verbindung ist richtig?",
-			"agricola laetus",
+	bonus: [
+		tap(
+			"b1",
+			"In fünf Verbindungen aus Nomen und Adjektiv stecken zwei KNG-Fehler. Tipp beide an.",
 			[
-				["agricola laeta", "Der Bauer ist männlich."],
-				["agricolus laetus", "Das Nomen heißt *agricola*."],
+				"nauta bonus",
+				"cum mīlitibus fortibus",
+				"manus dexter",
+				"fēminārum prūdentum",
+				"in templīs antīquīs",
 			],
-			"*Agricola* ist männlich und endet trotzdem auf *-a*.",
+			[2, 3],
+			"*Manus* ist weiblich (*manus dextra*, nicht *dexter*), und Adjektive der 3. Deklination bilden den Genitiv Plural auf *-ium* (*fēminārum prūdentium*, nicht *prūdentum*).",
 		),
-		type("t2", "Ergänze *magnus*: *in templō ___*", ["magnō"], "Ablativ, Singular, sächlich."),
-		tap("t3", "Welche zwei Wörter gehören zusammen?", ["Puer", "rēgem", "fortis", "iūstum", "videt."], [1, 3], "*Rēgem iūstum*: beide Akkusativ, Singular, männlich."),
 		choice(
-			"t4",
-			"*Manus fortis*: Warum steht hier nicht *manus fortus*?",
-			"~Fortis gehört zur 3. Deklination.",
+			"b2",
+			"Im Satz *Fēmina fīliōs prūdentēs ad templum dūcit.* gehört *prūdentēs* nach KNG zu einem Nomen. Zu welchem?",
+			"~zu *fīliōs* (beide Akkusativ Plural maskulin)",
 			[
-				["~Manus ist ein Verb.", "*Manus* ist ein Nomen: „die Hand“."],
-				["~Fortis steht im Plural.", "Beide Wörter sind Singular."],
+				["~zu *fēmina* (beide stehen im Nominativ)", "*Fēmina* ist Singular, aber *prūdentēs* steht im Plural."],
+				["~zu *templum* (beide enden nicht auf *-ōs*)", "*Templum* ist Neutrum Singular; *prūdentēs* ist Plural (m./f.)."],
 			],
-			"*Fortis* gilt für männlich und weiblich, *forte* für sächlich.",
+			"*Fīliōs* (o-Dekl.) und *prūdentēs* (3. Dekl.) haben verschiedene Endungen, stimmen aber in Kasus, Numerus und Genus überein (Akkusativ Plural maskulin).",
 		),
 	],
 	again: "Beispiele noch einmal lesen",
@@ -684,19 +678,14 @@ const pronouns: StudioLesson = {
 		"Mit Singular und Plural hat das nichts zu tun. Folge dem Pfeil.",
 		"*Eius* gilt für Männer und Frauen. Folge dem Pfeil.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Lūcia mātrem suam amat.* Wessen Mutter liebt sie?",
-			"~ihre eigene",
-			[
-				["~die einer Freundin", "Dann stünde dort *eius*."],
-				["~unsere", "Das wäre *nostram*."],
-			],
-			"*Suam* zeigt zurück auf Lucia.",
+	bonus: [
+		tap(
+			"t3",
+			"Welches Wort ist das Bezugswort von *quae*?",
+			["In", "forō", "fēmina", "stat,", "quae", "cantat."],
+			[2],
+			"*Quae* steht im Nominativ Singular feminin und übernimmt Genus und Numerus vom Bezugswort *fēmina*.",
 		),
-		type("t2", "Ergänze „dir“: *Dōnum ___ dō.*", ["tibi"], "*Mihi* ist „mir“, *tibi* ist „dir“."),
-		tap("t3", "Welches Wort ist das Bezugswort von *quae*?", ["In", "forō", "fēmina", "stat,", "quae", "cantat."], [2], "*Quae* ist weiblich und Singular, wie *fēmina*."),
 		choice(
 			"t4",
 			"*Pater sibi vīllam aedificat.* Für wen baut er?",
@@ -705,7 +694,7 @@ const pronouns: StudioLesson = {
 				["~für einen anderen", "Das wäre *eī*. *Sibi* zeigt zurück."],
 				["~für uns", "Das wäre *nōbīs*."],
 			],
-			"*Sibi* heißt „sich“ im Dativ: für sich.",
+			"*Sibi* ist der Dativ des Reflexivpronomens und zeigt zurück aufs Subjekt *pater*: für sich selbst (*eī* wäre „für einen anderen“).",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -848,19 +837,7 @@ const numerals: StudioLesson = {
 		"Das gilt für die Ordnungszahlen wie *prīmus*, nicht für die Grundzahlen.",
 		"*Quīnque* und *decem* bleiben immer gleich.",
 	],
-	transfer: [
-		type("t1", "Schreib 11 mit römischen Zeichen.", ["XI"], "Zehn und eins: XI."),
-		choice(
-			"t2",
-			"Auf der Sonnenuhr steht VII. Welche Zahl ist das?",
-			"~7",
-			[
-				["~3", "V ist fünf, nicht eins. Rechts wird dazugezählt."],
-				["~4", "Das wäre IV mit dem I links."],
-			],
-			"Fünf und zwei ist sieben.",
-		),
-		tap("t3", "Welche Zahl müsste sich bei anderen Nomen ändern?", ["Sex", "puerī", "et", "duae", "puellae", "adsunt."], [3], "*Duae* ist weiblich. *Sex* bleibt immer gleich."),
+	bonus: [
 		choice(
 			"t4",
 			"Was heißt „im zweiten Buch“?",
@@ -869,7 +846,17 @@ const numerals: StudioLesson = {
 				["in librō duo", "*Duo* heißt „zwei“, nicht „der zweite“."],
 				["in librō secundum", "Nach *in* steht hier der Ablativ, auch beim Zahlwort."],
 			],
-			"*Secundus* ist ein Adjektiv und passt sich an.",
+			"„Der zweite“ ist die Ordnungszahl *secundus* (nicht die Grundzahl *duo*) und passt sich im Ablativ Singular an *librō* an: *in librō secundō*.",
+		),
+		choice(
+			"b1",
+			"Im alten römischen Kalender war der März der erste Monat (*prīmus*). Der wievielte Monat war dann der *November* (zu *novem*)?",
+			"~der neunte Monat (*nōnus*)",
+			[
+				["~der elfte Monat (*ūndecimus*)", "Der elfte Monat ist der November ab Januar – zähle ab März!"],
+				["~der zehnte Monat (*decimus*)", "Der zehnte Monat ab März ist der *December* (zu *decem*), nicht der *November*."],
+			],
+			"Zählt man ab März (*prīmus*), war der *November* (zu *novem* = 9) der neunte Monat (*nōnus*).",
 		),
 	],
 	again: "Zahlen noch einmal lesen",
