@@ -215,48 +215,52 @@ async function qa() {
 			}
 			themeColours[theme] = colours.map((c) => c.icon);
 			await shot(`${theme}-path`);
-			for (const level of [1, 2]) {
-				for (const lesson of lessons) {
-					await go(
-						`${base}#lesson=${lesson.id}&level=${level}&step=show`,
-						lesson.title,
-					);
-					const content = await evaluate(
-						`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,level:document.querySelector('#level').value,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
-					);
-					assert.equal(plain(content.title), lesson.title);
-					assert.equal(plain(content.task), lesson.tasks[level].prompt);
-					assert.equal(content.level, String(level));
-					assert.equal(content.theme, theme);
-					assert.ok(!/NaN|undefined/.test(content.text));
-					assert.equal(content.overflow, false);
-
-					// Inspect the actual rendered model too: script text alone would also
-					// be present in a broken single-file build.
-					await evaluate(
-						`{const draft=document.querySelector('#draft');draft.value=${JSON.stringify(lesson.tasks[level].model)};draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();}`,
-					);
-					assert.equal(
-						await evaluate(
-							"document.querySelector('.model-answer .material')?.textContent",
-						),
-						lesson.tasks[level].model,
-					);
-					assert.equal(
-						await evaluate("document.querySelectorAll('.criterion').length"),
-						lesson.tasks[level].criteria.length,
-					);
-					assert.equal(
-						await evaluate("document.documentElement.scrollWidth>innerWidth"),
-						false,
-					);
-					await shot(`${theme}-l${level}-${lesson.id}`);
-					states++;
-				}
-				console.log(
-					`${theme}, Level ${level}, ${lessons.length} rendered lessons checked`,
+			for (const lesson of lessons) {
+				await go(`${base}#lesson=${lesson.id}&step=show`, lesson.title);
+				const content = await evaluate(
+					`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,second:document.querySelector('#task-prompt-2').textContent,levelSelect:document.querySelectorAll('#level').length,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
 				);
+				assert.equal(plain(content.title), lesson.title);
+				assert.equal(plain(content.task), lesson.tasks[1].prompt);
+				assert.equal(plain(content.second), lesson.tasks[2].prompt);
+				assert.equal(content.levelSelect, 0);
+				assert.equal(content.theme, theme);
+				assert.ok(!/NaN|undefined/.test(content.text));
+				assert.equal(content.overflow, false);
+
+				// Inspect both rendered models too: script text alone would also
+				// be present in a broken single-file build.
+				await evaluate(
+					`{const draft=document.querySelector('#draft');draft.value=${JSON.stringify(lesson.tasks[1].model)};draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelector('#second-text').open=true;const d2=document.querySelector('#draft-2');d2.value=${JSON.stringify(lesson.tasks[2].model)};d2.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare-2').click();}`,
+				);
+				assert.equal(
+					await evaluate(
+						"document.querySelector('#comparison .model-answer .material')?.textContent",
+					),
+					lesson.tasks[1].model,
+				);
+				assert.equal(
+					await evaluate(
+						"document.querySelector('#comparison-2 .model-answer .material')?.textContent",
+					),
+					lesson.tasks[2].model,
+				);
+				assert.equal(
+					await evaluate("document.querySelectorAll('#comparison .criterion').length"),
+					lesson.tasks[1].criteria.length,
+				);
+				assert.equal(
+					await evaluate("document.querySelectorAll('#comparison-2 .criterion').length"),
+					lesson.tasks[2].criteria.length,
+				);
+				assert.equal(
+					await evaluate("document.documentElement.scrollWidth>innerWidth"),
+					false,
+				);
+				await shot(`${theme}-${lesson.id}`);
+				states++;
 			}
+			console.log(`${theme}, ${lessons.length} rendered lessons checked`);
 			await go(`${base}#view=reference`, "Merksätze & Praxis");
 			assert.equal(
 				await evaluate(`document.querySelectorAll('main details').length`),
@@ -285,9 +289,9 @@ async function qa() {
 			themeColours.light,
 		);
 		await send("Emulation.setEmulatedMedia", { features: [] });
-		// Exercise actual UI completion and reload persistence on both levels.
+		// Exercise actual UI completion, both writing texts and reload persistence.
 		const lesson = lessons[0];
-		await go(`${base}#lesson=${lesson.id}&level=1&step=practice`, lesson.title);
+		await go(`${base}#lesson=${lesson.id}&step=practice`, lesson.title);
 		const answer = (text) =>
 			evaluate(
 				`{const b=[...document.querySelectorAll('.answer')].find(b=>b.dataset.answer===${JSON.stringify(text)});b.click();document.querySelector('#say p').textContent}`,
@@ -304,25 +308,20 @@ async function qa() {
 		assert.equal(await answer(quiz.answer), `Richtig! ${quiz.explanation}`);
 		await pause(20);
 		assert.equal(await quizDone(), true);
-		for (const level of [1, 2]) {
-			await go(`${base}#lesson=${lesson.id}&level=${level}&step=show`, lesson.title);
-			assert.equal(
-				await evaluate(
-					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${level}')`,
-				),
-				false,
-			);
+		await go(`${base}#lesson=${lesson.id}&step=show`, lesson.title);
+		assert.equal(
 			await evaluate(
-				`{const d=document.querySelector('#draft');d.value=${JSON.stringify(lesson.tasks[level].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
-			);
-			await pause(20);
-			assert.equal(
-				await evaluate(
-					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${level}')`,
-				),
-				true,
-			);
-		}
+				`JSON.parse(localStorage.getItem('${STORE}')).writingDone.length`,
+			),
+			0,
+		);
+		await evaluate(
+			`{const d=document.querySelector('#draft');d.value=${JSON.stringify(lesson.tasks[1].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('#comparison .criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
+		);
+		await evaluate(
+			`{document.querySelector('#second-text').open=true;const d=document.querySelector('#draft-2');d.value=${JSON.stringify(lesson.tasks[2].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare-2').click();document.querySelectorAll('#comparison-2 .criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept-2').click();}`,
+		);
+		await pause(20);
 		await send("Page.reload");
 		await pause(150);
 		assert.equal(
@@ -334,7 +333,7 @@ async function qa() {
 		// The listening text is read by a voice of the device; this browser may
 		// have none. Then the page must say so, and a partner can read aloud.
 		await go(
-			`${base}#lesson=${LISTENING}&level=1&step=understand`,
+			`${base}#lesson=${LISTENING}&step=understand`,
 			lessons.find((l) => l.id === LISTENING).title,
 		);
 		await evaluate(
@@ -378,7 +377,7 @@ async function qa() {
 			lessons: lessons.length,
 			states,
 			voice,
-			levelCompletionAndReload: true,
+			writingCompletionAndReload: true,
 			mobileOverflow: false,
 			themeAccentsVerified: true,
 			helpAfterWrongAnswer: true,

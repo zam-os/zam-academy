@@ -2,7 +2,7 @@
 
 A ZAM Academy learning package for English in Bavarian Gymnasium grade 5, based on the [official LehrplanPLUS curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/englisch), checked on 14 November 2026. Learner guidance is German. Examples and practice materials are English.
 
-The package has 40 lessons in eight stages, 120 workshop rounds (three per lesson), 120 tasks on Level 1 (the quick check and two short answers, unchanged since version 0.0), 160 tasks on Level 2 (four per lesson), 80 writing and speaking tasks on two levels and 120 ZAM cards. The saved curriculum and `coverage.json` trace 38 top-level expectations and topic blocks. Grammar sublists remain inside their parent expectation. The official page gives no hours per learning area.
+The package has 40 lessons in eight stages, 120 workshop rounds (three per lesson), 120 required practice tasks with tips (the quick check and two short answers, unchanged since version 0.0), 80 harder voluntary bonus tasks without tips (two per lesson), 40 lesson writing and speaking tasks plus 40 voluntary second texts, and 120 ZAM cards. The saved curriculum and `coverage.json` trace 38 top-level expectations and topic blocks. Grammar sublists remain inside their parent expectation. The official page gives no hours per learning area.
 
 The path starts with greetings, classroom language, numbers and the clock, then covers family, home, pets, articles, pronouns and sentence building. Simple present, the present progressive, modals and the simple past come before school, food, clothes and festivals. Maps introduce the United Kingdom, Great Britain, Ireland and North America. Listening, reading, mediation, writing, a small set of phonetic symbols and a public-domain rhyme complete the path.
 
@@ -15,15 +15,15 @@ The start page is a map of the British Isles. Mia and Sam travel by balloon thro
 1. **Entdecken:** touch a picture that answers at once, for example turn a clock, light the rooms of a house or swap the wagons of a sentence train.
 2. **Verstehen:** short pieces with one idea each, coloured parts of a sentence and the memo card.
 3. **Werkstatt:** three rounds, for example sort, mark in a text, find in a picture, set a sentence or hold a conversation.
-4. **Üben:** three tasks with a tip on Level 1, four new tasks on Level 2.
-5. **Zeigen:** write or speak freely, then compare with a possible model.
+4. **Üben:** one row of tasks without a level choice — the quick check and two tasks with a tip, followed by two harder voluntary bonus tasks without a tip (help appears only after a wrong answer).
+5. **Zeigen:** write or speak freely and compare with a possible model, with an optional second text below.
 
-The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. The two listening lessons also require listening (local speech or a partner reading the transcript). The lessons on mediation and on writing also require a text of the learner's own, compared with the model. A later wrong click takes nothing away, and everything finished before version 0.1 still counts. Completion records practice, not assessed proficiency.
+The three stars stand for solved tasks only: workshop, required tasks, bonus. A lesson is finished with its workshop and the three required tasks with a tip; the bonus is voluntary. The two listening lessons also require listening (local speech or a partner reading the transcript). The lessons on mediation and on writing also require a text of the learner's own, compared with the model. A later wrong click takes nothing away, and everything finished before version 0.2 (including lessons solved on the former Level 2) still counts. Completion records practice, not assessed proficiency.
 
 | Folder | Content |
 | --- | --- |
 | `src/curriculum/` | curriculum references, reading texts, quick checks, short answers, writing tasks with models, sources |
-| `src/studio/content/` | explanations, rounds and Level 2 tasks of the lessons |
+| `src/studio/content/` | explanations, rounds and bonus tasks of the lessons |
 | `src/studio/scenes/` | the pictures, all drawn in this repository |
 | `src/studio/engine.ts` | rules of the rounds and tasks, without a page |
 | `src/studio/lesson.ts`, `journey.ts` | lesson page and map |

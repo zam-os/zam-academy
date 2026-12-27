@@ -79,8 +79,9 @@ Progress and drafts stay in this browser. Some file:// browsers restrict
 local storage; the app explains when saving is unavailable.
 
 Every lesson runs in five steps, from a picture that reacts to a short text
-of the learner's own. A lesson is finished with its workshop and the tasks of
-one level: Level 1 gives tips, Level 2 is transfer practice.
+of the learner's own. A lesson is finished with its workshop and the three
+required tasks with a tip; two harder bonus tasks without a tip and a second
+writing task are voluntary.
 Listening uses only an already installed English voice. If none is available,
 a partner can read the accessible transcript. Source links need internet.
 

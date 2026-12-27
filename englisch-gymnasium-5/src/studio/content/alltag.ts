@@ -2,7 +2,7 @@
 // festivals that not every family celebrates in the same way.
 import { cell, dressUp, miasDay, snackBar, subjects, timetable, tray, yearRound } from "../scenes/cardiff";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, talk, tap, tune, type } from "./make";
+import { c, choice, mark, mixer, place, spot, talk, tap, tune } from "./make";
 
 const school: StudioLesson = {
 	id: "e5-school",
@@ -123,7 +123,7 @@ const school: StudioLesson = {
 		"Das steht so nicht auf dem Stundenplan. Gesucht ist die Abkürzung.",
 		"Das sind die Hausaufgaben.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Ein Mädchen aus England sagt: *I am in Year 5.* Was weißt du?",
@@ -132,30 +132,20 @@ const school: StudioLesson = {
 				["~Sie geht in dieselbe Klasse wie du.", "Die Zahlen passen nicht zusammen."],
 				["~Sie ist fünf Jahre alt.", "*Year 5* ist ein Jahrgang, kein Alter."],
 			],
-			"*Year 5* ist nicht dasselbe wie Klasse 5.",
-		),
-		type(
-			"t2",
-			"Ergänze: *___ Friday we have science and PE.*",
-			["On"],
-			"Vor dem Wochentag steht *on*.",
+			"*Year 5* nennt den englischen Jahrgang – das ist weder das Alter noch automatisch Klasse 5.",
 		),
 		tap(
-			"t3",
-			"Welches Wort ist falsch?",
-			["I do", "my homeworks", "after dinner."],
-			[1],
-			"*Homework* hat keine Mehrzahl: *my homework*.",
-		),
-		choice(
-			"t4",
-			"Welcher Satz passt zu Kunst und Musik am Donnerstag?",
-			"On Thursday I have art and music.",
+			"b1",
+			"In Sams Text über seinen Schultag stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["At Thursday I have art and music.", "Vor dem Wochentag steht *on*."],
-				["On Thursday have I art and music.", "Die Person steht vor dem Verb."],
+				"At break I talk to Mia.",
+				"On Tuesday have we history and art.",
+				"After school I make my homework.",
+				"On Monday I have maths and science.",
+				"My favourite subject is geography.",
 			],
-			"*On* und dann Person, Verb, Fächer.",
+			[1, 2],
+			"Nach *On Tuesday* steht erst das Subjekt (*On Tuesday we have history and art.*), und Hausaufgaben macht man mit *do* (*I do my homework.*).",
 		),
 	],
 	again: "Den Schultag noch einmal lesen",
@@ -288,39 +278,26 @@ const food: StudioLesson = {
 		"*I like* heißt nur „Ich mag“.",
 		"Nach dem Preis fragst du mit *how much*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Deine Gastfamilie sagt: *Tea is at six.* Du bist unsicher. Was fragst du?",
-			"Do you mean the drink or the meal?",
+			"b1",
+			"Du willst wissen, was die Äpfel kosten – nicht, wie viele es sind. Wie fragst du richtig?",
+			"How much are the apples?",
 			[
-				["How many tea is it?", "Das fragt nach einer Stückzahl und passt nicht."],
-				["Do you become tea?", "*Become* heißt „werden“."],
+				["How many are the apples?", "*How many* fragt nach der Stückzahl. Nach dem Preis fragst du auch bei mehreren Äpfeln anders."],
+				["How much is the apples?", "Bei mehreren Äpfeln passt *is* nicht zum Nomen."],
 			],
-			"*Tea* kann ein Getränk oder eine Mahlzeit sein. Frag einfach nach.",
-		),
-		type(
-			"t2",
-			"Ergänze: *We ___ breakfast at half past seven.*",
-			["have", "eat"],
-			"*Have breakfast* ist die feste Verbindung.",
-		),
-		tap(
-			"t3",
-			"Welcher Teil passt nicht zur Bestellung?",
-			["Hello.", "I like", "a sandwich,", "please."],
-			[1],
-			"Zum Bestellen brauchst du *I’d like*.",
+			"Nach dem Preis fragst du immer mit *How much*, und bei mehreren Äpfeln steht *are*: *How much are the apples?*",
 		),
 		choice(
-			"t4",
-			"Tom sagt: *I don’t like fish.* Du magst auch keinen Fisch.",
-			"I don’t either.",
+			"b2",
+			"Deine Gastfamilie in England sagt: *We have tea at six in the evening, and sandwiches for lunch.* Was bedeutet *tea* hier?",
+			"~das Abendessen",
 			[
-				["Me, too.", "Toms Satz ist verneint."],
-				["I’d like fish.", "Dann bestellst du Fisch!"],
+				["~das Frühstück am Morgen", "Nach *lunch* (Mittagessen) folgt um sechs Uhr abends eine spätere Mahlzeit."],
+				["~nur eine Tasse Tee ohne Essen", "*Have tea at six* kann in manchen Familien in England mehr sein als nur das Getränk."],
 			],
-			"Zu einem verneinten Satz passt *I don’t either*.",
+			"Um sechs Uhr nach dem *lunch* meint *have tea* in manchen englischen Familien das Abendessen.",
 		),
 	],
 	again: "Das Gespräch im Laden noch einmal lesen",
@@ -444,29 +421,19 @@ const clothes: StudioLesson = {
 		"*I like* heißt nur „Ich mag“.",
 		"Hier fehlt *on*. Außerdem ist das keine Bitte.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Du kommst bei Regen nach Hause. Was machst du mit den nassen Schuhen?",
-			"I take off my shoes.",
-			[
-				["I put on my shoes.", "Dann ziehst du sie an."],
-				["I look after my shoes.", "Damit kümmerst du dich um sie."],
-			],
-			"Ausziehen heißt *take off*.",
-		),
-		type(
-			"t2",
-			"Ergänze: *Look, Anna ___ wearing a red dress today.*",
-			["is"],
-			"Anna ist *she*, also *is wearing*.",
-		),
+	bonus: [
 		tap(
-			"t3",
-			"Welcher Teil ist falsch?",
-			["My new trousers", "is", "too long."],
-			[1],
-			"*Trousers* ist Mehrzahl: *are*.",
+			"b1",
+			"In Sams Text über Kleidung stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"I am wearing a red T-shirt and jeans.",
+				"This black trousers is new.",
+				"It is cold, so I put my jacket.",
+				"I’d like a pair of shoes, please.",
+				"In class I take my cap off.",
+			],
+			[1, 2],
+			"*Trousers* steht immer in der Mehrzahl (*These black trousers are new.*), und anziehen heißt *put on* (*I put on my jacket.*).",
 		),
 		choice(
 			"t4",
@@ -476,7 +443,7 @@ const clothes: StudioLesson = {
 				["Take your cap off.", "Das ist das Gegenteil."],
 				["On put your cap.", "*On* steht nicht vor dem Verb."],
 			],
-			"*On* darf auch hinter dem Kleidungsstück stehen.",
+			"*On* darf auch hinter dem Kleidungsstück stehen: *Put your cap on.*",
 		),
 	],
 	again: "Die Sätze über Kleidung noch einmal lesen",
@@ -605,7 +572,7 @@ const routine: StudioLesson = {
 		"*Get up* gehört zusammen. Dazwischen passt *usually* nicht.",
 		"Ganz vorn steht die Person, dann das Häufigkeitswort.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Wie heißt das? Mein Bruder ist manchmal laut.",
@@ -614,20 +581,7 @@ const routine: StudioLesson = {
 				["My brother sometimes is loud.", "Nach *is* steht das Häufigkeitswort."],
 				["Sometimes is my brother loud.", "Vor dem Verb muss die Person stehen."],
 			],
-			"Bei *is* steht *sometimes* dahinter.",
-		),
-		type(
-			"t2",
-			"Ergänze: *My parents ___ up at six.* (aufstehen)",
-			["get"],
-			"*Get up* heißt aufstehen.",
-		),
-		tap(
-			"t3",
-			"Welches Wort steht falsch?",
-			["Tom", "eats", "never", "fish."],
-			[2],
-			"Richtig ist *Tom never eats fish.*",
+			"Bei *is* steht das Häufigkeitswort dahinter: *My brother is sometimes loud.*",
 		),
 		choice(
 			"t4",
@@ -637,7 +591,7 @@ const routine: StudioLesson = {
 				["~Um acht liegt das Kind im Bett.", "*Never before nine* heißt „nie vor neun“."],
 				["~Das Kind schläft nie.", "*Never* bezieht sich nur auf die Zeit vor neun."],
 			],
-			"*Never before nine* heißt „nie vor neun“.",
+			"*Never before nine* heißt „nie vor neun“: Vor neun ist das Kind also wach.",
 		),
 	],
 	again: "Mias Tag noch einmal lesen",
@@ -765,39 +719,26 @@ const festivals: StudioLesson = {
 		"*Everybody* heißt „alle“. Das ist zu viel behauptet.",
 		"Niemand muss feiern.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Eine Austauschpartnerin fragt nach Silvester bei euch. Was klingt genau und höflich?",
-			"Many people here watch fireworks.",
+			"b1",
+			"Welche drei Wörter passen in die Lücken? *___ Christmas we visit Grandma, my birthday is ___ May, and ___ 5 November many people watch fireworks.*",
+			"At … in … on",
 			[
-				["Everybody here watches fireworks.", "Nicht alle tun das."],
-				["You must watch fireworks.", "Niemand muss das."],
+				["On … in … at", "Vor einem Fest steht *at*, vor einem bestimmten Datum steht *on*."],
+				["At … on … on", "Vor einem Monat ohne Tag steht *in*, nicht *on*."],
 			],
-			"*Many people* lässt Unterschiede zu.",
-		),
-		type(
-			"t2",
-			"Ergänze: *My birthday is ___ 22 May.*",
-			["on"],
-			"Vor einem Datum steht *on*.",
-		),
-		tap(
-			"t3",
-			"Welches Wort behauptet zu viel?",
-			["At Easter", "all", "children", "look for eggs."],
-			[1],
-			"*Many children* wäre richtig.",
+			"Vor dem Fest steht *At Christmas*, vor dem Monat *in May* und vor dem Datum *on 5 November*.",
 		),
 		choice(
-			"t4",
-			"Ihr feiert ein Fest aus England nicht. Wie sagst du das freundlich?",
-			"We don’t do that at home, but it sounds nice.",
+			"b2",
+			"Sam erzählt von *Bonfire Night* am 5. November. Wie antwortest du genau und freundlich?",
+			"We don’t celebrate Bonfire Night in Germany, but it sounds nice.",
 			[
-				["That is stupid.", "Das verletzt andere."],
-				["Nobody does that.", "Viele Menschen tun es aber."],
+				["In Germany everybody watches fireworks on 5 November, too.", "*Everybody* behauptet zu viel, und *Bonfire Night* am 5. November feiert man in Deutschland normalerweise nicht."],
+				["That is strange. In Germany nobody likes fireworks.", "*Strange* wertet ab, und *nobody* behauptet für ganz Deutschland zu viel."],
 			],
-			"Erzähl von dir und bleib freundlich.",
+			"Mit *We don’t celebrate Bonfire Night in Germany, but it sounds nice.* vergleichst du freundlich, ohne zu werten und ohne *everybody* oder *nobody* zu behaupten.",
 		),
 	],
 	again: "Die Sätze über Feste noch einmal lesen",
