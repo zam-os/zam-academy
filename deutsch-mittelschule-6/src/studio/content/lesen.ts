@@ -217,6 +217,7 @@ const klang: StudioLesson = {
 			kind: "text",
 			title: "Was wird verglichen?",
 			text: "Das Wort „wie“ verbindet zwei Dinge. Such, was beide gemeinsam haben. Dort steckt die Wirkung.",
+			leads: true,
 			chips: [
 				[c("subject", "Uhr"), c("plain", "wie"), c("dative", "kleiner Hammer")],
 				[c("end", "hart, kurz, immer wieder", "gemeinsam")],
@@ -226,6 +227,7 @@ const klang: StudioLesson = {
 			kind: "text",
 			title: "Erst die Stelle, dann die Wirkung",
 			text: "Ein Hammer klingt hart. Allein beweist das noch keine Angst. Schau, was im ganzen Gedicht passiert.",
+			leads: true,
 			chips: [
 				[c("fact", "kein Schritt, lange Schatten")],
 				[c("end", "Das Warten wirkt einsam.")],
@@ -359,6 +361,7 @@ const lesetagebuch: StudioLesson = {
 			kind: "text",
 			title: "Drei Zeilen pro Eintrag",
 			text: "Schreib auf, wo du liest, was dort steht und was du dazu denkst. Halte die drei Dinge auseinander.",
+			leads: true,
 			chips: [
 				[c("place", "Kapitel 2", "Fundstelle")],
 				[c("fact", "Jo gibt den Koffer ungeöffnet ab.", "Textstelle")],
@@ -369,6 +372,7 @@ const lesetagebuch: StudioLesson = {
 			kind: "text",
 			title: "Vorher und jetzt",
 			text: "Vergleiche deine erste Erwartung mit der neuen Stelle. So siehst du, wie sich dein Verstehen verändert.",
+			leads: true,
 			chips: [
 				[c("start", "Der Finder behält den Inhalt.", "vorher")],
 				[c("end", "Jo ist ehrlich.", "jetzt")],
@@ -677,6 +681,7 @@ const medienwahl: StudioLesson = {
 			kind: "text",
 			title: "Zuerst die Frage",
 			text: "Schreib auf, was du herausfinden willst. Dann prüfst du, ob das Medium genau davon handelt.",
+			leads: true,
 			chips: [
 				[c("start", "Warum helfen Schattenplätze?", "Frage")],
 				[c("fact", "Schatten und Sitzplätze", "Inhalt von A")],
@@ -831,6 +836,7 @@ const recherche: StudioLesson = {
 			kind: "text",
 			title: "Meinen beide dasselbe?",
 			text: "Bevor du „Widerspruch!“ rufst, vergleiche genau. Worüber spricht jede Quelle?",
+			leads: true,
 			chips: [
 				[c("place", "Workshop", "Museumsseite"), c("time", "Ausstellung", "Flyer")],
 				[c("end", "zwei verschiedene Dinge")],
@@ -982,6 +988,7 @@ const film: StudioLesson = {
 			kind: "text",
 			title: "Wie nah ist die Kamera?",
 			text: "Die Totale zeigt den ganzen Ort. Die Nahaufnahme zeigt ein Gesicht. Das Detail zeigt nur ein Stück, etwa eine Hand.",
+			leads: true,
 			chips: [
 				[c("place", "ganzer Hof", "Totale")],
 				[c("subject", "Gesicht", "Nahaufnahme")],
@@ -1268,6 +1275,7 @@ const chat: StudioLesson = {
 			kind: "text",
 			title: "Fragen, bevor du urteilst",
 			text: "Schreib, worauf du dich beziehst, und frag nach. Das kostet zehn Sekunden und verhindert oft einen Streit.",
+			leads: true,
 			chips: [
 				[c("guess", "Du bist so gemein!", "Vorwurf")],
 				[c("fact", "Meinst du die Lösung oder die Präsentation?", "Frage")],
@@ -1277,6 +1285,7 @@ const chat: StudioLesson = {
 			kind: "text",
 			title: "Stopp heißt Stopp",
 			text: "Jo möchte nicht, dass der Screenshot weitergeht. Dann bleibt er, wo er ist. Das gilt auch für Fotos und Namen.",
+			leads: true,
 			chips: [
 				[c("place", "Bitte schick das nicht weiter.", "Jo sagt")],
 				[c("end", "Nicht teilen, nicht liken")],
@@ -1584,6 +1593,7 @@ const belege: StudioLesson = {
 			kind: "text",
 			title: "Erst zeigen, dann deuten",
 			text: "Nenne zuerst die Stelle im Text. Danach sagst du, was sie bedeuten könnte. Das Wort „denn“ verbindet beides.",
+			leads: true,
 			chips: [
 				[c("fact", "Sie griff nach seiner Hand.", "Textstelle")],
 				[c("guess", "Sie will nicht allein gehen.", "Deutung")],

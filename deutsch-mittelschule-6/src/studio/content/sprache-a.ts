@@ -55,7 +55,7 @@ const sprachwahl: StudioLesson = {
 		{
 			kind: "text",
 			title: "Zu wem sprichst du?",
-			text: "Mit Jo darfst du Bilder und Umgangssprache benutzen. Frau Kaya braucht vor allem die Information.",
+			text: "Mit Jo darfst du Bilder, Umgangssprache und halbe Sätze benutzen. Frau Kaya bekommt in der E-Mail ganze Sätze und vor allem die Information.",
 			look: "3",
 		},
 	],
@@ -183,7 +183,7 @@ const adjektive: StudioLesson = {
 		spots: [
 			{ id: "h", x: 410, y: 210, r: 40, w: 112, label: "Oberkante des blauen Wagens", ask: "Höhe:", answer: "Der blaue ist höher als der rote." },
 			{ id: "l", x: 280, y: 366, r: 32, w: 250, label: "Räder beider Wagen", ask: "Länge:", answer: "Der blaue ist so lang wie der rote." },
-			{ id: "f", x: 676, y: 310, r: 58, w: 96, label: "Leeres Regalfach", ask: "Passt ins Fach:", answer: "nur der kleinere rote Wagen" },
+			{ id: "f", x: 676, y: 318, r: 52, w: 96, label: "Leeres Regalfach", ask: "Passt ins Fach:", answer: "nur der kleinere rote Wagen" },
 		],
 	},
 	finalLook: "h l",
@@ -368,6 +368,7 @@ const wortbildung: StudioLesson = {
 			kind: "text",
 			title: "Neue Wörter erfinden",
 			text: "„Lesefunkenkiste“ steht in keinem Wörterbuch. Erfinden darfst du es trotzdem, wenn du erklärst, was gemeint ist.",
+			leads: true,
 			chips: [
 				[c("plain", "Lese"), c("plain", "funken"), c("subject", "kiste")],
 				[c("fact", "eine Kiste, die Lust auf Bücher macht", "Erklärung")],
@@ -666,7 +667,7 @@ const dehnung: StudioLesson = {
 		{
 			kind: "text",
 			title: "Die Familie hält zusammen",
-			text: "Kennst du ein Wort, kennst du auch die Verwandten: „fahren“, „Fahrt“, „Gefahr“, „Fahrrad“. Das h bleibt überall.",
+			text: "Kennst du ein Wort, kennst du auch die Verwandten: „fahren“, „Fahrt“, „Fähre“, „Fahrrad“. Das h bleibt überall.",
 			chips: [
 				[c("start", "fahren"), c("middle", "Fahrt"), c("end", "Fahrrad")],
 			],
@@ -798,8 +799,9 @@ const schaerfung: StudioLesson = {
 		{
 			kind: "text",
 			title: "Kurz und nur ein Laut? Verdoppeln!",
-			text: "Kommt nach einem kurzen betonten Vokal nur ein Konsonant, wird er verdoppelt. Aus kk wird ck, aus zz wird tz.",
+			text: "Kommt nach einem kurzen betonten Vokal nur ein Konsonant, wird er verdoppelt. Klatsch mit: „Hü-te“, „Hüt-te“. Aus kk wird ck, aus zz wird tz.",
 			chips: [
+				[c("dative", "Hü-te", "Silbe offen: lang"), c("genitive", "Hüt-te", "Silbe zu: kurz")],
 				[c("genitive", "Kanne", "ein Laut: nn"), c("dative", "Kante", "zwei Laute: n, t")],
 				[c("genitive", "Zucker", "ck"), c("genitive", "Mütze", "tz")],
 			],
@@ -1246,7 +1248,7 @@ const kommas: StudioLesson = {
 		{
 			kind: "text",
 			title: "Komma vor „aber“",
-			text: "„Aber“ stellt zwei Dinge gegeneinander. Davor steht immer ein Komma.",
+			text: "„Aber“ stellt zwei Dinge gegeneinander. Wo es sie verbindet, steht davor ein Komma.",
 			chips: [
 				[c("start", "Mina holt den Wagen"), c("verb", ","), c("end", "aber die Tür ist zu.")],
 			],

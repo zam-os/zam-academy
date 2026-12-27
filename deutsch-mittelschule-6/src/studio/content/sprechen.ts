@@ -57,6 +57,7 @@ const vortrag: StudioLesson = {
 			kind: "text",
 			title: "Drei Teile einer Rückmeldung",
 			text: "Nenne, was du beobachtet hast. Erkläre die Wirkung. Schlage dann einen Schritt vor, den Sam wirklich tun kann.",
+			leads: true,
 			chips: [
 				[c("start", "Du standst vor dem Plan.", "Beobachtung")],
 				[c("middle", "Ich konnte den Treffpunkt nicht lesen.", "Wirkung")],
@@ -222,6 +223,7 @@ const vorlesen: StudioLesson = {
 			kind: "text",
 			title: "Der Text gibt dir Zeichen",
 			text: "„Elif atmete aus“ und „Zum Glück“ zeigen Erleichterung. Such solche Stellen, bevor du laut liest.",
+			leads: true,
 			chips: [
 				[c("fact", "Elif atmete aus.", "Körper"), c("fact", "„Zum Glück.“", "Worte")],
 				[c("end", "erleichtert")],
@@ -372,6 +374,7 @@ const gespraech: StudioLesson = {
 			kind: "text",
 			title: "Einwand aufgreifen",
 			text: "Sag zuerst mit eigenen Worten, was Mina möchte. Schlage dann etwas vor, das dazu passt.",
+			leads: true,
 			chips: [
 				[c("start", "Du willst erst den Text kennen.", "Anliegen")],
 				[c("end", "Lasst uns fünf Minuten lesen.", "Vorschlag")],
@@ -662,6 +665,7 @@ const lernziel: StudioLesson = {
 			kind: "text",
 			title: "Ziel und Ergebnis nebeneinander",
 			text: "Leg beides nebeneinander und vergleiche genau. Sag dann ehrlich, was schon gelingt und was noch fehlt.",
+			leads: true,
 			chips: [
 				[c("start", "zwei passende Belege", "Ziel")],
 				[c("middle", "einer passt, einer nicht", "Ergebnis")],
@@ -672,6 +676,7 @@ const lernziel: StudioLesson = {
 			kind: "text",
 			title: "Der nächste Schritt folgt daraus",
 			text: "Nimm dir genau die Stelle vor, die noch wackelt. „Ich werde besser“ ist zu ungenau, um es später zu prüfen.",
+			leads: true,
 			chips: [
 				[c("guess", "Ich werde besser in Deutsch.", "zu ungenau")],
 				[c("fact", "Ich suche eine Handlung, die „ehrlich“ zeigt.", "prüfbar")],
@@ -834,6 +839,7 @@ const detektiv: StudioLesson = {
 			kind: "text",
 			title: "Beobachtet oder vermutet?",
 			text: "Nasse Spuren zeigen nur: Hier war etwas nass. Dass jemand gestohlen hat, denkt sich Ben dazu.",
+			leads: true,
 			chips: [
 				[c("fact", "nasse Spuren", "beobachtet"), c("guess", "ein Dieb", "vermutet")],
 				[c("end", "Regen durchs Fenster", "geklärt")],

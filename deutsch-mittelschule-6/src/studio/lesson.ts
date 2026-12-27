@@ -508,8 +508,13 @@ class LessonApp {
 						const rest = i > 0 ? slot.replace(/^\.\s*/, "") : slot;
 						return rest && `<span>${esc(rest)}</span>`;
 					}
-					const end = way.slots[i + 1]?.[0] === "." ? "<span>.</span>" : "";
-					return `<span class="swap" role="group" aria-label="Auswahl ${names[i]?.toUpperCase()}">${slot.map((text, k) => `<button type="button" class="word" data-slot="${i}" data-word="${k}" aria-pressed="${k === 0}">${esc(text)}</button>`).join("")}${end}</span>`;
+					const stop = way.slots[i + 1]?.[0] === ".";
+					const words = slot.map(
+						(text, k) =>
+							`<button type="button" class="word" data-slot="${i}" data-word="${k}" aria-pressed="${k === 0}">${esc(text)}</button>`,
+					);
+					if (stop) words.push(`<span class="held">${words.pop()}<span>.</span></span>`);
+					return `<span class="swap" role="group" aria-label="Auswahl ${names[i]?.toUpperCase()}">${words.join("")}</span>`;
 				})
 				.join("")}</div>${line}`,
 		);
@@ -579,7 +584,7 @@ class LessonApp {
 		}
 		const rows = piece.chips ?? [];
 		const board = rows.length
-			? `<div class="board">${rows.map((row) => `<div class="chip-row">${row.map(chipHtml).join("")}</div>`).join('<span class="board-arrow" aria-hidden="true">↓</span>')}</div>`
+			? `<div class="board">${rows.map((row) => `<div class="chip-row">${row.map(chipHtml).join("")}</div>`).join(piece.leads ? '<span class="board-arrow" aria-hidden="true">↓</span>' : "")}</div>`
 			: "";
 		const shown = piece.look ? this.picture(piece.look) : "";
 		this.root.innerHTML = `${dots}<h2>${esc(piece.title)}</h2><div class="${shown ? "split" : "plain-piece"}">${shown ? `<div class="frame">${shown}</div>` : ""}<div class="do"><p class="lead">${esc(piece.text)}</p>${board}</div></div>`;

@@ -1021,6 +1021,11 @@ main:has(.studio) {
 .swap .word {
 	font: inherit;
 }
+.swap .held {
+	display: inline-flex;
+	align-items: end;
+	gap: 0.25rem;
+}
 
 /* ---------- workshop ---------- */
 .steps {

@@ -311,3 +311,55 @@ describe("the answers, worked out again from the words", () => {
 		expect(said).not.toMatch(/Genitivobjekt|Konjunktiv|Futur II/);
 	});
 });
+
+// Solved a second time from the words of the task, without looking at the
+// marked answers: a word of every segment that has to be tapped.
+const TAPPED: Record<string, string[]> = {
+	"d6-vortrag/cut": ["Schriftart", "Sommer"],
+	"d6-vorlesen/signals": ["Lippen", "auch noch"],
+	"d6-gespraech/open": ["Was brauchst", "Wie geht"],
+	"d6-rolle/motive": ["heimlich", "freundlich"],
+	"d6-detektivgeschichte/askcare": ["Wer war", "Fenster"],
+	"d6-detektivgeschichte/timeline": ["zu.", "offen."],
+	"d6-lesespuren/proof": ["Schaufel", "Streusalz"],
+	"d6-lesetagebuch/change": ["Milch", "repariert"],
+	"d6-sachtext/compare": ["gleich viel", "weniger Ballspiele"],
+	"d6-medienwahl/title": ["Biologin", "Bienen"],
+	"d6-medienzeit/result": ["ohne Handy", "mit Handy"],
+	"d6-chat/facts": ["gemein", "geworfen"],
+	"d6-sage/signals": ["alter Zeit", "Noch heute"],
+	"d6-belege/room": ["Schild", "winkte"],
+	"d6-schreibplan/later": ["verkauften", "gewonnen"],
+	"d6-weiterschreiben/inside": ["Angst", "aus der Hand"],
+	"d6-tierbeschreibung/precise": ["Streifen", "Hinterbein"],
+	"d6-dokument/space": ["Absätze", "Einzug"],
+	"d6-formular/needless": ["Beruf", "Verein"],
+	"d6-argumentieren/example": ["hatte Ben"],
+	"d6-bericht/quote": ["Laut", "7:40"],
+	"d6-sprachwahl/tone": ["ey!", "Tschüssikowski"],
+	"d6-adjektive/allowed": ["schwerer", "weniger"],
+	"d6-satzglieder/local": ["Musikraum"],
+	"d6-verlaengern/nohelp": ["Bär", "Käse"],
+	"d6-woerterbuch/synonym": ["rennt", "flitzt"],
+	"d6-fehlerkartei/pattern": ["Walt", "Kruk", "schreipt"],
+	"d6-zeitenfolge/future": ["schwimmen", "besuchen"],
+	"d6-getrennt-zusammen/check": ["teilnehmen", "stattfinden"],
+};
+describe("every tapping task, solved again by its words", () => {
+	const taps = LESSONS.flatMap((lesson) =>
+		taskRow(lesson).flatMap((t) =>
+			t.kind === "tap" ? [{ key: `${lesson.id}/${t.id}`, tap: t }] : [],
+		),
+	);
+	it("covers all of them", () => {
+		expect(taps.map((t) => t.key).sort()).toEqual(Object.keys(TAPPED).sort());
+	});
+	it.each(taps)("$key", ({ key, tap }) => {
+		const found = tap.segments.flatMap((segment, i) =>
+			TAPPED[key].some((w) => segment.toLowerCase().includes(w.toLowerCase()))
+				? [i]
+				: [],
+		);
+		expect(found).toEqual([...tap.answers].sort((a, b) => a - b));
+	});
+});

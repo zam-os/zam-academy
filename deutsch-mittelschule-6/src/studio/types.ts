@@ -39,6 +39,8 @@ export type Piece =
 			title: string;
 			text: string;
 			chips?: Chip[][];
+			/** Every row follows from the one above it: an arrow says so. */
+			leads?: true;
 			/** Shows the picture of the lesson in this look above the chips. */
 			look?: string;
 	  }

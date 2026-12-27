@@ -48,7 +48,7 @@ export const twoCarts: Picture = {
 	art: `${indoor("#f0e6cf", "#b98555")}
 	${at(150, 372, cart("#d2423a", 146))}${at(410, 372, cart("#2f6db5", 184))}
 	<path d="M560 180H790V372H560Z" fill="#8a5a34"/><path d="M576 214H774V372H576Z" fill="#4a2e1c"/>
-	${at(150, 262, text("40 cm", 38, "#fff"))}${at(410, 290, text("50 cm", 38, "#fff"))}${when("!f", at(676, 250, text("Fach", 40, "#f6dcb8")))}
+	${at(150, 262, text("40 cm", 38, "#fff"))}${at(410, 290, text("50 cm", 38, "#fff"))}${when("!f", at(676, 238, text("Fach", 40, "#f6dcb8")))}
 	${when("h", `<path d="M40 226H540M300 188H540" stroke="#33415c" stroke-width="5" stroke-dasharray="12 10"/>${at(150, 156, text("höher als", 42, "#24505f"))}${arrow(264, 156, 292, 170, "#24505f", 7)}`, "drop-in")}
 	${when("l", `<path d="M40 392H260M300 392H520" stroke="#ffe28a" stroke-width="9" stroke-linecap="round"/>${at(280, 88, text("so lang wie", 42, "#24505f"))}`, "drop-in")}
 	${when("f", `${at(676, 128, tick("#2f9a4c", 1.2))}${at(676, 70, text("nur rot", 42, "#c2452f"))}${at(675, 372, cart("#d2423a", 146), 0.86)}`, "drop-in")}`,

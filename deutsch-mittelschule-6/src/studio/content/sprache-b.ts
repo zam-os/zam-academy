@@ -361,6 +361,7 @@ const aktivPassiv: StudioLesson = {
 			kind: "text",
 			title: "So baust du das Passiv",
 			text: "Eine Form von „werden“ und das Partizip. Was vorher Akkusativobjekt war, wird jetzt zum Subjekt.",
+			leads: true,
 			chips: [
 				[c("subject", "Mina"), c("verb", "öffnet"), c("accusative", "die Tür.")],
 				[c("subject", "Die Tür"), c("verb", "wird"), c("dative", "von Mina"), c("verb", "geöffnet.")],
@@ -521,6 +522,7 @@ const satzverknuepfung: StudioLesson = {
 			kind: "text",
 			title: "Das Verb wandert nach hinten",
 			text: "Im Nebensatz steht das gebeugte Verb am Ende. Ein Komma trennt ihn vom Hauptsatz ab.",
+			leads: true,
 			chips: [
 				[c("subject", "Es"), c("verb", "regnet.")],
 				[c("plain", "weil"), c("subject", "es"), c("verb", "regnet")],
@@ -1092,7 +1094,7 @@ const worttrennung: StudioLesson = {
 		{
 			kind: "text",
 			title: "Diese Teams bleiben zusammen",
-			text: "ei, au, eu, äu, ch, sch und ck darfst du nie zerschneiden. Sie stehen für einen einzigen Laut.",
+			text: "ei, au, eu, äu, ch, sch und ck gehören fest zusammen. Auch am Zeilenende darfst du sie nicht zerschneiden.",
 			chips: [
 				[c("genitive", "ba-cken"), c("genitive", "wa-schen"), c("genitive", "Häu-ser")],
 			],
@@ -1222,6 +1224,7 @@ const medienvergleich: StudioLesson = {
 			kind: "text",
 			title: "Nomen drücken, Verben tragen",
 			text: "„Nach der Sammlung erfolgt die Sortierung“ hat viele Nomen. „Wir sammeln und sortieren“ zeigt, wer was tut.",
+			leads: true,
 			chips: [
 				[c("guess", "die Sortierung erfolgt", "schwer")],
 				[c("fact", "wir sortieren", "leicht")],
@@ -1379,6 +1382,7 @@ const sprachen: StudioLesson = {
 			kind: "text",
 			title: "Ein Fachwort ist genau",
 			text: "„Verdunsten“ heißt: Eine Flüssigkeit wird nach und nach gasförmig. „Weggehen“ sagt nicht, was mit dem Wasser passiert.",
+			leads: true,
 			chips: [
 				[c("guess", "Das Wasser geht weg.", "ungenau")],
 				[c("fact", "Das Wasser verdunstet.", "Fachwort")],

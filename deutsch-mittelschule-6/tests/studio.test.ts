@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { findLesson, LESSONS, STAGES } from "../src/curriculum";
+import former from "./fixtures/former-answers.json";
 import {
 	freshProgress,
 	isComplete,
@@ -823,11 +824,30 @@ describe("stars and stored progress", () => {
 			expect(stored(lesson.cases.map((c) => c.former ?? c.answer))).toEqual(
 				right,
 			);
+			expect(stored(former[lesson.id as keyof typeof former])).toEqual(right);
 			// The former answer is no choice any more, and a wrong one stays wrong.
 			for (const c of lesson.cases)
 				if (c.former) expect(c.options).not.toContain(c.former);
 			expect(stored(["Nein", "Nein"])).toEqual(["", ""]);
 		}
+	});
+	it("keeps every lesson finished that version 0.0 had finished", () => {
+		// The right answers of version 0.0, copied from its lessons.json.
+		expect(Object.keys(former)).toEqual(LESSONS.map((l) => l.id));
+		for (const [id, cases] of Object.entries(former))
+			for (const level of [1, 2] as const) {
+				const key = writingKey(id, level);
+				const progress = parseProgress(
+					JSON.stringify({
+						level,
+						quizDone: [id],
+						cases: { [id]: cases },
+						drafts: { [key]: "Mein eigener Text aus der ersten Version." },
+						writingDone: [key],
+					}),
+				);
+				expect(isComplete(progress, id), key).toBe(true);
+			}
 	});
 	it("finishes a former level 2 whose text is still missing with that text", () => {
 		// The first version stored one text per level and no tasks.

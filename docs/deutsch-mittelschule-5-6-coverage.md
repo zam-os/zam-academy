@@ -1,6 +1,6 @@
 # German packages for Bavarian Mittelschule Grades 5 and 6
 
-Checked against the live LehrplanPLUS on 2026-11-12. These are two independent learning packages with separate browser keys and cells. The app teaches through explanations, original short texts, two checked case decisions per lesson and writing tasks (Grade 6 on two levels, Grade 5 in one row of tasks with a voluntary bonus). ZAM supplies spaced repetition through the cell; it does not import the app's self-assessment as mastery.
+Checked against the live LehrplanPLUS on 2026-11-12. These are two independent learning packages with separate browser keys and cells. The app teaches through explanations, original short texts, two checked case decisions per lesson and writing tasks, in one row of tasks with a voluntary bonus. ZAM supplies spaced repetition through the cell; it does not import the app's self-assessment as mastery.
 
 | Package | Lessons | Cards | Official expectations | In-app method implemented | Supported with additional practice |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -24,9 +24,9 @@ Grade 6 adds an original detective listening story, evidence-based figure/space 
 
 ## Learning and assessment limits
 
-Correct quick checks and two correct submitted decisions are required. The two writing levels keep separate drafts and confirmations. Editing a draft invalidates only its own confirmation. A model comparison opens after a minimum amount of text, and the learner checks three criteria before confirming. This measures completed practice and self-assessment, not the quality of a free response. Cross-tab merging preserves unrelated work, explicit wrong resubmissions and the relationship between a comparison and its exact draft.
+Correct quick checks and two correct submitted decisions are required. The two texts of a lesson keep separate drafts and confirmations. Editing a draft invalidates only its own confirmation. A model comparison opens after a minimum amount of text, and the learner checks three criteria before confirming. This measures completed practice and self-assessment, not the quality of a free response. Cross-tab merging preserves unrelated work, explicit wrong resubmissions and the relationship between a comparison and its exact draft.
 
-Since package version 0.1 the paragraph above describes Grade 6 and the older rule of Grade 5. Grade 5 now teaches in five steps with a picture that reacts, three workshop rounds and checked tasks ([concept](plans/2026-12-24-grade-5-upgrade-concept.md)). Since version 0.2 Grade 5 has no levels: every lesson has one row with the quick check, three tasks with a tip and two voluntary bonus tasks. A Grade 5 lesson is complete after the three rounds and the required tasks; in the area *Schreiben* one text of the learner's own and its model comparison are required as well. The second text is voluntary. Lessons completed under an older rule stay complete.
+The paragraph above describes the older rule of both packages. They now teach in five steps with a picture that reacts, three workshop rounds and checked tasks ([Grade 5 concept](plans/2026-12-24-grade-5-upgrade-concept.md), [Grade 6 plan](plans/2026-12-27-grade-6-upgrade.md)). Neither has levels any more, Grade 5 since version 0.2 and Grade 6 since version 0.1: every lesson has one row with the quick check, three tasks with a tip and two voluntary bonus tasks. A lesson is complete after the three rounds and the required tasks; in the area *Schreiben* one text of the learner's own and its model comparison are required as well. The second text is voluntary. Lessons completed under an older rule stay complete. In 26 Grade 6 lessons one of the two cases repeated the quick check; version 0.1 replaced it and still counts the earlier right answer.
 
 Local recordings use the installed German computer voice Anna for the original fable (about 20 seconds) and detective story (about 24 seconds); both have transcripts. Grade 5 also retains the reference shell's local library announcement. The offline builds embed these assets as data URLs. They contain no teacher videos or third-party embeds. Adding teacher videos is a later step under the package standard.
 
@@ -50,7 +50,7 @@ node scripts/check-curriculum.mjs
 npm run package:zip
 ```
 
-The Grade 5 suite passes 988 tests (version 0.2); Grade 6 passes 105. Curriculum verification reports 71 and 76 rows respectively, with no missing text and matching source hashes. `package:zip` builds the self-contained HTML, creates Windows/macOS/Linux starters and compares the ZIP's exact HTML bytes. Its buffer is sized from the actual HTML so bundled audio above Node's default output-buffer size does not break verification.
+The Grade 5 suite passes 988 tests (version 0.2); Grade 6 passes 1066 (version 0.1). Curriculum verification reports 71 and 76 rows respectively, with no missing text and matching source hashes. `package:zip` builds the self-contained HTML, creates Windows/macOS/Linux starters and compares the ZIP's exact HTML bytes. Its buffer is sized from the actual HTML so bundled audio above Node's default output-buffer size does not break verification.
 
 At the repository root:
 
@@ -66,7 +66,7 @@ Each package also provides `npm run test:browser`. With a dedicated Chrome profi
 
 ## Review follow-up (2026-11-12)
 
-The completed reviews identified repetition between the two grades and missing language outcomes. The revision keeps all lesson anchors, item slugs and ULIDs while advancing the 35 topics shared by the packages. Each Grade 6 topic now explicitly reviews the Grade 5 foundation and supplies new material, two new checked cases and different tasks on both levels. Its 70 linked cards use new application questions and answers. `tests/progression.test.ts` compares the actual Grade 5 files with Grade 6: no shared topic retains the same material, cases or task prompts, and no identical question–answer pair remains across the cells. This does not propose any review-history transfer. Both unpublished cells advance to `2026.11.2`.
+The completed reviews identified repetition between the two grades and missing language outcomes. The revision keeps all lesson anchors, item slugs and ULIDs while advancing the 35 topics shared by the packages. Each Grade 6 topic now explicitly reviews the Grade 5 foundation and supplies new material, two new checked cases and different writing tasks. Its 70 linked cards use new application questions and answers. `tests/progression.test.ts` compares the actual Grade 5 files with Grade 6: no shared topic retains the same material, cases or task prompts, and no identical question–answer pair remains across the cells. This does not propose any review-history transfer. Both unpublished cells advance to `2026.11.2`.
 
 The Grade 6 narration task now creates atmosphere through concrete perceptions, precise verbs, thoughts and controlled pacing. Conversation tasks interpret nonverbal signals cautiously and respond to an actual objection. Learning reflection compares a goal with evidence before planning a next step. Handwriting tasks require independent comparison of pressure, pace and legibility on paper. The rest of the shared topics similarly use new contexts and observable task criteria rather than a grade-number substitution.
 

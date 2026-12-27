@@ -39,6 +39,7 @@ const schreibplan: StudioLesson = {
 			kind: "text",
 			title: "Zuerst das Ziel",
 			text: "Was soll dein Text schaffen, und wer liest ihn? Schreib das oben auf deinen Plan.",
+			leads: true,
 			chips: [
 				[c("start", "Klasse 5 soll kommen.", "Ziel")],
 				[c("fact", "Termin, Ort, Ablauf", "dafür nötig")],
@@ -193,6 +194,7 @@ const erzaehlen: StudioLesson = {
 			kind: "text",
 			title: "Zeigen statt behaupten",
 			text: "„Es war gruselig“ muss man dir glauben. „Etwas schabte über das Holz“ hört man selbst.",
+			leads: true,
 			chips: [
 				[c("guess", "Es war sehr unheimlich.", "behauptet")],
 				[c("fact", "Unter der Tür zuckte ein Lichtstreifen.", "gezeigt")],
@@ -202,6 +204,7 @@ const erzaehlen: StudioLesson = {
 			kind: "text",
 			title: "Im wichtigsten Moment langsam werden",
 			text: "Kurz vor der Auflösung machst du kleine Schritte: Atem, Hand, Griff. So wächst die Spannung.",
+			leads: true,
 			chips: [
 				[c("start", "Lea hielt den Atem an.")],
 				[c("middle", "Sie legte die Hand an den kühlen Griff.")],
@@ -495,6 +498,7 @@ const tierbeschreibung: StudioLesson = {
 			kind: "text",
 			title: "Vom Ganzen zum Kleinen",
 			text: "Beginne mit Größe und Fellfarbe. Dann gehst du vom Kopf bis zum Schwanz. Die Besonderheit hebst du hervor.",
+			leads: true,
 			chips: [
 				[c("start", "mittelgroß, grau", "Überblick")],
 				[c("middle", "Kopf, Ohr, Pfoten", "Reihe")],
@@ -644,6 +648,7 @@ const brief: StudioLesson = {
 			kind: "text",
 			title: "Erst zuhören, dann antworten",
 			text: "Greif auf, was in der Nachricht steht. Danach kommt dein Vorschlag mit Grund. So fühlt sich niemand übergangen.",
+			leads: true,
 			chips: [
 				[c("start", "Sie befürchten zu viel Lärm.", "aufgreifen")],
 				[c("end", "Deshalb teilen wir die Gruppe.", "Vorschlag")],
@@ -809,6 +814,7 @@ const ueberarbeiten: StudioLesson = {
 			kind: "text",
 			title: "Weg mit „machen“ und „es“",
 			text: "Solche Wörter passen immer und sagen wenig. Frag dich: Was genau tun wir? Womit?",
+			leads: true,
 			chips: [
 				[c("guess", "Dann machen wir es.", "ungenau")],
 				[c("fact", "Danach leihen wir neue Spiele aus.", "genau")],
@@ -818,6 +824,7 @@ const ueberarbeiten: StudioLesson = {
 			kind: "text",
 			title: "Rückmeldung nutzen",
 			text: "„Was passiert zuerst?“ ist keine Kritik an dir. Die Frage zeigt dir genau die Stelle, an der etwas fehlt.",
+			leads: true,
 			chips: [
 				[c("start", "Was passiert zuerst?", "Frage")],
 				[c("end", "Zuerst geben wir die Spiele zurück.", "Ergänzung")],
@@ -1105,6 +1112,7 @@ const dokument: StudioLesson = {
 			kind: "text",
 			title: "Eine Zeile unter dem Bild",
 			text: "Die Bildunterschrift sagt, was zu sehen ist und worauf man achten soll. Benutze dieselben Wörter wie im Text.",
+			leads: true,
 			chips: [
 				[c("plain", "Hier irgendwie weiter.", "unklar")],
 				[c("fact", "Erst zurückgeben, danach neu ausleihen.", "klar")],
@@ -1231,7 +1239,7 @@ const formular: StudioLesson = {
 		slots: [
 			"Gewünschte Gruppe:",
 			["Yilmaz", "Tischtennis"],
-			"· Erfahrung:",
+			"Erfahrung:",
 			["Weltmeister", "Anfänger/in"],
 		],
 		goal: "a1 b1",
@@ -1407,6 +1415,7 @@ const argumentieren: StudioLesson = {
 			kind: "text",
 			title: "Behauptung, Grund, Beispiel",
 			text: "Erst sagst du, was du meinst. Dann, warum. Dann zeigst du es an einem Fall, den sich jeder vorstellen kann.",
+			leads: true,
 			chips: [
 				[c("start", "Die Bücherei soll öffnen,", "Behauptung")],
 				[c("middle", "weil Kinder dann Bücher tauschen können.", "Grund")],
@@ -1417,6 +1426,7 @@ const argumentieren: StudioLesson = {
 			kind: "text",
 			title: "Vorsicht, Kreisverkehr!",
 			text: "„Es ist gut, weil es gut ist“ dreht sich im Kreis. Ein Grund muss etwas Neues sagen.",
+			leads: true,
 			chips: [
 				[c("guess", "gut, weil gut", "dreht sich")],
 				[c("fact", "gut, weil alle Zugang haben", "sagt Neues")],
@@ -1570,6 +1580,7 @@ const aufruf: StudioLesson = {
 			kind: "text",
 			title: "Sag, was man tun soll",
 			text: "Ein Aufruf beginnt mit einem Verb in der Befehlsform: bring, tausch, komm. So fühlt sich jeder angesprochen.",
+			leads: true,
 			chips: [
 				[c("plain", "Es gibt Bücher.", "nur Info")],
 				[c("verb", "Bring", "Verb"), c("accusative", "ein Buch mit!")],
@@ -1740,6 +1751,7 @@ const bericht: StudioLesson = {
 			kind: "text",
 			title: "W-Fragen der Reihe nach",
 			text: "Wann, wo, was und mit welchem Ergebnis? Ordne die Antworten zeitlich. Bleibt eine Frage offen, sagst du das.",
+			leads: true,
 			chips: [
 				[c("time", "Freitag, große Pause", "wann?"), c("place", "Aula", "wo?")],
 				[c("fact", "erst Rückgabe, dann Ausleihe", "was?")],
@@ -1749,6 +1761,7 @@ const bericht: StudioLesson = {
 			kind: "text",
 			title: "Gerüchte bleiben draußen",
 			text: "„Bestimmt war die halbe Schule dort“ klingt toll. Belegt ist es nicht. Gefühle und Übertreibungen haben im Bericht keinen Platz.",
+			leads: true,
 			chips: [
 				[c("guess", "die halbe Schule", "Gerücht")],
 				[c("fact", "Zahl der Kinder nicht erfasst", "ehrlich")],
@@ -1877,6 +1890,7 @@ const vorgang: StudioLesson = {
 			kind: "text",
 			title: "Womit fängst du an?",
 			text: "Zuerst schreibst du auf, was man braucht. Dann kommen die Schritte, jeder mit einem genauen Verb.",
+			leads: true,
 			chips: [
 				[c("start", "ein Blatt, ein Stift", "Material")],
 				[c("verb", "falten, streichen, schreiben, legen", "Schritte")],
@@ -1886,6 +1900,7 @@ const vorgang: StudioLesson = {
 			kind: "text",
 			title: "„Es“ und „rein“ brauchen Hilfe",
 			text: "„Lege es rein“ versteht nur, wer es schon weiß. Sag, was wohin soll.",
+			leads: true,
 			chips: [
 				[c("guess", "Lege es rein.", "unklar")],
 				[c("accusative", "Lege den Streifen"), c("place", "zwischen zwei Buchseiten.")],
