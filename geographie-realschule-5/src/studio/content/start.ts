@@ -1,7 +1,8 @@
 // Lernbereich 1: how geography asks, and the tools it looks with.
+import { atlasGrid } from "../scenes/bonus";
 import { atlas, ATLAS_TOWNS, field, meadow, media, toMap } from "../scenes/place";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mark, mixer, place, spot, tap, tune, type } from "./make";
 
 const river: StudioLesson = {
 	id: "geo-geographie",
@@ -86,17 +87,24 @@ const river: StudioLesson = {
 	],
 	tip: "Suche die Frage, in der ein Bauwerk und ein Vorgang der Natur vorkommen.",
 	slips: ["Das ist eine Frage zur Rechtschreibung.", "Buchstaben zählen hat nichts mit dem Fluss selbst zu tun."],
-	practice: {
-		1: [
-			tap("t1", "Tippe auf alles, was zur *Natur* gehört.", ["Fluss", "Brücke", "Boden", "Straße", "Berg"], [0, 2, 4], "Fluss, Boden und Berg gibt es auch ohne Menschen.", "Frage dich: Haben Menschen das gebaut?"),
-			choice("c1", "Was tust du zuerst, wenn du einen Ort untersuchst?", "Ich verorte ihn auf einer Karte.", [["Ich entscheide, ob er mir gefällt.", "Ein Urteil kommt erst ganz am Ende."], ["Ich erkläre alle Folgen.", "Folgen kannst du erst erklären, wenn du den Ort kennst."]], "Erst die Lage, dann die Beschreibung, dann die Erklärung.", "Die Geographie beginnt mit der Frage: Wo?"),
-		],
-		2: [
-			choice("c2", "Ein Bach wird in ein Rohr gelegt, damit eine Straße darüber passt. Was ist daran die Wechselwirkung?", "Der Bau verändert, wie das Wasser fließt.", [["Die Straße ist grau.", "Das beschreibt nur die Straße."], ["Der Bach hat einen Namen.", "Ein Name verändert nichts."]], "Menschen bauen, und die Natur reagiert darauf."),
-			tap("t2", "Welche Angaben sind *Belege* für „Nach dem Bau steht öfter Wasser im Keller“?", ["Messwerte vor und nach dem Bau", "Mein Gefühl", "Fotos mit Datum", "Ein Gerücht"], [0, 2], "Belege kann jemand anderes nachprüfen."),
-			choice("c3", "Welche Frage *wägt Folgen ab*?", "Wem nützt der Parkplatz und wem schadet er?", [["Wie heißt die Straße neben dem Parkplatz?", "Damit verortest du nur."], ["Wie viele Autos stehen gerade dort?", "Damit beschreibst du nur."]], "Beim Abwägen vergleichst du Vorteile und Nachteile für verschiedene Menschen und die Natur."),
-		],
-	},
+	practice: [
+		tap("t1", "Tippe auf alles, was zur *Natur* gehört.", ["Fluss", "Brücke", "Boden", "Straße", "Berg"], [0, 2, 4], "Fluss, Boden und Berg gibt es auch ohne Menschen.", "Frage dich: Haben Menschen das gebaut?"),
+		choice("c1", "Was tust du zuerst, wenn du einen Ort untersuchst?", "Ich verorte ihn auf einer Karte.", [["Ich entscheide, ob er mir gefällt.", "Ein Urteil kommt erst ganz am Ende."], ["Ich erkläre alle Folgen.", "Folgen kannst du erst erklären, wenn du den Ort kennst."]], "Erst die Lage, dann die Beschreibung, dann die Erklärung.", "Die Geographie beginnt mit der Frage: Wo?"),
+	],
+	bonus: [
+		choice("regenprobe", "Seit der Hof asphaltiert ist, fließt mehr Wasser in den Bach. Wie prüfst du, ob das am Belag liegt?",
+			"Ich vergleiche den Abfluss vor und nach dem Bau bei gleich starkem und gleich langem Regen.",
+			[
+				["Ich vergleiche einen Regentag vor dem Bau mit einem trockenen Tag danach.", "Dabei änderst du zugleich die Regenmenge."],
+				["Ich messe nach dem Bau an zwei Stellen, wie viel Wasser im Bach ist.", "Zwei Stellen zeigen dir noch keine Veränderung seit dem Bau."],
+			], "Vergleiche den Abfluss vor und nach dem Bau bei gleichem Regen. So erkennst du eher, was der dichte Asphalt verändert."),
+		choice("c3", "Welche Frage *wägt Folgen ab*?",
+			"Wem nützt der Parkplatz und wem schadet er?",
+			[
+				["Wie heißt die Straße neben dem Parkplatz?", "Der Straßenname hilft dir bei der Lage. Wem der Parkplatz nützt, sagt er nicht."],
+				["Wie viele Autos stehen gerade dort?", "Die Zahl beschreibt die Nutzung. Welche Nachteile bleiben dabei offen?"],
+			], "Die Frage „Wem nützt der Parkplatz und wem schadet er?“ nennt beide Seiten. So kannst du die Folgen abwägen."),
+	],
 	jobs: ["Untersuche deinen Schulhof: Was ist Natur, was kommt vom Menschen, wo wirkt beides zusammen?", "Aus einer Wiese soll ein Parkplatz werden. Schreibe zwei geographische Fragen dazu."],
 	starts: ["Zur Natur gehören …", "Menschen haben … gebaut.", "Beides wirkt zusammen, wenn …"],
 	topic: "Wie Natur und Mensch zusammenhängen",
@@ -178,17 +186,22 @@ const views: StudioLesson = {
 	],
 	tip: "Überlege, welches der drei Dinge selbst rund ist.",
 	slips: ["Ein Stadtplan ist flach.", "Auch ein Luftbild ist ein flaches Foto."],
-	practice: {
-		1: [
-			choice("c1", "Du siehst auf einem Bild Hauswände, Fenster und Dächer aus der Luft. Was ist es?", "ein Schrägluftbild", [["ein Senkrechtluftbild", "Genau von oben wären keine Wände zu sehen."], ["eine Karte", "Eine Karte zeigt keine Fenster."]], "Wände siehst du nur, wenn du schräg blickst.", "Von genau oben siehst du nur Dächer."),
-			tap("t1", "Was zeigt eine *Karte*, ein Luftbild aber nicht?", ["Straßennamen", "Baumkronen", "Kartenzeichen", "parkende Autos"], [0, 2], "Namen und Zeichen trägt erst jemand in die Karte ein.", "Denk an alles, was jemand dazuschreiben muss."),
-		],
-		2: [
-			choice("c2", "Du planst deinen Schulweg für morgen. Was brauchst du zusätzlich zum Luftbild?", "einen aktuellen Stadtplan und Hinweise der Gemeinde", [["ein zweites altes Luftbild", "Auch das zeigt nicht, was morgen gilt."], ["einen Globus", "Auf dem Globus ist dein Ort nur ein Punkt."]], "Nur aktuelle Angaben sagen dir, ob ein Weg offen ist."),
-			tap("t2", "Welche Angaben prüfst du bei *jedem* Medium?", ["Wer hat es gemacht?", "Von wann ist es?", "Wie schwer ist es?", "Welchen Ausschnitt zeigt es?"], [0, 1, 3], "Urheber, Datum und Ausschnitt sagen dir, was das Medium leisten kann."),
-			type("w1", "Wie heißt das Luftbild, das genau von oben aufgenommen ist? Das …", ["Senkrechtluftbild", "senkrechte Luftbild", "Senkrecht-Luftbild"], "Beim Senkrechtluftbild zeigt die Kamera genau nach unten."),
-		],
-	},
+	practice: [
+		choice("c1", "Du siehst auf einem Bild Hauswände, Fenster und Dächer aus der Luft. Was ist es?", "ein Schrägluftbild", [["ein Senkrechtluftbild", "Genau von oben wären keine Wände zu sehen."], ["eine Karte", "Eine Karte zeigt keine Fenster."]], "Wände siehst du nur, wenn du schräg blickst.", "Von genau oben siehst du nur Dächer."),
+		tap("t1", "Was zeigt eine *Karte*, ein Luftbild aber nicht?", ["Straßennamen", "Baumkronen", "Kartenzeichen", "parkende Autos"], [0, 2], "Namen und Zeichen trägt erst jemand in die Karte ein.", "Denk an alles, was jemand dazuschreiben muss."),
+	],
+	bonus: [
+		choice("baustelle", "Auf dem Luftbild von Mai führt ein Steg zum Park. Die Gemeinde meldet im Juni eine Sperre bis August. Was weißt du für Juli?",
+			"Der Steg ist zu sehen, aber laut Meldung im Juli gesperrt.",
+			[
+				["Das Foto belegt, dass du den Steg auch im Juli nutzen kannst.", "Das Foto zeigt den Steg im Mai. Was geschah im Juni?"],
+				["Die Sperre belegt, dass der Steg im Juli abgebaut ist.", "Eine Sperre sagt nur, ob du den Steg benutzen darfst."],
+			], "Im Juli gilt laut Meldung die Sperre. Das ältere Foto zeigt den Steg, sagt aber nichts über die spätere Nutzung."),
+		bonusTap("schulplan", "Du sollst die *Form des Schuldachs von oben* und den *Namen der Straße* prüfen. Wähle die beiden passenden Quellen.",
+			["Senkrechtluftbild vom Schulgelände", "Foto der Eingangstür", "Stadtplan mit Straßennamen", "Globus mit Städten"],
+			[0, 2], "Das Senkrechtluftbild zeigt den Umriss des Dachs. Im Stadtplan steht der Straßenname. Türfoto und Globus liefern diese Angaben nicht.",
+			"Du brauchst einmal den Blick genau von oben und einmal eine Beschriftung."),
+	],
 	jobs: ["Vergleiche Luftbild und Karte: Wie findest du damit dein Schulgebäude?", "Ein älteres Luftbild zeigt eine Brücke. Reicht das für deinen Schulweg morgen? Begründe."],
 	starts: ["Auf dem Luftbild erkenne ich …", "Die Karte hebt … hervor.", "Ich prüfe außerdem …"],
 	topic: "Derselbe Ort in vier Medien",
@@ -274,17 +287,22 @@ const drawing: StudioLesson = {
 	],
 	tip: "Auf der Karte gibt es einen Kasten, der alle Zeichen erklärt.",
 	slips: ["Dieselbe Farbe kann auf zwei Karten Verschiedenes bedeuten.", "Ein Luftbild hat keine Kartenzeichen."],
-	practice: {
-		1: [
-			tap("t1", "Was gehört zu einer vollständigen Karte?", ["Titel", "Legende", "parkende Autos", "Maßstab"], [0, 1, 3], "Titel, Legende und Maßstab brauchst du zum Lesen. Autos fahren wieder weg.", "Überlege, was dir beim Lesen der Karte hilft."),
-			choice("c1", "Leonie macht aus einem zackigen Gebäude ein glattes Rechteck. Was tut sie?", "Sie vereinfacht.", [["Sie wählt aus.", "Beim Auswählen lässt sie Dinge ganz weg."], ["Sie misst nach.", "Hier wird nichts gemessen."]], "Beim Vereinfachen werden Formen glatter.", "Die Form wird einfacher."),
-		],
-		2: [
-			choice("c2", "Eine Karte zeigt große braune Flächen. Was bedeuten sie?", "Das weiß ich erst nach einem Blick in die Legende.", [["Dort sind sicher Wälder.", "Braun hat keine feste Bedeutung."], ["Dort ist es sicher trocken.", "Braun hat keine feste Bedeutung."]], "Braun kann eine Höhenstufe meinen oder etwas ganz anderes."),
-			choice("c3", "Du willst wissen, wo in Bayern Hopfen angebaut wird. Welche Karte nimmst du?", "eine thematische Karte zur Landwirtschaft", [["eine physische Karte", "Sie betont Höhen und Gewässer."], ["einen Stadtplan", "Er zeigt nur eine Stadt."]], "Thematische Karten zeigen genau ein Thema."),
-			tap("t2", "Was lässt du bei einem Schulwegplan weg?", ["Zebrastreifen", "eine Amsel", "Ampel", "den Schatten der Schule"], [1, 3], "Amsel und Schatten sind morgen woanders. Ampel und Zebrastreifen helfen dir."),
-		],
-	},
+	practice: [
+		tap("t1", "Was gehört zu einer vollständigen Karte?", ["Titel", "Legende", "parkende Autos", "Maßstab"], [0, 1, 3], "Titel, Legende und Maßstab brauchst du zum Lesen. Autos fahren wieder weg.", "Überlege, was dir beim Lesen der Karte hilft."),
+		choice("c1", "Leonie macht aus einem zackigen Gebäude ein glattes Rechteck. Was tut sie?", "Sie vereinfacht.", [["Sie wählt aus.", "Beim Auswählen lässt sie Dinge ganz weg."], ["Sie misst nach.", "Hier wird nichts gemessen."]], "Beim Vereinfachen werden Formen glatter.", "Die Form wird einfacher."),
+	],
+	bonus: [
+		choice("gruen", "Dieselbe Wiese ist auf Karte A grün und auf Karte B gelb. A zeigt Höhen, B die Nutzung. Welches Paar passt zu den beiden Legenden?",
+			"A zeigt tiefes Land, B zeigt Grünland.",
+			[
+				["A zeigt Grünland, B zeigt tiefes Land.", "Prüfe, welche Karte die Höhe zeigt."],
+				["A zeigt Wald, B zeigt Grünland.", "Die Farbe auf A beschreibt eine Höhe. Ob dort Bäume stehen, sagt sie nicht."],
+			], "A kann tiefes Land zeigen und B Grünland. Die Höhe und die Nutzung beschreiben verschiedene Eigenschaften derselben Wiese."),
+		bonusTap("radplan", "Welche zwei Schritte gehören zum *Auswählen*, wenn aus einem Luftbild ein Radwegplan wird?",
+			["Umriss des Sees glätten", "Fahrradständer übernehmen", "Schule durch ein Zeichen ersetzen", "Parkende Autos weglassen"],
+			[1, 3], "Du wählst aus, wenn du Fahrradständer übernimmst und parkende Autos weglässt. Glätten und Zeichen setzen ändern die Darstellung.",
+			"Prüfe bei jedem Schritt, ob du dabei entscheidest, was bleibt und was entfällt."),
+	],
 	jobs: ["Erkläre an einem Schulwegplan, wie aus einem Luftbild eine Karte wird.", "Eine Karte zeigt große braune Flächen. Darfst du auf viele Wälder schließen? Begründe."],
 	starts: ["Zuerst wähle ich … aus.", "Dann vereinfache ich …", "Zum Schluss trage ich … ein."],
 	topic: "Wie aus einem Foto eine Karte wird",
@@ -368,17 +386,21 @@ const book: StudioLesson = {
 	],
 	tip: "Schau auf den Kartenrand: Dort stehen Buchstaben und Zahlen.",
 	slips: ["Meridiane gehören zum Gradnetz der Erde, nicht zum Suchgitter.", "Entfernungen misst du mit dem Maßstab."],
-	practice: {
-		1: [
-			choice("c1", "Wo findest du einen Ortsnamen nach dem Alphabet?", "im Ortsregister", [["in der Legende", "Die Legende erklärt Zeichen."], ["auf dem Nordpfeil", "Er zeigt nur nach Norden."]], "Das Register ist wie ein Wörterbuch für Orte.", "Es steht meist ganz hinten im Atlas."),
-			type("w1", "Spalte B, Zeile 2: Wie heißt das Suchfeld?", ["B2", "B 2"], "Erst der Buchstabe der Spalte, dann die Zahl der Zeile.", "Schreibe Buchstabe und Zahl zusammen."),
-		],
-		2: [
-			choice("c2", "Die digitale Suche findet drei Orte mit gleichem Namen. Was tust du?", "Ich vergleiche Land, Region und Nachbarorte.", [["Ich nehme den ersten Treffer.", "Der erste Treffer kann der falsche sein."], ["Ich nehme den größten Ort.", "Die Größe verrät nicht, welcher gemeint ist."]], "Die Nachbarorte zeigen dir, welcher Ort zu deiner Frage passt."),
-			tap("t1", "Welche Karte passt zu „Wie hoch liegt Bergstadt“?", ["physische Karte", "Verkehrskarte", "Karte der Sprachen"], [0], "Physische Karten zeigen Höhen und Gewässer."),
-			choice("c3", "Du schlägst eine andere Seite auf und suchst dort C3. Liegt da auch Bergstadt?", "Nein, das Suchfeld gilt nur für Seite 24.", [["Ja, C3 ist überall derselbe Ort.", "Jede Karte hat ihr eigenes Gitter."], ["Ja, aber nur auf der Nordhalbkugel.", "Mit Halbkugeln hat das Suchgitter nichts zu tun."]], "Jede Karte im Atlas hat ein eigenes Suchgitter."),
-		],
-	},
+	practice: [
+		choice("c1", "Wo findest du einen Ortsnamen nach dem Alphabet?", "im Ortsregister", [["in der Legende", "Die Legende erklärt Zeichen."], ["auf dem Nordpfeil", "Er zeigt nur nach Norden."]], "Das Register ist wie ein Wörterbuch für Orte.", "Es steht meist ganz hinten im Atlas."),
+		type("w1", "Spalte B, Zeile 2: Wie heißt das Suchfeld?", ["B2", "B 2"], "Erst der Buchstabe der Spalte, dann die Zahl der Zeile.", "Schreibe Buchstabe und Zahl zusammen."),
+	],
+	bonus: [
+		choice("c2", "Die digitale Suche findet drei Orte mit gleichem Namen. Was tust du?",
+			"Ich vergleiche Land, Region und Nachbarorte.",
+			[
+				["Ich nehme den ersten Treffer.", "Der erste Treffer kann der falsche sein."],
+				["Ich nehme den größten Ort.", "Die Größe verrät nicht, welcher gemeint ist."],
+			], "Vergleiche Land, Region und Nachbarorte mit dem, was du über den gesuchten Ort weißt. Sie helfen, gleichnamige Orte auseinanderzuhalten."),
+		{ ...bonusType("suchweg", "Im Register steht „Bergsee 32 B2“. Auf Seite 32 liegt die Hütte eine Spalte rechts und zwei Zeilen tiefer. In welchem Feld liegt sie?",
+			["C4", "C 4"], "C4 ist das Feld der Hütte. Von B gehst du nach rechts zu C und von Zeile 2 über 3 zu 4.",
+			"Beginne bei B2. Nach rechts ändern sich die Buchstaben, nach unten die Zahlen."), diagram: atlasGrid },
+	],
 	jobs: ["Beschreibe deine Suche nach Bergstadt. Im Register steht: Seite 24, C3.", "Die digitale Suche findet drei Orte gleichen Namens. Wie wählst du den richtigen?"],
 	starts: ["Zuerst öffne ich …", "Dann suche ich Spalte … und Zeile …", "Zum Schluss prüfe ich …"],
 	topic: "Orte im Atlas schnell finden",

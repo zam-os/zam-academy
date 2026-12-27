@@ -77,7 +77,7 @@ describe("official curriculum and authored content", () => {
 		).toBe(true);
 	});
 	it.each(LESSONS)(
-		"has examples, sourced explanations and distinct writing levels: $id",
+		"has examples, sourced explanations and distinct writing assignments: $id",
 		(l) => {
 			expect(l.paragraphs).toHaveLength(2);
 			expect(l.paragraphs.join(" ").length).toBeGreaterThan(550);
@@ -273,7 +273,7 @@ describe("local progress and deep links", () => {
 		expect(canReview("kurz")).toBe(false);
 		expect(canReview(text)).toBe(true);
 	});
-	it("keeps drafts separate by level and drops unknown or oversized data", () => {
+	it("keeps the two drafts separate and drops unknown or oversized data", () => {
 		const p = freshProgress(),
 			key = writingKey(p.activeLessonId, 1);
 		p.drafts[key] = "x".repeat(9000);
@@ -312,7 +312,6 @@ describe("local progress and deep links", () => {
 		for (const l of LESSONS)
 			expect(parseTrainingDeepLink(`#lesson=${l.id}&level=2`)).toEqual({
 				lessonId: l.id,
-				level: 2,
 			});
 		expect(parseTrainingDeepLink("#lesson=%3Cscript%3E&level=3")).toEqual({});
 		expect(
@@ -320,7 +319,7 @@ describe("local progress and deep links", () => {
 				"#lesson=geo-atlas&level=2",
 				"?lesson=geo-stadt&level=1",
 			),
-		).toEqual({ lessonId: "geo-atlas", level: 2 });
+		).toEqual({ lessonId: "geo-atlas" });
 	});
 });
 describe("shown text and cards", () => {

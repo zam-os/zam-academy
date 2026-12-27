@@ -2,7 +2,7 @@
 import { belts, bottles, COUNTS, course, diving, elsewhere, flood, frost, JOURNEY, loss, plans, plates, rocks, slope, SPOTS, stones, volcano } from "../scenes/forces";
 import { onWorld } from "../scenes/world";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, c, choice, mark, mixer, place, spot, talk, tap, tune } from "./make";
 
 const MOTION: Control = { id: "p", label: "Die Platten", stops: ["driften auseinander", "stoßen zusammen", "gleiten vorbei"] };
 const TIME: Control = { id: "t", label: "Zeit", stops: ["am Anfang", "viel später", "noch viel später"] };
@@ -89,17 +89,22 @@ const plate: StudioLesson = {
 	],
 	tip: "Such den Vorgang, dessen Kraft aus der Tiefe kommt.",
 	slips: ["Ein Fluss wirkt von außen auf die Erde.", "Wind wirkt von außen auf die Erde."],
-	practice: {
-		1: [
-			tap("t1", "Was entsteht oder passiert oft an *Plattengrenzen*?", ["Vulkane", "Regenbogen", "Erdbeben", "Gebirge"], [0, 2, 3], "Ein Regenbogen entsteht durch Sonne und Regentropfen.", "Drei haben mit dem Erdinneren zu tun."),
-			choice("c1", "Wie bewegen sich die Platten bei *Island*?", "auseinander", [["aufeinander zu", "So ist es bei Japan."], ["gar nicht", "Alle Platten bewegen sich langsam."]], "In die Lücke steigt Magma auf. So entsteht neues Gestein.", "Denk an den Riss im ersten Bild."),
-		],
-		2: [
-			choice("c2", "Eine Karte zeigt viele Erdbeben rund um den Pazifik. Was darfst du daraus schließen?", "Dort liegen wahrscheinlich Plattengrenzen.", [["Morgen bebt dort sicher die Erde.", "Einen genauen Tag kann die Karte nicht nennen."], ["Der Pazifik verursacht die Beben.", "Das Wasser ist nicht der Antrieb."]], "Die Häufung passt zum Muster der Plattengrenzen. Den Zeitpunkt kennt niemand."),
-			choice("c3", "Hawaii hat Vulkane, liegt aber mitten auf einer Platte. Was zeigt das?", "Nicht jeder Vulkan liegt an einer Plattengrenze.", [["Die Karte ist falsch.", "Das Muster gilt für viele, nicht für alle Vulkane."], ["Hawaii hat keine Vulkane.", "Auf Hawaii gibt es sehr aktive Vulkane."]], "Ein Muster kann Ausnahmen haben."),
-			tap("t2", "Was haben *Island und Japan* gemeinsam?", ["Vulkane", "Platten, die auseinanderdriften", "Erdbeben", "Lage an Plattengrenzen"], [0, 2, 3], "Bei Japan bewegen sich die Platten aufeinander zu."),
-		],
-	},
+	practice: [
+		tap("t1", "Was entsteht oder passiert oft an *Plattengrenzen*?", ["Vulkane", "Regenbogen", "Erdbeben", "Gebirge"], [0, 2, 3], "Ein Regenbogen entsteht durch Sonne und Regentropfen.", "Drei haben mit dem Erdinneren zu tun."),
+		choice("c1", "Wie bewegen sich die Platten bei *Island*?", "auseinander", [["aufeinander zu", "So ist es bei Japan."], ["gar nicht", "Alle Platten bewegen sich langsam."]], "In die Lücke steigt Magma auf. So entsteht neues Gestein.", "Denk an den Riss im ersten Bild."),
+	],
+	bonus: [
+		choice("grenzspur", "Auf einer Karte liegen viele Vulkane und Erdbeben entlang derselben schmalen Linie. Was kannst du dort am ehesten einzeichnen?",
+			"eine mögliche Plattengrenze",
+			[
+				["eine Grenze, an der Platten sicher auseinanderdriften", "Auch dort, wo eine Platte abtaucht, können Vulkane und Beben vorkommen."],
+				["eine Grenze, an der Platten sicher aufeinander zutreiben", "Vergleiche mit Island. Dort gibt es diese Zeichen ebenfalls."],
+			], "Eine mögliche Plattengrenze passt zur Häufung. Ob die Platten auseinanderdriften oder aufeinander zutreiben, verraten die Zeichen allein noch nicht."),
+		bonusTap("japan", "Zu einem Kartenbild steht „Eine Platte taucht unter die andere.“ Welche beiden Notizen passen zum Beispiel aus der Lektion?",
+			["Die Platten bewegen sich auseinander.", "Das Bild passt zu Japan.", "Es kann dort Erdbeben und Vulkane geben.", "Das Bild zeigt den Spalt bei Island."],
+			[1, 2], "Das Bild passt zu Japan. Dort bewegen sich die Platten aufeinander zu. Beim Abtauchen einer Platte kann es Erdbeben und Vulkane geben.",
+			"Vergleiche die Pfeile bei Island und Japan. In welche Richtung bewegen sich die Platten?"),
+	],
 	jobs: ["Vergleiche Island und Japan: Was ist verschieden, was ist gleich?", "Eine Karte zeigt viele Erdbeben am Pazifikrand. Was weißt du jetzt, was bleibt offen?"],
 	starts: ["Bei Island driften …", "Bei Japan bewegen sich …", "An beiden Orten gibt es …"],
 	topic: "Kräfte aus dem Inneren der Erde",
@@ -191,17 +196,22 @@ const stone: StudioLesson = {
 	],
 	tip: "Der Name verrät es schon ein wenig.",
 	slips: ["Magma ist geschmolzen, nicht aus Sand zusammengedrückt.", "Einen Satelliten bauen Menschen."],
-	practice: {
-		1: [
-			choice("c1", "Was ist der Unterschied zwischen Magma und Lava?", "Magma ist in der Tiefe, Lava fließt an der Oberfläche.", [["Magma ist kalt, Lava ist heiß.", "Beide sind glühend heiß."], ["Magma ist fest, Lava ist flüssig.", "Beide sind geschmolzen."]], "Es ist dieselbe Schmelze an verschiedenen Orten.", "Achte auf den Ort im Bild."),
-			tap("t1", "Welche Gesteine hast du kennengelernt?", ["Granit", "Asphalt", "Sandstein", "Gneis"], [0, 2, 3], "Asphalt stellen Menschen her.", "Eines davon liegt auf der Straße."),
-		],
-		2: [
-			choice("c2", "Ein Schaubild sagt: „Jedes Gestein war zuerst Sandstein.“ Was sagst du?", "Falsch: Magma kann auch direkt erstarren.", [["Richtig, das ist die feste Reihenfolge.", "Im Kreislauf gibt es viele Wege."], ["Falsch: Sandstein gibt es gar nicht.", "Aus Sandstein sind sogar Kirchen gebaut."]], "Zeichne mehrere Pfeile: Es gibt keinen Pflichtweg."),
-			type("w1", "In welchem Zustand ist Magma: fest oder geschmolzen?", ["geschmolzen", "flüssig"], "Erst beim Abkühlen wird aus Magma festes Gestein."),
-			choice("c3", "Du findest einen Stein mit Muschelabdrücken in Schichten. Zu welcher Gruppe gehört er wahrscheinlich?", "Sedimentgestein", [["magmatisches Gestein", "In glühender Schmelze bleibt keine Muschel übrig."], ["Er ist kein Gestein.", "Auch Stein mit Abdrücken ist Gestein."]], "Muscheln sanken ins Sediment und wurden zugedeckt."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist der Unterschied zwischen Magma und Lava?", "Magma ist in der Tiefe, Lava fließt an der Oberfläche.", [["Magma ist kalt, Lava ist heiß.", "Beide sind glühend heiß."], ["Magma ist fest, Lava ist flüssig.", "Beide sind geschmolzen."]], "Es ist dieselbe Schmelze an verschiedenen Orten.", "Achte auf den Ort im Bild."),
+		tap("t1", "Welche Gesteine hast du kennengelernt?", ["Granit", "Asphalt", "Sandstein", "Gneis"], [0, 2, 3], "Asphalt stellen Menschen her.", "Eines davon liegt auf der Straße."),
+	],
+	bonus: [
+		choice("gesteinsweg", "Ein Gestein verändert sich tief im Boden durch Druck und Hitze. Es bleibt dabei fest. Welcher Weg im Kreislauf passt?",
+			"Umwandlung zu einem Gestein wie Gneis",
+			[
+				["Erstarrung einer Schmelze zu Granit", "Finde die Stelle, an der steht, ob das Gestein geschmolzen war."],
+				["Ablagerung loser Sandkörner zu neuen Schichten", "Die Beschreibung beginnt mit festem Gestein in der Tiefe. Wo wären lose Körner?"],
+			], "Umwandlung zu einem Gestein wie Gneis passt. Druck und Hitze verändern festes Gestein. Für Erstarrung müsste es zuvor geschmolzen sein."),
+		bonusTap("granit", "Zwei Stücke Granit nehmen verschiedene Wege im Gesteinskreislauf. Wie können daraus Sandstein und Gneis werden? Wähle zwei Wege.",
+			["Sand durch Verwitterung bilden, ablagern und zu Sandstein verkitten", "Granit schmelzen und direkt zu Sandstein erstarren lassen", "Granit durch Druck und Hitze zu Gneis umwandeln", "Granit zu Sand zerreiben und die Körner zu Gneis verkitten"],
+			[0, 2], "Für Sandstein müssen die Körner abgelagert, verdichtet und verkittet werden. Gneis kann aus Granit durch Druck und Hitze entstehen. Beim Erstarren einer Schmelze entsteht magmatisches Gestein.",
+			"Prüfe, welches Gestein aus Körnern entsteht und für welches das Gestein in der Tiefe verändert wird."),
+	],
 	jobs: ["Erkläre einen möglichen Weg vom Gebirge zum Sandstein.", "Ein Schaubild sagt: Jedes Gestein muss zuerst Sandstein werden. Wie verbesserst du es?"],
 	starts: ["Verwitterung lockert …", "Ein Fluss trägt …", "Später wird daraus …"],
 	topic: "Der Kreislauf der Gesteine",
@@ -297,18 +307,22 @@ const wear: StudioLesson = {
 	],
 	tip: "Denk an die Rinnen am kahlen Hang.",
 	slips: ["Erstarrung gehört zum Magma, also zu Kräften von innen.", "Die Drehung der Erde macht Tag und Nacht."],
-	practice: {
-		1: [
-			choice("c1", "Warum kann Eis einen Fels sprengen?", "Wasser braucht als Eis mehr Platz.", [["Eis ist schärfer als Stein.", "Eis schneidet den Stein nicht."], ["Eis ist schwerer als Wasser.", "Eis ist sogar leichter: Es schwimmt."]], "Das Eis drückt den Spalt immer weiter auf.", "Was passiert mit einer vollen Flasche im Gefrierfach?"),
-			tap("t1", "Was hält den Boden am Hang fest?", ["Wurzeln", "starker Regen", "eine Wiese", "Bäume"], [0, 2, 3], "Regen spült Boden weg, Pflanzen halten ihn.", "Alles, was wächst."),
-		],
-		2: [
-			choice("c2", "Zwei Felder bekommen gleich viel Regen. Eines verliert viel mehr Boden. Woran kann das liegen?", "Es ist steiler und kahl.", [["Es hat mehr Regen bekommen.", "Beide bekamen gleich viel."], ["Es ist bewachsen.", "Pflanzen halten den Boden fest."]], "Hang, Pflanzen und Bodenart wirken zusammen."),
-			choice("c3", "Nach dem Winter liegen lose Steine unter einer Felswand. Was ist wahrscheinlich passiert?", "Frost hat den Fels gelockert.", [["Der Wind hat sie dorthin getragen.", "Große Steine kann Wind kaum tragen."], ["Dort war ein Vulkan.", "Dafür gibt es keinen Hinweis."]], "Im Winter gefriert Wasser in den Spalten immer wieder."),
-			choice("c4", "Der Nil hat an seiner Mündung in Ägypten viel Schlamm zurückgelassen. Wie heißt der Vorgang?", "Ablagerung", [["Verwitterung", "Der Schlamm war schon locker und kam mit dem Fluss."], ["Erstarrung", "Hier war kein heißes Magma im Spiel."]], "Nahe am Meer fließt der Nil langsam. Der Schlamm sinkt zu Boden."),
-			tap("t2", "Welche Kräfte wirken *von außen*?", ["Wasser", "Plattenbewegung", "Wind", "Frost"], [0, 2, 3], "Plattenbewegungen haben ihren Antrieb im Erdinneren."),
-		],
-	},
+	practice: [
+		choice("c1", "Warum kann Eis einen Fels sprengen?", "Wasser braucht als Eis mehr Platz.", [["Eis ist schärfer als Stein.", "Eis schneidet den Stein nicht."], ["Eis ist schwerer als Wasser.", "Eis ist sogar leichter: Es schwimmt."]], "Das Eis drückt den Spalt immer weiter auf.", "Was passiert mit einer vollen Flasche im Gefrierfach?"),
+		tap("t1", "Was hält den Boden am Hang fest?", ["Wurzeln", "starker Regen", "eine Wiese", "Bäume"], [0, 2, 3], "Regen spült Boden weg, Pflanzen halten ihn.", "Alles, was wächst."),
+	],
+	bonus: [
+		choice("sandspur", "Ein Bach hat am Ufer Sand herausgelöst. Du siehst die Körner noch im Wasser mitwandern. Welchen Schritt beobachtest du *jetzt*?",
+			"Transport",
+			[
+				["Erosion", "Das Herauslösen am Ufer ist schon passiert."],
+				["Sedimentation", "Bleiben die Körner schon am Grund liegen?"],
+			], "Du siehst den Transport, weil das Wasser die Körner mitnimmt. Vorher wurden sie abgetragen. Erst wenn sie liegen bleiben, ist es Sedimentation."),
+		bonusTap("formen", "Welche beiden Landschaften wachsen dort, wo Wasser oder Wind Material *liegen lässt*?",
+			["Dünen in der Sahara", "Schlucht des Colorado", "Delta des Nils", "Rinnen am kahlen Hang"],
+			[0, 2], "Dünen in der Sahara wachsen durch abgelagerten Sand, das Delta des Nils durch abgelagerten Schlamm. Schlucht und Rinnen entstehen durch Abtragung.",
+			"Unterscheide Formen, bei denen Material dazukommt, von Formen, bei denen es verschwindet."),
+	],
 	jobs: ["Beschreibe den Weg eines Sandkorns vom Hang bis zur Ablagerung im Bach.", "Zwei Felder bekommen gleich viel Regen. Warum verliert eines mehr Boden?"],
 	starts: ["Zuerst lockert …", "Dann trägt der Regen …", "Im ruhigen Wasser …"],
 	topic: "Wasser, Wind und Frost bei der Arbeit",
@@ -401,17 +415,22 @@ const risk: StudioLesson = {
 	],
 	tip: "Vorsicht bei „jeden“ und „an jedem Ort“.",
 	slips: ["Warnen ist nicht verhindern.", "Ein Deich nützt am Vulkan nichts."],
-	practice: {
-		1: [
-			tap("t1", "Was ist *Vorsorge* am Vulkan?", ["Gefahrenkarte lesen", "Fluchtweg üben", "auf dem Krater zelten"], [0, 1], "Karten und Übungen senken das Risiko.", "Was hilft, bevor etwas passiert?"),
-			choice("c1", "Warum leben Menschen trotz Gefahr am Vulkan?", "Die Böden sind oft fruchtbar.", [["Dort ist es immer kühl.", "Das stimmt nicht und wäre kein guter Grund."], ["Vulkane brechen nie aus.", "Manche brechen immer wieder aus."]], "Auf vulkanischen Böden wachsen viele Pflanzen besonders gut.", "Schau auf die grünen Felder am Hang."),
-		],
-		2: [
-			choice("c2", "Eine Gemeinde will alle Auen bebauen. Welche Frage ist am wichtigsten?", "Wohin fließt das Wasser bei Hochwasser?", [["Welche Farbe bekommen die Dächer?", "Die Farbe ändert nichts am Risiko."], ["Wie heißt der Fluss?", "Der Name hilft beim Schutz nicht."]], "Orte flussabwärts können mehr Wasser abbekommen."),
-			choice("c3", "Werbung: „Mit unserem Warnsystem sind Sie völlig sicher!“ Was stimmt daran nicht?", "Ein Warnsystem warnt, es beseitigt die Gefahr nicht.", [["Warnsysteme gibt es nicht.", "Es gibt sie, und sie helfen."], ["Warnsysteme lösen Ausbrüche aus.", "Sie messen nur."]], "Schutz senkt Risiken, völlige Sicherheit gibt es nicht."),
-			tap("t2", "Welche Naturkräfte liefern *Energie*?", ["Wind", "fließendes Wasser", "Nebel", "Wärme aus der Erde"], [0, 1, 3], "Windräder, Wasserkraftwerke und Erdwärme nutzen Naturkräfte."),
-		],
-	},
+	practice: [
+		tap("t1", "Was ist *Vorsorge* am Vulkan?", ["Gefahrenkarte lesen", "Fluchtweg üben", "auf dem Krater zelten"], [0, 1], "Karten und Übungen senken das Risiko.", "Was hilft, bevor etwas passiert?"),
+		choice("c1", "Warum leben Menschen trotz Gefahr am Vulkan?", "Die Böden sind oft fruchtbar.", [["Dort ist es immer kühl.", "Das stimmt nicht und wäre kein guter Grund."], ["Vulkane brechen nie aus.", "Manche brechen immer wieder aus."]], "Auf vulkanischen Böden wachsen viele Pflanzen besonders gut.", "Schau auf die grünen Felder am Hang."),
+	],
+	bonus: [
+		choice("aue", "Eine Gemeinde plant Häuser in einer freien Aue. Ein neuer Pegel soll früher warnen. Welche Wirkung der Bebauung bleibt trotz Warnung wichtig?",
+			"Dem Fluss bleibt bei Hochwasser weniger Platz zum Ausbreiten.",
+			[
+				["Durch die frühe Warnung kann der Fluss die bebaute Aue wie bisher als Speicher nutzen.", "Was ändert eine Nachricht am Platz für das Wasser?"],
+				["Die Aue ist nur bei Regen im Ort wichtig, bei Hochwasser von weiter oben hilft sie wenig.", "Wo breitet sich der Fluss aus, wenn viel Wasser von weiter oben ankommt?"],
+			], "Dem Fluss bleibt weniger Platz, weil die freie Aue Wasser aufnehmen konnte. Eine Warnung gibt Menschen Zeit, ersetzt aber diese Fläche nicht."),
+		bonusTap("vulkanort", "Ein Ort am Vulkan will die Wärme aus der Tiefe nutzen und neue Häuser möglichst wenig gefährden. Welche zwei Maßnahmen passen zusammen?",
+			["Auf fruchtbaren Böden ohne Blick in die Gefahrenkarte bauen", "Heißes Gestein zum Heizen nutzen", "Bauflächen mithilfe der Gefahrenkarte wählen", "Den wärmsten Bauplatz auch für den sichersten halten"],
+			[1, 2], "Heißes Gestein liefert Wärme aus der Tiefe. Die Gefahrenkarte hilft, risikoärmere Bauflächen zu wählen. Fruchtbarer Boden allein sagt nichts über die Gefahr.",
+			"Welche Maßnahme nutzt gerade die Wärme aus dem Erdinneren? Welche hilft bei der Standortwahl?"),
+	],
 	jobs: ["Erkläre am Vulkandorf einen Nutzen und zwei Möglichkeiten der Vorsorge.", "Ein Ort nutzt Wasserkraft und will alle Auen bebauen. Welche Frage stellst du?"],
 	starts: ["Der Boden am Vulkan …", "Eine Gefahrenkarte hilft …", "Trotzdem kann …"],
 	topic: "Naturkräfte nutzen und sich schützen",
@@ -492,17 +511,22 @@ const green: StudioLesson = {
 	],
 	tip: "Konflikt heißt: Zwei wollen Verschiedenes mit derselben Sache.",
 	slips: ["Zwei Namen für eine Straße sind kein Streit um eine Fläche.", "Ein Globus im Klassenzimmer verbraucht keine Fläche."],
-	practice: {
-		1: [
-			choice("c1", "Was heißt *versiegelt*?", "Der Boden ist dicht bedeckt, Regen versickert nicht.", [["Der Boden ist besonders fruchtbar.", "Unter Asphalt wächst nichts."], ["Der Boden ist mit Blumen bepflanzt.", "Dann kann Regen versickern."]], "Asphalt und Beton versiegeln den Boden.", "Denk an Asphalt."),
-			tap("t1", "Was kannst du selbst für die *Umwelt* tun?", ["Dinge länger nutzen", "Mehrwegflasche mitnehmen", "das Licht brennen lassen", "zu Fuß gehen"], [0, 1, 3], "Weniger Abfall, weniger Energie, kurze Wege zu Fuß.", "Eine Antwort verschwendet Energie."),
-		],
-		2: [
-			choice("c2", "Eine Klasse nutzt Mehrwegflaschen. Wie prüft sie die *Wirkung*?", "Sie zählt Einwegflaschen vorher und nachher.", [["Sie malt ein Plakat.", "Ein Plakat wirbt, misst aber nichts."], ["Sie kreuzt „erledigt“ an.", "Ein Kreuzchen zeigt keine Wirkung."]], "Wer vorher und nachher zählt, kann vergleichen."),
-			type("w1", `Vorher waren es ${total(COUNTS[0])} Einwegflaschen, nachher ${total(COUNTS[1])}. Wie viele wurden gespart?`, [String(total(COUNTS[0]) - total(COUNTS[1])), `${total(COUNTS[0]) - total(COUNTS[1])} Flaschen`], `${total(COUNTS[0])} − ${total(COUNTS[1])} = ${total(COUNTS[0]) - total(COUNTS[1])}. Es kann aber auch andere Gründe geben, zum Beispiel kranke Kinder.`),
-			tap("t2", "Welche *Kriterien* passen zum Vergleich von Parkplatz und Blühfläche?", ["Versickert der Regen?", "Finden Tiere Nahrung?", "Welcher Plan ist schöner gemalt?", "Wer braucht Stellplätze?"], [0, 1, 3], "Kriterien fragen nach Folgen und Bedarf, nicht nach der Zeichnung."),
-		],
-	},
+	practice: [
+		choice("c1", "Was heißt *versiegelt*?", "Der Boden ist dicht bedeckt, Regen versickert nicht.", [["Der Boden ist besonders fruchtbar.", "Unter Asphalt wächst nichts."], ["Der Boden ist mit Blumen bepflanzt.", "Dann kann Regen versickern."]], "Asphalt und Beton versiegeln den Boden.", "Denk an Asphalt."),
+		tap("t1", "Was kannst du selbst für die *Umwelt* tun?", ["Dinge länger nutzen", "Mehrwegflasche mitnehmen", "das Licht brennen lassen", "zu Fuß gehen"], [0, 1, 3], "Weniger Abfall, weniger Energie, kurze Wege zu Fuß.", "Eine Antwort verschwendet Energie."),
+	],
+	bonus: [
+		choice("flaschen", "Nach einer Mehrwegaktion zählt die Klasse weniger Einwegflaschen. In dieser Woche waren aber viele Kinder krank. Wie prüft sie die Wirkung genauer?",
+			"Sie vergleicht gleich lange Zeiträume mit gleich vielen Kindern vor und nach der Aktion.",
+			[
+				["Sie zählt die Flaschen in der Krankheitswoche zur Kontrolle noch einmal.", "Nachzählen hilft gegen Zählfehler. Welcher Unterschied bleibt?"],
+				["Sie vergleicht einen Tag vor der Aktion mit drei Tagen danach, um mehr Daten zu haben.", "Bei einem längeren Zeitraum kommen mehr Flaschen zusammen. Wie lange sollte jede Zählung dauern?"],
+			], "Vergleicht vor und nach der Aktion gleich lange Zeiträume mit gleich vielen Kindern. Sonst könnten schon die fehlenden Kinder die niedrigere Zahl erklären."),
+		bonusTap("wiesenplan", "Eine Wiese soll zur Hälfte asphaltiert werden. Die andere Hälfte bleibt Blühfläche. Welche beiden Folgen passen im Vergleich zu einem ganz asphaltierten Parkplatz?",
+			["Es bleibt mehr Platz für Insekten.", "Es passen mehr Autos auf die Fläche.", "Regen kann auf mehr Fläche versickern.", "Auf der ganzen Fläche versickert gleich wenig Wasser."],
+			[0, 2], "Auf der Blühfläche bleibt mehr Platz für Insekten und Regen kann dort versickern. Für Autos bleibt weniger Platz als bei voller Asphaltdecke.",
+			"Vergleiche die Hälfte, auf der im einen Plan Blumen und im anderen Autos stehen.")
+	],
 	jobs: ["Vergleiche Parkplatz und Blühfläche auf derselben Wiese. Nutze zwei Kriterien.", "Plane eine kleine Umweltschutzhandlung für deine Schule. Wie prüfst du ihre Wirkung?"],
 	starts: ["Ein Parkplatz bietet …", "Eine Blühfläche kann …", "Beim Kriterium Wasser …"],
 	topic: "Eine Fläche, viele Wünsche",
