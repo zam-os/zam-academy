@@ -1,12 +1,11 @@
 import { describe, expect, it, vi } from "vitest";
 import { findLesson, LESSONS, STAGES } from "../src/curriculum";
-import type { Lesson, Level } from "../src/model/types";
+import type { Lesson } from "../src/model/types";
 import {
 	completion,
 	freshProgress,
 	isComplete,
 	loadProgress,
-	type Progress,
 	parseProgress,
 	recordGoal,
 	recordTask,
@@ -31,7 +30,7 @@ import {
 import { byTime, FINDS, findCard } from "../src/studio/finds";
 import { ICONS } from "../src/studio/icons";
 import { type Picture, pictureHtml } from "../src/studio/scenes/picture";
-import { practiceTasks, starsOf } from "../src/studio/stars";
+import { practiceTasks, requiredTasks, starsOf } from "../src/studio/stars";
 import { AREAS, STONES, type TrailState, trailHtml } from "../src/studio/trail";
 import type {
 	Control,
@@ -253,21 +252,16 @@ describe("workshop rounds", () => {
 });
 
 describe("practice tasks", () => {
-	const tasks = STUDIO.flatMap((s) =>
-		([1, 2] as Level[]).map((level) => ({
-			id: s.id,
-			level,
-			list: practiceTasks(lessonOf(s.id), level),
-		})),
-	);
-	it.each(tasks)("$id level $level: at least three different tasks", ({
-		list,
-	}) => {
-		expect(list.length).toBeGreaterThanOrEqual(3);
+	const tasks = LESSONS.map((lesson) => ({
+		id: lesson.id,
+		list: practiceTasks(lesson),
+	}));
+	it.each(tasks)("$id: five different tasks", ({ list }) => {
+		expect(list).toHaveLength(5);
 		expect(new Set(list.map((t) => t.id)).size).toBe(list.length);
 		expect(new Set(list.map((t) => t.question)).size).toBe(list.length);
 	});
-	it.each(tasks)("$id level $level: accepts only the right answer", ({
+	it.each(tasks)("$id: accepts only the right answer", ({
 		id,
 		list,
 	}) => {
@@ -294,9 +288,9 @@ describe("practice tasks", () => {
 			}
 		}
 	});
-	it("helps on level 1 and leaves level 2 to the child", () => {
-		for (const { level, list } of tasks)
-			for (const task of list) expect(Boolean(task.tip)).toBe(level === 1);
+	it("gives a tip only for the quick check and the two guided tasks", () => {
+		for (const { list } of tasks)
+			expect(list.map((task) => Boolean(task.tip))).toEqual([true, true, true, false, false]);
 	});
 	it("does not always put the right answer first", () => {
 		const first = tasks.flatMap(({ id, list }) =>
@@ -502,16 +496,12 @@ describe("text rules", () => {
 		for (const s of STUDIO)
 			expect(s.hook.split(/\s+/).length).toBeLessThanOrEqual(20);
 	});
-	it("gives every level three tasks of at least two kinds", () => {
-		for (const lesson of LESSONS)
-			for (const level of [1, 2] as Level[]) {
-				const tasks = practiceTasks(lesson, level);
-				expect(tasks.length).toBeGreaterThanOrEqual(3);
-				expect(
-					new Set(tasks.map((task) => task.kind)).size,
-					`${lesson.id} ${level}`,
-				).toBeGreaterThan(1);
-			}
+	it("keeps at least two kinds of guided tasks per lesson", () => {
+		for (const lesson of LESSONS) {
+			const tasks = requiredTasks(lesson);
+			expect(tasks).toHaveLength(3);
+			expect(new Set(tasks.map((task) => task.kind)).size, lesson.id).toBeGreaterThan(1);
+		}
 	});
 	it("keeps every explanation to a few sentences", () => {
 		for (const s of STUDIO)
@@ -520,10 +510,6 @@ describe("text rules", () => {
 	});
 });
 
-function solveLevel(progress: Progress, lesson: Lesson, level: Level): void {
-	for (const task of practiceTasks(lesson, level))
-		recordTask(progress, lesson.id, level, task.id);
-}
 describe("stars and stored progress", () => {
 	const story = lessonOf("gpg5-kontinente");
 
@@ -535,10 +521,10 @@ describe("stars and stored progress", () => {
 		recordGoal(progress, story.id, 3);
 		expect(starsOf(progress, story)).toEqual([true, false, false]);
 		expect(isComplete(progress, story.id)).toBe(false);
-		solveLevel(progress, story, 1);
+		for (const task of requiredTasks(story)) recordTask(progress, story, task);
 		expect(starsOf(progress, story)).toEqual([true, true, false]);
 		expect(isComplete(progress, story.id)).toBe(true);
-		solveLevel(progress, story, 2);
+		for (const task of practiceTasks(story).slice(3)) recordTask(progress, story, task);
 		expect(starsOf(progress, story)).toEqual([true, true, true]);
 	});
 	it("keeps every mark and text stored before the redesign", () => {
@@ -554,35 +540,31 @@ describe("stars and stored progress", () => {
 			drafts: Object.fromEntries(ids.map((id) => [writingKey(id, 1), text])),
 		};
 		const progress = parseProgress(JSON.stringify(old));
-		expect(progress).toEqual({ ...old, earlier: ids, goals: [], solved: [] });
+		const { level: _setting, ...kept } = old;
+		expect(progress).toEqual({ ...kept, earlier: ids, goals: [], solved: [] });
 		for (const lesson of LESSONS) {
 			expect(isComplete(progress, lesson.id)).toBe(true);
 			// A lesson finished in the first version already has two stars.
 			expect(starsOf(progress, lesson)).toEqual([true, true, false]);
 		}
 	});
-	it("keeps a finished lesson finished when the level changes", () => {
-		for (const level of [1, 2] as Level[]) {
-			const progress = freshProgress();
-			progress.level = level;
-			for (const goal of [1, 2, 3]) recordGoal(progress, story.id, goal);
-			solveLevel(progress, story, level);
-			expect(isComplete(progress, story.id)).toBe(true);
-			progress.level = level === 1 ? 2 : 1;
-			expect(isComplete(progress, story.id)).toBe(true);
-			expect(completion(progress).completed).toBe(1);
-		}
+	it("does not count the bonus towards the required tasks", () => {
+		const progress = freshProgress();
+		for (const goal of [1, 2, 3]) recordGoal(progress, story.id, goal);
+		for (const task of practiceTasks(story).slice(3)) recordTask(progress, story, task);
+		expect(starsOf(progress, story)).toEqual([true, false, true]);
+		expect(completion(progress).completed).toBe(0);
 	});
 	it("drops unknown goals and tasks from a damaged state", () => {
 		const { id } = story;
 		const progress = parseProgress(
 			JSON.stringify({
 				goals: [`${id}:1`, `${id}:1`, `${id}:4`, "x:1", 7],
-				solved: [`${id}:2:t1`, `${id}:3:t1`, "nope:1:a"],
+				solved: [`${id}:2:tier`, `${id}:3:t1`, "nope:1:a"],
 			}),
 		);
 		expect(progress.goals).toEqual([`${id}:1`]);
-		expect(progress.solved).toEqual([`${id}:2:t1`]);
+		expect(progress.solved).toEqual([`${id}:2:tier`]);
 	});
 	it("merges goals and tasks from two open tabs", () => {
 		const stored = new Map<string, string>();
@@ -596,14 +578,14 @@ describe("stars and stored progress", () => {
 		recordGoal(one, story.id, 1);
 		saveProgress(one, start);
 		recordGoal(two, story.id, 2);
-		recordTask(two, story.id, 2, "t1");
+		recordTask(two, story, practiceTasks(story)[3]);
 		saveProgress(two, start);
 		const merged = parseProgress(stored.get(STORAGE_KEY) ?? null);
 		expect([...merged.goals].sort()).toEqual([
 			`${story.id}:1`,
 			`${story.id}:2`,
 		]);
-		expect(merged.solved).toEqual([`${story.id}:2:t1`]);
+		expect(merged.solved).toEqual([`${story.id}:bonus:reiseweg`]);
 		vi.unstubAllGlobals();
 	});
 });
@@ -619,7 +601,6 @@ describe("the trail", () => {
 			next: LESSONS[0],
 			open: String(STAGES[0].lb),
 			notice: "",
-			levelSelect: "",
 			...more,
 		});
 	const count = (html: string, part: string) => html.split(part).length - 1;

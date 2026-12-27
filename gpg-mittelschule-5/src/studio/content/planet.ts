@@ -1,5 +1,6 @@
 // Lernbereich 1, first part: planets, the earth, its continents, globe and
 // map, climate zones and reading a map.
+import { turnMap, reliefMap } from "../scenes/bonus";
 import { distance, PLANETS, planets, young } from "../scenes/space";
 import {
 	climate,
@@ -16,7 +17,7 @@ import {
 	zoneMap,
 } from "../scenes/world";
 import type { StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mixer, place, spot, tap, tune, type } from "./make";
 
 const solar: StudioLesson = {
 	id: "gpg5-sonnensystem",
@@ -114,17 +115,27 @@ const solar: StudioLesson = {
 	],
 	tip: "Sag den Merksatz und zähl die Wörter bis „erklärt“.",
 	slips: ["Ganz nah an der Sonne kreist Merkur.", "An fünfter Stelle steht der riesige Jupiter."],
-	practice: {
-		1: [
-			choice("stern", "Was ist die Sonne?", "ein Stern", [["ein Planet", "Planeten kreisen um die Sonne und leuchten nicht selbst."], ["ein Mond", "Ein Mond kreist um einen Planeten."]], "Die Sonne ist ein Stern: Sie leuchtet selbst.", "Leuchtet sie selbst oder wird sie angestrahlt?"),
-			type("zahl", "Wie viele Planeten kreisen um die Sonne? Schreib das Zahlwort oder die Zahl.", ["acht", "8"], "Es sind acht: von Merkur bis Neptun.", "Zähl die Wörter im Merksatz."),
-		],
-		2: [
-			choice("pluto", "Ein altes Buch zählt neun Planeten auf. Warum?", "Es zählt Pluto noch mit.", [["Es zählt die Sonne mit.", "Die Sonne ist ein Stern. Das wusste man auch damals."], ["Seitdem ist ein Planet verschwunden.", "Alle Himmelskörper sind noch da. Nur einer heißt heute anders."]], "Pluto gilt seit 2006 als Zwergplanet."),
-			tap("landung", "Eine Sonde soll auf festem Boden landen. Tippe alle passenden Planeten an.", ["Mars", "Jupiter", "Venus", "Neptun", "Merkur"], [0, 2, 4], "Festen Boden haben nur die inneren Planeten."),
-			choice("reihe", "Eine Rakete fliegt von der Erde nach außen. Welchen Planeten erreicht sie zuerst?", "Mars", [["Venus", "Venus liegt näher an der Sonne, also innen."], ["Jupiter", "Vorher kommt noch ein kleiner roter Planet."]], "Nach der Erde folgt Mars, dann erst Jupiter."),
-		],
-	},
+	practice: [
+		choice("stern", "Was ist die Sonne?", "ein Stern", [["ein Planet", "Planeten kreisen um die Sonne und leuchten nicht selbst."], ["ein Mond", "Ein Mond kreist um einen Planeten."]], "Die Sonne ist ein Stern: Sie leuchtet selbst.", "Leuchtet sie selbst oder wird sie angestrahlt?"),
+		type("zahl", "Wie viele Planeten kreisen um die Sonne? Schreib das Zahlwort oder die Zahl.", ["acht", "8"], "Es sind acht: von Merkur bis Neptun.", "Zähl die Wörter im Merksatz."),
+	],
+	bonus: [
+		choice(
+			"grenzpaar",
+			"Ein Modell trennt die kleinen inneren von den großen äußeren Planeten. Zwischen welchen beiden Bahnen muss der Trennstrich liegen?",
+			"Mars und Jupiter",
+			[["Erde und Mars", "Auch der rote Planet gehört noch zur inneren Gruppe."], ["Jupiter und Saturn", "Jupiter ist schon einer der großen Planeten."]],
+			"Mars steht an vierter Stelle und ist der letzte innere Planet. Mit Jupiter beginnt die äußere Gruppe.",
+		),
+		bonusTap(
+			"landung",
+			"Eine Sonde soll auf festem Boden landen. Tippe alle passenden Planeten an.",
+			["Mars", "Jupiter", "Venus", "Neptun", "Merkur"],
+			[0, 2, 4],
+			"Mars, Venus und Merkur gehören wie die Erde zu den inneren Planeten. Sie haben festen Boden. Jupiter und Neptun bieten keine feste Landefläche.",
+			"Ordne die Planeten zuerst in die innere und die äußere Gruppe ein.",
+		),
+	],
 	jobs: ["Erkläre die Reihenfolge der acht Planeten.", "Zeig deinem Bruder zwei Unterschiede."],
 	starts: ["Von der Sonne aus heißen die Planeten …", "Jedes Wort im Merksatz …", "Die Erde ist …"],
 	topic: "acht Planeten und ein Merksatz",
@@ -224,17 +235,27 @@ const birth: StudioLesson = {
 	],
 	tip: "Denk an die Wärme: näher heißt heißer, weiter heißt kälter.",
 	slips: ["Der größte Planet ist Jupiter. Die Größe macht Wasser nicht flüssig.", "Die Erde kreist sehr wohl um die Sonne."],
-	practice: {
-		1: [
-			tap("leben", "Tippe drei Dinge an, die Leben auf der Erde möglich machen.", ["flüssiges Wasser", "Vulkane", "Lufthülle mit Sauerstoff", "richtiger Abstand zur Sonne", "Ringe"], [0, 2, 3], "Abstand, Wasser und Lufthülle gehören zusammen.", "Was brauchst du selbst zum Leben?"),
-			choice("anfang", "Wie sah die ganz junge Erde aus?", "wie eine glühend heiße Kugel", [["wie ein Ball aus Eis", "Erst prallten viele Brocken aufeinander. Dabei wird es heiß."], ["wie heute, nur kleiner", "Ozeane und Wälder gab es noch lange nicht."]], "Die Brocken erhitzten die Erde beim Zusammenprall.", "Was passiert, wenn große Brocken zusammenprallen?"),
-		],
-		2: [
-			choice("mars", "Forscher suchen auf dem Mars nach Spuren von Leben. Wonach suchen sie zuerst?", "nach Spuren von flüssigem Wasser", [["nach Straßen", "Die ersten Lebewesen waren winzig und bauten nichts."], ["nach Vulkanen", "Vulkane allein bringen noch kein Leben."]], "Das erste Leben entstand im Wasser."),
-			tap("falsch", "Zwei Sätze sind falsch. Tippe sie an.", ["Die Erde war am Anfang glühend heiß.", "Das Leben begann in der Wüste.", "Regen füllte die Ozeane.", "Die Lufthülle hält keine Wärme fest."], [1, 3], "Leben begann im Wasser und die Lufthülle hält Wärme fest."),
-			choice("abstand", "Was geschähe mit unseren Meeren, wenn die Erde so weit weg wäre wie der Mars?", "Sie würden gefrieren.", [["Sie würden verdampfen.", "Verdampfen würden sie bei großer Hitze, also nahe an der Sonne."], ["Nichts, Wasser bleibt immer flüssig.", "Denk an einen See im Winter."]], "Weiter weg kommt weniger Wärme an."),
-		],
-	},
+	practice: [
+		tap("leben", "Tippe drei Dinge an, die Leben auf der Erde möglich machen.", ["flüssiges Wasser", "Vulkane", "Lufthülle mit Sauerstoff", "richtiger Abstand zur Sonne", "Ringe"], [0, 2, 3], "Abstand, Wasser und Lufthülle gehören zusammen.", "Was brauchst du selbst zum Leben?"),
+		choice("anfang", "Wie sah die ganz junge Erde aus?", "wie eine glühend heiße Kugel", [["wie ein Ball aus Eis", "Erst prallten viele Brocken aufeinander. Dabei wird es heiß."], ["wie heute, nur kleiner", "Ozeane und Wälder gab es noch lange nicht."]], "Die Brocken erhitzten die Erde beim Zusammenprall.", "Was passiert, wenn große Brocken zusammenprallen?"),
+	],
+	bonus: [
+		choice(
+			"strahlung",
+			"Zwei Planeten sind gleich weit von der Sonne entfernt. Nur einer hat eine Lufthülle wie die Erde. Welchen Unterschied erklärt die Lufthülle?",
+			"Sie schützt vor gefährlicher Strahlung.",
+			[["Sie hält den Planeten auf seiner Bahn.", "Eine Hülle aus Gas legt keine Umlaufbahn fest."], ["Sie lässt die Oberfläche weniger Wärme speichern.", "Überlege, warum ein Teil der Wärme auf der Erde bleibt."]],
+			"Die Lufthülle schützt vor gefährlicher Strahlung aus dem All und hält Wärme fest. Das kann der Abstand zur Sonne allein nicht leisten.",
+		),
+		bonusTap(
+			"abkuehlung",
+			"Für ein Modell der jungen Erde fehlen die Bilder zwischen der glühenden Kugel und den ersten Lebewesen. Welche zwei Szenen passen in die Lücke?",
+			["Eine feste Kruste entsteht.", "Regen füllt die Ozeane.", "Die Sonne bildet sich erst jetzt.", "Aus Brocken entsteht erst jetzt die Erde."],
+			[0, 1],
+			"Die Erde kühlte ab und bekam eine feste Kruste. Regen füllte die Ozeane. Erst dann entstanden im Wasser die ersten Lebewesen.",
+			"Was war schon vor der glühenden Erde da? Was brauchten die ersten Lebewesen?",
+		),
+	],
 	jobs: ["Warum ist auf der Erde Leben möglich?", "Was wäre, wenn die Erde näher an der Sonne wäre?"],
 	starts: ["Die Erde hat genau den richtigen …", "Deshalb gibt es …", "Ihre Lufthülle …"],
 	topic: "vom Staub zum blauen Planeten",
@@ -343,17 +364,27 @@ const seven: StudioLesson = {
 	],
 	tip: "Such auf der Karte das Wasser zwischen Europa und Amerika.",
 	slips: ["Der Pazifik liegt auf der anderen Seite Amerikas.", "Der Indische Ozean liegt östlich von Afrika."],
-	practice: {
-		1: [
-			type("zahl", "Wie viele Kontinente gibt es? Schreib das Zahlwort oder die Zahl.", ["sieben", "7"], "Es sind sieben, die Antarktis zählt mit.", "Denk auch an den Kontinent aus Eis."),
-			choice("groesse", "Welcher Kontinent ist der größte?", "Asien", [["Afrika", "Afrika ist groß, aber im Osten liegt ein noch größerer Kontinent."], ["Europa", "Europa ist einer der kleineren Kontinente."]], "Asien ist der größte Kontinent.", "Welche Landmasse nimmt im Osten den meisten Platz ein?"),
-		],
-		2: [
-			tap("aequator", "Durch welche Kontinente läuft der Äquator? Tippe zwei an.", ["Europa", "Afrika", "Antarktis", "Südamerika", "Nordamerika"], [1, 3], "Der Äquator läuft durch Afrika und durch den Norden Südamerikas."),
-			choice("tier", "Pinguine leben am Südpol. Auf welchem Kontinent sind das?", "Antarktis", [["Nordamerika", "Nordamerika reicht zum anderen Pol, zum Nordpol."], ["Asien", "Asien reicht nicht bis zum Südpol."]], "Die Antarktis liegt am Südpol."),
-			choice("weg", "Ein Schiff fährt von Hamburg nach Brasilien. Welchen Ozean überquert es?", "den Atlantik", [["den Pazifik", "Dann müsste es um ganz Amerika herum."], ["den Indischen Ozean", "Der liegt östlich von Afrika."]], "Brasilien liegt in Südamerika, auf der anderen Seite des Atlantiks."),
-		],
-	},
+	practice: [
+		type("zahl", "Wie viele Kontinente gibt es? Schreib das Zahlwort oder die Zahl.", ["sieben", "7"], "Es sind sieben, die Antarktis zählt mit.", "Denk auch an den Kontinent aus Eis."),
+		choice("groesse", "Welcher Kontinent ist der größte?", "Asien", [["Afrika", "Afrika ist groß, aber im Osten liegt ein noch größerer Kontinent."], ["Europa", "Europa ist einer der kleineren Kontinente."]], "Asien ist der größte Kontinent.", "Welche Landmasse nimmt im Osten den meisten Platz ein?"),
+	],
+	bonus: [
+		choice(
+			"reiseweg",
+			"Du startest in Afrika, reist nach Norden und dann quer durch Europa über das Uralgebirge nach Osten. Auf welchem Kontinent endet die Reise?",
+			"Asien",
+			[["Australien", "Such den Kontinent, der mit Europa zusammenhängt."], ["Europa", "Du hast die Grenze am Ural schon überquert."]],
+			"Die Reise endet in Asien. Europa liegt nördlich von Afrika. Am Ural führt der Weg nach Osten von Europa nach Asien.",
+		),
+		bonusTap(
+			"aequator",
+			"Durch welche Kontinente läuft der Äquator? Tippe zwei an.",
+			["Europa", "Afrika", "Antarktis", "Südamerika", "Nordamerika"],
+			[1, 3],
+			"Afrika und Südamerika liegen auf beiden Seiten des Äquators. Er verläuft durch die Mitte Afrikas und den Norden Südamerikas.",
+			"Folge der Linie in der Mitte der Weltkarte auch über das Meer hinweg.",
+		),
+	],
 	jobs: ["Beschreibe, wo Afrika liegt.", "Beschreibe einen Flug nach Australien."],
 	starts: ["Afrika liegt auf beiden Seiten …", "Im Westen liegt …", "Im Norden liegt …"],
 	topic: "sieben Kontinente und die Ozeane",
@@ -458,17 +489,27 @@ const orientation: StudioLesson = {
 	],
 	tip: "Welche Linie läuft waagerecht um die Mitte der Erde?",
 	slips: ["Der Nullmeridian teilt die Erde in Westen und Osten.", "Diese Grenze trennt nur zwei Kontinente."],
-	practice: {
-		1: [
-			choice("vorteil", "Was kann der Globus besser als eine Karte?", "Er zeigt die Erde ohne Verzerrung.", [["Er passt gefaltet in den Rucksack.", "Falten kannst du nur etwas Flaches."], ["Er zeigt jede Straße.", "Dafür ist er viel zu klein."]], "Er ist rund wie die Erde.", "Welche Form hat die Erde?"),
-			tap("nord", "Auf welcher Halbkugel liegt Deutschland?", ["auf der Nordhalbkugel", "auf der Südhalbkugel", "genau auf dem Äquator"], [0], "Deutschland liegt nördlich des Äquators.", "Schau zurück ins Bild: Liegt Deutschland über oder unter der roten Linie?"),
-		],
-		2: [
-			choice("wandern", "Ihr wandert im Wald. Was nehmt ihr mit, um den Weg zu finden?", "Karte und Kompass", [["einen Globus", "Auf dem Globus ist euer Wald nicht zu sehen."], ["eine Weltkarte", "Sie zeigt keine Waldwege."]], "Die Karte zeigt die Wege, der Kompass zeigt Norden."),
-			type("sued", "Du läufst genau nach Norden und drehst um. In welche Himmelsrichtung läufst du jetzt?", ["Süden", "nach Süden", "in den Süden", "Süd"], "Süden liegt Norden gegenüber."),
-			choice("karte", "Auf einer Weltkarte sieht Grönland am Nordrand riesig aus. Warum?", "Karten verzerren die Gebiete nahe den Polen.", [["Grönland wächst jedes Jahr.", "Die Insel bleibt gleich groß."], ["Die Karte ist falsch gedruckt.", "Diesen Fehler hat jede flache Weltkarte."]], "Eine Kugel wird nie ohne Fehler flach."),
-		],
-	},
+	practice: [
+		choice("vorteil", "Was kann der Globus besser als eine Karte?", "Er zeigt die Erde ohne Verzerrung.", [["Er passt gefaltet in den Rucksack.", "Falten kannst du nur etwas Flaches."], ["Er zeigt jede Straße.", "Dafür ist er viel zu klein."]], "Er ist rund wie die Erde.", "Welche Form hat die Erde?"),
+		tap("nord", "Auf welcher Halbkugel liegt Deutschland?", ["auf der Nordhalbkugel", "auf der Südhalbkugel", "genau auf dem Äquator"], [0], "Deutschland liegt nördlich des Äquators.", "Schau zurück ins Bild: Liegt Deutschland über oder unter der roten Linie?"),
+	],
+	bonus: [
+		{ ...bonusType(
+			"nordpfeil",
+			"Auf diesem gedrehten Plan gehst du von A nach B. In welche Himmelsrichtung gehst du?",
+			["Westen", "West", "W"],
+			"Du gehst nach Westen. Der Nordpfeil zeigt nach rechts. Osten liegt dann unten und Westen oben.",
+			"Dreh den Plan in Gedanken so, dass der Nordpfeil nach oben zeigt.",
+		), diagram: turnMap },
+		bonusTap(
+			"greenwich",
+			"Eine Schnur soll auf dem Globus genau den Nullmeridian zeigen. Welche zwei Bedingungen muss sie erfüllen?",
+			["Sie führt durch Greenwich.", "Sie folgt dem Äquator.", "Sie verbindet beide Pole.", "Sie umrundet nur die Südhalbkugel."],
+			[0, 2],
+			"Der Nullmeridian verbindet Nordpol und Südpol und führt durch Greenwich. Den Äquator kreuzt er nur an einer Stelle.",
+			"Eine Linie rund um die Erdmitte und eine Linie von Pol zu Pol haben verschiedene Aufgaben.",
+		),
+	],
 	jobs: ["Erkläre einem jüngeren Kind den Äquator.", "Globus oder Karte für die Wanderung?"],
 	starts: ["Der Äquator ist eine gedachte …", "Er teilt die Erde in …", "Deutschland liegt …"],
 	topic: "Äquator, Nullmeridian und Kompass",
@@ -570,17 +611,26 @@ const zones: StudioLesson = {
 	],
 	tip: "Wie viele Jahreszeiten erlebst du in Bayern?",
 	slips: ["In den Tropen ist es das ganze Jahr heiß.", "Dort liegt fast immer Eis."],
-	practice: {
-		1: [
-			choice("aequator", "Warum ist es am Äquator so heiß?", "Die Sonnenstrahlen treffen fast senkrecht auf.", [["Der Äquator liegt höher.", "Auf Bergen wird es sogar kälter."], ["Dort scheinen zwei Sonnen.", "Es gibt nur eine Sonne."]], "Die Wärme bündelt sich auf eine kleine Fläche.", "Denk an den roten Fleck im ersten Bild."),
-			tap("folge", "Tippe die Zone an, die direkt auf die Tropen folgt.", ["polare Zone", "Subtropen", "gemäßigte Zone"], [1], "Tropen, Subtropen, gemäßigte Zone, polare Zone.", "Der Name ist den Tropen ähnlich."),
-		],
-		2: [
-			choice("urlaub", "Familie Kaya sucht im Januar sicher Wärme. Wohin?", "in die Tropen", [["in die gemäßigte Zone", "In unserer Zone ist im Januar Winter."], ["in die polare Zone", "Dort ist es dann besonders kalt."]], "In den Tropen ist es das ganze Jahr heiß."),
-			choice("berg", "Warum stimmen die geraden Grenzen auf der Karte nicht genau?", "Meere, Gebirge und Winde verändern das Klima.", [["Die Sonne ändert täglich ihre Größe.", "Die Sonne bleibt gleich groß."], ["Die Erde ist flach.", "Die Erde ist eine Kugel."]], "Die Karte ist vereinfacht."),
-			tap("kleidung", "Du reist in die polare Zone. Tippe zwei Dinge an, die du brauchst.", ["dicke Jacke", "Badehose", "Sonnenschirm", "warme Handschuhe"], [0, 3], "Dort sind die Winter lang und sehr kalt."),
-		],
-	},
+	practice: [
+		choice("aequator", "Warum ist es am Äquator so heiß?", "Die Sonnenstrahlen treffen fast senkrecht auf.", [["Der Äquator liegt höher.", "Auf Bergen wird es sogar kälter."], ["Dort scheinen zwei Sonnen.", "Es gibt nur eine Sonne."]], "Die Wärme bündelt sich auf eine kleine Fläche.", "Denk an den roten Fleck im ersten Bild."),
+		tap("folge", "Tippe die Zone an, die direkt auf die Tropen folgt.", ["polare Zone", "Subtropen", "gemäßigte Zone"], [1], "Tropen, Subtropen, gemäßigte Zone, polare Zone.", "Der Name ist den Tropen ähnlich."),
+	],
+	bonus: [
+		choice(
+			"berg",
+			"Warum stimmen die geraden Grenzen auf der Karte nicht genau?",
+			"Meere, Gebirge und Winde verändern das Klima.",
+			[["Es liegt am Wechsel von Tag und Nacht.", "Der ändert die Temperatur im Tageslauf. Klima beschreibt lange Zeiträume."], ["Die Karte zeigt nur das Wetter an einem Tag.", "Eine Klimakarte fasst viele Jahre zusammen."]],
+			"Meere, Gebirge und Winde verändern das Klima vor Ort. Daher liegen die Grenzen der Klimazonen oft neben den geraden Linien im Modell.",
+		),
+		choice(
+			"polreise",
+			"Du reist im Zonenmodell vom Nordpol zum Äquator. Welche Linie überquerst du zuerst, und bei wie viel Grad?",
+			"Den Polarkreis bei etwa 66,5 Grad",
+			[["Den Wendekreis bei etwa 23,5 Grad", "Der Wendekreis liegt näher am Äquator. Du startest am Pol."], ["Den Polarkreis bei etwa 23,5 Grad", "Der Name stimmt. Prüfe, welche Gradzahl am Polarkreis steht."]],
+			"Zuerst überquerst du den Polarkreis bei etwa 66,5 Grad. Er liegt näher am Nordpol als der Wendekreis bei etwa 23,5 Grad.",
+		),
+	],
 	jobs: ["Warum ist es am Äquator wärmer als am Nordpol?", "Empfiehl einen warmen Ort für den Januar."],
 	starts: ["Am Äquator treffen die Sonnenstrahlen …", "Am Nordpol …", "Deshalb …"],
 	topic: "von den Tropen bis zum Eis",
@@ -678,17 +728,26 @@ const reading: StudioLesson = {
 	],
 	tip: "Erinnere dich: Was stand neben den Zeichen im Kasten?",
 	slips: ["Das Alter steht höchstens klein am Rand.", "Der Name des Zeichners erklärt keine Zeichen."],
-	practice: {
-		1: [
-			type("feld", "Spalte B, Zeile 1: Wie heißt das Planquadrat?", ["B1", "B 1"], "Erst der Buchstabe, dann die Zahl: B1.", "Schreib erst die Spalte, dann die Zeile."),
-			choice("massstab", "Was sagt dir der Maßstab?", "wie stark die Karte verkleinert ist", [["wie teuer die Karte war", "Der Maßstab hat nichts mit Geld zu tun."], ["wo Norden liegt", "Dafür gibt es den Nordpfeil."]], "Mit dem Maßstab berechnest du echte Entfernungen.", "Denk an das Lineal auf der Karte."),
-		],
-		2: [
-			type("strecke", "Maßstab 1 : 100 000. Der Radweg ist auf der Karte 7 cm lang. Wie viele Kilometer sind das?", ["7", "7 km", "7 Kilometer", "sieben", "sieben Kilometer"], "1 cm ist 1 km, also sind 7 cm genau 7 km."),
-			choice("farbe", "Auf der Karte ist ein Gebiet dunkelbraun. Was erwartest du dort?", "hohe Berge", [["einen See", "Wasser ist auf Karten blau."], ["flaches Land am Meer", "Tiefes Land ist meistens grün."]], "Braun steht für höheres Land und Gebirge."),
-			choice("treffen", "Du willst dich mit Kofi in einer fremden Stadt treffen. Welche Angabe hilft am besten?", "Brunnen im Planquadrat C4", [["irgendwo in der Mitte", "Die Mitte einer Stadt ist groß."], ["da, wo die Karte grün ist", "Grüne Flächen gibt es oft mehrere."]], "Ein Planquadrat macht den Ort eindeutig."),
-		],
-	},
+	practice: [
+		type("feld", "Spalte B, Zeile 1: Wie heißt das Planquadrat?", ["B1", "B 1"], "Erst der Buchstabe, dann die Zahl: B1.", "Schreib erst die Spalte, dann die Zeile."),
+		choice("massstab", "Was sagt dir der Maßstab?", "wie stark die Karte verkleinert ist", [["wie teuer die Karte war", "Der Maßstab hat nichts mit Geld zu tun."], ["wo Norden liegt", "Dafür gibt es den Nordpfeil."]], "Mit dem Maßstab berechnest du echte Entfernungen.", "Denk an das Lineal auf der Karte."),
+	],
+	bonus: [
+		bonusType(
+			"strecke",
+			"Maßstab 1 : 100 000. Der Radweg ist auf der Karte 7 cm lang. Wie viele Kilometer sind das?",
+			["7", "7 km", "7 Kilometer", "sieben", "sieben Kilometer"],
+			"Auf dieser Karte steht 1 cm für 1 km. Der 7 cm lange Radweg ist also 7 km lang.",
+			"Wandle zuerst 100 000 cm in Kilometer um.",
+		),
+		{ ...choice(
+			"relief",
+			"Wo steigt der Weg von tiefem Land über eine mittlere Höhe in die Berge? Lies die Farben wie in der Lektion.",
+			"Von A über B nach C",
+			[["Von C über B nach A", "Auf dieser Strecke startest du schon hoch oben."], ["Von B über A nach C", "Prüfe, ob der erste Teil des Weges abwärts führt."]],
+			"Von A über B nach C geht es bergauf. Grün steht hier für tiefes Land, Gelb für mittlere Höhen und Braun für die Berge.",
+		), diagram: reliefMap },
+	],
 	jobs: ["Beschreibe den Weg vom Bahnhof zur Kirche.", "Ist der See wirklich winzig?"],
 	starts: ["Ich starte am Bahnhof im Feld …", "Dann gehe ich nach …", "Die Kirche steht …"],
 	topic: "Legende, Maßstab und Planquadrat",

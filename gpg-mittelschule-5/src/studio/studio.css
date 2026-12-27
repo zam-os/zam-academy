@@ -375,9 +375,6 @@ main:has(.studio) {
 	flex: 1;
 	min-width: 0;
 }
-.studio-head .level-select {
-	font-size: 0.875rem;
-}
 .studio-head h1 {
 	font-size: clamp(1.4rem, 2.6vw, 1.9rem);
 	line-height: 1.2;
@@ -532,6 +529,37 @@ main:has(.studio) {
 	background: #f7b52c;
 	border-color: #a86a00;
 	color: #3d2700;
+}
+.task-row {
+	float: none;
+	align-items: center;
+	gap: clamp(0.25rem, 1.6vw, 0.6rem);
+	margin-bottom: 0.8rem;
+}
+.dots .on[aria-current] {
+	box-shadow: 0 0 0 1px var(--surface), 0 0 0 3px var(--stage-accent);
+}
+.bonus-word {
+	margin-left: 0.4rem;
+	font-weight: 700;
+	color: var(--gold);
+}
+.row-note {
+	width: fit-content;
+	margin: 0.6rem 0;
+	padding: 0.5rem 0.85rem;
+	border-radius: 0.8rem;
+	background: var(--gold-soft);
+}
+.row-note b {
+	color: var(--gold);
+}
+.writing-switch {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.25rem 1rem;
+	margin-bottom: 0.6rem;
 }
 .portrait {
 	width: 4.2rem;
@@ -1140,7 +1168,6 @@ button.paper-card:hover {
 	background: var(--bg);
 	font-size: 1.1rem;
 }
-/* The label is white in the dark theme too. */
 /* ---------- practice and showing ---------- */
 .question {
 	max-width: 46rem;
@@ -1178,6 +1205,43 @@ button.paper-card:hover {
 .answer.wrong {
 	border-style: dashed;
 	color: var(--muted);
+}
+.task-diagram {
+	max-width: 28rem;
+	border-radius: 0.8rem;
+	overflow: hidden;
+	margin: 1rem auto;
+}
+.sheet.bonus-options {
+	display: grid;
+	line-height: 1.5;
+	gap: 0.5rem;
+	padding: 0;
+	box-shadow: none;
+	background: transparent;
+}
+.bonus-options .segment {
+	display: grid;
+	grid-template-columns: 1.15rem 1fr;
+	align-items: center;
+	gap: 0.75rem;
+	border: 2px solid var(--line);
+	background-color: var(--surface);
+	font: inherit;
+	padding: 0.65rem 0.85rem;
+	border-radius: 0.8rem;
+}
+.bonus-options .segment::before {
+	content: "";
+	text-align: center;
+	font-weight: 800;
+	border: 2px solid currentColor;
+	border-radius: 0.25rem;
+	line-height: 1rem;
+	height: 1rem;
+}
+.bonus-options .segment[aria-pressed="true"]::before {
+	content: "✓";
 }
 .question ~ .sheet {
 	margin-top: 1rem;
@@ -1524,11 +1588,7 @@ body:has(.studio) .brand small {
 		padding: 0.7rem 0.8rem;
 		white-space: nowrap;
 	}
-.path-heading .level-select {
-		flex-wrap: wrap;
-		gap: 0.2rem 0.7rem;
-	}
-/* One row for the way back, stars and level; the title gets its own. */
+/* One row for the way back and stars; the title gets its own. */
 .studio-head {
 		flex-wrap: wrap;
 		justify-content: space-between;
@@ -1540,17 +1600,6 @@ body:has(.studio) .brand small {
 	}
 .studio-head .eyebrow {
 		display: none;
-	}
-.studio-head .level-select > span {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip-path: inset(50%);
-	}
-.studio-head .level-select select {
-		font-size: 0.875rem;
-		padding-inline: 0.5rem 0.3rem;
 	}
 .studio-head .star {
 		width: 1.5rem;
