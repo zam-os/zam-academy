@@ -1,5 +1,6 @@
 // Short spellings for lesson content. Cards are written in the order of the
 // solution; mixed() lays them out differently, the same way every time.
+import { hash } from "../engine";
 import type { Who } from "../people";
 import type { Picture } from "../scenes/picture";
 import type {
@@ -9,6 +10,7 @@ import type {
 	Control,
 	MarkRound,
 	MixerRound,
+	OrderTask,
 	PlaceRound,
 	Role,
 	Segment,
@@ -17,6 +19,7 @@ import type {
 	TalkRound,
 	TapTask,
 	TuneRound,
+	WriteTask,
 	Zone,
 } from "../types";
 
@@ -26,12 +29,6 @@ export const c = (role: Role, text: string, label?: string): Chip => ({
 	...(label ? { label } : {}),
 });
 
-const hash = (value: string): number => {
-	let seed = 2166136261;
-	for (const character of value)
-		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
-	return seed;
-};
 /** A steady shuffle that never leaves the cards in the order of the solution. */
 export function mixed(cards: Card[]): Card[] {
 	const order = [...cards].sort((a, b) => hash(a.text + a.id) - hash(b.text + b.id));
@@ -230,29 +227,27 @@ export const choice = (
 	answer: string,
 	wrong: string[],
 	explain: string,
-	tip?: string,
-): ChoiceTask => ({
-	kind: "choice",
-	id,
-	question,
-	answer,
-	wrong,
-	explain,
-	...(tip ? { tip } : {}),
-});
+	tip: string,
+): ChoiceTask => ({ kind: "choice", id, question, answer, wrong, explain, tip });
 export const tap = (
 	id: string,
 	question: string,
 	segments: string[],
 	answers: number[],
 	explain: string,
-	tip?: string,
-): TapTask => ({
-	kind: "tap",
-	id,
-	question,
-	segments,
-	answers,
-	explain,
-	...(tip ? { tip } : {}),
-});
+	tip: string,
+): TapTask => ({ kind: "tap", id, question, segments, answers, explain, tip });
+export const order = (
+	id: string,
+	question: string,
+	parts: string[],
+	explain: string,
+	tip: string,
+): OrderTask => ({ kind: "order", id, question, parts, explain, tip });
+export const write = (
+	id: string,
+	question: string,
+	accept: string[],
+	explain: string,
+	tip: string,
+): WriteTask => ({ kind: "write", id, question, accept, explain, tip });

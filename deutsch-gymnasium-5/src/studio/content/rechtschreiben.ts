@@ -12,7 +12,7 @@ import {
 	speechMarks,
 } from "../scenes/korrektorat";
 import type { StudioLesson } from "../types";
-import { c, choice, cuts, mark, mixer, place, tap } from "./make";
+import { c, choice, cuts, mark, mixer, order, place, tap, write } from "./make";
 
 const dehnung: StudioLesson = {
 	id: "d5-dehnung",
@@ -133,41 +133,31 @@ const dehnung: StudioLesson = {
 		"„Ton“ und „Sohn“: Warum hilft Hören allein nicht?",
 	],
 	starts: ["Mit Dehnungs-h: …", "Mit doppeltem Vokal: …"],
-	practice: {
-		1: [
-			tap(
-				"withh",
-				"In welchen zwei Wörtern steckt ein Dehnungs-h?",
-				["Zahl", "Schal", "Stuhl", "Haus"],
-				[0, 2],
-				"In „Zahl“ und „Stuhl“ steht das stumme h vor dem l. Das h in „Haus“ hörst du.",
-				"Such ein h, das man nicht hört.",
-			),
-		],
-		2: [
-			choice(
-				"why",
-				"„Ton“ und „Sohn“ klingen gleich lang. Woher weißt du, welches Wort ein h hat?",
-				"Ich habe es mir gemerkt oder schlage nach.",
-				["Ich höre das h, wenn ich langsam spreche.", "Vor n steht immer ein h."],
-				"Das Dehnungs-h ist stumm. Aus dem Klang allein kannst du es nicht vorhersagen.",
-			),
-			choice(
-				"meaning",
-				"„Der Müller … das Korn.“ und „Die Künstlerin … ein Bild.“ Was passt?",
-				"mahlt – malt",
-				["malt – mahlt", "mahlt – mahlt"],
-				"Der Müller mahlt mit h, die Künstlerin malt ohne h. Die Bedeutung entscheidet.",
-			),
-			choice(
-				"row",
-				"Welche Reihe ist ganz richtig geschrieben?",
-				"Igel, Brief, Zoo, Uhr",
-				["Iegel, Brief, Zoo, Uhr", "Igel, Brif, Zo, Uhr"],
-				"„Igel“ hat nur ein i, „Brief“ hat ie, „Zoo“ hat zwei o und „Uhr“ ein Dehnungs-h.",
-			),
-		],
-	},
+	own: tap(
+		"withh",
+		"In welchen zwei Wörtern steckt ein Dehnungs-h?",
+		["Zahl", "Schal", "Stuhl", "Haus"],
+		[0, 2],
+		"In „Zahl“ und „Stuhl“ steht das stumme h vor dem l. Das h in „Haus“ hörst du.",
+		"Such ein h, das man nicht hört.",
+	),
+	bonus: [
+		choice(
+			"meaning",
+			"„Der Müller … das Korn.“ und „Die Künstlerin … ein Bild.“ Was passt?",
+			"mahlt – malt",
+			["malt – mahlt", "mahlt – mahlt"],
+			"Der Müller mahlt mit h, die Künstlerin malt ohne h. Die Bedeutung entscheidet.",
+			"Die Wörter klingen gleich. Zu welchem gehört das Mehl?",
+		),
+		write(
+			"tiger",
+			"„Der Tieger ligt im Gras.“\nSchreib den Satz ohne Fehler auf.",
+			["Der Tiger liegt im Gras."],
+			"„Tiger“ gehört zu den wenigen Wörtern mit einfachem i. „Liegt“ schreibst du mit ie, so wie die meisten Wörter mit langem i.",
+			"Zwei Wörter haben ein langes i. Welches davon ist ein Merkwort?",
+		),
+	],
 };
 
 const schaerfung: StudioLesson = {
@@ -285,41 +275,31 @@ const schaerfung: StudioLesson = {
 		"„Kam“ und „Kamm“: Schreib zwei Sätze und erklär den Unterschied.",
 	],
 	starts: ["In „Kamm“ ist das a …", "Bei „Katze“ steht tz, weil …"],
-	practice: {
-		1: [
-			choice(
-				"bed",
-				"„Ich liege im Be?.“ Wie schreibst du das Wort?",
-				"Bett",
-				["Bet", "Beet"],
-				"Das e ist kurz, danach kommt nur ein Laut. Im „Beet“ mit langem e wachsen Blumen.",
-				"Sprich das Wort. Ist das e kurz oder lang?",
-			),
-		],
-		2: [
-			choice(
-				"explain",
-				"Warum schreibt man „Kante“ nicht mit „nn“?",
-				"Nach dem kurzen a folgen schon zwei verschiedene Laute: n und t.",
-				["Das a in „Kante“ ist lang.", "Vor t steht nie ein doppelter Buchstabe, das ist überall so."],
-				"Bei verschiedenen Konsonanten nach dem kurzen Vokal musst du nichts verdoppeln.",
-			),
-			tap(
-				"wrong",
-				"Welche zwei Wörter sind falsch geschrieben?",
-				["Decke", "Sakk", "Mütze", "Blizz"],
-				[1, 3],
-				"Richtig sind „Sack“ mit ck und „Blitz“ mit tz.",
-			),
-			choice(
-				"comb",
-				"In welchem Satz stimmt beides?",
-				"„Tom kam mit einem Kamm ins Bad.“",
-				["„Tom kamm mit einem Kam ins Bad.“", "„Tom kamm mit einem Kamm ins Bad.“"],
-				"„Kam“ hat ein langes a, „Kamm“ ein kurzes. Deshalb hat nur „Kamm“ zwei m.",
-			),
-		],
-	},
+	own: choice(
+		"bed",
+		"„Ich liege im Be?.“ Wie schreibst du das Wort?",
+		"Bett",
+		["Bet", "Beet"],
+		"Das e ist kurz, danach kommt nur ein Laut. Im „Beet“ mit langem e wachsen Blumen.",
+		"Sprich das Wort. Ist das e kurz oder lang?",
+	),
+	bonus: [
+		choice(
+			"explain",
+			"Warum schreibt man „Kante“ nicht mit „nn“?",
+			"Nach dem kurzen a folgen schon n und t.",
+			["Das a ist lang, deshalb steht nur ein n.", "Vor t steht nie ein doppelter Buchstabe."],
+			"Mit n und t folgen nach dem kurzen a schon zwei verschiedene Konsonanten. Dann musst du nichts verdoppeln. Vor t gibt es aber doppelte Buchstaben, zum Beispiel in „rennt“.",
+			"Sprich „Kante“ laut: Ist das a kurz? Welche Laute hörst du danach?",
+		),
+		write(
+			"cat",
+			"„Die Kaze schläft auf der Deke.“\nSchreib den Satz ohne Fehler auf.",
+			["Die Katze schläft auf der Decke."],
+			"In „Katze“ und „Decke“ ist der betonte Vokal kurz. Statt „zz“ schreibst du tz, statt „kk“ schreibst du ck.",
+			"Zwei Wörter haben einen kurzen Vokal. Was steht statt „zz“ und „kk“?",
+		),
+	],
 };
 
 const verlaengern: StudioLesson = {
@@ -457,41 +437,31 @@ const verlaengern: StudioLesson = {
 		"„Ber?“ und „B?me“: Erklär zwei Strategien.",
 	],
 	starts: ["Hun? → …", "gel? → …", "flie?t → …"],
-	practice: {
-		1: [
-			choice(
-				"path",
-				"„Der We? ist lang.“ g oder k? Welche Form beweist es?",
-				"Wege",
-				["Straße", "weit"],
-				"„We-ge“: Zwischen den Vokalen hörst du das g.",
-				"Bilde die Mehrzahl.",
-			),
-		],
-		2: [
-			tap(
-				"two",
-				"Welche zwei Wörter sind falsch geschrieben?",
-				["Kint", "Bild", "Träume", "Leute", "Reuber"],
-				[0, 4],
-				"„Kin-der“ zeigt das d, „rauben“ zeigt das äu. „Leute“ hat kein verwandtes Wort mit au.",
-			),
-			choice(
-				"verb",
-				"„Sie le?t ihr Buch auf den Tisch.“ Was prüfst du?",
-				"„legen“, also: legt",
-				["„lecken“, also: leckt", "„Leck“, also: lekt"],
-				"Die Grundform „le-gen“ macht das g hörbar.",
-			),
-			choice(
-				"both",
-				"Welches Wort brauchst du für „die Räder“ und warum?",
-				"„Rad“, denn dort steht ein a, und „Rä-der“ zeigt das d",
-				["„Rede“, denn das klingt ähnlich", "„Rat“, denn dort hört man ein t"],
-				"„Rad“ und „Räder“ helfen sich gegenseitig: Das eine zeigt das a, das andere das d.",
-			),
-		],
-	},
+	own: choice(
+		"path",
+		"„Der We? ist lang.“ g oder k? Welche Form beweist es?",
+		"Wege",
+		["Straße", "weit"],
+		"„We-ge“: Zwischen den Vokalen hörst du das g.",
+		"Bilde die Mehrzahl.",
+	),
+	bonus: [
+		tap(
+			"two",
+			"Welche zwei Wörter sind falsch geschrieben?",
+			["Kint", "Bild", "Träume", "Leute", "Reuber"],
+			[0, 4],
+			"„Kin-der“ zeigt das d in „Kind“, und „rauben“ zeigt das äu in „Räuber“. „Leute“ hat kein verwandtes Wort mit au.",
+			"Verlängere „Kint“ und „Bild“. Such bei den anderen ein verwandtes Wort mit au.",
+		),
+		write(
+			"forest",
+			"„Im Walt stehen viele Beume.“\nSchreib den Satz ohne Fehler auf.",
+			["Im Wald stehen viele Bäume."],
+			"„Wäl-der“ zeigt das d in „Wald“, und „Baum“ zeigt das äu in „Bäume“.",
+			"Verlängere „Walt“, und such zu „Beume“ die Einzahl.",
+		),
+	],
 };
 
 const grossUndS: StudioLesson = {
@@ -653,41 +623,39 @@ const grossUndS: StudioLesson = {
 		"Schreib Frau Kaya zwei höfliche Sätze.",
 	],
 	starts: ["Das Team …", "„Haus“ schreibt man …", "„muss“ schreibt man …"],
-	practice: {
-		1: [
-			tap(
-				"nouns",
-				"Zwei Nomen sind hier noch kleingeschrieben. Tippe sie an.",
-				["Das", "laute", "rufen", "stört", "uns", "beim", "lesen."],
-				[2, 6],
-				"„Das laute Rufen“ und „beim Lesen“: Beide Tätigkeiten sind hier Nomen.",
-				"Such die Artikel. „Beim“ heißt „bei dem“.",
-			),
-		],
-		2: [
-			choice(
-				"both",
-				"Welcher Satz ist richtig geschrieben?",
-				"Beim Lesen ist es im Haus heiß.",
-				["Beim lesen ist es im Haus heiß.", "Beim Lesen ist es im Hauß heiss."],
-				"„Beim Lesen“ heißt „bei dem Lesen“. „Häuser“ zeigt das s, und nach dem Doppellaut in „heiß“ steht ß.",
-			),
-			tap(
-				"polite",
-				"Der Brief geht an Frau Kaya. Welche zwei Wörter musst du großschreiben?",
-				["Können", "sie", "kommen?", "Wir", "bringen", "ihnen", "Kuchen", "mit."],
-				[1, 5],
-				"„Sie“ und „Ihnen“ sprechen Frau Kaya höflich an.",
-			),
-			choice(
-				"long",
-				"„Wir gie_en die Blumen und schlie_en das Tor.“ Was fehlt in beiden Lücken?",
-				"ß, denn das i ist lang",
-				["ss, denn der Laut ist scharf", "s, denn der Laut ist weich"],
-				"„Gießen“ und „schließen“: Der Laut ist scharf, und das lange i schreibst du hier mit ie.",
-			),
-		],
-	},
+	own: tap(
+		"nouns",
+		"Zwei Nomen sind hier noch kleingeschrieben. Tippe sie an.",
+		["Das", "laute", "rufen", "stört", "uns", "beim", "lesen."],
+		[2, 6],
+		"„Das laute Rufen“ und „beim Lesen“: Beide Tätigkeiten sind hier Nomen.",
+		"Such die Artikel. „Beim“ heißt „bei dem“.",
+	),
+	bonus: [
+		write(
+			"street",
+			"„Das spielen auf der Strasse ist verboten.“\nZwei Wörter sind falsch geschrieben. Schreib den Satz richtig auf.",
+			["Das Spielen auf der Straße ist verboten."],
+			"„Das Spielen auf der Straße ist verboten.“ Vor „Spielen“ steht der Artikel „das“, und in „Straße“ ist das a lang.",
+			"Mach bei „spielen“ die Artikelprobe. Ist das a in „Strasse“ kurz oder lang?",
+		),
+		tap(
+			"inquire",
+			"Der Brief geht an Frau Kaya. An welchen zwei Stellen schreibst du „Sie“ oder „Ihnen“ groß?",
+			[
+				"Haben sie",
+				"die Bücher",
+				"gefunden?",
+				"Oder liegen sie",
+				"noch im Hof?",
+				"Wir helfen ihnen",
+				"gern.",
+			],
+			[0, 5],
+			"„Haben Sie“ und „helfen Ihnen“ sprechen Frau Kaya an. Im Hof liegen aber die Bücher, deshalb bleibt „sie“ dort klein.",
+			"Frag bei jedem „sie“ und „ihnen“: Ist Frau Kaya gemeint, oder sind es die Bücher?",
+		),
+	],
 };
 
 const woertlicheRede: StudioLesson = {
@@ -809,41 +777,35 @@ const woertlicheRede: StudioLesson = {
 		"Schieb den Begleitsatz in die Mitte und schreib einen Ausruf.",
 	],
 	starts: ["Mia fragt: …", "„…“, sagt …"],
-	practice: {
-		1: [
-			choice(
-				"colon",
-				"Der Begleitsatz steht vorne. Welche Fassung stimmt?",
-				"Sami sagte: „Das ist mein Stift.“",
-				["Sami sagte, „das ist mein Stift.“", "Sami sagte: Das ist mein Stift."],
-				"Doppelpunkt, Anführungszeichen, Großbuchstabe: Alles ist da.",
-				"Such den Doppelpunkt und beide Anführungszeichen.",
-			),
-		],
-		2: [
-			tap(
-				"spoken",
-				"Welche Teile spricht Nuri wirklich?",
-				["„Wenn es regnet“,", "erklärte Nuri,", "„spielen wir drinnen.“", "Dann ging er los."],
-				[0, 2],
-				"Die Rede steht in Anführungszeichen. „Erklärte Nuri“ ist der eingeschobene Begleitsatz.",
-			),
-			choice(
-				"shout",
-				"„Achtung“ soll ein Ausruf sein, der Begleitsatz steht hinten. Was ist richtig?",
-				"„Achtung!“, rief Lina.",
-				["„Achtung“!, rief Lina.", "„Achtung!“ Rief Lina."],
-				"Das Ausrufezeichen steht in der Rede. Danach folgen Schlusszeichen und Komma.",
-			),
-			choice(
-				"middle",
-				"Welche Fassung hat einen richtig eingeschobenen Begleitsatz?",
-				"„Vielleicht“, meinte Ari, „kommt er später.“",
-				["„Vielleicht, meinte Ari, kommt er später.“", "„Vielleicht“ meinte Ari „kommt er später.“"],
-				"Ari sagt nicht „meinte Ari“. Deshalb steht der Begleitsatz außerhalb und zwischen zwei Kommas.",
-			),
-		],
-	},
+	own: choice(
+		"colon",
+		"Der Begleitsatz steht vorne. Welche Fassung stimmt?",
+		"Sami sagte: „Das ist mein Stift.“",
+		["Sami sagte, „das ist mein Stift.“", "Sami sagte: Das ist mein Stift."],
+		"Doppelpunkt, Anführungszeichen, Großbuchstabe: Alles ist da.",
+		"Such den Doppelpunkt und beide Anführungszeichen.",
+	),
+	bonus: [
+		tap(
+			"unmarked",
+			"Wenn es regnet, erklärte Nuri, spielen wir drinnen. Dann ging Nuri los.\nHier fehlen die Anführungszeichen. Welche zwei Teile spricht Nuri?",
+			["Wenn es regnet,", "erklärte Nuri,", "spielen wir drinnen.", "Dann ging Nuri los."],
+			[0, 2],
+			"Nuri sagt: „Wenn es regnet, spielen wir drinnen.“ „Erklärte Nuri“ ist der eingeschobene Begleitsatz, und der letzte Satz erzählt nur.",
+			"Was würdest du hören, wenn Nuri neben dir steht?",
+		),
+		choice(
+			"middle",
+			"Welche Fassung hat einen richtig eingeschobenen Begleitsatz?",
+			"„Vielleicht“, meinte Ari, „kommt er später.“",
+			[
+				"„Vielleicht, meinte Ari, kommt er später.“",
+				"„Vielleicht“ meinte Ari „kommt er später.“",
+			],
+			"Ari sagt nicht „meinte Ari“. Deshalb steht der Begleitsatz außerhalb der Anführungszeichen und zwischen zwei Kommas.",
+			"Prüfe die Anführungszeichen und danach die Kommas um „meinte Ari“.",
+		),
+	],
 };
 
 const kommas: StudioLesson = {
@@ -975,41 +937,34 @@ const kommas: StudioLesson = {
 		"Schreib eine Anrede mit Liste und einen Satz mit „Weil“ am Anfang.",
 	],
 	starts: ["Mira, …", "Sami schneidet …"],
-	practice: {
-		1: [
-			choice(
-				"list",
-				"Du brauchst vier Dinge. Welche Zeile stimmt?",
-				"Schere, Kleber, Papier und Stifte",
-				["Schere, Kleber, Papier, und Stifte", "Schere Kleber, Papier und Stifte"],
-				"Zwischen die Teile kommt ein Komma, vor „und“ nicht.",
-				"Zähl die Lücken. Nur vor „und“ bleibt es leer.",
-			),
-		],
-		2: [
-			choice(
-				"front",
-				"„Weil der Kleber leer ist hört Sami auf.“ Wo fehlt das Komma?",
-				"nach „ist“",
-				["nach „Weil“", "nach „Sami“"],
-				"„Weil der Kleber leer ist“ ist der Nebensatz. Er endet mit dem Verb „ist“.",
-			),
-			tap(
-				"right",
-				"Welche zwei Sätze sind richtig?",
-				["Ari, hilfst du mir?", "Wir spielen weil es schneit.", "Wir spielen, weil es schneit.", "Ari hilfst, du mir?"],
-				[0, 2],
-				"Die Anrede wird abgetrennt, und vor „weil“ steht ein Komma.",
-			),
-			tap(
-				"extra",
-				"In welchen zwei Zeilen steht ein Komma zu viel?",
-				["Mira holt, das Papier.", "Mira, hol das Papier!", "Sami trägt, die Kiste.", "Sami hilft, weil Mia ruft."],
-				[0, 2],
-				"Zwischen Verb und Ergänzung steht kein Komma: „Mira holt das Papier.“",
-			),
-		],
-	},
+	own: choice(
+		"list",
+		"Du brauchst vier Dinge. Welche Zeile stimmt?",
+		"Schere, Kleber, Papier und Stifte",
+		["Schere, Kleber, Papier, und Stifte", "Schere Kleber, Papier und Stifte"],
+		"Zwischen die Teile kommt ein Komma, vor „und“ nicht.",
+		"Zähl die Lücken. Nur vor „und“ bleibt es leer.",
+	),
+	bonus: [
+		write(
+			"set",
+			"„Mira wir brauchen Papier Stifte und Kleber.“\nZwei Kommas fehlen. Schreib den Satz richtig auf.",
+			["Mira, wir brauchen Papier, Stifte und Kleber."],
+			"Ein Komma trennt die Anrede „Mira“ ab, das andere steht in der Aufzählung nach „Papier“. Vor „und“ steht keins.",
+			"Wer wird angesprochen? Und was wird aufgezählt?",
+		),
+		choice(
+			"meaning",
+			"„Der Lehrer sagt, Jo sei schlau.“\nWas ändert sich mit anderen Kommas: „Der Lehrer, sagt Jo, sei schlau“?",
+			"Jetzt spricht Jo, und schlau ist der Lehrer.",
+			[
+				"Nichts, denn die Wörter und ihre Reihenfolge sind gleich.",
+				"Jetzt spricht der Lehrer über sich selbst.",
+			],
+			"Zwei Kommas machen „sagt Jo“ zum Einschub. Nun ist Jo die Person, die spricht, und der Lehrer ist schlau.",
+			"Lass den Teil zwischen den Kommas weg. Wer ist dann schlau?",
+		),
+	],
 };
 
 const woerterbuch: StudioLesson = {
@@ -1150,41 +1105,30 @@ const woerterbuch: StudioLesson = {
 		"„Interwievs“? Schlag nach und schreib einen neuen Satz.",
 	],
 	starts: ["Ich schlage nach unter …", "Richtig heißt es …"],
-	practice: {
-		1: [
-			tap(
-				"between",
-				"Welche zwei Wörter stehen im Wörterbuch zwischen „Buch“ und „finden“?",
-				["Dach", "Apfel", "Ente", "Garten"],
-				[0, 2],
-				"D und E liegen zwischen B und F. „Apfel“ kommt davor, „Garten“ danach.",
-				"Sag das Alphabet auf: B, C, D, E, F.",
-			),
-		],
-		2: [
-			choice(
-				"entry",
-				"„Mannschaft, die. Pl.: Mannschaften.“ Was sagt „die“ in diesem Eintrag?",
-				"Das Wort ist weiblich: die Mannschaft.",
-				["Es gibt nur die Mehrzahl.", "Man schreibt das Wort klein."],
-				"„Die“ ist hier der Artikel im Singular. Die Mehrzahl steht hinter „Pl.“.",
-			),
-			choice(
-				"sense",
-				"„Nach dem Spiel saßen wir auf der Bank.“ Welche Bedeutung schlägst du nach?",
-				"Bank: Sitzgelegenheit für mehrere Personen",
-				["Bank: Unternehmen, das Geld verwaltet", "Bank: Fluss in Asien"],
-				"„Saßen“ zeigt dir, welche Bedeutung zu deinem Satz passt.",
-			),
-			choice(
-				"third",
-				"Welche Reihenfolge stimmt?",
-				"Kamel – Kamin – Kamm – Kanne",
-				["Kamm – Kamel – Kamin – Kanne", "Kanne – Kamel – Kamin – Kamm"],
-				"Bei „Kam…“ entscheidet der vierte Buchstabe: e, i, m. „Kan…“ kommt danach.",
-			),
-		],
-	},
+	own: tap(
+		"between",
+		"Welche zwei Wörter stehen im Wörterbuch zwischen „Buch“ und „finden“?",
+		["Dach", "Apfel", "Ente", "Garten"],
+		[0, 2],
+		"D und E liegen zwischen B und F. „Apfel“ kommt davor, „Garten“ danach.",
+		"Sag das Alphabet auf: B, C, D, E, F.",
+	),
+	bonus: [
+		order(
+			"fourth",
+			"Tippe die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen.",
+			["Kamel", "Kamin", "Kamm", "Kanne", "Kante"],
+			"Bei „Kam…“ entscheidet der vierte Buchstabe: e, i, m. Danach kommt „Kan…“, und dort steht n vor t.",
+			"Vergleiche zuerst den dritten Buchstaben, dann den vierten.",
+		),
+		write(
+			"base",
+			"Du willst „er aß“ im Wörterbuch prüfen. Unter welchem Stichwort suchst du?",
+			["essen"],
+			"Verben stehen im Infinitiv im Wörterbuch. „Aß“ ist das Präteritum von „essen“.",
+			"Wie heißt die Grundform? Heute esse ich, gestern aß ich.",
+		),
+	],
 };
 
 const aehnlicheWoerter: StudioLesson = {
@@ -1305,41 +1249,31 @@ const aehnlicheWoerter: StudioLesson = {
 		"Erfinde drei Trainingssätze mit Lösungshilfe.",
 	],
 	starts: ["Ihr seid …", "Meine Probe: …"],
-	practice: {
-		1: [
-			choice(
-				"since",
-				"„Wir kennen uns … der ersten Klasse.“ Was passt?",
-				"„seit“, denn es geht um eine Zeit",
-				["„seid“, denn es ist ein Verb", "„seid“, denn es geht um mehrere Kinder"],
-				"Ab wann kennen wir uns? Seit der ersten Klasse. Das Verb „kennen“ steht schon da.",
-				"Frag: Ab wann?",
-			),
-		],
-		2: [
-			choice(
-				"against",
-				"Welches Wort schreibst du mit einfachem i?",
-				"W…derstand",
-				["W…derholung", "W…dersehen"],
-				"Beim Widerstand stellt sich jemand gegen etwas. Die anderen Wörter bedeuten: noch einmal.",
-			),
-			choice(
-				"fell",
-				"In welchen Satz gehört „fiel“?",
-				"„Mir … kein Name ein.“",
-				["„Das war … zu laut.“", "„Wir haben … gelacht.“"],
-				"„Fiel … ein“ kommt vom Verb „einfallen“. In den anderen Sätzen geht es um eine Menge.",
-			),
-			choice(
-				"orphan",
-				"„Das Kätzchen ist eine …, denn es hat keine Eltern mehr.“",
-				"Waise",
-				["Weise", "Weiße"],
-				"Mit ai schreibst du das Wort für ein Kind oder Tier ohne Eltern.",
-			),
-		],
-	},
+	own: choice(
+		"since",
+		"„Wir kennen uns … der ersten Klasse.“ Was passt?",
+		"„seit“, denn es geht um eine Zeit",
+		["„seid“, denn es ist ein Verb", "„seid“, denn es geht um mehrere Kinder"],
+		"Ab wann kennen wir uns? Seit der ersten Klasse. Das Verb „kennen“ steht schon da.",
+		"Frag: Ab wann?",
+	),
+	bonus: [
+		write(
+			"door",
+			"„Ihr seit spät dran, und die Tür viel gerade zu.“\nZwei Wörter sind falsch geschrieben. Schreib den Satz richtig auf.",
+			["Ihr seid spät dran, und die Tür fiel gerade zu."],
+			"„Ihr seid spät dran, und die Tür fiel gerade zu.“ „Seid“ ist die Verbform zu „ihr“, und „fiel … zu“ kommt von „zufallen“.",
+			"Beide Wörter sind hier Verben. Wie schreibst du sie als Verb?",
+		),
+		choice(
+			"contradict",
+			"„Das w…derspricht der Regel, aber wir versuchen es w…der.“\nWas gehört in die Lücken?",
+			"widerspricht – wieder",
+			["wiederspricht – wieder", "widerspricht – wider"],
+			"„Wider“ heißt „gegen“: Was der Regel widerspricht, steht gegen sie. „Wieder“ heißt „noch einmal“.",
+			"Setz in jede Lücke „gegen“ oder „noch einmal“ ein. Was passt?",
+		),
+	],
 };
 
 const nominalisierung: StudioLesson = {
@@ -1472,41 +1406,31 @@ const nominalisierung: StudioLesson = {
 		"Schreib zwei Sätze über die Schulbücherei, mit Signalwort.",
 	],
 	starts: ["In „beim …“ steckt …", "Nach „etwas“ …"],
-	practice: {
-		1: [
-			choice(
-				"hidden",
-				"Was steckt in „zum“, zum Beispiel in „zum Üben“?",
-				"zu dem",
-				["zu den", "zu der"],
-				"„Zu dem Üben“: Der Artikel „dem“ macht das Verb zum Nomen.",
-				"Sprich es langsam und mit zwei Wörtern.",
-			),
-		],
-		2: [
-			choice(
-				"both",
-				"Welche Zeile ist richtig?",
-				"„Im Heft steht wenig Neues, aber viel guter Rat.“",
-				["„Im Heft steht wenig neues, aber viel guter Rat.“", "„Im Heft steht wenig Neues, aber viel Guter Rat.“"],
-				"Nach „wenig Neues“ kommt kein Nomen. „Guter“ begleitet dagegen das Nomen „Rat“.",
-			),
-			tap(
-				"nouns",
-				"Welche zwei Wörter sind hier Nominalisierungen und müssen groß werden?",
-				["Mia", "mag", "das", "schnelle", "drehen", "und", "alles", "bunte."],
-				[4, 7],
-				"„Das Drehen“ und „alles Bunte“. „Schnelle“ steht dazwischen und bleibt klein.",
-			),
-			choice(
-				"verb",
-				"„Zum Glück können alle schwimmen.“ Warum bleibt „schwimmen“ klein?",
-				"Es gehört als Verb zu „können“.",
-				["Es steht am Satzende.", "Nach „alle“ schreibt man immer klein."],
-				"„Zum“ gehört zu „Glück“. „Können … schwimmen“ ist das Prädikat.",
-			),
-		],
-	},
+	own: choice(
+		"hidden",
+		"Was steckt in „zum“, zum Beispiel in „zum Üben“?",
+		"zu dem",
+		["zu den", "zu der"],
+		"„Zu dem Üben“: Der Artikel „dem“ macht das Verb zum Nomen.",
+		"Sprich es langsam und mit zwei Wörtern.",
+	),
+	bonus: [
+		write(
+			"tidying",
+			"„Beim aufräumen fand Ari etwas altes.“\nZwei Wörter müssen groß werden. Schreib den Satz richtig auf.",
+			["Beim Aufräumen fand Ari etwas Altes."],
+			"„Beim Aufräumen fand Ari etwas Altes.“ In „beim“ steckt der Artikel „dem“, und nach „etwas“ folgt kein weiteres Nomen.",
+			"Such die Signalwörter: Ein Artikel ist versteckt, das andere nennt eine Menge.",
+		),
+		tap(
+			"wish",
+			"An welchen zwei Stellen fehlt ein Großbuchstabe?",
+			["Ich wünsche dir", "alles gute", "und", "viele gute Ideen", "zum basteln", "mit Papier."],
+			[1, 4],
+			"„Alles Gute“ und „zum Basteln“ sind Nominalisierungen. Bei „viele gute Ideen“ bleibt „gute“ klein, denn dort begleitet es das Nomen „Ideen“.",
+			"„Gute“ steht zweimal da. Folgt danach ein Nomen, zu dem es gehört?",
+		),
+	],
 };
 
 const silbentrennung: StudioLesson = {
@@ -1622,41 +1546,31 @@ const silbentrennung: StudioLesson = {
 		"Drei Trennungen sind falsch. Verbessere und erklär sie.",
 	],
 	starts: ["Blu- …", "Bei „waschen“ …", "Bei „backen“ …"],
-	practice: {
-		1: [
-			choice(
-				"lamp",
-				"Wie trennst du „Lampe“?",
-				"Lam-pe",
-				["La-mpe", "Lamp-e"],
-				"Zwischen den Vokalen stehen m und p. Nur das p geht mit.",
-				"Klatsch das Wort langsam.",
-			),
-		],
-		2: [
-			choice(
-				"fix",
-				"Jemand trennt „Schnec-ke“. Was sagst du?",
-				"„Es heißt Schne-cke, denn ck bleibt zusammen.“",
-				["„Stimmt, zwischen c und k ist die Mitte.“", "„Es heißt Schneck-e, denn e steht allein.“"],
-				"Das ck wandert als Ganzes in die neue Zeile.",
-			),
-			tap(
-				"wrongcuts",
-				"Welche zwei Wörter sind falsch getrennt?",
-				["Mut-ter", "Wä-sche", "Ga-rten", "Tisc-he"],
-				[2, 3],
-				"Richtig sind „Gar-ten“ und „Ti-sche“.",
-			),
-			choice(
-				"long",
-				"In welche Teile darfst du „Taschenlampe“ zerlegen?",
-				"Ta-schen-lam-pe",
-				["Tas-chen-lam-pe", "Tasch-en-la-mpe"],
-				"sch bleibt zusammen, und bei „mp“ geht nur das p mit.",
-			),
-		],
-	},
+	own: choice(
+		"lamp",
+		"Wie trennst du „Lampe“?",
+		"Lam-pe",
+		["La-mpe", "Lamp-e"],
+		"Zwischen den Vokalen stehen m und p. Nur das p geht mit.",
+		"Klatsch das Wort langsam.",
+	),
+	bonus: [
+		write(
+			"hyphens",
+			"Schreib „Taschenlampe“ mit allen Trennstellen auf. Setz überall einen Bindestrich.",
+			["Ta-schen-lam-pe"],
+			"Richtig ist „Ta-schen-lam-pe“: sch bleibt zusammen, und bei „mp“ geht nur das p mit in die neue Zeile.",
+			"Klatsche das Wort: Es hat vier Silben. Was passiert mit sch?",
+		),
+		choice(
+			"never",
+			"Welches Wort darfst du am Zeilenende gar nicht trennen?",
+			"Strumpf",
+			["Hase", "Fenster"],
+			"„Strumpf“ hat viele Buchstaben, aber nur eine Silbe. „Ha-se“ und „Fens-ter“ haben zwei.",
+			"Klatsche alle drei Wörter.",
+		),
+	],
 };
 
 export const RECHTSCHREIBEN = [

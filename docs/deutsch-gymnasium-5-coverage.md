@@ -33,15 +33,18 @@ meanings and line-end word division.
 ### Form of the lessons since version 0.2
 
 Since 25 December 2026 every lesson runs in five steps: a picture that reacts,
-short explanations, a workshop with three rounds, checked tasks on two levels and
-a text of the learner's own with a model comparison. Lesson ids, links,
+short explanations, a workshop with three rounds, checked tasks and a text of the
+learner's own with a model comparison. Since version 0.3 (27 December 2026) there
+are no levels: every lesson has one row with the quick check, three tasks with a
+tip and two voluntary bonus tasks. Lesson ids, links,
 materials, quick checks, cases, writing tasks, cards and curriculum bindings are
 unchanged; `cell.json` and `replaces-de-by.json` were not touched. New are the
 pictures, the explanations in short pieces, the 150 workshop rounds, one more
-task per lesson on Level 1 and all tasks on Level 2. A lesson counts as complete
-after the three workshop rounds and all tasks of one level; the own text is
-required in the eight writing lessons and stays an offer in the others. Lessons
-completed under the earlier rule stay complete. The checks are described in the
+required task per lesson and the 100 bonus tasks. A lesson counts as complete
+after the three workshop rounds and the required tasks; the own text is required
+in the eight writing lessons and stays an offer in the others. The bonus and the
+second text are never required. Lessons completed under the earlier rules stay
+complete. The checks are described in the
 [package README](../deutsch-gymnasium-5/README.md).
 
 ## Neighbouring grades and limits
@@ -67,7 +70,7 @@ the original factual material.
 
 Free writing is practised through a model and three criteria. Twenty characters
 only unlock comparison; length is not a quality score. The mark for a text
-requires a confirmation tied to the compared draft. The two writing levels keep
+requires a confirmation tied to the compared draft. The two texts of a lesson keep
 separate drafts and marks. Editing removes the old confirmation. localStorage failures leave
 practice usable and display an explicit save warning.
 
@@ -112,7 +115,7 @@ embeds, trackers or background HTTP requests.
 The package commands are documented in its
 [README](../deutsch-gymnasium-5/README.md). `npm run typecheck`, `npm test`,
 `npm run package:zip`, the verbatim curriculum checker and the real-browser
-verification cover content contracts, cases, progress, all lesson/level/theme
+verification cover content contracts, cases, progress, all lesson/text/theme
 views, local audio and the offline ZIP. Repository registry/catalog tests and
 `scripts/validate-cells.mjs` use the published zam-core 0.54.0 pinned by CI.
 `scripts/validate-cell.mjs` runs the migration validator against disposable libraries. It checks fresh enrolment, one approved history transfer, preservation of the fifteen keep-active cards, repeat installation and refusal to merge two histories.
