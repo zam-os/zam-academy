@@ -21,13 +21,15 @@
 		"lehrplan": "D6 LB 1.2, 1.1",
 		"cases": [
 			{
-				"prompt": "Welche Rückmeldung trennt Inhalt und Vortrag?",
-				"answer": "Die Termine stimmen; ich konnte sie hinter dir aber nicht lesen.",
+				"prompt": "Womit fängt Sam am besten an, damit alle zuhören?",
+				"answer": "„Stellt euch vor: eine Stunde lesen, mitten im Unterricht!“",
+				"former": "Die Termine stimmen; ich konnte sie hinter dir aber nicht lesen.",
 				"options": [
-					"Die Termine stimmen; ich konnte sie hinter dir aber nicht lesen.",
-					"Alles ist falsch, weil du auf die Folie geschaut hast."
+					"„Mein Vortrag hat drei Folien, und die Schrift darauf ist dunkelblau.“",
+					"„Stellt euch vor: eine Stunde lesen, mitten im Unterricht!“",
+					"„Äh, also, ich soll hier heute was sagen.“"
 				],
-				"feedback": "Die Termine sind ja richtig. Nur sehen konnte man sie nicht. Beides bekommt einen eigenen Satz."
+				"feedback": "Dieser Anfang holt alle ins Thema. Von Folien und Lampenfieber muss am Anfang niemand etwas erfahren."
 			},
 			{
 				"prompt": "Welche Änderung hilft beim nächsten Vortrag?",
@@ -83,13 +85,15 @@
 		"lehrplan": "D6 LB 1.2, 2.1, 1.4",
 		"cases": [
 			{
-				"prompt": "Welche Lesart passt zum Ausatmen und „Zum Glück“?",
-				"answer": "Erleichterung, mit ruhiger werdender Stimme.",
+				"prompt": "„Halt! Der Zug fährt ab!“, rief Jona. Wie liest du das vor?",
+				"answer": "laut und schnell, denn Jona ruft und hat es eilig",
+				"former": "Erleichterung, mit ruhiger werdender Stimme.",
 				"options": [
-					"Erleichterung, mit ruhiger werdender Stimme.",
-					"Wut, ohne weitere Hinweise im Text."
+					"langsam und schläfrig",
+					"laut und schnell, denn Jona ruft und hat es eilig",
+					"flüsternd, denn auf einem Bahnhof ist es sowieso immer laut"
 				],
-				"feedback": "Elif atmet aus und sagt „Zum Glück“. Beides passt zu Erleichterung, von Wut steht da nichts."
+				"feedback": "„Rief“ und die Ausrufezeichen verlangen eine laute Stimme. Der abfahrende Zug macht die Sätze schnell."
 			},
 			{
 				"prompt": "Was ändert sich durch „wich einen Schritt zurück“?",
@@ -154,13 +158,15 @@
 				"feedback": "Mina wollte den Text vorher kennen. Genau das bekommt sie, und danach geht es trotzdem weiter."
 			},
 			{
-				"prompt": "Wie deutest du Jos verschränkte Arme angemessen?",
-				"answer": "Als mögliches Signal zum Nachfragen, nicht als sicheren Beweis für Ablehnung.",
+				"prompt": "Ari redet schon drei Minuten. Mina kommt nicht zu Wort. Was sagst du?",
+				"answer": "Danke, Ari. Mina, was meinst du dazu?",
+				"former": "Als mögliches Signal zum Nachfragen, nicht als sicheren Beweis für Ablehnung.",
 				"options": [
-					"Als sicheren Beweis, dass Jo die Gruppe ärgern will.",
-					"Als mögliches Signal zum Nachfragen, nicht als sicheren Beweis für Ablehnung."
+					"Ari, jetzt halt endlich mal den Mund!",
+					"Ich sage lieber nichts, denn man darf niemanden unterbrechen.",
+					"Danke, Ari. Mina, was meinst du dazu?"
 				],
-				"feedback": "Vielleicht ist Jo kalt, müde oder dagegen. Die Arme allein verraten es nicht."
+				"feedback": "So kommt Mina dran, und Ari wird nicht beschimpft. Genau das macht eine gute Gesprächsleitung."
 			}
 		],
 		"tasks": {
@@ -207,13 +213,15 @@
 		"lehrplan": "D6 LB 1.4, 2.2",
 		"cases": [
 			{
-				"prompt": "Welches Wissen unterscheidet die Figuren am Anfang?",
-				"answer": "Jo kennt den Fund; Mina sucht noch.",
+				"prompt": "Mina fragt: „Hast du ihn gesehen?“ Welche Regieanweisung passt dazu?",
+				"answer": "Mina schaut unter den Tisch und richtet sich beim Fragen auf.",
+				"former": "Jo kennt den Fund; Mina sucht noch.",
 				"options": [
-					"Jo kennt den Fund; Mina sucht noch.",
-					"Mina weiß von Beginn an sicher, was in der Tasche liegt."
+					"Mina sitzt gemütlich da, liest in einem Buch und blättert dabei langsam um.",
+					"Mina schaut unter den Tisch und richtet sich beim Fragen auf.",
+					"Mina zeigt lachend auf Jos Tasche."
 				],
-				"feedback": "Jo hat den Schlüssel gefunden. Mina ahnt erst beim Klirren etwas."
+				"feedback": "Mina sucht noch, und das sieht man an den Bewegungen. Auf Jos Tasche kann Mina nicht zeigen: Davon weiß Mina nichts."
 			},
 			{
 				"prompt": "Welche Regie lässt Jos Zögern erkennen?",
@@ -269,13 +277,15 @@
 		"lehrplan": "D6 LB 1.3, 3.3",
 		"cases": [
 			{
-				"prompt": "Wie bewertest du das Ergebnis?",
-				"answer": "Teilweise erreicht: Ein Beleg passt, der zweite nicht.",
+				"prompt": "Welcher Satz passt in einen ehrlichen Rückblick?",
+				"answer": "Zwei Aufgaben habe ich geschafft, bei einer fehlte mir ein Beispiel.",
+				"former": "Teilweise erreicht: Ein Beleg passt, der zweite nicht.",
 				"options": [
-					"Teilweise erreicht: Ein Beleg passt, der zweite nicht.",
-					"Vollständig erreicht, weil zwei Textstellen genannt sind."
+					"Es lief alles super, glaube ich.",
+					"Zwei Aufgaben habe ich geschafft, bei einer fehlte mir ein Beispiel.",
+					"Die Aufgabe war blöd, darum zählt sie nicht, und ich mache sie auch nicht noch einmal."
 				],
-				"feedback": "Zwei Stellen stehen zwar da, aber nur eine passt. Es kommt auf das Passen an, nicht auf die Zahl."
+				"feedback": "Hier steht, was gelungen ist und was noch fehlt. Daraus kannst du deinen nächsten Schritt ableiten."
 			},
 			{
 				"prompt": "Welches Folgeziel passt?",
@@ -392,13 +402,11 @@
 		"lehrplan": "D6 LB 2.1, 2.3",
 		"cases": [
 			{
-				"prompt": "Welche Bedeutung hat „erschöpft“ hier?",
-				"answer": "Der Wasservorrat ist aufgebraucht.",
-				"options": [
-					"Der Wasservorrat ist aufgebraucht.",
-					"Die Kannen sind müde."
-				],
-				"feedback": "Der Text sagt gleich danach, dass die Kanne leer war. Müde werden können nur Lebewesen."
+				"prompt": "„Es beschloss, beim nächsten Mal früher nachzusehen.“ Welches Wort passt statt „beschloss“?",
+				"answer": "entschied",
+				"former": "Der Wasservorrat ist aufgebraucht.",
+				"options": ["verschloss", "vergaß", "entschied"],
+				"feedback": "„Beschließen“ heißt hier: sich für etwas entscheiden. Mit einem Türschloss hat das nichts zu tun."
 			},
 			{
 				"prompt": "Welche Aussage ist belegt?",
@@ -815,10 +823,15 @@
 		"lehrplan": "D6 LB 2.4",
 		"cases": [
 			{
-				"prompt": "Wie viel Zeit verging während der Spielphase am Mittwoch?",
-				"answer": "30 Minuten.",
-				"options": ["30 Minuten.", "45 Minuten."],
-				"feedback": "Die Musik kam nicht danach, sondern dazu. Darum zählst du die 15 Minuten nicht noch einmal."
+				"prompt": "Vergleiche Sams Mittwoch und Donnerstag. Was war am Donnerstag anders?",
+				"answer": "Zuerst kamen die Hausaufgaben, danach die Geschichte.",
+				"former": "30 Minuten.",
+				"options": [
+					"Zuerst kamen die Hausaufgaben, danach die Geschichte.",
+					"Während des Spiels lief diesmal eine ganz andere Musik als am Mittwoch.",
+					"Sam hat auf alle Medien verzichtet."
+				],
+				"feedback": "Am Donnerstag war die Arbeit schon erledigt, als die Hörgeschichte begann. Geändert hat sich also die Reihenfolge."
 			},
 			{
 				"prompt": "Warum greift der Regelvorschlag zu kurz?",
@@ -1113,13 +1126,15 @@
 		"lehrplan": "D6 LB 3.1, 3.2, 2.1",
 		"cases": [
 			{
-				"prompt": "Welche Angabe muss in den Einladungsplan?",
-				"answer": "Treffpunkt bei trockenem Wetter und bei Regen.",
+				"prompt": "Eure Einladung geht an Klasse 5. Welcher Ton passt?",
+				"answer": "freundlich, mit „ihr“ und „euch“",
+				"former": "Treffpunkt bei trockenem Wetter und bei Regen.",
 				"options": [
-					"Treffpunkt bei trockenem Wetter und bei Regen.",
-					"Die überraschende Auflösung der vorgelesenen Geschichte."
+					"höflich, mit „Sie“ und „Sehr geehrte“",
+					"streng, mit vielen Fachwörtern und langen Sätzen",
+					"freundlich, mit „ihr“ und „euch“"
 				],
-				"feedback": "Ohne Treffpunkt steht jemand vielleicht im Regen. Die Auflösung heben sich die Vorleser für den Tag auf."
+				"feedback": "Die Gäste sind Kinder wie ihr. „Ihr seid eingeladen!“ klingt für sie besser als ein steifer Brief."
 			},
 			{
 				"prompt": "Welche Ordnung passt zur Einladung?",
@@ -1175,13 +1190,15 @@
 		"lehrplan": "D6 LB 3.2, 1.2",
 		"cases": [
 			{
-				"prompt": "Welche Überarbeitung gestaltet die Wahrnehmung genauer?",
-				"answer": "Ein dünner Lichtstreifen flackerte; hinter der Tür schabte es.",
+				"prompt": "„Sie bemerkte ein Licht. Sie hatte Angst.“ Beide Sätze fangen gleich an. Wie bringst du Abwechslung hinein?",
+				"answer": "Unter der Schranktür bemerkte sie ein Licht.",
+				"former": "Ein dünner Lichtstreifen flackerte; hinter der Tür schabte es.",
 				"options": [
-					"Ein dünner Lichtstreifen flackerte; hinter der Tür schabte es.",
-					"Es war sehr, sehr, sehr spannend."
+					"Sie bemerkte ein Licht, und sie sah es auch.",
+					"Sie bemerkte dann ein Licht.",
+					"Unter der Schranktür bemerkte sie ein Licht."
 				],
-				"feedback": "„Flackerte“ und „schabte“ lassen dich hören und sehen. Dreimal „sehr“ zeigt gar nichts."
+				"feedback": "Jetzt beginnt der Satz mit dem Ort. Das klingt anders, und man sieht die Stelle gleich vor sich."
 			},
 			{
 				"prompt": "Welche Verzögerung passt vor die Auflösung?",
@@ -1236,13 +1253,15 @@
 		"lehrplan": "D6 LB 3.2, 2.2, 1.4",
 		"cases": [
 			{
-				"prompt": "Welche Fortsetzung wahrt zunächst die Perspektive?",
-				"answer": "Vielleicht lag ein Schlüssel hinter der Tür; ich konnte es nicht sehen.",
+				"prompt": "„Bitte nicht aufmachen!“, rief die Stimme. Welcher Grund passt zum Probenraum?",
+				"answer": "Drinnen entsteht eine Überraschung für die Aufführung.",
+				"former": "Vielleicht lag ein Schlüssel hinter der Tür; ich konnte es nicht sehen.",
 				"options": [
-					"Vielleicht lag ein Schlüssel hinter der Tür; ich konnte es nicht sehen.",
-					"Ich wusste sofort sicher, was alle im Raum dachten."
+					"Drinnen parkt ein Lastwagen.",
+					"Drinnen sitzt ein Löwe aus dem Zoo, der seit gestern sprechen kann.",
+					"Drinnen entsteht eine Überraschung für die Aufführung."
 				],
-				"feedback": "„Vielleicht“ passt: Das Ich hört etwas, sieht aber nichts. In fremde Köpfe schauen kann es nicht."
+				"feedback": "Der Grund passt zum Ort und erklärt den Ruf. Eine gute Fortsetzung bleibt in der Welt des Anfangs."
 			},
 			{
 				"prompt": "Welche Auflösung greift beide sichtbaren Hinweise auf?",
@@ -1359,13 +1378,15 @@
 		"lehrplan": "D6 LB 3.2, 4.3, 4.1",
 		"cases": [
 			{
-				"prompt": "Welcher Antwortsatz greift die Einwendung auf?",
-				"answer": "Damit wir andere nicht stören, teilen wir die Klasse in zwei Gruppen.",
+				"prompt": "Du weißt nicht, wer die Bücherei leitet. Welche Anrede passt?",
+				"answer": "Sehr geehrte Damen und Herren,",
+				"former": "Damit wir andere nicht stören, teilen wir die Klasse in zwei Gruppen.",
 				"options": [
-					"Damit wir andere nicht stören, teilen wir die Klasse in zwei Gruppen.",
-					"Unser Plan ist gut, weil wir ihn gut finden."
+					"Hallo du da,",
+					"Liebe Bücherei-Chefs, wer immer ihr seid!",
+					"Sehr geehrte Damen und Herren,"
 				],
-				"feedback": "Frau Kaya sorgt sich um die anderen Kinder. Die zwei Gruppen sind die Antwort darauf."
+				"feedback": "So schreibst du höflich, wenn du keinen Namen kennst. Nach der Anrede steht ein Komma."
 			},
 			{
 				"prompt": "Welche Form passt zum Schluss der E-Mail?",
@@ -1479,13 +1500,15 @@
 		"lehrplan": "D6 LB 3.1, 4.3",
 		"cases": [
 			{
-				"prompt": "Was ist bei Probe B trotz Lesbarkeit noch zu prüfen?",
-				"answer": "Schreibdruck und lockere Handhaltung.",
+				"prompt": "Schau dir Probe A an. Was macht sie so schwer lesbar?",
+				"answer": "Zwischen den Wörtern ist kaum Platz.",
+				"former": "Schreibdruck und lockere Handhaltung.",
 				"options": [
-					"Schreibdruck und lockere Handhaltung.",
-					"Ob Wörter überhaupt einen Inhalt haben dürfen."
+					"Zwischen den Wörtern ist kaum Platz.",
+					"Der Satz ist viel zu kurz, darum versteht ihn niemand.",
+					"Der Stift war zu teuer."
 				],
-				"feedback": "Die tiefen Rillen zeigen, dass du stark drückst. Daran kannst du etwas ändern."
+				"feedback": "Ohne Lücke sieht man nicht, wo ein Wort aufhört und das nächste anfängt. Mehr Abstand hilft sofort."
 			},
 			{
 				"prompt": "Wie prüfst du eine Änderung verlässlich?",
@@ -1603,10 +1626,15 @@
 		"lehrplan": "D6 LB 3.1",
 		"cases": [
 			{
-				"prompt": "Was gehört ins Feld „gewünschte Gruppe“?",
-				"answer": "Tischtennis.",
-				"options": ["Tischtennis.", "Deniz Yilmaz."],
-				"feedback": "Lies immer zuerst, wie das Feld heißt. Der Name hat schon seine eigenen Felder."
+				"prompt": "Du hast dich mit Kugelschreiber verschrieben. Was machst du im Formular?",
+				"answer": "einmal sauber durchstreichen und richtig danebenschreiben",
+				"former": "Tischtennis.",
+				"options": [
+					"den Fehler stehen lassen",
+					"so lange darüberkritzeln, bis das Feld ganz schwarz ist und niemand mehr etwas erkennt",
+					"einmal sauber durchstreichen und richtig danebenschreiben"
+				],
+				"feedback": "Ein sauberer Strich zeigt, was nicht mehr gilt. Gekritzel kann niemand lesen, und ein Fehler führt zu falschen Angaben."
 			},
 			{
 				"prompt": "Welche Erfahrung passt zur Übungsfigur?",
@@ -1784,13 +1812,15 @@
 		"lehrplan": "D6 LB 3.2, 1.2, 3.1",
 		"cases": [
 			{
-				"prompt": "Welche Zahl darfst du als Ergebnis berichten?",
-				"answer": "24 Rückgaben und 19 neue Ausleihen.",
+				"prompt": "Welche Überschrift passt zum Bericht?",
+				"answer": "Spieleaktion am Freitag in der Aula",
+				"former": "24 Rückgaben und 19 neue Ausleihen.",
 				"options": [
-					"24 Rückgaben und 19 neue Ausleihen.",
-					"43 verschiedene Kinder."
+					"Der beste und lustigste Freitag aller Zeiten!",
+					"Etwas über Spiele",
+					"Spieleaktion am Freitag in der Aula"
 				],
-				"feedback": "Diese beiden Zahlen stehen im Protokoll. Wer sie zusammenzählt, zählt manche Kinder doppelt."
+				"feedback": "Diese Überschrift nennt Ereignis, Tag und Ort. Eine Wertung wie „der beste“ gehört nicht in einen Bericht."
 			},
 			{
 				"prompt": "Wie gehst du mit dem Gerücht um?",
@@ -1855,13 +1885,15 @@
 				"feedback": "Mit den langen Seiten weiß jeder, wie das Blatt liegen muss. „Irgendwie kleiner“ kann man auch knüllen."
 			},
 			{
-				"prompt": "Was macht die letzte Anweisung eindeutig?",
-				"answer": "Den Streifen zwischen zwei Buchseiten legen.",
+				"prompt": "Ben hat richtig gefaltet, aber der Streifen klappt immer wieder auf. Welcher Schritt fehlt in der Anleitung?",
+				"answer": "die Faltkante fest glatt streichen",
+				"former": "Den Streifen zwischen zwei Buchseiten legen.",
 				"options": [
-					"Das Wort rein ohne Bezug stehen lassen.",
-					"Den Streifen zwischen zwei Buchseiten legen."
+					"die Faltkante fest glatt streichen",
+					"den Streifen schneller falten",
+					"das Blatt vor dem Falten bunt anmalen"
 				],
-				"feedback": "Der Streifen kommt zwischen zwei Seiten. So kann niemand mehr raten."
+				"feedback": "Glatt gestrichen bleibt die Falte zu. So ein kleiner Schritt wird in Anleitungen leicht vergessen."
 			}
 		],
 		"tasks": {
@@ -1908,13 +1940,15 @@
 		"lehrplan": "D6 LB 4.1, 1.2",
 		"cases": [
 			{
-				"prompt": "Was bedeutet Jos Redensart?",
-				"answer": "Jo ist über den Fund sehr erleichtert.",
+				"prompt": "Nina hat zwei Stunden umsonst auf den Bus gewartet. Welche Redensart passt?",
+				"answer": "Sie hat sich die Beine in den Bauch gestanden.",
+				"former": "Jo ist über den Fund sehr erleichtert.",
 				"options": [
-					"Jo ist über den Fund sehr erleichtert.",
-					"Jo berichtet von einem echten Stein im Körper."
+					"Sie hat den Nagel auf den Kopf getroffen.",
+					"Sie hat Tomaten auf den Augen.",
+					"Sie hat sich die Beine in den Bauch gestanden."
 				],
-				"feedback": "Jo meint ein Gefühl und keinen echten Stein. Der Koffer ist wieder da, die Sorge ist weg."
+				"feedback": "„Sich die Beine in den Bauch stehen“ heißt: sehr lange stehen und warten. Die anderen Bilder meinen etwas anderes."
 			},
 			{
 				"prompt": "Welche Deutung des Sprichworts passt zur Ermutigung?",
@@ -1978,10 +2012,15 @@
 				"feedback": "Höher ist nur der blaue Wagen, bei der Länge sind beide gleich. Das sind zwei verschiedene Messungen."
 			},
 			{
-				"prompt": "Welche Form passt nach „mit“?",
-				"answer": "mit dem kleinen roten Wagen",
-				"options": ["mit den kleine rote Wagen", "mit dem kleinen roten Wagen"],
-				"feedback": "„Mit“ verlangt den Dativ. Darum heißt es „dem“, und beide Adjektive enden auf -en."
+				"prompt": "Welche Form passt: „Das Schild ist für …“ (der hohe blaue Wagen)?",
+				"answer": "den hohen blauen Wagen",
+				"former": "mit dem kleinen roten Wagen",
+				"options": [
+					"den hohen blauen Wagen",
+					"dem hohen blauen Wagen",
+					"der hohe blaue Wagen"
+				],
+				"feedback": "„Für“ verlangt den Akkusativ: für wen oder was? Für den hohen blauen Wagen."
 			}
 		],
 		"tasks": {
@@ -2027,13 +2066,15 @@
 		"lehrplan": "D6 LB 4.2, 4.3",
 		"cases": [
 			{
-				"prompt": "Wie erschließt du „Regenwasserspeicher“ im Text?",
-				"answer": "Als Speicher für Regenwasser; der Text erklärt das Sammeln vom Dach.",
+				"prompt": "Eine Flasche für Wasser: Wie heißt sie, und welchen Artikel hat sie?",
+				"answer": "die Wasserflasche",
+				"former": "Als Speicher für Regenwasser; der Text erklärt das Sammeln vom Dach.",
 				"options": [
-					"Als Speicher für Regenwasser; der Text erklärt das Sammeln vom Dach.",
-					"Als Wetterbericht über ein Regal für Bücher."
+					"das Wasserflasche",
+					"die Wasserflasche",
+					"das Flaschenwasser"
 				],
-				"feedback": "Es ist ein Speicher, und zwar für Regenwasser. Im Text läuft das Wasser vom Dach hinein."
+				"feedback": "Das Grundwort „Flasche“ steht hinten und bestimmt den Artikel: die Flasche, die Wasserflasche. „Flaschenwasser“ ist dagegen ein Wasser."
 			},
 			{
 				"prompt": "Wie gehst du mit „Lesefunkenkiste“ um?",
@@ -2088,13 +2129,11 @@
 		"lehrplan": "D6 LB 4.2",
 		"cases": [
 			{
-				"prompt": "Welche Art von Angabe ist „vorsichtig“ im ersten Satz?",
-				"answer": "Modal: Es beschreibt, wie Kira handelt.",
-				"options": [
-					"Modal: Es beschreibt, wie Kira handelt.",
-					"Temporal: Es nennt einen Zeitpunkt."
-				],
-				"feedback": "„Vorsichtig“ antwortet auf die Frage „Wie?“. Einen Zeitpunkt nennt das Wort nicht."
+				"prompt": "„Am Abend gibt Kira ihrem Bruder im Garten die neue Lampe.“ Was kannst du weglassen, ohne dass der Satz kaputtgeht?",
+				"answer": "im Garten",
+				"former": "Modal: Es beschreibt, wie Kira handelt.",
+				"options": ["gibt", "die neue Lampe", "im Garten"],
+				"feedback": "Ohne „im Garten“ fehlt nur der Ort. Ohne „gibt“ oder „die neue Lampe“ bleibt kein ganzer Satz übrig."
 			},
 			{
 				"prompt": "Warum ist „mit einer Schere“ nicht einfach ein Dativobjekt?",
@@ -2149,10 +2188,11 @@
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
-				"prompt": "Welche Form passt zum Auge?",
-				"answer": "Lid",
-				"options": ["Lid", "Lied"],
-				"feedback": "Das Augenlid schreibt man nur mit i, obwohl es lang klingt."
+				"prompt": "Welches Wort gehört nicht zur Familie von „fahren“?",
+				"answer": "die Farbe",
+				"former": "Lid",
+				"options": ["die Abfahrt", "die Farbe", "der Gefährte"],
+				"feedback": "„Farbe“ hat kein h und bedeutet etwas anderes. In „Gefährte“ und „Abfahrt“ steckt das h aus „fahren“."
 			},
 			{
 				"prompt": "Welche Aussage über Boot ist richtig?",
@@ -2207,13 +2247,11 @@
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
-				"prompt": "Warum bleibt nn in rennt?",
-				"answer": "Die Form gehört zum Stamm von rennen.",
-				"options": [
-					"Die Form gehört zum Stamm von rennen.",
-					"Das zusätzliche t löscht immer einen Stammbuchstaben."
-				],
-				"feedback": "Die Grundform heißt „rennen“. Das nn bleibt, auch wenn ein t dazukommt."
+				"prompt": "Das i ist kurz: „die Hi…e im Sommer“. Welche Schreibung stimmt?",
+				"answer": "Hitze",
+				"former": "Die Form gehört zum Stamm von rennen.",
+				"options": ["Hizze", "Hitze", "Hize"],
+				"feedback": "Nach dem kurzen i wird das z verdoppelt. In deutschen Wörtern steht dafür tz."
 			},
 			{
 				"prompt": "Wie erklärt sich fff in Schifffahrt?",
@@ -2268,10 +2306,11 @@
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
-				"prompt": "Welche Form prüft den Endlaut von gelb?",
-				"answer": "gelbes Blatt",
-				"options": ["gelbes Blatt", "blau"],
-				"feedback": "In „gelbes“ kommt nach dem b noch ein Vokal. Dann hörst du es deutlich."
+				"prompt": "„Er gi_t mir den Ball.“ Welche Form zeigt dir, ob b oder p fehlt?",
+				"answer": "wir geben",
+				"former": "gelbes Blatt",
+				"options": ["er gab", "wir geben", "der Gips"],
+				"feedback": "In „wir geben“ folgt ein Vokal, da hörst du das b. Bei „er gab“ klingt es am Ende wieder wie p."
 			},
 			{
 				"prompt": "Welche Ableitung erklärt bläulich?",
@@ -2323,13 +2362,11 @@
 		"lehrplan": "D6 LB 4.3, 3.2",
 		"cases": [
 			{
-				"prompt": "Welche Fassung ist korrekt?",
-				"answer": "„Ist der Raum frei?“, fragte Mina.",
-				"options": [
-					"„Ist der Raum frei?“, fragte Mina.",
-					"„Ist der Raum frei“, fragte Mina?"
-				],
-				"feedback": "Mina fragt, also steht das Fragezeichen in der Rede. „Fragte Mina“ ist selbst keine Frage."
+				"prompt": "„Pst, nicht so laut“, … Mina. Welches Verb passt in den Begleitsatz?",
+				"answer": "flüsterte",
+				"former": "„Ist der Raum frei?“, fragte Mina.",
+				"options": ["brüllte", "flüsterte", "verkündete"],
+				"feedback": "„Pst“ sagt man leise. Der Begleitsatz verrät, wie jemand spricht."
 			},
 			{
 				"prompt": "Wie setzt sich die unterbrochene Aussage fort?",
@@ -2384,13 +2421,15 @@
 		"lehrplan": "D6 LB 4.3, 4.2",
 		"cases": [
 			{
-				"prompt": "Welche Fassung trennt Nebensatz und Aufzählung korrekt?",
-				"answer": "Wenn der Regen aufhört, tragen wir Papier, Stifte und Kleber hinaus.",
+				"prompt": "Hier fehlen alle Kommas. Welcher Satz braucht gar keins?",
+				"answer": "Wir packen Brot und Käse ein.",
+				"former": "Wenn der Regen aufhört, tragen wir Papier, Stifte und Kleber hinaus.",
 				"options": [
-					"Wenn der Regen aufhört, tragen wir Papier, Stifte und Kleber hinaus.",
-					"Wenn der Regen aufhört tragen wir Papier, Stifte, und Kleber hinaus."
+					"Wir packen Brot und Käse ein.",
+					"Wir essen draußen wenn die Sonne scheint.",
+					"Wir packen Brot Käse und Obst ein."
 				],
-				"feedback": "Nach „aufhört“ endet der Nebensatz, da steht ein Komma. In der Aufzählung steht vor „und“ keines."
+				"feedback": "Zwischen Brot und Käse steht schon „und“. In „Brot, Käse und Obst“ fehlt ein Komma und vor „wenn“ auch."
 			},
 			{
 				"prompt": "Wo steht das Komma im letzten Satz?",
@@ -2445,13 +2484,11 @@
 		"lehrplan": "D6 LB 4.3, 3.3, 4.2",
 		"cases": [
 			{
-				"prompt": "Welche Bedeutung passt zum Satz?",
-				"answer": "Eine Vorrichtung zum Verschließen.",
-				"options": [
-					"Eine Vorrichtung zum Verschließen.",
-					"Ein herrschaftliches Gebäude im Koffer."
-				],
-				"feedback": "Lies den ganzen Satz: Ein Gebäude hat in keinem Koffer Platz."
+				"prompt": "Im Wörterbuch steht: „Schloss, das; Plural Schlösser“. Was verrät dir das kleine „das“?",
+				"answer": "den Artikel",
+				"former": "Eine Vorrichtung zum Verschließen.",
+				"options": ["den Artikel", "die Bedeutung", "die Mehrzahl"],
+				"feedback": "„Das“ ist der Artikel: das Schloss. Hinter „Plural“ steht die Mehrzahl, danach kommen die Bedeutungen."
 			},
 			{
 				"prompt": "Welches Ersatzwort ist für prüft hier passend?",
@@ -2513,13 +2550,15 @@
 				"feedback": "Nur bei den Nomen ist die Zahl kleiner geworden. Die beiden anderen Zahlen sind noch gleich."
 			},
 			{
-				"prompt": "Welche Ergänzung passt zum Übungsplan?",
-				"answer": "Merkwörter gezielt nachschlagen und später in neuen Sätzen ohne Vorlage prüfen.",
+				"prompt": "Die Übung lief gut. Wie findest du heraus, ob sie wirklich geholfen hat?",
+				"answer": "ein paar Tage später einen neuen Text schreiben",
+				"former": "Merkwörter gezielt nachschlagen und später in neuen Sätzen ohne Vorlage prüfen.",
 				"options": [
-					"Unverändert nur Artikelproben üben und die Merkwörter ignorieren.",
-					"Merkwörter gezielt nachschlagen und später in neuen Sätzen ohne Vorlage prüfen."
+					"ein paar Tage später einen neuen Text schreiben",
+					"gleich danach denselben Satz noch einmal von der Vorlage abschreiben",
+					"gar nicht, denn Üben hilft immer"
 				],
-				"feedback": "Merkwörter kann man nicht mit einer Probe lösen. Man schlägt sie nach, übt sie und testet sich später."
+				"feedback": "Direkt nach dem Üben weiß man das Wort noch auswendig. Erst ein neuer Text ohne Vorlage zeigt, ob es sitzt."
 			}
 		],
 		"tasks": {

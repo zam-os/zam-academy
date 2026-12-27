@@ -155,7 +155,7 @@ const GRAMMAR: [string, number, Record<string, string[]>][] = [
 	["d6-detektivgeschichte",0,{"beobachtet":["Nach der Pause war der Pokal weg.","Auf dem Boden lagen nasse Spuren.","Aylin fand den Pokal im Schrank."],"vermutet":["„Jemand hat ihn gestohlen!“"],"bleibt offen":["Wer hat das Fenster geöffnet?"]}],
 	["d6-detektivgeschichte",1,{"1":["Der Pokal steht im Regal."],"2":["Regen spritzt durch das offene Fenster."],"3":["Die Hausmeisterin stellt den Pokal in den Schrank."],"4":["Ben ruft: „Gestohlen!“"],"5":["Aylin öffnet den Schrank."]}],
 	["d6-lesespuren",0,{"steht im Text":["Das Team füllte beide Kannen nach.","Es gab zwei Kannen."],"bleibt offen":["Wie viele Kinder tranken?","Künftig trinken mehr Kinder."],"steht anders da":["Das Wasser reichte die ganze Pause."]}],
-	["d6-klang",0,{"Die Uhr tickt wie ein kleiner Hammer.":["harte, gleichmäßige Schläge"],"Der Schnee liegt wie eine Decke auf dem Feld.":["bedeckt alles"],"Der Bus brummt wie ein alter Bär.":["tiefer, rauer Ton"],"Die Nachricht lief wie ein Feuer durch die Schule.":["breitet sich schnell aus"]}],
+	["d6-klang",0,{"Uhr wie ein Hammer":["harte, gleichmäßige Schläge"],"Schnee wie eine Decke":["bedeckt alles"],"Bus wie ein Bär":["tiefer, rauer Ton"],"Nachricht wie Feuer":["breitet sich schnell aus"]}],
 	["d6-lesetagebuch",0,{"steht im Buch":["Jo blickt zur Tür.","Jo legt den Koffer vor Mina ab.","Mina zieht den Reißverschluss auf."],"meine Deutung":["In dem Buch geht es um Vertrauen.","Jo wollte Mina eine Freude machen.","Die beiden werden Freunde."]}],
 	["d6-sachtext",0,{"stimmt sicher":["Zusammen waren es 30 Ausleihen.","Am Dienstag fehlte ein Formular."],"nicht geklärt":["Wegen des Formulars wurde weniger ausgeliehen.","Am Dienstag kamen sechs Kinder weniger."],"stimmt nicht":["Die Ausleihe war nur am Montag offen."]}],
 	["d6-sachtext",1,{"informieren":["Drei Spiele kamen am Montag zurück.","Die Ausleihe öffnet um 9:30 Uhr."],"auffordern":["Spielt mit und meldet euch an!","Bringt alle Karten vollständig zurück!"],"kritisieren":["Es ist unfair, dass immer Teile fehlen."],"unterhalten":["Unser Würfel ist so faul, er zeigt nur Einser."]}],
@@ -163,7 +163,7 @@ const GRAMMAR: [string, number, Record<string, string[]>][] = [
 	["d6-recherche",1,{"führt zum Ziel":["Stadtmuseum Gruppen Regeln","Stadtmuseum Workshop Anmeldung"],"führt in die Irre":["Museum","schönstes Museum der Welt","was machen wir am Freitag"]}],
 	["d6-film",0,{"Wo steht das Kind?":["Totale: der ganze Hof"],"Wie schaut das Kind?":["Nahaufnahme: das Gesicht"],"Zittern die Finger?":["Detail: die Hand am Griff"]}],
 	["d6-film",2,{"sehe ich":["schwaches Licht","eine Hand am Türgriff"],"höre ich":["Stille vor dem Schreck","plötzliches Knarren"],"erfunden":["Die Katze liest Gedanken."]}],
-	["d6-medienzeit",1,{"Hausaufgaben bleiben liegen.":["Erst Aufgaben, dann Bildschirm"],"Ich kann nach dem Film nicht einschlafen.":["Eine Stunde vor dem Schlafen ist Schluss."],"Beim Essen schauen alle aufs Handy.":["Handys liegen beim Essen im Flur."],"Ich finde kein Ende.":["Der Wecker klingelt nach 30 Minuten."]}],
+	["d6-medienzeit",1,{"Aufgaben bleiben liegen":["Erst Aufgaben, dann Bildschirm"],"Einschlafen klappt nicht":["Eine Stunde vor dem Schlafen ist Schluss."],"Handys am Esstisch":["Handys liegen beim Essen im Flur."],"kein Ende finden":["Der Wecker klingelt nach 30 Minuten."]}],
 	["d6-chat",1,{"kann ich schreiben":["Mein eigenes Referat ist fertig!","Morgen brauchen wir Kleber."],"nur mit Erlaubnis":["Sams neue Handynummer","das Foto von Mina beim Turnen"],"gar nicht":["ein gemeiner Spitzname für Jo"]}],
 	["d6-chat",2,{"Anrede":["Guten Tag, Frau Kaya,"],"Was ist passiert?":["seit Montag bekomme ich gemeine Nachrichten."],"Bitte":["Können wir morgen darüber sprechen?"],"Gruß":["Viele Grüße Jo"]}],
 	["d6-sage",0,{"Sage":["Man erzählt, der Turm sei in einer Nacht gewachsen.","Seither heißt der Berg „Teufelstisch“.","In der Quelle soll eine Wasserfrau wohnen."],"Alltagserzählung":["Am Dorfteich verlor Mia ihren Ring.","Früher fuhr hier eine Straßenbahn.","Lukas verpasste den Bus zum Schloss."]}],
@@ -178,7 +178,7 @@ const GRAMMAR: [string, number, Record<string, string[]>][] = [
 	["d6-brief",0,{"Betreff":["Ablauf der Pausenlesung"],"Anrede":["Sehr geehrte Frau Kaya,"],"Sorge aufgreifen":["vielen Dank für Ihre Nachricht. Andere Kinder sollen nicht gestört werden."],"Vorschlag":["Deshalb lesen wir in zwei kleinen Gruppen."],"Gruß":["Viele Grüße Klasse 6a"]}],
 	["d6-ueberarbeiten",0,{"ganzer Text":["Den Ablauf in die richtige Folge bringen","Eine Überschrift ergänzen"],"Satz":["Zwei Sätze mit „weil“ verbinden","Einen halben Satz vollständig machen"],"Wort":["„aula“ großschreiben","„machen“ durch „ausleihen“ ersetzen"]}],
 	["d6-handschrift",1,{"Rillen auf der Rückseite":["Stift lockerer halten"],"Wörter kleben zusammen":["Zwischen den Wörtern Platz lassen"],"Schultern sind hochgezogen":["Aufrecht hinsetzen und ausatmen"],"Buchstaben tanzen auf und ab":["Auf der Zeile bleiben"]}],
-	["d6-dokument",0,{"So findest du die Aula":["Lageplan mit einem Pfeil"],"So bindest du den Knoten":["vier Zeichnungen einer Schnur"],"So erkennst du die Amsel":["Foto mit beschriftetem Schnabel"],"Was kommt in welche Tonne?":["Tonnen in Blau, Gelb und Braun"]}],
+	["d6-dokument",0,{"Weg zur Aula":["Lageplan mit einem Pfeil"],"Knoten binden":["vier Zeichnungen einer Schnur"],"Amsel erkennen":["Foto mit beschriftetem Schnabel"],"Müll trennen":["Tonnen in Blau, Gelb und Braun"]}],
 	["d6-formular",0,{"Nachname":["Yilmaz"],"Vorname":["Deniz"],"Gewünschte Gruppe":["Tischtennis"],"Erfahrung":["Anfänger/in"]}],
 	["d6-formular",1,{"Deniz selbst":["die Sportgruppe auswählen","den Vornamen eintragen"],"mit einem Erwachsenen":["der Anmeldung zustimmen"],"gehört nicht ins Formular":["das Passwort vom Handy","die Noten in Mathe"]}],
 	["d6-argumentieren",0,{"Behauptung":["Wir brauchen mehr Bänke im Hof.","Im Klassenzimmer soll eine Uhr hängen."],"Grund":["Viele müssen in der Pause stehen.","Man kann sich die Zeit dann besser einteilen."],"Beispiel":["Gestern saßen acht Kinder auf der nassen Treppe.","Bei der letzten Probe fragte Tom dreimal nach der Zeit."]}],
@@ -213,7 +213,7 @@ const GRAMMAR: [string, number, Record<string, string[]>][] = [
 	["d6-getrennt-zusammen",0,{"zwei Wörter":["Eis + essen","Klavier + spielen","Ball + spielen"],"ein Wort":["Klavier + Stunde","Ball + Kleid","Eis + Becher"]}],
 	["d6-worttrennung",1,{"trennbar":["Feen","Leiter","Zucker"],"nicht trennbar":["Esel","Schnee","Igel"]}],
 	["d6-medienvergleich",0,{"Hörbeitrag":["Hört ihr das Rascheln? Das sind die Bücherkisten.","Stellt euch einen Raum vor, groß wie eine Turnhalle."],"Film":["So wie hier im Bild legt ihr die Bücher ab.","Achtet auf die rote Kiste links."],"Flyer":["Bring ein Buch, nimm ein Buch!","Komm am Freitag in die Aula!"]}],
-	["d6-medienvergleich",1,{"Die Anlieferung erfolgt am Montag.":["Am Montag bringen wir die Kisten."],"Es findet eine Prüfung der Bücher statt.":["Wir sehen uns jedes Buch an."],"Die Öffnung der Tür erfolgt um 8 Uhr.":["Um 8 Uhr machen wir auf."],"Wir bitten um Beachtung der Regeln.":["Haltet euch bitte an die Regeln."]}],
+	["d6-medienvergleich",1,{"Anlieferung am Montag":["Am Montag bringen wir die Kisten."],"Prüfung der Bücher":["Wir sehen uns jedes Buch an."],"Öffnung um 8 Uhr":["Um 8 Uhr machen wir auf."],"Beachtung der Regeln":["Haltet euch bitte an die Regeln."]}],
 	["d6-sprachen",0,{"verdunsten":["Eine Flüssigkeit wird langsam gasförmig."],"schmelzen":["Etwas Festes wird flüssig."],"gefrieren":["Eine Flüssigkeit wird fest."],"sich lösen":["Zucker verteilt sich im Tee."]}],
 	["d6-sprachen",1,{"zu Freunden":["Hey, ihr zwei!","Hi, Jo!","Na, alles klar?"],"zur neuen Lehrerin":["Good morning, Ms Brown.","Auf Wiedersehen, Frau Kaya.","Guten Morgen, Frau Kaya."]}],
 ];
@@ -670,11 +670,17 @@ describe("tasks beside each other", () => {
 		for (const s of STUDIO) {
 			const lesson = lessonOf(s.id);
 			const quiz = words(`${lesson.quiz.question} ${lesson.quiz.answer}`);
-			const own = words(
-				`${s.own.question} ${s.own.kind === "choice" ? s.own.answer : ""}`,
-			);
-			const shared = [...own].filter((word) => quiz.has(word)).length;
-			expect(shared / Math.max(1, own.size), s.id).toBeLessThan(0.6);
+			// The old cases repeated it in 26 lessons, often with the same answer.
+			for (const task of requiredTasks(lesson).slice(1)) {
+				const own = words(
+					`${task.question} ${task.kind === "choice" ? task.answer : ""}`,
+				);
+				const shared = [...own].filter((word) => quiz.has(word)).length;
+				expect(
+					shared / Math.max(1, own.size),
+					`${s.id} ${task.id}`,
+				).toBeLessThan(0.6);
+			}
 		}
 	});
 });
@@ -805,6 +811,23 @@ describe("stars and stored progress", () => {
 		// The quick check and the cases already count towards the second star.
 		recordSolved(progress, story.id, "1", studioLesson(story.id).own.id);
 		expect(starsOf(progress, story)).toEqual([false, true, false]);
+	});
+	it("keeps a case solved whose question has changed since", () => {
+		const changed = LESSONS.filter((l) => l.cases.some((c) => c.former));
+		expect(changed).toHaveLength(26);
+		for (const lesson of changed) {
+			const stored = (answers: string[]) =>
+				parseProgress(JSON.stringify({ cases: { [lesson.id]: answers } }))
+					.cases[lesson.id];
+			const right = lesson.cases.map((c) => c.answer);
+			expect(stored(lesson.cases.map((c) => c.former ?? c.answer))).toEqual(
+				right,
+			);
+			// The former answer is no choice any more, and a wrong one stays wrong.
+			for (const c of lesson.cases)
+				if (c.former) expect(c.options).not.toContain(c.former);
+			expect(stored(["Nein", "Nein"])).toEqual(["", ""]);
+		}
 	});
 	it("finishes a former level 2 whose text is still missing with that text", () => {
 		// The first version stored one text per level and no tasks.

@@ -116,7 +116,7 @@ const schreibplan: StudioLesson = {
 	],
 	tips: [
 		"Was müssen die Gäste wissen, damit sie zur richtigen Zeit am richtigen Ort sind?",
-		"Es könnte regnen. Was fragen sich die Gäste dann?",
+		"Wie redest du mit Kindern, die ein Jahr jünger sind?",
 		"Stell dir vor, du bekommst die Einladung. Was willst du zuerst wissen?",
 	],
 	slips: [
@@ -269,7 +269,7 @@ const erzaehlen: StudioLesson = {
 	],
 	tips: [
 		"Welche Fassung könntest du nachspielen, mit Lampe und Geräuschen?",
-		"Zähle, wie viele Sinne vorkommen: sehen, hören, fühlen.",
+		"Lies von jeder Fassung nur den Anfang.",
 		"Bleib bei Lea. Was tut sie direkt vor dem Öffnen?",
 	],
 	slips: [
@@ -418,7 +418,7 @@ const weiterschreiben: StudioLesson = {
 	],
 	tips: [
 		"Was kann man durch eine geschlossene Tür wahrnehmen?",
-		"Achte auf Wörter wie „vielleicht“ und „sofort sicher“.",
+		"Wofür ist ein Probenraum da? Bleib an diesem Ort.",
 		"Zwei Spuren gibt es: ein Geräusch und einen Faden. Welche Fassung nutzt beide?",
 	],
 	slips: [
@@ -737,7 +737,7 @@ const brief: StudioLesson = {
 	],
 	tips: [
 		"Sie hat Angst vor Lärm. Welche Antwort macht es leiser?",
-		"Suche den Satz, der mit einem Grund beginnt.",
+		"Welche Anrede klingt höflich, auch ohne Namen?",
 		"Sieh dir die Zeichen hinter dem Gruß an.",
 	],
 	slips: [
@@ -1030,7 +1030,7 @@ const handschrift: StudioLesson = {
 	],
 	tips: [
 		"Lesbar ist die Probe schon. Wo tut es weh?",
-		"Denk an die Rückseite von Probe B.",
+		"Lies die Notiz zu Probe A noch einmal. Was fehlt dort?",
 		"Für einen Vergleich brauchst du zwei Proben vom selben Satz.",
 	],
 	slips: [
@@ -1123,10 +1123,10 @@ const dokument: StudioLesson = {
 			"Womit erklärst du es?",
 			"Lege zu jeder Seite die Abbildung, die wirklich hilft.",
 			[
-				["way", "So findest du die Aula", "place"],
-				["knot", "So bindest du den Knoten", "verb"],
-				["bird", "So erkennst du die Amsel", "fact"],
-				["bin", "Was kommt in welche Tonne?", "time"],
+				["way", "Weg zur Aula", "place"],
+				["knot", "Knoten binden", "verb"],
+				["bird", "Amsel erkennen", "fact"],
+				["bin", "Müll trennen", "time"],
 			],
 			[
 				["Lageplan mit einem Pfeil", "way", "Für einen Weg braucht man eine Karte."],
@@ -1329,7 +1329,7 @@ const formular: StudioLesson = {
 	],
 	tips: [
 		"Lies den Feldnamen laut: Gewünschte … was?",
-		"Name oder Sport: Wonach fragt das Wort „Gruppe“?",
+		"Jemand muss dein Formular später lesen können.",
 		"Lies den letzten Satz über Deniz.",
 	],
 	slips: [
@@ -1809,7 +1809,7 @@ const bericht: StudioLesson = {
 	],
 	tips: [
 		"Kann ein Kind zwei Spiele zurückgeben?",
-		"Welches Wort steht im Protokoll hinter der Zahl?",
+		"Welche Überschrift sagt nüchtern, was wann und wo war?",
 		"Wer hat das gezählt? Niemand?",
 	],
 	slips: [
@@ -1955,7 +1955,7 @@ const vorgang: StudioLesson = {
 	tips: [
 		"Was erfährst du im neuen Satz, das vorher fehlte?",
 		"Welche Seiten berühren sich beim Längsfalten?",
-		"Was soll wohin? Beides muss dastehen.",
+		"Was machst du selbst, damit gefaltetes Papier flach bleibt?",
 	],
 	slips: [
 		"Die Reihenfolge hat sich nicht geändert, nur die Genauigkeit.",

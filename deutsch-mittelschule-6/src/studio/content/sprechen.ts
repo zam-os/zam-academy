@@ -136,7 +136,7 @@ const vortrag: StudioLesson = {
 	],
 	tips: [
 		"Suche die Antwort, die etwas Richtiges stehen lässt und etwas verbessert.",
-		"Stimmen die Termine oder nicht? Und wie gut waren sie zu sehen?",
+		"Welcher Anfang handelt von der Leseaktion selbst?",
 		"Was kann man auch aus der letzten Reihe lesen?",
 	],
 	slips: [
@@ -295,7 +295,7 @@ const vorlesen: StudioLesson = {
 	],
 	tips: [
 		"Lies noch einmal, was Elifs Körper macht und was sie sagt.",
-		"Atmet man aus, wenn man wütend wird?",
+		"Welches Verb steht hinter der Rede? Und was passiert gerade?",
 		"Wer zurückweicht, fühlt sich nicht sicher.",
 	],
 	slips: [
@@ -456,7 +456,7 @@ const gespraech: StudioLesson = {
 	tips: [
 		"Welche Antwort findet heraus, was wirklich los ist?",
 		"Mina möchte etwas wissen, bevor sie sich entscheidet.",
-		"Verschränkte Arme können mehrere Gründe haben.",
+		"Wie kommen beide zu ihrem Recht, Ari und Mina?",
 	],
 	slips: [
 		"Das weiß niemand. Jo hat noch gar nichts gesagt.",
@@ -594,7 +594,7 @@ const rolle: StudioLesson = {
 	],
 	tips: [
 		"Was macht jemand, der etwas verbirgt? Was macht jemand, der sucht?",
-		"Lies den zweiten Satz der Szene noch einmal.",
+		"Was tut Mina gerade? Und was weiß Mina noch nicht?",
 		"Zögern muss man sehen oder hören können.",
 	],
 	slips: [
@@ -749,7 +749,7 @@ const lernziel: StudioLesson = {
 	],
 	tips: [
 		"Das Ziel hieß: zwei passende Belege. Wie viele passen?",
-		"Prüfe jeden Beleg einzeln, bevor du zählst.",
+		"Wo erfährst du beides: was geklappt hat und was nicht?",
 		"Welche Eigenschaft hat noch keinen guten Beleg?",
 	],
 	slips: [

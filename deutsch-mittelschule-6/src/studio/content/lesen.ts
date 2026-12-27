@@ -140,7 +140,7 @@ const lesespuren: StudioLesson = {
 	],
 	tips: [
 		"Lies weiter: Was ist mit der letzten Kanne?",
-		"Welche Bedeutung passt zu einer Kanne ohne Wasser?",
+		"Setz jedes Wort in den Satz ein und lies ihn laut.",
 		"Ein Satz im Text beginnt mit „Es beschloss“.",
 	],
 	slips: [
@@ -244,10 +244,10 @@ const klang: StudioLesson = {
 			"Was haben beide gemeinsam?",
 			"Lege zu jedem Vergleich die gemeinsame Eigenschaft.",
 			[
-				["clock", "Die Uhr tickt wie ein kleiner Hammer.", "subject"],
-				["snow", "Der Schnee liegt wie eine Decke auf dem Feld.", "dative"],
-				["bus", "Der Bus brummt wie ein alter Bär.", "accusative"],
-				["news", "Die Nachricht lief wie ein Feuer durch die Schule.", "time"],
+				["clock", "Uhr wie ein Hammer", "subject"],
+				["snow", "Schnee wie eine Decke", "dative"],
+				["bus", "Bus wie ein Bär", "accusative"],
+				["news", "Nachricht wie Feuer", "time"],
 			],
 			[
 				["harte, gleichmäßige Schläge", "clock", "Was hört man, wenn jemand mit dem Hammer klopft?"],
@@ -1168,10 +1168,10 @@ const medienzeit: StudioLesson = {
 			"Welche Regel löst welches Problem?",
 			"Lege zu jedem Problem die Regel, die wirklich hilft.",
 			[
-				["homework", "Hausaufgaben bleiben liegen.", "start"],
-				["sleep", "Ich kann nach dem Film nicht einschlafen.", "time"],
-				["friends", "Beim Essen schauen alle aufs Handy.", "place"],
-				["endless", "Ich finde kein Ende.", "verb"],
+				["homework", "Aufgaben bleiben liegen", "start"],
+				["sleep", "Einschlafen klappt nicht", "time"],
+				["friends", "Handys am Esstisch", "place"],
+				["endless", "kein Ende finden", "verb"],
 			],
 			[
 				["Erst Aufgaben, dann Bildschirm", "homework", "Hier geht es um die Reihenfolge."],
@@ -1198,7 +1198,7 @@ const medienzeit: StudioLesson = {
 	],
 	tips: [
 		"Stell dir eine Uhr vor. Läuft sie beim Musikhören schneller?",
-		"„Davon“ zeigt: Die Musik lief während des Spiels.",
+		"Lies im Protokoll nach, womit jeder der beiden Tage beginnt.",
 		"Was hat Sam gehetzt gemacht? Kommt das in der Regel vor?",
 	],
 	slips: [

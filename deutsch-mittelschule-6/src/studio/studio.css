@@ -120,6 +120,8 @@
 	transform: translate(-50%, clamp(0.2rem, 2.6vw, 2.2rem));
 	margin: 0;
 	padding: 0.15rem 1.1rem;
+	/* It starts in the middle: without this it would wrap on a phone. */
+	white-space: nowrap;
 	background: #22252e;
 	color: #ffd166;
 	border: 3px solid #fff3cf;
@@ -175,6 +177,9 @@
 }
 .room-label b {
 	font: 700 1.1rem ui-serif, Georgia, serif;
+}
+.room-label small {
+	font-size: 0.875rem;
 }
 .room .gap {
 	fill: #ffffff24;
@@ -2483,6 +2488,9 @@ main summary {
 	}
 	.room-label {
 		padding: 0.35rem 0.5rem;
+	}
+	.room-label b {
+		font-size: clamp(0.9rem, 4.6vw, 1.1rem);
 	}
 	.room-label > span {
 		display: none;

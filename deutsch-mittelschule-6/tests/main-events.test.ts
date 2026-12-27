@@ -204,7 +204,7 @@ describe("Actual page event handlers", () => {
 		await app.click('[data-page="4"]');
 		await app.click('[data-page="1"]');
 		expect(app.read().cases[lesson.id]).toEqual(initial.cases[lesson.id]);
-		expect(app.all(".answer")).toHaveLength(2);
+		expect(app.all(".answer")).toHaveLength(lesson.cases[0].options.length);
 	});
 	it("keeps a solved quick check when the child tries a wrong answer later", async () => {
 		const lesson = LESSONS[0];

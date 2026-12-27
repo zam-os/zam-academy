@@ -107,8 +107,8 @@ export const museumTrip: Picture = {
 	art: `${outdoor("#bcdff0", "#f4f1e2", "#a8c98a", "#cfd3d8")}
 	${at(400, 316, museum)}${at(400, 158, text("Museum", 38, "#6b4a1c"))}
 	${at(124, 236, sheet(220, 196, `<rect x="-110" y="-98" width="220" height="34" fill="#2f6db5"/>${at(0, -36, text("Gruppen", 40, "#2f6db5"))}${when("0 2 3", at(-70, 2, lines(140, 5, "#9aa3b5", 18)))}${when("1", `${at(0, 14, text("nur mit", 38, "#c2452f"))}${at(0, 60, text("Anmeldung", 36, "#c2452f"))}`)}`, "#ffffff"))}
-	${at(672, 236, `<g transform="rotate(4)">${sheet(228, 196, `${at(0, -56, text("Jederzeit", 40, "#fff"))}${at(0, -6, text("spontan!", 40, "#fff"))}${when("0 1 3", at(-60, 46, lines(120, 2, "#ffe2b8", 18)))}${when("2", at(0, 56, text("Ausstellung", 34, "#fff3c4")))}`, "#e4572e")}</g>`)}
-	${when("3", `${at(400, 390, `<path d="M-230-10C-150-34-60-30 0-10 60-30 150-34 230-10V-122C150-146 60-142 0-122-60-142-150-146-230-122Z" fill="#fffdf6" stroke="#8a5a34" stroke-width="6"/>${at(-112, -92, text("S. 8", 36, "#6a6278"))}${at(-112, -46, text("Ausstellung", 34, "#6a6278"))}${at(112, -92, text("S. 15", 38, "#24693a"))}${at(112, -46, text("Workshops", 36, "#24693a"))}`)}`, "drop-in")}`,
+	${at(672, 236, `<g transform="rotate(4)">${sheet(228, 196, `${at(0, -56, text("Jederzeit", 40, "#fff"))}${at(0, -6, text("spontan!", 40, "#fff"))}${when("0 1 3", at(-60, 46, lines(120, 2, "#ffe2b8", 18)))}${when("2", at(0, 56, text("Ausstellung", 36, "#fff3c4")))}`, "#e4572e")}</g>`)}
+	${when("3", `${at(400, 390, `<path d="M-230-10C-150-34-60-30 0-10 60-30 150-34 230-10V-122C150-146 60-142 0-122-60-142-150-146-230-122Z" fill="#fffdf6" stroke="#8a5a34" stroke-width="6"/>${at(-112, -92, text("S. 8", 36, "#6a6278"))}${at(-112, -46, text("Ausstellung", 36, "#6a6278"))}${at(112, -92, text("S. 15", 38, "#24693a"))}${at(112, -46, text("Workshops", 36, "#24693a"))}`)}`, "drop-in")}`,
 };
 
 /* ---------- Film: Hof und Schuppen ---------- */

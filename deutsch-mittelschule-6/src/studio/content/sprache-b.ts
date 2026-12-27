@@ -1266,12 +1266,12 @@ const medienvergleich: StudioLesson = {
 		place(
 			"rows",
 			"Aus schwer mach leicht",
-			"Lege zu jedem schweren Satz die Fassung fürs Radio.",
+			"Lege zu jedem steifen Wortpaar den Satz fürs Radio.",
 			[
-				["arrive", "Die Anlieferung erfolgt am Montag.", "guess"],
-				["check", "Es findet eine Prüfung der Bücher statt.", "guess"],
-				["open", "Die Öffnung der Tür erfolgt um 8 Uhr.", "guess"],
-				["thanks", "Wir bitten um Beachtung der Regeln.", "guess"],
+				["arrive", "Anlieferung am Montag", "guess"],
+				["check", "Prüfung der Bücher", "guess"],
+				["open", "Öffnung um 8 Uhr", "guess"],
+				["thanks", "Beachtung der Regeln", "guess"],
 			],
 			[
 				["Am Montag bringen wir die Kisten.", "arrive", "Welches Verb steckt in „Anlieferung“?"],

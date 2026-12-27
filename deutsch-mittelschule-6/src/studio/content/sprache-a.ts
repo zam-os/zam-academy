@@ -128,7 +128,7 @@ const sprachwahl: StudioLesson = {
 	],
 	tips: [
 		"Wie fühlst du dich, wenn etwas Verlorenes wieder auftaucht?",
-		"Trägt jemand wirklich Steine im Herzen?",
+		"Was hat Nina die ganze Zeit getan?",
 		"Mina hat gestockt, und die Freundin will ihr Mut machen.",
 	],
 	slips: [
@@ -283,7 +283,7 @@ const adjektive: StudioLesson = {
 	tips: [
 		"Setze ein anderes Wort ein: mit dem Hund, mit den Hund, mit der Hund?",
 		"Lies die Zahlen genau: Welche ist bei beiden gleich?",
-		"„Mit“ und der Dativ gehören zusammen: Mit wem?",
+		"Setz ein einfaches Wort ein: Das Futter ist für … Hund.",
 	],
 	slips: [
 		"Nach „mit“ kommt nie „den“, wenn nur ein Wagen gemeint ist.",
@@ -443,7 +443,7 @@ const wortbildung: StudioLesson = {
 	],
 	tips: [
 		"Decke den vorderen Teil zu. Was bleibt übrig?",
-		"Welcher Satz im Text sagt, was gesammelt wird?",
+		"Ist es ein Wasser oder eine Flasche? Dieses Wort steht hinten.",
 		"Steht dieses Wort in einem Wörterbuch? Woher sollen Gäste es kennen?",
 	],
 	slips: [
@@ -589,7 +589,7 @@ const satzglieder: StudioLesson = {
 	],
 	tips: [
 		"Frag mit jedem Fragewort: Kira gibt … wann? wem? wie?",
-		"Kann man eine Uhr nach „vorsichtig“ stellen?",
+		"Lies den Satz dreimal und lass jedes Mal etwas anderes aus.",
 		"Bekommt die Schere etwas geschenkt?",
 	],
 	slips: [
@@ -733,7 +733,7 @@ const dehnung: StudioLesson = {
 	],
 	tips: [
 		"Geht es im Satz um Musik oder um Müdigkeit?",
-		"Zeig auf dein Auge. Wie heißt die Haut darüber?",
+		"Such das h, das in der ganzen Familie bleibt.",
 		"Schreibst du auch „Broot“ und „Toon“?",
 	],
 	slips: [
@@ -880,7 +880,7 @@ const schaerfung: StudioLesson = {
 	],
 	tips: [
 		"Wie heißt die Grundform von „rennt“?",
-		"Bilde ein paar Formen: ich renne, du …, wir …",
+		"Zwei z hintereinander gibt es in deutschen Wörtern fast nie. Was steht dafür?",
 		"Zerlege das lange Wort in zwei kurze.",
 	],
 	slips: [
@@ -1018,7 +1018,7 @@ const verlaengern: StudioLesson = {
 	],
 	tips: [
 		"Du willst das b hören. Welche Form hat danach einen Vokal?",
-		"Häng an „gelb“ eine Endung an.",
+		"Such eine Form, in der nach dem Laut noch ein Vokal kommt.",
 		"„Bläulich“ bedeutet „ein wenig …“?",
 	],
 	slips: [
@@ -1170,7 +1170,7 @@ const woertlicheRede: StudioLesson = {
 	],
 	tips: [
 		"Wer fragt: Mina oder der Erzähler? Dort steht das Fragezeichen.",
-		"Geh Zeichen für Zeichen: Frage, Anführungszeichen, Komma.",
+		"Wie spricht jemand, der Ruhe haben will?",
 		"Ist nach „erklärte Jo“ ein neuer Satz dran oder der alte?",
 	],
 	slips: [
@@ -1322,7 +1322,7 @@ const kommas: StudioLesson = {
 	],
 	tips: [
 		"Lies laut. Wo machst du von selbst eine kleine Pause?",
-		"Bis wohin reicht der Wenn-Satz? Und was steht vor „und“?",
+		"Such in jedem Satz eine Liste oder ein Wort wie „wenn“.",
 		"Such das Wort, das den Gegensatz ankündigt.",
 	],
 	slips: [
@@ -1456,7 +1456,7 @@ const woerterbuch: StudioLesson = {
 	],
 	tips: [
 		"Woran hängt das Schloss? Das verrät die Größe.",
-		"Mina will sicher sein, dass der Koffer zubleibt.",
+		"Setz „das“ vor „Schloss“ und lies es laut.",
 		"Lies den Satz mit jedem Ersatzwort laut vor.",
 	],
 	slips: [
@@ -1610,7 +1610,7 @@ const fehlerkartei: StudioLesson = {
 	tips: [
 		"Welche Fehler sind noch genauso viele wie vorher?",
 		"Lies die drei Zahlen von A und B paarweise.",
-		"Welche Fehlerart hat noch keine eigene Übung?",
+		"Wann hast du die Übung nicht mehr frisch im Kopf?",
 	],
 	slips: [
 		"Zwei Merkwörter waren doch wieder falsch.",

@@ -1,4 +1,4 @@
-// Checks the step-by-step lessons against the limits of the Grade 5 upgrade:
+// Checks the step-by-step lessons against the limits of the Grade 5 and 6 upgrade:
 // few words at once, no small text, enough contrast, no sideways scrolling,
 // and nothing important below the edge of the window.
 // Runs inside verify-browser.mjs on the built single file.
@@ -64,7 +64,8 @@ function look(width) {
 		return null;
 	};
 	const main = document.querySelector("main");
-	const step = document.querySelector("#step");
+	// The start page and the reference have no steps: the page itself counts.
+	const step = document.querySelector("#step") ?? main;
 	const first = [
 		...step.querySelectorAll(
 			"button:not([data-page], .hear), input, textarea, [role=button]",
@@ -78,9 +79,9 @@ function look(width) {
 		faint: [],
 		// Not innerWidth: a phone view widens it to fit what sticks out.
 		overflow: document.documentElement.scrollWidth > width,
-		height: document.querySelector(".studio").offsetHeight,
-		broken: /NaN|undefined|null/.test(main.innerText),
-		pictures: step.querySelectorAll("svg.scene, .railway, .ears, .board, .memo")
+		height: document.querySelector(".studio")?.offsetHeight ?? 0,
+		broken: /NaN|undefined|\[object|\bnull\b/.test(main.innerText),
+		pictures: step.querySelectorAll("svg.scene, .ears, .board, .memo")
 			.length,
 		narrow: [],
 		cut: [],
@@ -129,7 +130,9 @@ function look(width) {
 		if (style.hyphens !== "auto" && style.clipPath === "none")
 			for (const word of node.textContent.matchAll(/\p{L}{4,}/gu)) {
 				const range = document.createRange();
-				range.setStart(node, word.index);
+				// After a soft hyphen the first box still holds the hyphen itself.
+				const soft = node.textContent[word.index - 1] === "\u00ad" ? 1 : 0;
+				range.setStart(node, word.index + soft);
 				range.setEnd(node, word.index + word[0].length);
 				const tops = [...range.getClientRects()].map((b) => Math.round(b.top));
 				if (new Set(tops).size > 1) result.split.push(word[0]);
@@ -150,7 +153,8 @@ function look(width) {
 		if (!visible(e) || !e.textContent.trim() || "tiny" in e.dataset) continue;
 		const text = e.textContent.trim().slice(0, 30);
 		const size =
-			Number.parseFloat(getComputedStyle(e).fontSize) * e.getScreenCTM().a;
+			Number.parseFloat(getComputedStyle(e).fontSize) *
+			Math.abs(e.getScreenCTM().a);
 		const turned = Math.abs(e.getScreenCTM().b) > 0.01;
 		if (!turned && size < 13.95)
 			result.small.push(`picture ${size.toFixed(1)}px ${text}`);
@@ -183,6 +187,7 @@ export async function auditStudio({ send, evaluate, go, shot, base, root }) {
 	const views = process.env.BROWSER_QA_VIEWS?.split(",") ?? VIEWS;
 	assert.ok(ids.length > 0 && views.every((v) => VIEWS.includes(v)));
 	const rows = [];
+	const pagesAround = [];
 	for (const view of views) {
 		const theme = view.split("-")[0];
 		const width = Number(view.split("-")[1]);
@@ -192,9 +197,18 @@ export async function auditStudio({ send, evaluate, go, shot, base, root }) {
 			deviceScaleFactor: 1,
 			mobile: width === 320,
 		});
-		await evaluate(
-			`document.documentElement.dataset.theme=${JSON.stringify(theme)};document.documentElement.dataset.motion='calm'`,
-		);
+		for (const [id, hash, title] of [
+			["start", "", "Deine Schülerzeitung"],
+			["reference", "#view=reference", "Quellen & Praxis"],
+		]) {
+			await go(`${base}${hash}`, title);
+			// The address without a hash loads the page anew and drops both.
+			await evaluate(
+				`document.documentElement.dataset.theme=${JSON.stringify(theme)};document.documentElement.dataset.motion='calm'`,
+			);
+			const seen = await evaluate(`(${look})(${width})`);
+			pagesAround.push({ theme, width, id, step: "page", page: 0, ...seen });
+		}
 		for (const id of ids) {
 			const { title } = lessons.find((l) => l.id === id);
 			for (const step of width === 768 ? TABLET_STEPS : STEP_IDS) {
@@ -211,6 +225,10 @@ export async function auditStudio({ send, evaluate, go, shot, base, root }) {
 							`document.querySelectorAll('#step [data-page]')[${page}].click()`,
 						);
 					const seen = await evaluate(`(${look})(${width})`);
+					assert.equal(
+						await evaluate("document.documentElement.dataset.theme"),
+						theme,
+					);
 					rows.push({ theme, width, id, step, page, ...seen });
 					// Pictures for the reviewer: desktop light and phone dark.
 					if ((width === 1280) === (theme === "light"))
@@ -222,10 +240,11 @@ export async function auditStudio({ send, evaluate, go, shot, base, root }) {
 	await evaluate("delete document.documentElement.dataset.motion");
 	const where = (r) =>
 		`${r.theme} ${r.width}px ${r.id} ${r.step} ${r.page + 1}`;
-	const problems = rows.flatMap((r) => [
+	const problems = [...rows, ...pagesAround].flatMap((r) => [
 		...(r.overflow ? [`${where(r)}: scrolls sideways`] : []),
 		...(r.broken ? [`${where(r)}: broken text`] : []),
-		...(r.words > LIMITS.wordsAtOnce ? [`${where(r)}: ${r.words} words`] : []),
+		...(r.step !== "page" && r.words > LIMITS.wordsAtOnce
+			? [`${where(r)}: ${r.words} words`] : []),
 		...(r.step === "discover" && r.before > LIMITS.wordsBeforeAction
 			? [`${where(r)}: ${r.before} words before the first action`]
 			: []),
@@ -320,7 +339,12 @@ async function positions(ids) {
 		}
 		rows.push(row);
 	}
-	return rows;
+	// The way in must be in sight before anything is scrolled.
+	document.querySelector('[data-view="path"]')?.click();
+	await wait();
+	scrollTo(0, 0);
+	const way = seen(document.querySelector("#continue"));
+	return { way, rows };
 }
 export async function auditPositions({ send, evaluate, ids }) {
 	const problems = [];
@@ -333,9 +357,12 @@ export async function auditPositions({ send, evaluate, ids }) {
 			deviceScaleFactor: 1,
 			mobile: width < 500,
 		});
-		const rows = await evaluate(`(${positions})(${JSON.stringify(ids)})`);
+		const { way, rows } = await evaluate(
+			`(${positions})(${JSON.stringify(ids)})`,
+		);
 		const rounds = rows.flatMap((r) => r.rounds.map((x) => ({ id: r.id, ...x })));
 		const size = `${width}×${height}`;
+		if (!way) problems.push(`${size} start page: button out of sight`);
 		for (const { id, action } of rows)
 			if (!action) problems.push(`${size} ${id}: first action out of sight`);
 		for (const { id, round, start, cards, hint } of rounds) {
@@ -346,6 +373,7 @@ export async function auditPositions({ send, evaluate, ids }) {
 		}
 		summary.push({
 			size,
+			startButtonInSight: way,
 			firstActionInSight: `${rows.filter((r) => r.action).length}/${rows.length}`,
 			cardAndHintInSight: `${rounds.filter((r) => r.cards && r.hint).length}/${rounds.length}`,
 		});

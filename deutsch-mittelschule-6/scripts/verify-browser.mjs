@@ -17,12 +17,12 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { auditPositions, auditStudio } from "./audit-studio.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const STORE = "deutsch_gym5_progress_v1";
-const LISTENING = ["d5-zuhoeren", "d5-fabelhoeren"];
+const STORE = "deutsch_ms6_progress_v1";
+const LISTENING = ["d6-detektivgeschichte"];
 const out =
-	process.env.BROWSER_QA_DIR ?? mkdtempSync(join(tmpdir(), "zam-de-gym5-qa-"));
+	process.env.BROWSER_QA_DIR ?? mkdtempSync(join(tmpdir(), "zam-de-ms6-qa-"));
 mkdirSync(out, { recursive: true });
-const profile = mkdtempSync(join(tmpdir(), "zam-de-gym5-profile-"));
+const profile = mkdtempSync(join(tmpdir(), "zam-de-ms6-profile-"));
 const chrome = spawn(
 	process.env.CHROME_BIN ??
 		"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -403,10 +403,18 @@ try {
 } finally {
 	chrome.kill();
 	await closed;
-	rmSync(profile, {
-		recursive: true,
-		force: true,
-		maxRetries: 5,
-		retryDelay: 100,
-	});
+	// A helper process of Chrome may still write for a moment. A profile that
+	// cannot be removed is no finding about the app.
+	for (let attempt = 1; ; attempt++) {
+		try {
+			rmSync(profile, { recursive: true, force: true });
+			break;
+		} catch (error) {
+			if (attempt === 20) {
+				console.warn(`Temporary profile left at ${profile}: ${error.code}`);
+				break;
+			}
+			await new Promise((done) => setTimeout(done, 150));
+		}
+	}
 }
