@@ -630,8 +630,10 @@ The [Deutsch 7 Mittelschule](deutsch-mittelschule-7/) and [Deutsch 8 Mittelschul
 
 [Grade 5 geography for Bavarian Realschule](geographie-realschule-5/) is available
 with 31 lessons in five steps, each starting from a picture that reacts, seven
-learning areas and 62 linked ZAM cards. Teacher review and videos remain open;
-the app shows version 0. The [curriculum and legacy inventory](docs/geographie-5-coverage.md)
+learning areas and 62 linked ZAM cards. Three workshop goals, a quick check and
+two guided tasks earn a passport stamp. Two optional bonus tasks follow in
+the same row. Teacher review and videos remain open.
+The [curriculum and legacy inventory](docs/geographie-5-coverage.md)
 records all 30 verbatim expectations and the mapping Thomas approved on
 2026-11-14. Run locally on port 5240 or create the offline ZIP with
 `npm run package:zip`.

@@ -1,7 +1,7 @@
 // Lernbereich 5: Germany and Bavaria, from the coast to the Alps.
 import { FIND, FARMED, onBavaria, onGermany, bavaria, blank, germany, landscapes, levels, MIDDLE, parkMap, parks, REGIONS, relief, rivers, seven, themes, URBAN } from "../scenes/home";
 import type { Control, StudioLesson } from "../types";
-import { choice, mark, place, spot, tap, type } from "./make";
+import { bonusTap, bonusType, choice, mark, place, spot, tap } from "./make";
 
 const country: StudioLesson = {
 	id: "geo-deutschland",
@@ -94,17 +94,21 @@ const country: StudioLesson = {
 	],
 	tip: "Sieben sind es nur in Bayern, und zwar die Regierungsbezirke.",
 	slips: ["Sieben Regierungsbezirke hat Bayern.", "27 Staaten hat die Europäische Union."],
-	practice: {
-		1: [
-			choice("c1", "Wo in Deutschland liegt Bayern?", "im Südosten", [["im Nordwesten", "Dort liegt die Nordseeküste."], ["im Nordosten", "Dort liegt die Ostseeküste."]], "Bayern grenzt an Österreich und Tschechien.", "Denk an das Ende deiner Zugfahrt."),
-			tap("t1", "Welche *Meere* grenzen an Deutschland?", ["Nordsee", "Mittelmeer", "Ostsee"], [0, 2], "Das Mittelmeer liegt südlich der Alpen, in Südeuropa.", "Zwei tragen eine Himmelsrichtung im Namen."),
-		],
-		2: [
-			type("w1", "Berlin liegt nordöstlich von München. In welcher Richtung liegt dann München von Berlin aus?", ["Südwesten", "südwestlich", "im Südwesten", "Südwest"], "Die Gegenrichtung von Nordosten ist Südwesten."),
-			choice("c2", "Der Main fließt durch mehrere Bundesländer. Was zeigt das?", "Natürliche und politische Gliederung sind verschieden.", [["Der Main ist eine Ländergrenze.", "Er fließt über Grenzen hinweg."], ["Die Karte ist falsch.", "Flüsse halten sich nicht an Grenzen."]], "Grenzen legen Menschen fest, den Flusslauf die Natur."),
-			tap("t2", "Was gilt für *Berlin*?", ["Es ist Bundeshauptstadt.", "Es ist ein Bundesland.", "Es liegt in Bayern."], [0, 1], "Berlin hat zwei politische Aufgaben zugleich."),
-		],
-	},
+	practice: [
+		choice("c1", "Wo in Deutschland liegt Bayern?", "im Südosten", [["im Nordwesten", "Dort liegt die Nordseeküste."], ["im Nordosten", "Dort liegt die Ostseeküste."]], "Bayern grenzt an Österreich und Tschechien.", "Denk an das Ende deiner Zugfahrt."),
+		tap("t1", "Welche *Meere* grenzen an Deutschland?", ["Nordsee", "Mittelmeer", "Ostsee"], [0, 2], "Das Mittelmeer liegt südlich der Alpen, in Südeuropa.", "Zwei tragen eine Himmelsrichtung im Namen."),
+	],
+	bonus: [
+		bonusType("w1", "Berlin liegt nordöstlich von München. In welcher Richtung liegt dann München von Berlin aus?",
+			["Südwesten", "südwestlich", "im Südwesten", "Südwest"], "München liegt von Berlin aus im Südwesten. Die Gegenrichtung zu Norden ist Süden und die zu Osten ist Westen.",
+			"Stell dir den Hinweg als Pfeil vor. Drehe ihn für den Rückweg ganz um."),
+		choice("landeskarte", "Ben hat alle 16 Bundesländer beschriftet, auch Berlin. Dann schreibt er „Bundeshauptstadt“ an Berlin. Wie muss er Berlin zählen?",
+			"Einmal, als Bundesland und zugleich Bundeshauptstadt.",
+			[
+				["Zweimal, weil die Hauptstadt ein zusätzliches Gebiet bildet.", "Prüfe, welche der 16 Beschriftungen Berlin schon hat."],
+				["Gar nicht, weil Berlin als Stadt kein Bundesland sein kann.", "Kann eine Stadt in Deutschland selbst ein Bundesland sein?"],
+			], "Berlin zählt einmal. Es bleiben 16 Länder. Berlin ist selbst ein Bundesland und zugleich die Bundeshauptstadt. Beide Angaben gehören an denselben Ort."),
+	],
 	jobs: ["Beschreibe die Lage Bayerns. Welche Aufgaben haben Berlin und München?", "Zeichne Deutschland aus dem Kopf. Prüfe drei Lagen im Atlas und schreibe auf, was du verbesserst."],
 	starts: ["Bayern liegt im …", "Berlin ist …", "München ist …"],
 	topic: "Deutschland, seine Länder und ihre Lage",
@@ -205,17 +209,22 @@ const districts: StudioLesson = {
 	],
 	tip: "Du hast vorhin jeden einzeln angetippt.",
 	slips: ["16 Bundesländer hat Deutschland.", "Zähle noch einmal: allein drei heißen Franken."],
-	practice: {
-		1: [
-			choice("c1", "Welche Stadt ist Regierungssitz von *Mittelfranken*?", "Ansbach", [["Nürnberg", "Nürnberg ist größer, aber nicht der Regierungssitz."], ["Würzburg", "Würzburg gehört zu Unterfranken."]], "Die größte Stadt ist nicht immer der Regierungssitz.", "Es ist nicht die größte Stadt."),
-			tap("t1", "Welche Flüsse kommen *von Süden* zur Donau?", ["Isar", "Main", "Lech", "Inn"], [0, 2, 3], "Der Main fließt zum Rhein.", "Einer der vier gehört zum Rhein."),
-		],
-		2: [
-			choice("c2", "Luis schreibt „Regierungssitz Nürnberg“ in seine Karte. Wie prüfst du das?", "mit einer politischen Karte oder einer amtlichen Übersicht", [["mit der Einwohnerzahl", "Die Größe entscheidet nicht über den Sitz."], ["mit dem Wetterbericht", "Das Wetter weiß nichts über Verwaltung."]], "Richtig ist Ansbach. Stadtgröße und Verwaltungsaufgabe sind verschieden."),
-			type("w1", "Regensburg und Passau liegen am selben großen Fluss. An welchem?", ["Donau", "an der Donau", "die Donau"], "Die Donau verlässt Bayern bei Passau."),
-			tap("t2", "Bringe Ordnung hinein: Was ist *größer* als ein Landkreis?", ["Gemeinde", "Regierungsbezirk", "Bayern"], [1, 2], "Gemeinden liegen im Landkreis, Landkreise im Regierungsbezirk."),
-		],
-	},
+	practice: [
+		choice("c1", "Welche Stadt ist Regierungssitz von *Mittelfranken*?", "Ansbach", [["Nürnberg", "Nürnberg ist größer, aber nicht der Regierungssitz."], ["Würzburg", "Würzburg gehört zu Unterfranken."]], "Die größte Stadt ist nicht immer der Regierungssitz.", "Es ist nicht die größte Stadt."),
+		tap("t1", "Welche Flüsse kommen *von Süden* zur Donau?", ["Isar", "Main", "Lech", "Inn"], [0, 2, 3], "Der Main fließt zum Rhein.", "Einer der vier gehört zum Rhein."),
+	],
+	bonus: [
+		choice("flussfahrt", "Ein Boot folgt dem Main flussabwärts. Ein Kind zeichnet die weitere Fahrt über die Donau ein. Welche Änderung passt zur Flusskarte?",
+			"Vom Main geht es über den Rhein Richtung Nordsee.",
+			[
+				["Vom Main geht es über die Isar zur Donau.", "Die Isar fließt vom Süden zur Donau. Wohin fließt der Main?"],
+				["Vom Main geht es über den Inn zur Donau.", "Der Inn kommt aus dem Süden. Er nimmt den Main nicht auf."],
+			], "Der Main mündet in den Rhein. Flussabwärts geht es also über den Rhein Richtung Nordsee. Die Isar und der Inn gehören zum Flusssystem der Donau."),
+		bonusTap("amt", "Im Reisetagebuch fehlen die Städte. Welche zwei Zeilen verbinden den Regierungssitz mit dem richtigen Bezirk und Fluss?",
+			["Unterfranken – Würzburg am Main", "Oberpfalz – Regensburg am Main", "Oberbayern – Würzburg am Main", "Oberpfalz – Regensburg an der Donau", "Unterfranken – Würzburg an der Donau"],
+			[0, 3], "Würzburg am Main ist der Regierungssitz von Unterfranken. Regensburg an der Donau ist der Sitz der Oberpfalz. Zu Oberbayern gehört München.",
+			"Prüfe zuerst die Bezirke. Suche dann auf der Karte den Fluss bei jeder Stadt."),
+	],
 	jobs: ["Ordne München, Regensburg und Würzburg ihrem Bezirk zu. Nenne dazu zwei Flüsse.", "Luis setzt Nürnberg als Regierungssitz ein. Wie prüfst und verbesserst du das?"],
 	starts: ["München gehört zu …", "Regensburg liegt an …", "Würzburg liegt am …"],
 	topic: "Die sieben Bezirke und große Flüsse",
@@ -303,17 +312,21 @@ const ladder: StudioLesson = {
 	],
 	tip: "Dort beginnt Malins Reise.",
 	slips: ["Das Alpenvorland liegt weit im Süden.", "Die Alpen liegen am Südrand, fern von den Küsten."],
-	practice: {
-		1: [
-			choice("c1", "Zu welcher Großlandschaft gehört der *Harz*?", "zu den Mittelgebirgen", [["zu den Alpen", "Die Alpen liegen ganz im Süden."], ["zum Tiefland", "Der Harz ist ein Gebirge."]], "Der Harz liegt in der Mitte Deutschlands.", "Es war Malins zweite Station."),
-			tap("t1", "Was ist typisch für das *Alpenvorland*?", ["Seen", "Hügel", "Meeresküste", "von Gletschern geformt"], [0, 1, 3], "Die Küste liegt weit im Norden.", "Es liegt vor den Bergen, nicht am Meer."),
-		],
-		2: [
-			choice("c2", "Ein Schnitt steigt als gerade Rampe von der Küste zur Zugspitze an. Was fehlt?", "Täler, Becken und einzelne Gebirge", [["nichts, so sieht Deutschland aus", "Im Mittelgebirge geht es auf und ab."], ["das Meer im Süden", "Im Süden liegen die Alpen."]], "Schon zwischen Harz und Alpen liegen viele Täler."),
-			choice("c3", "Du fährst von Hamburg nach Hannover. Was siehst du vor allem?", "weites, meist flaches Land", [["steile Schneegipfel", "Die stehen in den Alpen."], ["große Gletscherseen vor den Bergen", "Die liegen im Alpenvorland."]], "Beide Städte liegen im Norddeutschen Tiefland."),
-			tap("t2", "Welche Aussagen sind *zu einfach*?", ["Nach Süden wird jeder Ort höher.", "Im Tiefland gibt es auch Hügel.", "Landschaften enden an geraden Linien."], [0, 2], "Täler und Übergänge machen es komplizierter."),
-		],
-	},
+	practice: [
+		choice("c1", "Zu welcher Großlandschaft gehört der *Harz*?", "zu den Mittelgebirgen", [["zu den Alpen", "Die Alpen liegen ganz im Süden."], ["zum Tiefland", "Der Harz ist ein Gebirge."]], "Der Harz liegt in der Mitte Deutschlands.", "Es war Malins zweite Station."),
+		tap("t1", "Was ist typisch für das *Alpenvorland*?", ["Seen", "Hügel", "Meeresküste", "von Gletschern geformt"], [0, 1, 3], "Die Küste liegt weit im Norden.", "Es liegt vor den Bergen, nicht am Meer."),
+	],
+	bonus: [
+		bonusType("rueckfahrt", "Malin besucht die vier Stationen aus „Entdecken“ in umgekehrter Reihenfolge. Von der Zugspitze geht es über München nach Hamburg. Welches Gebirge fehlt zwischen Alpenvorland und Tiefland?",
+			["Harz", "der Harz", "im Harz"], "Der Harz ist die fehlende Station im Mittelgebirgsraum. Von München im Alpenvorland geht es nach Norden durch den Harz und weiter nach Hamburg ins Tiefland.",
+			"Gehe die Großlandschaften diesmal vom Süden nach Norden durch."),
+		choice("hoehenprofil", "Auf einer Reise nach Süden zeigt das Höhenprofil mitten im Mittelgebirge einen tiefen Einschnitt. Was lässt sich daraus schließen?",
+			"Das kann ein Tal innerhalb des Mittelgebirges sein.",
+			[
+				["Hier beginnt wieder das Norddeutsche Tiefland.", "Eine einzelne tiefe Stelle verrät noch keine neue Großlandschaft."],
+				["Das Profil ist verkehrt herum, denn Richtung Alpen steigt jeder Weg an.", "Denke an Berge und Täler auf dem Weg nach Süden."],
+			], "Ein Tal innerhalb des Mittelgebirges kann den Einschnitt erklären. Eine Großlandschaft umfasst unterschiedlich hohe Stellen."),
+	],
 	jobs: ["Beschreibe die vier Großlandschaften von Norden nach Süden. Nenne je ein Beispiel.", "Ein Schnitt steigt wie eine gerade Rampe an. Was fehlt?"],
 	starts: ["Im Norden liegt …", "Danach folgen …", "Ganz im Süden …"],
 	topic: "Vier Landschaften von Norden nach Süden",
@@ -411,17 +424,22 @@ const layers: StudioLesson = {
 	],
 	tip: "Es sind fünf Dinge. Drei davon sind: Thema, Raum, Datum.",
 	slips: ["Eine schöne Farbe macht Karten nicht vergleichbar.", "Die Zahl der Namen sagt nichts über den Inhalt."],
-	practice: {
-		1: [
-			choice("c1", "Was zeigt eine *thematische Karte*?", "ausgewählte Sachverhalte zu einem Thema", [["alles, was es in einem Raum gibt", "Keine Karte zeigt alles."], ["nur Höhen und Flüsse", "Das macht eine physische Karte."]], "Zum Beispiel Siedlung oder Landwirtschaft.", "Es steckt im Namen."),
-			tap("t1", "Welche Räume sind auf der Karte *Landwirtschaft* markiert?", ["Allgäu", "Ruhrgebiet", "Magdeburger Börde"], [0, 2], "Das Ruhrgebiet steht auf der Karte Siedlung.", "Denk an Kuh und Ähre."),
-		],
-		2: [
-			choice("c2", "Eine alte Karte hat andere Farbklassen als die neue. Ein Gebiet ist jetzt dunkler. Was gilt?", "Vielleicht hat sich nur die Einteilung geändert.", [["Dort leben jetzt sicher mehr Menschen.", "Das weißt du erst nach dem Blick in beide Legenden."], ["Die alte Karte war falsch.", "Sie kann für ihre Zeit richtig sein."]], "Vergleiche Datum, Gebiet und Farbklassen, bevor du von Wandel sprichst."),
-			choice("c3", "Neben München ist auf der Karte Landwirtschaft kein Zeichen. Was schließt du?", "Die Karte zeigt nur Beispiele, dort kann es trotzdem Höfe geben.", [["Dort gibt es keinen einzigen Hof.", "Ein fehlendes Zeichen beweist das nicht."], ["Die Karte ist kaputt.", "Jede Karte wählt aus."]], "Jede thematische Karte trifft eine Auswahl."),
-			tap("t2", "Welche Sätze sind *Vermutungen*?", ["Der Boden könnte dort besonders gut sein.", "Die Karte zeigt sechs Stadtregionen.", "Wahrscheinlich half die Nähe zum Fluss."], [0, 2], "„Könnte“ und „wahrscheinlich“ zeigen: Das muss man noch prüfen."),
-		],
-	},
+	practice: [
+		choice("c1", "Was zeigt eine *thematische Karte*?", "ausgewählte Sachverhalte zu einem Thema", [["alles, was es in einem Raum gibt", "Keine Karte zeigt alles."], ["nur Höhen und Flüsse", "Das macht eine physische Karte."]], "Zum Beispiel Siedlung oder Landwirtschaft.", "Es steckt im Namen."),
+		tap("t1", "Welche Räume sind auf der Karte *Landwirtschaft* markiert?", ["Allgäu", "Ruhrgebiet", "Magdeburger Börde"], [0, 2], "Das Ruhrgebiet steht auf der Karte Siedlung.", "Denk an Kuh und Ähre."),
+	],
+	bonus: [
+		choice("c2", "Eine alte Karte hat andere Farbklassen als die neue. Ein Gebiet ist jetzt dunkler. Was gilt?",
+			"Vielleicht hat sich nur die Einteilung geändert.",
+			[
+				["Dort leben jetzt sicher mehr Menschen.", "Das weißt du erst nach dem Blick in beide Legenden."],
+				["Die alte Karte war falsch.", "Sie kann für ihre Zeit richtig sein."],
+			], "Vielleicht hat sich nur die Einteilung geändert. Derselbe Wert kann mit neuen Farbklassen dunkler aussehen. Vergleiche beide Legenden."),
+		bonusTap("beobachtung", "Auf der Karte siehst du viele Stadtzeichen im Ruhrgebiet und Weiden im Allgäu. Welche beiden Sätze brauchen *zusätzliche Belege*?",
+			["Im Ruhrgebiet liegen viele Stadtzeichen dicht zusammen.", "Wegen der Arbeitsplätze zogen Menschen ins Ruhrgebiet.", "Im Allgäu sind Weiden eingezeichnet.", "Das Klima erklärt die Weiden im Allgäu."],
+			[1, 3], "Arbeitsplätze als Grund für den Zuzug und Klima als Grund für die Weiden brauchen zusätzliche Belege. Die Zeichen zeigen die Verteilung, aber keine Ursachen.",
+			"Welche Sätze erklären, warum etwas dort vorkommt? Wo beschreibst du nur, was du siehst?"),
+	],
 	jobs: ["Vergleiche die Karten Siedlung und Landwirtschaft: Welches Muster zeigt jede?", "Eine neue und eine alte Karte haben andere Farbklassen. Wie vermeidest du einen Fehler?"],
 	starts: ["Die Karte Siedlung zeigt …", "Die Karte Landwirtschaft …", "Beide zeigen nur …"],
 	topic: "Zwei Karten lesen und vergleichen",
@@ -510,17 +528,22 @@ const kept: StudioLesson = {
 	],
 	tip: "Denk an die umgestürzten Bäume, die liegen bleiben.",
 	slips: ["Bebauen ist das Gegenteil von Schützen.", "Die Regeln unterscheiden sich von Park zu Park."],
-	practice: {
-		1: [
-			choice("c1", "Warum bleiben im Nationalpark tote Bäume liegen?", "Sie sind Lebensraum für viele Arten.", [["Niemand hat Zeit zum Aufräumen.", "Es ist Absicht."], ["Sie werden später verkauft.", "Das Holz bleibt im Wald."]], "Käfer, Pilze und Spechte leben vom Totholz.", "Wer wohnt darin?"),
-			tap("t1", "Was passt zum *Wattenmeer*?", ["Ebbe und Flut", "Nordseeküste", "Bergwald", "Seehunde"], [0, 1, 3], "Bergwald gibt es im Bayerischen Wald.", "Suche alles, was mit dem Meer zu tun hat."),
-		],
-		2: [
-			choice("c2", "Du planst eine Wanderung im Schutzgebiet. Was machst du zuerst?", "Ich lese die Regeln für genau dieses Gebiet.", [["Ich gehe los: Überall gelten dieselben Regeln.", "Regeln unterscheiden sich örtlich."], ["Ich bleibe zu Hause: Betreten ist immer verboten.", "Viele Gebiete darfst du auf Wegen betreten."]], "Die Regeln stehen auf Tafeln und bei der zuständigen Stelle."),
-			choice("c3", "Leonie sagt: „Der Wald sieht unordentlich aus, da muss man aufräumen.“ Was antwortest du im Nationalpark?", "Hier soll sich die Natur selbst entwickeln.", [["Stimmt, tote Bäume sind Abfall.", "Sie sind Lebensraum."], ["Stimmt, man sollte einen Parkplatz bauen.", "Das widerspricht dem Schutzziel."]], "Was für uns unordentlich wirkt, ist für viele Arten ein Zuhause."),
-			tap("t2", "Welche Belege brauchst du für deine Vorstellung?", ["eine amtliche Karte", "die Schutzkategorie", "ein Gerücht vom Schulhof", "eine Erklärung der zuständigen Stelle"], [0, 1, 3], "Verlässliche Quellen machen deinen Steckbrief glaubwürdig."),
-		],
-	},
+	practice: [
+		choice("c1", "Warum bleiben im Nationalpark tote Bäume liegen?", "Sie sind Lebensraum für viele Arten.", [["Niemand hat Zeit zum Aufräumen.", "Es ist Absicht."], ["Sie werden später verkauft.", "Das Holz bleibt im Wald."]], "Käfer, Pilze und Spechte leben vom Totholz.", "Wer wohnt darin?"),
+		tap("t1", "Was passt zum *Wattenmeer*?", ["Ebbe und Flut", "Nordseeküste", "Bergwald", "Seehunde"], [0, 1, 3], "Bergwald gibt es im Bayerischen Wald.", "Suche alles, was mit dem Meer zu tun hat."),
+	],
+	bonus: [
+		choice("brutplatz", "Ein Schild nennt als Ziel den Schutz eines seltenen Vogels und seines Brutplatzes. Welche Begründung passt am besten zu einem Naturschutzgebiet?",
+			"Eine bestimmte Art und ihr Lebensraum sollen erhalten bleiben.",
+			[
+				["Vor allem das typische Aussehen der Landschaft soll erhalten bleiben.", "Das ist der Schwerpunkt eines Landschaftsschutzgebiets. Was nennt das Schild?"],
+				["Die Natur soll sich auf großer Fläche möglichst selbst entwickeln.", "Das ist die Leitidee eines Nationalparks. Welches konkrete Ziel nennt das Schild?"],
+			], "Hier geht es um eine bestimmte Art und ihren Lebensraum, den Vogel und seinen Brutplatz. Genau dieses Ziel nennt das Schild."),
+		bonusTap("wegegebot", "Am Eingang steht „Bleibt auf den Wegen. Lasst Totholz liegen.“ Welche zwei Pläne halten beide Regeln ein?",
+			["Vom Weg aus einen Pilz am Stamm zeichnen", "Für ein Foto kurz neben den Weg treten", "Einen losen toten Ast als Andenken mitnehmen", "Auf dem Weg bleiben und Spechte beobachten"],
+			[0, 3], "Vom Weg aus zeichnen und auf dem Weg Spechte beobachten lassen das Totholz als Lebensraum liegen. Für das Foto würdest du den Weg verlassen, beim Sammeln Holz entfernen.",
+			"Prüfe für jeden Plan den Standort und was mit dem Holz passiert."),
+	],
 	jobs: ["Vergleiche den Bayerischen Wald und das Wattenmeer: Lage und Schutzgrund.", "Plane eine kurze Vorstellung eines Schutzgebiets in deiner Nähe. Welche Belege brauchst du?"],
 	starts: ["Der Bayerische Wald liegt …", "Das Wattenmeer ist …", "Beide sind geschützt, weil …"],
 	topic: "Warum wir Landschaften schützen",

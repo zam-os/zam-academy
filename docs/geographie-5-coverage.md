@@ -1,6 +1,6 @@
 # Grade 5 Realschule geography: curriculum and legacy inventory
 
-The package `geographie-realschule-5/` has 31 lessons and 62 cards. Thomas authorized its publication on 2026-11-14. Teacher review and videos remain open. Since version 0.1 the lessons run in the five-step form of the [Grade 5 upgrade](plans/2026-12-24-grade-5-upgrade-concept.md); progress keys, identifiers, source inventory and curriculum bindings are those of version 0.0.
+The package `geographie-realschule-5/` has 31 lessons and 62 cards. Thomas authorized its publication on 2026-11-14. Teacher review and videos remain open. The five steps of the [Grade 5 upgrade](plans/2026-12-24-grade-5-upgrade-concept.md) have been in place since version 0.1. Version 0.2 keeps lesson and card identifiers, sources and curriculum bindings.
 
 ## Official curriculum check
 
@@ -14,13 +14,21 @@ The current Geography 8 and 9 Academy packages were inspected as neighbours and 
 
 ## Teaching scope and limits
 
-The area lesson counts are 4, 5, 6, 5, 5, 3 and 3. Every lesson has a full text with a worked example, a quick check, three workshop rounds, tasks on two levels and two writing tasks with a model and criteria.
+The area lesson counts are 4, 5, 6, 5, 5, 3 and 3. Every lesson has a full text with a worked example, a quick check, three workshop rounds, two guided tasks, two optional bonus tasks and two writing prompts with models and criteria.
 
 Printed or digital atlas lookup, learner-drawn sketches, research into a real mission, real local observation, an accompanied school-town excursion, a conservation action and actual presentations cannot be completed by an offline app. Their coverage rows are marked `supported`. Applying the invented human-impact case to the learner's own environment is also supported classroom work. The research notebook of area 7 checks required text, plausible dates and two different ordinary web addresses; it neither fetches those addresses nor verifies source independence, factual accuracy, the learner's judgment or a presentation.
 
 The maps of the world, Germany and Bavaria are equirectangular and come from Natural Earth 5.1.1. Since version 0.1 the map of Germany shows the 16 federal states and the map of Bavaria its seven districts. Natural Earth holds no district boundaries, so these lines are a simplified sketch of the package, like the edges of the large landscapes and the plate boundaries. A test checks that a list of Bavarian towns falls into the right district. The two thematic maps mark selected city regions and agricultural examples; the texts say that a missing sign never means an empty region. Provenance and hashes are in `src/data/NOTICE.md`.
 
 Every displayed source was fetched and its actual title read. The initial LfU page was only an HTML redirect, so the final geological overview is linked. Candidate government and Wadden Sea URLs that returned errors were omitted. Teacher videos are absent, following the separate-video-step convention.
+
+## One row of tasks in version 0.2
+
+In each of the 31 lessons, the quick check and two guided tasks follow the three workshop goals. Finishing the workshop and all three required tasks earns a passport stamp. Learners can skip the two bonus tasks and go straight to the writing desk. Both drafts remain available, with the original second prompt offered as a voluntary second text.
+
+Of the 62 bonus questions, 10 keep their question and answer from version 0.1 and 52 have new identifiers. Learners can, for example, use an atlas grid to locate a hut or compare two height profiles to distinguish height from steepness. Help appears after an incorrect answer. The tests in `tests/bonus.test.ts` derive 17 answers from prompts or lesson material and use a hand-written key for the other 45.
+
+The path, task row and passport share the same completion rules. A complete earlier set still satisfies the required tasks. Partial answers still count towards their star. A new bonus answer cannot finish an earlier set. Both versions use the same local storage entry.
 
 ## Form of the lessons since version 0.1
 
@@ -31,7 +39,7 @@ Version 0.1 (2026-12-25, rank 12 of the [Grade 5 upgrade](plans/2026-12-24-grade
 - The erosion lesson now locates similar processes on a world map (Grand Canyon, Nile delta, dunes in the Sahara), as the curriculum asks. Version 0.0 only mentioned rivers on other continents.
 - The old drawings, the six model families and the single workshops became the reacting pictures and the 93 rounds. The research notebook of area 7 stays; it is now a voluntary part of „Zeigen“ and no longer a condition for finishing a lesson.
 - Quick checks, writing tasks, models, key rules, sources, lesson ids, links, cards and the mapping are unchanged. Five full texts name the new maps instead of the old models. In `coverage.json` only `evidence` texts changed.
-- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its Level 1 star, and drafts and the notebook stay.
+- A lesson completed in version 0.0 keeps its workshop and task stars. Learners keep their drafts and notebook.
 
 ## Legacy snapshots and approved mapping
 
