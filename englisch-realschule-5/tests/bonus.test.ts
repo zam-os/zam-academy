@@ -5,8 +5,10 @@ import {
 	completion,
 	freshProgress,
 	isComplete,
+	mergeProgress,
 	parseProgress,
 	recordTask,
+	setPartnerListening,
 	writingKey,
 } from "../src/storage/progress";
 import { STUDIO, studioLesson } from "../src/studio/content";
@@ -14,6 +16,7 @@ import { solves } from "../src/studio/engine";
 import { plain } from "../src/studio/rich";
 import {
 	BONUS_TASKS,
+	bonusKey,
 	bonusPages,
 	bonusSolved,
 	bonusTasks,
@@ -134,7 +137,7 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		expect(CURRENCY_OF_CITY[city]).toBeTruthy();
 		expect(onlyOption(c, (o) => o === CURRENCY_OF_CITY[city])).toBe(c.answer);
 	},
-	"e5-uk-ireland-map:t2": (task) => {
+	"e5-uk-ireland-map:b1": (task) => {
 		const tap = task as TapTask;
 		const country = /live in ([A-Z][a-z]+)\?/.exec(clean(tap.question))?.[1] ?? "";
 		expect(country).toBeTruthy();
@@ -154,11 +157,14 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		for (const other of words.filter((w) => w !== first))
 			expect(solves(t, other)).toBe(false);
 	},
-	"e5-dictionary-skills:t3": (task) => {
+	"e5-dictionary-skills:b1": (task) => {
 		const tap = task as TapTask;
+		const targetWord = /\*([a-z]+)\*/.exec(task.question)?.[1] ?? "";
+		expect(targetWord).toBe("watch");
+		expect(clean(tap.question)).toContain("Verb");
 		const verbIdx = matchingIndices(
 			tap,
-			(seg, i) => seg === "watch" && tap.segments[i - 1] === "can",
+			(seg, i) => seg === targetWord && /^(can|must|should|will|do|does|did)$/i.test(tap.segments[i - 1] ?? ""),
 		);
 		expect(verbIdx).toEqual(tap.answers);
 	},
@@ -342,8 +348,18 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"e5-digital-media-habits:t1": (task) => {
 		const c = task as ChoiceTask;
+		const adv = /\*([a-z]+)\*/.exec(task.question)?.[1] ?? "";
+		expect(adv).toBeTruthy();
+		// Subject pronoun + frequency adverb + full verb (not be) + object.
 		expect(
-			onlyOption(c, (o) => /^She often watches\b/.test(o)),
+			onlyOption(c, (o) => {
+				const words = o.replace(/\.$/, "").split(/\s+/);
+				return (
+					SUBJECT_PRONOUNS.has(words[0]) &&
+					words[1] === adv &&
+					!/^(am|is|are)$/i.test(words[2] ?? "")
+				);
+			}),
 		).toBe(c.answer);
 	},
 	"e5-digital-media-habits:t4": (task) => {
@@ -404,15 +420,23 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	// forms.ts
 	"e5-to-be:t1": (task) => {
 		const c = task as ChoiceTask;
+		// Question starts with inverted be-form agreeing with singular subject ("your sister").
 		expect(
-			onlyOption(c, (o) => /^Is your sister\b.*\?$/.test(o)),
+			onlyOption(c, (o) => {
+				const m = /^(Am|Is|Are)\s+your\s+([a-z]+)\b.*\?$/.exec(o);
+				if (!m) return false;
+				const pluralNoun = m[2].endsWith("s");
+				return pluralNoun ? m[1] === "Are" : m[1] === "Is";
+			}),
 		).toBe(c.answer);
 	},
 	"e5-to-be:b1": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /\bparents is\b/.test(seg) || /Yes, \w+’re\.$/.test(seg),
+			(seg) =>
+				/\bMy [a-z]+s is\b/.test(seg) ||
+				/\bYes, (?:I’m|you’re|he’s|she’s|it’s|we’re|they’re)\.$/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
@@ -420,7 +444,9 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /\bThe dog have got\b/.test(seg) || /Yes, I have got\.$/.test(seg),
+			(seg) =>
+				/\bThe [a-z]+(?<!s) have got\b/.test(seg) ||
+				/\b(?:Yes|No), \w+ (?:have|has|haven’t|hasn’t) got\.$/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
@@ -508,8 +534,9 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		expect(clean(c.question)).toMatch(/^Were you\b/);
 		expect(onlyOption(c, (o) => o === "No, I wasn’t.")).toBe(c.answer);
 	},
-	"e5-simple-past-was-were:t3": (task) => {
+	"e5-simple-past-was-were:b1": (task) => {
 		const tap = task as TapTask;
+		expect(clean(tap.question)).toContain("Zeitangabe");
 		const past = matchingIndices(tap, (seg) => /\b(ago|yesterday|last)\b/i.test(seg));
 		expect(past).toEqual(tap.answers);
 	},
@@ -554,14 +581,29 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"e5-word-order-linking:t1": (task) => {
 		const c = task as ChoiceTask;
+		// Fronted time phrase followed immediately by S-V-O (subject pronoun before verb, no time splitting V and O).
 		expect(
-			onlyOption(c, (o) => /^In the morning I drink cocoa\.$/.test(o)),
+			onlyOption(c, (o) => {
+				const rest = o.replace(/^In the morning\s+/, "");
+				if (rest === o) return false;
+				const words = rest.replace(/\.$/, "").split(/\s+/);
+				return SUBJECT_PRONOUNS.has(words[0]) && words.length === 3;
+			}),
 		).toBe(c.answer);
 	},
 	"e5-word-order-linking:t4": (task) => {
 		const c = task as ChoiceTask;
+		// Clause after "because" keeps English S-V order: subject pronoun directly before finite verb (not verb-first or verb-final).
+		const lowerSubjects = new Set([...SUBJECT_PRONOUNS].map((s) => s.toLowerCase()));
 		expect(
-			onlyOption(c, (o) => /\bbecause he got up early\.$/.test(o)),
+			onlyOption(c, (o) => {
+				const after = o.split(/\bbecause\s+/)[1]?.replace(/\.$/, "") ?? "";
+				const words = after.split(/\s+/);
+				return (
+					lowerSubjects.has(words[0]?.toLowerCase() ?? "") &&
+					/^(got|went|is|was|played|ate)$/i.test(words[1] ?? "")
+				);
+			}),
 		).toBe(c.answer);
 	},
 	"e5-pronunciation-ipa:t2": (task) => {
@@ -645,8 +687,8 @@ const HAND_CHECKED: Record<string, string | number[]> = {
 };
 
 /** Exact kept (t1..t4) vs newly written (b1/b2) bonus IDs across all 43 lessons. */
-const KEPT_COUNT = 65;
-const NEW_COUNT = 21;
+const KEPT_COUNT = 62;
+const NEW_COUNT = 24;
 
 describe("bonus tasks: quality rules and independent verification", () => {
 	it("gives every lesson exactly two bonus tasks without tips and pins kept vs new IDs", () => {
@@ -733,7 +775,7 @@ describe("bonus tasks: quality rules and independent verification", () => {
 	);
 });
 
-describe("legacy progress protection (all rules of Punkt 5)", () => {
+describe("legacy progress protection (AGENTS.md section 3)", () => {
 	// One lesson of each migration pattern:
 	// - both kept: e5-timetable-numbers (t3, t4)
 	// - one kept, one new: e5-hello-uk (t1, b1)
@@ -849,6 +891,95 @@ describe("legacy progress protection (all rules of Punkt 5)", () => {
 			expect(p.drafts[key2]).toBe(lesson.tasks[2].model);
 		}
 	});
+
+	it("keeps listening lessons finished with all three stars only once listening evidence is present", () => {
+		for (const id of [
+			"e5-classroom-phrases",
+			"e5-family-listening",
+			"e5-holiday-listening",
+		]) {
+			const lesson = findLesson(id)!;
+			const old = {
+				...freshProgress(),
+				level: 2,
+				goals: [1, 2, 3].map((g) => `${id}:${g}`),
+				solved: LEGACY_LEVEL2_IDS.map((tid) => solvedKey(id, 2, tid)),
+			};
+			const withoutListening = parseProgress(JSON.stringify(old));
+			expect(starsOf(withoutListening, lesson)).toEqual([true, true, true]);
+			expect(isComplete(withoutListening, id)).toBe(false);
+			setPartnerListening(withoutListening, id, true);
+			expect(isComplete(withoutListening, id)).toBe(true);
+		}
+	});
+
+	it.each([bothKept, oneKept, bothNew])(
+		"never turns partial legacy level 2 + bonus answers into complete across two tabs: $id",
+		(lesson) => {
+			const baseline = freshProgress();
+			// Tab A has partial legacy level 2 (e.g. t1, t2) directly in memory or storage.
+			const tabA = {
+				...freshProgress(),
+				goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+				solved: ["t1", "t2"].map((tid) => solvedKey(lesson.id, 2, tid)),
+			};
+			// Tab B solves both bonus tasks in the dedicated :bonus: namespace (or even holds raw t3, t4).
+			const tabB = {
+				...freshProgress(),
+				goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+				solved: [] as string[],
+			};
+			for (const page of bonusPages(lesson)) recordTask(tabB, lesson, page);
+			expect(
+				tabB.solved.every((k) => k.startsWith(`${lesson.id}:bonus:`)),
+			).toBe(true);
+
+			// Merging tabA and tabB in either direction must never mint :2:legacy.
+			for (const merged of [
+				mergeProgress(tabA, tabB, baseline),
+				mergeProgress(tabB, tabA, baseline),
+				mergeProgress(
+					tabA,
+					{
+						...tabB,
+						solved: ["t3", "t4"].map((tid) => solvedKey(lesson.id, 2, tid)),
+					},
+					baseline,
+				),
+			]) {
+				expect(merged.solved).not.toContain(
+					solvedKey(lesson.id, 2, LEGACY_LEVEL2_KEY),
+				);
+				expect(tasksSolved(merged, lesson)).toBe(false);
+				expect(isComplete(merged, lesson.id)).toBe(false);
+				// Even reloading what a mixed v0.1+v0.2 merge wrote cannot falsely complete it.
+				const reloaded = parseProgress(
+					JSON.stringify({
+						...tabA,
+						solved: [...tabA.solved, ...tabB.solved],
+					}),
+				);
+				expect(tasksSolved(reloaded, lesson)).toBe(false);
+				expect(isComplete(reloaded, lesson.id)).toBe(false);
+			}
+			// By contrast, full legacy level 2 from one tab survives mergeProgress intact.
+			const fullTab = {
+				...freshProgress(),
+				goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+				solved: LEGACY_LEVEL2_IDS.map((tid) => solvedKey(lesson.id, 2, tid)),
+			};
+			const kept = mergeProgress(fullTab, freshProgress(), baseline);
+			expect(kept.solved).toContain(solvedKey(lesson.id, 2, LEGACY_LEVEL2_KEY));
+			expect(tasksSolved(kept, lesson)).toBe(true);
+			expect(bonusSolved(kept, lesson)).toBe(true);
+			expect(isComplete(kept, lesson.id)).toBe(true);
+			expect(
+				bonusTasks(lesson)
+					.filter((b) => b.id.startsWith("t"))
+					.every((b) => kept.solved.includes(bonusKey(lesson.id, b.id))),
+			).toBe(true);
+		},
+	);
 
 	it("opens legacy &level=1 and &level=2 links cleanly without preserving level", () => {
 		for (const lesson of LESSONS) {

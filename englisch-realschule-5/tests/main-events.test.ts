@@ -338,6 +338,63 @@ describe("Actual page event handlers", () => {
 		expect(text).toContain("Bonusaufgaben");
 		expect(text).not.toMatch(/Level\s*[12]|zwei Stufen/i);
 	});
+	it("shows no missing goals in #row-note for lessons completed under the pre-studio before rule", async () => {
+		const lesson = lessonOf("e5-to-be");
+		const key = writingKey(lesson.id, 1);
+		const preStudio = {
+			...freshProgress(),
+			quizDone: [lesson.id],
+			practiceDone: [lesson.id],
+			drafts: { [key]: lesson.tasks[1].model },
+			writingDone: [key],
+			goals: [],
+			solved: [],
+		};
+		const app = await openApp(at(lesson, "practice"), preStudio);
+		expect(app.get("#row-note").textContent).toContain("Deine Postkarte ist fertig.");
+		expect(app.get("#row-note").textContent).not.toContain("Werkstatt");
+	});
+	it("updates #card immediately when a confirmed writing draft is edited", async () => {
+		const lesson = lessonOf("e5-creative-writing");
+		const key = writingKey(lesson.id, 1);
+		const initial = {
+			...freshProgress(),
+			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+			quizDone: [lesson.id],
+			practiceDone: [lesson.id],
+			drafts: { [key]: lesson.tasks[1].model },
+			writingDone: [key],
+		};
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(app.all(".postcard")).toHaveLength(1);
+		app.get("#draft").enter("Changed draft that needs a new comparison.");
+		await app.settled();
+		expect(app.all(".postcard")).toHaveLength(0);
+		expect(app.get("#card").textContent).toContain("dein Text mit Vergleich");
+	});
+	it("re-renders and forgets cached workshop rounds on a cross-tab reset while in a lesson", async () => {
+		const lesson = lessonOf("e5-to-be");
+		const initial = {
+			...freshProgress(),
+			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+			quizDone: [lesson.id],
+			practiceDone: [lesson.id],
+			drafts: { [writingKey(lesson.id, 1)]: "My own text before reset." },
+		};
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(app.stars()).toEqual([true, true, false]);
+		expect(app.all(".postcard")).toHaveLength(1);
+		const wiped = { ...freshProgress(), resetAt: Date.now() + 1000 };
+		app.stored.set(STORAGE_KEY, JSON.stringify(wiped));
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		expect(app.stars()).toEqual([false, false, false]);
+		app.step("show");
+		expect(app.all(".postcard")).toHaveLength(0);
+		expect(app.get("#draft").value).toBe("");
+		expect(app.get("#writing-status").textContent).not.toContain("anderen Tab");
+	});
 	it("deletes texts and stars on reset", async () => {
 		const lesson = LESSONS[0];
 		const initial = freshProgress();

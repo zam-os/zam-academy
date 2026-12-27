@@ -287,7 +287,7 @@ const places: StudioLesson = {
 		type(
 			"t2",
 			"Ergänze: *The train leaves at 8.00, and it’s 8.00 now. The train is ___ time.*",
-			["on"],
+			["on", "on time"],
 			"Pünktlich genau nach Fahrplan heißt *on time* (*in time* wäre „rechtzeitig vor Beginn“).",
 		),
 		tap(

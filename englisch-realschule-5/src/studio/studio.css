@@ -1841,27 +1841,6 @@ main summary {
 	#bonus-note {
 		margin-top: 0.8rem;
 	}
-	.stepper button {
-		flex-direction: column;
-		gap: 0.1rem;
-		font-size: 0.875rem;
-	}
-	.stepper button:not([aria-current]) span {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip-path: inset(50%);
-	}
-	.stepper {
-		grid-template-columns: repeat(5, auto);
-	}
-	.stepper button {
-		position: relative;
-	}
-	.stepper [aria-current] span {
-		white-space: nowrap;
-	}
 	/* "Zur Karte" already leads back; the lesson gets the height. */
 	body:has(.studio) :is(.header nav, #zam) {
 		display: none;
@@ -1975,5 +1954,26 @@ main summary {
 	}
 	.bars i {
 		width: 5px;
+	}
+}
+@media (max-width: 740px) {
+	.stepper {
+		grid-template-columns: repeat(5, auto);
+	}
+	.stepper button {
+		position: relative;
+		flex-direction: column;
+		gap: 0.1rem;
+		font-size: 0.875rem;
+	}
+	.stepper button:not([aria-current]) span {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+	.stepper [aria-current] span {
+		white-space: nowrap;
 	}
 }

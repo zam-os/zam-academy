@@ -1018,7 +1018,7 @@ const progressive: StudioLesson = {
 			"*We are meeting Tom at three o’clock tomorrow.* Was bedeutet das?",
 			"~Wir sind morgen mit Tom verabredet.",
 			[
-				["~Wir treffen Tom jetzt gerade.", "Achte auf das Zeitwort am Ende."],
+				["~Wir treffen Tom jetzt gerade.", "Achte auf die Zeitangabe am Ende."],
 				["~Wir haben Tom gestern getroffen.", "*Tomorrow* heißt morgen."],
 			],
 			"Mit *tomorrow* zeigt das *present progressive* eine feste Verabredung für morgen: „Wir sind morgen mit Tom verabredet.“",

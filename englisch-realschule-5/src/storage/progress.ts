@@ -2,6 +2,7 @@ import { CORE_LESSONS, LESSONS } from "../curriculum";
 import { canReview } from "../practice";
 import { studioLesson } from "../studio/content";
 import {
+	bonusKey,
 	bonusTasks,
 	goalKey,
 	isBonus,
@@ -32,7 +33,7 @@ export interface Progress {
 	goals: string[];
 	/**
 	 * Solved practice tasks: "lesson:1:short-0" to "lesson:1:short-2" are the
-	 * required tasks with a tip, "lesson:2:<id>" the bonus tasks. A marker
+	 * required tasks with a tip, "lesson:bonus:<id>" the bonus tasks. A marker
 	 * "lesson:2:legacy" stands for a finished level 2 of an older version.
 	 */
 	solved: string[];
@@ -51,16 +52,17 @@ const listeningIds = new Set(
 const allowedSolvedKeys = new Set(
 	LESSONS.flatMap((lesson) => [
 		...lesson.practice.map((_, i) => solvedKey(lesson.id, 1, `short-${i}`)),
-		...bonusTasks(lesson).map((task) => solvedKey(lesson.id, 2, task.id)),
+		...bonusTasks(lesson).map((task) => bonusKey(lesson.id, task.id)),
 		...LEGACY_LEVEL2_IDS.map((tid) => solvedKey(lesson.id, 2, tid)),
 		solvedKey(lesson.id, 2, LEGACY_LEVEL2_KEY),
 	]),
 );
 /**
  * The former level 2 had four tasks (t1 to t4). All four still count as the
- * finished tasks and bonus of a lesson via "lesson:2:legacy". Retired ids from
- * a partial old level 2 are dropped so a later bonus answer can never complete
- * it and an old answer never counts for a newly written bonus question.
+ * finished tasks and bonus of a lesson via "lesson:2:legacy". Any kept bonus
+ * id (t1..t4) is migrated into the dedicated ":bonus:" namespace and all raw
+ * ":2:t1..t4" keys are removed, so neither a later bonus answer nor a two-tab
+ * merge (even with an older open tab) can turn a partial level 2 into legacy.
  */
 function migrateLegacyLevel2(solved: string[]): string[] {
 	const kept = new Set(solved);
@@ -69,8 +71,13 @@ function migrateLegacyLevel2(solved: string[]): string[] {
 		const bonusIds = new Set(bonusTasks(lesson).map((task) => task.id));
 		if (LEGACY_LEVEL2_IDS.every((tid) => kept.has(solvedKey(id, 2, tid))))
 			kept.add(solvedKey(id, 2, LEGACY_LEVEL2_KEY));
-		for (const tid of LEGACY_LEVEL2_IDS)
-			if (!bonusIds.has(tid)) kept.delete(solvedKey(id, 2, tid));
+		for (const tid of LEGACY_LEVEL2_IDS) {
+			const oldKey = solvedKey(id, 2, tid);
+			if (kept.has(oldKey)) {
+				if (bonusIds.has(tid)) kept.add(bonusKey(id, tid));
+				kept.delete(oldKey);
+			}
+		}
 	}
 	return [...kept];
 }
@@ -228,7 +235,10 @@ export function mergeProgress(
 		).filter((key) => canReview(drafts[key] ?? "")),
 		listening,
 		goals: join(stored.goals, own.goals),
-		solved: join(stored.solved, own.solved),
+		solved: join(
+			migrateLegacyLevel2(stored.solved),
+			migrateLegacyLevel2(own.solved),
+		),
 	};
 }
 
@@ -307,10 +317,13 @@ export function recordTask(
 		add(progress.quizDone, lesson.id);
 		return;
 	}
-	const level: Level = isBonus(lesson, page) ? 2 : 1;
-	add(progress.solved, solvedKey(lesson.id, level, task.id));
+	const bonus = isBonus(lesson, page);
+	add(
+		progress.solved,
+		bonus ? bonusKey(lesson.id, task.id) : solvedKey(lesson.id, 1, task.id),
+	);
 	if (
-		level === 1 &&
+		!bonus &&
 		lesson.practice.every((_, i) =>
 			progress.solved.includes(solvedKey(lesson.id, 1, `short-${i}`)),
 		)

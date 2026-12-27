@@ -801,6 +801,7 @@ class LessonApp {
 			status.textContent = "";
 			this.host.persist();
 			this.frame();
+			this.card(false);
 		};
 		text.addEventListener("input", changed);
 		if (slot === 1)
@@ -893,6 +894,7 @@ class LessonApp {
 	/** What the postcard still waits for; empty once the lesson is finished. */
 	private missing(): string {
 		const { lesson, progress, studio } = this;
+		if (isComplete(progress, lesson.id)) return "";
 		const goals = 3 - goalsReached(progress, lesson.id);
 		const tasks = tasksSolved(progress, lesson)
 			? 0

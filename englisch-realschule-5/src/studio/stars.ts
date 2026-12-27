@@ -13,6 +13,9 @@ export interface Evidence {
 export const goalKey = (id: string, goal: number): string => `${id}:${goal}`;
 export const solvedKey = (id: string, level: Level, task: string): string =>
 	`${id}:${level}:${task}`;
+/** Newly solved bonus tasks live in their own namespace, separate from legacy `:2:t1..t4`. */
+export const bonusKey = (id: string, task: string): string =>
+	`${id}:bonus:${task}`;
 
 /** Every lesson in v0.1 stored these four level 2 transfer task ids. */
 export const LEGACY_LEVEL2_IDS = ["t1", "t2", "t3", "t4"] as const;
@@ -83,8 +86,12 @@ export function pageSolved(
 	// Before the step-by-step form the three short answers were saved as one.
 	if (task.id.startsWith("short-") && progress.practiceDone.includes(lesson.id))
 		return true;
-	const level: Level = isBonus(lesson, page) ? 2 : 1;
-	return progress.solved.includes(solvedKey(lesson.id, level, task.id));
+	if (isBonus(lesson, page))
+		return (
+			progress.solved.includes(bonusKey(lesson.id, task.id)) ||
+			progress.solved.includes(solvedKey(lesson.id, 2, task.id))
+		);
+	return progress.solved.includes(solvedKey(lesson.id, 1, task.id));
 }
 export const goalsReached = (progress: Evidence, id: string): number =>
 	[1, 2, 3].filter((goal) => progress.goals.includes(goalKey(id, goal))).length;

@@ -144,7 +144,7 @@ const greetings: StudioLesson = {
 		),
 		tap(
 			"b1",
-			"In zwei kurzen Gesprächen passt eine Antwort nicht. Tipp beide an.",
+			"In zwei dieser vier Szenen passt eine Wendung nicht. Tipp beide an.",
 			[
 				"Excuse me, is this seat free? – Yes, it is.",
 				"Here you are! – Please!",
@@ -285,7 +285,7 @@ const family: StudioLesson = {
 				["my uncle", "Ein *uncle* ist der Bruder von Mutter oder Vater."],
 				["my cousin", "Ein *cousin* ist das Kind von Tante oder Onkel."],
 			],
-			"Der neue Ehemann deiner Mutter ist dein *my stepfather* (Stiefvater).",
+			"Der neue Ehemann deiner Mutter ist dein Stiefvater (*my stepfather*).",
 		),
 		choice(
 			"t2",
@@ -433,7 +433,7 @@ const pets: StudioLesson = {
 		),
 		tap(
 			"b1",
-			"In Leos Text über das Gartenfoto stecken zwei Fehler. Tipp beide Sätze an.",
+			"In Leos Text über ein Gartenfoto stecken zwei Sprachfehler. Tipp beide Sätze an.",
 			[
 				"In the picture I can see a small garden.",
 				"In the background there is two tall trees.",

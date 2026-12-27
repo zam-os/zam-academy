@@ -783,7 +783,7 @@ describe("stars and stored progress", () => {
 			}),
 		);
 		expect(progress.goals).toEqual([`${id}:1`]);
-		expect(progress.solved).toEqual([`${id}:2:t1`]);
+		expect(progress.solved).toEqual([`${id}:bonus:t1`]);
 	});
 	it("merges goals and tasks from two open tabs", () => {
 		const stored = new Map<string, string>();
@@ -804,7 +804,7 @@ describe("stars and stored progress", () => {
 			`${story.id}:1`,
 			`${story.id}:2`,
 		]);
-		expect(merged.solved).toEqual([`${story.id}:2:t1`]);
+		expect(merged.solved).toEqual([`${story.id}:bonus:t1`]);
 		vi.unstubAllGlobals();
 	});
 });

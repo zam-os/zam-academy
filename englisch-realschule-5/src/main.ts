@@ -309,9 +309,13 @@ window.addEventListener("storage", (event) => {
 	if (event.key !== STORAGE_KEY) return;
 	// Read the current value: an older queued event must not undo a newer save.
 	const stored = loadProgress();
+	const wasReset = stored.resetAt > progress.resetAt;
 	progress = mergeProgress(stored, progress, baseline);
 	baseline = structuredClone(stored);
-	if (view === "path") render();
+	if (wasReset) {
+		forgetPlace();
+		render();
+	} else if (view === "path") render();
 	else syncSavedState();
 	stats();
 });

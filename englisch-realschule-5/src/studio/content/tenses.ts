@@ -284,8 +284,8 @@ const was: StudioLesson = {
 			"Auf *Were you …?* antwortest du über dich mit *I* in der Vergangenheit: *No, I wasn’t.*",
 		),
 		tap(
-			"t3",
-			"Welches Zeitwort zeigt die Vergangenheit? Tipp es an.",
+			"b1",
+			"Welche Zeitangabe zeigt die Vergangenheit? Tipp sie an.",
 			["every week", "tomorrow", "two days ago", "right now"],
 			[2],
 			"*Two days ago* heißt „vor zwei Tagen“ und zeigt die Vergangenheit (*ago* = vor).",
