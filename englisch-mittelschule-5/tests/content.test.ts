@@ -35,7 +35,7 @@ describe("englisch-mittelschule-5 curriculum content", () => {
 		}
 	});
 
-	it("meets lesson depth, two-level distinction and workshop standards", () => {
+	it("meets lesson depth, writing prompts and workshop standards", () => {
 		for (const lesson of LESSONS) {
 			expect(lesson.paragraphs.length).toBeGreaterThanOrEqual(2);
 			expect(lesson.paragraphs.join(" ").length).toBeGreaterThanOrEqual(350);
@@ -54,7 +54,7 @@ describe("englisch-mittelschule-5 curriculum content", () => {
 			// Workshop: three rounds (tests/studio.test.ts plays every one)
 			expect(studioLesson(lesson.id).rounds).toHaveLength(3);
 
-			// Two distinct task levels with 3 criteria each
+			// Primary and voluntary second writing prompt with 3 criteria each
 			expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
 			expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);
 			expect(lesson.tasks[1].criteria).toHaveLength(3);

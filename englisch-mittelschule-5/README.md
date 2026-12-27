@@ -11,7 +11,7 @@ Eigenständige Offline-Web-App für Englisch in der **5. Klasse Mittelschule** n
   4. `leisure` — Freizeit, Hobbys, Feste und Schreiben (Hobbys & Gerund nach `like/dislike`, Wünsche & Konjunktionen `and/but/because`, britische Feste, Einladungen & Einkaufslisten, Sprachmittlung, Rätsel & Reime)
   5. `grammar1` — Sprachwerkstatt I: Nomen, Begleiter und Pronomen (`a/an/the` & regelmäßiger Plural, `men/women/children/food/fruit`, Subjektpronomen, Possessivbegleiter & `’s`-Genitiv, `to be`, `have got`)
   6. `grammar2` — Sprachwerkstatt II: Zeiten, Fragen und Satzbau (`simple present` Aussagen & `don't/doesn't/Do/Does`, W-Fragen `who/what/where/when/how/why`, Imperativ, `simple past` mit `was/were/-ed`, unregelmäßigen Verben, `did/didn't` und `SVO`)
-- **108 Werkstatt-Runden** (3 pro Lektion), **108 Pflichtaufgaben mit Tipp** (Schnellcheck und zwei Kurzantworten je Lektion, unverändert seit Version 0.0), **72 freiwillige Bonusaufgaben ohne Tipp** (2 pro Lektion), **36 Schreib-/Sprechaufgaben mit freiwilligem zweiten Text** und **108 ZAM-Lernkarten** (`cell.json`, 3 pro Atom).
+- **108 Werkstatt-Runden** (3 pro Lektion), **108 Pflichtaufgaben mit Tipp** (Schnellcheck und zwei Kurzantworten je Lektion, unverändert seit Version 0.0), **72 freiwillige Bonusaufgaben ohne Tipp** (2 pro Lektion), **36 Schreib-/Sprechaufgaben mit freiwilligem zweitem Text** und **108 ZAM-Lernkarten** (`cell.json`, 3 pro Atom).
 - **Lehrplan-Abgrenzung zur 6. Klasse Mittelschule:** `present progressive`, `will-future`, `of-Genitiv`, Objektpronomen, Modalverben-Grammatik (`can/must`), Adjektivsteigerung und das Themenfeld `USA` sind ausdrücklich ausgeklammert und gehören erst zu Jahrgangsstufe 6.
 
 ## So läuft eine Lektion

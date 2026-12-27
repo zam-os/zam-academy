@@ -269,7 +269,7 @@ const clock: StudioLesson = {
 				["~um halb drei", "*Half past three* heißt: halb nach drei."],
 				["~um Viertel nach drei", "Das wäre *quarter past three*."],
 			],
-			"*Half past three* heißt „halb nach drei“ (3:30 Uhr), also um halb vier.",
+			"*Half past three* heißt „halb nach drei“ (3:30 / 15:30 Uhr), also um halb vier.",
 		),
 		choice(
 			"t4",
@@ -681,12 +681,12 @@ const web: StudioLesson = {
 		choice(
 			"b1",
 			"Du willst neue Wörter mit Lernkarten (*flashcards*) sicher behalten. Was steht am besten auf einer Karte?",
-			"~vorn das englische Wort im Beispielsatz, hinten die deutsche Bedeutung",
+			"~vorn das englische Wort, hinten die deutsche Bedeutung und ein Beispielsatz",
 			[
 				["~zehn Wörter dicht untereinander auf einer Seite", "Zu viele Wörter auf einer Karte kann man nicht gezielt einzeln abfragen."],
 				["~nur das englische Wort ohne Übersetzung und ohne Beispiel", "Ohne Bedeutung auf der Rückseite kannst du dich nicht selbst prüfen."],
 			],
-			"Eine gute Lernkarte zeigt vorn das englische Wort im Beispielsatz und hinten die deutsche Bedeutung – so prüfst du dich aktiv.",
+			"Eine gute Lernkarte zeigt vorn das englische Wort und hinten die deutsche Bedeutung mit einem kurzen Beispielsatz – so prüfst du dich aktiv.",
 		),
 	],
 	again: "Das Wortnetz und den Sprachvergleich noch einmal lesen",

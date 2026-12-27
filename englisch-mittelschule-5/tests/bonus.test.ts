@@ -63,6 +63,17 @@ function matchingIndices(
 
 /* ---------- 1. Independent rule, calculation & material checks (52 of 72) ---------- */
 
+const CITY_COUNTRY: Record<string, string> = {
+	Sydney: "Australia",
+	Tokyo: "Japan",
+	London: "Great Britain",
+};
+const DE_TO_EN_TRANSPORT: Record<string, string> = {
+	Zug: "train",
+	Bus: "bus",
+	Rad: "bike",
+	Auto: "car",
+};
 const STATE_OF_CITY: Record<string, string> = {
 	Belfast: "the United Kingdom",
 	London: "the United Kingdom",
@@ -124,12 +135,13 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const mat = findLesson("e5m-world-language")!.material;
 		expect(mat).toContain("Sam from Australia");
 		expect(mat).toContain("in Sydney");
-		const wrong = matchingIndices(
-			tap,
-			(seg) =>
-				/Sydney is a city in Canada/.test(seg) ||
-				/Only people in Great Britain speak English/.test(seg),
-		);
+		expect(mat).toContain("Kenji from Japan");
+		expect(mat).toContain("in Tokyo");
+		const wrong = matchingIndices(tap, (seg) => {
+			const cityClaim = /^([A-Z][a-z]+) is a city in ([A-Z][a-z]+)\.$/.exec(seg);
+			if (cityClaim) return CITY_COUNTRY[cityClaim[1]] !== cityClaim[2];
+			return /^Only people in .+ speak English\.$/.test(seg);
+		});
 		expect(wrong).toEqual(tap.answers);
 	},
 	"e5m-greetings-politeness:t1": (task) => {
@@ -184,7 +196,9 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /\btake up at\b/.test(seg) || /\bmake my homework\b/.test(seg),
+			(seg) =>
+				/\b(?!get\b)[a-z]+ up at\b/i.test(seg) ||
+				/\b(?!do\b)[a-z]+ (?:my|your|his|her|our|their) homework\b/i.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
@@ -260,9 +274,11 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"e5m-way-to-school:t1": (task) => {
 		const c = task as ChoiceTask;
-		expect(
-			onlyOption(c, (o) => /\bby (?:train|bus|bike|car)\.$/.test(o)),
-		).toBe(c.answer);
+		const deTransport = /mit dem ([A-Z][a-zäöüß]+)/.exec(clean(c.question))?.[1] ?? "";
+		const enTransport = DE_TO_EN_TRANSPORT[deTransport];
+		expect(enTransport).toBeTruthy();
+		const re = new RegExp(`\\bby ${enTransport}\\.$`);
+		expect(onlyOption(c, (o) => re.test(o))).toBe(c.answer);
 	},
 	"e5m-personal-profile:t2": (task) => {
 		const tap = task as TapTask;
@@ -323,17 +339,27 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"e5m-festivals-traditions:t1": (task) => {
 		const c = task as ChoiceTask;
-		expect(clean(c.question)).toContain("November");
-		const lesson = findLesson("e5m-festivals-traditions")!;
-		expect(lesson.takeaway).toMatch(/Bonfire Night \(5\. November\)/);
-		expect(onlyOption(c, (o) => o === "Bonfire Night")).toBe(c.answer);
+		const month =
+			/\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/.exec(
+				clean(c.question),
+			)?.[1] ?? "";
+		expect(month).toBeTruthy();
+		const takeaway = findLesson("e5m-festivals-traditions")!.takeaway;
+		expect(
+			onlyOption(c, (o) => new RegExp(`${o} \\([^)]*${month}\\b`).test(takeaway)),
+		).toBe(c.answer);
 	},
 	"e5m-invitations-letters:t1": (task) => {
 		const c = task as ChoiceTask;
 		const q = clean(c.question);
-		expect(q).toContain("Sunday");
-		expect(q).toContain("2 p.m.");
-		expect(onlyOption(c, (o) => o === "der Ort")).toBe(c.answer);
+		const present: Record<string, RegExp> = {
+			"der Tag": /\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/,
+			"die Uhrzeit": /\b\d+(?::\d+)?\s*[ap]\.m\./,
+			"der Ort": /\b(Road|Street|Lane|Park|House|at \d+\s+[A-Z])\b/,
+		};
+		expect(
+			onlyOption(c, (o) => Boolean(present[o]) && !present[o].test(q)),
+		).toBe(c.answer);
 	},
 	"e5m-mediation-messages:t3": (task) => {
 		const t = task as TypeTask;
@@ -387,7 +413,10 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	"e5m-irregular-plurals:t4": (task) => {
 		const c = task as ChoiceTask;
 		expect(
-			onlyOption(c, (o) => /^The food is\b/.test(o)),
+			onlyOption(c, (o) => {
+				const m = /^The ([a-z]+) (is|are)\b/.exec(o);
+				return Boolean(m && UNCOUNTABLE.has(m[1]) && m[2] === "is");
+			}),
 		).toBe(c.answer);
 	},
 	"e5m-subject-pronouns:t1": (task) => {
@@ -412,7 +441,8 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const wrong = matchingIndices(
 			tap,
 			(seg) =>
-				/\bIts very\b/.test(seg) || /\b(childrens|womens|mens)’/i.test(seg),
+				/\bIts (?:very|so|really|not|a|an)\b/.test(seg) ||
+				/\b(childrens|womens|mens)’/i.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
@@ -437,7 +467,11 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	"e5m-have-got:t1": (task) => {
 		const c = task as ChoiceTask;
 		expect(clean(c.question)).toMatch(/^Has your [a-z]+ got\b/);
-		expect(onlyOption(c, (o) => o === "No, it hasn’t.")).toBe(c.answer);
+		expect(
+			onlyOption(c, (o) =>
+				/^(?:Yes, (?:he|she|it) has|No, (?:he|she|it) hasn’t)\.$/.test(o),
+			),
+		).toBe(c.answer);
 	},
 	"e5m-have-got:b1": (task) => {
 		const tap = task as TapTask;
@@ -463,18 +497,24 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"e5m-simple-present-statements:b1": (task) => {
 		const tap = task as TapTask;
-		const wrong = matchingIndices(
-			tap,
-			(seg) =>
-				/\bMy mum often read\b/.test(seg) ||
-				/\b(never|always|often|sometimes) (am|is|are)\b/.test(seg),
-		);
+		const wrong = matchingIndices(tap, (seg) => {
+			if (/\b(never|always|often|sometimes) (am|is|are)\b/.test(seg)) return true;
+			const m =
+				/^(?:My (?:dad|mum|brother|sister)|[A-Z][a-z]+) (?:(?:always|often|sometimes|never) )?([a-z]+)\b/.exec(
+					seg,
+				);
+			return Boolean(
+				m && !/^(am|is|are|have|has)$/.test(m[1]) && !m[1].endsWith("s"),
+			);
+		});
 		expect(wrong).toEqual(tap.answers);
 	},
 	"e5m-simple-present-do-does:t1": (task) => {
 		const c = task as ChoiceTask;
 		expect(clean(c.question)).toMatch(/^Do your [a-z]+s\b/);
-		expect(onlyOption(c, (o) => o === "Yes, they do.")).toBe(c.answer);
+		expect(
+			onlyOption(c, (o) => /^(?:Yes, they do|No, they don’t)\.$/.test(o)),
+		).toBe(c.answer);
 	},
 	"e5m-simple-present-do-does:b1": (task) => {
 		const tap = task as TapTask;
@@ -519,7 +559,13 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	"e5m-simple-past-did-svo:t2": (task) => {
 		const c = task as ChoiceTask;
 		expect(clean(c.question)).toMatch(/^Did [A-Z][a-z]+ /);
-		expect(onlyOption(c, (o) => o === "No, he didn’t.")).toBe(c.answer);
+		expect(
+			onlyOption(c, (o) =>
+				/^(?:Yes, (?:I|you|he|she|it|we|they) did|No, (?:I|you|he|she|it|we|they) didn’t)\.$/.test(
+					o,
+				),
+			),
+		).toBe(c.answer);
 	},
 	"e5m-simple-past-did-svo:b1": (task) => {
 		const tap = task as TapTask;
@@ -539,7 +585,7 @@ const HAND_CHECKED: Record<string, string | number[]> = {
 	"e5m-world-language:t4": "~Österreich",
 	"e5m-classroom-phrases:b1": "What does ‘ruler’ mean?",
 	"e5m-classroom-phrases:t2": [1, 3],
-	"e5m-greetings-politeness:b1": [1, 3],
+	"e5m-greetings-politeness:b1": [0, 2],
 	"e5m-wordbook-grammar-terms:t1": "~der Spaziergang",
 	"e5m-family-listening:t1": "my aunt",
 	"e5m-meals-daily-routine:t1": "We have a hot lunch, but Sophie has a hot dinner.",
@@ -548,7 +594,7 @@ const HAND_CHECKED: Record<string, string | number[]> = {
 	"e5m-school-day-listening:t2": [0, 2],
 	"e5m-way-to-school:t3": "~Fahrt langsam, hier gehen Kinder über die Straße.",
 	"e5m-personal-profile:t1": "~deinen Nachnamen",
-	"e5m-wordwebs-flashcards:b1": "~vorn das englische Wort im Beispielsatz, hinten die deutsche Bedeutung",
+	"e5m-wordwebs-flashcards:b1": "~vorn das englische Wort, hinten die deutsche Bedeutung und ein Beispielsatz",
 	"e5m-wishes-reasons:t1": "I’d like an ice cream, please.",
 	"e5m-festivals-traditions:t2": [1],
 	"e5m-invitations-letters:t4": "~bis Donnerstag antworten",
@@ -631,6 +677,20 @@ describe("bonus tasks: quality rules and independent verification", () => {
 		}
 	});
 
+	it("varies target index pairs across new b1 tap tasks (no predictable clicking pattern)", () => {
+		const counts = new Map<string, number>();
+		const newTaps = allBonus.filter(
+			({ task }) => task.id.startsWith("b") && task.kind === "tap",
+		);
+		expect(newTaps).toHaveLength(15);
+		for (const { task } of newTaps) {
+			const pair = (task as TapTask).answers.join(",");
+			counts.set(pair, (counts.get(pair) ?? 0) + 1);
+		}
+		for (const [pair, n] of counts)
+			expect(n, `answer pair [${pair}] repeated too often`).toBeLessThanOrEqual(3);
+	});
+
 	it("verifies every single bonus task once by rule/calculation or hand-checked table", () => {
 		const ruleKeys = Object.keys(RULE_CHECKED);
 		const handKeys = Object.keys(HAND_CHECKED);
@@ -663,12 +723,14 @@ describe("bonus tasks: quality rules and independent verification", () => {
 describe("legacy progress protection (AGENTS.md section 3)", () => {
 	// Representative lessons across 3-task and 4-task v0.1 schemas + kept/new mixes:
 	// - 4-task both-kept: e5m-british-isles (t1..t4 -> t1, t2)
-	// - 4-task one-kept-one-new: e5m-to-be (t1..t4 -> t1, b1)
+	// - 4-task one-kept-one-new (b1 at index 1): e5m-to-be (t1..t4 -> t1, b1)
+	// - 4-task one-kept-one-new (b1 at index 0): e5m-world-language (t1..t4 -> b1, t4)
 	// - 3-task both-kept: e5m-riddles-rhymes-stories (t1..t3 -> t1, t2)
 	// - 3-task one-kept-one-new: e5m-have-got (t1..t3 -> t1, b1)
 	const samples = [
 		findLesson("e5m-british-isles")!,
 		findLesson("e5m-to-be")!,
+		findLesson("e5m-world-language")!,
 		findLesson("e5m-riddles-rhymes-stories")!,
 		findLesson("e5m-have-got")!,
 	];

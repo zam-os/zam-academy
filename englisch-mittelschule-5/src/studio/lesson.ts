@@ -999,10 +999,11 @@ class LessonApp {
 			: requiredPages(lesson).filter(
 					(page) => !pageSolved(progress, lesson, page),
 				).length;
+		const heard = progress.listening[lesson.id];
 		const items = [
 			goals ? `${goals} ${goals === 1 ? "Ziel" : "Ziele"} in der Werkstatt` : "",
 			tasks ? `${tasks} ${tasks === 1 ? "Aufgabe" : "Aufgaben"} beim Üben` : "",
-			lesson.listening && !progress.listening[lesson.id]
+			lesson.listening && !heard?.synthetic && !heard?.partner
 				? "einmal zuhören bei „Verstehen“"
 				: "",
 			studio.ownText &&
