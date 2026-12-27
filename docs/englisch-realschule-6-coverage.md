@@ -4,7 +4,7 @@
 
 ## Curriculum boundaries
 
-The [coverage table](../englisch-realschule-6/coverage.json) follows the official order. Each of the 42 rows gives the original expectation, the lessons that address it and the evidence for its status. The [source log](../englisch-realschule-6/source-checks.json) records titles and response hashes for the 32 links checked on 27 December 2026.
+The [coverage table](../englisch-realschule-6/coverage.json) follows the official order. Each of the 42 rows gives the original expectation, the lessons that address it and the evidence for its status. The [source log](../englisch-realschule-6/source-checks.json) records titles for the 32 links checked on 27 December 2026 and response hashes for the three curriculum pages.
 
 The December responses for [Grade 5](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/englisch), Grade 6 and [Grade 7](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/7/englisch) have the same normalized curriculum text as the November fixtures. The raw HTML differs. The package keeps the offline fixtures and records the newer hashes separately in `live_check`. In the package, `node scripts/check-curriculum.mjs` verifies the three fixture hashes and all 42 quotations. Supply the three saved December HTML responses in grade order to verify their hashes and compare the normalized texts.
 
