@@ -107,7 +107,7 @@ const mediation: StudioLesson = {
 		"*Free* heißt kostenlos. Auf dem Schild steht aber ein Preis.",
 		"Auf dem Schild stehen Euro, keine Dollar.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Am Schwimmbad steht: Heute ab 19 Uhr geschlossen. Was sagst du Sam?",
@@ -116,20 +116,7 @@ const mediation: StudioLesson = {
 				["The pool opens at 7 pm today.", "*Opens* heißt „öffnet“."],
 				["The pool closes at 9 pm today.", "19 minus 12 ist 7."],
 			],
-			"19 Uhr ist *7 pm*.",
-		),
-		type(
-			"t2",
-			"Auf dem Plan steht: Abfahrt 14 Uhr. Ergänze: *The bus leaves at ___.*",
-			["2 pm", "2pm", "2 p.m.", "2 p.m", "two pm", "two o’clock", "2 o’clock"],
-			"14 minus 12 ist 2, also *2 pm*.",
-		),
-		tap(
-			"t3",
-			"Oma fragt: „Wann und wo?“ Welche zwei Teile sagst du ihr?",
-			["Hello!", "Let’s meet", "at the station", "at 11 am.", "See you!"],
-			[2, 3],
-			"Am Bahnhof, um 11 Uhr vormittags.",
+			"„Ab 19 Uhr geschlossen“ gibst du mit *closes* („schließt“) weiter, und 19 Uhr ist *7 pm*: *The pool closes at 7 pm today.*",
 		),
 		choice(
 			"t4",
@@ -139,7 +126,7 @@ const mediation: StudioLesson = {
 				["~Nimm Badesachen und Essen mit.", "*Needn’t* heißt „musst nicht“."],
 				["~Du darfst nichts mitbringen.", "Badesachen sollst du ja mitnehmen."],
 			],
-			"*Needn’t* heißt: nicht nötig.",
+			"*Bring your swimming things* heißt „Nimm Badesachen mit“, und *needn’t* heißt „brauchst nicht“: „Nimm Badesachen mit. Essen brauchst du nicht.“",
 		),
 	],
 	again: "Den Zettel und die Nachricht noch einmal lesen",
@@ -267,29 +254,20 @@ const writing: StudioLesson = {
 		"So schreibst du an fremde Erwachsene.",
 		"So beginnt eine Bildbeschreibung.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Du schreibst eine E-Mail an deine Freundin Amy. Welcher Anfang passt?",
-			"Hi Amy, how are you?",
-			[
-				["Dear Sir or Madam,", "Das ist viel zu förmlich."],
-				["See you soon, Amy,", "Das steht am Ende."],
-			],
-			"*Hi* und der Vorname: freundlich und kurz.",
-		),
-		type(
-			"t2",
-			"Ergänze die E-Mail: *Yesterday we ___ to the beach.* (go)",
-			["went"],
-			"*Go* wird in der Vergangenheit zu *went*.",
-		),
+	bonus: [
 		tap(
-			"t3",
-			"Welcher Teil passt nicht in eine Bildbeschreibung?",
-			["In the picture", "there is a house.", "It is old.", "See you soon!"],
-			[3],
-			"Ein Bildtext braucht keinen Gruß.",
+			"b1",
+			"In einer Postkarte an Oma stecken zwei Fehler. Tipp beide Stellen an.",
+			[
+				"Dear Grandma,",
+				"We are in London.",
+				"Today i can see",
+				"the River Thames.",
+				"Yesterday we go",
+				"to the zoo. See you soon, Mia",
+			],
+			[2, 4],
+			"*I* steht im Englischen immer groß (*Today I can see*), und bei *Yesterday* brauchst du die Vergangenheit (*Yesterday we went*).",
 		),
 		choice(
 			"t4",
@@ -299,7 +277,7 @@ const writing: StudioLesson = {
 				["My sister play the piano.", "*My sister* ist *she*: Es fehlt ein s."],
 				["My Sister plays the piano.", "*Sister* schreibst du hier klein."],
 			],
-			"*She* braucht das s, und Nomen sind klein.",
+			"*My sister plays the piano.* stimmt: *My sister* ist *she* (also *plays*), und Nomen wie *sister* bleiben klein.",
 		),
 	],
 	again: "Die drei Texte noch einmal lesen",
@@ -410,17 +388,7 @@ const sounds: StudioLesson = {
 		"*Shape* heißt Form und klingt wie „schäip“.",
 		"*Shop* hat ein kurzes o.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Im Wörterbuch steht *beach* /biːtʃ/. Wie klingt der Vokal?",
-			"~lang, wie in „sheep“",
-			[
-				["~kurz, wie in „ship“", "Der Doppelpunkt bedeutet: lang."],
-				["~wie in „cat“", "Das Zeichen dafür ist /æ/."],
-			],
-			"/iː/ ist lang.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"Welche zwei Wörter haben denselben Vokal wie *cut*?",
@@ -428,21 +396,15 @@ const sounds: StudioLesson = {
 			[1, 3],
 			"*Bus* und *duck* haben beide /ʌ/.",
 		),
-		type(
-			"t3",
-			"Tausche in *bad* den Vokal /æ/ gegen das kurze /e/. Du kannst darin schlafen. Welches Wort ist es?",
-			["bed", "a bed"],
-			"*Bad* und *bed* sind ein Minimalpaar.",
-		),
 		choice(
-			"t4",
-			"Welche zwei Wörter sind ein Minimalpaar?",
-			"hat – hut",
+			"b1",
+			"Welche zwei Wörter haben das stimmlose *th* /θ/ (nur pusten, wie in *think*)?",
+			"three – thank you",
 			[
-				["cat – dog", "Hier sind alle Laute verschieden."],
-				["ship – sheeps", "*Sheeps* gibt es nicht: *one sheep, two sheep*."],
+				["the – mother", "Leg zwei Finger an den Hals: Bei *the* und *mother* summt es wie in *this*."],
+				["they – Thursday", "*Thursday* passt, aber bei *they* summt das *th* wie in *this*."],
 			],
-			"Nur der Vokal ist anders: /æ/ und /ʌ/.",
+			"*Three* und *thank you* beginnen beide mit dem gepusteten /θ/ wie in *think*. Bei *the*, *they* und *mother* summt /ð/.",
 		),
 	],
 	again: "Den Hörtext lesen",
@@ -561,7 +523,7 @@ const learning: StudioLesson = {
 		"Hier stimmt die Reihenfolge nicht.",
 		"*Information* hat keine Mehrzahl, und *many* müsste davor stehen.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*The baker is selling bread.* Du kennst *bake* (backen). Was ist ein *baker*?",
@@ -570,30 +532,14 @@ const learning: StudioLesson = {
 				["~ein Brot", "Das Brot wird verkauft: *bread*."],
 				["~ein Ofen", "Ein Ofen verkauft nichts."],
 			],
-			"*Bake* und *-er*: jemand, der backt.",
+			"*Bake* und *-er* ergeben „ein Bäcker“ – jemand, der backt.",
 		),
 		tap(
 			"t2",
 			"Welche zwei Wörter gehören nicht zum Wortfeld *clothes*?",
 			["jacket", "kitchen", "shoes", "cap", "teacher"],
 			[1, 4],
-			"*Kitchen* ist ein Raum, *teacher* eine Person.",
-		),
-		type(
-			"t3",
-			"Aus *play* wird *player*. Und aus *sing* wird …?",
-			["singer", "a singer"],
-			"Mit *-er* wird aus dem Verb eine Person.",
-		),
-		choice(
-			"t4",
-			"Welche Zeile hilft dir auf einer Lernkarte am meisten?",
-			"homework – I do my homework after lunch.",
-			[
-				["homework", "Hier fehlen Bedeutung und Beispiel."],
-				["my homeworks", "*Homework* hat keine Mehrzahl."],
-			],
-			"Ein Beispielsatz zeigt dir auch das passende Verb.",
+			"*Kitchen* ist ein Raum und *teacher* eine Person – beide gehören nicht zum Wortfeld *clothes*.",
 		),
 	],
 	again: "Die Wortgruppen noch einmal lesen",
@@ -713,24 +659,7 @@ const rhyme: StudioLesson = {
 		"*Sky* reimt sich auf *high*.",
 		"*High* reimt sich auf *sky*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Welches Wort passt? *I can see a big, big tree. A bird is singing just for …*",
-			"me",
-			[
-				["you", "*You* klingt am Ende anders als *tree*."],
-				["him", "*Him* klingt am Ende anders als *tree*."],
-			],
-			"*Tree* und *me* reimen sich.",
-		),
-		tap(
-			"t2",
-			"Welche zwei Wörter reimen sich?",
-			["night", "moon", "light", "cloud", "star"],
-			[0, 2],
-			"*Night* und *light* enden gleich.",
-		),
+	bonus: [
 		type(
 			"t3",
 			"*There* reimt sich auf *bear*. Und welches Möbelstück mit c reimt sich auch darauf?",
@@ -745,7 +674,7 @@ const rhyme: StudioLesson = {
 				["~Wie wunderbar du bist.", "*I wonder* heißt „ich frage mich“."],
 				["~Wo du wohl bist.", "*What* heißt „was“."],
 			],
-			"Der Dichterin kam der Stern geheimnisvoll vor.",
+			"*I wonder* heißt „ich frage mich“ und *what* heißt „was“: „Ich frage mich so sehr, was du bist.“",
 		),
 	],
 	again: "Den Reim noch einmal lesen",

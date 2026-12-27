@@ -24,13 +24,17 @@ Grundschule Englisch 3/4, zweistündig: <https://www.lehrplanplus.bayern.de/fach
 
 ## Was die App übernimmt und was im Unterricht bleibt
 
-Übernommen mit Erklärung, Werkstatt, Kurzcheck und zwei Aufgabenstufen: Wortschatzfelder der Jahrgangsstufe, die aufgeführte Grammatik bis zum simple past, Schreiben von Postkarte und E-Mail, schriftliche Sprachmittlung konkreter Angaben, Orientierung zu UK, Great Britain, Irland, London, USA und Kanada.
+Übernommen mit Erklärung, Werkstatt, Aufgabenreihe mit zwei Bonusaufgaben und eigenem Text: Wortschatzfelder der Jahrgangsstufe, die aufgeführte Grammatik bis zum simple past, Schreiben von Postkarte und E-Mail, schriftliche Sprachmittlung konkreter Angaben, Orientierung zu UK, Great Britain, Irland, London, USA und Kanada.
 
 Als Vorbereitung markiert, nicht als volle Kompetenz: natürliches Hören und Hörsehen, Filme, lautes Lesen mit Rückmeldung, spontanes Sprechen, mündliches Dolmetschen, Aussprachefeedback, ein dauerhaftes eigenes Vokabelheft, aktuelle Anlässe. Dafür nennt die App keine erfundenen Statistiken. Wer einen aktuellen Anlass bearbeitet, öffnet eine Quelle und übernimmt nur eine sichtbare Angabe.
 
 ### Form der Lektionen seit Version 0.1
 
-Seit dem 24. Dezember 2026 läuft jede Lektion in fünf Schritten: Entdecken, Verstehen, Werkstatt, Üben, Zeigen. Lektions- und Karten-IDs, Links, Lesetexte, Schnellcheck, Kurzantworten, Schreibaufgaben und die Lehrplanzuordnung sind dieselben wie zuvor; `cell.json` und `replaces-de-by.json` sind unverändert. In `coverage.json` nennen die Nachweise der Zeilen mit `implemented` jetzt das reagierende Bild und die drei Werkstatt-Runden statt der früheren drei Werkstatt-Ziele; keine Kompetenz, kein Status und keine Zuordnung hat sich geändert. Neu sind die Bilder, die Erklärungen in kurzen Stücken, die drei Werkstatt-Runden je Lektion und die Level-2-Aufgaben. Die Prüfungen beschreibt die [README des Pakets](../englisch-gymnasium-5/README.md).
+Seit dem 24. Dezember 2026 läuft jede Lektion in fünf Schritten: Entdecken, Verstehen, Werkstatt, Üben, Zeigen. Lektions- und Karten-IDs, Links, Lesetexte, Schnellcheck, Kurzantworten, Schreibaufgaben und die Lehrplanzuordnung sind dieselben wie zuvor; `cell.json` und `replaces-de-by.json` sind unverändert. In `coverage.json` nennen die Nachweise der Zeilen mit `implemented` das reagierende Bild, die drei Werkstatt-Runden sowie die Aufgabenreihe mit Bonus; keine Kompetenz, kein Status und keine Zuordnung hat sich geändert.
+
+### Eine Aufgabenreihe mit Bonus seit Version 0.2
+
+Seit dem 27. Dezember 2026 entfällt die Level-Auswahl (Entscheidung von Thomas vom 26. Dezember 2026). „Üben“ zeigt eine einzige Reihe aus Schnellcheck und den zwei bisherigen Aufgaben mit Tipp, gefolgt von zwei schwereren freiwilligen Bonusaufgaben ohne Tipp (43 aus den bisherigen Transferaufgaben übernommen, 37 neu geschrieben mit neuen Kennungen). Die drei Sterne stehen für Werkstatt, Aufgaben und Bonus; Werkstatt und Aufgaben mit Tipp reichen für die Postkarte. Bei „Zeigen“ bleibt der erste Text die Aufgabe der Lektion, der zweite steht darunter als freiwilliger zweiter Text, sodass kein gespeicherter Entwurf verloren geht. Alte Lernstände (auch ein vollständig gelöstes ehemaliges Level 2) und alte `&level=`-Links bleiben gültig. Die Prüfungen beschreibt die [README des Pakets](../englisch-gymnasium-5/README.md).
 
 ## Geographie
 

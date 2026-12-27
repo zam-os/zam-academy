@@ -14,7 +14,7 @@ import {
 import { canAccept, canReview } from "../src/practice";
 import { studioLesson } from "../src/studio/content";
 import { optionsOf, solves } from "../src/studio/engine";
-import { practiceTasks } from "../src/studio/stars";
+import { requiredTasks } from "../src/studio/stars";
 import {
 	freshProgress,
 	isComplete,
@@ -37,7 +37,7 @@ const legacyItems = legacy.atoms.flatMap((atom) => atom.practice_items);
 const short = (id: string, answers: [string, string]): boolean[] => {
 	const lesson = findLesson(id);
 	if (!lesson) throw new Error(id);
-	const [, ...tasks] = practiceTasks(lesson, 1);
+	const [, ...tasks] = requiredTasks(lesson);
 	return tasks.map((task, i) => solves(task, answers[i]));
 };
 /** Every string of a value but the drawing itself. */
@@ -70,7 +70,7 @@ describe("Grade 5 Gymnasium English teaching contract", () => {
 		expect(lesson.materialLanguage).toBe("en");
 		expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
 		expect(lesson.quiz.explanation.length).toBeGreaterThan(15);
-		const [quiz, ...rest] = practiceTasks(lesson, 1);
+		const [quiz, ...rest] = requiredTasks(lesson);
 		if (quiz.kind !== "choice") throw new Error("quiz");
 		const options = optionsOf(lesson.id, quiz.answer, quiz.wrong);
 		expect(options.filter((option) => solves(quiz, option))).toEqual([quiz.answer]);
@@ -193,13 +193,16 @@ describe("answer handling, progress and routes", () => {
 		const progress = parseProgress(JSON.stringify({ workshopDone: ["bad", "e5-hello", "e5-hello"] }));
 		expect(progress.workshopDone).toEqual(["e5-hello"]);
 	});
-	it("keeps both task levels and all lesson deep links valid", () => {
-		for (const lesson of LESSONS)
+	it("opens all lesson deep links and ignores old level parameters", () => {
+		for (const lesson of LESSONS) {
+			expect(parseTrainingDeepLink(`#lesson=${lesson.id}`)).toEqual({
+				lessonId: lesson.id,
+			});
 			for (const level of [1, 2] as const)
 				expect(parseTrainingDeepLink(`#lesson=${lesson.id}&level=${level}`)).toEqual({
 					lessonId: lesson.id,
-					level,
 				});
+		}
 		expect(trainingBaseUrl("/app/", "?lesson=e5-hello&level=1&keep=yes")).toBe("/app/?keep=yes");
 	});
 });
