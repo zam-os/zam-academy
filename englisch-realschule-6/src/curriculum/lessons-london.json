@@ -13,7 +13,7 @@
 			"London an der Themse ist weit mehr als Sehenswürdigkeiten wie Big Ben oder Buckingham Palace. Als Weltmetropole ist die Stadt stark von ethnischer und kultureller Vielfalt geprägt: Menschen aus vielen Teilen der Welt leben und arbeiten hier, auf Märkten wie Camden Market oder in Straßen wie der Brick Lane im East End mischen sich Musik, Sprachen und Küchen aus aller Welt.",
 			"Beispiel zu den Lebensbedingungen: Wirtschaftliche Gegensätze liegen in London oft nah beieinander. Im Finanzzentrum der City of London und in den modernen Bürotürmen von Canary Wharf entstehen internationale Arbeitsplätze, während viele Familien in anderen Vierteln auf bezahlbare Wohnungen, gute Bus- und U-Bahn-Verbindungen (London Underground / The Tube) und öffentliche Parks achten. Auf der Karte siehst du, wie die Themse den Norden und den Süden der Stadt teilt."
 		],
-		"material": "City Portrait · Living in London\nLondon is a city of contrasts. In the West End you find theatres, museums and Buckingham Palace. A few miles east, the historic City of London and Canary Wharf form major centres for banking and international companies.\nAt the same time, London is famous for its cultural diversity: families from hundreds of backgrounds live across the city, and over 300 languages are spoken in London schools. On Saturdays, visitors enjoy street food at Camden Market in North London or explore South Asian shops in Brick Lane. Because housing can be very expensive, many commuters travel every day by bus or on the Underground ('the Tube').",
+		"material": "City Portrait · Living in London\nLondon is a city of contrasts. In the West End you find theatres, museums and Buckingham Palace. A few miles east, the historic City of London and Canary Wharf form major centres for banking and international companies.\nAt the same time, London is famous for its cultural diversity: families from hundreds of backgrounds live across the city, and over 300 languages are spoken in London. On Saturdays, visitors enjoy street food at Camden Market in North London or explore South Asian shops in Brick Lane. Because housing can be very expensive, many commuters travel every day by bus or on the Underground ('the Tube').",
 		"materialLabel": "Eigenes englisches Übungsmaterial · nach den verlinkten Quellen zu London und Transport for London",
 		"materialLanguage": "en",
 		"sourceIds": [
@@ -22,34 +22,7 @@
 			"london-gov",
 			"wiki-tfl"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Was zeigt das Stadtporträt über Wirtschaft und Alltag in London?",
-			"answer": "London verbindet kulturelle Vielfalt und wichtige Finanzviertel mit hohen Wohnkosten und langen Pendlerwegen.",
-			"wrong": [
-				"Alle Londonerinnen und Londoner arbeiten im Tourismus im West End.",
-				"In London gibt es keine großen Unterschiede zwischen einzelnen Stadtteilen."
-			],
-			"explanation": "Im Text stehen Vielfalt (über 300 Sprachen in Schulen), Finanzzentren (City, Canary Wharf), hohe Wohnkosten und Pendlerverkehr nebeneinander."
-		},
 		"takeaway": "London ist eine vielfältige Metropole mit starken wirtschaftlichen und sozialen Kontrasten zwischen Finanzvierteln, bunten Wohn- und Marktvierteln und teurem Wohnraum.",
-		"practice": [
-			{
-				"prompt": "What do Londoners often call the London Underground? The ___ (Spitzname der U-Bahn)",
-				"answers": [
-					"Tube",
-					"the Tube"
-				],
-				"feedback": "Die Londoner U-Bahn wird im Alltag meist the Tube genannt."
-			},
-			{
-				"prompt": "Which river flows through London from west to east? The River ___ (Fluss durch London)",
-				"answers": [
-					"Thames"
-				],
-				"feedback": "Die Themse heißt auf Englisch River Thames."
-			}
-		],
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -72,49 +45,113 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "london-map",
-			"goals": [
-				{
-					"label": "Fluss durch London",
-					"before": "Boats and bridges cross the",
-					"after": "from west to east.",
-					"options": [
-						"River Thames",
-						"Mississippi",
-						"English Channel"
-					],
-					"answer": "River Thames",
-					"explanation": "Die Themse (River Thames) fließt mitten durch London."
-				},
-				{
-					"label": "Kulturelle Vielfalt im East End",
-					"before": "Famous markets and South Asian shops are in",
-					"after": "in East London.",
-					"options": [
-						"Brick Lane",
-						"Buckingham Palace",
-						"Greenwich Observatory"
-					],
-					"answer": "Brick Lane",
-					"explanation": "Brick Lane im East End steht für Vielfalt, Geschäfte und Essen."
-				},
-				{
-					"label": "Modernes Wirtschaftszentrum",
-					"before": "Tall office buildings stand in",
-					"after": "in the Docklands.",
-					"options": [
-						"Canary Wharf",
-						"Camden Market",
-						"Hyde Park"
-					],
-					"answer": "Canary Wharf",
-					"explanation": "Canary Wharf ist ein großes modernes Finanz- und Büroviertel in den Docklands."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Londoner Kontraste",
+			"frames": [
+				{
+					"icon": "bridge",
+					"term": "River Thames",
+					"label": "Themse",
+					"text": "Die Themse fließt von Westen nach Osten durch London. Die U-Bahn heißt auch *the Tube*."
+				},
+				{
+					"icon": "market",
+					"term": "Brick Lane",
+					"label": "Marktstraße",
+					"text": "Auf Märkten wie in der Brick Lane hörst du viele Sprachen. In London werden über 300 Sprachen gesprochen."
+				},
+				{
+					"icon": "blocks",
+					"term": "Canary Wharf",
+					"label": "Finanzviertel",
+					"text": "Hohe Bürotürme prägen das Finanzviertel. Teure Wohnungen können für Beschäftigte lange Pendelwege bedeuten."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere zwei Finanzzentren in London.",
+				"segments": [
+					"City of London",
+					"Camden Market",
+					"Canary Wharf",
+					"Buckingham Palace"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Suche die zwei Finanzzentren."
+			},
+			"talk": {
+				"question": "*Why do some workers travel so far?*",
+				"answer": "Homes near work can cost a lot.",
+				"wrong": [
+					"Nobody works in central London.",
+					"There are no flats in the city."
+				],
+				"tip": "Hohe Wohnkosten beeinflussen den Arbeitsweg.",
+				"excerpt": "Housing can be expensive in central London."
+			},
+			"find": {
+				"prompt": "Wo arbeiten viele Bankangestellte?",
+				"icon": "blocks"
+			}
+		},
+		"quiz": {
+			"question": "Wie nennen viele Londoner die U-Bahn?",
+			"answer": "the Tube",
+			"wrong": [
+				"the Tram",
+				"the Thames"
+			],
+			"tip": "Denk an eine Röhre.",
+			"explanation": "Die Form der Tunnel erinnert an eine Röhre, auf Englisch *tube*."
+		},
+		"practice": [
+			{
+				"question": "*The River __ flows east.* (Flussname)",
+				"answers": [
+					"Thames"
+				],
+				"tip": "Sieh dir die Brücken an."
+			},
+			{
+				"question": "*Canary __ is a financial centre.* (Ortsname ergänzen)",
+				"answers": [
+					"Wharf"
+				],
+				"tip": "Suche den Namen des Finanzviertels."
+			},
+			{
+				"question": "*There are street food stalls at __ Market.* (Name aus dem Text)",
+				"answers": [
+					"Camden"
+				],
+				"tip": "Suche den Markt in Nordlondon.",
+				"excerpt": "Visitors enjoy street food at Camden Market."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*I work in a tower in the Docklands and live far away.* Welches Paar passt?",
+				"answer": "Canary Wharf and a long commute",
+				"wrong": [
+					"Camden Market and a short walk",
+					"Brick Lane and a quiet farm"
+				],
+				"tip": "Verbinde den Arbeitsplatz mit der Länge des Wegs."
+			},
+			{
+				"question": "Welche Beobachtung belegt sprachliche Vielfalt am Markt?",
+				"answer": "I hear greetings in six languages.",
+				"wrong": [
+					"I count six office towers.",
+					"I see six trains at one station."
+				],
+				"tip": "Die Zahl allein sagt nichts über Sprachen."
+			}
+		]
 	},
 	{
 		"id": "e6-london-directions",
@@ -128,7 +165,7 @@
 			"5"
 		],
 		"paragraphs": [
-			"Wenn du dich in London zurechtfindest, brauchst du höfliche Gesprächseinstiege und genaue Präpositionen der Richtung. Mit „Excuse me, how do I get to the Science Museum?“ oder „Could you tell me the way to the station, please?“ beginnst du das Gespräch freundlich. Wenn du etwas nicht verstehst, hilft „Sorry, could you say that again, please?“",
+			"Wenn du dich in London zurechtfindest, brauchst du höfliche Gesprächseinstiege und genaue Präpositionen der Richtung. Mit „*Excuse me, how do I get to the Science Museum?*“ oder „*Could you tell me the way to the station, please?*“ beginnst du das Gespräch freundlich. Wenn du etwas nicht verstehst, hilft „Sorry, could you say that again, please?“",
 			"Beispiel auf der Wegeskizze: „Walk through Green Park, go across the bridge, turn right and walk along the river.“ Achte auf fünf wichtige Präpositionen aus Klasse 6: along (entlang), across (über / auf die andere Seite), through (durch etwas hindurch), by (neben / an … vorbei, auch Verkehrsmittel by bus) und above (über, ohne Berührung, z. B. above the shop). Übe die Wegbeschreibung laut mit der Skizze."
 		],
 		"material": "Dialogue near Green Park:\nVisitor: “Excuse me, how do I get to the museum?”\nLocal: “Sure! Walk through Green Park first. Then go across the bridge over the River Thames. Turn left at the corner and walk along the river. The museum is right by the bus stop, below the big clock — no, look up, the blue sign is above the entrance!”\nVisitor: “Thank you very much!”",
@@ -138,38 +175,12 @@
 			"lp",
 			"wiki-tfl"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "You want to cross a bridge from one side of the river to the other. Which preposition fits best?",
-			"answer": "across the bridge",
-			"wrong": [
-				"through the bridge",
-				"above the park"
-			],
-			"explanation": "across bedeutet über etwas hinüber auf die andere Seite (across the bridge / street), through bedeutet durch einen Raum oder Park hindurch."
-		},
-		"takeaway": "Präpositionen des Wegs: through (durch einen Park/Tunnel), across (über eine Straße/Brücke), along (eine Straße/einen Fluss entlang), by (neben/bei), above (höher als / über).",
-		"practice": [
-			{
-				"prompt": "Walk ___ Green Park to reach the bridge. (durch den Park hindurch)",
-				"answers": [
-					"through"
-				],
-				"feedback": "through beschreibt die Bewegung durch einen Raum oder Park."
-			},
-			{
-				"prompt": "Go ___ the bridge to the other side of the river. (über die Brücke hinüber)",
-				"answers": [
-					"across"
-				],
-				"feedback": "across führt von einer Seite auf die andere."
-			}
-		],
+		"takeaway": "Präpositionen des Wegs: *through* (durch einen Park/Tunnel), *across* (über eine Straße/Brücke), *along* (eine Straße/einen Fluss entlang), *by* (neben/bei), *above* (höher als / über).",
 		"tasks": {
 			"1": {
 				"language": "en",
 				"prompt": "Look at the street map and write directions from the Tube Station to the Bookshop or the Museum. Use at least three of these words: through, across, along, turn right/left.",
-				"model": "Excuse me, how do I get to the museum? First, walk straight past the Tube Station and go through Green Park. Then turn right and go across the bridge. Walk along the road on the other side, and the museum is on your left.",
+				"model": "Excuse me, how do I get to the museum? From the Tube station, go through Green Park. Turn right and walk across the bridge. Turn left and walk along the river to the museum.",
 				"criteria": [
 					"Ich eröffne oder formuliere eine klare Wegbeschreibung.",
 					"Ich setze mindestens drei Wege-Präpositionen richtig ein.",
@@ -187,49 +198,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "street-map",
-			"goals": [
-				{
-					"label": "Durch den Park",
-					"before": "From the station, walk",
-					"after": "Green Park.",
-					"options": [
-						"through",
-						"above",
-						"between"
-					],
-					"answer": "through",
-					"explanation": "Durch einen Park geht man hindurch: through Green Park."
-				},
-				{
-					"label": "Über die Brücke",
-					"before": "Go",
-					"after": "the bridge over the River Thames.",
-					"options": [
-						"across",
-						"into",
-						"under"
-					],
-					"answer": "across",
-					"explanation": "Von Ufer zu Ufer überquert man die Brücke: across the bridge."
-				},
-				{
-					"label": "Den Fluss entlang",
-					"before": "Before the museum, walk",
-					"after": "the river path.",
-					"options": [
-						"along",
-						"above",
-						"through"
-					],
-					"answer": "along",
-					"explanation": "Entlang eines Wegs oder Flusses heißt along."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": true
+		"speaking": true,
+		"studio": {
+			"topic": "Zum Museum",
+			"frames": [
+				{
+					"icon": "tree",
+					"term": "through",
+					"label": "hindurch",
+					"text": "*Walk through Green Park.* Der erfundene Weg führt mitten durch den Park."
+				},
+				{
+					"icon": "bridge",
+					"term": "across",
+					"label": "hinüber",
+					"text": "*Go across the bridge.* Du wechselst das Ufer. Bei Unklarheit fragst du *Sorry, could you repeat that, please?*"
+				},
+				{
+					"icon": "wave",
+					"term": "along",
+					"label": "entlang",
+					"text": "*Walk along the river.* Du bleibst am Ufer. *By* bedeutet bei, *above* heißt oberhalb."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Wörter für Bewegungen quer hinüber oder hindurch.",
+				"segments": [
+					"along",
+					"across",
+					"above",
+					"through"
+				],
+				"targets": [
+					1,
+					3
+				],
+				"hint": "Wechselst du die Seite oder gehst du mitten durch etwas?"
+			},
+			"talk": {
+				"question": "*I didn't catch the way. What can I ask?*",
+				"answer": "Could you repeat that, please?",
+				"wrong": [
+					"How much is a return ticket?",
+					"Can I pay by card, please?"
+				],
+				"tip": "Bitte um Wiederholung der Beschreibung."
+			},
+			"find": {
+				"prompt": "Du willst ans andere Ufer. Wie?",
+				"icon": "bridge"
+			}
+		},
+		"quiz": {
+			"question": "Du wechselst über die Brücke das Ufer. Was passt?",
+			"answer": "Go across the bridge.",
+			"wrong": [
+				"Wait by the bridge.",
+				"Walk along the river."
+			],
+			"tip": "Du willst ans andere Ufer.",
+			"explanation": "Mit *across* wechselst du von einer Seite auf die andere."
+		},
+		"practice": [
+			{
+				"question": "*Walk __ Green Park.* (mitten hindurch)",
+				"answers": [
+					"through"
+				],
+				"tip": "Du betrittst den Park und verlässt ihn wieder."
+			},
+			{
+				"question": "*The sign is __ the door.* (oberhalb, mit *a*)",
+				"answers": [
+					"above"
+				],
+				"tip": "Der Blick geht nach oben."
+			},
+			{
+				"question": "*Go __ the Thames.* (am Ufer entlang)",
+				"answers": [
+					"along"
+				],
+				"tip": "Du folgst dem Verlauf des Flusses."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*The museum is by the stop. A sign hangs above the door.* Wo liegt der Eingang?",
+				"answer": "By the stop, under the sign.",
+				"wrong": [
+					"In the park by the trees.",
+					"Above the sign on the roof."
+				],
+				"tip": "Vergleiche die Lage von Schild und Eingang."
+			},
+			{
+				"question": "Du gehst den Beispielweg zurück. Welche Reihenfolge passt jetzt?",
+				"answer": "river path, bridge, park",
+				"wrong": [
+					"park, bridge, river path",
+					"bridge, river path, park"
+				],
+				"tip": "Starte am Museum und kehre die Reihenfolge um."
+			}
+		]
 	},
 	{
 		"id": "e6-london-tickets",
@@ -242,8 +315,8 @@
 			"5"
 		],
 		"paragraphs": [
-			"Beim Fahrkartenkauf (buying a ticket) am Bahnhof oder in der U-Bahn brauchst du klare, höfliche Fragen. Wichtige Begriffe sind single ticket (einfache Fahrt), return ticket (Hin- und Rückfahrt), platform (Gleis) und timetable (Fahrplan). Mit „I'd like a return ticket to Greenwich, please“ drückst du deinen Wunsch höflich aus.",
-			"Beispiel aus einem Gespräch am Schalter: „What time does the next train leave? — At 10:15 from Platform 4. — Sorry, could you say that again? Did you say Platform 4?“ Wenn du nicht sicher bist, wiederholst du die Zahl als Kontrollfrage oder fragst höflich nach. Höre zuerst das Übungsskript an und sprich danach die Rolle des Fahrgasts laut."
+			"Beim Fahrkartenkauf (buying a ticket) am Bahnhof oder in der U-Bahn brauchst du klare, höfliche Fragen. Wichtige Begriffe sind single ticket (einfache Fahrt), return ticket (Hin- und Rückfahrt), platform (Gleis) und timetable (Fahrplan). Mit „*I'd like a return ticket to Greenwich, please*“ drückst du deinen Wunsch höflich aus.",
+			"Beispiel aus einem Gespräch am Schalter: „*What time does the next train leave? — At 10:15 from Platform 4. — Sorry, could you say that again? Did you say Platform 4?*“ Wenn du nicht sicher bist, wiederholst du die Zahl als Kontrollfrage oder fragst höflich nach. Höre zuerst das Übungsskript an und sprich danach die Rolle des Fahrgasts laut."
 		],
 		"material": "At London Bridge Station:\nClerk: “Good morning! How can I help you?”\nLiam: “Hello! I'd like two child return tickets to Greenwich, please.”\nClerk: “Certainly. That's six pounds altogether. The next train leaves at 10:15 from Platform 4.”\nLiam: “Sorry, I didn't catch the platform number. Could you repeat that, please?”\nClerk: “Platform 4, just on your left.”\nLiam: “Platform 4 at 10:15. Thank you very much!”",
 		"materialLabel": "Eigenes englisches Hör- und Sprechskript · Fahrkartenkauf am Bahnhof",
@@ -252,34 +325,7 @@
 			"lp",
 			"wiki-tfl"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "You want to travel to Greenwich and come back by train later today. What do you ask for?",
-			"answer": "I'd like a return ticket to Greenwich, please.",
-			"wrong": [
-				"Give me a single ticket, no thank you.",
-				"I want to buy a platform four."
-			],
-			"explanation": "Hin- und Rückfahrt heißt return ticket; eine einfache Fahrt wäre ein single ticket. I'd like … please ist höflich."
-		},
-		"takeaway": "Am Schalter: single ticket (einfache Fahrt), return ticket (Hin- und Rückfahrt), platform (Gleis). Höfliche Wünsche mit I'd like … please; Nachfragen mit Could you repeat that, please?",
-		"practice": [
-			{
-				"prompt": "A ticket there and back is a ___ ticket. (Hin- und Rückfahrt)",
-				"answers": [
-					"return"
-				],
-				"feedback": "return ticket bezeichnet die Hin- und Rückfahrkarte."
-			},
-			{
-				"prompt": "The train leaves from ___ 4. (Gleis auf Englisch)",
-				"answers": [
-					"Platform",
-					"platform"
-				],
-				"feedback": "platform bedeutet Bahnsteig bzw. Gleis."
-			}
-		],
+		"takeaway": "Am Schalter: *single ticket* (einfache Fahrt), *return ticket* (Hin- und Rückfahrt), *platform* (Gleis). Höfliche Wünsche mit *I'd like … please*; Nachfragen mit *Could you repeat that, please?*",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -302,48 +348,116 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Fahrkartenwunsch",
-					"before": "I'd like two",
-					"after": "to Greenwich, please.",
-					"options": [
-						"return tickets",
-						"platforms",
-						"timetables"
-					],
-					"answer": "return tickets",
-					"explanation": "Für Hin- und Rückfahrt bestellt man return tickets."
-				},
-				{
-					"label": "Nachfrage bei Nichtverstehen",
-					"before": "Sorry, I didn't catch that.",
-					"after": "the platform number, please?",
-					"options": [
-						"Could you repeat",
-						"You must write",
-						"I don't buy"
-					],
-					"answer": "Could you repeat",
-					"explanation": "Could you repeat … please? bittet freundlich um Wiederholung."
-				},
-				{
-					"label": "Abfahrtszeit erfragen",
-					"before": "What time",
-					"after": "leave?",
-					"options": [
-						"does the next train",
-						"is the next train",
-						"do the next train"
-					],
-					"answer": "does the next train",
-					"explanation": "Im Simple Present für feste Fahrpläne lautet die Frage: What time does the next train leave?"
-				}
-			]
-		},
 		"listening": true,
-		"speaking": true
+		"speaking": true,
+		"studio": {
+			"topic": "Am Schalter",
+			"frames": [
+				{
+					"icon": "ticket",
+					"term": "single ticket",
+					"label": "einfache Fahrt",
+					"text": "Ein *single ticket* gilt für den Hinweg. Hör beim Kauf auf Ziel und Anzahl."
+				},
+				{
+					"icon": "arrows",
+					"term": "return ticket",
+					"label": "hin und zurück",
+					"text": "*I'd like two child return tickets to Greenwich, please.* Damit bestellst du höflich Hin- und Rückfahrt für zwei Kinder."
+				},
+				{
+					"icon": "train",
+					"term": "platform",
+					"label": "Bahnsteig",
+					"text": "*The next train leaves at 10:15 from Platform 4.* Im Beispiel fährt der nächste Zug um 10:15 Uhr von Gleis 4 ab."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere Uhrzeit und Gleis.",
+				"segments": [
+					"The train",
+					"leaves at",
+					"10:15",
+					"from",
+					"Platform 4"
+				],
+				"targets": [
+					2,
+					4
+				],
+				"hint": "Achte auf die beiden Zahlen."
+			},
+			"talk": {
+				"question": "*Single or return? You need to come back today.*",
+				"answer": "A return, please.",
+				"wrong": [
+					"A single, please.",
+					"No ticket, thanks."
+				],
+				"tip": "Du möchtest heute auch zurückfahren."
+			},
+			"find": {
+				"prompt": "Du willst auch zurückfahren. Was bestellst du?",
+				"icon": "arrows"
+			}
+		},
+		"quiz": {
+			"question": "Was bestellt Liam für die Fahrt nach Greenwich?",
+			"answer": "Two child returns",
+			"wrong": [
+				"Two adult singles",
+				"Three child singles"
+			],
+			"tip": "Achte auf Anzahl und Alter.",
+			"excerpt": "I'd like two child return tickets to Greenwich, please.",
+			"explanation": "Liam braucht für zwei Kinder jeweils die Hin- und Rückfahrt."
+		},
+		"practice": [
+			{
+				"question": "*The train leaves from __ 4.* (Wort aus dem Dialog)",
+				"answers": [
+					"platform"
+				],
+				"tip": "Suche den Ort zum Einsteigen.",
+				"excerpt": "The next train leaves at 10:15 from Platform 4."
+			},
+			{
+				"question": "*That's __ pounds altogether.* (Zahl)",
+				"answers": [
+					"6",
+					"six"
+				],
+				"tip": "Höre auf den Gesamtpreis.",
+				"excerpt": "That's six pounds altogether."
+			},
+			{
+				"question": "*Could you __ that, please?* (wiederholen)",
+				"answers": [
+					"repeat"
+				],
+				"tip": "Du hast die Angabe nicht verstanden."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Jedes Kind zahlt im Beispiel den gleichen Anteil. Was kostet die Hin- und Rückfahrt pro Kind?",
+				"answer": "£3",
+				"wrong": [
+					"£6",
+					"£12"
+				],
+				"tip": "Teile den Gesamtpreis durch die Kinderzahl.",
+				"excerpt": "Two child return tickets. Six pounds altogether."
+			},
+			{
+				"question": "Du kennst die Uhrzeit, hast aber das Gleis überhört. Welche gezielte Bitte passt?",
+				"answer": "Could you repeat the platform number?",
+				"wrong": [
+					"Could you say the departure time again?",
+					"Could I have two more return tickets?"
+				],
+				"tip": "Welche Angabe fehlt zum Einsteigen?"
+			}
+		]
 	}
 ]

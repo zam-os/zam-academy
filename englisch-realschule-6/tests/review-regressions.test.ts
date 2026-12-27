@@ -20,11 +20,11 @@ describe("Grade 6 Realschule pedagogical accuracy checks", () => {
 	it("keeps possessive pronouns apostrophe-free and distinct from determiners", () => {
 		const lesson = findLesson("e6-possessives")!;
 		expect(lesson.paragraphs.join(" ")).toContain("niemals einen Apostroph");
-		expect(checkPractice(lesson.practice, ["mine", "her's"])).toEqual([
+		expect(checkPractice(lesson.practice, ["mine", "her's", "theirs"])).toEqual(
+			[true, false, true],
+		);
+		expect(checkPractice(lesson.practice, ["mine", "hers", "theirs"])).toEqual([
 			true,
-			false,
-		]);
-		expect(checkPractice(lesson.practice, ["mine", "hers"])).toEqual([
 			true,
 			true,
 		]);
