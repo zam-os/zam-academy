@@ -291,7 +291,7 @@ const food: StudioLesson = {
 		),
 		choice(
 			"b2",
-			"Deine Gastfamilie in England sagt: *We have tea at six, and sandwiches for lunch.* Was bedeutet *tea* hier?",
+			"Deine Gastfamilie in England sagt: *We have tea at six in the evening, and sandwiches for lunch.* Was bedeutet *tea* hier?",
 			"~das Abendessen",
 			[
 				["~das Frühstück am Morgen", "Nach *lunch* (Mittagessen) folgt um sechs Uhr abends eine spätere Mahlzeit."],
@@ -581,7 +581,7 @@ const routine: StudioLesson = {
 				["My brother sometimes is loud.", "Nach *is* steht das Häufigkeitswort."],
 				["Sometimes is my brother loud.", "Vor dem Verb muss die Person stehen."],
 			],
-			"Nach *is* steht das Häufigkeitswort dahinter: *My brother is sometimes loud.*",
+			"Bei *is* steht das Häufigkeitswort dahinter: *My brother is sometimes loud.*",
 		),
 		choice(
 			"t4",
@@ -735,10 +735,10 @@ const festivals: StudioLesson = {
 			"Sam erzählt von *Bonfire Night* am 5. November. Wie antwortest du genau und freundlich?",
 			"We don’t celebrate Bonfire Night in Germany, but it sounds nice.",
 			[
-				["In Germany everybody celebrates Bonfire Night in December.", "*Everybody* behauptet zu viel, und *Bonfire Night* ist ein britisches Fest im November."],
-				["Nobody in the UK celebrates Bonfire Night today.", "*Nobody* behauptet das Gegenteil zu stark: Viele Menschen im UK schauen sich dort Feuerwerk an."],
+				["In Germany everybody watches fireworks on 5 November, too.", "*Everybody* behauptet zu viel, und *Bonfire Night* am 5. November feiert man in Deutschland normalerweise nicht."],
+				["That is strange. In Germany nobody likes fireworks.", "*Strange* wertet ab, und *nobody* behauptet für ganz Deutschland zu viel."],
 			],
-			"Mit *We don’t celebrate Bonfire Night in Germany, but it sounds nice.* sprichst du freundlich über Deutschland, ohne *everybody* oder *nobody* zu behaupten.",
+			"Mit *We don’t celebrate Bonfire Night in Germany, but it sounds nice.* vergleichst du freundlich, ohne zu werten und ohne *everybody* oder *nobody* zu behaupten.",
 		),
 	],
 	again: "Die Sätze über Feste noch einmal lesen",

@@ -539,7 +539,7 @@ main:has(.studio) {
 	gap: 0.4rem;
 	list-style: none;
 	padding: 0;
-	margin: 0;
+	margin: 0 0 0.4rem 0.9rem;
 }
 .dots button {
 	width: 2rem;
@@ -575,6 +575,7 @@ main:has(.studio) {
 	color: var(--gold);
 }
 .row-note {
+	display: flow-root;
 	width: fit-content;
 	max-width: 100%;
 	margin: 0.8rem 0;
@@ -1938,6 +1939,7 @@ main summary {
 	}
 	.dots {
 		float: none;
+		margin: 0;
 	}
 	#bonus-note {
 		margin-top: 0.8rem;

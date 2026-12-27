@@ -245,6 +245,25 @@ describe("Actual page event handlers", () => {
 		expect(app.get("#comparison").innerHTML).toBe("");
 		expect(app.get("#writing-status").textContent).toContain("anderen Tab");
 	});
+	it("opens #second-text when another tab updates draft 2 without clobbering draft 1", async () => {
+		const lesson = lessonOf("e5-writing");
+		const key1 = writingKey(lesson.id, 1);
+		const key2 = writingKey(lesson.id, 2);
+		const initial = freshProgress();
+		initial.drafts[key1] = "Dear Sam, I am in London.";
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(app.get("#second-text").open).toBe(false);
+		const remote = app.read();
+		remote.drafts[key2] = "Hi Sam, on Monday I have PE. Bye, Mia.";
+		localStorage.setItem(STORAGE_KEY, JSON.stringify(remote));
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		expect(app.get("#draft").value).toBe("Dear Sam, I am in London.");
+		expect(app.get("#draft-2").value).toBe(remote.drafts[key2]);
+		expect(app.get("#second-text").open).toBe(true);
+		expect(app.get("#writing-status-2").textContent).toContain("anderen Tab");
+	});
 	it("shows where a text stays next to every text field", async () => {
 		for (const lesson of LESSONS) {
 			const app = await openApp(at(lesson, "show"));
@@ -287,26 +306,31 @@ describe("Actual page event handlers", () => {
 		expect(shown(app.get("#bonus-note"))).toContain("ohne Tipp");
 		expect(app.all(".tip")).toHaveLength(0);
 	});
-	it("shows no open required task where the whole former level 2 was solved", async () => {
-		const lesson = lessonOf("e5-routine");
-		const initial = {
-			...freshProgress(),
-			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
-			solved: LEGACY_LEVEL2_IDS.map((tid) => solvedKey(lesson.id, 2, tid)),
-		};
-		const app = await openApp(at(lesson, "practice"), initial);
-		const dots = app.all("[data-page]");
-		expect(dots).toHaveLength(5);
-		for (const dot of dots) {
-			expect(dot.textContent).toBe("★");
-			expect(dot.getAttribute("aria-label")).toMatch(/, geschafft$/);
+	it("shows no open required task and keeps all three stars where the whole former level 2 was solved", async () => {
+		for (const id of ["e5-routine", "e5-classroom"]) {
+			const lesson = lessonOf(id);
+			const initial = {
+				...freshProgress(),
+				goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+				solved: LEGACY_LEVEL2_IDS.map((tid) => solvedKey(lesson.id, 2, tid)),
+			};
+			const app = await openApp(at(lesson, "practice"), initial);
+			expect(app.stars()).toEqual([true, true, true]);
+			const dots = app.all("[data-page]");
+			expect(dots).toHaveLength(5);
+			for (const dot of dots.slice(0, 3)) {
+				expect(dot.textContent).toBe("★");
+				expect(dot.getAttribute("aria-label")).toMatch(/, geschafft$/);
+			}
+			expect(shown(app.get("#row-note"))).toContain("Aufgaben geschafft!");
+			expect(shown(app.get("#row-note"))).toContain("Deine Postkarte ist fertig.");
+			await app.click('[data-step="show"]');
+			expect(app.all("#to-bonus")).toHaveLength(0);
+			await app.click("#back");
+			expect(app.get(".tray").textContent).toBe(
+				`1 von ${LESSONS.length} Postkarten im Album`,
+			);
 		}
-		expect(shown(app.get("#row-note"))).toContain("Aufgaben geschafft!");
-		expect(shown(app.get("#row-note"))).toContain("Deine Postkarte ist fertig.");
-		await app.click("#back");
-		expect(app.get(".tray").textContent).toBe(
-			`1 von ${LESSONS.length} Postkarten im Album`,
-		);
 	});
 	it("keeps a lesson open whose level 2 was only half done before", async () => {
 		const lesson = lessonOf("e5-routine");

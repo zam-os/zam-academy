@@ -9,7 +9,7 @@ import {
 	recordTask,
 	writingKey,
 } from "../src/storage/progress";
-import { STUDIO } from "../src/studio/content";
+import { STUDIO, studioLesson } from "../src/studio/content";
 import { solves } from "../src/studio/engine";
 import { plain } from "../src/studio/rich";
 import {
@@ -55,7 +55,7 @@ function matchingIndices(task: TapTask, fits: (segment: string, i: number) => bo
 	return task.segments.flatMap((segment, i) => (fits(clean(segment), i) ? [i] : []));
 }
 
-/* ---------- 1. Independent rule/calculation checks (57 of 80 bonus tasks) ---------- */
+/* ---------- 1. Independent rule, calculation & material checks (42 of 80) ---------- */
 
 const ORDINAL_DAYS: Record<string, number> = {
 	first: 1, second: 2, third: 3, thirteenth: 13, thirtieth: 30,
@@ -66,15 +66,53 @@ const MONTHS_DE: Record<string, string> = {
 const NUMBER_WORDS: Record<number, string> = {
 	13: "thirteen", 30: "thirty", 40: "forty",
 };
-const CLOCK_HOURS: Record<string, number> = {
+const CLOCK_HOURS_EN: Record<string, number> = {
 	six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12,
+};
+const CLOCK_HOURS_DE: Record<string, number> = {
+	sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, elf: 11, zwölf: 12,
 };
 const AE_TO_BE: Record<string, string> = {
 	favorite: "favourite",
 	color: "colour",
 };
+const VOWEL_START_WORDS = new Set(["old", "hour", "apple", "egg", "aunt"]);
+const CONSONANT_START_WORDS = new Set(["big", "house", "garden", "book", "desk", "uniform"]);
+const QUANTIFIER_FITS: Record<string, { countablePlural: boolean; uncountable: boolean }> = {
+	many: { countablePlural: true, uncountable: false },
+	much: { countablePlural: false, uncountable: true },
+	"a lot of": { countablePlural: true, uncountable: true },
+};
+const NOUN_COUNTABILITY: Record<string, "countablePlural" | "uncountable"> = {
+	friends: "countablePlural",
+	milk: "uncountable",
+	books: "countablePlural",
+	time: "uncountable",
+};
+const FESTIVAL_PREP = (after: string): "at" | "in" | "on" => {
+	if (/^\d+\s+[A-Z]/.test(after)) return "on";
+	if (/^(January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(after))
+		return "in";
+	return "at";
+};
+const ISLAND_OF: Record<string, "Great Britain" | "Ireland"> = {
+	Edinburgh: "Great Britain",
+	Cardiff: "Great Britain",
+	London: "Great Britain",
+	Belfast: "Ireland",
+	Dublin: "Ireland",
+};
+const STATE_OF: Record<string, "UK" | "Republic of Ireland"> = {
+	Edinburgh: "UK",
+	Cardiff: "UK",
+	London: "UK",
+	Belfast: "UK",
+	Dublin: "Republic of Ireland",
+};
+const OUTSIDE_LOWER_48 = new Set(["Alaska", "Hawaii"]);
 const VOWEL_SOUNDS: Record<string, string> = {
 	cat: "æ",
+	cut: "ʌ",
 	bus: "ʌ",
 	ship: "ɪ",
 	duck: "ʌ",
@@ -90,9 +128,8 @@ const TH_SOUNDS: Record<string, "θ" | "ð"> = {
 	mother: "ð",
 	this: "ð",
 };
-const ON_GREAT_BRITAIN = new Set(["Edinburgh", "Cardiff", "London"]);
-const OUTSIDE_LOWER_48 = new Set(["Alaska", "Hawaii"]);
 const CLOTHES_FIELD = new Set(["jacket", "shoes", "cap", "dress", "trousers", "jeans"]);
+const RHYME_AIR = new Set(["there", "bear", "chair", "hair", "pair"]);
 
 type RuleCheck = (task: PracticeTask) => void;
 
@@ -114,7 +151,6 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	// e5-time
 	"e5-time:t3": (task) => {
 		const tap = task as TapTask;
-		// Preposition immediately before a clock time ("o'clock") must be "at", not "in"/"on".
 		const wrong = matchingIndices(
 			tap,
 			(seg, i) =>
@@ -126,16 +162,22 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const c = task as ChoiceTask;
 		const m = /quarter to ([a-z]+).*?um ([a-z]+)/i.exec(clean(c.question));
 		expect(m).not.toBeNull();
-		const target = CLOCK_HOURS[m![1]];
-		const mins = target * 60 - ((target - 1) * 60 + 45);
-		expect(onlyOption(c, (o) => o === `${mins} Minuten`)).toBe(c.answer);
+		const nowMins = (CLOCK_HOURS_EN[m![1].toLowerCase()] - 1) * 60 + 45;
+		const busMins = CLOCK_HOURS_DE[m![2].toLowerCase()] * 60;
+		const waitMins = busMins - nowMins;
+		expect(waitMins).toBeGreaterThan(0);
+		expect(onlyOption(c, (o) => o === `${waitMins} Minuten`)).toBe(c.answer);
 	},
 	// e5-world
 	"e5-world:t1": (task) => {
 		const c = task as ChoiceTask;
-		const canada = findLesson("e5-world")!.paragraphs.join(" ");
-		expect(canada).toMatch(/Kanada|Canada/);
-		expect(onlyOption(c, (o) => o === "Englisch und Französisch")).toBe(c.answer);
+		const q = clean(c.question);
+		expect(q).toContain("Kanada");
+		const lessonText = studioLesson("e5-world").pieces.map((p) => p.text).join(" ");
+		expect(lessonText).toContain("In Kanada gilt Englisch neben Französisch");
+		expect(
+			onlyOption(c, (o) => o.includes("Englisch") && o.includes("Französisch")),
+		).toBe(c.answer);
 	},
 	"e5-world:b1": (task) => {
 		const tap = task as TapTask;
@@ -145,15 +187,8 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-family
-	"e5-family:t1": (task) => {
-		const c = task as ChoiceTask;
-		// Owner is Tom (male -> his), even though the noun is sister.
-		expect(clean(c.question)).toContain("Tom");
-		expect(onlyOption(c, (o) => /\bhis sister\b/.test(o))).toBe(c.answer);
-	},
 	"e5-family:t3": (task) => {
 		const tap = task as TapTask;
-		// "It's" followed by a bare noun ("name") is a possessive error (needs "Its").
 		const wrong = matchingIndices(
 			tap,
 			(seg, i) => /^It’s$/i.test(seg) && /^name\b/.test(tap.segments[i + 1] ?? ""),
@@ -161,26 +196,17 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-to-be
-	"e5-to-be:b1": (task) => {
-		const c = task as ChoiceTask;
-		// "Are you and Sam ...?" answered by the speaker + Sam -> "we", positive short answer uncontracted.
-		expect(onlyOption(c, (o) => o === "Yes, we are.")).toBe(c.answer);
-	},
 	"e5-to-be:b2": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(tap, (seg, i) => {
 			const prev = clean(tap.segments[i - 1] ?? "");
-			if (/\band\b/.test(prev) && seg === "am") return true;
-			if (/^Our dog$/.test(prev) && seg === "are") return true;
+			if (/\band\b/.test(prev) && seg !== "are") return true;
+			if (/^Our dog$/.test(prev) && seg !== "is") return true;
 			return false;
 		});
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-have-got
-	"e5-have-got:t1": (task) => {
-		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => /\bhasn’t got\b/.test(o))).toBe(c.answer);
-	},
 	"e5-have-got:b1": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
@@ -191,10 +217,6 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-home
-	"e5-home:b1": (task) => {
-		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => /^Are there any pictures\b/.test(o))).toBe(c.answer);
-	},
 	"e5-home:b2": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
@@ -203,66 +225,60 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
-	// e5-pets
-	"e5-pets:t4": (task) => {
-		const c = task as ChoiceTask;
-		expect(clean(c.question)).toContain("zehn");
-		expect(onlyOption(c, (o) => /^There are ten fish\.$/.test(o))).toBe(c.answer);
-	},
 	// e5-articles
-	"e5-articles:b2": (task) => {
+	"e5-articles:b1": (task) => {
 		const tap = task as TapTask;
-		const wrong = matchingIndices(
-			tap,
-			(seg) => /\ba old\b/.test(seg) || /\ban house\b/.test(seg),
-		);
+		// Check every "a/an <word>" pair across all segments by initial sound.
+		const wrong = matchingIndices(tap, (seg) => {
+			for (const [, art, next] of seg.matchAll(/\b(a|an)\s+([a-z]+)/gi)) {
+				const w = next.toLowerCase();
+				if (art.toLowerCase() === "a" && VOWEL_START_WORDS.has(w)) return true;
+				if (art.toLowerCase() === "an" && CONSONANT_START_WORDS.has(w)) return true;
+			}
+			return false;
+		});
 		expect(wrong).toEqual(tap.answers);
 	},
-	"e5-articles:b1": (task) => {
-		const c = task as ChoiceTask;
-		expect(
-			onlyOption(c, (o) => /^The bag\b/.test(o) && /\bthe books\b/.test(o) && !/\ba books\b/.test(o)),
-		).toBe(c.answer);
-	},
 	// e5-pronouns
-	"e5-pronouns:t1": (task) => {
-		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => o === "them")).toBe(c.answer);
-	},
 	"e5-pronouns:t2": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg, i) => seg === "Her" && /^is\b/.test(tap.segments[i + 1] ?? ""),
+			(seg, i) =>
+				/^(Me|Him|Her|Us|Them)$/.test(seg) &&
+				/^(is|are)\b/.test(tap.segments[i + 1] ?? ""),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-genitive
 	"e5-genitive:b1": (task) => {
 		const c = task as ChoiceTask;
-		const pluralFirst = /teachers’/.test(clean(c.question));
-		const singularSecond = /sister’s/.test(clean(c.question));
-		expect(pluralFirst && singularSecond).toBe(true);
+		const genitives = [...clean(c.question).matchAll(/\b([a-z]+(?:’s|s’))/gi)].map(
+			(m) => m[1],
+		);
+		expect(genitives).toHaveLength(2);
+		const firstPlural = genitives[0].endsWith("s’");
+		const secondPlural = genitives[1].endsWith("s’");
 		expect(
-			onlyOption(c, (o) => o.startsWith("mehrere Lehrkräfte") && o.endsWith("eine Schwester")),
+			onlyOption(
+				c,
+				(o) =>
+					o.startsWith(firstPlural ? "mehrere" : "eine") &&
+					o.includes(secondPlural ? "und mehrere" : "und eine"),
+			),
 		).toBe(c.answer);
 	},
 	"e5-genitive:t3": (task) => {
 		const tap = task as TapTask;
-		const wrong = matchingIndices(tap, (seg) => /\bwomens’/.test(seg));
+		const wrong = matchingIndices(tap, (seg) => /\b(womens|childrens|mens)’/i.test(seg));
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-demonstratives
-	"e5-demonstratives:b1": (task) => {
-		const c = task as ChoiceTask;
-		// Far + plural ("are") -> Those; near + singular ("is") -> This.
-		expect(onlyOption(c, (o) => o === "Those … This")).toBe(c.answer);
-	},
 	"e5-demonstratives:b2": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /^Those is\b/.test(seg) || /^This [a-z]+s\b/.test(seg),
+			(seg) => /^(These|Those) is\b/.test(seg) || /^(This|That) [a-z]+s\b/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
@@ -273,38 +289,28 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		expect(solves(t, "nothing")).toBe(true);
 		expect(solves(t, "anything")).toBe(false);
 	},
-	"e5-some-any:b1": (task) => {
-		const c = task as ChoiceTask;
-		expect(
-			onlyOption(
-				c,
-				(o) =>
-					/\bisn’t anything\b/.test(o) &&
-					/\bis nobody\b/.test(o) &&
-					!/\bisn’t nothing\b/.test(o) &&
-					!/\bis anybody\b/.test(o),
-			),
-		).toBe(c.answer);
-	},
 	// e5-quantifiers
 	"e5-quantifiers:t4": (task) => {
 		const c = task as ChoiceTask;
-		// Works for both countable plural "friends" and uncountable "milk".
-		expect(onlyOption(c, (o) => o === "a lot of")).toBe(c.answer);
+		const nouns = [...clean(c.question).matchAll(/___\s+([a-z]+)/gi)].map((m) =>
+			m[1].toLowerCase(),
+		);
+		expect(nouns).toHaveLength(2);
+		expect(
+			onlyOption(c, (o) =>
+				nouns.every((n) => QUANTIFIER_FITS[o]?.[NOUN_COUNTABILITY[n]] === true),
+			),
+		).toBe(c.answer);
 	},
 	"e5-quantifiers:b1": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /\binformations\b/.test(seg) || /\bmany homework\b/.test(seg),
+			(seg) => /\b(informations|homeworks)\b/i.test(seg) || /\bmany (homework|information)\b/i.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-word-order
-	"e5-word-order:t1": (task) => {
-		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => /^On Saturday we visit\b/.test(o))).toBe(c.answer);
-	},
 	"e5-word-order:t2": (task) => {
 		const tap = task as TapTask;
 		const timeIdx = tap.segments.findIndex((s) => /^on Mondays/.test(s));
@@ -315,34 +321,30 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	// e5-questions
 	"e5-questions:b1": (task) => {
 		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => o === "Who does Anna see?")).toBe(c.answer);
-	},
-	"e5-questions:t4": (task) => {
-		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => /^Whose bike\b/.test(o))).toBe(c.answer);
+		const m = /([A-Z][a-z]+) ([a-z]+)s ([A-Z][a-z]+)\..*nach ([A-Z][a-z]+)/.exec(
+			clean(c.question),
+		);
+		expect(m).not.toBeNull();
+		const [, subj, verb, obj, asked] = m!;
+		expect(asked).toBe(obj);
+		const expected = `Who does ${subj} ${verb}?`;
+		expect(onlyOption(c, (o) => o === expected)).toBe(c.answer);
 	},
 	// e5-clauses
-	"e5-clauses:t1": (task) => {
-		const c = task as ChoiceTask;
-		// Cause ("she is tired") after "because", English S-V order.
-		expect(
-			onlyOption(c, (o) => /^Anna goes to bed because she is tired\.$/.test(o)),
-		).toBe(c.answer);
-	},
 	"e5-clauses:b1": (task) => {
 		const tap = task as TapTask;
+		expect(tap.segments.some((s) => /\bbecause\b/.test(s))).toBe(true);
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /,\s*that\b/.test(seg) || /^When home I get/.test(seg),
+			(seg) => /,\s*that\b/.test(seg) || /^When [a-z]+ I [a-z]+/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-simple-present
 	"e5-simple-present:t2": (task) => {
 		const t = task as TypeTask;
-		const verb = /\(([a-z]+)\)/.exec(clean(t.question))?.[1];
-		expect(verb).toBe("go");
-		// Singular subject ("My dog" = it) + verb ending in -o -> +es.
+		const verb = /\(([a-z]+)\)/.exec(clean(t.question))?.[1] ?? "";
+		expect(verb.endsWith("o")).toBe(true);
 		expect(solves(t, `${verb}es`)).toBe(true);
 		expect(solves(t, `${verb}s`)).toBe(false);
 	},
@@ -350,7 +352,7 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /\bstudys\b/.test(seg) || /\bfriends doesn’t\b/.test(seg),
+			(seg) => /\b[a-z]+[^aeiou]ys\b/.test(seg) || /\bfriends doesn’t\b/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
@@ -367,20 +369,16 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /\bmust to\b/.test(seg) || /\bcans\b/.test(seg),
+			(seg) => /\b(can|must) to\b/.test(seg) || /\b(cans|musts)\b/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-past
-	"e5-past:t1": (task) => {
-		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => /^Did you see\b/.test(o))).toBe(c.answer);
-	},
 	"e5-past:b1": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /^Did she was\b/.test(seg) || /\bdidn’t ate\b/.test(seg),
+			(seg) => /^Did \w+ (was|were)\b/.test(seg) || /\bdidn’t (ate|went|saw|had|did)\b/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
@@ -389,68 +387,84 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /^On Tuesday have we\b/.test(seg) || /\bmake my homework\b/.test(seg),
+			(seg) => /^On [A-Z][a-z]+ have \w+\b/.test(seg) || /\bmake my homework\b/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
-	},
-	// e5-food
-	"e5-food:b1": (task) => {
-		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => o === "How much are the apples?")).toBe(c.answer);
 	},
 	// e5-clothes
 	"e5-clothes:b1": (task) => {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /\bThis\b.*\btrousers is\b/.test(seg) || /\bput my jacket\.$/.test(seg),
+			(seg) => /\bThis\b.*\btrousers is\b/.test(seg) || /\bput my [a-z]+\.$/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
 	"e5-clothes:t4": (task) => {
 		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => o === "Put your cap on.")).toBe(c.answer);
-	},
-	// e5-routine
-	"e5-routine:t1": (task) => {
-		const c = task as ChoiceTask;
-		// Frequency adverb stands after "is", subject before verb.
-		expect(onlyOption(c, (o) => o === "My brother is sometimes loud.")).toBe(c.answer);
+		const m = /Put on ([a-z]+ [a-z]+)/.exec(clean(c.question));
+		expect(m).not.toBeNull();
+		const expected = `Put ${m![1]} on.`;
+		expect(onlyOption(c, (o) => o === expected)).toBe(c.answer);
 	},
 	// e5-festivals
 	"e5-festivals:b1": (task) => {
 		const c = task as ChoiceTask;
-		// at + Christmas (festival), in + May (month), on + 5 November (date).
-		expect(onlyOption(c, (o) => o === "At … in … on")).toBe(c.answer);
+		const targets = [...clean(c.question).matchAll(/___\s+(\d+\s+[A-Z][a-z]+|[A-Z][a-z]+)/g)].map(
+			(m) => m[1],
+		);
+		expect(targets).toHaveLength(3);
+		const [p1, p2, p3] = targets.map(FESTIVAL_PREP);
+		const expected = `${p1[0].toUpperCase()}${p1.slice(1)} … ${p2} … ${p3}`;
+		expect(onlyOption(c, (o) => o === expected)).toBe(c.answer);
 	},
 	// e5-uk
 	"e5-uk:t1": (task) => {
 		const c = task as ChoiceTask;
-		// Belfast (UK, island Ireland) -> Dublin (Republic of Ireland, island Ireland).
-		expect(ON_GREAT_BRITAIN.has("Belfast")).toBe(false);
-		expect(ON_GREAT_BRITAIN.has("Dublin")).toBe(false);
-		expect(onlyOption(c, (o) => o === "Du kommst in einen anderen Staat.")).toBe(c.answer);
+		const m = /von ([A-Z][a-z]+) nach ([A-Z][a-z]+)/.exec(clean(c.question));
+		expect(m).not.toBeNull();
+		const [, from, to] = m!;
+		const sameIsland = ISLAND_OF[from] === ISLAND_OF[to];
+		const differentState = STATE_OF[from] !== STATE_OF[to];
+		expect(sameIsland && differentState).toBe(true);
+		expect(
+			onlyOption(
+				c,
+				(o) => /anderen Staat/.test(o) && !/andere Insel|bleibst im UK/.test(o),
+			),
+		).toBe(c.answer);
 	},
 	"e5-uk:t3": (task) => {
 		const tap = task as TapTask;
-		const wrong = matchingIndices(tap, (seg) => !ON_GREAT_BRITAIN.has(seg));
+		const wrong = matchingIndices(tap, (seg) => ISLAND_OF[seg] !== "Great Britain");
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-london
 	"e5-london:b2": (task) => {
 		const tap = task as TapTask;
+		const material = findLesson("e5-london")!.material;
+		expect(material).toContain("Buckingham Palace is the official residence of the monarch");
 		const wrong = matchingIndices(
 			tap,
 			(seg) =>
-				/Tower of London is the residence/.test(seg) ||
-				/\bthere is three boats\b/.test(seg),
+				/Tower of London is the residence of the monarch/.test(seg) ||
+				/\bthere is (two|three|four|five) [a-z]+s\b/i.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
 	// e5-america
 	"e5-america:b1": (task) => {
 		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => o === "durch Kanada")).toBe(c.answer);
+		const q = clean(c.question);
+		expect(q).toContain("Washington, D.C.");
+		expect(q).toContain("Alaska");
+		const explore = studioLesson("e5-america").explore;
+		const alaskaNote =
+			explore.kind === "finds"
+				? explore.spots.find((s) => s.id === "alaska")?.answer ?? ""
+				: "";
+		expect(alaskaNote).toContain("Kanada liegt dazwischen");
+		expect(onlyOption(c, (o) => o.includes("Kanada"))).toBe(c.answer);
 	},
 	"e5-america:t3": (task) => {
 		const tap = task as TapTask;
@@ -460,7 +474,9 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	// e5-mediation
 	"e5-mediation:t1": (task) => {
 		const c = task as ChoiceTask;
-		const hour24 = Number(/(\d+)\s+Uhr/.exec(clean(c.question))?.[1]);
+		const q = clean(c.question);
+		const hour24 = Number(/(\d+)\s+Uhr/.exec(q)?.[1]);
+		expect(q).toContain("geschlossen");
 		const hour12 = `${hour24 - 12} pm`;
 		expect(
 			onlyOption(c, (o) => o.includes("closes") && o.includes(hour12)),
@@ -471,22 +487,29 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		const tap = task as TapTask;
 		const wrong = matchingIndices(
 			tap,
-			(seg) => /\bi\b/.test(seg) || /^Yesterday we go$/.test(seg),
+			(seg) => /\bi\b/.test(seg) || /^Yesterday \w+ go\b/.test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
 	"e5-writing:t4": (task) => {
 		const c = task as ChoiceTask;
-		expect(onlyOption(c, (o) => o === "My sister plays the piano.")).toBe(c.answer);
+		// Valid sentence: singular subject takes 3rd-person -s ("plays") and no capitalised common noun mid-sentence.
+		expect(
+			onlyOption(c, (o) => /\bsister plays\b/.test(o) && !/\bSister\b/.test(o)),
+		).toBe(c.answer);
 	},
 	// e5-sounds
 	"e5-sounds:t2": (task) => {
 		const tap = task as TapTask;
-		const hits = matchingIndices(tap, (seg) => VOWEL_SOUNDS[seg] === "ʌ");
+		const targetWord = /wie ([a-z]+)\?/i.exec(clean(tap.question))?.[1] ?? "";
+		const targetSound = VOWEL_SOUNDS[targetWord];
+		expect(targetSound).toBe("ʌ");
+		const hits = matchingIndices(tap, (seg) => VOWEL_SOUNDS[seg] === targetSound);
 		expect(hits).toEqual(tap.answers);
 	},
 	"e5-sounds:b1": (task) => {
 		const c = task as ChoiceTask;
+		expect(clean(c.question)).toContain("/θ/");
 		expect(
 			onlyOption(c, (o) =>
 				o.split(" – ").every((word) => TH_SOUNDS[word] === "θ"),
@@ -502,33 +525,55 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	// e5-rhyme
 	"e5-rhyme:t3": (task) => {
 		const t = task as TypeTask;
-		// Rhymes with there/bear (/eə/) and is a piece of furniture starting with c.
-		expect(solves(t, "chair")).toBe(true);
+		const m = /([A-Z][a-z]+) reimt sich auf ([a-z]+).*mit ([a-z])\b/.exec(
+			clean(t.question),
+		);
+		expect(m).not.toBeNull();
+		const [, w1, w2, initial] = m!;
+		expect(RHYME_AIR.has(w1.toLowerCase()) && RHYME_AIR.has(w2.toLowerCase())).toBe(true);
+		const candidate = [...RHYME_AIR].find((w) => w.startsWith(initial));
+		expect(candidate).toBe("chair");
+		expect(solves(t, candidate!)).toBe(true);
 		expect(solves(t, "table")).toBe(false);
 	},
 };
 
-/* ---------- 2. Hand-verified pragmatic / semantic / reading tasks (23 of 80) ---------- */
+/* ---------- 2. Hand-verified pragmatic, semantic & sentence-choice tasks (38 of 80) ---------- */
 
 const HAND_CHECKED: Record<string, string | number[]> = {
 	"e5-hello:b1": [1, 2],
 	"e5-hello:t4": "~zwei Freunde",
 	"e5-classroom:b1": "Sorry, I don’t understand. Can you say that again, please?",
 	"e5-classroom:b2": [1, 2],
+	"e5-family:t1": "This is Tom and his sister.",
+	"e5-to-be:b1": "Yes, we are.",
+	"e5-have-got:t1": "His sister hasn’t got a dog.",
+	"e5-home:b1": "Are there any pictures in the living room?",
 	"e5-pets:t1": "~auf deinen Hund aufpassen",
+	"e5-pets:t4": "There are ten fish.",
+	"e5-articles:b2": "The bag is old, and the books are new.",
+	"e5-pronouns:t1": "them",
+	"e5-demonstratives:b1": "Those … This",
+	"e5-some-any:b1": "There isn’t anything in the box, and there is nobody in the kitchen.",
+	"e5-word-order:t1": "On Saturday we visit Grandma.",
+	"e5-questions:t4": "Whose bike is this?",
+	"e5-clauses:t1": "Anna goes to bed because she is tired.",
 	"e5-awareness:t1": "You are lucky!",
 	"e5-awareness:b1": [1, 3],
 	"e5-progressive:b1": "~Mia liest gerade und spielt heute keinen Fußball.",
 	"e5-modals:t1": "~Du musst nicht warten.",
 	"e5-like:t1": "I’d like you to help me.",
 	"e5-like:t4": "I’d like to have some tea, please.",
+	"e5-past:t1": "Did you see the dog yesterday?",
 	"e5-school:t1": "~Sie nennt ihren englischen Jahrgang.",
+	"e5-food:b1": "How much are the apples?",
 	"e5-food:b2": "~das Abendessen",
+	"e5-routine:t1": "My brother is sometimes loud.",
 	"e5-routine:t4": "~Vor neun ist das Kind wach.",
 	"e5-festivals:b2": "We don’t celebrate Bonfire Night in Germany, but it sounds nice.",
 	"e5-london:b1": "No, it’s a historic castle. Big Ben is the bell in the clock tower.",
-	"e5-listening:b2": "~ein Teich",
-	"e5-listening:b1": "~Thema: ein Hund; Detail: Er ist traurig.",
+	"e5-listening:b1": "~ein Teich",
+	"e5-listening:b2": "~Thema: ein Hund; Detail: Er ist traurig.",
 	"e5-reading:t1": "~Es regnet in Wales.",
 	"e5-reading:b1": "~Ben hat das Sandwich verloren, und Lucy schreibt.",
 	"e5-mediation:t4": "~Nimm Badesachen mit. Essen brauchst du nicht.",
@@ -606,8 +651,8 @@ describe("bonus tasks: quality rules and independent verification", () => {
 		expect([...ruleKeys, ...handKeys].sort()).toEqual(
 			allBonus.map((b) => b.key).sort(),
 		);
-		expect(ruleKeys).toHaveLength(57);
-		expect(handKeys).toHaveLength(23);
+		expect(ruleKeys).toHaveLength(42);
+		expect(handKeys).toHaveLength(38);
 	});
 
 	it.each(allBonus.filter((b) => b.key in RULE_CHECKED))(
@@ -669,7 +714,7 @@ describe("legacy progress protection (all rules of Punkt 5)", () => {
 	});
 
 	it.each([bothKept, oneKept, bothNew])(
-		"keeps a finished lesson finished when only former level 2 was solved: $id",
+		"keeps a finished lesson finished with all three stars when only former level 2 was solved: $id",
 		(lesson) => {
 			const old = {
 				...freshProgress(),
@@ -680,11 +725,20 @@ describe("legacy progress protection (all rules of Punkt 5)", () => {
 			const p = parseProgress(JSON.stringify(old));
 			expect(p.solved).toContain(solvedKey(lesson.id, 2, LEGACY_LEVEL2_KEY));
 			expect(tasksSolved(p, lesson)).toBe(true);
+			expect(bonusSolved(p, lesson)).toBe(true);
+			expect(starsOf(p, lesson)).toEqual([true, true, true]);
 			expect(isComplete(p, lesson.id)).toBe(true);
 			expect(completion(p).completed).toBe(1);
-			// Reloading preserves the migrated legacy marker.
+			// Newly written bonus IDs are never falsely credited from old answers.
+			for (const page of bonusPages(lesson)) {
+				const task = practiceTasks(lesson)[page];
+				if (task.id.startsWith("b")) expect(pageSolved(p, lesson, page)).toBe(false);
+			}
+			// Reloading preserves the migrated legacy marker and all three stars.
 			const reloaded = parseProgress(JSON.stringify(p));
 			expect(tasksSolved(reloaded, lesson)).toBe(true);
+			expect(bonusSolved(reloaded, lesson)).toBe(true);
+			expect(starsOf(reloaded, lesson)).toEqual([true, true, true]);
 			expect(isComplete(reloaded, lesson.id)).toBe(true);
 		},
 	);
@@ -722,7 +776,7 @@ describe("legacy progress protection (all rules of Punkt 5)", () => {
 		},
 	);
 
-	it("keeps writing lessons finished when only former level 2 writing was confirmed", () => {
+	it("keeps writing lessons finished with all three stars when only former level 2 writing was confirmed", () => {
 		for (const id of ["e5-mediation", "e5-writing"]) {
 			const lesson = findLesson(id)!;
 			const key2 = writingKey(id, 2);
@@ -736,6 +790,7 @@ describe("legacy progress protection (all rules of Punkt 5)", () => {
 			};
 			const p = parseProgress(JSON.stringify(old));
 			expect(isComplete(p, id)).toBe(true);
+			expect(starsOf(p, lesson)).toEqual([true, true, true]);
 			expect(p.drafts[key2]).toBe(lesson.tasks[2].model);
 		}
 	});

@@ -977,7 +977,8 @@ class LessonApp {
 				const pages = bonusPages(lesson);
 				place.step = "practice";
 				place.task =
-					pages.find((page) => !pageSolved(progress, lesson, page)) ?? pages[0];
+					pages.find((page) => !pageSolved(this.progress, lesson, page)) ??
+					pages[0];
 				this.show(true);
 			});
 			return;

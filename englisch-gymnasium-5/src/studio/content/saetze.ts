@@ -401,9 +401,9 @@ const clauses: StudioLesson = {
 			[
 				"When I get home, I feed Snow.",
 				"I know, that London is big.",
-				"We play inside when it rains.",
+				"We stay inside because it is raining.",
 				"When home I get, I read a book.",
-				"Mia says that she has got a rabbit.",
+				"Tom says that he has got a rabbit.",
 			],
 			[1, 3],
 			"Vor *that* steht im Englischen kein Komma (*I know that London is big.*), und nach *When* folgt erst das Subjekt, dann das Verb (*When I get home, …*).",

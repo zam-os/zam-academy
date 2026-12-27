@@ -111,8 +111,8 @@ const articles: StudioLesson = {
 	],
 	bonus: [
 		tap(
-			"b2",
-			"In Mias Text über das Haus ihrer Tante stecken zwei Fehler bei *a* und *an*. Tipp beide Sätze an.",
+			"b1",
+			"In fünf Sätzen stecken zwei Fehler bei *a* und *an*. Tipp beide Sätze an.",
 			[
 				"My aunt lives in a old house.",
 				"There is a big desk in the room.",
@@ -121,10 +121,10 @@ const articles: StudioLesson = {
 				"There are two books on the table.",
 			],
 			[0, 3],
-			"Vor *old* steht ein Vokallaut (*an old house*), und bei *house* hörst du das h (*a house*).",
+			"*Old* beginnt mit einem Vokallaut (*an old house*), und bei *house* hörst du das h (*a house*).",
 		),
 		choice(
-			"b1",
+			"b2",
 			"Tom erzählt weiter: *I’ve got a blue bag and two books.* Welcher nächste Satz stimmt?",
 			"The bag is old, and the books are new.",
 			[

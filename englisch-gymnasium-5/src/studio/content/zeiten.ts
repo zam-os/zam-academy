@@ -127,7 +127,7 @@ const present: StudioLesson = {
 		),
 		tap(
 			"b1",
-			"In Sarahs Tagesplan stecken zwei Fehler im *simple present*. Tipp beide Sätze an.",
+			"In fünf Sätzen stecken zwei Fehler im *simple present*. Tipp beide Sätze an.",
 			[
 				"My brother watches football on Saturdays.",
 				"Sarah studys English every afternoon.",
@@ -725,7 +725,7 @@ const past: StudioLesson = {
 		),
 		tap(
 			"b1",
-			"In Mias Bericht über gestern stecken zwei Fehler im *simple past*. Tipp beide Sätze an.",
+			"In fünf Sätzen im *simple past* stecken zwei Fehler. Tipp beide Sätze an.",
 			[
 				"Last Sunday my parents were in York.",
 				"Did she was at home yesterday?",

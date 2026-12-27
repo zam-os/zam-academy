@@ -104,7 +104,8 @@ export const tasksSolved = (progress: Evidence, lesson: Lesson): boolean =>
 	requiredPages(lesson).every((page) => pageSolved(progress, lesson, page)) ||
 	legacyLevel2Done(progress, lesson.id);
 export const bonusSolved = (progress: Evidence, lesson: Lesson): boolean =>
-	bonusPages(lesson).every((page) => pageSolved(progress, lesson, page));
+	bonusPages(lesson).every((page) => pageSolved(progress, lesson, page)) ||
+	legacyLevel2Done(progress, lesson.id);
 /** Workshop, tasks, bonus. */
 export const starsOf = (
 	progress: Evidence,

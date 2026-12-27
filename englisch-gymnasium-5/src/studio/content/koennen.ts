@@ -116,7 +116,7 @@ const mediation: StudioLesson = {
 				["The pool opens at 7 pm today.", "*Opens* heißt „öffnet“."],
 				["The pool closes at 9 pm today.", "19 minus 12 ist 7."],
 			],
-			"„Geschlossen“ heißt *closes* und 19 Uhr ist *7 pm*: *The pool closes at 7 pm today.*",
+			"„Ab 19 Uhr geschlossen“ gibst du mit *closes* („schließt“) weiter, und 19 Uhr ist *7 pm*: *The pool closes at 7 pm today.*",
 		),
 		choice(
 			"t4",
@@ -257,7 +257,7 @@ const writing: StudioLesson = {
 	bonus: [
 		tap(
 			"b1",
-			"In einer Postkarte an Oma stecken zwei Schreibfehler. Tipp beide Stellen an.",
+			"In einer Postkarte an Oma stecken zwei Fehler. Tipp beide Stellen an.",
 			[
 				"Dear Grandma,",
 				"We are in London.",

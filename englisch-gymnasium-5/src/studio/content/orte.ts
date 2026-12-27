@@ -251,7 +251,7 @@ const london: StudioLesson = {
 			"No, it’s a historic castle. Big Ben is the bell in the clock tower.",
 			[
 				["Yes, the Tower of London is the clock tower with Big Ben.", "Das Wort *Tower* verwirrt leicht: Die beiden Gebäude sind verschiedene Orte."],
-				["No, it’s the palace where the king lives.", "Der Wohnsitz des Königs ist ein anderer der drei Orte in London."],
+				["No, it’s the king’s palace in London.", "Der Wohnsitz des Königs ist ein anderer der drei Orte in London."],
 			],
 			"Der *Tower of London* ist eine alte Burg (*historic castle*), *Big Ben* ist die Glocke im Uhrturm und *Buckingham Palace* ist der Palast.",
 		),
@@ -515,7 +515,7 @@ const listening: StudioLesson = {
 	],
 	bonus: [
 		choice(
-			"b2",
+			"b1",
 			"Du hörst: *My fish lives in the pond in our garden. It can swim very well in the water.* Du kennst *pond* nicht. Was ist ein *pond* wohl?",
 			"~ein Teich",
 			[
@@ -525,7 +525,7 @@ const listening: StudioLesson = {
 			"Die Wörter drumherum (*fish*, *swim*, *water*, *garden*) zeigen es: Ein *pond* ist ein Teich.",
 		),
 		choice(
-			"b1",
+			"b2",
 			"Du hörst: *Today we talk about my dog. It is small and brown. It can’t find its ball, so it is sad.* Was stimmt?",
 			"~Thema: ein Hund; Detail: Er ist traurig.",
 			[
