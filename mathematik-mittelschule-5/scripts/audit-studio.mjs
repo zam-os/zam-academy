@@ -19,7 +19,17 @@ export const LIMITS = {
 };
 
 /** Two views can be checked at the same time in two browsers. */
-const VIEWS = ["light-1280", "dark-1280", "light-320", "dark-320"];
+const VIEWS = [
+	"light-1280",
+	"dark-1280",
+	"light-320",
+	"dark-320",
+	"light-768",
+	"light-641",
+];
+/** On a tablet only the steps with a row of dots are looked at. */
+const TABLETS = [768, 641];
+const TABLET_STEPS = ["understand", "workshop", "practice"];
 
 /** Common windows: a laptop, a small laptop and a phone. */
 export const WINDOWS = [
@@ -80,12 +90,49 @@ function look(width) {
 		narrow: [],
 		cut: [],
 		split: [],
+		covered: [],
 	};
+	// The dots and the building float beside the text: nothing may lie below.
+	const floats = [...step.querySelectorAll(".dots li, .build-site")]
+		.filter(visible)
+		.map((e) => e.getBoundingClientRect());
+	const cover = (box) =>
+		floats.some(
+			(d) =>
+				d.left < box.right - 1 &&
+				d.right > box.left + 1 &&
+				d.top < box.bottom - 1 &&
+				d.bottom > box.top + 1,
+		);
+	// Every box with a colour or a border of its own, and every picture.
+	const painted = (e) => {
+		const style = getComputedStyle(e);
+		return (
+			e.matches("svg") ||
+			parse(style.backgroundColor).alpha > 0 ||
+			["Top", "Right", "Bottom", "Left"].some(
+				(side) => Number.parseFloat(style[`border${side}Width`]) > 0,
+			)
+		);
+	};
+	for (const e of step.querySelectorAll(
+		":not(svg *, .dots, .dots *, .build-site, .build-site *, :has(.dots, .build-site))",
+	))
+		if (visible(e) && painted(e) && cover(e.getBoundingClientRect()))
+			result.covered.push(
+				`box ${e.className?.baseVal ?? (e.className || e.localName)}`,
+			);
 	for (let node = walker.nextNode(); node; node = walker.nextNode()) {
 		const text = node.textContent.trim();
 		const parent = node.parentElement;
 		if (!text || parent.closest("svg, select, script, style")) continue;
 		if (!visible(parent)) continue;
+		if (step.contains(node) && !parent.closest(".dots, .build-site")) {
+			const range = document.createRange();
+			range.selectNodeContents(node);
+			if ([...range.getClientRects()].some(cover))
+				result.covered.push(text.slice(0, 30));
+		}
 		const count = text.split(/\s+/).length;
 		result.words += count;
 		if (
@@ -164,12 +211,19 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 			deviceScaleFactor: 1,
 			mobile: width === 320,
 		});
+		// The app keeps an opened solution until it is loaded again. Without the
+		// stored attempts every view gets the same tasks.
+		await evaluate("localStorage.clear()");
+		await send("Page.navigate", { url: base });
+		await evaluate(
+			"new Promise(r=>document.readyState==='complete'?r():addEventListener('load',()=>r()))",
+		);
 		await evaluate(
 			`document.documentElement.dataset.theme=${JSON.stringify(theme)};document.documentElement.dataset.motion='calm'`,
 		);
 		for (const id of ids) {
 			const { title } = lessons.find((l) => l.id === id);
-			for (const step of STEP_IDS) {
+			for (const step of TABLETS.includes(width) ? TABLET_STEPS : STEP_IDS) {
 				await go(`${base}#lesson=${id}&step=${step}`, title);
 				const pages = await evaluate(
 					`document.querySelectorAll('#step [data-page]').length || 1`,
@@ -179,22 +233,33 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 						await evaluate(
 							`document.querySelectorAll('#step [data-page]')[${page}].click()`,
 						);
-					const seen = await evaluate(`(${look})(${width})`);
-					rows.push({ theme, width, id, step, page, ...seen });
-					// Pictures for the reviewer: desktop light and phone dark.
-					if ((width === 1280) === (theme === "light"))
-						await shot(`studio-${theme}-${width}-${id}-${step}-${page}`);
+					// The five tasks are looked at twice: open and with the solution.
+					const task = step === "practice" && page > 0;
+					for (const state of task ? ["", "-solution"] : [""]) {
+						if (state)
+							await evaluate("document.querySelector('#show-way').click()");
+						const seen = await evaluate(`(${look})(${width})`);
+						rows.push({ theme, width, id, step, page, state, ...seen });
+						// Pictures for the reviewer: desktop light and phone dark.
+						if ((width === 1280) === (theme === "light"))
+							await shot(
+								`studio-${theme}-${width}-${id}-${step}-${page}${state}`,
+							);
+					}
 				}
 			}
 		}
 	}
 	await evaluate("delete document.documentElement.dataset.motion");
 	const where = (r) =>
-		`${r.theme} ${r.width}px ${r.id} ${r.step} ${r.page + 1}`;
+		`${r.theme} ${r.width}px ${r.id} ${r.step} ${r.page + 1}${r.state}`;
 	const problems = rows.flatMap((r) => [
 		...(r.overflow ? [`${where(r)}: scrolls sideways`] : []),
 		...(r.broken ? [`${where(r)}: broken text`] : []),
-		...(r.words > LIMITS.wordsAtOnce ? [`${where(r)}: ${r.words} words`] : []),
+		// A solution comes only when asked for, so it may be longer.
+		...(r.words > LIMITS.wordsAtOnce && !r.state
+			? [`${where(r)}: ${r.words} words`]
+			: []),
 		...(r.step === "discover" && r.before > LIMITS.wordsBeforeAction
 			? [`${where(r)}: ${r.before} words before the first action`]
 			: []),
@@ -202,13 +267,14 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 		...r.faint.map((s) => `${where(r)}: contrast ${s}`),
 		...r.narrow.map((s) => `${where(r)}: target ${s}`),
 		...r.split.map((s) => `${where(r)}: word breaks without a hyphen: ${s}`),
+		...r.covered.map((s) => `${where(r)}: below the dots or the building: ${s}`),
 		...r.cut.map((s) => `${where(r)}: cut off in the picture: ${s}`),
 	]);
 	const at = (list, pick) => ({
 		mean: Math.round(list.reduce((s, r) => s + pick(r), 0) / list.length),
 		max: Math.max(...list.map(pick)),
 	});
-	const desk = rows.filter((r) => r.width === rows[0].width);
+	const desk = rows.filter((r) => r.width === rows[0].width && !r.state);
 	return {
 		problems: [...new Set(problems)],
 		summary: {
