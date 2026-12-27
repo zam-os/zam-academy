@@ -27,15 +27,16 @@ deshalb keinen `track`.
 Kompetenzerwartungen wortgleich Lektionen zu.
 `node geschichte-realschule-6/scripts/check-curriculum.mjs` prüft das gegen die
 gespeicherte Seite: „44 competences, 0 not found; page SHA-256 matches“.
-Sechs Zeilen tragen `supported` statt `implemented`. Bei zweien findet der Kern
-im Unterricht statt: eigene Comics, Rekonstruktionsbilder und Rollenspiele
-(LB 1, Narration) und die Arbeit mit dem eigenen Schulbuch und echten Filmen
-(LB 1, Medien). Die übrigen vier verlangen Arbeit mit Geschichtskarten (LB 1
-Karten und Schaubilder, LB 4 Poleis, LB 5 Ausdehnung des Imperium Romanum,
-LB 6 „Völkerwanderung“ und Dreiteilung). Die App beschreibt diese Karten und
-übt den Fragenkatalog, zeigt die Karten aber nicht; jede dieser Zeilen nennt in
-`evidence`, welche Karte aus Schulbuch oder Geschichtsatlas die Lernenden
-brauchen.
+Seit Version 0.1 (27. Dezember 2026) zeichnet die App ihre Karten selbst:
+Alexanderzug, griechische Poleis, Ausdehnung des Römischen Reichs, Wanderungen
+und Dreiteilung. Vorher beschrieb sie diese Karten nur, und sechs Zeilen trugen
+`supported`. Jetzt sind es drei, weil der Kern oder ein Teil im Unterricht
+stattfindet: eigene Comics, Rekonstruktionsbilder und Rollenspiele (LB 1,
+Narration), der eigene Geschichtsfries und genaue Karten aus Schulbuch oder
+Geschichtsatlas (LB 1, Karten und Schaubilder) und die Arbeit mit dem eigenen
+Schulbuch und echten Filmen (LB 1, Medien). Die Karten der App sind vereinfacht;
+alte Grenzen und Wege sind grob eingezeichnet
+([Herkunft](../geschichte-realschule-6/src/data/NOTICE.md)).
 
 Alle 33 Grundlegenden Daten und Begriffe stehen mit Erklärung und Lektion im
 Nachschlagen. „753 v. Chr. mythische Gründung Roms“ nennt der Lehrplan nur in
@@ -96,7 +97,8 @@ bleiben beim Gymnasium.
 ## Quellen
 
 Alle Links wurden am 18.11.2026 geöffnet und ihr Seitentitel gelesen
-(`curl -sL -A "Mozilla/5.0" <url> | grep -o "<title[^>]*>[^<]*"`). Zwei kurze
+(`curl -sL -A "Mozilla/5.0" <url> | grep -o "<title[^>]*>[^<]*"`), am 27.12.2026
+für Version 0.1 noch einmal: alle 21 antworten mit dem erwarteten Titel. Zwei kurze
 Originalquellen stehen in einer für die App geschriebenen Übersetzung, jeweils
 mit Link zum lateinischen Wortlaut: Augustus, Res Gestae 34, und Plinius,
 Briefe 10, 96, 3. Lehrervideos fügt ein späterer Schritt hinzu.

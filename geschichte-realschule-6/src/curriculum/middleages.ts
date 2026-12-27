@@ -1,5 +1,5 @@
 import type { Lesson } from "../model/types";
-import { check, classify, writing } from "./helpers";
+import { check, writing } from "./helpers";
 
 /** Lernbereich 6: Von der Antike zum Frühmittelalter. */
 export const middleAges: Lesson[] = [
@@ -28,54 +28,6 @@ export const middleAges: Lesson[] = [
         "Die Westgoten drangen von außen ein; auch das ist eine äußere Ursache.",
       ],
       "Innere Ursachen liegen im Reich selbst: Machtkämpfe, Geldprobleme, hohe Steuern und die Größe des Reiches.",
-    ),
-    diagram: {
-      kind: "compare",
-      title: "Ursachen für das Ende Westroms",
-      columns: ["Innere Ursachen", "Äußere Ursachen"],
-      rows: [
-        { aspect: "Herrschaft", values: ["viele Soldatenkaiser, Bürgerkriege", "germanische Heerführer gewinnen Macht"] },
-        { aspect: "Wirtschaft", values: ["Geldentwertung, hohe Steuern", "Plünderungen 410 und 455"] },
-        { aspect: "Grenzen", values: ["Reich zu groß, Teilung 395", "Druck auf Rhein und Donau, Hunnen ab 375"] },
-      ],
-      caption: "Erst das Zusammenwirken innerer Schwäche und äußeren Drucks brachte das Westreich zu Fall.",
-    },
-    workshop: classify(
-      "Ursache oder Kontinuität?",
-      ["Innere Ursache", "Äußere Ursache", "Das blieb nach 476"],
-      [
-        [
-          "Innerhalb von 50 Jahren gibt es mehr als zwanzig Kaiser.",
-          0,
-          "Machtkämpfe schwächten das Reich von innen.",
-        ],
-        [
-          "Die Hunnen ziehen aus Asien nach Westen.",
-          1,
-          "Ihr Zug setzte andere Gruppen in Bewegung.",
-        ],
-        [
-          "In den Städten leiten Bischöfe die Gemeinden weiter.",
-          2,
-          "Die Kirche überdauerte das Ende Westroms.",
-        ],
-        [
-          "Die Münzen enthalten immer weniger Silber.",
-          0,
-          "Geldentwertung ist ein inneres Problem.",
-        ],
-        [
-          "Westgoten plündern 410 n. Chr. die Stadt Rom.",
-          1,
-          "Ein Angriff von außen.",
-        ],
-        [
-          "Gesetze werden weiter auf Latein aufgeschrieben.",
-          2,
-          "Sprache und Recht lebten in den neuen Reichen fort.",
-        ],
-      ],
-      "Das Ende Westroms hatte viele Ursachen. Zugleich zeigt sich: Vieles Alte lebte im Neuen weiter.",
     ),
     tasks: {
       1: writing(
@@ -118,51 +70,6 @@ export const middleAges: Lesson[] = [
       ],
       "Die Gruppen bildeten sich oft erst unterwegs. Der Begriff vereinfacht einen langen, vielschichtigen Vorgang.",
     ),
-    diagram: {
-      kind: "steps",
-      title: "Vom Römischen Reich zur Dreiteilung",
-      steps: [
-        { label: "um 375", note: "Hunnen ziehen nach Westen" },
-        { label: "410", note: "Westgoten plündern Rom" },
-        { label: "476", note: "Ende des Weströmischen Reiches" },
-        { label: "568", note: "Langobarden ziehen nach Italien" },
-        { label: "um 750", note: "Byzanz, Kalifat und Frankenreich" },
-      ],
-      repeats: false,
-      caption: "Auf Karten dieser Zeitpunkte siehst du, wie aus einem Reich am Mittelmeer drei Welten wurden.",
-    },
-    workshop: classify(
-      "Welche der drei Welten um 750 ist gemeint?",
-      ["Byzantinisches Reich", "Islamische Welt", "Lateinisch-christliches Europa"],
-      [
-        [
-          "Der Kaiser regiert in Konstantinopel; man spricht Griechisch.",
-          0,
-          "Byzanz setzte das Oströmische Reich fort.",
-        ],
-        [
-          "Ein Kalif herrscht; Arabisch ist die Sprache von Glauben und Verwaltung.",
-          1,
-          "Die Kalifen folgten Mohammed als Herrscher nach.",
-        ],
-        [
-          "Der Papst in Rom und die Könige der Franken arbeiten zusammen.",
-          2,
-          "Im Westen prägte die lateinische Kirche das Leben.",
-        ],
-        [
-          "Das Reich reicht von Spanien über Nordafrika bis Persien.",
-          1,
-          "In rund hundert Jahren hatten sich muslimische Heere ausgebreitet.",
-        ],
-        [
-          "Gottesdienste werden auf Latein gefeiert.",
-          2,
-          "Latein blieb im Westen die Sprache der Kirche.",
-        ],
-      ],
-      "Sprache, Religion und Herrscher unterscheiden die drei Welten, die aus der antiken Mittelmeerwelt hervorgingen.",
-    ),
     tasks: {
       1: writing(
         "Beschreibe die Dreiteilung der Mittelmeerwelt um 750: Nenne die drei Bereiche mit je einem Merkmal.",
@@ -203,52 +110,6 @@ export const middleAges: Lesson[] = [
         "Christen und Juden durften gegen eine Steuer ihren Glauben behalten.",
       ],
       "Die beiden großen Nachbarreiche waren nach jahrzehntelangem Krieg geschwächt. Das öffnete den Weg für die muslimischen Heere.",
-    ),
-    diagram: {
-      kind: "steps",
-      title: "Vom Propheten zum Großreich",
-      steps: [
-        { label: "um 570", note: "Mohammed wird in Mekka geboren" },
-        { label: "622", note: "Hidschra nach Medina" },
-        { label: "632", note: "Tod Mohammeds, Beginn der Kalifen" },
-        { label: "um 640", note: "Syrien, Ägypten, bald Persien" },
-        { label: "711", note: "Übergang nach Spanien" },
-        { label: "732", note: "Halt zwischen Tours und Poitiers" },
-      ],
-      repeats: false,
-      caption: "In gut hundert Jahren entstand ein Reich von Spanien bis an den Indus.",
-    },
-    workshop: classify(
-      "Voraussetzungen der Ausbreitung",
-      ["Schwäche der Nachbarn", "Stärke der Eroberer", "Umgang mit den Eroberten"],
-      [
-        [
-          "Byzanz und Persien haben jahrzehntelang gegeneinander Krieg geführt.",
-          0,
-          "Beide Reiche waren erschöpft.",
-        ],
-        [
-          "Ein gemeinsamer Glaube eint die zuvor zerstrittenen arabischen Stämme.",
-          1,
-          "Der Glaube schuf Zusammenhalt und Antrieb.",
-        ],
-        [
-          "Christen und Juden dürfen gegen eine Steuer ihren Glauben behalten.",
-          2,
-          "Das verringerte den Widerstand in den eroberten Gebieten.",
-        ],
-        [
-          "Reiter auf Pferden und Kamelen legen große Strecken schnell zurück.",
-          1,
-          "Beweglichkeit war ein militärischer Vorteil.",
-        ],
-        [
-          "Viele Christen in Ägypten waren mit der Kirche in Konstantinopel zerstritten.",
-          0,
-          "Innere Spannungen schwächten Byzanz zusätzlich.",
-        ],
-      ],
-      "Nicht ein Grund allein erklärt die Ausbreitung, sondern das Zusammenwirken mehrerer Voraussetzungen.",
     ),
     tasks: {
       1: writing(
@@ -291,43 +152,6 @@ export const middleAges: Lesson[] = [
       ],
       "Die Gallorömer und ihre Bischöfe waren katholisch. Mit dem gleichen Glauben wurde der fränkische König für sie annehmbar.",
     ),
-    workshop: classify(
-      "Drei Traditionen im Frankenreich",
-      ["Germanische Tradition", "Römische Tradition", "Christliche Tradition"],
-      [
-        [
-          "Der König ist Anführer seiner Gefolgschaft, die ihm Treue schwört.",
-          0,
-          "Gefolgschaft war ein germanisches Prinzip.",
-        ],
-        [
-          "Gesetze werden auf Latein aufgeschrieben.",
-          1,
-          "Die Schriftsprache übernahmen die Franken von den Römern.",
-        ],
-        [
-          "Bischöfe beraten den König und verwalten Städte.",
-          2,
-          "Die Kirche wurde zur Stütze der Herrschaft.",
-        ],
-        [
-          "In den Städten werden Münzen nach römischem Vorbild geprägt.",
-          1,
-          "Geld und Städte stammten aus der Römerzeit.",
-        ],
-        [
-          "Mönche gründen Klöster und taufen die Menschen.",
-          2,
-          "Mission verbreitete den christlichen Glauben.",
-        ],
-        [
-          "Der König muss seine Macht durch Siege im Kampf beweisen.",
-          0,
-          "Kriegsglück galt bei den Germanen als Zeichen eines guten Königs.",
-        ],
-      ],
-      "Das Frankenreich war erfolgreich, weil es Altes verband statt es zu zerstören.",
-    ),
     tasks: {
       1: writing(
         "Beschreibe die Reichsbildung der Franken unter Chlodwig in drei Schritten.",
@@ -368,56 +192,6 @@ export const middleAges: Lesson[] = [
         "Auch Augustus herrschte über viele Völker: Kontinuität.",
       ],
       "Die Krönung durch den Papst verband Kaisertum und Kirche. Das gab es bei den römischen Kaisern nicht.",
-    ),
-    diagram: {
-      kind: "compare",
-      title: "Zwei Kaiser im Vergleich",
-      columns: ["Augustus (um Christi Geburt)", "Karl der Große (um 800)"],
-      rows: [
-        { aspect: "Machtbasis", values: ["Berufsheer, Geld, Beamte", "persönliche Treue der Gefolgsleute"] },
-        { aspect: "Regierungssitz", values: ["feste Hauptstadt Rom", "Reise von Pfalz zu Pfalz, oft Aachen"] },
-        { aspect: "Einnahmen", values: ["Steuern aus den Provinzen", "Erträge aus königlichen Gütern, Abgaben"] },
-        { aspect: "Religion", values: ["römische Götter, Verehrung des Kaisers", "christlicher Herrscher, Schutz der Kirche"] },
-        { aspect: "Krönung", values: ["keine Krönung", "durch den Papst in Rom"] },
-      ],
-      caption: "Titel, Latein und Anspruch blieben gleich (Kontinuität). Machtbasis, Religion und Krönung änderten sich (Wandel).",
-    },
-    workshop: classify(
-      "Kontinuität oder Wandel?",
-      ["Kontinuität: wie in der Antike", "Wandel: neu im Mittelalter"],
-      [
-        [
-          "Karl trägt den Titel Kaiser und Augustus.",
-          0,
-          "Er knüpft bewusst an die römischen Kaiser an.",
-        ],
-        [
-          "Der Papst krönt Karl in Rom.",
-          1,
-          "Die Bindung an die Kirche ist neu.",
-        ],
-        [
-          "Urkunden und Gesetze werden auf Latein geschrieben.",
-          0,
-          "Latein bleibt die Sprache von Recht und Verwaltung.",
-        ],
-        [
-          "Der Kaiser reist mit seinem Hof von Pfalz zu Pfalz.",
-          1,
-          "Die Römer regierten von einer festen Hauptstadt aus.",
-        ],
-        [
-          "Gefolgsleute erhalten Land und schulden dafür Treue.",
-          1,
-          "Statt bezahlter Beamter tragen persönliche Bindungen die Herrschaft.",
-        ],
-        [
-          "Der Kaiser beansprucht, über viele Völker zu herrschen.",
-          0,
-          "Dieser Anspruch verbindet ihn mit dem Imperium Romanum.",
-        ],
-      ],
-      "Karl erneuerte das Kaisertum im Westen. Er übernahm Titel und Anspruch und füllte sie mit neuen, christlichen und fränkischen Inhalten.",
     ),
     tasks: {
       1: writing(

@@ -8,12 +8,12 @@
   "subject": "geschichte",
   "core_lessons": 42,
   "optional_lessons": [],
-  "scope_note": "Ein gemeinsamer Fachlehrplan für alle Wahlpflichtfächergruppen, deshalb ohne track. Die Kompetenzerwartungen stehen wortgleich wie auf der am 18.11.2026 direkt abgerufenen Seite (Kopie in tests/fixtures/lehrplanplus-g6.html, nur Leerraum normalisiert). Lernbereich 1 wird in eigenen Methodenlektionen geübt und in allen Lernbereichen angewendet. Rollenspiele, Comics, Exkursionen, die Arbeit mit dem eigenen Schulbuch und mit Originalbildern und echten Geschichtskarten finden im Unterricht statt; solche Zeilen tragen den Status „supported“ und nennen in evidence das nötige Material. Das gilt auch für die vier Zeilen zur Arbeit mit Geschichtskarten: Die App beschreibt Karten, zeigt sie aber nicht. Lehrervideos folgen als separater Schritt.",
+  "scope_note": "Ein gemeinsamer Fachlehrplan für alle Wahlpflichtfächergruppen, deshalb ohne track. Die Kompetenzerwartungen stehen wortgleich wie auf der am 18.11.2026 direkt abgerufenen Seite (Kopie in tests/fixtures/lehrplanplus-g6.html, nur Leerraum normalisiert); am 27.12.2026 wurden die Belege an die überarbeitete App angepasst. Lernbereich 1 wird in eigenen Methodenlektionen geübt und in allen Lernbereichen angewendet. Rollenspiele, Comics, Exkursionen, das eigene Schulbuch, Filme und Originalquellen gehören in den Unterricht; solche Zeilen tragen den Status „supported“ und sagen, was dort bleibt. Die App zeigt eigene, stark vereinfachte Geschichtskarten, an denen gearbeitet wird; Karten aus Schulbuch oder Geschichtsatlas ergänzen sie. Lehrervideos folgen als separater Schritt.",
   "outside_app": [
-    "Bilder, Bauwerke und Geschichtskarten sind in den Übungen beschrieben, nicht abgebildet; Originale zeigen Schulbuch, Museum und die verlinkten Seiten.",
+    "Bilder, Bauwerke und Geschichtskarten sind eigene, vereinfachte Zeichnungen, keine Originale und nicht maßstabsgetreu; Originale und genaue Karten zeigen Schulbuch, Geschichtsatlas, Museum und die verlinkten Seiten.",
     "Exkursionen (Limes, Römermuseum, Kelten- oder Ägyptenmuseum), Rollenspiele, Comics und Rekonstruktionsbilder gestalten die Schülerinnen und Schüler im Unterricht.",
     "Lektion g6-technik-heute hat den Stand November 2026 und nennt keine aktuellen Zahlen; aktuelle Entwicklungen recherchieren die Lernenden selbst.",
-    "Eigene Texte werden nicht automatisch bewertet; die Selbsteinschätzung ersetzt keine Rückmeldung der Lehrkraft."
+    "Eigene Texte bewertet die App nicht; der Vergleich mit dem Beispieltext ersetzt keine Rückmeldung der Lehrkraft."
   ],
   "rows": [
     {
@@ -25,7 +25,7 @@
         "g6-staatsmaenner"
       ],
       "status": "implemented",
-      "evidence": "g6-quellen: Quelle und Darstellung unterscheiden, Leitfrage formulieren, Werkstatt ordnet fünf Materialien zu; Caesars Selbstdarstellung als perspektivisches Urteil. g6-caesar-augustus prüft den Tatenbericht des Augustus, g6-staatsmaenner Selbstdarstellung und Erinnerung."
+      "evidence": "g6-quellen: vier Materialien zur Römerzeit befragen, Quelle und Darstellung zuordnen, eine Quelle mit vier Fragen ausfragen, Caesars Eigenlob im Gespräch prüfen; ein eigener Text formuliert eine Frage und sucht Quellen dazu. g6-caesar-augustus prüft den Tatenbericht des Augustus, g6-staatsmaenner Eigenlob, Erinnerung und Kritik."
     },
     {
       "lb": 1,
@@ -34,7 +34,7 @@
         "g6-erzaehlen"
       ],
       "status": "supported",
-      "evidence": "g6-erzaehlen klärt Kriterien einer historischen Erzählung (belegt, passend erfunden, Anachronismus) an einem beschriebenen Rekonstruktionsbild; Level 2 lässt einen kurzen Dialog schreiben und kennzeichnen. Comics, Rekonstruktionsbilder und Rollenspiele selbst gestalten Schülerinnen und Schüler im Unterricht."
+      "evidence": "g6-erzaehlen klärt an einem gezeichneten Rekonstruktionsbild, was belegt, passend erfunden oder ein Anachronismus ist, und verbessert einen Dialog; im freiwilligen zweiten Text schreiben die Lernenden selbst einen kurzen Dialog. Comics, Rekonstruktionsbilder und Rollenspiele gestalten sie im Unterricht."
     },
     {
       "lb": 1,
@@ -46,7 +46,7 @@
         "g6-rom-anfaenge"
       ],
       "status": "supported",
-      "evidence": "Die App liefert Schaubilder und Zeitleisten: g6-zeitleiste übt Zeitrechnung, Jahrhunderte, Zeitleiste und Geschichtsfries, jede Lektion zeigt einen maßstabsgerechten Zeitstreifen, Lernpfad und Nachschlagen einen Geschichtsfries, 21 Lektionen ein Schaubild. g6-karten übt den Fragenkatalog an eine Geschichtskarte (Thema, Zeit, Raum, Legende, Maßstab) an einer beschriebenen Karte zum Alexanderzug. Geschichtskarten selbst zeigt die App nicht; dafür brauchen die Lernenden die Karte zum Alexanderzug aus Schulbuch oder Geschichtsatlas."
+      "evidence": "g6-karten liest eine gezeichnete Karte zum Alexanderzug mit fünf Fragen (Thema, Zeit, Raum, Legende, Maßstab) und ein Schaubild; eigene Karten zeigen auch g6-polis, g6-rom-anfaenge, g6-dreiteilung und g6-alexander. g6-zeitleiste übt Zeitrechnung und Jahrhunderte, jede Lektion zeigt einen maßstabsgerechten Zeitstreifen, das Nachschlagen die wichtigen Daten darauf. Einen eigenen Geschichtsfries erstellen und genaue Karten aus Schulbuch oder Geschichtsatlas auswerten: das bleibt im Unterricht."
     },
     {
       "lb": 1,
@@ -56,7 +56,7 @@
         "g6-altsteinzeit"
       ],
       "status": "implemented",
-      "evidence": "g6-archaeologie: Arbeitsschritte vom Fund zur Aussage am Beispiel Ötzi, Werkstatt trennt Befund, Deutung und offene Frage. g6-altsteinzeit deutet Funde nach Ernährung, Technik und Kunst."
+      "evidence": "g6-archaeologie: Fundort sichern, untersuchen, deuten am Beispiel Ötzi; die Werkstatt trennt Befund, Deutung und offene Frage. g6-altsteinzeit schließt aus Funden in einer Höhle auf das Leben der Menschen."
     },
     {
       "lb": 1,
@@ -65,7 +65,7 @@
         "g6-informieren"
       ],
       "status": "supported",
-      "evidence": "g6-informieren erklärt Aufbau des Schulbuchs (Register, Autorentext, Materialien), Sachbücher und Dokumentationen und trennt an einer beschriebenen Filmszene Belegtes von Erfundenem. Die Arbeit mit dem eigenen Schulbuch und echten Filmen findet außerhalb der App statt."
+      "evidence": "g6-informieren führt mit Inhaltsverzeichnis, Autorentext, Material und Register zur Antwort, prüft ein Video und trennt an einem gezeichneten Filmset Belegtes von Erfundenem. Die Arbeit mit dem eigenen Schulbuch und echten Filmen findet außerhalb der App statt."
     },
     {
       "lb": 2,
@@ -74,7 +74,7 @@
         "g6-zeit-und-quellen"
       ],
       "status": "implemented",
-      "evidence": "Erklärung von Vergangenheit, Gegenwart und Zukunft und der eigenen Geschichte, Quellenarten und Überreste/Überlieferung mit Schaubild; Level 1 sammelt Quellen zur eigenen Geschichte."
+      "evidence": "Vergangenheit, Gegenwart und Zukunft an der eigenen Geschichte: Quellenarten an persönlichen Erinnerungsstücken, Überrest und Überlieferung, ein Gespräch mit der Oma; der eigene Text sammelt Quellen zur eigenen Geschichte."
     },
     {
       "lb": 2,
@@ -84,7 +84,7 @@
         "g6-jungsteinzeit"
       ],
       "status": "implemented",
-      "evidence": "Lebensweise in Alt- und Jungsteinzeit an Funden; g6-jungsteinzeit vergleicht beide in einem Schaubild und erklärt die neolithische Revolution mit Vor- und Nachteilen."
+      "evidence": "Lebensweise in Alt- und Jungsteinzeit an Funden und Szenen; g6-jungsteinzeit ordnet Merkmale beiden Zeiten zu, vergleicht Vorräte in guten und schlechten Jahren und erklärt die neolithische Revolution mit Vor- und Nachteilen."
     },
     {
       "lb": 2,
@@ -93,7 +93,7 @@
         "g6-kelten"
       ],
       "status": "implemented",
-      "evidence": "Kelten in Süddeutschland: Oppidum Manching, Funde, Namen, keltische Sprachen in Europa, fremde Berichte; Werkstatt ordnet Spuren nach Fund, Sprache und Außensicht."
+      "evidence": "Kelten in Süddeutschland: Rundgang durch das Oppidum Manching, Funde, Namen, keltische Sprachen in Europa und Berichte von Fremden; die Werkstatt fragt, woher wir das wissen, und ordnet Aufstieg und Ende der Stadt."
     },
     {
       "lb": 2,
@@ -113,7 +113,7 @@
         "g6-hochkultur"
       ],
       "status": "implemented",
-      "evidence": "Merkmale einer Hochkultur am Beispiel Ägypten, Einordnung im Vergleich mit Mitteleuropa um 3000 v. Chr.; Werkstatt überträgt die Merkmale auf Mesopotamien."
+      "evidence": "Sechs Merkmale einer Hochkultur am Beispiel Ägypten, Einordnung im Vergleich mit einem Dorf zur Zeit Ötzis; die Werkstatt überträgt die Merkmale auf Mesopotamien."
     },
     {
       "lb": 3,
@@ -122,7 +122,7 @@
         "g6-nil"
       ],
       "status": "implemented",
-      "evidence": "Nil, Wüste, Nilschwemme und Jahreszeiten (Schaubild Achet, Peret, Schemu), Bedeutung für Staat und Gesellschaft."
+      "evidence": "Der Nil im Jahreslauf (Achet, Peret, Schemu) zum Durchschieben, Karte Ägyptens mit Wüste und Delta, Wind und Strömung, Vorräte und Beamte: die Bedeutung für Staat und Gesellschaft."
     },
     {
       "lb": 3,
@@ -131,7 +131,7 @@
         "g6-pyramiden"
       ],
       "status": "implemented",
-      "evidence": "Kriterienkatalog (Was, wann, Größe, Aufwand, Zweck, Gestaltung) an der Cheops-Pyramide; Werkstatt zieht Schlüsse auf Gesellschaft, Religion und Wissen."
+      "evidence": "Kriterienkatalog (Größe, Zweck, Aufwand) an der Cheops-Pyramide, Blick in das Königsgrab; die Werkstatt zieht Schlüsse auf Gesellschaft, Religion und Verwaltung und prüft einen Film."
     },
     {
       "lb": 3,
@@ -140,7 +140,7 @@
         "g6-pharao"
       ],
       "status": "implemented",
-      "evidence": "Merkmale der Monarchie am Pharao, Gesellschaftspyramide, Beurteilung der göttlichen Herrschaft mit heutigen Werten und der Sicht der Zeitgenossen."
+      "evidence": "Herrschaftszeichen und Merkmale der Monarchie am Pharao, Gesellschaftspyramide; im freiwilligen zweiten Text beurteilen die Lernenden die göttliche Herrschaft mit heutigen Werten und der Sicht der Menschen damals."
     },
     {
       "lb": 3,
@@ -160,7 +160,7 @@
         "g6-kultur-griechen"
       ],
       "status": "implemented",
-      "evidence": "Olympische Spiele, Theater und griechische Spuren in Sprache, Bauten (Königsplatz München) und Bräuchen; Werkstatt ordnet Spuren aus der Lebenswelt ein."
+      "evidence": "Olympische Spiele, Theater und griechische Spuren in Sprache, Bauten (Königsplatz in München) und Sport; die Werkstatt sucht Spuren in einer Stadt von heute und griechische Wörter."
     },
     {
       "lb": 4,
@@ -169,7 +169,7 @@
         "g6-kunst-griechen"
       ],
       "status": "implemented",
-      "evidence": "Tempel und Statuen mit Kriterienkatalog, Säulenordnungen, Kontrapost, Bemalung; Werkstatt bestimmt Säulenordnungen. Originale sehen Schülerinnen und Schüler im Museum oder Schulbuch."
+      "evidence": "Haltung einer Statue und Säulenordnungen selbst einstellen, den Parthenon mit einem Kriterienkatalog (Was, wann, wozu) untersuchen, Bemalung im Museumsgespräch. Originale sehen Schülerinnen und Schüler im Museum oder Schulbuch."
     },
     {
       "lb": 4,
@@ -177,8 +177,8 @@
       "lessons": [
         "g6-polis"
       ],
-      "status": "supported",
-      "evidence": "Die Werkstatt wertet eine beschriebene Karte Griechenlands aus und trennt Beobachtung und Folgerung für die Entstehung der Poleis. Die Karte selbst zeigt die App nicht; dafür brauchen die Lernenden eine physische Karte Griechenlands aus Schulbuch oder Geschichtsatlas."
+      "status": "implemented",
+      "evidence": "An einer gezeichneten Karte Griechenlands mit Bergen, Buchten und Poleis trennt die Werkstatt, was man abliest und was man folgert, und erklärt, was die Griechen trennte und verband. Die Karte ist vereinfacht; eine physische Karte aus Schulbuch oder Geschichtsatlas ergänzt sie."
     },
     {
       "lb": 4,
@@ -187,7 +187,7 @@
         "g6-kolonisation"
       ],
       "status": "implemented",
-      "evidence": "Gründe und Verlauf der Kolonisation, Vergleich mit Migration heute in Schaubild, Werkstatt und Level-2-Aufgabe, mit Bezug auf mögliche Familienerfahrungen."
+      "evidence": "Gründe und Verlauf der Kolonisation, Karte der Tochterstädte; die Werkstatt vergleicht mit Migration heute und enthält ein erfundenes Gespräch mit einer Person, die als Kind vor einem Krieg floh; der freiwillige zweite Text vergleicht beides."
     },
     {
       "lb": 4,
@@ -197,7 +197,7 @@
         "g6-verfassungen"
       ],
       "status": "implemented",
-      "evidence": "g6-perserkriege verknüpft Marathon, Flottenbau, Salamis und die Rolle der Ruderer mit dem Ausbau der Demokratie; Zeitleiste der Ereignisse. g6-verfassungen zeigt den Weg von Solon bis Kleisthenes."
+      "evidence": "g6-perserkriege verknüpft Marathon, Flottenbau, Salamis und die Rolle der Ruderer mit dem Ausbau der Demokratie; die Werkstatt ordnet den Weg vom Angriff zur Mitsprache. g6-verfassungen zeigt den Weg von Solon bis Kleisthenes."
     },
     {
       "lb": 4,
@@ -206,7 +206,7 @@
         "g6-perikles"
       ],
       "status": "implemented",
-      "evidence": "Demokratie unter Perikles, Vergleich mit Deutschland heute im Schaubild, Level 2 beurteilt Athen mit heutigen Maßstäben und aus seiner Zeit."
+      "evidence": "Wer in Athen abstimmen durfte und wer nicht, Los und Tagegeld, Vergleich mit Deutschland heute in Erklärung und Werkstatt; der freiwillige zweite Text beurteilt Athen mit heutigen Maßstäben und aus seiner Zeit."
     },
     {
       "lb": 4,
@@ -227,7 +227,7 @@
         "g6-erbe-roms"
       ],
       "status": "implemented",
-      "evidence": "Sprache, Recht, Begriffe, Kalender, Bauweise und Christentum als gemeinsame Wurzeln; Level 2 erörtert die These „Rom ist die Wurzel Europas“ mit Einschränkung."
+      "evidence": "Sprachen, Recht, Monatsnamen, Bauweise und Christentum als gemeinsame Wurzeln; die Werkstatt ordnet Argumente zur These „Rom ist die Wurzel Europas“, der freiwillige zweite Text erörtert sie mit einer Einschränkung."
     },
     {
       "lb": 5,
@@ -235,8 +235,8 @@
       "lessons": [
         "g6-rom-anfaenge"
       ],
-      "status": "supported",
-      "evidence": "Aufstieg Roms in Etappen (Zeitleiste von 753 v. Chr. bis 117 n. Chr.) und ein fester Fragenkatalog an Karten verschiedener Zeitpunkte; Level 2 vergleicht die Ausdehnung um 270 v. Chr. und 117 n. Chr. Die Karten selbst zeigt die App nicht; dafür brauchen die Lernenden Karten zur Ausdehnung des Römischen Reiches aus Schulbuch oder Geschichtsatlas."
+      "status": "implemented",
+      "evidence": "Gezeichnete Karten zeigen Rom von 753 v. Chr. bis 117 n. Chr. in fünf Etappen; die Werkstatt „Fragen an die Karte“ wertet sie mit festen Fragen aus (Zeitpunkt, was ist neu, was liegt außerhalb, größte Ausdehnung). Die Grenzen sind grob; der freiwillige zweite Text arbeitet mit Karten aus Schulbuch oder Geschichtsatlas."
     },
     {
       "lb": 5,
@@ -245,7 +245,7 @@
         "g6-stadt-rom"
       ],
       "status": "implemented",
-      "evidence": "Wohnen, Verkehr, Wasser, Abwasser, Versorgung und Luft in Rom; Schaubild und Level-2-Aufgabe vergleichen mit heutigen Großstädten."
+      "evidence": "Wohnen, Verkehr, Brände, Wasser, Abwasser und Luft in Rom; die Werkstatt erprobt römische Vorschriften und vergleicht mit München heute."
     },
     {
       "lb": 5,
@@ -254,7 +254,7 @@
         "g6-familie"
       ],
       "status": "implemented",
-      "evidence": "pater familias, Rolle der Frau, Werte pietas, fides und virtus; Schaubild vergleicht mit Familienformen und Rechten heute."
+      "evidence": "pater familias, Rolle der Frau, Werte pietas, fides und virtus; die Werkstatt vergleicht mit Familienformen, Rollen und Rechten heute."
     },
     {
       "lb": 5,
@@ -263,7 +263,7 @@
         "g6-provinzen"
       ],
       "status": "implemented",
-      "evidence": "Provinz Raetien, Limes, Castra Regina, Via Claudia Augusta und Romanisierung in Bayern mit Schaubild; Werkstatt ordnet Spuren. Die Exkursion selbst findet außerhalb der App statt."
+      "evidence": "Karte der Orte in Raetien, Limes, Augusta Vindelicum, Castra Regina und Romanisierung in Bayern; die Werkstatt sucht Spuren auf einer gezeichneten Exkursion. Die echte Exkursion findet außerhalb der App statt."
     },
     {
       "lb": 5,
@@ -272,7 +272,7 @@
         "g6-juden"
       ],
       "status": "implemented",
-      "evidence": "Juden unter römischer Herrschaft, Tempelzerstörung 70 n. Chr., Diaspora, Synagoge und Tora, Köln 321; Zeitleiste und Beurteilung von Duldung und Gewalt."
+      "evidence": "Juden unter römischer Herrschaft, Tempelzerstörung 70 n. Chr., Diaspora, Synagoge und Tora, Köln 321; die Werkstatt trennt Duldung und Gewalt, der freiwillige zweite Text beurteilt den Umgang Roms mit den Juden."
     },
     {
       "lb": 5,
@@ -283,7 +283,7 @@
         "g6-christentum"
       ],
       "status": "implemented",
-      "evidence": "Republik, Krise und Prinzipat (mit Tatenbericht des Augustus) sowie der Weg des Christentums von der Verfolgung zur Staatsreligion (mit Brief des Plinius)."
+      "evidence": "Republik, Krise und Prinzipat (mit dem Tatenbericht des Augustus) sowie der Weg des Christentums von der Verfolgung zur Staatsreligion (mit dem Brief des Plinius)."
     },
     {
       "lb": 5,
@@ -293,7 +293,7 @@
         "g6-rom-anfaenge"
       ],
       "status": "implemented",
-      "evidence": "1. Jh. v. Chr. Übergang von der Republik zur Kaiserzeit und um Christi Geburt Zeitalter des Augustus gliedern die Zeitleiste und den Geschichtsfries."
+      "evidence": "1. Jh. v. Chr. Übergang von der Republik zur Kaiserzeit und um Christi Geburt Zeitalter des Augustus gliedern die Zeitleiste „Von der Republik zum Kaiser“ und stehen im Nachschlagen auf dem Zeitstreifen."
     },
     {
       "lb": 5,
@@ -316,7 +316,7 @@
         "g6-franken"
       ],
       "status": "implemented",
-      "evidence": "g6-untergang-roms trennt Ursachen und das, was nach 476 blieb; g6-franken zeigt die Verbindung germanischer, römischer und christlicher Traditionen."
+      "evidence": "g6-untergang-roms trennt Ursachen und das, was nach 476 blieb (Latein, Recht, Bischöfe, Güter), und nennt Kontinuität und Wandel; g6-franken ordnet germanische, römische und christliche Traditionen."
     },
     {
       "lb": 6,
@@ -325,7 +325,7 @@
         "g6-untergang-roms"
       ],
       "status": "implemented",
-      "evidence": "Innere und äußere Ursachen im Schaubild und in der Werkstatt, Level 2 prüft die These vom völligen Ende."
+      "evidence": "Innere und äußere Ursachen Schritt für Schritt im Bild und in der Werkstatt (Geldentwertung zum Ausprobieren); der freiwillige zweite Text prüft die These vom völligen Ende."
     },
     {
       "lb": 6,
@@ -333,8 +333,8 @@
       "lessons": [
         "g6-dreiteilung"
       ],
-      "status": "supported",
-      "evidence": "„Völkerwanderung“ und Dreiteilung um 750 nach beschriebenen Karten, Schaubild der Etappen, Vergleich mit Migration heute in Level 2. Die Karten selbst zeigt die App nicht; dafür brauchen die Lernenden Karten zur „Völkerwanderung“ und zur Mittelmeerwelt um 750 aus Schulbuch oder Geschichtsatlas."
+      "status": "implemented",
+      "evidence": "Gezeichnete Karten zeigen die Wege einzelner Gruppen und die drei Teile der Mittelmeerwelt um 750; die Werkstatt ordnet Karte, Wege und Vergleich mit Migration heute. Die Karten sind vereinfacht; Karten aus Schulbuch oder Geschichtsatlas ergänzen sie."
     },
     {
       "lb": 6,
@@ -343,7 +343,7 @@
         "g6-islam"
       ],
       "status": "implemented",
-      "evidence": "Mohammed, Hidschra und Grundpflichten; Werkstatt ordnet Voraussetzungen der Ausbreitung nach Schwäche der Nachbarn, Stärke der Eroberer und Umgang mit den Eroberten."
+      "evidence": "Mohammed, Hidschra und Grundpflichten, Karte der Ausbreitung bis 750; die Werkstatt ordnet Voraussetzungen nach Schwäche der Nachbarn, Stärke der Eroberer und Umgang mit den Eroberten."
     },
     {
       "lb": 6,
@@ -353,7 +353,7 @@
         "g6-franken"
       ],
       "status": "implemented",
-      "evidence": "g6-karl vergleicht im Schaubild Augustus und Karl und ordnet Kontinuität und Wandel; g6-franken behandelt Mission und Christianisierung bis zu den bayerischen Bistümern 739."
+      "evidence": "g6-karl vergleicht Augustus und Karl nach Hauptstadt, Krönung, Stütze der Macht und Religion und trennt Bekanntes und Neues; g6-franken behandelt Mission und Christianisierung bis zu den Bistümern von 739."
     },
     {
       "lb": 6,
@@ -376,7 +376,7 @@
         "g6-technik-heute"
       ],
       "status": "implemented",
-      "evidence": "Technik im Dienst von Alltag und Herrschaft in Ägypten und Rom, dieselben Fragen an heutige Technik (Stand November 2026, ohne Statistiken)."
+      "evidence": "Technik im Dienst von Alltag und Herrschaft in Ägypten und Rom, dieselben drei Fragen an heutige Technik (Stand November 2026, ohne Statistiken)."
     },
     {
       "lb": 7,
@@ -385,7 +385,7 @@
         "g6-ueberleben"
       ],
       "status": "implemented",
-      "evidence": "Feuer, Kleidung, Behausung, Jagd und Werkzeug in Alt- und Jungsteinzeit; Werkstatt ordnet Techniken, Level 2 begründet die wichtigste."
+      "evidence": "Feuer machen im Bild ausprobieren, Kleidung, Behausung, Jagd und Werkzeug in Alt- und Jungsteinzeit; die Werkstatt ordnet jedem Problem eine Technik zu, der freiwillige zweite Text begründet die wichtigste."
     },
     {
       "lb": 7,
@@ -395,7 +395,7 @@
         "g6-technik-antike"
       ],
       "status": "implemented",
-      "evidence": "Bewässerung mit Schaduf-Schaubild, Bogen, Beton, Aquädukte und Straßen mit Querschnitt; Umweltfolgen wie Abholzung und Bleiverschmutzung."
+      "evidence": "Bewässerung mit Schaduf und Nilometer zum Bedienen, Bogen, Beton, Aquädukt mit richtigem Gefälle und Straßenbau in Schichten; Umweltfolgen wie Abholzung und Bleiverschmutzung."
     },
     {
       "lb": 7,
@@ -410,7 +410,7 @@
         "g6-zeitleiste"
       ],
       "status": "implemented",
-      "evidence": "Die Längsschnittlektionen wenden die Daten und Begriffe in neuem Zusammenhang an; 753 v. Chr. mythische Gründung Roms lehrt g6-rom-anfaenge, der Geschichtsfries zeigt alle Daten."
+      "evidence": "Die Längsschnittlektionen wenden die Daten und Begriffe in neuem Zusammenhang an; 753 v. Chr. mythische Gründung Roms lehrt g6-rom-anfaenge, das Nachschlagen zeigt alle Daten auf dem Zeitstreifen."
     },
     {
       "lb": 8,
@@ -429,7 +429,7 @@
         "g6-staatsmaenner"
       ],
       "status": "implemented",
-      "evidence": "Selbstdarstellung von Augustus und Karl (Münzen, Statuen, Bauten, Texte), Erinnerung heute (Augsburg, Karlspreis) und kritische Sicht; Level 2 beurteilt „Vater Europas“."
+      "evidence": "Selbstdarstellung von Augustus und Karl (Münzen, Statuen, Bauten, Texte), Erinnerung heute (Augsburg, Namen, Denkmäler) und kritische Sicht; Gespräch über einen Schulnamen, der freiwillige zweite Text beurteilt „Vater Europas“."
     },
     {
       "lb": 8,
@@ -438,7 +438,7 @@
         "g6-alexander"
       ],
       "status": "implemented",
-      "evidence": "Eroberungen, Städtegründungen und Kulturtransfer, Schaubild mit zwei Sichtweisen, Zerfall des Reiches; Level 2 beurteilt den Beinamen."
+      "evidence": "Eroberungen, Städtegründungen und Kulturtransfer auf der Karte, Urteile aus verschiedener Sicht, Zerfall des Reiches; der freiwillige zweite Text beurteilt den Beinamen „der Große“."
     },
     {
       "lb": 8,

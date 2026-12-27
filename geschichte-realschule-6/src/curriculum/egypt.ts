@@ -1,5 +1,5 @@
 import type { Lesson } from "../model/types";
-import { check, classify, writing } from "./helpers";
+import { check, writing } from "./helpers";
 
 /** Lernbereich 3: Ägypten – eine frühe Hochkultur. */
 export const egypt: Lesson[] = [
@@ -28,50 +28,6 @@ export const egypt: Lesson[] = [
         "Die Flut war ein Naturereignis für die Landwirtschaft, kein Schutz vor Feinden.",
       ],
       "Ohne Regen hing jede Ernte vom Nil ab. Der Schlamm düngte die Felder Jahr für Jahr neu.",
-    ),
-    diagram: {
-      kind: "steps",
-      title: "Das Jahr am Nil",
-      steps: [
-        { label: "Achet", note: "Überschwemmung, etwa Juli bis Oktober" },
-        { label: "Peret", note: "Aussaat und Wachstum im fruchtbaren Schlamm" },
-        { label: "Schemu", note: "Ernte und Trockenzeit, Abgaben an den Staat" },
-      ],
-      repeats: true,
-      caption:
-        "Der Kreislauf wiederholte sich jedes Jahr. Nach ihm richteten sich Arbeit, Kalender und Abgaben.",
-    },
-    workshop: classify(
-      "Was geschieht in welcher Jahreszeit?",
-      ["Achet: Überschwemmung", "Peret: Aussaat und Wachstum", "Schemu: Ernte"],
-      [
-        [
-          "Die Felder stehen unter Wasser; viele Bauern arbeiten auf Großbaustellen.",
-          0,
-          "Während der Flut ruhte die Feldarbeit, die Arbeitskraft wurde anders genutzt.",
-        ],
-        [
-          "Bauern streuen Saatgut in den feuchten Schlamm und treiben Schafe darüber.",
-          1,
-          "Die Tiere drückten die Körner in den weichen Boden.",
-        ],
-        [
-          "Schreiber zählen die Getreidesäcke und notieren die Abgaben.",
-          2,
-          "Nach der Ernte wurde gemessen, wie viel an den Staat ging.",
-        ],
-        [
-          "Kanäle leiten Wasser zu den Feldern, die das Getreide zum Wachsen brauchen.",
-          1,
-          "Auch nach der Flut wurde gezielt bewässert.",
-        ],
-        [
-          "Mit Sicheln wird das reife Getreide geschnitten.",
-          2,
-          "Die Ernte fiel in die trockene Jahreszeit.",
-        ],
-      ],
-      "Der Rhythmus des Nils bestimmte, wann gearbeitet, gesät, geerntet und abgerechnet wurde.",
     ),
     tasks: {
       1: writing(
@@ -114,51 +70,6 @@ export const egypt: Lesson[] = [
       ],
       "Die göttliche Herkunft machte den Pharao unangreifbar. Seine Aufgabe war es, die Maat zu sichern.",
     ),
-    diagram: {
-      kind: "pyramid",
-      title: "Die Gesellschaft im alten Ägypten",
-      layers: [
-        { label: "Pharao", note: "Gottkönig, oberster Herr über Land, Heer und Tempel" },
-        { label: "Wesir, hohe Beamte und Priester", note: "verwalten das Reich und die Tempel" },
-        { label: "Schreiber", note: "zählen, rechnen, schreiben Befehle und Abgaben auf" },
-        { label: "Handwerker und Händler", note: "Steinmetze, Töpfer, Bootsbauer, Kaufleute" },
-        { label: "Bauern", note: "die große Mehrheit, liefern Abgaben, arbeiten auf Baustellen" },
-      ],
-      caption:
-        "Ein Schaubild vereinfacht: Es gab auch Sklaven, meist Kriegsgefangene, und Aufstieg war etwa für Schreiber möglich.",
-    },
-    workshop: classify(
-      "Monarchie, Gottkönigtum oder heutiges Urteil?",
-      ["Merkmal jeder Monarchie", "Besonderheit des Pharaos", "Urteil aus heutiger Sicht"],
-      [
-        [
-          "Ein Einzelner herrscht auf Lebenszeit.",
-          0,
-          "Das gilt für jede Monarchie, auch für Könige in Europa.",
-        ],
-        [
-          "Die Herrschaft wird meist an einen Sohn vererbt.",
-          0,
-          "Erbfolge ist typisch für Monarchien.",
-        ],
-        [
-          "Der Herrscher gilt als Sohn des Sonnengottes Re.",
-          1,
-          "Die göttliche Abstammung ist die ägyptische Besonderheit.",
-        ],
-        [
-          "Der Herrscher sichert die Maat, die Ordnung der Welt.",
-          1,
-          "Diese religiöse Aufgabe gehört zum ägyptischen Bild vom Pharao.",
-        ],
-        [
-          "Es ist ungerecht, dass niemand den Herrscher abwählen kann.",
-          2,
-          "Das ist ein Werturteil mit unseren heutigen Maßstäben.",
-        ],
-      ],
-      "Erst beschreiben, dann einordnen, dann urteilen: So vermeidest du, Vergangenes nur mit heutigen Augen zu sehen.",
-    ),
     tasks: {
       1: writing(
         "Nenne drei Merkmale einer Monarchie am Beispiel des Pharaos.",
@@ -200,43 +111,6 @@ export const egypt: Lesson[] = [
       ],
       "Ausgrabungen bei Gizeh fanden Unterkünfte, Bäckereien und Gräber der Arbeiter. Sie wurden versorgt und teils sogar geehrt.",
     ),
-    workshop: classify(
-      "Vom Bauwerk zur Aussage",
-      ["Gesellschaft und Herrschaft", "Religion", "Kultur und Wissen"],
-      [
-        [
-          "Tausende Arbeiter mussten jahrzehntelang eingeteilt und versorgt werden.",
-          0,
-          "Das zeigt eine starke Verwaltung im Dienst des Pharaos.",
-        ],
-        [
-          "Die Grabkammer enthielt Speisen, Möbel und Schmuck für das Jenseits.",
-          1,
-          "Grabbeigaben belegen den Glauben an ein Leben nach dem Tod.",
-        ],
-        [
-          "Die Seiten der Cheops-Pyramide sind fast genau nach den Himmelsrichtungen ausgerichtet.",
-          2,
-          "Das verlangte Wissen über Sterne und Vermessung.",
-        ],
-        [
-          "Nur der König erhielt ein so gewaltiges Grab.",
-          0,
-          "Die Größe zeigt die herausgehobene Stellung des Pharaos.",
-        ],
-        [
-          "Der Körper des Königs wurde mumifiziert.",
-          1,
-          "Die Mumifizierung sollte den Körper für die Seele erhalten.",
-        ],
-        [
-          "Die Steinblöcke wurden passgenau behauen und aufgeschichtet.",
-          2,
-          "Das zeigt hohes handwerkliches Können.",
-        ],
-      ],
-      "Ein Bauwerk ist eine Sachquelle. Mit festen Kriterien gewinnst du daraus Aussagen über Herrschaft, Glauben und Wissen.",
-    ),
     tasks: {
       1: writing(
         "Untersuche die Cheops-Pyramide mit drei Kriterien: Größe, Zweck und Aufwand. Ziehe zu jedem einen Schluss.",
@@ -277,38 +151,6 @@ export const egypt: Lesson[] = [
         "Ackerbau betrieben auch die Bauern in Mitteleuropa schon seit Jahrtausenden.",
       ],
       "Schrift, Staat und Verwaltung unterschieden Ägypten von den Dörfern Mitteleuropas. Sesshaftigkeit und Ackerbau gab es dort längst.",
-    ),
-    workshop: classify(
-      "Mesopotamien mit den Merkmalen prüfen",
-      ["Herrschaft und Verwaltung", "Schrift und Wissen", "Religion", "Gesellschaft und Arbeitsteilung"],
-      [
-        [
-          "Ein König herrscht über die Stadt Uruk und lässt Abgaben eintreiben.",
-          0,
-          "Herrscher und Abgaben zeigen einen organisierten Staat.",
-        ],
-        [
-          "Schreiber drücken Zeichen mit einem Griffel in Tontafeln.",
-          1,
-          "Die Keilschrift ist eine der ältesten Schriften der Welt.",
-        ],
-        [
-          "Auf einem hohen Stufenturm steht ein Tempel für den Stadtgott.",
-          2,
-          "Tempelbauten und Priester gehören zum Merkmal Religion.",
-        ],
-        [
-          "Töpfer, Weber, Händler und Bauern üben verschiedene Berufe aus.",
-          3,
-          "Arbeitsteilung entsteht, wenn nicht alle Nahrung erzeugen müssen.",
-        ],
-        [
-          "Gelehrte teilen den Tag und das Jahr nach Beobachtungen des Himmels ein.",
-          1,
-          "Auch Rechnen und Sternkunde zählen zum Wissen einer Hochkultur.",
-        ],
-      ],
-      "Die Merkmale passen auch auf Mesopotamien. Mit ihnen kannst du weitere frühe Kulturen vergleichen, etwa am Indus oder in China.",
     ),
     tasks: {
       1: writing(
