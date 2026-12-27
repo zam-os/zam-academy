@@ -1,7 +1,8 @@
 // Lernbereich 3: finding your way on the earth, and living in its corners.
+import { slopes } from "../scenes/bonus";
 import { CITIES, contour, degrees, distanceText, greenland, grid, gridGlobe, lands, LATS, LONS, metres, oceans, onWorld, PLACES, PLAN, plan, plateau, ruler, SCALES, scales, turning, voyage, worldViews } from "../scenes/world";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mark, place, spot, talk, tap, tune, type } from "./make";
 
 const flat: StudioLesson = {
 	id: "geo-weltkarte",
@@ -100,17 +101,24 @@ const flat: StudioLesson = {
 	],
 	tip: "Denk an eine Orangenschale, die du flach auf den Tisch drückst.",
 	slips: ["Eine Kugel hat keinen oberen Rand.", "Nur die Zeichnung ändert sich, nicht das Meer."],
-	practice: {
-		1: [
-			tap("t1", "Tippe auf alle *Ozeane*.", ["Atlantischer", "Afrika", "Indischer", "Europa", "Pazifischer"], [0, 2, 4], "Afrika und Europa sind Kontinente.", "Drei davon sind Meere."),
-			type("w1", "Wie viele Kontinente unterscheiden wir hier?", ["7", "sieben"], "Europa, Asien, Afrika, Nordamerika, Südamerika, Australien, Antarktika.", "Nord- und Südamerika zählen einzeln."),
-		],
-		2: [
-			choice("c1", "Zwei Weltkarten zeigen Grönland verschieden groß. Wie prüfst du die echte Größe?", "mit einem Globus oder einer flächentreuen Karte", [["mit der bunteren Karte", "Farben sagen nichts über Größen."], ["mit der größeren Karte", "Auch eine große Karte kann verzerren."]], "Ein Globus zeigt Flächen ohne Verzerrung. Flächentreue Karten sind dafür gezeichnet."),
-			choice("c2", "Auf einer Karte liegt Australien oben. Was ist richtig?", "Hier steht Süden oben. Die Karte kann trotzdem stimmen.", [["Die Karte ist falsch gedruckt.", "Oben ist eine Entscheidung, kein Naturgesetz."], ["Australien liegt am Nordpol.", "Australien bleibt auf der Südhalbkugel."]], "Norden oben ist nur eine Gewohnheit."),
-			tap("t2", "Was *ändert sich*, wenn du die Kartenmitte verschiebst?", ["der Ausschnitt", "die Lage der Kontinente auf der Erde", "was am Kartenrand liegt"], [0, 2], "Die Erde selbst bleibt, wie sie ist."),
-		],
-	},
+	practice: [
+		tap("t1", "Tippe auf alle *Ozeane*.", ["Atlantischer", "Afrika", "Indischer", "Europa", "Pazifischer"], [0, 2, 4], "Afrika und Europa sind Kontinente.", "Drei davon sind Meere."),
+		type("w1", "Wie viele Kontinente unterscheiden wir hier?", ["7", "sieben"], "Europa, Asien, Afrika, Nordamerika, Südamerika, Australien, Antarktika.", "Nord- und Südamerika zählen einzeln."),
+	],
+	bonus: [
+		choice("kartenrand", "Eine Weltkarte zeigt den Pazifik an beiden Rändern, die nächste in der Mitte. Was hat sich geändert?",
+			"Die Karte ist anders aufgeteilt. Jetzt liegen sich Asien und Amerika im Bild gegenüber.",
+			[
+				["Auf der ersten Karte trennen zwei verschiedene Ozeane Asien und Amerika.", "Füge die Ränder der ersten Karte gedanklich zusammen."],
+				["Die zweite Karte zeigt nur einen Teil der Erde. Sonst müsste Europa in der Mitte liegen.", "Überlege, ob du auch durch Verschieben der Mitte dorthin kommst."],
+			], "Die Kartenmitte hat sich verschoben. Der Pazifik hängt zusammen. Mit ihm in der Mitte liegen sich Asien und Amerika sichtbar gegenüber."),
+		choice("landmasse", "Ein Atlas zählt sechs Kontinente. Er fasst zwei als eine Landmasse zusammen und nennt Nordamerika und Südamerika getrennt. Welche Erklärung aus der Lektion passt?",
+			"Europa und Asien hängen zusammen. Wir zählen sie aus geschichtlichen Gründen getrennt.",
+			[
+				["Der Atlas fasst Afrika und Europa zusammen, weil an der Meerenge nur wenig Wasser dazwischenliegt.", "Auch eine schmale Meerenge trennt Land. Welches Beispiel kennst du aus der Lektion?"],
+				["Der Atlas zählt Australien und Asien zusammen, weil zwischen ihnen eine Kette von Inseln liegt.", "Was liegt zwischen den einzelnen Inseln? Suche nach Land, das wirklich zusammenhängt."],
+			], "Europa und Asien bilden eine Landmasse. Der Atlas zählt sie hier zusammen. Wir trennen sie aus geschichtlichen Gründen und kommen so auf sieben Kontinente."),
+	],
 	jobs: ["Erkläre, warum Europa auf einer Weltkarte nicht in der Mitte liegen muss.", "Zwei Weltkarten zeigen Grönland verschieden groß. Wie entscheidest du, was stimmt?"],
 	starts: ["Eine Kugel hat …", "Wer die Karte zeichnet, …", "Die Kontinente selbst …"],
 	topic: "Warum es viele richtige Weltkarten gibt",
@@ -200,17 +208,22 @@ const net: StudioLesson = {
 	],
 	tip: "Er läuft waagerecht um die dickste Stelle der Erde.",
 	slips: ["Der Nullmeridian läuft von Pol zu Pol und zählt die Länge.", "Der Polarkreis liegt weit im Norden, nicht bei 0°."],
-	practice: {
-		1: [
-			choice("c1", "Wo verläuft der *Nullmeridian*?", "durch Greenwich in London", [["durch München", "München liegt 11,5° östlich davon."], ["rund um den Äquator", "Der Äquator ist ein Breitenkreis."]], "Von Greenwich aus zählst du nach Osten und Westen.", "Der Ort liegt in England."),
-			tap("t1", "Welche Angaben gehören zur *Südhalbkugel*?", ["34° Süd", "48° Nord", "10° Süd", "11,5° Ost"], [0, 2], "Süd heißt: südlich des Äquators.", "Achte auf das Wort hinter der Zahl."),
-		],
-		2: [
-			choice("c2", "Auf einem Suchzettel steht nur „48° Nord“. Was ist das Problem?", "Der ganze Breitenkreis passt. Die Länge fehlt.", [["Es gibt keine 48° Nord.", "München liegt ungefähr dort."], ["Die Zahl ist zu groß.", "Die Breite geht bis 90°."]], "Auf einem Breitenkreis liegen unzählige Orte rund um die Erde."),
-			choice("c3", "Ein Schiff funkt: 0° Breite, 0° Länge. Wo ist es?", "im Meer vor der Küste Afrikas", [["am Nordpol", "Der Nordpol liegt bei 90° Nord."], ["in Greenwich", "Greenwich liegt weit nördlich des Äquators."]], "Dort kreuzen sich Äquator und Nullmeridian."),
-			type("w1", "Quito liegt bei 78,5° West, Greenwich bei 0°. In welche Himmelsrichtung musst du von Greenwich aus zählen?", ["Westen", "nach Westen", "West"], "West bedeutet: westlich des Nullmeridians."),
-		],
-	},
+	practice: [
+		choice("c1", "Wo verläuft der *Nullmeridian*?", "durch Greenwich in London", [["durch München", "München liegt 11,5° östlich davon."], ["rund um den Äquator", "Der Äquator ist ein Breitenkreis."]], "Von Greenwich aus zählst du nach Osten und Westen.", "Der Ort liegt in England."),
+		tap("t1", "Welche Angaben gehören zur *Südhalbkugel*?", ["34° Süd", "48° Nord", "10° Süd", "11,5° Ost"], [0, 2], "Süd heißt: südlich des Äquators.", "Achte auf das Wort hinter der Zahl."),
+	],
+	bonus: [
+		choice("spiegel", "Eine Boje liegt bei 20° Nord, 35° West. Eine zweite liegt auf demselben Meridian gleich weit südlich des Äquators. Wo liegt sie?",
+			"20° Süd, 35° West",
+			[
+				["20° Süd, 35° Ost", "Dann hättest du auch den Meridian gewechselt."],
+				["35° Süd, 20° West", "Welche der beiden Zahlen gibt den Abstand vom Äquator in Grad an?"],
+			], "20° Süd, 35° West ist richtig. Die Breite wechselt von Nord zu Süd. Auf demselben Meridian bleibt die Länge gleich."),
+		bonusTap("gleiche-breite", "München liegt etwa bei 48° Nord, 11,5° Ost. Welche zwei Orte liegen auf demselben Breitenkreis, aber weiter westlich?",
+			["48° Nord, 15° Ost", "48° Nord, 8° Ost", "48° Süd, 8° West", "48° Nord, 2° West"],
+			[1, 3], "48° Nord, 8° Ost und 48° Nord, 2° West passen. Beide liegen auf 48° Nord. Schon 8° Ost liegt westlich von 11,5° Ost.",
+			"Halte die Breite fest. Gehe von München Richtung Greenwich und dann weiter nach Westen."),
+	],
 	jobs: ["Lies die ungefähre Lage Münchens bei 48° Nord und 11,5° Ost. Was sagen die Zahlen?", "Ein Suchzettel nennt nur 48° Nord. Warum reicht das nicht für einen Treffpunkt?"],
 	starts: ["München liegt nördlich …", "Die erste Zahl …", "Die zweite Zahl …"],
 	topic: "Wie zwei Zahlen einen Ort finden",
@@ -291,17 +304,21 @@ const measure: StudioLesson = {
 	],
 	tip: "Streiche von 50 000 cm zwei Nullen, dann hast du Meter.",
 	slips: ["Zehnmal zu klein: 50 m wären 5 000 cm.", "Hundertmal zu groß: 50 000 cm sind keine 50 km."],
-	practice: {
-		1: [
-			type("w1", "Karte 1 : 50 000. Zwei Dörfer liegen 2 cm auseinander. Wie viele Meter sind das?", ["1000", "1 000", "1000 m", "1 000 m", "1 km"], "2 · 500 m = 1 000 m, also 1 km.", "1 cm sind 500 m."),
-			choice("c1", "Was misst das Lineal zwischen zwei Orten?", "die Luftlinie", [["die Länge der Straße", "Straßen haben Kurven."], ["die Fahrzeit", "Zeit misst du mit der Uhr."]], "Die Luftlinie ist die gerade Verbindung.", "Ein Lineal ist gerade."),
-		],
-		2: [
-			type("w2", "Karte 1 : 25 000. Du misst 6 cm. Wie viele Meter sind das?", ["1500", "1 500", "1500 m", "1 500 m", "1,5 km"], "6 · 250 m = 1 500 m, also 1,5 km."),
-			choice("c2", "Du kopierst eine Karte doppelt so lang und doppelt so breit. Was gilt?", "Die alte Verhältniszahl stimmt nicht mehr.", [["Die Dörfer liegen jetzt weiter auseinander.", "In Wirklichkeit hat sich nichts bewegt."], ["Der Maßstab gilt immer weiter.", "Aus 1 cm sind jetzt 2 cm geworden."]], "Eine mitkopierte Maßstabsleiste wächst mit und stimmt weiter."),
-			choice("c3", "Du willst einen Bach und einzelne Häuser genau erkennen. Welche Karte nimmst du?", "1 : 25 000", [["1 : 50 000", "Hier ist alles nur halb so lang gezeichnet."], ["1 : 1 000 000", "Darauf passt fast ganz Bayern, aber kein einzelnes Haus."]], "Je kleiner die Zahl hinter dem Doppelpunkt, desto mehr Einzelheiten siehst du."),
-		],
-	},
+	practice: [
+		type("w1", "Karte 1 : 50 000. Zwei Dörfer liegen 2 cm auseinander. Wie viele Meter sind das?", ["1000", "1 000", "1000 m", "1 000 m", "1 km"], "2 · 500 m = 1 000 m, also 1 km.", "1 cm sind 500 m."),
+		choice("c1", "Was misst das Lineal zwischen zwei Orten?", "die Luftlinie", [["die Länge der Straße", "Straßen haben Kurven."], ["die Fahrzeit", "Zeit misst du mit der Uhr."]], "Die Luftlinie ist die gerade Verbindung.", "Ein Lineal ist gerade."),
+	],
+	bonus: [
+		choice("c2", "Du kopierst eine Karte doppelt so lang und doppelt so breit. Was gilt?",
+			"Die alte Verhältniszahl stimmt nicht mehr.",
+			[
+				["Die Dörfer liegen jetzt weiter auseinander.", "In Wirklichkeit hat sich nichts bewegt."],
+				["Der Maßstab gilt immer weiter.", "Aus 1 cm sind jetzt 2 cm geworden."],
+			], "Die alte Verhältniszahl stimmt nicht mehr. Dieselbe Strecke ist auf der Kopie doppelt so lang. Die mitkopierte Maßstabsleiste wächst mit und stimmt weiter."),
+		bonusType("kartenwechsel", "Ein Weg ist auf einer Karte im Maßstab 1 : 50 000 genau 3 cm lang. Wie viele Zentimeter misst derselbe Weg bei 1 : 25 000?",
+			["6", "6 cm", "6cm", "sechs", "sechs Zentimeter", "6 Zentimeter"], "Der Weg misst 6 cm. In Wirklichkeit sind es 3 · 500 m = 1 500 m. Auf der zweiten Karte steht jeder Zentimeter für 250 m. Also brauchst du 6 cm.",
+			"Wie viele Meter zeigt ein Zentimeter auf jeder Karte? Der echte Weg bleibt gleich lang."),
+	],
 	jobs: ["Berechne die Luftlinie für 8 cm auf einer Karte mit 1 : 25 000. Erkläre deinen Weg.", "Eine Karte wird doppelt so groß ausgedruckt. Kannst du mit der alten Zahl weiterrechnen?"],
 	starts: ["1 cm entspricht …", "8 cm entsprechen …", "Der Weg auf der Straße …"],
 	topic: "Wie lang die Strecke wirklich ist",
@@ -397,17 +414,22 @@ const steep: StudioLesson = {
 	],
 	tip: "Denk an den Berg rechts: Wann rückten die Linien zusammen?",
 	slips: ["Einen Wald zeigt eine Farbe oder ein Zeichen aus der Legende.", "Flüsse sind blaue Linien, Höhenlinien sind keine Flüsse."],
-	practice: {
-		1: [
-			choice("c1", "Was verbindet eine Höhenlinie?", "Punkte gleicher Höhe", [["die höchsten Gipfel", "Gipfel haben verschiedene Höhen."], ["zwei Dörfer", "Dörfer verbinden Straßen."]], "Wer auf einer Höhenlinie läuft, geht weder bergauf noch bergab.", "Es steckt schon im Namen."),
-			tap("t1", "Welche *Landmarken* helfen dir unterwegs?", ["ein Kirchturm", "eine Wolke", "ein Berggipfel", "ein parkendes Auto"], [0, 2], "Landmarken müssen auffallen und an ihrem Platz bleiben.", "Was ist morgen noch da?"),
-		],
-		2: [
-			choice("c2", "Zwei Wege führen zum Gipfel. Beim ersten liegen die Höhenlinien weit, beim zweiten eng. Welcher ist bequemer?", "der erste: Er ist flacher.", [["der zweite: Er ist flacher.", "Enge Linien bedeuten steil."], ["Beide sind gleich steil.", "Der Abstand der Linien ist verschieden."]], "Weite Linien heißt: auf einem langen Stück nur wenig bergauf."),
-			choice("c3", "Auf deiner Karte zeigt der Nordpfeil nach links. Wo ist auf dem Blatt Osten?", "oben", [["rechts", "Rechts ist Osten nur, wenn Norden oben ist."], ["unten", "Von Norden aus kommt Osten im Uhrzeigersinn."]], "Im Uhrzeigersinn: Norden links, Osten oben, Süden rechts, Westen unten."),
-			tap("t2", "Was stimmt für eine *hohe Ebene*?", ["Sie kann ganz flach sein.", "Ihre Höhenlinien liegen immer eng.", "Ihre Höhenangabe ist groß."], [0, 2], "Höhe und Steilheit sind verschiedene Dinge."),
-		],
-	},
+	practice: [
+		choice("c1", "Was verbindet eine Höhenlinie?", "Punkte gleicher Höhe", [["die höchsten Gipfel", "Gipfel haben verschiedene Höhen."], ["zwei Dörfer", "Dörfer verbinden Straßen."]], "Wer auf einer Höhenlinie läuft, geht weder bergauf noch bergab.", "Es steckt schon im Namen."),
+		tap("t1", "Welche *Landmarken* helfen dir unterwegs?", ["ein Kirchturm", "eine Wolke", "ein Berggipfel", "ein parkendes Auto"], [0, 2], "Landmarken müssen auffallen und an ihrem Platz bleiben.", "Was ist morgen noch da?"),
+	],
+	bonus: [
+		choice("c3", "Auf deiner Karte zeigt der Nordpfeil nach links. Wo ist auf dem Blatt Osten?",
+			"oben",
+			[
+				["rechts", "Rechts ist Osten nur, wenn Norden oben ist."],
+				["unten", "Von Norden aus kommt Osten im Uhrzeigersinn."],
+			], "Osten liegt oben. Vom Nordpfeil aus drehst du dich im Uhrzeigersinn um eine Vierteldrehung, hier also von links nach oben."),
+		{ ...bonusTap("wanderprofil", "Weg A steigt auf 1 km von 800 m auf 900 m, Weg B auf 1 km von 200 m auf 400 m. Beide Strecken sind waagerecht gemessen. Welche zwei Aussagen stimmen?",
+			["A endet höher.", "A ist im Mittel steiler.", "B endet höher.", "B ist im Mittel steiler.", "Beide überwinden gleich viel Höhe."],
+			[0, 3], "A endet höher, auf 900 m. B ist im Mittel steiler. Auf gleicher Strecke steigt B um 200 m, A nur um 100 m.",
+			"Vergleiche erst die Höhe am Ziel. Ziehe dann bei jedem Weg die Starthöhe von der Zielhöhe ab."), diagram: slopes },
+	],
 	jobs: ["Beschreibe den Unterschied: Was sagt eine Höhenangabe, was sagen enge Höhenlinien?", "Auf deiner Karte zeigt Norden nach links. Wie vermeidest du eine falsche Richtung?"],
 	starts: ["Eine Höhenangabe sagt …", "Enge Höhenlinien zeigen …", "Eine hohe Ebene kann …"],
 	topic: "Höhenlinien lesen und Norden finden",
@@ -495,17 +517,22 @@ const explorers: StudioLesson = {
 	],
 	tip: "Fair ist ein Vergleich, wenn du mehrere Seiten anschaust.",
 	slips: ["Die Kilometer sagen nichts über Ziel und Gefahren.", "Gerade die Bewohner kennen den Raum am besten."],
-	practice: {
-		1: [
-			tap("t1", "Was hatten Reisende *früher noch nicht*?", ["Satellitenbilder", "Vorräte", "Funkgeräte", "warme Kleidung"], [0, 2], "Vorräte und warme Kleidung hatten sie schon damals.", "Zwei Dinge brauchen moderne Technik."),
-			choice("c1", "Welche Frage zeigt die Sicht der Bewohner?", "Was hat sich für die Menschen dort verändert?", [["Wie schnell war das Schiff?", "Das fragt nach den Reisenden."], ["Wie hieß der Kapitän?", "Das fragt nach den Reisenden."]], "Eine Reise hat immer mehrere Seiten.", "Stell dich gedanklich ans Ufer."),
-		],
-		2: [
-			choice("c2", "„Die Insel wurde 1820 entdeckt.“ Auf ihr lebten schon Menschen. Wie schreibst du genauer?", "„1820 beschrieb ein europäischer Reisender sie zum ersten Mal.“", [["„1820 entstand die Insel.“", "Die Insel gab es längst."], ["„1820 zogen die ersten Menschen ein.“", "Dort lebten schon Menschen."]], "Der Satz sagt, wer etwas aus welcher Sicht zum ersten Mal tat."),
-			tap("t2", "Welche Fragen gehören zu einem *fairen Vergleich*?", ["Welches Ziel hatte die Reise?", "Welche Technik gab es?", "Welches Schiff war hübscher?", "Wer hatte Nutzen oder Schaden?"], [0, 1, 3], "Ziel, Bedingungen und Sichtweisen gehören dazu."),
-			choice("c3", "Heute gibt es Satelliten. Ist eine Polarreise jetzt gefahrlos?", "Nein, Kälte, Eis und Stürme bleiben.", [["Ja, Satelliten verhindern Stürme.", "Sie zeigen Stürme, halten sie aber nicht auf."], ["Ja, niemand muss mehr hinfahren.", "Vieles misst man nur vor Ort."]], "Technik hilft beim Planen, aber sie nimmt nicht jede Gefahr."),
-		],
-	},
+	practice: [
+		tap("t1", "Was hatten Reisende *früher noch nicht*?", ["Satellitenbilder", "Vorräte", "Funkgeräte", "warme Kleidung"], [0, 2], "Vorräte und warme Kleidung hatten sie schon damals.", "Zwei Dinge brauchen moderne Technik."),
+		choice("c1", "Welche Frage zeigt die Sicht der Bewohner?", "Was hat sich für die Menschen dort verändert?", [["Wie schnell war das Schiff?", "Das fragt nach den Reisenden."], ["Wie hieß der Kapitän?", "Das fragt nach den Reisenden."]], "Eine Reise hat immer mehrere Seiten.", "Stell dich gedanklich ans Ufer."),
+	],
+	bonus: [
+		choice("logbuch", "Ein Kapitän schreibt 1820 in sein Logbuch „Zum ersten Mal sehe ich diese Insel. Fischer zeigen uns den Hafen.“ Welche Überschrift passt zum Beleg?",
+			"Erster Besuch für den Kapitän, bekannter Hafen für die Fischer",
+			[
+				["Erste Reise eines Europäers zu dieser Insel", "Der Kapitän berichtet nur von seinem eigenen ersten Besuch."],
+				["Erste gemeinsame Entdeckung des Hafens durch Fischer und Kapitän", "Wer konnte hier wem den Weg zeigen?"],
+			], "Es war der erste Besuch für den Kapitän. Die Fischer kannten den Hafen bereits, sonst hätten sie ihn nicht zeigen können."),
+		bonusTap("eisfahrt", "Stell dir zwei Fahrten ins Polarmeer vor. Früher suchten Seeleute einen Handelsweg. Heute misst ein Team die Eisdicke. Was brauchen beide trotz verschiedener Ziele? Wähle zwei Vorbereitungen.",
+			["Vorräte für Verzögerungen einplanen", "Messgeräte für die Eisdicke prüfen", "Kleidung gegen die Kälte einpacken", "Verkauf der Handelswaren planen"],
+			[0, 2], "Vorräte und Kleidung gegen Kälte brauchen beide. Die Ziele unterscheiden sich, doch Eis und Kälte können beide Fahrten erschweren. Handel und Eismessung gehören jeweils nur zu einem der beiden Aufträge.",
+			"Welche Vorbereitungen verlangt das Polarmeer selbst? Welche hängen vom Auftrag ab?"),
+	],
 	jobs: ["Vergleiche eine alte Polarreise und eine heutige Meereisexpedition: Ziel und Bedingungen.", "Ein Reisebericht nennt eine bewohnte Insel „neu entdeckt“. Wie schreibst du genauer?"],
 	starts: ["Früher suchten sie …", "Heute messen sie …", "Beide brauchen …"],
 	topic: "Forschungsreisen aus zwei Blickwinkeln",
@@ -597,17 +624,22 @@ const cold: StudioLesson = {
 	],
 	tip: "Denk an die Kieswüste ohne Sand. Was fehlt auch dort?",
 	slips: ["Viele Wüsten bestehen aus Fels und Kies.", "Nachts kann es in der Wüste kühl werden."],
-	practice: {
-		1: [
-			tap("t1", "Was stimmt für die *Arktis*?", ["Sie ist im Mittel kalt.", "Im Winter ist es lange dunkel.", "Dort lebt niemand."], [0, 1], "In arktischen Siedlungen leben viele Menschen.", "Denk an Nivi."),
-			choice("c1", "Was hilft in einer heißen Wüstenstadt gegen die Sonne?", "Schattendächer und dicke Wände", [["große Glasfenster nach Süden", "Durch Glas kommt noch mehr Wärme herein."], ["dunkle Dächer ohne Schatten", "Dunkle Flächen heizen sich stark auf."]], "Dicke Wände und Schatten halten die Räume kühler.", "Wo stellst du dich im Sommer hin?"),
-		],
-		2: [
-			choice("c2", "Ein Prospekt zeigt nur Zelte und Dünen. Was machst du?", "Ich suche Karten und Berichte von Bewohnern dazu.", [["Ich glaube ihm: Fotos lügen nicht.", "Ein Foto zeigt nur einen Ausschnitt."], ["Ich werfe ihn weg: Alles ist falsch.", "Zelte und Dünen gibt es ja auch."]], "Ein Prospekt will werben. Weitere Quellen ergänzen das Bild."),
-			tap("t2", "Was haben Arktis und Wüste *gemeinsam*?", ["Man muss die Versorgung gut planen.", "Es ist immer heiß.", "Menschen passen Häuser an."], [0, 2], "In beiden Räumen spielen Wasser, Kleidung, Bauweise und Versorgung eine große Rolle."),
-			choice("c3", "Welcher Satz beschreibt fair?", "„Salmas Familie wohnt in einer Stadt am Rand der Wüste.“", [["„Wüstenbewohner wohnen in Zelten.“", "Das gilt nicht für alle."], ["„In der Wüste kann man nicht leben.“", "Viele Menschen leben dort."]], "Der Satz nennt ein konkretes Beispiel und einen Ort."),
-		],
-	},
+	practice: [
+		tap("t1", "Was stimmt für die *Arktis*?", ["Sie ist im Mittel kalt.", "Im Winter ist es lange dunkel.", "Dort lebt niemand."], [0, 1], "In arktischen Siedlungen leben viele Menschen.", "Denk an Nivi."),
+		choice("c1", "Was hilft in einer heißen Wüstenstadt gegen die Sonne?", "Schattendächer und dicke Wände", [["große Glasfenster nach Süden", "Durch Glas kommt noch mehr Wärme herein."], ["dunkle Dächer ohne Schatten", "Dunkle Flächen heizen sich stark auf."]], "Dicke Wände und Schatten halten die Räume kühler.", "Wo stellst du dich im Sommer hin?"),
+	],
+	bonus: [
+		choice("fotoserie", "Salma zeigt Fotos von ihrer Schule am Wüstenrand. Auf jedem Bild warten Kinder unter einem Schattendach auf den Bus. Was belegen die Bilder?",
+			"An dieser Schule gibt es einen schattigen Warteplatz für Buskinder.",
+			[
+				["Die meisten Schulen am Wüstenrand haben solche Warteplätze.", "Wie viele verschiedene Schulen zeigen die Bilder?"],
+				["Alle Kinder dieser Schule fahren mit dem Bus.", "Die Fotos zeigen nur Kinder an der Haltestelle."],
+			], "Die Fotos belegen den schattigen Warteplatz an dieser Schule. Sie zeigen weder andere Schulen noch die Schulwege aller Kinder."),
+		bonusTap("hausbau", "Zwei Orte planen ihren Schulweg. In A ist es im Winter lange dunkel und kalt. B liegt in einer heißen Kieswüste. Welche zwei Vorschläge passen?",
+			["In A hält ein gedämmter Warteraum die Wärme besser.", "In A reicht es, den Weg im Sommer zu beleuchten.", "In B ist die Wasserversorgung weniger wichtig als in einer Sandwüste.", "In B sollte es auch für den kühlen Morgen passende Kleidung geben."],
+			[0, 3], "In A schützt der gedämmte Warteraum vor der Winterkälte. Auch in der heißen Wüste B kann es morgens kühl sein, weil die Temperatur nachts stark sinken kann. Darauf sollte die Kleidung abgestimmt sein. Auch in einer Kieswüste ist Wasser knapp.",
+			"Überlege, wann es in A lange dunkel ist. Wie kann sich die Temperatur in B zwischen Tag und Nacht ändern?"),
+	],
 	jobs: ["Vergleiche eine arktische Siedlung und eine Wüstenstadt: je eine Bedingung und eine Anpassung.", "Ein Prospekt zeigt nur Zelte und Dünen. Wie prüfst du sein Bild der Region?"],
 	starts: ["In der Arktis ist es …", "In der Wüstenstadt …", "Aber nicht alle …"],
 	topic: "Wie Menschen in Kälte und Trockenheit leben",

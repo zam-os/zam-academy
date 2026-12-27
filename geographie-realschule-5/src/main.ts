@@ -12,13 +12,12 @@ import {
 	resetProgress,
 	STORAGE_KEY,
 	saveProgress,
-	writingKey,
 } from "./storage/progress";
 import { studioLesson } from "./studio/content";
 import { renderStudioLesson, starsHtml } from "./studio/lesson";
 import { starsOf } from "./studio/stars";
 import { bindWay, wayHtml } from "./studio/way";
-import type { Lesson, Level } from "./model/types";
+import type { Lesson } from "./model/types";
 import type { ProjectField } from "./project";
 import {
 	parseTrainingDeepLink,
@@ -70,7 +69,8 @@ function syncSavedState(): void {
 		const saved = progress.project[field.dataset.project as ProjectField];
 		if (field.value !== saved) field.value = saved;
 	}
-	const key = writingKey(progress.activeLessonId, progress.level);
+	const key = draft.getAttribute("data-writing-key");
+	if (!key) return;
 	const saved = progress.drafts[key] ?? "";
 	if (draft.value === saved) return;
 	draft.value = saved;
@@ -91,7 +91,7 @@ function navigate(id?: string): void {
 	} else view = id === "reference" ? "reference" : "path";
 	const hash =
 		view === "lesson"
-			? `#lesson=${id}&level=${progress.level}`
+			? `#lesson=${id}`
 			: view === "reference"
 				? "#view=reference"
 				: "";
@@ -101,8 +101,6 @@ function navigate(id?: string): void {
 	main.focus({ preventScroll: true });
 	toTop();
 }
-const levelSelect = (): string =>
-	`<label class="level-select"><span>Aufgaben</span> <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · mit Tipp</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · neu</option></select></label>`;
 function render(): void {
 	document
 		.querySelectorAll<HTMLButtonElement>("[data-view]")
@@ -129,14 +127,6 @@ function render(): void {
 				),
 		);
 	main.querySelector("#back")?.addEventListener("click", () => navigate());
-	main
-		.querySelector<HTMLSelectElement>("#level")
-		?.addEventListener("change", (event) => {
-			progress.level = Number(
-				(event.target as HTMLSelectElement).value,
-			) as Level;
-			navigate(view === "lesson" ? progress.activeLessonId : undefined);
-		});
 }
 function renderPath(): void {
 	const next = LESSONS.find((lesson) => !isComplete(progress, lesson.id));
@@ -152,8 +142,7 @@ function renderPath(): void {
 		notice: routeNotice
 			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
 			: "",
-		levelSelect: levelSelect(),
-	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Die App bewertet eigene Texte nicht. Atlasarbeit, eigene Skizzen, die Exkursion im Schulort und Präsentationen gehören zusätzlich dazu. Ein Stempel zeigt bearbeitete Aufgaben, kein geprüftes Wissen. Teilen sich mehrere ein Benutzerkonto, löscht am Ende den Lernstand und die Texte: ganz unten auf der Seite.</p><button type="button" class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></details>`;
+	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Drei Werkstattziele, der Schnellcheck und zwei Aufgaben mit Tipp reichen für den Stempel. Zwei schwierigere Bonusaufgaben und der zweite Text sind freiwillig. Die App bewertet eigene Texte nicht. Atlasarbeit, eigene Skizzen, die Exkursion im Schulort und Präsentationen gehören zusätzlich dazu. Ein Stempel zeigt bearbeitete Aufgaben, kein geprüftes Wissen. Teilen sich mehrere ein Benutzerkonto, löscht am Ende den Lernstand und die Texte: ganz unten auf der Seite.</p><button type="button" class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></details>`;
 	bindWay(main, (stage) => {
 		openStop = stage;
 	});
@@ -177,23 +166,17 @@ function renderLesson(lesson: Lesson): void {
 			progress: () => progress,
 			persist,
 			navigate,
-			levelSelect,
 			privacyNote,
 			address: (open) =>
 				history.replaceState(
 					null,
 					"",
-					`${pageUrl()}#lesson=${lesson.id}&level=${progress.level}&step=${open}`,
+					`${pageUrl()}#lesson=${lesson.id}&step=${open}`,
 				),
 			arrive: () => {
 				if (isComplete(progress, lesson.id)) arrival = lesson;
 				openStop = "";
 				navigate();
-			},
-			practise: (level) => {
-				progress.level = level;
-				wantedStep = "practice";
-				navigate(lesson.id);
 			},
 		},
 		lesson,
@@ -205,7 +188,7 @@ function renderReference(): void {
 	main.innerHTML = `<div class="reference"><button type="button" class="text-button" id="back">← Zurück auf den Weg</button>
 		<h1>Merksätze &amp; Praxis</h1>
 		<p class="intro">Hier findest du alle Merksätze und Ideen zum Weiterarbeiten.</p>
-		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Level 1 hilft dir mit Tipps. In Level 2 wendest du das Gelernte in einer neuen Situation an.</p><p>In jeder Lektion sammelst du drei Sterne: einen in der Werkstatt und je einen für die Aufgaben auf Level 1 und Level 2.</p><p>Sind die Werkstatt und die Aufgaben eines Levels geschafft, bekommst du einen Stempel in deinen Reisepass.</p></section>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Beginne beim Üben mit dem Schnellcheck. Dann kommen zwei Aufgaben mit Tipp.</p><p>Für die Werkstatt und fürs Üben bekommst du je einen Stern. Hast du alle drei Werkstattziele und die drei Aufgaben geschafft, ist die Lektion fertig. Dein Stempel kommt in den Reisepass.</p><p>Für den dritten Stern gibt es zwei schwierigere Bonusaufgaben. Sie sind freiwillig. Hilfe bekommst du dort nach einem Fehlversuch. Bei „Zeigen“ kannst du noch einen zweiten Text schreiben.</p></section>
 		<section class="panel"><h2>Mit anderen und außerhalb der App</h2><ul>
 			<li>Arbeite mit Atlas, Globus und Kompass. Eine Karte in der Hand zeigt mehr als ein Bild auf dem Bildschirm.</li>
 			<li>Zeichne Deutschland und Bayern aus dem Kopf. Verbessere deine Skizze danach mit dem Atlas.</li>
@@ -235,22 +218,23 @@ function showDialog(title: string, html: string): void {
 function applyRoute(): void {
 	const link = parseTrainingDeepLink(location.hash, location.search);
 	const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
+	const query = new URLSearchParams(location.search);
 	const lesson = link.lessonId ? findLesson(link.lessonId) : undefined;
 	routeNotice = "";
-	if (link.level) progress.level = link.level;
 	if (lesson) {
 		progress.activeLessonId = lesson.id;
 		openStop = String(lesson.lb);
-		wantedStep = hash.get("step");
+		wantedStep = hash.get("step") ?? query.get("step");
 		view = "lesson";
-	} else if (
-		hash.has("lesson") ||
-		new URLSearchParams(location.search).has("lesson")
-	) {
+	} else if (hash.has("lesson") || query.has("lesson")) {
 		view = "path";
 		routeNotice =
 			"Diese Lektion ist nicht vorhanden. Wähle eine Lektion auf dem Weg.";
 	} else view = hash.get("view") === "reference" ? "reference" : "path";
+	if (view !== "lesson" && (hash.has("level") || query.has("level"))) {
+		hash.delete("level");
+		history.replaceState(null, "", pageUrl() + (hash.size ? "#" + hash : ""));
+	}
 	persist();
 	render();
 	main.focus({ preventScroll: true });

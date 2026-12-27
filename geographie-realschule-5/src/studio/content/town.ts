@@ -1,7 +1,7 @@
 // Lernbereiche 6 and 7: the school town outside, and one question of today.
 import { BENCHES, balance, corner, region, shade, sheet, square, town, trail, twoSources, WAY } from "../scenes/town";
 import type { Control, StudioLesson } from "../types";
-import { choice, mark, mixer, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, choice, mark, mixer, place, spot, talk, tap, tune } from "./make";
 
 const place6: StudioLesson = {
 	id: "geo-stadt",
@@ -93,17 +93,22 @@ const place6: StudioLesson = {
 	],
 	tip: "Morgens hin, abends zurück.",
 	slips: ["Bei einer Wanderung zieht man wirklich um.", "Dabei entstehen Berge, keine Fahrten."],
-	practice: {
-		1: [
-			choice("c1", "Woran erkennst du oft den *alten Kern* einer Stadt?", "am Marktplatz und an engen Straßen", [["an großen Hallen mit Parkplatz", "Die stehen meist außen im Gewerbegebiet."], ["an neuen Reihenhäusern", "Neue Wohngebiete liegen meist außen."]], "Dort stehen oft auch Rathaus und Kirche.", "Was gab es schon vor sehr langer Zeit?"),
-			tap("t1", "Welche *Funktionen* erfüllt eine Stadt?", ["Wohnen", "Bildung", "Gebirgsbildung", "Versorgung"], [0, 1, 3], "Gebirge bilden sich im Erdinneren, nicht in der Stadt.", "Eins gehört zu den Platten der Erde."),
-		],
-		2: [
-			choice("c2", "Eine alte Fabrik sieht nach Industrie aus. Heute sind Wohnungen darin. Was trägst du ein?", "Wohnen, denn die heutige Nutzung zählt", [["Industrie, so sieht das Haus ja aus", "Die Bauform verrät die Nutzung nicht sicher."], ["gar nichts, das ist zu schwierig", "Du kannst vor Ort nachsehen."]], "Gebäude können ihre Funktion wechseln. Prüfe immer, was heute dort ist."),
-			type("w1", "Salma wohnt im Dorf und fährt jeden Tag in die Stadt zur Schule. Wie heißt so ein tägliches Hin und Her?", ["pendeln", "Pendeln", "Pendelverkehr", "sie pendelt"], "Beim Pendeln bleibt der Wohnort derselbe."),
-			tap("t2", "Was verbindet *Stadt und Umland*?", ["Waren", "Pendler", "die Stadtmauer", "Freizeitwege"], [0, 1, 3], "Die Mauer trennte früher Stadt und Umland."),
-		],
-	},
+	practice: [
+		choice("c1", "Woran erkennst du oft den *alten Kern* einer Stadt?", "am Marktplatz und an engen Straßen", [["an großen Hallen mit Parkplatz", "Die stehen meist außen im Gewerbegebiet."], ["an neuen Reihenhäusern", "Neue Wohngebiete liegen meist außen."]], "Dort stehen oft auch Rathaus und Kirche.", "Was gab es schon vor sehr langer Zeit?"),
+		tap("t1", "Welche *Funktionen* erfüllt eine Stadt?", ["Wohnen", "Bildung", "Gebirgsbildung", "Versorgung"], [0, 1, 3], "Gebirge bilden sich im Erdinneren, nicht in der Stadt.", "Eins gehört zu den Platten der Erde."),
+	],
+	bonus: [
+		choice("fabrik", "In einer alten Fabrik am Stadtrand sind heute nur Klassenzimmer. Was trägst du in eine Karte der *heutigen Funktionen* ein?",
+			"Bildung, weil dort jetzt Unterricht stattfindet",
+			[
+				["Industrie, weil das Gebäude als Fabrik gebaut wurde", "Die Karte fragt nach der Nutzung heute."],
+				["Wohnen, weil nebenan neue Wohnhäuser stehen", "Die Häuser nebenan verraten noch nicht, was in der Fabrik geschieht."],
+			], "Du trägst Bildung ein, weil dort jetzt unterrichtet wird. Die frühere Bauform verrät die heutige Funktion nicht sicher."),
+		bonusTap("umland", "Welche beiden Beobachtungen belegen eine Verbindung *zwischen Stadt und Umland*?",
+			["Ein Bus verbindet zwei Viertel der Stadt.", "Ein Dorf liefert Gemüse auf den Markt der Stadt.", "Stadtkinder fahren zum Badesee im Nachbardorf.", "In der Altstadt entsteht eine neue Schule."],
+			[1, 2], "Gemüse aus dem Dorf für den Stadtmarkt und Stadtkinder am Badesee im Dorf zeigen die Verbindung. Waren und Freizeitwege führen über die Stadtgrenze.",
+			"Suche in jeder Beobachtung die zwei Orte. Liegen beide in der Stadt?"),
+	],
 	jobs: ["Beschreibe am gedachten Schulort: Stadtkern, eine Funktion, eine Verbindung zum Umland.", "In einer alten Fabrik sind heute Wohnungen. Was lernst du daraus für deine Karte?"],
 	starts: ["Zum alten Kern gehört …", "Die Schule erfüllt …", "Aus dem Umland …"],
 	topic: "Alter Kern, Funktionen und Umland",
@@ -193,17 +198,22 @@ const trip: StudioLesson = {
 	],
 	tip: "Gesucht ist etwas, das du zählen kannst.",
 	slips: ["Du kannst nicht in alle Menschen hineinschauen.", "„Ganz“ und „immer“ kann niemand beobachten."],
-	practice: {
-		1: [
-			choice("c1", "Was gehört zu *jeder* Beobachtung auf dem Bogen?", "Ort, Datum und Uhrzeit", [["die Namen der Leute auf der Bank", "Namen schreibt ihr nicht auf."], ["ob es dir dort gefällt", "Das ist eine Meinung."]], "Nur so kann jemand deine Beobachtung prüfen.", "Der Schatten wandert. Was musst du also wissen?"),
-			tap("t1", "Was braucht ihr *vor* dem Losgehen?", ["eine Frage", "eine Route", "das fertige Ergebnis", "einen Beobachtungsbogen"], [0, 1, 3], "Das Ergebnis kommt erst nach dem Beobachten.", "Eins davon könnt ihr noch nicht haben."),
-		],
-		2: [
-			choice("c2", "Gruppe 1 zeichnet Schatten um 9 Uhr, Gruppe 2 um 13 Uhr. Was gilt für ihre Karten?", "Sie sind nicht direkt vergleichbar.", [["Eine Gruppe hat falsch beobachtet.", "Beide können zu ihrer Uhrzeit recht haben."], ["Sie müssen gleich aussehen.", "Der Schatten wandert über den Tag."]], "Schatten hängt vom Sonnenstand ab. Vergleicht nur gleiche Bedingungen."),
-			choice("c3", "Ihr befragt Leute vor der Bücherei. Was ist richtig?", "Wer nicht antworten will, muss nicht.", [["Wir schreiben Namen und Adressen auf.", "Private Angaben braucht ihr nicht."], ["Jeder fragt, was ihm gerade einfällt.", "Dann könnt ihr die Antworten nicht vergleichen."]], "Die Teilnahme ist freiwillig, die Fragen sind abgestimmt."),
-			type("w1", "Der Schatten eines Baumes zeigt genau nach Westen. In welcher Himmelsrichtung steht die Sonne?", ["Osten", "im Osten", "Ost"], "Der Schatten liegt immer auf der Seite, die der Sonne gegenüberliegt."),
-		],
-	},
+	practice: [
+		choice("c1", "Was gehört zu *jeder* Beobachtung auf dem Bogen?", "Ort, Datum und Uhrzeit", [["die Namen der Leute auf der Bank", "Namen schreibt ihr nicht auf."], ["ob es dir dort gefällt", "Das ist eine Meinung."]], "Nur so kann jemand deine Beobachtung prüfen.", "Der Schatten wandert. Was musst du also wissen?"),
+		tap("t1", "Was braucht ihr *vor* dem Losgehen?", ["eine Frage", "eine Route", "das fertige Ergebnis", "einen Beobachtungsbogen"], [0, 1, 3], "Das Ergebnis kommt erst nach dem Beobachten.", "Eins davon könnt ihr noch nicht haben."),
+	],
+	bonus: [
+		choice("schatten", "Bank A liegt um 9 Uhr im Schatten, Bank B um 13 Uhr in der Sonne. Was fehlt für einen fairen Vergleich der beiden Plätze *um 13 Uhr*?",
+			"Ein Eintrag zu Bank A um 13 Uhr am selben Tag",
+			[
+				["Ein zweiter Eintrag zu Bank A um 9 Uhr", "Damit prüfst du den Morgen. Für welche Uhrzeit brauchst du den Vergleich?"],
+				["Ein Eintrag zu Bank B um 9 Uhr am selben Tag", "Damit kannst du beide Bänke morgens vergleichen. Gefragt ist der Mittag."],
+			], "Für Bank A fehlt ein Eintrag um 13 Uhr am selben Tag. Der Schatten wandert. Darum brauchst du für beide Bänke eine Beobachtung zur gleichen Zeit."),
+		bonusTap("antwortbogen", "Zwei Gruppen befragen Kinder zum Schulweg. Welche zwei Regeln machen die Befragung vergleichbar und schützen die Befragten?",
+			["Beide Gruppen verwenden dieselbe Frage.", "Die Gruppen ändern die Frage je nach Antwort.", "Beide Gruppen notieren die Namen zur Kontrolle.", "Alle antworten freiwillig und ohne Namen."],
+			[0, 3], "Dieselbe Frage macht die Antworten vergleichbar. Freiwilliges Antworten ohne Namen schützt die Befragten. Namen braucht ihr für die Auswertung nicht.",
+			"Was muss bei beiden Gruppen gleich bleiben? Welche persönlichen Angaben braucht ihr gar nicht?"),
+	],
 	jobs: ["Plane eine Kartierung: Wo gibt es zwischen Schule und Bücherei schattige Sitzplätze?", "Eine Gruppe beobachtet morgens, die andere mittags. Warum passen ihre Schattenkarten nicht zusammen?"],
 	starts: ["Unsere Frage lautet …", "Auf der Route …", "Am Haltepunkt notieren wir …"],
 	topic: "Eine Exkursion planen und auswerten",
@@ -297,17 +307,22 @@ const better: StudioLesson = {
 	],
 	tip: "Du brauchst Linien und Haltestellen.",
 	slips: ["Die zeigt, wann Dinosaurier lebten, aber keinen Bus.", "Auf einem Globus findest du keine Haltestelle."],
-	practice: {
-		1: [
-			choice("c1", "Du willst wissen, wie *steil* eine Wanderung wird. Welche Karte nimmst du?", "eine Wanderkarte mit Höhenlinien", [["ein Liniennetz", "Das zeigt Busse und Bahnen."], ["eine Weltkarte", "Dein Wanderweg ist darauf nicht zu sehen."]], "Eng liegende Höhenlinien bedeuten: Hier ist es steil.", "Denk an die braunen Linien."),
-			tap("t1", "Für wen ist ein *stufenloser* Eingang besonders wichtig?", ["für jemanden im Rollstuhl", "für jemanden mit Kinderwagen", "für jemanden mit rotem Schulranzen"], [0, 1], "Räder kommen über Stufen schlecht hinweg.", "Wer ist auf Rädern unterwegs?"),
-		],
-		2: [
-			choice("c2", "Im Liniennetz liegen zwei Haltestellen 2 cm auseinander. Wie weit ist das zu Fuß?", "Das kann ich hier nicht ablesen.", [["genau 2 km", "Dafür bräuchtest du einen Maßstab."], ["überall gleich weit", "Haltestellen liegen verschieden weit auseinander."]], "Ein Linienplan ist oft nicht maßstäblich. Nimm für den Fußweg den Stadtplan."),
-			choice("c3", "Eine neue Bank soll auf einen *schmalen Gehweg*. Was prüfst du zuerst?", "Kommen Rollstuhl und Kinderwagen noch vorbei?", [["Passt die Farbe zu den Häusern?", "Die Farbe hält niemanden auf."], ["Wie heißt die Straße?", "Der Name ändert nichts an der Breite."]], "Eine Bank hilft beim Ausruhen, darf aber niemanden aussperren."),
-			tap("t2", "Was gehört in einen guten *Vorschlag*?", ["der genaue Ort", "wer betroffen ist", "Belege", "möglichst viele Ausrufezeichen"], [0, 1, 2], "Belege überzeugen mehr als Ausrufezeichen."),
-		],
-	},
+	practice: [
+		choice("c1", "Du willst wissen, wie *steil* eine Wanderung wird. Welche Karte nimmst du?", "eine Wanderkarte mit Höhenlinien", [["ein Liniennetz", "Das zeigt Busse und Bahnen."], ["eine Weltkarte", "Dein Wanderweg ist darauf nicht zu sehen."]], "Eng liegende Höhenlinien bedeuten: Hier ist es steil.", "Denk an die braunen Linien."),
+		tap("t1", "Für wen ist ein *stufenloser* Eingang besonders wichtig?", ["für jemanden im Rollstuhl", "für jemanden mit Kinderwagen", "für jemanden mit rotem Schulranzen"], [0, 1], "Räder kommen über Stufen schlecht hinweg.", "Wer ist auf Rädern unterwegs?"),
+	],
+	bonus: [
+		choice("planwechsel", "Im Busplan liegen Schule und Bücherei dicht zusammen. Luis braucht einen kurzen Weg ohne Stufen. Wie prüft er, ob der Weg passt?",
+			"Er prüft die Weglänge im Stadtplan mit Maßstab und die Stufen vor Ort.",
+			[
+				["Er misst den Abstand im Linienplan und prüft die Stufen vor Ort.", "Die Linien im Busplan sind oft verkürzt oder gestreckt."],
+				["Er prüft die Länge im Stadtplan und schließt aus der kurzen Strecke auf einen stufenlosen Weg.", "Kann auch auf einem kurzen Weg eine Treppe liegen?"],
+			], "Ein Stadtplan mit Maßstab hilft bei der Weglänge. Die Stufen prüft Luis vor Ort. Weder der Abstand im Linienplan noch ein kurzer Weg belegt, dass der Weg stufenlos ist."),
+		bonusTap("rastplatz", "Oma Hilde braucht eine Bank, Leonie möchte Schatten. Luis muss mit dem Rollstuhl durchkommen. Welche beiden Standorte passen für alle drei?",
+			["Bank im Schatten neben dem freien Weg", "Bank in der Sonne auf einem breiten Platz", "Bank im Baumschatten mit freier Durchfahrt", "Bank im Schatten quer vor der Rampe"],
+			[0, 2], "Die Bank im Schatten neben dem freien Weg und die Bank im Baumschatten mit freier Durchfahrt bieten Sitzplatz und Schatten. Luis kann an beiden vorbei.",
+			"Prüfe bei jedem Platz drei Dinge. Kann man sitzen, sitzt man im Schatten und bleibt der Weg frei?"),
+	],
 	jobs: ["Du fährst mit dem Bus zur Bücherei und wanderst danach. Wähle Karten und begründe.", "Am Schulweg soll eine Bank stehen. Bewerte die Idee aus zwei Sichten."],
 	starts: ["Für die Busfahrt …", "Für die Wanderung …", "Vor Ort prüfe ich …"],
 	topic: "Passende Karten und bessere Wege",
@@ -393,17 +408,21 @@ const today: StudioLesson = {
 	],
 	tip: "Eine der Fragen kannst du auf einer Karte untersuchen.",
 	slips: ["Wo und wie willst du das messen?", "Das ist dein Geschmack, dafür brauchst du keine Karte."],
-	practice: {
-		1: [
-			choice("c1", "Was macht aus einem Thema eine *räumliche* Frage?", "ein Ort und eine Folge, die man prüfen kann", [["möglichst schwierige Wörter", "Einfache Wörter sind besser."], ["ein lustiger Titel", "Der Titel klärt nichts."]], "Du musst wissen, wo du hinschauen sollst und worauf.", "Denk an den Platz und den Fußweg."),
-			tap("t1", "Was klärst du *zuerst* über ein Ereignis?", ["Was ist passiert?", "Wo?", "Wer hat das schönste Foto?", "Wann?"], [0, 1, 3], "Schöne Fotos erklären das Ereignis nicht.", "Drei Fragen helfen beim Verstehen."),
-		],
-		2: [
-			choice("c2", "Ein Artikel ist zwei Jahre alt. Die Planung läuft noch. Was tust du?", "Ich suche den aktuellen Stand dazu.", [["Ich werfe das Thema weg.", "Das Thema kann noch aktuell sein."], ["Ich schreibe: „Gestern wurde beschlossen …“", "Das steht nicht im Artikel."]], "Der alte Artikel ist Hintergrund. Aktuell ist der neueste Beratungsstand."),
-			type("w1", `Heute sind es ${WAY[0]} m, geplant sind ${WAY[1]} m. Wie viele Meter sparst du bei *Hin- und Rückweg* zusammen?`, [`${2 * (WAY[0] - WAY[1])}`, `${2 * (WAY[0] - WAY[1])} m`, `${2 * (WAY[0] - WAY[1])} Meter`], `Ein Weg ist ${WAY[0] - WAY[1]} m kürzer. Hin und zurück sind es ${2 * (WAY[0] - WAY[1])} m.`),
-			choice("c3", "Im Plan steht: „erfundenes Beispiel“. Was bedeutet das für dich?", "Ich darf es nicht als echte Nachricht weitergeben.", [["Der Platz wird bald gebaut.", "Diesen Platz gibt es nicht."], ["Der Plan ist eine Lüge.", "Er sagt ja offen, dass er erfunden ist."]], "Für dein echtes Ereignis brauchst du echte, geprüfte Belege."),
-		],
-	},
+	practice: [
+		choice("c1", "Was macht aus einem Thema eine *räumliche* Frage?", "ein Ort und eine Folge, die man prüfen kann", [["möglichst schwierige Wörter", "Einfache Wörter sind besser."], ["ein lustiger Titel", "Der Titel klärt nichts."]], "Du musst wissen, wo du hinschauen sollst und worauf.", "Denk an den Platz und den Fußweg."),
+		tap("t1", "Was klärst du *zuerst* über ein Ereignis?", ["Was ist passiert?", "Wo?", "Wer hat das schönste Foto?", "Wann?"], [0, 1, 3], "Schöne Fotos erklären das Ereignis nicht.", "Drei Fragen helfen beim Verstehen."),
+	],
+	bonus: [
+		bonusType("w1", "Heute sind es 140 m, geplant sind 100 m. Wie viele Meter sparst du bei *Hin- und Rückweg* zusammen?",
+			["80", "80 m", "80 Meter"], "Hin und zurück sparst du 80 m. Der Plan verkürzt einen Weg um 140 m − 100 m = 40 m. Diese Strecke sparst du zweimal.",
+			"Berechne zuerst, wie viel kürzer ein Weg wäre. Wie oft gehst du ihn am Tag?"),
+		choice("planstand", "Eine Meldung von März kündigt einen Umbau für Juni an. Im Juli findest du nur diesen Text. Was darfst du in deinem Bericht schreiben?",
+			"Für Juni war ein Umbau geplant. Ob er begonnen hat, muss ich noch prüfen.",
+			[
+				["Der Umbau begann im Juni, weil die Meldung diesen Monat nennt.", "Ist das ein angekündigter oder ein beobachteter Baubeginn?"],
+				["Der Umbau wurde abgesagt, weil es keine neue Meldung gibt.", "Du hast keine weitere Meldung gefunden. Belegt das schon eine Absage?"],
+			], "Der Umbau war für Juni geplant. Ob er begonnen hat, bleibt offen. Der Text aus März belegt die Ankündigung und kann den späteren Beginn noch nicht bestätigen."),
+	],
 	jobs: ["Schreibe zum erfundenen Platzumbau eine Untersuchungsfrage. Nenne Ort und Betroffene.", "Ein Artikel ist zwei Jahre alt, die Planung läuft noch. Ist das Thema aktuell?"],
 	starts: ["Wie verändert …", "Dazu brauche ich …", "Das Beispiel ist …"],
 	topic: "Vom Ereignis zur Untersuchungsfrage",
@@ -497,17 +516,22 @@ const proof: StudioLesson = {
 	],
 	tip: "Du hast gerade gesehen, woher beide Texte stammen.",
 	slips: ["Beide können voneinander abgeschrieben haben.", "Eine Adresse verrät das Datum nicht."],
-	practice: {
-		1: [
-			choice("c1", "Was zeigt ein *Gemeindeplan* zum Umbau?", "was die Gemeinde vorhat", [["was alle Anwohner denken", "Stimmen findest du eher in der Zeitung."], ["was schon fertig gebaut ist", "Ein Plan ist noch keine Baustelle."]], "Ein Plan zeigt eine Absicht.", "Das Wort Plan hilft dir."),
-			tap("t1", "Was prüfst du bei *jeder* Quelle?", ["Wer hat sie gemacht?", "Von wann ist sie?", "Hat sie bunte Bilder?", "Welche Belege nennt sie?"], [0, 1, 3], "Bunte Bilder machen eine Quelle nicht besser.", "Eine Frage hat nichts mit dem Inhalt zu tun."),
-		],
-		2: [
-			choice("c2", "Zwei Berichte haben *denselben Wortlaut*. Was machst du?", "Ich suche die gemeinsame Quelle.", [["Ich zähle sie als zwei Belege.", "Abschreiben bringt keinen neuen Beleg."], ["Ich glaube beiden nichts mehr.", "Die Nachricht kann trotzdem stimmen."]], "Danach ergänzt du eine Quelle, die selbst nachgeforscht hat."),
-			choice("c3", "In der Zeitung sagt jemand: „Der Platz wird ein Paradies.“ Was ist das?", "eine Meinung", [["eine Tatsache", "Ein Paradies kann niemand nachmessen."], ["eine Karte", "Hier steht nur ein Satz."]], "Zitierte Meinungen zeigen eine Sicht, sie beweisen keine Wirkung."),
-			tap("t2", "Welche Quellen ergänzen sich gut?", ["amtlicher Plan der Gemeinde", "Zeitungsbericht mit Stimmen", "Kopie desselben Zeitungsberichts"], [0, 1], "Eine Kopie bringt nichts Neues."),
-		],
-	},
+	practice: [
+		choice("c1", "Was zeigt ein *Gemeindeplan* zum Umbau?", "was die Gemeinde vorhat", [["was alle Anwohner denken", "Stimmen findest du eher in der Zeitung."], ["was schon fertig gebaut ist", "Ein Plan ist noch keine Baustelle."]], "Ein Plan zeigt eine Absicht.", "Das Wort Plan hilft dir."),
+		tap("t1", "Was prüfst du bei *jeder* Quelle?", ["Wer hat sie gemacht?", "Von wann ist sie?", "Hat sie bunte Bilder?", "Welche Belege nennt sie?"], [0, 1, 3], "Bunte Bilder machen eine Quelle nicht besser.", "Eine Frage hat nichts mit dem Inhalt zu tun."),
+	],
+	bonus: [
+		choice("drei-berichte", "Die Zeitung übernimmt den Plan der Gemeinde und befragt selbst drei Anwohner. Ein Blog kopiert den Artikel. Was hat die Zeitung als eigenen Beleg gewonnen?",
+			"die Aussagen der drei Anwohner",
+			[
+				["die Angaben im Plan", "Wer hat den Plan aufgestellt?"],
+				["eine zweite Bestätigung durch den Blog", "Der Blog hat keine weiteren Menschen befragt."],
+			], "Die Aussagen der drei Anwohner hat die Zeitung selbst gesammelt. Der Plan stammt von der Gemeinde. Die Kopie im Blog fügt keinen Beleg hinzu."),
+		bonusTap("protokoll", "Im Protokoll steht „Am Dienstag beschloss der Rat in seiner Sitzung, auf dem Platz zwei Bäume zu pflanzen.“ Welche beiden Aussagen belegt das Protokoll?",
+			["Am Dienstag fand eine Sitzung statt.", "Die beiden Bäume stehen schon.", "Der Rat hat die Pflanzung zweier Bäume beschlossen.", "Alle Anwohner begrüßen die Bäume."],
+			[0, 2], "Die Sitzung am Dienstag und der Beschluss über zwei Bäume sind belegt. Ob sie schon stehen und was die Anwohner denken, bleibt offen.",
+			"Unterscheide den Beschluss, seine Umsetzung und die Meinung anderer."),
+	],
 	jobs: ["Vergleiche Gemeindeplan und Zeitungsbericht zum erfundenen Platzumbau.", "Zwei Berichte haben denselben Wortlaut. Wie prüfst du sie?"],
 	starts: ["Der Gemeindeplan zeigt …", "Der Zeitungsbericht nennt …", "Bei beiden prüfe ich …"],
 	topic: "Quellen vergleichen und prüfen",
@@ -598,17 +622,21 @@ const verdict: StudioLesson = {
 	],
 	tip: "Andere sollen dein Urteil nachprüfen können.",
 	slips: ["Laut ist kein Grund.", "Ein Bild allein begründet noch nichts."],
-	practice: {
-		1: [
-			choice("c1", "Was ist ein *Kriterium*?", "ein Maßstab für dein Urteil", [["ein Fehler im Plan", "Das wäre etwas anderes."], ["die Unterschrift der Bürgermeisterin", "Eine Unterschrift hilft beim Abwägen nicht."]], "Zum Beispiel Erreichbarkeit oder Schatten.", "Es lag vorhin auf der Waage."),
-			tap("t1", "Was gehört in eine gute *Präsentation*?", ["eine Karte", "deine Quellen", "nur deine Meinung", "offene Fragen"], [0, 1, 3], "Mit Karte, Quellen und offenen Fragen kann die Klasse mitdenken.", "Eins davon reicht allein nicht."),
-		],
-		2: [
-			choice("c2", "Zwei Kinder lesen denselben Plan und urteilen verschieden. Wie kann das sein?", "Sie gewichten die Kriterien verschieden.", [["Eines hat gelogen.", "Beide können ehrlich sein."], ["Der Plan ist falsch.", "Der Plan ist für beide gleich."]], "Beide Urteile sind in Ordnung, wenn sie begründet sind."),
-			choice("c3", "Welches Urteil ist am besten *begründet*?", "Der Weg wird kürzer, das hilft Schulkindern. Offen ist der Schatten.", [["Der Umbau ist super, basta!", "Hier fehlt jeder Beleg."], ["Der Umbau ist schlecht, weil ich ihn nicht mag.", "Geschmack ist kein Beleg."]], "Hier findest du Beleg, Betroffene und eine Grenze."),
-			tap("t2", "Welche Sätze nennen eine *Grenze* des Urteils?", ["Die Kosten kenne ich noch nicht.", "Der Weg ist kürzer.", "Ich habe nur mittags gemessen."], [0, 2], "Wer Grenzen nennt, wirkt ehrlicher und wird ernst genommen."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist ein *Kriterium*?", "ein Maßstab für dein Urteil", [["ein Fehler im Plan", "Das wäre etwas anderes."], ["die Unterschrift der Bürgermeisterin", "Eine Unterschrift hilft beim Abwägen nicht."]], "Zum Beispiel Erreichbarkeit oder Schatten.", "Es lag vorhin auf der Waage."),
+		tap("t1", "Was gehört in eine gute *Präsentation*?", ["eine Karte", "deine Quellen", "nur deine Meinung", "offene Fragen"], [0, 1, 3], "Mit Karte, Quellen und offenen Fragen kann die Klasse mitdenken.", "Eins davon reicht allein nicht."),
+	],
+	bonus: [
+		choice("abwaegung", "Ein Plan verkürzt den Schulweg um 40 m und kostet zwei Parkplätze. Welches Urteil wägt *beide* Folgen ab?",
+			"Mir ist der kürzere Schulweg wichtiger, auch wenn zwei Stellplätze wegfallen.",
+			[
+				["Der Plan ist besser, weil die Kinder täglich 40 m sparen.", "Die kürzere Strecke ist belegt. Wessen Nachteil fehlt noch?"],
+				["Mir sind die zwei Parkplätze wichtig, deshalb lehne ich den Plan ab.", "Was gewinnen die Schulkinder durch den Umbau?"],
+			], "„Mir ist der kürzere Schulweg wichtiger“ erklärt die Entscheidung. Der Verlust der zwei Stellplätze steht als Nachteil dabei. So kannst du beide Seiten vergleichen."),
+		bonusTap("t2", "Welche Sätze nennen eine *Grenze* des Urteils?",
+			["Die Kosten kenne ich noch nicht.", "Der Weg ist kürzer.", "Ich habe nur mittags gemessen."], [0, 2], "„Die Kosten kenne ich noch nicht“ nennt eine fehlende Angabe. „Ich habe nur mittags gemessen“ begrenzt die Beobachtungszeit. Beides sind Grenzen des Urteils.",
+			"Was weißt du noch nicht oder nur für einen Teil des Tages?")
+	],
 	jobs: ["Urteile über den erfundenen Platzumbau. Nenne einen Beleg und ein Kriterium.", "Plane eine Präsentation zu deinem echten Ereignis. Wie kann die Klasse dein Urteil prüfen?"],
 	starts: ["Der Plan zeigt …", "Mir ist wichtig, dass …", "Offen bleibt …"],
 	topic: "Ein Urteil begründen und zeigen",
