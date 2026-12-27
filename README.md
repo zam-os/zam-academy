@@ -628,6 +628,13 @@ records the verified official sources and the additional classroom practice.
 
 The [Deutsch 7 Mittelschule](deutsch-mittelschule-7/) and [Deutsch 8 Mittelschule](deutsch-mittelschule-8/) packages each add 37 lessons (36 per track: Regelklasse and M-Zug) and 74 linked ZAM cards across all four LehrplanPLUS Bayern areas (*Sprechen und Zuhören*, *Lesen, Literatur und Medien*, *Schreiben*, *Sprachgebrauch und Sprache*). Their [coverage and legacy inventory](docs/deutsch-mittelschule-7-8-coverage.md) checks all 142 Grade 7 and 144 Grade 8 verbatim expectations and confirms that no Mittelschule German `de-by` legacy cards exist.
 
+[Grade 5 geography for Bavarian Gymnasium](geographie-gymnasium-5/) covers
+five learning areas in 44 lessons with 88 linked ZAM cards. Three workshop
+goals, a quick check and two guided tasks earn a passport stamp. Two harder
+bonus tasks and a second writing prompt are optional. The
+[curriculum check](docs/geographie-gymnasium-5-coverage.md) describes the
+classroom activities and how earlier answers still count.
+
 [Grade 5 geography for Bavarian Realschule](geographie-realschule-5/) is available
 with 31 lessons in five steps, each starting from a picture that reacts, seven
 learning areas and 62 linked ZAM cards. Three workshop goals, a quick check and

@@ -53,7 +53,15 @@ Version 0.1 (2026-12-25, rank 13 of the [Grade 5 upgrade](plans/2026-12-24-grade
 - The key facts of a lesson stand in three short pieces; the key rule is unchanged, and the full text of version 0.0 stays readable under „Alles noch einmal lesen“. A word search compared all 88 cards with the shown text of their lesson. In nine lessons a word of a sample solution stands only in the full text; these are words such as „zum Beispiel“, „funktionieren“ or „hin- und herfährt“, no facts.
 - The old drawings, the 13 labs and the single workshops became the reacting pictures and the 132 rounds. The idea of nearly every lab lives on, for example the graticule, the profile, the tides with dike heights, the commuters over a day and the mapping of the main street.
 - Quick checks, writing tasks, models, key rules, full texts, sources, lesson ids, links, cards and the mapping are unchanged. In `coverage.json` only `evidence` texts changed.
-- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its Level 1 star, and drafts stay. Goals reached in the old labs were never needed for a finished lesson and are dropped.
+- Completed lessons from version 0.0 keep their workshop and practice stars. Both drafts remain available. The old lab goals were optional.
+
+## Practice and stored progress in version 0.2
+
+The same 44 lessons now have one row of five tasks each. The quick check and two guided tasks keep their tips. Together with three workshop goals they earn a stamp. Two optional bonus tasks give help after an incorrect attempt. Learners can compare the height and land use keys, move across the atlas grid, compare the gradients of two paths and find a change of line on a small route map. All four diagrams have text alternatives.
+
+Of 88 bonus tasks, 19 keep the previous question and correct answer. The other 69 use new identifiers. Earlier answers still contribute to the bonus star. An exact match lights the corresponding dot. A complete former second set also satisfies all required tasks. New bonus keys stay separate from the archived answers, so a partially completed set remains partial after a reload or a merge across tabs. Old links still open their lessons. Both writing prompts, models and draft keys remain available, with the second text optional.
+
+[Bonus tests](../geographie-gymnasium-5/tests/bonus.test.ts) derive 27 solutions independently from the prompt, lesson or diagram. A hand-written key covers the other 61 answers and cites the relevant material. The tests check key phrases in each explanation and replay every subset of each earlier task set. The archived identifiers in the [fixture](../geographie-gymnasium-5/tests/fixtures/v0.1-practice-ids.json) come from the version 0.1 row at `f5ec71a3`.
 
 ## Existing ZAM cards
 

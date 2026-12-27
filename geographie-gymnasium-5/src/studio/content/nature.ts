@@ -3,7 +3,7 @@ import { flood, frost, plates, rocks, stones } from "../scenes/forces";
 import { landscapes, onGermany, parkMap, parks, REGIONS, relief } from "../scenes/home";
 import { alps, avalanche, blocks, cliff, coast, COASTS, cuesta, cut, DROPS, ICE_SPOTS, iceForms, moonPull, nature, onBavaria, onCoast, powers, REGION_SPOTS, resort, serie, stretch, surge, tests, tide, USE, valley, ZONES, zones } from "../scenes/relief";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mark, place, spot, talk, tap, tune, type } from "./make";
 
 const four: StudioLesson = {
 	id: "geogym5-grosslandschaften",
@@ -86,17 +86,26 @@ const four: StudioLesson = {
 	],
 	tip: "Dort beginnt Malins Reise.",
 	slips: ["Das Alpenvorland liegt weit im Süden.", "Dort liegen Harz, Rhön und Schwarzwald, mitten in Deutschland."],
-	practice: {
-		1: [
-			choice("c1", "Zu welcher Großlandschaft gehört die *Rhön*?", "zum Mittelgebirgsland", [["zu den Alpen", "Die Alpen liegen ganz im Süden."], ["zum Tiefland", "Die Rhön ist ein Gebirge."]], "Harz, Rhön, Schwarzwald, Bayerischer Wald: alle gehören dazu.", "Der Harz gehört auch dazu."),
-			type("w1", "Wie heißt der höchste Berg Deutschlands?", ["Zugspitze", "die Zugspitze"], "Die Zugspitze ist 2962 m hoch.", "Dort endete Malins Reise."),
-		],
-		2: [
-			choice("c2", "Warum fließen Weser und Elbe nach Norden?", "Das Land liegt dort tiefer.", [["Der Nordwind zieht sie an.", "Wasser folgt dem Gefälle, nicht dem Wind."], ["Auf Karten ist Norden oben.", "Die Lage auf dem Papier spielt keine Rolle."]], "Wasser fließt immer bergab, hier zur Nordsee."),
-			choice("c3", "Du fährst von Hamburg nach Garmisch-Partenkirchen. Durch wie viele Großlandschaften kommst du?", "durch alle vier", [["nur durch zwei", "Zähle: Tiefland, Mittelgebirgsland, …"], ["durch keine", "Jeder Ort liegt in einer davon."]], "Von ganz im Norden bis ganz im Süden."),
-			tap("t1", "Welche Flüsse fließen zur *Nordsee*?", ["Rhein", "Donau", "Weser", "Elbe"], [0, 2, 3], "Die Donau fließt ins Schwarze Meer."),
-		],
-	},
+	practice: [
+		choice("c1", "Zu welcher Großlandschaft gehört die *Rhön*?", "zum Mittelgebirgsland", [["zu den Alpen", "Die Alpen liegen ganz im Süden."], ["zum Tiefland", "Die Rhön ist ein Gebirge."]], "Harz, Rhön, Schwarzwald, Bayerischer Wald: alle gehören dazu.", "Der Harz gehört auch dazu."),
+		type("w1", "Wie heißt der höchste Berg Deutschlands?", ["Zugspitze", "die Zugspitze"], "Die Zugspitze ist 2962 m hoch.", "Dort endete Malins Reise."),
+	],
+	bonus: [
+		bonusType(
+			"reise",
+			"Vier Postkarten zeigen die Zugspitze, Hamburg, München und den Harz. Du ordnest sie von Norden nach Süden. Auf welchem Platz liegt München? Gib die Zahl ein.",
+			["3", "3.", "drei", "dritter", "dritten", "auf dem dritten Platz"],
+			"Hamburg liegt im Tiefland, der Harz im Mittelgebirgsland. München im Alpenvorland kommt als dritte Station vor der Zugspitze in den Alpen.",
+			"Ordne jedem Ort eine der vier Großlandschaften zu und gehe von Norden nach Süden.",
+		),
+		choice(
+			"muendung",
+			"Ein Blatt treibt auf der Donau, ein anderes auf der Elbe. Welches Ziel und welche Hauptrichtung passen jeweils?",
+			"Donau nach Osten zum Schwarzen Meer, Elbe nach Norden zur Nordsee",
+			[["beide nach Norden zur Nordsee", "Die Donau folgt einem anderen Gefälle als die Elbe."], ["Donau nach Norden zur Nordsee, Elbe nach Osten zum Schwarzen Meer", "Prüfe, welcher der beiden Flüsse wie die Weser zur Nordsee fließt."]],
+			"Wasser fließt bergab. Die Donau folgt dem Gefälle nach Osten zum Schwarzen Meer. Die Elbe fließt nach Norden zur Nordsee.",
+		),
+	],
 	jobs: ["Beschreibe die Großlandschaften von Norden nach Süden mit je einem Merkmal.", "Warum fließen Rhein, Weser und Elbe nach Norden, die Donau aber nach Osten?"],
 	starts: ["Im Norden liegt …", "Danach folgt …", "Ganz im Süden …"],
 	topic: "Von der Küste bis zur Zugspitze",
@@ -186,17 +195,27 @@ const drops: StudioLesson = {
 	],
 	tip: "Verfolge noch einmal die Tropfen aus Würzburg und Regensburg.",
 	slips: ["Der Main mündet in den Rhein, und der fließt in die Nordsee.", "Die Donau fließt nach Osten."],
-	practice: {
-		1: [
-			choice("c1", "Welcher Naturraum liegt ganz im Süden Bayerns?", "die Alpen", [["das Schichtstufenland", "Es liegt im Norden und Westen."], ["das Ostbayerische Mittelgebirge", "Es liegt im Osten."]], "Zugspitze und Watzmann stehen dort.", "Dort stehen die höchsten Berge."),
-			tap("t1", "Welche Flüsse gehören zur *Donau*?", ["Isar", "Main", "Inn", "Lech"], [0, 2, 3], "Der Main gehört zum Rhein.", "Sie kommen von Süden."),
-		],
-		2: [
-			choice("c2", "Ein Tropfen fällt in Bamberg, einer in Rosenheim. Können sie sich im Fluss treffen?", "Nein, dazwischen liegt die Wasserscheide.", [["Ja, in der Donau.", "Der Tropfen aus Bamberg kommt nie zur Donau."], ["Ja, im Main.", "Der Tropfen aus Rosenheim fließt über den Inn zur Donau."]], "Der eine landet in der Nordsee, der andere im Schwarzen Meer."),
-			choice("c3", "Du wanderst auf den Großen Arber. Wo bist du?", "im Ostbayerischen Mittelgebirge", [["in den Alpen", "Der Arber ist 1456 m hoch und liegt im Osten."], ["im Alpenvorland", "Dort gibt es Hügel, aber keine so hohen Berge."]], "Er steht im Bayerischen Wald an der Grenze zu Tschechien."),
-			type("w1", "Wie heißt die Linie, die Regenwasser auf zwei Flusssysteme aufteilt?", ["Wasserscheide", "Hauptwasserscheide", "Europäische Hauptwasserscheide"], "Sie scheidet, also trennt, das Wasser."),
-		],
-	},
+	practice: [
+		choice("c1", "Welcher Naturraum liegt ganz im Süden Bayerns?", "die Alpen", [["das Schichtstufenland", "Es liegt im Norden und Westen."], ["das Ostbayerische Mittelgebirge", "Es liegt im Osten."]], "Zugspitze und Watzmann stehen dort.", "Dort stehen die höchsten Berge."),
+		tap("t1", "Welche Flüsse gehören zur *Donau*?", ["Isar", "Main", "Inn", "Lech"], [0, 2, 3], "Der Main gehört zum Rhein.", "Sie kommen von Süden."),
+	],
+	bonus: [
+		bonusTap(
+			"route",
+			"Welche zwei Ausflüge bleiben jeweils in *einem* der vier bayerischen Naturräume?",
+			["vom Watzmann zum Chiemsee", "vom Chiemsee zur Münchner Ebene", "von den Mainfränkischen Platten zur Zugspitze", "vom Großen Arber zum Fichtelgebirge"],
+			[1, 3],
+			"Chiemsee und Münchner Ebene liegen beide im Alpenvorland. Großer Arber und Fichtelgebirge gehören beide zum Ostbayerischen Mittelgebirge. Die anderen Paare wechseln den Naturraum.",
+			"Ordne Start und Ziel getrennt zu. Vergleiche erst danach die beiden Naturräume.",
+		),
+		choice(
+			"regen",
+			"Ein Regengebiet zieht über die Hauptwasserscheide zwischen Main und Donau. Ein Tropfen fließt nördlich davon ab, ein anderer südlich. Warum erreichen sie verschiedene Flusssysteme?",
+			"Von der Wasserscheide geht es auf zwei Seiten bergab.",
+			[["Die Wasserscheide ist der Fluss, in dem sich beide Ströme treffen.", "Am Zusammenfluss vereinigt sich Wasser. Was trennt die Gebiete, aus denen es kommt?"], ["Die Wasserscheide leitet Regen auf beiden Seiten nach Norden.", "Südlich der Grenze läuft das Wasser zur Donau. Überlege, wie das Gelände dort geneigt ist."]],
+			"Auf beiden Seiten geht es in verschiedene Richtungen bergab. Die Wasserscheide trennt so den Abfluss zum Main im Norden vom Abfluss zur Donau im Süden.",
+		),
+	],
 	jobs: ["Gliedere Bayern in seine Naturräume. Nenne zu jedem ein Beispiel.", "Ein Tropfen fällt in Bamberg, einer in Rosenheim. Verfolge beide bis ins Meer."],
 	starts: ["Der Tropfen aus Bamberg …", "Der Tropfen aus Rosenheim …", "Sie treffen sich nie, weil …"],
 	topic: "Vier Naturräume, zwei Meere",
@@ -289,17 +308,26 @@ const draw: StudioLesson = {
 	],
 	tip: "Ohne Überhöhung war Deutschland fast nur ein Strich.",
 	slips: ["Es geht ums Erkennen, nicht ums Beeindrucken.", "Die Höhenlinien auf der Karte bleiben gleich."],
-	practice: {
-		1: [
-			choice("c1", "Was zeigt ein Profil?", "das Gelände im Schnitt von der Seite", [["das Gelände von oben", "Das zeigt eine Karte."], ["die Temperatur eines Ortes", "Die zeigt ein Diagramm."]], "Du schneidest die Landschaft entlang einer Linie durch.", "Denk an das Kuchenstück."),
-			tap("t1", "Was gehört in jede *Kartenskizze*?", ["Nordpfeil", "Legende", "jedes einzelne Haus", "große Flüsse"], [0, 1, 3], "Eine Skizze zeigt nur das Wichtigste.", "Eines wäre viel zu genau."),
-		],
-		2: [
-			choice("c2", "Dein Profil wirkt wie eine Reihe spitzer Nadeln. Was ist passiert?", "Die Höhe ist zu stark vergrößert.", [["Die Linie A–B ist falsch.", "Die Linie ändert nicht, wie spitz die Berge wirken."], ["Der Nordpfeil fehlt.", "Den braucht die Karte, nicht das Profil."]], "Überhöhen ja, aber nur so viel wie nötig."),
-			choice("c3", "Du ziehst ein Profil von Kiel zur Zugspitze. Welche Landschaft kommt zuerst?", "Norddeutsches Tiefland", [["Alpenvorland", "Es kommt erst kurz vor den Alpen."], ["Mittelgebirgsland", "Es kommt als Zweites."]], "Danach folgen Mittelgebirgsland, Alpenvorland und Alpen."),
-			type("w1", "Welche Farbe nimmst du in der Kartenskizze für Flüsse und Seen?", ["Blau", "blau"], "Blau für Gewässer, Braun für Gebirge, Rot für Städte."),
-		],
-	},
+	practice: [
+		choice("c1", "Was zeigt ein Profil?", "das Gelände im Schnitt von der Seite", [["das Gelände von oben", "Das zeigt eine Karte."], ["die Temperatur eines Ortes", "Die zeigt ein Diagramm."]], "Du schneidest die Landschaft entlang einer Linie durch.", "Denk an das Kuchenstück."),
+		tap("t1", "Was gehört in jede *Kartenskizze*?", ["Nordpfeil", "Legende", "jedes einzelne Haus", "große Flüsse"], [0, 1, 3], "Eine Skizze zeigt nur das Wichtigste.", "Eines wäre viel zu genau."),
+	],
+	bonus: [
+		choice(
+			"vertauscht",
+			"Auf dem Papierstreifen liegt der Gipfel näher am Start. Im fertigen Profil liegt er näher am Ziel. Die Höhen stimmen. Was erklärt den Fehler?",
+			"Der Streifen wurde beim Übertragen von rechts nach links statt von links nach rechts gelesen.",
+			[["Die Höhen wurden zu stark vergrößert.", "Eine andere Höhe verschiebt den Gipfel nicht seitlich."], ["Der Gipfel wurde mit der falschen Höhe beschriftet.", "Laut Aufgabe stimmen die Höhen. Prüfe die Reihenfolge der Punkte."]],
+			"Wird der Streifen vom falschen Ende gelesen, tauschen Start und Ziel ihre Plätze. So rückt der Gipfel ans andere Ende, obwohl seine Höhe gleich bleibt.",
+		),
+		bonusType(
+			"laenge",
+			"Auf dem Papierstreifen für das Profil Kiel–Zugspitze entsprechen 1 cm genau 50 km. Wie lang wird die waagrechte Achse für 850 km, in cm?",
+			["17", "17 cm", "17cm"],
+			"Auf der waagrechten Achse zählt nur die Entfernung. 850 geteilt durch 50 ergibt 17 cm. Die vergrößerte Höhe ändert daran nichts.",
+			"Wie oft passen 50 km in die Strecke? Der Höhenmaßstab spielt hier keine Rolle.",
+		),
+	],
 	jobs: ["Zeichne eine Kartenskizze von Bayern. Was muss sie enthalten?", "Plane ein Profil von Kiel zur Zugspitze. Was zeigt es, warum überhöhst du es?"],
 	starts: ["Zuerst lege ich …", "Das Profil zeigt …", "Ich überhöhe es, weil …"],
 	topic: "Eine Landschaft durchschneiden",
@@ -385,17 +413,27 @@ const both: StudioLesson = {
 	],
 	tip: "Exogen heißt: von außen. Was bringt das Wetter?",
 	slips: ["Lava kommt aus dem Erdinneren.", "Platten bewegen sich durch Kräfte von innen."],
-	practice: {
-		1: [
-			choice("c1", "Was passiert bei der *Frostsprengung*?", "Wasser gefriert im Spalt und dehnt sich aus.", [["Schnee drückt den Berg flach.", "Dafür ist Schnee viel zu leicht."], ["Eis schmilzt und wird zu Lava.", "Lava ist geschmolzenes Gestein."]], "Das Eis braucht mehr Platz und sprengt den Fels.", "Denk an eine volle Flasche im Gefrierfach."),
-			tap("t1", "Was gehört zu den *exogenen* Kräften?", ["Regen", "Wind", "Vulkan", "Gletscher"], [0, 1, 3], "Ein Vulkan wird aus dem Erdinneren gespeist.", "Was wirkt an der Oberfläche?"),
-		],
-		2: [
-			choice("c2", "Die Alpen werden an manchen Stellen jedes Jahr etwa 1 mm gehoben. Warum wachsen sie trotzdem kaum?", "Sie werden gleichzeitig abgetragen.", [["Die Messgeräte irren sich.", "Die Hebung ist gut gemessen."], ["Im Winter schrumpfen sie wieder.", "Berge schrumpfen nicht durch Kälte."]], "Frost, Wasser und Eis nehmen oben wieder weg."),
-			choice("c3", "Im Bachbett liegen runde Steine. Welche Kraft war das?", "eine exogene: fließendes Wasser", [["eine endogene: ein Erdbeben", "Beben machen Steine nicht rund."], ["gar keine", "Eckige Brocken werden unterwegs abgeschliffen."]], "Beim Rollen im Wasser schleifen sich Kanten ab."),
-			type("w1", "Wie nennt man es, wenn Wasser, Eis und Wind Gestein forttragen?", ["Abtragung", "Erosion"], "Abtragung und Erosion bedeuten hier dasselbe."),
-		],
-	},
+	practice: [
+		choice("c1", "Was passiert bei der *Frostsprengung*?", "Wasser gefriert im Spalt und dehnt sich aus.", [["Schnee drückt den Berg flach.", "Dafür ist Schnee viel zu leicht."], ["Eis schmilzt und wird zu Lava.", "Lava ist geschmolzenes Gestein."]], "Das Eis braucht mehr Platz und sprengt den Fels.", "Denk an eine volle Flasche im Gefrierfach."),
+		tap("t1", "Was gehört zu den *exogenen* Kräften?", ["Regen", "Wind", "Vulkan", "Gletscher"], [0, 1, 3], "Ein Vulkan wird aus dem Erdinneren gespeist.", "Was wirkt an der Oberfläche?"),
+	],
+	bonus: [
+		choice(
+			"c2",
+			"Die Alpen werden an manchen Stellen jedes Jahr etwa 1 mm gehoben. Warum wachsen sie trotzdem kaum?",
+			"Sie werden gleichzeitig abgetragen.",
+			[["Weil die Platten sich nur waagrecht bewegen, entsteht gar keine Hebung.", "Die Messung zeigt eine Hebung. Was kann gleichzeitig am Gipfel Material abtragen?"], ["Die Hebung verteilt sich auf alle Gipfel, sodass jeder nur einen Bruchteil davon erhält.", "Die Messung von 1 mm gilt schon für eine einzelne Stelle. Was nimmt dort Material weg?"]],
+			"Die Alpen werden gleichzeitig abgetragen. Wasser, Eis und Wind tragen Material fort und gleichen die Hebung fast aus.",
+		),
+		bonusTap(
+			"folge",
+			"Wurzeln lockern Fels. Regen spült die Stücke in den Bach. Am Ufer bleibt Kies liegen. Welche Zuordnungen stimmen?",
+			["Regen spült Stücke fort → Ablagerung", "Wurzeln lockern Fels → Verwitterung", "Kies bleibt liegen → Abtragung", "Regen spült Stücke fort → Abtragung"],
+			[1, 3],
+			"Das Lockern durch Wurzeln ist Verwitterung. Das Fortspülen durch Regen ist Abtragung. Erst wenn der Kies liegen bleibt, ist es Ablagerung.",
+			"Unterscheide Lockern, Forttragen und Liegenbleiben.",
+		),
+	],
 	jobs: ["Erkläre an je einem Beispiel endogene und exogene Kräfte.", "Die Alpen werden gehoben, wachsen aber kaum. Löse den Widerspruch auf."],
 	starts: ["Endogene Kräfte …", "Exogene Kräfte …", "Gleichzeitig …"],
 	topic: "Wer baut Berge, wer trägt sie ab?",
@@ -479,17 +517,27 @@ const stone: StudioLesson = {
 	],
 	tip: "Welcher deiner beiden Steine hat gesprudelt?",
 	slips: ["Auf dem gesprenkelten Granit passierte nichts.", "Basalt ist erkaltete Lava und enthält kaum Kalk."],
-	practice: {
-		1: [
-			choice("c1", "Was ist ein *Fossil*?", "ein versteinerter Rest oder Abdruck eines Lebewesens", [["ein besonders harter Stein", "Härte ist nicht entscheidend."], ["ein Werkzeug für Steine", "Dafür nimmst du den Stahlnagel."]], "Ammoniten sind ein Beispiel.", "Denk an die Schnecke im Stein."),
-			tap("t1", "Welche sind *Ablagerungsgesteine*?", ["Sandstein", "Granit", "Kalkstein", "Basalt"], [0, 2], "Granit und Basalt entstanden aus Schmelze.", "Sie bestehen aus Schichten."),
-		],
-		2: [
-			choice("c2", "Ein Stein lässt sich mit dem Stahlnagel nicht ritzen, und Essig braust nicht. Was könnte es sein?", "Granit", [["Kalkstein", "Kalkstein braust mit Essig."], ["Kreide", "Kreide ist weich und besteht aus Kalk."]], "Genau so verhielt sich der gesprenkelte Stein."),
-			choice("c3", "Warum findet man in Granit keine Fossilien?", "Er entstand aus heißer Schmelze.", [["Er ist zu jung.", "Granit kann uralt sein."], ["Tiere mögen keinen Granit.", "Es geht darum, wie der Stein entstand."]], "In glühender Schmelze bleibt kein Lebewesen erhalten."),
-			type("w1", "Aus welchem Gestein entsteht Marmor durch Druck und Hitze?", ["Kalkstein", "aus Kalkstein"], "Marmor ist ein Umwandlungsgestein."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist ein *Fossil*?", "ein versteinerter Rest oder Abdruck eines Lebewesens", [["ein besonders harter Stein", "Härte ist nicht entscheidend."], ["ein Werkzeug für Steine", "Dafür nimmst du den Stahlnagel."]], "Ammoniten sind ein Beispiel.", "Denk an die Schnecke im Stein."),
+		tap("t1", "Welche sind *Ablagerungsgesteine*?", ["Sandstein", "Granit", "Kalkstein", "Basalt"], [0, 2], "Granit und Basalt entstanden aus Schmelze.", "Sie bestehen aus Schichten."),
+	],
+	bonus: [
+		choice(
+			"c3",
+			"Warum findet man in Granit keine Fossilien?",
+			"Er entstand aus heißer Schmelze.",
+			[["Der Druck der neuen Sandschichten zerstört alle Abdrücke.", "Gerade in verfestigten Sandschichten können Abdrücke erhalten bleiben. Wie entsteht Granit?"], ["Granit entstand vor den ersten Lebewesen und bildet sich heute nicht mehr.", "Entscheidend ist die Art der Entstehung. Vergleiche Schmelze und Ablagerung."]],
+			"Granit erstarrt aus heißer Schmelze. Darin können sich Reste und Abdrücke von Lebewesen nicht wie in abgelagerten Schichten erhalten.",
+		),
+		bonusTap(
+			"spuren",
+			"Im Kalkstein der Fränkischen Alb steckt ein Ammonit. Welche beiden Schlüsse passen zum Fund?",
+			["Hier lag früher ein Meer.", "Das Gestein erstarrte aus Schmelze.", "Das Tier lebte auf dem heutigen Berg.", "Am Boden lagerten sich Schichten ab."],
+			[0, 3],
+			"Ammoniten lebten im Meer. Ihr Fund belegt, dass die Fränkische Alb früher unter Wasser lag. Am Boden lagerten sich Schichten ab, die sich mit Resten von Lebewesen zu Gestein verfestigten.",
+			"Verbinde den Lebensraum des Tieres mit der Entstehung von Kalkstein.",
+		),
+	],
 	jobs: ["Wie unterscheidest du Kalkstein und Granit mit zwei einfachen Versuchen?", "Ein Ammonit im hellen Kalkstein: Was verrät er über die Geschichte der Landschaft?"],
 	starts: ["Zuerst nehme ich …", "Beim Kalkstein …", "Der Ammonit zeigt, dass …"],
 	topic: "Steine untersuchen wie ein Detektiv",
@@ -579,17 +627,27 @@ const mountains: StudioLesson = {
 	],
 	tip: "Was lag am Anfang deiner Zeitreise zwischen Europa und Afrika?",
 	slips: ["Nicht das Meer stieg, sondern der Meeresboden.", "So viele Muscheln trägt kein Vogel in den Fels."],
-	practice: {
-		1: [
-			choice("c1", "Welche Platten schoben die Alpen zusammen?", "die Afrikanische und die Europäische", [["die Pazifische und die Afrikanische", "Der Pazifik ist weit weg."], ["gar keine", "Ohne Druck gibt es keine Falten."]], "Afrika bewegte sich auf Europa zu.", "Welche Kontinente lagen links und rechts vom Meer?"),
-			type("w1", "Ein Tal mit einem Querschnitt wie ein U heißt …", ["Trogtal", "Trog", "U-Tal"], "Ein Gletscher hat es ausgeschliffen.", "Es ist nach einem Futtertrog benannt."),
-		],
-		2: [
-			choice("c2", "Auf 2000 m Höhe findest du eine versteinerte Muschel. Was folgt daraus?", "Dieses Gestein lag einmal am Meeresgrund.", [["Das Meer war früher 2000 m höher.", "Der Boden wurde gehoben, nicht das Wasser."], ["Jemand hat sie verloren.", "Sie steckt fest im Gestein."]], "Die Schichten wurden später gefaltet und gehoben."),
-			choice("c3", "Zwei Kare liegen Rücken an Rücken. Was bleibt dazwischen stehen?", "ein scharfer Grat", [["ein breites Trogtal", "Das liegt unten im Tal."], ["eine Schotterebene", "Die liegt weit vor den Bergen."]], "Das Eis nagte von beiden Seiten."),
-			tap("t1", "Welche Kräfte formen die Alpen *heute noch* um?", ["Frost", "Wasser", "Lawinen", "das Magnetfeld"], [0, 1, 2], "Alle drei tragen Gestein ab."),
-		],
-	},
+	practice: [
+		choice("c1", "Welche Platten schoben die Alpen zusammen?", "die Afrikanische und die Europäische", [["die Pazifische und die Afrikanische", "Der Pazifik ist weit weg."], ["gar keine", "Ohne Druck gibt es keine Falten."]], "Afrika bewegte sich auf Europa zu.", "Welche Kontinente lagen links und rechts vom Meer?"),
+		type("w1", "Ein Tal mit einem Querschnitt wie ein U heißt …", ["Trogtal", "Trog", "U-Tal"], "Ein Gletscher hat es ausgeschliffen.", "Es ist nach einem Futtertrog benannt."),
+	],
+	bonus: [
+		choice(
+			"c3",
+			"Zwei Kare liegen Rücken an Rücken. Was bleibt dazwischen stehen?",
+			"ein scharfer Grat",
+			[["ein breites Trogtal", "Ein Trogtal entsteht, wenn ein Gletscher ein Tal ausschleift. Hier geht es um den Rand zwischen zwei Mulden."], ["ein Karsee", "Wasser kann sich in einer Mulde sammeln. Was bleibt zwischen den Mulden übrig?"]],
+			"Eis hat auf beiden Seiten Mulden ausgeschürft. Vom Berg dazwischen bleibt ein schmaler, scharfer Grat stehen.",
+		),
+		bonusTap(
+			"spuren",
+			"Ein Fluss schneidet sich in den Berg. Später fließt ein Gletscher durch dasselbe Tal. Welche zwei Spuren passen in diese Folge?",
+			["zuerst eine breite Talsohle durch den Fluss", "zuerst ein enges V", "später ein breiter Talboden durch Eis", "später ein schmalerer Einschnitt durch Eis"],
+			[1, 2],
+			"Der Fluss schneidet zuerst ein enges V ein. Das Eis schleift danach auch die Seiten ab. So entsteht ein breiter Talboden.",
+			"Überlege, welcher Vorgang in die Tiefe schneidet und welcher auch die Seiten abschleift.",
+		),
+	],
 	jobs: ["Erkläre die Entstehung der Alpen in drei Schritten.", "Ein Tal ist breit mit steilen Wänden, eines eng mit einem Bach. Wie kam das?"],
 	starts: ["Am Anfang lag …", "Dann rückte …", "Später schliffen Gletscher …"],
 	topic: "Vom Meeresboden zum Gipfel",
@@ -675,17 +733,27 @@ const ice: StudioLesson = {
 	],
 	tip: "Was hat das Eis dort hinterlassen, wo es lag?",
 	slips: ["Vulkane gab es hier nicht.", "Diese Seen sind viel älter als alle Baustellen."],
-	practice: {
-		1: [
-			choice("c1", "Was ist eine *Endmoräne*?", "eine Hügelkette aus Gletscherschutt", [["ein See im Gebirge", "Der See liegt im Zungenbecken."], ["eine flache Kiesebene", "Das ist die Schotterebene."]], "Das Eis schob Schutt an seinem Rand auf.", "Sie lag am Ende des Eises."),
-			tap("t1", "Welche Seen liegen in *Zungenbecken*?", ["Starnberger See", "Chiemsee", "Ammersee", "Nordsee"], [0, 1, 2], "Die Nordsee ist ein Meer.", "Eine ist gar kein See."),
-		],
-		2: [
-			choice("c2", "Warum gibt es rund um München so viele Kiesgruben?", "Schmelzwasser hat dort viel Kies abgelagert.", [["Menschen haben den Kies hergebracht.", "Er liegt seit der Eiszeit dort."], ["Der Kies kommt aus Vulkanen.", "Vulkane gab es im Alpenvorland nicht."]], "München liegt auf der Schotterebene."),
-			choice("c3", "Du fährst von München nach Süden zum Starnberger See. Was kommt zuerst?", "die Schotterebene, dann die Endmoräne", [["zuerst der See, dann die Hügel", "Der See liegt hinter den Hügeln."], ["zuerst die Alpen", "Die liegen noch weiter im Süden."]], "Du fährst die glaziale Serie rückwärts."),
-			type("w1", "Wie heißt die Folge aus Zungenbecken, Endmoräne und Schotterebene?", ["glaziale Serie", "die glaziale Serie"], "Glazial heißt: vom Eis geformt."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist eine *Endmoräne*?", "eine Hügelkette aus Gletscherschutt", [["ein See im Gebirge", "Der See liegt im Zungenbecken."], ["eine flache Kiesebene", "Das ist die Schotterebene."]], "Das Eis schob Schutt an seinem Rand auf.", "Sie lag am Ende des Eises."),
+		tap("t1", "Welche Seen liegen in *Zungenbecken*?", ["Starnberger See", "Chiemsee", "Ammersee", "Nordsee"], [0, 1, 2], "Die Nordsee ist ein Meer.", "Eine ist gar kein See."),
+	],
+	bonus: [
+		choice(
+			"c2",
+			"Warum gibt es rund um München so viele Kiesgruben?",
+			"Schmelzwasser hat dort viel Kies abgelagert.",
+			[["Das Eis hat dort viele tiefe Zungenbecken ausgeschürft.", "Ausgeschürfte Becken erklären die Seen. Woher kam der Kies auf der Ebene?"], ["Unter der Stadt liegt der Schuttwall einer einzigen Endmoräne.", "Eine Endmoräne bildet eine Hügelkette. München liegt auf einer Ebene."]],
+			"Schmelzwasser hat viel Kies auf der Schotterebene rund um München abgelagert. Diesen Kies bauen die Gruben heute ab.",
+		),
+		bonusTap(
+			"erkunden",
+			"Deine Gruppe soll das wellige Gelände unter dem früheren Eis und eine flache Kiesfläche untersuchen. Welche zwei Orte passen?",
+			["ein See im Zungenbecken", "eine Hügelkette am früheren Eisrand", "eine Wiese auf der Grundmoräne", "eine Kiesgrube auf der Schotterebene"],
+			[2, 3],
+			"Die Wiese auf der welligen Grundmoräne liegt auf Schutt unter dem früheren Eis. Die Kiesgrube auf der Schotterebene zeigt Ablagerungen des Schmelzwassers im flachen Land.",
+			"Unterscheide Schutt unter dem Eis, Schutt am Eisrand und Kies aus Schmelzwasser.",
+		),
+	],
 	jobs: ["Erkläre, wie die glaziale Serie im Alpenvorland entstand.", "München liegt auf Kies. Was bedeutet das für Kiesgruben und Grundwasser?"],
 	starts: ["Der Gletscher schürfte …", "An seinem Rand …", "Das Schmelzwasser …"],
 	topic: "Was die Gletscher hinterlassen haben",
@@ -765,17 +833,27 @@ const visit: StudioLesson = {
 	],
 	tip: "Welche Anreise machte die Straße ruhig?",
 	slips: ["Ohne Bergwald ist das Tal schlechter geschützt.", "Autos bringen Lärm und Abgase bis auf die Alm."],
-	practice: {
-		1: [
-			type("w1", "Welcher Nationalpark liegt in den deutschen Alpen?", ["Berchtesgaden", "Nationalpark Berchtesgaden", "der Nationalpark Berchtesgaden"], "Er ist der einzige Nationalpark in den deutschen Alpen.", "Er liegt am Watzmann, der Name beginnt mit B."),
-			tap("t1", "Was bieten die Alpen den Menschen?", ["Wasserkraft", "Holz", "Almweiden", "Wattwanderungen"], [0, 1, 2], "Watt gibt es an der Nordsee.", "Eines gibt es nur am Meer."),
-		],
-		2: [
-			choice("c2", "Warum fließt Regen auf einer Skipiste schneller ab als im Wald?", "Der Boden ist verdichtet, und Bäume fehlen.", [["Der Regen ist dort stärker.", "Es regnet auf beide gleich."], ["Skifahrer schieben ihn weg.", "Im Sommer fährt dort niemand Ski."]], "Im Waldboden versickert viel mehr Wasser."),
-			choice("c3", "Ein Ort hat nur zwei Monate Schnee. Was macht ihn unabhängiger vom Winter?", "Angebote zum Wandern und Baden im Sommer", [["mehr Schneekanonen", "Sie brauchen Kälte, Wasser und Strom."], ["eine längere Piste", "Auch sie braucht Schnee."]], "So kommen das ganze Jahr Gäste."),
-			tap("t2", "Was gehört zu *sanftem Tourismus*?", ["Anreise mit der Bahn", "Abkürzung quer durchs Schutzgebiet", "Käse von der Alm"], [0, 2], "Abseits der Wege störst du Wildtiere."),
-		],
-	},
+	practice: [
+		type("w1", "Welcher Nationalpark liegt in den deutschen Alpen?", ["Berchtesgaden", "Nationalpark Berchtesgaden", "der Nationalpark Berchtesgaden"], "Er ist der einzige Nationalpark in den deutschen Alpen.", "Er liegt am Watzmann, der Name beginnt mit B."),
+		tap("t1", "Was bieten die Alpen den Menschen?", ["Wasserkraft", "Holz", "Almweiden", "Wattwanderungen"], [0, 1, 2], "Watt gibt es an der Nordsee.", "Eines gibt es nur am Meer."),
+	],
+	bonus: [
+		choice(
+			"c3",
+			"Ein Ort hat nur zwei Monate Schnee. Was macht ihn unabhängiger vom Winter?",
+			"Angebote zum Wandern und Baden im Sommer",
+			[["mehr Schneekanonen für die Winterpisten", "Kunstschnee verlängert den Skibetrieb. Welche Angebote brauchen gar keinen Schnee?"], ["eine weitere Abfahrt für Skifahrer", "Auch auf einer neuen Abfahrt braucht man für den Skibetrieb Schnee."]],
+			"Wandern und Baden im Sommer bringen auch in schneefreien Monaten Gäste. Der Ort hängt dann weniger von der kurzen Skisaison ab.",
+		),
+		bonusTap(
+			"planung",
+			"Eine neue Skipiste soll durch den Bergwald führen und künstlich beschneit werden. Welche zwei Folgen muss die Gemeinde einplanen?",
+			["Wasserbedarf für Schneekanonen", "weniger Wasserverbrauch als bei reinem Naturschnee", "Strombedarf für Schneekanonen", "lockereren Boden durch den Pistenbau"],
+			[0, 2],
+			"Schneekanonen brauchen Wasser für den Schnee und Strom für den Betrieb. Auf der Piste wird Wald gerodet und der Boden verdichtet.",
+			"Prüfe, was die Geräte verbrauchen und wie sich der Boden beim Pistenbau verändert.",
+		),
+	],
 	jobs: ["Nenne Vorteile und Nachteile des Skitourismus für einen Alpenort.", "Eine Piste durch den Bergwald? Schreibe für den Nationalpark und schlage etwas vor."],
 	starts: ["Der Skitourismus bringt …", "Aber für die Natur …", "Stattdessen könnte …"],
 	topic: "Urlaub machen, ohne zu zerstören",
@@ -869,17 +947,27 @@ const danger: StudioLesson = {
 	],
 	tip: "Was wuchs in deinem Bild am Hang?",
 	slips: ["Ein Fluss hält keinen Schnee am Hang.", "Deiche schützen vor Wasser."],
-	practice: {
-		1: [
-			choice("c1", "Was ist eine *Mure*?", "ein Strom aus Schlamm und Geröll", [["ein Schutzwall aus Stahl", "Das wäre eine Verbauung."], ["eine Schneedecke", "Rutscht sie ab, ist es eine Lawine."]], "Muren gehen oft nach Starkregen ab.", "Sie kommt nach Starkregen."),
-			tap("t1", "Was hilft gegen *Hochwasser*?", ["Deich", "Rückhaltebecken", "Aue", "Schneekanone"], [0, 1, 2], "Auch Warndienste mindern den Schaden.", "Drei geben dem Wasser Platz oder halten es ab."),
-		],
-		2: [
-			choice("c2", "Früher wurden Flüsse gerade gebaut. Heute bekommen sie wieder Auen. Warum?", "Dort kann sich Hochwasser ausbreiten.", [["Damit das Wasser schneller fließt.", "Schneller ist es im geraden Fluss."], ["Damit man dort bauen kann.", "In der Aue soll gerade nicht gebaut werden."]], "Das Wasser steigt dann weiter unten weniger hoch."),
-			choice("c3", "Der Lagebericht meldet hohe Lawinengefahr. Was tust du?", "Ich verschiebe die Skitour.", [["Ich gehe besonders schnell.", "Eine Lawine ist viel schneller als du."], ["Ich gehe trotzdem, es wird schon gut gehen.", "Der Bericht warnt dich nicht ohne Grund."]], "Umkehren und verschieben ist klug, nicht feige."),
-			tap("t2", "Welche Gefahren drohen in den *Bergen*?", ["Lawine", "Sturmflut", "Mure"], [0, 2], "Sturmfluten drohen an der Küste."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist eine *Mure*?", "ein Strom aus Schlamm und Geröll", [["ein Schutzwall aus Stahl", "Das wäre eine Verbauung."], ["eine Schneedecke", "Rutscht sie ab, ist es eine Lawine."]], "Muren gehen oft nach Starkregen ab.", "Sie kommt nach Starkregen."),
+		tap("t1", "Was hilft gegen *Hochwasser*?", ["Deich", "Rückhaltebecken", "Aue", "Schneekanone"], [0, 1, 2], "Auch Warndienste mindern den Schaden.", "Drei geben dem Wasser Platz oder halten es ab."),
+	],
+	bonus: [
+		choice(
+			"meldung",
+			"Ein Dorf meldet nach einem Sturm salziges Wasser in den Straßen. Welche Erklärung passt zu beiden Hinweisen?",
+			"Eine Sturmflut hat das Küstendorf erreicht.",
+			[["Schneeschmelze hat den Fluss über die Ufer treten lassen.", "Schmelzwasser kann Flusshochwasser auslösen. Woher kam das Wasser in der Meldung?"], ["Starkregen hat eine Mure am Hang ausgelöst.", "Starkregen kann am Hang eine Mure auslösen. Welcher Ort liegt am Meer?"]],
+			"Starker Wind drückt bei einer Sturmflut salziges Meerwasser an die Küste. Flusshochwasser und Muren haben andere Auslöser.",
+		),
+		bonusTap(
+			"massnahmen",
+			"Die Gemeinde will Menschen früh warnen und zugleich Platz für Flusswasser schaffen. Welche zwei Maßnahmen erfüllen je eines dieser Ziele?",
+			["einen Hochwasserwarndienst nutzen", "dem Fluss eine freie Aue lassen", "die Aue mit Häusern bebauen", "die Schneedecke mit Stahl stützen"],
+			[0, 1],
+			"Der Hochwasserwarndienst meldet Gefahr frühzeitig. In einer freien Aue kann sich der Fluss ausbreiten. Stahl am Hang schützt vor Lawinen.",
+			"Ordne jedem Ziel eine Maßnahme zu. Was meldet Gefahr, was gibt Wasser Raum?",
+		),
+	],
 	jobs: ["Beschreibe eine Naturgefahr in Bayern: Ursachen und zwei Schutzmaßnahmen.", "Warum bekommen Flüsse heute an manchen Stellen wieder Auen?"],
 	starts: ["Eine Lawine entsteht, wenn …", "Davor schützt …", "In einer Aue …"],
 	topic: "Lawine, Hochwasser, Sturmflut",
@@ -969,17 +1057,27 @@ const broken: StudioLesson = {
 	],
 	tip: "Welche Schicht verschwand zuerst: der Ton oder der Kalkstein?",
 	slips: ["Hier war kein Vulkan am Werk.", "Gletscher schieben Moränen auf, keine Schichtstufen."],
-	practice: {
-		1: [
-			choice("c1", "Wie heißt eine *abgesenkte* Scholle?", "Graben", [["Horst", "So heißt die gehobene."], ["Grat", "Das ist eine scharfe Kante im Hochgebirge."]], "Der Oberrheingraben ist ein Beispiel.", "Der Rhein fließt darin."),
-			tap("t1", "Welche Gesteine sind hier *hart*?", ["Kalkstein", "Ton", "Granit"], [0, 2], "Ton ist weich und wird schnell abgetragen.", "Eines kannst du kneten."),
-		],
-		2: [
-			choice("c2", "Alle Schichten wären gleich weich. Was wäre anders?", "Es gäbe keine steile Stufe.", [["Die Stufe wäre höher.", "Eine Stufe braucht eine harte Schicht."], ["Ein Vulkan würde entstehen.", "Damit hat die Härte nichts zu tun."]], "Die Stufe bleibt nur stehen, weil eine Schicht härter ist."),
-			choice("c3", "Du fährst von Nürnberg nach Osten und plötzlich steil bergauf. Warum?", "Dort steigt die Fränkische Alb an.", [["Dort beginnen die Alpen.", "Die Alpen liegen weit im Süden."], ["Dort liegt der Oberrheingraben.", "Der liegt im Westen Deutschlands."]], "Das ist der steile Rand der Schichtstufe."),
-			type("w1", "Wie heißt eine gehobene Scholle?", ["Horst", "ein Horst"], "Horst oben, Graben unten."),
-		],
-	},
+	practice: [
+		choice("c1", "Wie heißt eine *abgesenkte* Scholle?", "Graben", [["Horst", "So heißt die gehobene."], ["Grat", "Das ist eine scharfe Kante im Hochgebirge."]], "Der Oberrheingraben ist ein Beispiel.", "Der Rhein fließt darin."),
+		tap("t1", "Welche Gesteine sind hier *hart*?", ["Kalkstein", "Ton", "Granit"], [0, 2], "Ton ist weich und wird schnell abgetragen.", "Eines kannst du kneten."),
+	],
+	bonus: [
+		choice(
+			"formen",
+			"Im Harz wurde eine ganze Scholle gehoben. An der Fränkischen Alb blieb eine harte Schicht stehen. Welches Paar passt in dieser Reihenfolge?",
+			"Horst und Schichtstufe",
+			[["Schichtstufe und Horst", "Prüfe die Reihenfolge. Wo hat sich ein ganzer Block bewegt?"], ["Graben und Schichtstufe", "Ein Graben ist abgesunken. In welche Richtung hat sich die Scholle im Harz bewegt?"]],
+			"Die gehobene Scholle im Harz ist ein Horst. An der Fränkischen Alb blieb harter Kalkstein bei der Abtragung als Schichtstufe stehen.",
+		),
+		bonusTap(
+			"profil",
+			"Du überquerst die Fränkische Alb von der steilen Vorderseite aus. Welche beiden Merkmale passen zu deinem Weg?",
+			["zuerst ein steiler Anstieg", "ein Rand aus schnell abgetragenem Ton", "hinter der Kante ein flacherer Verlauf", "zuerst ein langer flacher Anstieg über die Rückseite"],
+			[0, 2],
+			"Vorn steigt die Schichtstufe steil an, weil harter Kalkstein stehen bleibt. Hinter der Kante folgt die flachere Rückseite.",
+			"Betrachte den Weg in Laufrichtung. Welche Seite erreichst du zuerst?",
+		),
+	],
 	jobs: ["Erkläre, wie ein Horst und ein Graben entstehen.", "Vergleiche, wie die Fränkische Alb und die Alpen entstanden sind."],
 	starts: ["Die Erdkruste …", "Gehobene Schollen …", "Bei einer Schichtstufe …"],
 	topic: "Zerbrochene Schollen, steile Stufen",
@@ -1064,17 +1162,27 @@ const wild: StudioLesson = {
 	],
 	tip: "„Natur Natur sein lassen“: Was heißt das für die Säge?",
 	slips: ["Holz ernten wäre ein Eingriff.", "Ein Skigebiet wäre ein großer Eingriff."],
-	practice: {
-		1: [
-			type("w1", "In welchem Jahr wurde der Nationalpark Bayerischer Wald gegründet?", ["1970"], "Er war der erste Nationalpark Deutschlands.", "Es war im Jahr 19…0, vor mehr als 50 Jahren."),
-			tap("t1", "Wer braucht *Totholz*?", ["Pilze", "Käfer", "Spechte", "Seehunde"], [0, 1, 2], "Seehunde leben im Wattenmeer.", "Wer lebt im Wald?"),
-		],
-		2: [
-			choice("c2", "Warum darf im Randbereich noch gepflegt werden?", "um Nachbarwälder vor dem Borkenkäfer zu schützen", [["damit es ordentlicher aussieht", "Ordnung ist nicht das Ziel."], ["um dort Holz zu verkaufen", "Darum geht es im Nationalpark nicht."]], "So nimmt der Park Rücksicht auf seine Nachbarn."),
-			choice("c3", "Leonie will im Wald eine Abkürzung nehmen. Was sagst du?", "Bleib auf dem Weg, sonst störst du Tiere.", [["Geh ruhig, es sieht ja niemand.", "Die Tiere merken es."], ["Renn, dann geht es schneller.", "Das erschreckt das Wild noch mehr."]], "Markierte Wege schützen die Natur ringsum."),
-			tap("t2", "Was passt zum Satz *„Natur Natur sein lassen“*?", ["Totholz liegen lassen", "Bäume in Reihen pflanzen", "jungen Wald von selbst wachsen lassen"], [0, 2], "In der Naturzone greift niemand ein."),
-		],
-	},
+	practice: [
+		type("w1", "In welchem Jahr wurde der Nationalpark Bayerischer Wald gegründet?", ["1970"], "Er war der erste Nationalpark Deutschlands.", "Es war im Jahr 19…0, vor mehr als 50 Jahren."),
+		tap("t1", "Wer braucht *Totholz*?", ["Pilze", "Käfer", "Spechte", "Seehunde"], [0, 1, 2], "Seehunde leben im Wattenmeer.", "Wer lebt im Wald?"),
+	],
+	bonus: [
+		choice(
+			"c2",
+			"Warum darf im Randbereich noch gepflegt werden?",
+			"um Nachbarwälder vor dem Borkenkäfer zu schützen",
+			[["damit im Inneren des Parks kein Totholz mehr entsteht", "Totholz bleibt in der Naturzone liegen. Wessen Wald grenzt außen an den Park?"], ["damit im ganzen Park gleich alte Bäume wachsen", "Im Inneren entwickelt sich der Wald von selbst. Wozu gibt es am Rand eine Ausnahme?"]],
+			"Am Rand kann Pflege die Ausbreitung des Borkenkäfers in die Nachbarwälder bremsen. So schützt der Park benachbarte Wälder.",
+		),
+		bonusTap(
+			"wald",
+			"Ein Sturm wirft in der Naturzone viele Bäume um. Welche zwei Beobachtungen würden zur weiteren Entwicklung im Bayerischen Wald passen?",
+			["Die Fläche bleibt für immer kahl.", "Junge Bäume wachsen zwischen den Stämmen.", "Verschiedene Arten besiedeln die Lücken.", "Alle Bäume werden sofort durch gleich alte Setzlinge ersetzt."],
+			[1, 2],
+			"Auch ohne Pflanzung wachsen junge Bäume zwischen den Stämmen. Verschiedene Arten besiedeln die Lücken. So kann nach dem Sturm ein artenreicher Wald entstehen.",
+			"Überlege, wie sich der Wald dort nach früheren Stürmen entwickelt hat.",
+		),
+	],
 	jobs: ["Warum bleiben im Nationalpark Bayerischer Wald tote Bäume liegen?", "„Eure Käfer fressen meine Fichten.“ Stelle beide Seiten dar und schlage etwas vor."],
 	starts: ["Der Nationalpark will …", "Der Nachbar sorgt sich, weil …", "Beiden hilft …"],
 	topic: "Natur Natur sein lassen",
@@ -1164,17 +1272,27 @@ const shores: StudioLesson = {
 	],
 	tip: "Was lag während der Eiszeit in dieser Rinne?",
 	slips: ["Förden sind Rinnen von Gletschern, nicht von Flüssen.", "Die Förde ist viel älter als der Hafen."],
-	practice: {
-		1: [
-			choice("c1", "Was ist ein *Kliff*?", "eine steile Küstenwand", [["eine flache Bucht", "Das ist eher ein Bodden."], ["eine Sandbank im Watt", "Ein Kliff ragt steil auf."]], "Die Kreidefelsen auf Rügen sind ein Beispiel.", "Denk an den weißen Felsen."),
-			tap("t1", "Welche Küstenformen gibt es an der *Ostsee*?", ["Förde", "Bodden", "Wattenmeer", "Nehrung"], [0, 1, 3], "Das Wattenmeer liegt an der Nordsee.", "Eine braucht Ebbe und Flut."),
-		],
-		2: [
-			choice("c2", "Auf Rügen bricht ein Stück Kliff ab. Wo landet der Sand am Ende oft?", "an einem Haken oder einer Nehrung", [["wieder oben auf dem Kliff", "Bergauf trägt ihn keine Strömung."], ["in den Alpen", "Die Strömung läuft an der Küste entlang."]], "Strömungen tragen den Sand an der Küste entlang."),
-			choice("c3", "Warum gibt es an der Ostsee kein großes Wattenmeer?", "Dort gibt es fast keine Gezeiten.", [["Dort ist kein Sand.", "Sandstrände gibt es dort viele."], ["Dort ist es zu kalt.", "Mit der Temperatur hat es nichts zu tun."]], "Ohne Ebbe fällt der Meeresboden nicht trocken."),
-			type("w1", "Was stieg nach der Eiszeit um viele Meter an und formte unsere Küsten?", ["Meeresspiegel", "der Meeresspiegel", "das Meer", "Meer"], "Das Schmelzwasser der Gletscher ließ ihn steigen."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist ein *Kliff*?", "eine steile Küstenwand", [["eine flache Bucht", "Das ist eher ein Bodden."], ["eine Sandbank im Watt", "Ein Kliff ragt steil auf."]], "Die Kreidefelsen auf Rügen sind ein Beispiel.", "Denk an den weißen Felsen."),
+		tap("t1", "Welche Küstenformen gibt es an der *Ostsee*?", ["Förde", "Bodden", "Wattenmeer", "Nehrung"], [0, 1, 3], "Das Wattenmeer liegt an der Nordsee.", "Eine braucht Ebbe und Flut."),
+	],
+	bonus: [
+		choice(
+			"c2",
+			"Auf Rügen bricht ein Stück Kliff ab. Wo landet der Sand am Ende oft?",
+			"an einem Haken oder einer Nehrung",
+			[["am Grund einer neu ausgeschürften Förde", "Förden gehen auf Gletscher zurück. Was baut die Küstenströmung aus Sand auf?"], ["als Wall oben auf dem abgebrochenen Kliff", "Die Wellen greifen das Kliff unten an. Wohin transportiert die Strömung den Sand?"]],
+			"Die Strömung trägt Sand an der Küste entlang. Wo er sich ablagert, wächst oft ein Haken, aus dem eine Nehrung werden kann.",
+		),
+		bonusTap(
+			"wasser",
+			"An Küste A fällt der Meeresboden zweimal täglich auf großer Fläche trocken. An B ändert sich der Wasserstand durch Gezeiten kaum. Welche Schlüsse passen?",
+			["A passt zur Nordsee.", "B passt zur Nordsee.", "Bei B sind die Gezeiten stärker.", "Bei A kann sich Watt bilden."],
+			[0, 3],
+			"A passt zur Nordsee. Dort legen ausgeprägte Gezeiten den Meeresboden immer wieder frei, sodass sich Watt bilden kann. Die schwachen Gezeiten bei B passen zur Ostsee.",
+			"Vergleiche, wo der Wechsel zwischen hohem und niedrigem Wasser besonders deutlich ist.",
+		),
+	],
 	jobs: ["Vergleiche die Küsten von Nordsee und Ostsee in drei Punkten.", "Ein Kliff auf Rügen bricht ab. Wie geschieht das, und wohin wandert das Material?"],
 	starts: ["An der Nordsee …", "An der Ostsee …", "Die Wellen …"],
 	topic: "Vier Gesichter der deutschen Küste",
@@ -1272,17 +1390,27 @@ const tides: StudioLesson = {
 	],
 	tip: "Wie spät war es beim zweiten Hochwasser?",
 	slips: ["In einem Monat gibt es fast 60-mal Hochwasser.", "Dann gäbe es nur einmal am Tag Hochwasser."],
-	practice: {
-		1: [
-			choice("c1", "Wie heißt es, wenn das Wasser *fällt*?", "Ebbe", [["Flut", "Bei Flut steigt es."], ["Sturmflut", "Da drückt Sturm das Wasser hoch."]], "Ebbe: Das Wasser fällt. Flut: Es steigt.", "Danach liegt der Boden frei."),
-			type("w1", "Hochwasser 5 m, Niedrigwasser 2 m am selben Pegel: Wie groß ist der Tidenhub in Metern?", ["3", "3 m", "drei"], "5 m − 2 m = 3 m.", "Berechne den Unterschied."),
-		],
-		2: [
-			choice("c2", "Um 8 Uhr war Hochwasser. Wann ist ungefähr das nächste?", "gegen 20:25 Uhr", [["gegen 14 Uhr", "Da ist ungefähr Niedrigwasser."], ["erst morgen um 8 Uhr", "Es gibt zweimal am Tag Hochwasser."]], "8 Uhr plus 12 Stunden und 25 Minuten."),
-			choice("c3", "Du willst ins Watt. Was ist am wichtigsten?", "die Zeiten kennen und mit Führung gehen", [["schnell laufen können", "Das Wasser füllt die Rinnen oft schneller, als du läufst."], ["bei Flut losgehen", "Dann kommt das Wasser zurück."]], "Die Flut kann den Rückweg abschneiden."),
-			tap("t1", "Was lebt im *Watt* oder rastet dort?", ["Wattwurm", "Muschel", "Specht", "Zugvogel"], [0, 1, 3], "Spechte leben im Wald."),
-		],
-	},
+	practice: [
+		choice("c1", "Wie heißt es, wenn das Wasser *fällt*?", "Ebbe", [["Flut", "Bei Flut steigt es."], ["Sturmflut", "Da drückt Sturm das Wasser hoch."]], "Ebbe: Das Wasser fällt. Flut: Es steigt.", "Danach liegt der Boden frei."),
+		type("w1", "Hochwasser 5 m, Niedrigwasser 2 m am selben Pegel: Wie groß ist der Tidenhub in Metern?", ["3", "3 m", "drei"], "5 m − 2 m = 3 m.", "Berechne den Unterschied."),
+	],
+	bonus: [
+		choice(
+			"kette",
+			"Öl schädigt viele Wattwürmer und Muscheln. Welche Folge ist für Zugvögel zu erwarten, selbst wenn bei der nächsten Rast kein Öl mehr zu sehen ist?",
+			"Sie finden weniger Nahrung im Watt.",
+			[["Sie erreichen die Nahrung erst später, weil die Ebbe später einsetzt.", "Die Zeiten der Ebbe hängen vor allem mit dem Mond zusammen. Was suchen die Vögel im Watt?"], ["Sie finden mehr Nahrung, weil weniger Tiere um Futter konkurrieren.", "Sind Muscheln und Wattwürmer für die Vögel vor allem Konkurrenten oder Beute?"]],
+			"Wattwürmer und Muscheln sind Nahrung für Zugvögel. Wenn viele davon sterben, finden später eintreffende Vögel bei der Rast weniger zu fressen.",
+		),
+		bonusTap(
+			"schutz",
+			"Ein Küstenort will Wellen vor dem Deich bremsen und einen abgetragenen Sandstrand ergänzen. Welche zwei Maßnahmen passen dazu?",
+			["Vorland vor dem Deich erhalten", "Sand am Strand aufspülen", "nur die Deichkrone erhöhen", "nur die Höhe des Wassers messen"],
+			[0, 1],
+			"Das Vorland bremst die Wellen vor dem Deich. Aufgespülter Sand ergänzt den abgetragenen Strand. Weder ein höherer Deich noch eine Messung ersetzt Sand.",
+			"Eine Maßnahme wirkt noch vor dem Deich. Die andere bringt verlorenes Material zurück.",
+		),
+	],
 	jobs: ["Erkläre die Gezeiten und ihre Bedeutung für das Wattenmeer.", "Ein Ferienpark am Rand des Nationalparks? Beurteile für Küste und Natur."],
 	starts: ["Bei Ebbe …", "Der Mond …", "Für die Zugvögel …"],
 	topic: "Spazieren auf dem Meeresboden",

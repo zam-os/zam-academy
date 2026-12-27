@@ -1,8 +1,9 @@
 // Lernbereich 5: who governs what, how towns grew, and how we live in them.
+import { network } from "../scenes/bonus";
 import { cityMap, commute, crowded, CROWD_SPOTS, CITY_SPOTS, growth, legend, lines, PLACES, quarters, QUARTERS, street, suburb, survey, tally, COLUMNS } from "../scenes/city";
 import { bavaria, germany, levels, MIDDLE, onBavaria as onDistrict, seven } from "../scenes/home";
 import type { Control, StudioLesson } from "../types";
-import { choice, mark, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, choice, mark, place, spot, talk, tap, tune, type } from "./make";
 
 const state: StudioLesson = {
 	id: "geogym5-verwaltung",
@@ -93,17 +94,26 @@ const state: StudioLesson = {
 	],
 	tip: "Sieben sind die Bezirke Bayerns. Die Länder sind mehr.",
 	slips: ["Sieben ist die Zahl der Regierungsbezirke in Bayern.", "Zähle auf der Karte nach: Es sind mehr."],
-	practice: {
-		1: [
-			tap("t1", "Tippe auf die *Stadtstaaten*.", ["Hamburg", "München", "Berlin", "Bremen"], [0, 2, 3], "München ist Landeshauptstadt, aber kein eigenes Land.", "Es sind drei."),
-			choice("c1", "Welche Stadt ist Regierungssitz von *Mittelfranken*?", "Ansbach", [["Nürnberg", "Nürnberg ist größer, aber nicht Regierungssitz."], ["Fürth", "Fürth liegt in Mittelfranken, ist aber nicht der Sitz."]], "Der Sitz ist nicht immer die größte Stadt.", "Es ist nicht die größte Stadt."),
-		],
-		2: [
-			choice("c2", "„Nürnberg ist die Hauptstadt von Mittelfranken, weil es am größten ist.“ Was stimmt?", "Der Regierungssitz ist Ansbach. Die Größe entscheidet nicht.", [["Das ist richtig.", "Schau noch einmal auf die Karte."], ["Mittelfranken hat gar keinen Sitz.", "Jeder Bezirk hat einen."]], "Größte Stadt und Regierungssitz sind zweierlei."),
-			type("w1", "Wie viele Landkreise und kreisfreie Städte hat Bayern zusammen?", ["96"], "71 + 25 = 96."),
-			choice("c3", "Rosenheim ist eine *kreisfreie* Stadt. Was heißt das?", "Sie gehört zu keinem Landkreis.", [["Sie gehört zu keinem Bundesland.", "Rosenheim liegt in Bayern."], ["Dort gibt es keinen Kreisverkehr.", "Mit Verkehr hat das nichts zu tun."]], "Sie erledigt die Aufgaben eines Landkreises selbst."),
-		],
-	},
+	practice: [
+		tap("t1", "Tippe auf die *Stadtstaaten*.", ["Hamburg", "München", "Berlin", "Bremen"], [0, 2, 3], "München ist Landeshauptstadt, aber kein eigenes Land.", "Es sind drei."),
+		choice("c1", "Welche Stadt ist Regierungssitz von *Mittelfranken*?", "Ansbach", [["Nürnberg", "Nürnberg ist größer, aber nicht Regierungssitz."], ["Fürth", "Fürth liegt in Mittelfranken, ist aber nicht der Sitz."]], "Der Sitz ist nicht immer die größte Stadt.", "Es ist nicht die größte Stadt."),
+	],
+	bonus: [
+		bonusType(
+			"w1",
+			"Wie viele Landkreise und kreisfreie Städte hat Bayern zusammen?",
+			["96"],
+			"In Bayern gibt es 71 Landkreise und 25 kreisfreie Städte. Weil die Städte zu keinem Landkreis gehören, zählst du beide Gruppen zusammen. 71 plus 25 ergibt 96.",
+			"Die sieben Regierungsbezirke stehen eine Stufe darüber. Addiere nur die beiden gefragten Gruppen.",
+		),
+		choice(
+			"brief",
+			"Eine Klasse in Bayern möchte dem Parlament schreiben, das in ihrem Bundesland über Schulen entscheidet. Wohin gehört der Brief?",
+			"an das bayerische Landesparlament in München",
+			[["an den Stadtrat der Heimatgemeinde", "Die Gemeinde ist nur ein Teil Bayerns. Gesucht ist das Parlament des ganzen Landes."], ["an den Bundestag in Berlin", "Der Bundestag entscheidet für Deutschland. Wer ist für die Schulen im Bundesland zuständig?"]],
+			"Für Schulen ist das Bundesland zuständig. Der Brief gehört daher an das bayerische Landesparlament in der Landeshauptstadt München.",
+		),
+	],
 	jobs: ["Beschreibe die Gliederung von deiner Gemeinde bis zum Bund.", "„Nürnberg ist die Hauptstadt von Mittelfranken.“ Prüfe die Aussage."],
 	starts: ["Meine Gemeinde liegt …", "Der Regierungsbezirk …", "Der Regierungssitz ist …"],
 	topic: "Vom Dorf bis zum Bund",
@@ -196,17 +206,26 @@ const dense: StudioLesson = {
 	],
 	tip: "Welcher Kreis auf der Karte war am größten?",
 	slips: ["München ist nur in Bayern der größte.", "Er ist der zweitgrößte in Bayern."],
-	practice: {
-		1: [
-			tap("t1", "Welche Städte gehören zu *Rhein-Ruhr*?", ["Köln", "Essen", "Augsburg", "Dortmund"], [0, 1, 3], "Augsburg liegt in Bayern.", "Eine liegt in Schwaben."),
-			choice("c1", "Was ist ein *Verdichtungsraum*?", "viele Menschen und Arbeitsplätze auf engem Raum", [["ein Gebiet mit besonders dichtem Wald", "Es geht um Menschen."], ["ein sehr kleines Zimmer", "Es geht um ganze Regionen."]], "Dazu kommen dichte Bebauung und viel Verkehr.", "Was steht dort dicht beieinander?"),
-		],
-		2: [
-			choice("c2", "Warum zählen Nürnberg, Fürth und Erlangen als *ein* Verdichtungsraum?", "Sie liegen dicht beieinander und sind eng verbunden.", [["Sie haben denselben Bürgermeister.", "Jede Stadt hat ihren eigenen."], ["Sie sind genau gleich groß.", "Nürnberg ist viel größer."]], "Zwischen den Städten wird ständig gependelt."),
-			choice("c3", "Familie Sommer zieht von München aufs Land. Was wird wahrscheinlich besser?", "mehr Platz für weniger Miete", [["kürzere Wege zum Facharzt", "Fachärzte gibt es eher in der Stadt."], ["mehr Busse und Bahnen", "Auf dem Land fahren sie seltener."]], "Dafür werden manche Wege länger."),
-			tap("t2", "Welche *Nachteile* kann das Leben im Verdichtungsraum haben?", ["hohe Mieten", "viel Verkehrslärm", "weit und breit kein Arzt", "wenig freie Fläche"], [0, 1, 3], "Ärzte gibt es dort besonders viele."),
-		],
-	},
+	practice: [
+		tap("t1", "Welche Städte gehören zu *Rhein-Ruhr*?", ["Köln", "Essen", "Augsburg", "Dortmund"], [0, 1, 3], "Augsburg liegt in Bayern.", "Eine liegt in Schwaben."),
+		choice("c1", "Was ist ein *Verdichtungsraum*?", "viele Menschen und Arbeitsplätze auf engem Raum", [["ein Gebiet mit besonders dichtem Wald", "Es geht um Menschen."], ["ein sehr kleines Zimmer", "Es geht um ganze Regionen."]], "Dazu kommen dichte Bebauung und viel Verkehr.", "Was steht dort dicht beieinander?"),
+	],
+	bonus: [
+		choice(
+			"c2",
+			"Warum zählen Nürnberg, Fürth und Erlangen als *ein* Verdichtungsraum?",
+			"Sie liegen dicht beieinander und sind eng verbunden.",
+			[["Alle drei Städte gehören zur selben Gemeinde.", "Auch verschiedene Gemeinden können eng verbunden sein. Was passiert täglich zwischen den Städten?"], ["Alle drei liegen im selben Bundesland.", "Auch weit entfernte Dörfer liegen in Bayern. Achte auf Entfernung und Verbindungen."]],
+			"Nürnberg, Fürth und Erlangen liegen dicht beieinander. Viele Menschen fahren zwischen Wohnort und Arbeitsplatz hin und her. Diese Verbindungen machen die Städte zu einem gemeinsamen Verdichtungsraum.",
+		),
+		bonusType(
+			"dichte",
+			"Eine Karte färbt dichtere Gebiete dunkler. A hat 6000 Menschen auf 3 km², B hat 9000 auf 9 km². Wie viele Menschen je km² hat das dunklere Gebiet?",
+			["2000", "2 000", "2000 Einwohner", "2000 Menschen"],
+			"In A leben 6000 geteilt durch 3, also 2000 Menschen je km². In B sind es 9000 geteilt durch 9, also 1000. A ist deshalb dunkler.",
+			"Vergleiche bei beiden Gebieten die Zahl der Menschen auf jeweils einem Quadratkilometer.",
+		),
+	],
 	jobs: ["Was ist ein Verdichtungsraum? Je zwei Beispiele aus Deutschland und Bayern.", "Vergleiche das Leben im Verdichtungsraum mit dem auf dem Land."],
 	starts: ["Ein Verdichtungsraum ist …", "In Bayern …", "Auf dem Land …"],
 	topic: "Wo viele eng beieinander leben",
@@ -296,17 +315,27 @@ const rings: StudioLesson = {
 	],
 	tip: "Wo mussten alle Händler vorbei?",
 	slips: ["Flüsse schützen nicht vor Regen.", "Hochwasser gab es an Flüssen immer wieder."],
-	practice: {
-		1: [
-			choice("c1", "Was liegt heute oft dort, wo die *Stadtmauer* stand?", "eine Ringstraße", [["ein Flughafen", "Der liegt weit draußen."], ["ein Stausee", "Die Mauer stand mitten in der Stadt."]], "Sie führt rund um die Altstadt.", "Denk an den hellen Ring."),
-			type("w1", "Womit wurde an der Isarbrücke in München ab 1158 gehandelt?", ["Salz", "mit Salz"], "Der Salzhandel machte die Stadt reich.", "Du streust es aufs Frühstücksei."),
-		],
-		2: [
-			choice("c2", "Auf einem Stadtplan siehst du krumme Gassen, darum einen breiten Straßenring. Was liegt innen?", "die mittelalterliche Altstadt", [["ein Gewerbegebiet", "Das liegt meist am Stadtrand."], ["eine Siedlung von 1970", "Dort sind die Straßen breit und geplant."]], "Der Ring folgt der alten Mauer."),
-			choice("c3", "Warum wuchsen Städte im 19. Jahrhundert so schnell?", "Viele zogen wegen der Arbeit in Fabriken her.", [["Es gab weniger Fabriken.", "Es wurden viel mehr."], ["Die Mauern wurden höher gebaut.", "Sie wurden oft abgerissen."]], "Diese Zeit heißt Industrialisierung."),
-			tap("t1", "Welche Orte waren *günstig* für eine neue Stadt?", ["Furt", "Kreuzung von Handelswegen", "Gipfel der Zugspitze", "Burg"], [0, 1, 3], "Auf dem Gipfel kommt kein Händler vorbei."),
-		],
-	},
+	practice: [
+		choice("c1", "Was liegt heute oft dort, wo die *Stadtmauer* stand?", "eine Ringstraße", [["ein Flughafen", "Der liegt weit draußen."], ["ein Stausee", "Die Mauer stand mitten in der Stadt."]], "Sie führt rund um die Altstadt.", "Denk an den hellen Ring."),
+		type("w1", "Womit wurde an der Isarbrücke in München ab 1158 gehandelt?", ["Salz", "mit Salz"], "Der Salzhandel machte die Stadt reich.", "Du streust es aufs Frühstücksei."),
+	],
+	bonus: [
+		choice(
+			"c3",
+			"Warum wuchsen Städte im 19. Jahrhundert so schnell?",
+			"Viele zogen wegen der Arbeit in Fabriken her.",
+			[["Immer mehr Familien zogen aus der Stadt ins Umland.", "Dieser Umzug verlagert das Wachstum nach draußen. Was zog die Menschen damals in die Stadt?"], ["Der Münchner Salzhandel über die neue Isarbrücke begann.", "Der Salzhandel an der Brücke begann schon 1158. Welche Arbeitsplätze entstanden im 19. Jahrhundert?"]],
+			"Die Fabriken boten viele Arbeitsplätze. Menschen vom Land zogen deshalb in die Städte, deren Einwohnerzahl schnell stieg.",
+		),
+		bonusTap(
+			"alter",
+			"Welche zwei Beobachtungen auf einem Stadtplan sprechen zusammen für einen mittelalterlichen Stadtkern?",
+			["enge, krumme Gassen", "Marktplatz mit Kirche und Rathaus", "große Fabrikhallen an der Bahn", "neue Wohnsiedlungen am Rand"],
+			[0, 1],
+			"Enge, krumme Gassen und der Marktplatz mit Kirche und Rathaus sind typische Spuren der mittelalterlichen Stadt. Fabrikhallen und neue Wohnsiedlungen gehören zu späteren Phasen.",
+			"Welche Gebäude und Wege findest du rund um den alten Markt?",
+		),
+	],
 	jobs: ["Woran erkennst du auf dem Stadtplan die mittelalterliche Altstadt?", "Erkläre am Beispiel München, wie Lage und Geschichte die Stadt wachsen ließen."],
 	starts: ["Die Altstadt erkenne ich …", "München entstand …", "Später kamen …"],
 	topic: "Eine Stadt wächst Ring um Ring",
@@ -389,17 +418,27 @@ const jobsOf: StudioLesson = {
 	],
 	tip: "Wer kann die teuerste Fläche der Stadt bezahlen?",
 	slips: ["Dort stehen sogar besonders hohe Häuser.", "Gerade dort treffen sich viele Linien."],
-	practice: {
-		1: [
-			choice("c1", "Warum liegen Fabriken oft am *Stadtrand*?", "Sie brauchen Platz und gute Verkehrswege.", [["Dort ist die Aussicht schöner.", "Darauf kommt es nicht an."], ["Dort ist der Boden am teuersten.", "Am teuersten ist er in der City."]], "Außerdem machen sie oft Lärm.", "Denk an die Lastwagen."),
-			tap("t1", "Was findest du in der *Innenstadt*?", ["Kaufhaus", "Rathaus", "Kuhweide", "Museum"], [0, 1, 3], "Kühe weiden auf dem Land.", "Eines passt aufs Dorf."),
-		],
-		2: [
-			choice("c2", "Um 22 Uhr ist die Fußgängerzone leer, im Wohngebiet brennt überall Licht. Warum?", "In der City arbeiten viele, aber nur wenige wohnen dort.", [["In der City gibt es keinen Strom.", "Schaufenster leuchten auch nachts."], ["Alle sind im Gewerbegebiet.", "Auch dort ist abends wenig los."]], "Jedes Viertel hat seine eigene Tageszeit."),
-			choice("c3", "Ein alter Park soll Parkplatz werden. Welche Funktion geht verloren?", "Erholung", [["Verwaltung", "Die sitzt im Rathaus."], ["Verkehr", "Der bekäme sogar mehr Platz."]], "Grünflächen kühlen außerdem die Stadt."),
-			tap("t2", "Welche Läden passen in die *Fußgängerzone*?", ["Schuhgeschäft", "Baustoffhandel mit Kies", "Buchladen", "Eisdiele"], [0, 2, 3], "Kies braucht viel Platz und Lastwagen."),
-		],
-	},
+	practice: [
+		choice("c1", "Warum liegen Fabriken oft am *Stadtrand*?", "Sie brauchen Platz und gute Verkehrswege.", [["Dort ist die Aussicht schöner.", "Darauf kommt es nicht an."], ["Dort ist der Boden am teuersten.", "Am teuersten ist er in der City."]], "Außerdem machen sie oft Lärm.", "Denk an die Lastwagen."),
+		tap("t1", "Was findest du in der *Innenstadt*?", ["Kaufhaus", "Rathaus", "Kuhweide", "Museum"], [0, 1, 3], "Kühe weiden auf dem Land.", "Eines passt aufs Dorf."),
+	],
+	bonus: [
+		choice(
+			"c3",
+			"Ein alter Park soll Parkplatz werden. Welche Funktion geht verloren?",
+			"Erholung",
+			[["Einkaufen", "Ein Park ist vor allem ein Ort zum Ausruhen. Wo kaufst du ein?"], ["Verkehr", "Parkplätze schaffen Platz für Autos. Welche Nutzung der Grünfläche fällt weg?"]],
+			"Die Erholung geht verloren. Auf einer Grünfläche kann man spazieren und ausruhen. Auf dem Parkplatz steht der Verkehr im Vordergrund.",
+		),
+		bonusTap(
+			"plan",
+			"Ein Viertel soll Raum für Wohnen und Erholung bieten. Welche zwei Vorhaben erfüllen zusammen genau diese beiden Aufgaben?",
+			["Wohnhäuser an einer ruhigen Straße", "Büros einer Bank", "eine Lagerhalle mit Gleisanschluss", "ein öffentlicher Sportplatz"],
+			[0, 3],
+			"Wohnhäuser dienen dem Wohnen, ein öffentlicher Sportplatz der Erholung. Bankbüros und Lagerhalle sind vor allem Arbeitsorte.",
+			"Stelle dir vor, wo Familien leben und wo sie ihre Freizeit verbringen können.",
+		),
+	],
 	jobs: ["Beschreibe die funktionale Gliederung einer Stadt von innen nach außen.", "Möbelhaus: Fußgängerzone oder Autobahn? Empfiehl und begründe."],
 	starts: ["In der Mitte liegt …", "Rundherum …", "Ich empfehle …, weil …"],
 	topic: "Jedes Viertel hat seine Aufgabe",
@@ -487,17 +526,27 @@ const outward: StudioLesson = {
 	],
 	tip: "Wohin zeigte der Pfeil am Anfang deiner Zeitreise?",
 	slips: ["Das wäre genau die andere Richtung.", "Beim Abreißen zieht niemand ins Umland."],
-	practice: {
-		1: [
-			choice("c1", "Was ist die *Kernstadt*?", "die Stadt selbst, ohne ihr Umland", [["das Dorf vor der Stadt", "Das gehört zum Umland."], ["ein Kraftwerk", "Mit Atomkernen hat sie nichts zu tun."]], "Aus ihr ziehen die Menschen ins Umland.", "Denk an den Kern eines Apfels."),
-			tap("t1", "Welche *Folgen* hat die Suburbanisierung?", ["mehr Pendler", "mehr Felder", "versiegelter Boden", "wachsende Dörfer"], [0, 2, 3], "Felder werden weniger.", "Schau auf das letzte Bild."),
-		],
-		2: [
-			choice("c2", "Die Stadt baut eine neue S-Bahn ins Umland. Was passiert wahrscheinlich?", "Noch mehr Menschen ziehen hinaus.", [["Alle ziehen in die Innenstadt.", "Der Weg hinaus wird ja leichter."], ["Die Dörfer werden kleiner.", "Sie werden für Familien attraktiver."]], "Gute Verbindungen sind ein Grund für den Umzug. Immerhin fahren weniger mit dem Auto."),
-			choice("c3", "Ein Einkaufszentrum öffnet auf der grünen Wiese. Wer verliert vielleicht?", "die Läden in der Innenstadt", [["die Autowerkstatt", "Mehr Autos bringen ihr eher Arbeit."], ["niemand", "Kunden können nur einmal einkaufen."]], "Kundschaft fährt lieber dorthin, wo sie leicht parkt."),
-			type("w1", "Wie heißt der Umzug von Menschen und Betrieben ins Umland?", ["Suburbanisierung"], "Suburbia ist das Umland einer Stadt."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist die *Kernstadt*?", "die Stadt selbst, ohne ihr Umland", [["das Dorf vor der Stadt", "Das gehört zum Umland."], ["ein Kraftwerk", "Mit Atomkernen hat sie nichts zu tun."]], "Aus ihr ziehen die Menschen ins Umland.", "Denk an den Kern eines Apfels."),
+		tap("t1", "Welche *Folgen* hat die Suburbanisierung?", ["mehr Pendler", "mehr Felder", "versiegelter Boden", "wachsende Dörfer"], [0, 2, 3], "Felder werden weniger.", "Schau auf das letzte Bild."),
+	],
+	bonus: [
+		choice(
+			"kunden",
+			"Nach der Eröffnung eines Einkaufszentrums am Stadtrand verkauft ein Schuhladen in der City weniger. Welche Beobachtung spricht dafür, dass Kunden abgewandert sind?",
+			"Frühere Stammkunden kaufen ihre Schuhe jetzt im neuen Zentrum.",
+			[["Die Stadt hat mehr Einwohner als früher.", "Die Einwohnerzahl sagt wenig darüber aus, wo jemand einkauft."], ["Im neuen Zentrum wurden zusätzliche Parkplätze gebaut.", "Parkplätze können Besucher anlocken. Wer hat tatsächlich das Geschäft gewechselt?"]],
+			"Wenn frühere Stammkunden ihre Schuhe im neuen Zentrum kaufen, fehlen genau diese Käufer dem Laden in der City. Die anderen Beobachtungen belegen keinen Wechsel.",
+		),
+		bonusTap(
+			"umzug",
+			"Eine Familie zieht aus der Stadt ins Umland. Welche zwei Gründe erklären, warum sie dort ein Haus bauen und ihren Arbeitsplatz in der Stadt behalten kann?",
+			["günstigeres Bauland", "mehr Staus auf der Strecke", "weniger freie Grundstücke im Umland", "eine S-Bahn in die Stadt"],
+			[0, 3],
+			"Günstigeres Bauland erleichtert den Hausbau. Mit der S-Bahn bleibt der Arbeitsplatz in der Stadt erreichbar. Staus und knappe Grundstücke wären Hindernisse.",
+			"Suche einen Vorteil für den Bau und einen für den Arbeitsweg.",
+		),
+	],
 	jobs: ["Erkläre die Suburbanisierung: Gründe und zwei Folgen.", "200 Häuser auf einem Acker: Was sagen Gemeinde, Landwirtin, Umweltschutz?"],
 	starts: ["Viele Familien ziehen …", "Im Umland wächst …", "Der Boden wird …"],
 	topic: "Die Stadt wächst ins Umland",
@@ -586,17 +635,26 @@ const daytime: StudioLesson = {
 	],
 	tip: "„Überschuss“ heißt: mehr, als man selbst braucht.",
 	slips: ["Es geht nicht um die Zahl der Einwohner.", "Das Alter spielt keine Rolle."],
-	practice: {
-		1: [
-			choice("c1", "Wer ist ein *Pendler*?", "Leonie fährt jeden Tag mit dem Bus zur Schule in die Kreisstadt.", [["Luis fährt einmal im Jahr ans Meer.", "Pendeln heißt: regelmäßig."], ["Kian geht zu Fuß in den Garten.", "Das ist kein Weg zu Arbeit oder Schule."]], "Pendler fahren regelmäßig hin und her.", "Achte auf „jeden Tag“."),
-			tap("t1", "Was bietet das *Umland* der Stadt?", ["Trinkwasser", "Erholung", "Universitätsklinik", "Lebensmittel"], [0, 1, 3], "Große Kliniken liegen in der Stadt.", "Eines findest du nur in großen Städten."),
-		],
-		2: [
-			choice("c2", "Eine Stadt hat ein Krankenhaus für 200 000 Menschen, aber nur 60 000 Einwohner. Was zeigt das?", "einen Bedeutungsüberschuss", [["einen Rechenfehler", "Es kommen auch Menschen aus dem Umland."], ["dass die Stadt zu klein ist", "Sie versorgt das Umland mit."]], "Das Krankenhaus ist auch für das Umland da."),
-			choice("c3", "Um 7 Uhr ist die Straße in die Stadt voll, die Gegenrichtung fast leer. Und um 17 Uhr?", "Dann ist es umgekehrt.", [["Dann ist es genauso.", "Alle fahren wieder nach Hause."], ["Dann ist gar kein Verkehr.", "Am späten Nachmittag ist Berufsverkehr."]], "Die Pendlerströme drehen sich um."),
-			type("w1", "Wie nennt man eine Stadt mit großem Bedeutungsüberschuss? Einen zentralen …", ["Ort", "zentralen Ort", "zentraler Ort"], "Sie versorgt auch ihr Umland."),
-		],
-	},
+	practice: [
+		choice("c1", "Wer ist ein *Pendler*?", "Leonie fährt jeden Tag mit dem Bus zur Schule in die Kreisstadt.", [["Luis fährt einmal im Jahr ans Meer.", "Pendeln heißt: regelmäßig."], ["Kian geht zu Fuß in den Garten.", "Das ist kein Weg zu Arbeit oder Schule."]], "Pendler fahren regelmäßig hin und her.", "Achte auf „jeden Tag“."),
+		tap("t1", "Was bietet das *Umland* der Stadt?", ["Trinkwasser", "Erholung", "Universitätsklinik", "Lebensmittel"], [0, 1, 3], "Große Kliniken liegen in der Stadt.", "Eines findest du nur in großen Städten."),
+	],
+	bonus: [
+		bonusType(
+			"klinik",
+			"Eine Klinik versorgt 200 000 Menschen. Alle 60 000 Einwohner der Stadt gehören dazu. Wie viele versorgte Menschen wohnen außerhalb der Stadt?",
+			["140000", "140 000"],
+			"Die Stadtbewohner sind in der Gesamtzahl schon enthalten. 200 000 minus 60 000 ergibt 140 000 Menschen aus dem Umland und anderen Orten.",
+			"Ziehe die Zahl der Stadtbewohner von der Gesamtzahl ab.",
+		),
+		choice(
+			"gegenstrom",
+			"Mira wohnt im Dorf und arbeitet in der Stadt. Tim wohnt in der Stadt und arbeitet im Dorf. Beide fahren morgens zur Arbeit. Was folgt daraus?",
+			"Morgens gibt es Fahrten in beide Richtungen.",
+			[["Beide müssen morgens in die Stadt fahren.", "Prüfe Tims Arbeitsort. Wohin fährt er von seiner Wohnung aus?"], ["Die Straßen sind in beiden Richtungen gleich voll.", "Zwei Beispiele zeigen mögliche Fahrtrichtungen. Sagen sie etwas über die Zahl aller Fahrzeuge?"]],
+			"Mira fährt morgens in die Stadt, Tim ins Dorf. Es gibt also Fahrten in beide Richtungen. Aus zwei Wegen lässt sich die Stärke des Verkehrs nicht ablesen.",
+		),
+	],
 	jobs: ["Erkläre Stadt und Umland mit dem Begriff „Bedeutungsüberschuss“.", "Jeden Morgen Stau: Entwickle zwei Vorschläge und bewerte sie."],
 	starts: ["Die Stadt bietet …", "Das Umland gibt …", "Gegen den Stau …"],
 	topic: "Ein Tag mit den Pendlern",
@@ -679,17 +737,27 @@ const find: StudioLesson = {
 	],
 	tip: "Was stimmt auf dem Netzplan nicht mit der Wirklichkeit überein?",
 	slips: ["Umstiege zeigt er gerade besonders gut.", "Die Reihenfolge stimmt immer."],
-	practice: {
-		1: [
-			choice("c1", "Was erklärt die *Legende*?", "die Zeichen auf dem Plan", [["die Sagen der Stadt", "Hier ist die Kartenlegende gemeint."], ["die Fahrzeiten der Busse", "Die stehen im Fahrplan."]], "Zum Beispiel: Kreuz für Kirche.", "Sie steht am Rand der Karte."),
-			type("w1", "Im Verzeichnis steht „Ringstraße D2“. Welcher Buchstabe gehört zum Planquadrat?", ["D"], "D ist die Spalte, 2 die Zeile.", "Der Buchstabe steht vor der Zahl."),
-		],
-		2: [
-			choice("c2", "Auf dem Netzplan liegen zwei Haltestellen 2 cm auseinander. Wie weit ist es zu Fuß?", "Das lässt sich so nicht sagen.", [["genau 2 km", "Der Netzplan hat keinen Maßstab."], ["2 Minuten", "Abstände im Netzplan täuschen."]], "Nimm für Entfernungen den Stadtplan."),
-			choice("c3", "Du gehst vom Rathaus (C2) zum Museum (B1). In welche Richtung ungefähr?", "nach Nordwesten", [["nach Südosten", "Das wäre der Rückweg."], ["nach Osten", "Osten ist auf dem Plan rechts."]], "Ein Quadrat nach links und eins nach oben."),
-			tap("t1", "Was gehört in eine gute *Wegbeschreibung*?", ["Straßennamen", "Himmelsrichtungen", "auffällige Gebäude", "das Wetter von gestern"], [0, 1, 2], "So findet auch jemand Fremdes hin."),
-		],
-	},
+	practice: [
+		choice("c1", "Was erklärt die *Legende*?", "die Zeichen auf dem Plan", [["die Sagen der Stadt", "Hier ist die Kartenlegende gemeint."], ["die Fahrzeiten der Busse", "Die stehen im Fahrplan."]], "Zum Beispiel: Kreuz für Kirche.", "Sie steht am Rand der Karte."),
+		type("w1", "Im Verzeichnis steht „Ringstraße D2“. Welcher Buchstabe gehört zum Planquadrat?", ["D"], "D ist die Spalte, 2 die Zeile.", "Der Buchstabe steht vor der Zahl."),
+	],
+	bonus: [
+		{ ...bonusType(
+			"umstieg",
+			"Die blaue Linie fährt vom Markt über den Park zum See, die rote vom Bahnhof über den Park zur Schule. Wo musst du vom Markt zur Schule umsteigen?",
+			["Park", "am Park", "im Park", "beim Park", "Haltestelle Park"],
+			"Am Markt fährt die blaue Linie. Nur die rote fährt zur Schule. Beide halten am Park, dort kannst du umsteigen.",
+			"Suche die Haltestelle, die in beiden Linien vorkommt.",
+		), diagram: network },
+		bonusTap(
+			"weg",
+			"Deine Freundin will vom Bahnhof zur Kirche. Welche zwei Angaben beschreiben den Weg eindeutig, auch wenn sie in die andere Richtung schaut als du?",
+			["die Bahnhofstraße bis zur ersten Kreuzung nehmen", "die Straße links von mir nehmen", "ab der Kreuzung nach Westen zum Kirchturm gehen", "dort in meine Richtung abbiegen"],
+			[0, 2],
+			"Die Bahnhofstraße bis zur ersten Kreuzung und dann Westen zum Kirchturm legen Weg und Richtung fest. Beide Angaben bleiben beim Umdrehen gleich. „Links von mir“ hängt vom Standpunkt ab.",
+			"Welche Hinweise kann jemand auf dem Plan finden, ohne dich zu sehen?",
+		),
+	],
 	jobs: ["Beschreibe mit einem Stadtplan den Weg vom Bahnhof zu einem Museum.", "Vom Hauptbahnhof zum Deutschen Museum: Wozu brauchst du beide Pläne?"],
 	starts: ["Vom Bahnhof gehst du nach …", "Der Netzplan zeigt …", "Der Stadtplan hilft …"],
 	topic: "Mit E3 zum Bahnhof",
@@ -783,17 +851,26 @@ const mapped: StudioLesson = {
 	],
 	tip: "Was war beim Brotladen oben, was unten?",
 	slips: ["Oben wird meistens gewohnt.", "Das Erdgeschoss siehst du am besten."],
-	practice: {
-		1: [
-			choice("c1", "Was ist eine *Leitfrage*?", "die Frage, die deine Karte beantworten soll", [["die Frage nach dem Weg", "Gemeint ist die Forschungsfrage."], ["die letzte Frage im Test", "Sie steht ganz am Anfang."]], "Mit ihr fängt jede Kartierung an.", "Sie leitet dich durch die Arbeit."),
-			type("w1", "Welche Farbe bekommt in unserer Legende ein leerer Laden?", ["Grau", "grau"], "Grau steht für Leerstand.", "Es ist die unauffälligste Farbe."),
-		],
-		2: [
-			choice("c2", "In einem Haus ist unten eine Bäckerei, oben wohnt eine Familie. Du malst alles rot. Was geht verloren?", "dass oben gewohnt wird", [["dass unten verkauft wird", "Rot zeigt das ja gerade."], ["die Hausnummer", "Sie hat mit der Farbe nichts zu tun."]], "Darum trägst du die Geschosse getrennt ein."),
-			choice("c3", "Voriges Jahr war 1 Laden leer, jetzt sind es 6 von 20. Was könnte das bedeuten?", "Die Straße verliert als Einkaufsstraße an Bedeutung.", [["Die Straße wird beliebter.", "Dann stünden weniger Läden leer."], ["Es wurde falsch gemalt.", "Prüfen ist gut, aber die Zahl fällt auf."]], "Jetzt lohnt sich die Frage nach dem Warum."),
-			tap("t1", "Was brauchst du *vor* dem Rundgang?", ["Leitfrage", "Grundkarte", "fertiges Diagramm", "Farblegende"], [0, 1, 3], "Das Diagramm entsteht erst nach dem Auszählen."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist eine *Leitfrage*?", "die Frage, die deine Karte beantworten soll", [["die Frage nach dem Weg", "Gemeint ist die Forschungsfrage."], ["die letzte Frage im Test", "Sie steht ganz am Anfang."]], "Mit ihr fängt jede Kartierung an.", "Sie leitet dich durch die Arbeit."),
+		type("w1", "Welche Farbe bekommt in unserer Legende ein leerer Laden?", ["Grau", "grau"], "Grau steht für Leerstand.", "Es ist die unauffälligste Farbe."),
+	],
+	bonus: [
+		bonusType(
+			"leerstand",
+			"Ihr kartiert dieselben 20 Ladenräume zweimal. Erst steht einer leer, später sind es sechs. Um wie viele Räume ist der Leerstand gestiegen?",
+			["5", "fünf", "5 Räume", "5 Läden"],
+			"Sechs Räume stehen jetzt leer, einer war es schon vorher. Die Zahl der leeren Räume ist also um 6 minus 1, das heißt um 5 gestiegen.",
+			"Vergleiche die beiden Leerstandszahlen. Die Gesamtzahl der Ladenräume bleibt gleich.",
+		),
+		choice(
+			"vergleich",
+			"Zwei Gruppen wollen ihre Kartierungen vergleichen. Gruppe A nutzt Rot für Geschäfte, Gruppe B für Wohnungen. Was müssen sie vor dem Zusammenzählen tun?",
+			"Beide Karten mit derselben Legende neu kennzeichnen.",
+			[["Alle roten Flächen direkt als Geschäfte zählen.", "Was bedeutet Rot in der zweiten Gruppe? Prüft, ob ihr dabei dasselbe zählt."], ["Nur die Überschriften der Karten angleichen.", "Der Titel ändert die Bedeutung der Farben nicht. Welche Zeichenerklärung muss übereinstimmen?"]],
+			"Mit einer gemeinsamen Legende kennzeichnen beide Gruppen gleiche Nutzungen gleich. Erst dann lassen sich die Geschäfte und Wohnungen getrennt zusammenzählen.",
+		),
+	],
 	jobs: ["Wie bereitest du eine Kartierung deiner Hauptstraße vor und wertest sie aus?", "8 Läden, 3 Cafés, 4 Dienste, 2 Wohnungen, 3 leer: eine lebendige Einkaufsstraße?"],
 	starts: ["Unsere Leitfrage lautet …", "Im Erdgeschoss …", "Daraus schließe ich …"],
 	topic: "Eine Straße bekommt Farbe",
@@ -878,17 +955,27 @@ const rebuild: StudioLesson = {
 	],
 	tip: "Was wurde besser, als du auf „begrünt“ gestellt hast?",
 	slips: ["Bäume brauchen selbst Platz.", "Im Sommer bleibt es unter einem grünen Dach kühler."],
-	practice: {
-		1: [
-			tap("t1", "Was macht eine Stadt *nachhaltiger*?", ["mehr Radwege", "grüne Dächer", "mehr Asphalt", "gute Busse"], [0, 1, 3], "Asphalt heizt sich auf und lässt kein Wasser durch.", "Eines macht den Sommer heißer."),
-			choice("c1", "Was heißt *barrierefrei*?", "Alle kommen ohne Hindernisse hin, auch mit Rollstuhl.", [["Es gibt keine Zäune um den Park.", "Es geht um Stufen und Hindernisse für Menschen."], ["Autos dürfen überall fahren.", "Es geht um Menschen, nicht um Autos."]], "Das hilft auch Kinderwagen und Rollkoffern.", "Denk an Stufen und Rampen."),
-		],
-		2: [
-			choice("c2", "Die Stadt braucht 500 Wohnungen. Welcher Bauplatz ist am nachhaltigsten?", "ein altes Bahngelände in der Stadt", [["ein Acker am Stadtrand", "Dann geht fruchtbarer Boden verloren."], ["der Stadtpark", "Er kühlt die Stadt und dient der Erholung."]], "So wird kein neuer Boden versiegelt, und die Wege bleiben kurz."),
-			choice("c3", "Nach einem Wolkenbruch laufen Keller voll. Was hilft auf lange Sicht?", "mehr Grünflächen, in denen Regen versickert", [["mehr Parkplätze", "Auf Asphalt versickert nichts."], ["Bäume fällen", "Sie halten Regen zurück."]], "Boden und Pflanzen speichern Regenwasser."),
-			tap("t2", "Was macht die Wege in einem Viertel *kürzer*?", ["Laden im Erdgeschoss", "Einkaufszentrum an der Autobahn", "Schule um die Ecke"], [0, 2], "Kurze Wege gehst du zu Fuß, ganz ohne Abgase."),
-		],
-	},
+	practice: [
+		tap("t1", "Was macht eine Stadt *nachhaltiger*?", ["mehr Radwege", "grüne Dächer", "mehr Asphalt", "gute Busse"], [0, 1, 3], "Asphalt heizt sich auf und lässt kein Wasser durch.", "Eines macht den Sommer heißer."),
+		choice("c1", "Was heißt *barrierefrei*?", "Alle kommen ohne Hindernisse hin, auch mit Rollstuhl.", [["Es gibt keine Zäune um den Park.", "Es geht um Stufen und Hindernisse für Menschen."], ["Autos dürfen überall fahren.", "Es geht um Menschen, nicht um Autos."]], "Das hilft auch Kinderwagen und Rollkoffern.", "Denk an Stufen und Rampen."),
+	],
+	bonus: [
+		choice(
+			"bauen",
+			"Jeder von drei Bauplätzen reicht für 500 Wohnungen. Die Stadt möchte Freiflächen erhalten und den Bahnhof zu Fuß erreichbar machen. Welcher Plan erfüllt beides?",
+			"eine alte Fabrik am Bahnhof durch Wohnungen ersetzen",
+			[["auf einem Weizenfeld neben dem Bahnhof bauen", "Der Bahnweg ist kurz. Welche freie Fläche ginge verloren?"], ["ein altes Fabrikgelände 8 km vom nächsten Bahnhof nutzen", "Die Stadt nutzt eine alte Fläche. Wie weit wäre der tägliche Fußweg zum Zug?"]],
+			"Auf dem alten Fabrikgelände am Bahnhof entsteht Wohnraum auf bereits genutztem Boden. Freiflächen bleiben erhalten und der Fußweg zum Zug ist kurz.",
+		),
+		bonusTap(
+			"alltag",
+			"Ein Viertel soll kürzere Alltagswege bekommen, ohne dass jemand umziehen muss. Welche zwei Vorschläge bringen wichtige Ziele näher zu den Wohnungen?",
+			["die nächste Schule ins Nachbardorf verlegen", "einen Laden im Erdgeschoss eröffnen", "eine Arztpraxis im Viertel einrichten", "alle Geschäfte am Stadtrand bündeln"],
+			[1, 2],
+			"Der Laden im Erdgeschoss und die Arztpraxis im Viertel bringen Einkaufen und Versorgung zu den Wohnungen. Dadurch werden die Wege kürzer. Ziele am Stadtrand oder im Nachbardorf liegen dagegen weiter weg.",
+			"Welche Vorschläge mischen Wohnen und Versorgung am selben Ort?",
+		),
+	],
 	jobs: ["Nenne drei Maßnahmen für eine nachhaltige Stadt. Was bringt jede?", "Entwirf „Unsere Straße 2040“. Wer könnte dagegen sein?"],
 	starts: ["In meiner Straße …", "Bäume helfen, weil …", "Dagegen könnte … sein, weil …"],
 	topic: "Eine Straße wird umgebaut",

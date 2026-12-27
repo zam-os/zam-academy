@@ -1,8 +1,9 @@
 // Lernbereich 1: the tools of geography, from three kinds of map to the brook.
+import { atlasGrid, mapKeys } from "../scenes/bonus";
 import { ATLAS_TOWNS, atlas, field } from "../scenes/place";
 import { axis, bars, brook, column, kinds, photo, rain, sheet } from "../scenes/tools";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, place, spot, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mark, place, spot, tap, tune, type } from "./make";
 
 const KIND: Control = { id: "k", label: "Kartenart", stops: ["topografisch", "physisch", "thematisch"] };
 const threeMaps: StudioLesson = {
@@ -87,17 +88,27 @@ const threeMaps: StudioLesson = {
 	],
 	tip: "Bei welcher Karte bedeuten die Farben „tief“ und „hoch“?",
 	slips: ["Sie zeigt, wo viele Menschen wohnen, nicht wie hoch das Land liegt.", "Er zeigt Straßen und Gebäude einer Stadt, aber keine Gebirge in ganz Deutschland."],
-	practice: {
-		1: [
-			tap("t1", "Was findest du auf einer *topografischen* Karte?", ["Feldwege", "Höhenlinien", "Niederschlag im Jahr", "einzelne Höfe"], [0, 1, 3], "Der Niederschlag ist ein Thema: Dafür gibt es eine thematische Karte.", "Suche nach Einzelheiten der Landschaft."),
-			type("w1", "Auf der physischen Karte ist Brandenburg grün. Liegt es hoch oder tief?", ["tief", "es liegt tief"], "Grün steht auf der physischen Karte für Tiefland.", "Welche Farbe haben hohe Gebirge?"),
-		],
-		2: [
-			choice("c1", "Ihr plant eine Radtour durchs Altmühltal. Welche Karte zeigt euch die Radwege am besten?", "eine topografische Karte", [["eine physische Deutschlandkarte", "Darauf ist kein einziger Radweg zu sehen."], ["eine Karte der Bevölkerungsdichte", "Sie zeigt nur, wo viele Menschen wohnen."]], "Wege und Straßen gehören zu den Einzelheiten einer topografischen Karte."),
-			choice("c2", "Auf einer Karte ist das Allgäu grün, der Gäuboden gelb. Titel: „Landwirtschaft in Bayern“. Was heißt Grün hier wohl?", "Wiesen und Weiden", [["tiefes Land", "Das gilt nur auf physischen Karten."], ["Wald und Naturschutz", "Der Titel sagt: Es geht um Landwirtschaft."]], "Der Titel nennt das Thema. Die Legende bestätigt es dir."),
-			tap("t2", "Welche Karten sind *thematisch*?", ["Klima in Europa", "Wanderkarte 1 : 25 000", "Tourismus in den Alpen", "physische Weltkarte"], [0, 2], "Klima und Tourismus sind Themen."),
-		],
-	},
+	practice: [
+		tap("t1", "Was findest du auf einer *topografischen* Karte?", ["Feldwege", "Höhenlinien", "Niederschlag im Jahr", "einzelne Höfe"], [0, 1, 3], "Der Niederschlag ist ein Thema: Dafür gibt es eine thematische Karte.", "Suche nach Einzelheiten der Landschaft."),
+		type("w1", "Auf der physischen Karte ist Brandenburg grün. Liegt es hoch oder tief?", ["tief", "es liegt tief"], "Grün steht auf der physischen Karte für Tiefland.", "Welche Farbe haben hohe Gebirge?"),
+	],
+	bonus: [
+		{ ...choice(
+			"kartenpaar",
+			"Ein Gebiet ist auf Karte A gelb und auf Karte B grün. Was verraten beide Legenden zusammen?",
+			"hoch gelegen und bewaldet",
+			[["tief gelegen und bewaldet", "Lies die Höhe auf Karte A ab. Grün auf B zeigt die Nutzung."], ["hoch gelegen und als Grünland genutzt", "In der Legende von B hat Grünland ein gelbes Zeichen."]],
+			"Gelb auf der Höhenkarte A bedeutet hohes Land. Grün auf der Nutzungskarte B steht für Wald. Das Gebiet liegt also hoch und ist bewaldet.",
+		), diagram: mapKeys },
+		bonusTap(
+			"belege",
+			"Eine Karte zeigt Städte, Flüsse und farbige Flächen. Welche zwei Legenden würden sie eindeutig als *thematische* Karte ausweisen?",
+			["Farben für Getreidearten", "Farben für die Zahl der Gäste", "Linien für Höhenstufen", "Kreise für größere Städte"],
+			[0, 1],
+			"Getreidearten zeigen Landwirtschaft, Gästezahlen zeigen Tourismus. Jede dieser Legenden nennt ein eigenes Thema. Höhen und Städte findest du auch auf physischen Karten.",
+			"Welche Zeichen stellen ein bestimmtes Thema neben den Formen der Landschaft dar?",
+		),
+	],
 	jobs: ["Woran erkennst du die drei Kartenarten? Nenne zu jeder ein Beispiel.", "Radtour im Altmühltal mit Museum: Welche Karte hilft bei welcher Frage?"],
 	starts: ["Eine topografische Karte zeigt …", "Auf der physischen Karte bedeuten die Farben …", "Eine thematische Karte …"],
 	topic: "Drei Kartenarten für drei Fragen",
@@ -185,17 +196,26 @@ const book: StudioLesson = {
 	],
 	tip: "Der Buchstabe gehört zu einer Spalte, die Zahl zu einer Zeile.",
 	slips: ["Die Auflage steht vorne im Atlas, nie hinter einem Ortsnamen.", "Einwohner nennt das Register nicht. Die Legende zeigt sie mit Kreisen."],
-	practice: {
-		1: [
-			choice("c1", "Wo suchst du „Zugspitze“ nach dem Alphabet?", "im Register", [["im Inhaltsverzeichnis", "Dort stehen Karten, keine einzelnen Namen."], ["in der Legende", "Sie erklärt Zeichen."]], "Das Register ist ein Wörterbuch für Orte, Berge und Flüsse.", "Es steht ganz hinten."),
-			type("w1", "Im Register steht „Kempten 21 C8“. Auf welcher Seite schlägst du auf?", ["21", "Seite 21"], "Zuerst kommt die Seite, dann das Planquadrat.", "Das Planquadrat hat einen Buchstaben."),
-		],
-		2: [
-			choice("c2", "Du findest viele Einträge für „Neustadt“. Wie findest du den richtigen?", "Ich achte auf Zusätze wie „an der Aisch“ und prüfe die Nachbarorte.", [["Ich nehme den ersten Eintrag.", "Das kann ein ganz anderes Neustadt sein."], ["Ich nehme die größte Seitenzahl.", "Die Seitenzahl verrät nicht, welches gemeint ist."]], "Der Zusatz oder die Nachbarorte unterscheiden gleiche Namen."),
-			choice("c3", "Neben einem Dreieck steht 2962. Was liest du ab?", "einen Berg, 2962 m hoch", [["eine Stadt mit 2962 Einwohnern", "Städte haben Kreise oder Quadrate."], ["einen Ort auf Seite 2962", "So viele Seiten hat kein Schulatlas."]], "Dreieck mit Zahl: Berg mit Höhe in Metern."),
-			tap("t1", "Was steht im *Inhaltsverzeichnis*?", ["Karten von Bayern", "alle Dörfer von A bis Z", "Karten zum Klima", "das Planquadrat von Passau"], [0, 2], "Das Inhaltsverzeichnis ordnet Karten nach Räumen und Themen."),
-		],
-	},
+	practice: [
+		choice("c1", "Wo suchst du „Zugspitze“ nach dem Alphabet?", "im Register", [["im Inhaltsverzeichnis", "Dort stehen Karten, keine einzelnen Namen."], ["in der Legende", "Sie erklärt Zeichen."]], "Das Register ist ein Wörterbuch für Orte, Berge und Flüsse.", "Es steht ganz hinten."),
+		type("w1", "Im Register steht „Kempten 21 C8“. Auf welcher Seite schlägst du auf?", ["21", "Seite 21"], "Zuerst kommt die Seite, dann das Planquadrat.", "Das Planquadrat hat einen Buchstaben."),
+	],
+	bonus: [
+		{ ...bonusType(
+			"see",
+			"Der Bergsee liegt in B2. Die Hütte liegt zwei Spalten nach rechts und eine Zeile tiefer. Wie heißt ihr Planquadrat?",
+			["D3", "D 3"],
+			"Zwei Spalten von B nach rechts führen über C zu D. Eine Zeile unter 2 liegt 3. Die Hütte steht in D3.",
+			"Geh zuerst waagrecht zum neuen Buchstaben, dann senkrecht zur neuen Zahl.",
+		), diagram: atlasGrid },
+		choice(
+			"c2",
+			"Du findest viele Einträge für „Neustadt“. Wie findest du den richtigen?",
+			"Ich achte auf Zusätze wie „an der Aisch“ und prüfe die Nachbarorte.",
+			[["Ich nehme die Seite mit dem größten Stadtkreis.", "Die Kreisgröße verrät die Größe einer Stadt. Gesucht ist ein bestimmter Ort."], ["Ich nehme das erste Neustadt im Alphabet.", "Das Alphabet ordnet die Namen. Mehrere Orte können denselben Namen haben."]],
+			"Ein Zusatz wie „an der Aisch“ grenzt den Namen ein. Ein Vergleich der Nachbarorte auf der Karte bestätigt, ob es das gesuchte Neustadt ist.",
+		),
+	],
 	jobs: ["Du suchst die Zugspitze und ihre Höhe. Beschreibe jeden Schritt.", "Im Register steht oft „Neustadt“. Wie findest du das richtige?"],
 	starts: ["Zuerst schlage ich …", "Dann suche ich das Planquadrat …", "Neben dem Dreieck steht …"],
 	topic: "Orte im Atlas schnell finden",
@@ -282,17 +302,26 @@ const reading: StudioLesson = {
 	],
 	tip: "Ohne diese Angaben weißt du nicht, was die Säulen bedeuten.",
 	slips: ["Der höchste Wert kommt erst beim Auswerten dran.", "Farben sagen erst etwas, wenn du das Thema kennst."],
-	practice: {
-		1: [
-			tap("t1", "Was gehört zum *Beschreiben*?", ["Titel", "Einheit", "Ursache", "Zeitraum"], [0, 1, 3], "Die Ursache gehört zum Erklären.", "Was steht schon auf dem Blatt?"),
-			choice("c1", "Wie beschreibst du ein Landschaftsfoto geordnet?", "vom Vordergrund zum Hintergrund", [["vom hellsten zum dunkelsten Punkt", "Dabei springst du im Bild hin und her."], ["nur das Schönste", "Dann fehlt vieles."]], "So hat deine Beschreibung eine klare Reihenfolge.", "Denk an vorn und hinten."),
-		],
-		2: [
-			type("w1", "Mo 3, Di 0, Mi 11, Do 6, Fr 2 mm: Wie viel Millimeter fielen in der ganzen Schulwoche?", ["22", "22 mm"], "3 + 0 + 11 + 6 + 2 = 22 mm."),
-			choice("c2", "Welcher Satz *erklärt* etwas?", "Vermutlich brachte ein Regengebiet am Mittwoch so viel Wasser.", [["Am Mittwoch fielen 11 mm.", "Das ist ein abgelesener Wert."], ["Die Einheit ist Millimeter.", "Das beschreibt das Diagramm."]], "Erklären heißt: einen Grund nennen."),
-			tap("t2", "Du liest einen Sachtext zum zweiten Mal. Was tust du jetzt?", ["Schlüsselwörter markieren", "alles anmalen", "Überschriften zu den Absätzen schreiben"], [0, 2], "Wer alles markiert, hat nichts hervorgehoben."),
-		],
-	},
+	practice: [
+		tap("t1", "Was gehört zum *Beschreiben*?", ["Titel", "Einheit", "Ursache", "Zeitraum"], [0, 1, 3], "Die Ursache gehört zum Erklären.", "Was steht schon auf dem Blatt?"),
+		choice("c1", "Wie beschreibst du ein Landschaftsfoto geordnet?", "vom Vordergrund zum Hintergrund", [["vom hellsten zum dunkelsten Punkt", "Dabei springst du im Bild hin und her."], ["nur das Schönste", "Dann fehlt vieles."]], "So hat deine Beschreibung eine klare Reihenfolge.", "Denk an vorn und hinten."),
+	],
+	bonus: [
+		bonusType(
+			"w1",
+			"Mo 3, Di 0, Mi 11, Do 6, Fr 2 mm: Wie viel Millimeter fielen in der ganzen Schulwoche?",
+			["22", "22 mm"],
+			"Für die ganze Woche zählst du die Tagesmengen zusammen. 3 + 0 + 11 + 6 + 2 ergibt 22 mm.",
+			"Auch die Tage vor und nach dem stärksten Regen zählen zur Wochensumme.",
+		),
+		choice(
+			"c2",
+			"Welcher Satz *erklärt* etwas?",
+			"Vermutlich brachte ein Regengebiet am Mittwoch so viel Wasser.",
+			[["Am Mittwoch fielen 11 mm, am Donnerstag nur 6 mm.", "Der Vergleich wertet aus. Welcher Satz nennt einen möglichen Grund?"], ["Am Mittwoch war die Regenmenge am größten.", "Das ist ein Höchstwert. Was könnte ihn verursacht haben?"]],
+			"„Vermutlich brachte ein Regengebiet am Mittwoch so viel Wasser“ nennt eine mögliche Ursache. Der höchste Wert allein sagt noch nichts über den Grund.",
+		),
+	],
 	jobs: ["Werte das Regen-Diagramm in drei Schritten aus.", "Zeitung: „Es hat jeden Tag geregnet.“ Prüfe das mit den Messwerten."],
 	starts: ["Das Diagramm zeigt …", "Am meisten Niederschlag …", "Vermutlich …"],
 	topic: "Diagramme, Tabellen und Bilder verstehen",
@@ -380,17 +409,27 @@ const drawing: StudioLesson = {
 	],
 	tip: "Wie oft passen 2 mm in 6 mm?",
 	slips: ["Dann stünde 1 cm für 1 mm.", "Hier wurde mal 2 gerechnet statt geteilt durch 2."],
-	practice: {
-		1: [
-			choice("c1", "Wonach richtest du die Einteilung der Achse?", "nach dem größten Wert", [["nach dem kleinsten Wert", "Dann passt der größte vielleicht nicht aufs Blatt."], ["nach dem Datum", "Das Datum hat mit der Höhe nichts zu tun."]], "Der größte Wert muss noch gut auf das Blatt passen.", "Welche Säule könnte oben herausragen?"),
-			tap("t1", "Was gehört an ein Säulendiagramm?", ["Überschrift", "Einheit", "Lieblingsfarbe", "beschriftete Achsen"], [0, 1, 3], "Diese drei Angaben machen es verständlich.", "Eine Sache ist nur Schmuck."),
-		],
-		2: [
-			choice("c2", "Du vergleichst Zugspitze, Watzmann, Feldberg, Großer Arber und Brocken. Warum passen Balken gut?", "Neben Balken ist Platz für die langen Namen.", [["Balken zeigen größere Werte.", "Beide Formen können alle Werte zeigen."], ["Berge sind breiter als hoch.", "Es geht um die Zahlen, nicht um die Form."]], "Lange Beschriftungen stehen bequem links neben den Balken."),
-			type("w1", "1 cm steht für 500 m. Wie viele Zentimeter lang wird der Balken für einen 1500 m hohen Berg?", ["3", "3 cm", "drei"], "1500 : 500 = 3. Der Balken wird 3 cm lang."),
-			choice("c3", "Deine Werte reichen bis 40 mm, das Blatt ist 10 cm hoch. Welche Einteilung passt?", "1 cm für 5 mm", [["1 cm für 1 mm", "Dann bräuchtest du 40 cm."], ["1 cm für 40 mm", "Dann wäre die größte Säule nur 1 cm hoch."]], "40 : 5 = 8 cm. Das passt gut auf 10 cm."),
-		],
-	},
+	practice: [
+		choice("c1", "Wonach richtest du die Einteilung der Achse?", "nach dem größten Wert", [["nach dem kleinsten Wert", "Dann passt der größte vielleicht nicht aufs Blatt."], ["nach dem Datum", "Das Datum hat mit der Höhe nichts zu tun."]], "Der größte Wert muss noch gut auf das Blatt passen.", "Welche Säule könnte oben herausragen?"),
+		tap("t1", "Was gehört an ein Säulendiagramm?", ["Überschrift", "Einheit", "Lieblingsfarbe", "beschriftete Achsen"], [0, 1, 3], "Diese drei Angaben machen es verständlich.", "Eine Sache ist nur Schmuck."),
+	],
+	bonus: [
+		bonusTap(
+			"vergleich",
+			"Zwei Diagramme zeigen Regenmengen. Bei A bedeutet 1 cm genau 2 mm Regen, bei B genau 4 mm. Welche zwei Aussagen stimmen bei 3 cm Höhe?",
+			["B zeigt doppelt so viel Regen wie A.", "Beide zeigen dieselbe Regenmenge.", "A zeigt 6 mm und B zeigt 12 mm.", "A zeigt doppelt so viel Regen wie B."],
+			[0, 2],
+			"Bei A sind es 3 mal 2, also 6 mm. Bei B sind es 3 mal 4, also 12 mm. B zeigt trotz gleicher Säulenhöhe doppelt so viel Regen wie A.",
+			"Vergleiche die Skalen der beiden Blätter. Was bedeutet dieselbe Höhe jeweils?",
+		),
+		choice(
+			"c2",
+			"Du vergleichst Zugspitze, Watzmann, Feldberg, Großer Arber und Brocken. Warum passen Balken gut?",
+			"Neben Balken ist Platz für die langen Namen.",
+			[["Balken brauchen keine beschriftete Achse.", "Auch ein liegender Balken braucht eine Skala mit Einheit."], ["Nur bei Balken darf die Achse in großen Schritten zählen.", "Die Schritte hängen bei beiden Formen vom größten Wert ab."]],
+			"Bei waagrechten Balken ist links neben jedem Balken Platz für den langen Bergnamen. Unter schmalen Säulen würden die Namen leicht aneinanderstoßen.",
+		),
+	],
 	jobs: ["Mo 8, Di 10, Mi 7, Do 5, Fr 9 °C: Wie machst du daraus ein Säulendiagramm?", "Fünf Berge vergleichen: Säulen oder Balken? Begründe und wähle eine Einteilung."],
 	starts: ["Zuerst lege ich eine Tabelle …", "Der größte Wert ist …", "1 cm steht für …"],
 	topic: "Eigene Messwerte sauber zeichnen",
@@ -475,17 +514,27 @@ const outside: StudioLesson = {
 	],
 	tip: "Ohne sie wüsstet ihr nicht, was ihr messen sollt.",
 	slips: ["Fotografiert wird erst draußen, beim Durchführen.", "Die Präsentation kommt ganz am Ende."],
-	practice: {
-		1: [
-			choice("c1", "Was schreibst du zu *jeder* Beobachtung dazu?", "Ort und Uhrzeit", [["deine Schuhgröße", "Sie ist für die Auswertung egal."], ["die Hausaufgabe", "Sie gehört nicht ins Protokoll."]], "Nur so könnt ihr Beobachtungen vergleichen.", "Wo war es? Wann war es?"),
-			tap("t1", "Was sind gute *Regeln* für einen Unterrichtsgang?", ["zusammenbleiben", "über Privatgrund abkürzen", "auf den Verkehr achten", "Pflanzen ausreißen"], [0, 2], "Privatgrund und Natur werden respektiert.", "Denk an Sicherheit und Rücksicht."),
-		],
-		2: [
-			choice("c2", "Welche Leitfrage könnt ihr an *einem Vormittag* am Bach beantworten?", "Ist das Wasser im Schatten kälter als in der Sonne?", [["Wie sah der Bach vor 1000 Jahren aus?", "Das kann niemand am Ufer messen."], ["Ist der Bach schön?", "Darauf gibt es keine messbare Antwort."]], "Eine gute Leitfrage lässt sich mit euren Messungen beantworten."),
-			choice("c3", "Welches Bild fotografiert die Hochwasser-Gruppe am besten?", "Zweige und Müll hoch oben im Gebüsch", [["den Himmel", "Er verrät nichts über das Wasser von früher."], ["ein Gruppenfoto", "Schön, aber keine Spur."]], "Was hoch hängt, hat das Wasser dorthin getragen."),
-			tap("t2", "Was gehört zum *Auswerten*?", ["Werte vergleichen", "Messstelle suchen", "Leitfrage beantworten", "Ergebnis präsentieren"], [0, 2, 3], "Die Messstelle sucht ihr vorher oder vor Ort."),
-		],
-	},
+	practice: [
+		choice("c1", "Was schreibst du zu *jeder* Beobachtung dazu?", "Ort und Uhrzeit", [["deine Schuhgröße", "Sie ist für die Auswertung egal."], ["die Hausaufgabe", "Sie gehört nicht ins Protokoll."]], "Nur so könnt ihr Beobachtungen vergleichen.", "Wo war es? Wann war es?"),
+		tap("t1", "Was sind gute *Regeln* für einen Unterrichtsgang?", ["zusammenbleiben", "über Privatgrund abkürzen", "auf den Verkehr achten", "Pflanzen ausreißen"], [0, 2], "Privatgrund und Natur werden respektiert.", "Denk an Sicherheit und Rücksicht."),
+	],
+	bonus: [
+		choice(
+			"c2",
+			"Welche Leitfrage könnt ihr an *einem Vormittag* am Bach beantworten?",
+			"Ist das Wasser im Schatten kälter als in der Sonne?",
+			[["Wann im Jahr führt der Bach am meisten Wasser?", "Für einen Jahresvergleich fehlen Beobachtungen aus den anderen Monaten."], ["Regnet es am Bach häufiger als im Nachbarort?", "Für die Häufigkeit braucht ihr viele Tage und für den Vergleich einen zweiten Ort."]],
+			"Ob das Wasser im Schatten kälter ist als in der Sonne, prüft ihr am selben Vormittag. Vergleicht dazu die Temperaturen an beiden Stellen zur gleichen Zeit.",
+		),
+		bonusTap(
+			"bach",
+			"Um 10 Uhr messt ihr 12 °C an der Brücke und 15 °C an der Mühle. Welche Aussagen belegt das Protokoll?",
+			["An der Mühle schien die Sonne.", "An der Brücke war es um 10 Uhr kühler.", "Der Unterschied betrug um 10 Uhr 3 °C.", "Die Brücke blieb den ganzen Tag kühler."],
+			[1, 2],
+			"12 °C sind weniger als 15 °C. An der Brücke war es um 10 Uhr also 3 °C kühler. Über Sonne oder andere Uhrzeiten steht nichts im Protokoll.",
+			"Trenne die Messwerte von Vermutungen über ihre Ursache oder den ganzen Tag.",
+		),
+	],
 	jobs: ["Plane einen Unterrichtsgang zum Bach: eine Leitfrage und drei Aufgaben für Gruppen.", "Zwei Thermometer, dieselbe Stelle, 3 °C Unterschied. Woran kann das liegen?"],
 	starts: ["Unsere Leitfrage lautet …", "Die erste Gruppe misst …", "In der Schule werten wir …"],
 	topic: "Eine Erkundung planen und auswerten",
