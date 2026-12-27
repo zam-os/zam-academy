@@ -147,7 +147,7 @@ const schreibplan: StudioLesson = {
 				"„An unserer Schule stehen zwei Tischtennisplatten aus Beton.“",
 				"„Plötzlich krachte es, und die zweite Platte brach mitten im Spiel zusammen.“",
 			],
-			"Zum Überzeugen brauchst du eine Meinung und einen Grund. Der zweite Einstieg informiert nur, der dritte erzählt.",
+			"Zum Überzeugen brauchst du eine Meinung und einen Grund. „Plötzlich krachte es“ beginnt eine Erzählung, und der Satz über die Platten aus Beton informiert nur.",
 			"Such den Satz mit einer Forderung und einem Grund.",
 		),
 		tap(

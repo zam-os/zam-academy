@@ -1257,7 +1257,7 @@ const satzbau: StudioLesson = {
 				"„Der Weg der steil war, führte zum See.“",
 				"„Der Weg, der war steil, führte zum See.“",
 			],
-			"Der Relativsatz endet mit dem Verb und steht zwischen zwei Kommas. Im zweiten Satz fehlt ein Komma, im dritten steht das Verb falsch.",
+			"Der Relativsatz endet mit dem Verb und steht zwischen zwei Kommas. Bei „Der Weg der steil war“ fehlt nach „Weg“ das Komma, und bei „der war steil“ steht das Verb nicht am Ende.",
 			"Zähle die Kommas. Such danach das Verb im eingeschobenen Satz.",
 		),
 	],

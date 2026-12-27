@@ -35,6 +35,9 @@ const quoted = (text: string): string[] =>
 	[...text.matchAll(/„([^“]+)“/g)].map((m) => m[1]);
 const words = (text: string): string[] => text.match(/[\p{L}\d]+/gu) ?? [];
 
+/** "Der letzte" is a part or a letter of the word here, not an answer. */
+const PARTS_OF_A_WORD = ["d5-wortbildung/article", "d5-silbentrennung/case-0"];
+
 describe("one row of tasks", () => {
 	it.each(LESSONS.map((l) => l.id))("%s: four required tasks, two bonus tasks", (id) => {
 		const lesson = lessonOf(id);
@@ -54,6 +57,14 @@ describe("one row of tasks", () => {
 		]);
 		expect(new Set(row.map((t) => t.id)).size).toBe(6);
 		expect(new Set(row.map((t) => t.question)).size).toBe(6);
+	});
+	// The page mixes the answers, so "der dritte Satz" would name another one.
+	it.each(LESSONS.map((l) => l.id))("%s names answers by their words", (id) => {
+		const place =
+			/\b(erste|zweite|dritte|vierte|letzte|obere|untere|mittlere)[nrsm]?\b(?! (Kapitel|Schritt|Buchstabe|Sicht|Silbe))/iu;
+		for (const task of taskRow(lessonOf(id)))
+			if (task.kind === "choice" && !PARTS_OF_A_WORD.includes(`${id}/${task.id}`))
+				expect(task.explain.replace(/„[^“]*“/g, "")).not.toMatch(place);
 	});
 	it.each(ALL)("$key is no guess", ({ task }) => {
 		expect(task.tip.length).toBeGreaterThan(15);

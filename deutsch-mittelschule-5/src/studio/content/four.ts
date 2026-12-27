@@ -468,7 +468,7 @@ export const characters: StudioLesson = {
 				"Vielleicht will Jona helfen, denn Jona ist bestimmt ein netter Mensch.",
 				"Jona summt weiter, und der Pausenhof ist laut.",
 			],
-			"„Vielleicht“ kennzeichnet die Vermutung, und das Weitersummen steht im Text. „Ein netter Mensch“ steht dort nicht, und der letzte Satz vermutet gar nichts.",
+			"„Vielleicht“ kennzeichnet die Vermutung, und das Weitersummen steht im Text. „Ein netter Mensch“ steht dort nicht, und der Satz mit dem Pausenhof vermutet gar nichts.",
 			"Du brauchst beides: ein unsicheres Wort und eine Stelle, die im Text steht.",
 		),
 		choice(
@@ -739,7 +739,7 @@ export const story: StudioLesson = {
 				"Sami zog den Vorhang weg, und dahinter stand die Hausmeisterin.",
 				"Es war ein ganz normaler Nachmittag in der Schule, und Sami holte seine Jacke.",
 			],
-			"Mehrere kleine Schritte und das Zögern lassen die Leserinnen und Leser warten. In der zweiten Stelle ist sofort alles verraten.",
+			"Mehrere kleine Schritte und das Zögern lassen die Leserinnen und Leser warten. Steht die Hausmeisterin sofort da, ist alles verraten.",
 			"Wo musst du beim Lesen am längsten warten?",
 		),
 		choice(

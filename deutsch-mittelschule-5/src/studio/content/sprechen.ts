@@ -154,7 +154,7 @@ const zuhoeren: StudioLesson = {
 				"Lesegruppe: Dienstag fällt aus, dafür anderer Tag",
 				"Neu: Donnerstag, zur gleichen Zeit wie immer, Raum 8",
 			],
-			"Hier steht, wer sich wann und wo trifft. Bei „anderer Tag“ fehlt der neue Termin, und die dritte Notiz verrät nicht, wer sich trifft.",
+			"Hier steht, wer sich wann und wo trifft. „Anderer Tag“ nennt keinen neuen Termin, und in der Notiz mit „wie immer“ fehlt, wer sich trifft.",
 			"Prüfe jede Notiz: Wer? Wann? Wo?",
 		),
 	],
@@ -1114,7 +1114,7 @@ const lernziel: StudioLesson = {
 		"mit einer Stelle, die schon gut gelingt",
 		["mit einer Entschuldigung", "mit dem Text eines anderen Kindes"],
 		"Eine gelungene Stelle zeigt, worauf du aufbauen kannst.",
-		"Denk an die erste Karte aus der Werkstatt.",
+		"Denk an das Lerngespräch aus der Werkstatt: Was kam dort zuerst?",
 	),
 	bonus: [
 		choice(

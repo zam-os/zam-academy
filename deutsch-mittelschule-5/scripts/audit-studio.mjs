@@ -20,7 +20,9 @@ export const LIMITS = {
 };
 
 /** Two views can be checked at the same time in two browsers. */
-const VIEWS = ["light-1280", "dark-1280", "light-320", "dark-320"];
+const VIEWS = ["light-1280", "dark-1280", "light-320", "dark-320", "light-768"];
+/** On a tablet only the steps with a row of dots are looked at. */
+const TABLET_STEPS = ["practice", "show"];
 
 /** Runs in the page: everything a child can see in the open step. */
 function look(width) {
@@ -75,12 +77,34 @@ function look(width) {
 		narrow: [],
 		cut: [],
 		split: [],
+		covered: [],
 	};
+	// The row of dots floats beside the text: nothing may lie below a dot.
+	const dots = [...step.querySelectorAll(".dots li")].map((e) =>
+		e.getBoundingClientRect(),
+	);
+	const cover = (box) =>
+		dots.some(
+			(d) =>
+				d.left < box.right - 1 &&
+				d.right > box.left + 1 &&
+				d.top < box.bottom - 1 &&
+				d.bottom > box.top + 1,
+		);
+	for (const e of step.querySelectorAll(".row-note, .tip"))
+		if (visible(e) && cover(e.getBoundingClientRect()))
+			result.covered.push(e.textContent.trim().slice(0, 30));
 	for (let node = walker.nextNode(); node; node = walker.nextNode()) {
 		const text = node.textContent.trim();
 		const parent = node.parentElement;
 		if (!text || parent.closest("svg, select, script, style")) continue;
 		if (!visible(parent)) continue;
+		if (step.contains(node) && !parent.closest(".dots")) {
+			const range = document.createRange();
+			range.selectNodeContents(node);
+			if ([...range.getClientRects()].some(cover))
+				result.covered.push(text.slice(0, 30));
+		}
 		const count = text.split(/\s+/).length;
 		result.words += count;
 		if (
@@ -159,7 +183,7 @@ export async function auditStudio({ send, evaluate, go, shot, base, root }) {
 		);
 		for (const id of ids) {
 			const { title } = lessons.find((l) => l.id === id);
-			for (const step of STEP_IDS) {
+			for (const step of width === 768 ? TABLET_STEPS : STEP_IDS) {
 				await go(`${base}#lesson=${id}&step=${step}`, title);
 				const pages = await evaluate(
 					`document.querySelectorAll('#step [data-page]').length || 1`,
@@ -195,6 +219,7 @@ export async function auditStudio({ send, evaluate, go, shot, base, root }) {
 		...r.faint.map((s) => `${where(r)}: contrast ${s}`),
 		...r.narrow.map((s) => `${where(r)}: target ${s}`),
 		...r.split.map((s) => `${where(r)}: word breaks without a hyphen: ${s}`),
+		...r.covered.map((s) => `${where(r)}: below the dots: ${s}`),
 		...r.cut.map((s) => `${where(r)}: cut off in the picture: ${s}`),
 	]);
 	const at = (list, pick) => ({
