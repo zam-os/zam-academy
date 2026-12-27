@@ -645,7 +645,7 @@ records all 30 verbatim expectations and the mapping Thomas approved on
 2026-11-14. Run locally on port 5240 or create the offline ZIP with
 `npm run package:zip`.
 
-The [Biologie 5 Realschule package](biologie-realschule-5/) covers all four LehrplanPLUS Bayern areas with 25 lessons in five steps, each starting from a picture that reacts, 75 workshop rounds (five of them adjustable models: microscope, cells, torso, arm and cowshed), tasks on two levels and 50 linked ZAM cards. Its [coverage matrix](biologie-realschule-5/coverage.json) quotes all 40 expectations verbatim. The [legacy review](docs/biologie-5-bestandsabgleich.md) records the mapping Thomas approved on 2026-11-13 (5 transfers, 19 old cards kept active).
+The [Biologie 5 Realschule package](biologie-realschule-5/) covers all four LehrplanPLUS Bayern areas with 25 lessons in five steps, each starting from a picture that reacts, 75 workshop rounds (five of them adjustable models: microscope, cells, torso, arm and cowshed), one row of tasks with two voluntary bonus tasks and 50 linked ZAM cards. Its [coverage matrix](biologie-realschule-5/coverage.json) quotes all 40 expectations verbatim. The [legacy review](docs/biologie-5-bestandsabgleich.md) records the mapping Thomas approved on 2026-11-13 (5 transfers, 19 old cards kept active).
 
 The [Biologie 7 Realschule package](biologie-realschule-7/) covers the shared LehrplanPLUS path for all Wahlpflichtfächergruppen with 27 lessons on cells and unicellular organisms, plant metabolism and human organ systems, six interactive models and 54 linked ZAM cards. The [curriculum and legacy review](docs/biologie-realschule-7-coverage.md) records the mapping Thomas approved on 2026-11-20 (4 transfers, 4 old cards kept active).
 

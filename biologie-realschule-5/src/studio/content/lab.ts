@@ -12,7 +12,7 @@ import {
 	wolfCase,
 } from "../scenes/lab";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, talk, tap, tune, type } from "./make";
+import { c, choice, mark, mixer, order, place, spot, talk, tap, tune, type } from "./make";
 
 const devices: StudioLesson = {
 	id: "b5-geraete",
@@ -142,39 +142,34 @@ const devices: StudioLesson = {
 		"Gramm ist die Einheit für die Masse.",
 		"14 Millimeter oder 14 Zentimeter? Was fehlt?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Romy misst dieselbe Bohne zweimal: erst 14 cm, dann 14 mm. Was ist wohl passiert?",
-				"Sie hat einmal die falsche Einheit notiert.",
-				[
-					["Die Bohne ist in einer Minute geschrumpft.", "Eine Bohne schrumpft nicht auf ein Zehntel."],
-					["cm und mm bedeuten dasselbe.", "1 cm sind 10 mm."],
-				],
-				"14 cm sind 140 mm. Bei jeder Messung gehört die richtige Einheit dazu.",
-			),
-			tap(
-				"t2",
-				"Welche drei Angaben sind vollständige Messwerte?",
-				["22", "22 °C", "schwer", "5 g", "30 s", "lang"],
-				[1, 3, 4],
-				"Ein Messwert besteht aus Zahl und Einheit.",
-			),
-			type("t3", "Eine Messung dauert zwei Minuten. Wie viele Sekunden zeigt die Stoppuhr an?", ["120", "120 s", "120 Sekunden"], "1 min sind 60 s, also sind 2 min 120 s."),
-			choice(
-				"t4",
-				"Du willst eine Flüssigkeit kräftig schwenken, ohne etwas zu verschütten. Was nimmst du?",
-				"den Erlenmeyerkolben",
-				[
-					["die Petrischale", "Aus der flachen Schale schwappt alles heraus."],
-					["die Präparierwanne", "Darin untersuchst du feste Teile wie Blüten."],
-				],
-				"Der enge Hals hält die Flüssigkeit beim Schwenken zurück.",
-			),
+	own: choice(
+		"t4",
+		"Du willst eine Flüssigkeit kräftig schwenken, ohne etwas zu verschütten. Was nimmst du?",
+		"den Erlenmeyerkolben",
+		[
+			["die Petrischale", "Aus der flachen Schale schwappt alles heraus."],
+			["die Präparierwanne", "Darin untersuchst du feste Teile wie Blüten."],
 		],
-	},
+		"Der enge Hals hält die Flüssigkeit beim Schwenken zurück.",
+		"Achte auf die Form: Welches Gefäß ist oben eng?",
+	),
+	bonus: [
+		type(
+			"seeds",
+			"Zehn Bohnensamen wiegen zusammen 5 g.\nIn einer Tüte sind 60 g Bohnensamen.\nWie viele Samen sind das ungefähr?",
+			["120", "120 Samen", "120 Bohnen", "120 Bohnensamen", "120 Stück", "ungefähr 120", "etwa 120"],
+			"5 g passen 12-mal in 60 g. 12 · 10 Samen sind 120 Samen.",
+			"Wie oft passen 5 g in 60 g? Jedes Mal sind es zehn Samen.",
+		),
+		tap(
+			"soak",
+			"Romy legt eine Bohne in Wasser. Sie will wissen, wie viel Wasser die Bohne in einer Stunde aufnimmt.\nWelche zwei Messgeräte braucht sie?",
+			["Meterstab", "Waage", "Lupe", "Stoppuhr", "Thermometer"],
+			[1, 3],
+			"Romy wiegt die Bohne vorher und nachher. Der Unterschied ist das Wasser. Die Stoppuhr zeigt, wann die Stunde um ist.",
+			"Das aufgenommene Wasser macht die Bohne schwerer. Und woher weiß Romy, wann die Stunde um ist?",
+		),
+	],
 	again: "Die drei Untersuchungen noch einmal lesen",
 	jobs: [
 		"Nenne für A, B und C je ein Gerät und, wenn gemessen wird, die Einheit.",
@@ -287,38 +282,42 @@ const observe: StudioLesson = {
 		"Kann man den Blattrand und den Stiel nachprüfen?",
 		"Würde das jeder genauso sehen?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Malik notiert: „Das Eichhörnchen ist rotbraun, das Reh ist groß.“ Was stimmt an diesem Vergleich nicht?",
-				"Er nutzt zwei verschiedene Kriterien.",
-				[
-					["Tiere darf man nicht vergleichen.", "Doch, mit denselben Kriterien geht das gut."],
-					["Rotbraun ist keine Beobachtung.", "Die Fellfarbe kannst du sehen."],
-				],
-				"Einmal geht es um die Farbe, einmal um die Größe. Für einen Vergleich braucht er bei beiden Tieren dasselbe Kriterium.",
-			),
-			tap(
-				"t2",
-				"Welcher Teil des Satzes ist eine Deutung?",
-				["Die Amsel", "hüpft über die Wiese,", "zieht an einem Wurm", "und freut sich."],
-				[3],
-				"Freude kannst du nicht sehen. Du vermutest sie.",
-			),
-			choice(
-				"t3",
-				"Ein Blatt hat einen tief gebuchteten Rand und einen sehr kurzen Stiel. Wozu passt das?",
-				"Stieleiche",
-				[
-					["Rotbuche", "Die Rotbuche hat einen glatten bis leicht gewellten Rand."],
-					["Das lässt sich nie sagen.", "Mit einer Bestimmungshilfe schon."],
-				],
-				"Buchten und kurzer Stiel sind typische Merkmale der Stieleiche.",
-			),
+	own: choice(
+		"t3",
+		"Ein Blatt hat einen tief gebuchteten Rand und einen sehr kurzen Stiel. Wozu passt das?",
+		"Stieleiche",
+		[
+			["Rotbuche", "Die Rotbuche hat einen glatten bis leicht gewellten Rand."],
+			["Das lässt sich nie sagen.", "Mit einer Bestimmungshilfe schon."],
 		],
-	},
+		"Buchten und kurzer Stiel sind typische Merkmale der Stieleiche.",
+		"Schau im Material nach: Welches der beiden Blätter passt zu dieser Beschreibung?",
+	),
+	bonus: [
+		choice(
+			"notes",
+			"Eichhörnchen: rotbraunes Fell, tagsüber unterwegs, frisst Nüsse\nIgel: lebt in der Hecke, nachts unterwegs, etwa 1 kg schwer\nWas kannst du mit diesen Notizen fair vergleichen?",
+			"wann sie unterwegs sind",
+			[
+				["was die beiden fressen", "Beim Igel steht nichts über das Futter."],
+				["wo die beiden leben", "Beim Eichhörnchen steht kein Lebensraum."],
+				["wie schwer die beiden sind", "Beim Eichhörnchen steht kein Gewicht."],
+			],
+			"Nur zu diesem Kriterium steht bei beiden Tieren etwas. Für die anderen musst du weiter beobachten.",
+			"Zu welchem Kriterium steht bei beiden Tieren etwas?",
+		),
+		choice(
+			"key",
+			"Schritt 1: Glatter Rand? Dann ist es die Rotbuche. Buchten im Rand? Geh zu Schritt 2.\nSchritt 2: Stiel kürzer als 1 cm? Dann ist es die Stieleiche. Stiel länger? Dann ist es die Traubeneiche.\nDein Blatt hat Buchten und einen 2 cm langen Stiel. Welcher Baum ist es?",
+			"Traubeneiche",
+			[
+				["Stieleiche", "Die Buchten passen. Miss den Stiel noch einmal."],
+				["Rotbuche", "Die Rotbuche scheidet schon bei Schritt 1 aus: Ihr Rand ist glatt."],
+			],
+			"Buchten führen zu Schritt 2. 2 cm sind mehr als 1 cm, also ist es die Traubeneiche.",
+			"Geh Schritt für Schritt vor: erst der Rand, dann der Stiel.",
+		),
+	],
 	again: "Die Merkmale beider Blätter noch einmal lesen",
 	jobs: [
 		"Vergleiche beide Blätter. Warum muss die Zusatznotiz weg?",
@@ -454,38 +453,40 @@ const inquiry: StudioLesson = {
 		"Es geht um zwei Tiere und dasselbe Merkmal.",
 		"Wie viele Bedingungen sind in Schale 2 anders?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Romy gießt Bohne A mit Wasser und Bohne B mit Limo. A steht am Fenster, B im Keller. Was ist das Problem?",
-				"Es sind zwei Bedingungen zugleich verändert.",
-				[
-					["Bohnen darf man nicht gießen.", "Ohne Wasser wachsen sie nicht."],
-					["Es fehlt eine dritte Bohne.", "Auch mit drei Bohnen bliebe das Problem."],
-				],
-				"Gießwasser und Standort sind verschieden. So weißt du nicht, was gewirkt hat.",
-			),
-			tap(
-				"t2",
-				"Tipp die Hypothese an.",
-				["Keimen Samen bei Kälte?", "Ich vermute, bei 5 °C keimen weniger Samen als bei 20 °C.", "Ich lege je 20 Samen aus.", "Nach drei Tagen sind 18 gekeimt."],
-				[1],
-				"Eine Hypothese ist eine begründete Vermutung. Die anderen Sätze sind Frage, Durchführung und Ergebnis.",
-			),
-			choice(
-				"t3",
-				"Die Hypothese war falsch. Was gilt?",
-				"Auch das ist ein Ergebnis. Du kannst eine neue Hypothese prüfen.",
-				[
-					["Der Versuch war umsonst.", "Du weißt jetzt mehr als vorher."],
-					["Du änderst die Messwerte, bis es passt.", "Messwerte dürfen nie verändert werden."],
-				],
-				"Hypothesen werden geprüft. Manche passen, manche nicht.",
-			),
-		],
-	},
+	own: tap(
+		"t2",
+		"Tipp die Hypothese an.",
+		["Keimen Samen bei Kälte?", "Ich vermute, bei 5 °C keimen weniger Samen als bei 20 °C.", "Ich lege je 20 Samen aus.", "Nach drei Tagen sind 18 gekeimt."],
+		[1],
+		"Eine Hypothese ist eine begründete Vermutung. Die anderen Sätze sind Frage, Durchführung und Ergebnis.",
+		"Suche den Satz, den der Versuch erst noch prüfen soll.",
+	),
+	bonus: [
+		choice(
+			"result",
+			"Hypothese: Ohne Licht keimt keine Kresse.\nHelle Schale: 18 von 20 Samen sind gekeimt.\nDunkle Schale: 17 von 20 Samen sind gekeimt.\nWas schließt du daraus?",
+			"Die Hypothese ist widerlegt.",
+			[
+				["Die Hypothese stimmt.", "Dann dürfte im Dunkeln kein einziger Samen keimen."],
+				["Das Licht war in beiden Schalen gleich.", "Eine Schale stand hell, die andere dunkel."],
+				["Der Versuch ist ungültig.", "Nur das Licht war verschieden. Der Versuch war fair."],
+			],
+			"Im Dunkeln sind 17 Samen gekeimt, fast so viele wie im Licht. Auch eine falsche Hypothese bringt dich weiter.",
+			"Was müsste in der dunklen Schale passieren, wenn die Hypothese stimmt?",
+		),
+		choice(
+			"pair",
+			"Malik fragt: Brauchen Bohnen Wärme zum Keimen?\nSchale 1: 22 °C, feucht, dunkel, 20 Samen\nWelche Schale 2 passt dazu?",
+			"8 °C, feucht, dunkel, 20 Samen",
+			[
+				["8 °C, trocken, dunkel, 20 Samen", "Jetzt ist auch das Wasser anders."],
+				["22 °C, feucht, hell, 20 Samen", "Hier ist das Licht anders. Malik fragt aber nach der Wärme."],
+				["8 °C, feucht, dunkel, 5 Samen", "Mit nur 5 Samen kannst du schlecht vergleichen."],
+			],
+			"Nur die Temperatur ist anders. Dann kommt der Unterschied von der Wärme.",
+			"Genau eine Bedingung darf anders sein. Welche will Malik prüfen?",
+		),
+	],
 	again: "Den Plan für die zwei Schalen noch einmal lesen",
 	jobs: [
 		"Nenne die vier Phasen am Kresse-Beispiel und verbessere Schale 2.",
@@ -595,39 +596,39 @@ const micro: StudioLesson = {
 		"Rechne 10 · 4.",
 		"Was wird unter dem flachen Glas eingeschlossen?",
 	],
-	practice: {
-		1: [],
-		2: [
-			type("t1", "Okular 5-fach, Objektiv 40-fach: Wie stark ist die Gesamtvergrößerung? Schreib die Zahl.", ["200", "200-fach", "200fach"], "5 · 40 = 200."),
-			choice(
-				"t2",
-				"Du willst 100-fach vergrößern. Dein Okular hat 10-fach. Welches Objektiv drehst du ein?",
-				"das 10-fach-Objektiv",
-				[
-					["das 40-fach-Objektiv", "10 · 40 wären 400-fach."],
-					["das 4-fach-Objektiv", "10 · 4 wären 40-fach."],
-				],
-				"10 · 10 = 100.",
-			),
-			choice(
-				"t3",
-				"Warum ist das 40-fach-Objektiv am Anfang gefährlich?",
-				"Es steht sehr dicht über dem Deckgläschen und kann es zerdrücken.",
-				[
-					["Es wird sehr heiß.", "Eine Linse heizt nicht."],
-					["Es verkleinert das Bild.", "Es vergrößert am stärksten."],
-				],
-				"Deshalb stellst du erst mit dem kleinsten Objektiv scharf.",
-			),
-			tap(
-				"t4",
-				"Welche zwei Teile bestimmen, wie stark das Mikroskop vergrößert?",
-				["Lichtquelle", "Okular", "Objekttisch", "Objektiv", "Feintrieb"],
-				[1, 3],
-				"Gesamtvergrößerung = Okular · Objektiv.",
-			),
+	own: choice(
+		"t3",
+		"Warum ist das 40-fach-Objektiv am Anfang gefährlich?",
+		"Es steht sehr dicht über dem Deckgläschen und kann es zerdrücken.",
+		[
+			["Es wird sehr heiß.", "Eine Linse heizt nicht."],
+			["Es verkleinert das Bild.", "Es vergrößert am stärksten."],
 		],
-	},
+		"Deshalb stellst du erst mit dem kleinsten Objektiv scharf.",
+		"Wie viel Platz bleibt zwischen der Linse und dem Präparat?",
+	),
+	bonus: [
+		tap(
+			"pair",
+			"Du sollst eine Zelle 200-fach vergrößern.\nWelche zwei Linsen setzt du ein?",
+			["5-fach-Okular", "10-fach-Okular", "4-fach-Objektiv", "10-fach-Objektiv", "40-fach-Objektiv"],
+			[0, 4],
+			"5 · 40 = 200. Mit dem 10-fach-Okular kommst du nur auf 40-, 100- oder 400-fach.",
+			"Rechne die Paare durch: Okular mal Objektiv.",
+		),
+		order(
+			"focus",
+			"Das Präparat liegt schon auf dem Objekttisch. Du willst eine Zelle 400-fach sehen.\nTipp die Schritte in der richtigen Reihenfolge an.",
+			[
+				"das kleinste Objektiv eindrehen",
+				"mit dem Grobtrieb scharf stellen",
+				"das 40-fach-Objektiv eindrehen",
+				"nur noch mit dem Feintrieb nachstellen",
+			],
+			"Erst klein und grob, dann stark und fein. So bleibt das Deckgläschen heil.",
+			"Mit welchem Objektiv fängst du immer an? Und welches Triebrad ist bei starker Vergrößerung erlaubt?",
+		),
+	],
 	again: "Die Mikroskopdaten noch einmal lesen",
 	jobs: [
 		"Beschreibe in Schritten: Präparat herstellen und mit 4-fach scharf stellen.",
@@ -745,38 +746,38 @@ const models: StudioLesson = {
 		"Du hast jeden Tag eine Zahl. Wie zeigst du viele Zahlen übersichtlich?",
 		"Was machen Muskeln mit den Knochen? Was machen die Bänder mit dem Holz?",
 	],
-	practice: {
-		1: [],
-		2: [
-			tap(
-				"t1",
-				"Welche zwei Sätze nennen eine Grenze des Armmodells?",
-				["Es wächst nicht.", "Die Bänder ziehen.", "Ihm fehlen Blutgefäße.", "Die Leisten bewegen sich um einen Drehpunkt."],
-				[0, 2],
-				"Grenzen sind Unterschiede zur Wirklichkeit. Die anderen Sätze sind Analogien.",
-			),
-			choice(
-				"t2",
-				"Ein Globus ist ein Modell der Erde. Welche Aussage nennt eine Analogie?",
-				"Er ist rund wie die Erde.",
-				[
-					["Er ist aus Kunststoff.", "Das ist ein Unterschied zur Wirklichkeit."],
-					["Er passt auf den Schreibtisch.", "Die Größe ist gerade nicht wie in Wirklichkeit."],
-				],
-				"Eine Analogie ist eine Gemeinsamkeit mit dem Original.",
-			),
-			choice(
-				"t3",
-				"„Der Spross ist 4 cm lang.“ In welchen Abschnitt des Protokolls gehört das?",
-				"Beobachtung",
-				[
-					["Auswertung", "Dort erklärst du, was das Ergebnis bedeutet."],
-					["Durchführung", "Dort steht, was du getan hast."],
-				],
-				"Gemessen und gesehen: Das ist eine Beobachtung.",
-			),
+	own: choice(
+		"t3",
+		"„Der Spross ist 4 cm lang.“ In welchen Abschnitt des Protokolls gehört das?",
+		"Beobachtung",
+		[
+			["Auswertung", "Dort erklärst du, was das Ergebnis bedeutet."],
+			["Durchführung", "Dort steht, was du getan hast."],
 		],
-	},
+		"Gemessen und gesehen: Das ist eine Beobachtung.",
+		"Hat jemand hier etwas getan, etwas gemessen oder etwas erklärt?",
+	),
+	bonus: [
+		tap(
+			"heart",
+			"Malik baut ein Modell vom Herzen: Er drückt einen hohlen Gummiball, und Wasser strömt durch einen Schlauch hinaus.\nWelche zwei Sätze nennen eine Analogie zum echten Herzen?",
+			["Der Ball ist innen hohl.", "Der Ball ist aus Gummi.", "Er drückt Flüssigkeit hinaus.", "Eine Hand muss ihn drücken."],
+			[0, 2],
+			"Auch das Herz ist hohl und pumpt eine Flüssigkeit: das Blut. Gummi und Hand sind Grenzen des Modells, denn das Herz ist ein Muskel und schlägt selbst.",
+			"Das Herz ist ein hohler Muskel und pumpt Blut. Was ist beim Ball genauso?",
+		),
+		choice(
+			"growth",
+			"Tag 6: 1 cm · Tag 8: 3 cm · Tag 10: 8 cm · Tag 12: 10 cm\nWann ist die Bohne am schnellsten gewachsen?",
+			"zwischen Tag 8 und Tag 10",
+			[
+				["zwischen Tag 6 und Tag 8", "Da sind nur 2 cm dazugekommen."],
+				["zwischen Tag 10 und Tag 12", "Am Ende ist sie am höchsten, aber es sind nur 2 cm dazugekommen."],
+			],
+			"Von 3 cm auf 8 cm sind es 5 cm in zwei Tagen. Im Diagramm ist das der größte Sprung.",
+			"Rechne aus, wie viele Zentimeter jedes Mal dazukommen.",
+		),
+	],
 	again: "Den Ablauf des Bohnenversuchs noch einmal lesen",
 	jobs: [
 		"Zeichne den Bohnenversuch als Flussdiagramm und nenne die fünf Teile eines Protokolls.",
@@ -905,38 +906,43 @@ const hareSources: StudioLesson = {
 		"Welche Quelle stammt von Fachleuten?",
 		"Steht nach der Behauptung noch ein Fakt?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Auf einer Seite steht: „Hasen lieben unser Müsli!!! Jetzt bestellen!“ Woran erkennst du das Ziel der Seite?",
-				"Sie fordert zum Bestellen auf.",
-				[
-					["Sie nennt den Hasen.", "Das tun gute Quellen auch."],
-					["Sie ist kurz.", "Auch kurze Texte können sachlich sein."],
-				],
-				"Wer etwas verkaufen will, schreibt keine neutrale Information.",
-			),
-			tap(
-				"t2",
-				"Welcher Teil ist der Fakt, der die Behauptung stützt?",
-				["Der Igel braucht Laubhaufen,", "denn er hält darin Winterschlaf.", "Das finde ich gemütlich."],
-				[1],
-				"Der Winterschlaf im Laub ist nachprüfbar. „Gemütlich“ ist ein Urteil.",
-			),
-			choice(
-				"t3",
-				"Unter welchen Punkt im Steckbrief gehört „jagt nachts Insekten“?",
-				"Nahrung und Lebensweise",
-				[
-					["Körperbau", "Dort stehen Merkmale wie Flügel oder Krallen."],
-					["Lebensraum", "Dort steht, wo das Tier lebt."],
-				],
-				"Es geht darum, was das Tier frisst und wann es aktiv ist.",
-			),
+	own: choice(
+		"t3",
+		"Unter welchen Punkt im Steckbrief gehört „jagt nachts Insekten“?",
+		"Nahrung und Lebensweise",
+		[
+			["Körperbau", "Dort stehen Merkmale wie Flügel oder Krallen."],
+			["Lebensraum", "Dort steht, wo das Tier lebt."],
 		],
-	},
+		"Es geht darum, was das Tier frisst und wann es aktiv ist.",
+		"Geht es darum, wie das Tier aussieht, wo es lebt oder was es tut?",
+	),
+	bonus: [
+		choice(
+			"match",
+			"Behauptung: Der Feldhase ist gut an das Leben auf offenen Feldern angepasst.\nWelcher Fakt stützt genau diese Behauptung?",
+			"Er kann sehr schnell fliehen.",
+			[
+				["Er gehört zu den Säugetieren.", "Das stimmt, aber es sagt nichts über das Leben auf dem Feld."],
+				["Er ist das schönste Tier auf dem Feld.", "Das ist ein Urteil und kein Fakt."],
+				["Sein Name beginnt mit dem Buchstaben F.", "Das stimmt, hat aber nichts mit der Behauptung zu tun."],
+			],
+			"Auf offenen Feldern gibt es wenig Deckung. Da hilft es, schnell zu fliehen.",
+			"Es reicht nicht, dass ein Satz stimmt. Er muss auch zur Behauptung passen.",
+		),
+		order(
+			"argue",
+			"Aus vier Sätzen soll eine starke Begründung werden.\nTipp die Sätze in der richtigen Reihenfolge an.",
+			[
+				"Hecken sind wichtig für den Igel.",
+				"Denn dort findet er Käfer und Verstecke.",
+				"In unserem Schulgarten schläft zum Beispiel einer im Laub unter der Hecke.",
+				"Deshalb soll die Hecke stehen bleiben.",
+			],
+			"Behauptung, Fakt, Beispiel, Folgerung: So kann dir jeder folgen.",
+			"Zuerst kommt die Behauptung, dann der Fakt, dann das Beispiel. „Deshalb“ steht am Schluss.",
+		),
+	],
 	again: "Die beiden Quellen noch einmal lesen",
 	jobs: [
 		"Schreib einen Steckbrief zum Feldhasen: Lebensraum, Nahrung, Körpermerkmal.",
@@ -1054,48 +1060,40 @@ const wolfDebate: StudioLesson = {
 		"Kann man einen Nachweis überprüfen?",
 		"Was kannst du zählen oder ausrechnen?",
 	],
-	practice: {
-		1: [],
-		2: [
-			tap(
-				"t1",
-				"Welcher Teil des Satzes ist eine Bewertung?",
-				["Herdenschutzhunde", "bewachen die Schafe", "und sind die besten Hunde der Welt."],
-				[2],
-				"„Die besten der Welt“ ist ein Urteil. Dass sie Schafe bewachen, lässt sich prüfen.",
-			),
-			choice(
-				"t2",
-				"Eine Gemeinde stellt einen Zaun auf. Was ist eine kurzfristige Folge?",
-				"Der Aufbau kostet sofort Zeit und Geld.",
-				[
-					["In fünfzig Jahren gibt es keine Schafe mehr.", "Das wäre langfristig und ist nicht belegt."],
-					["Der Wolf wird zum Haustier.", "Ein Zaun zähmt keinen Wolf."],
-				],
-				"Kurzfristig heißt: Es passiert bald nach der Entscheidung.",
-			),
-			choice(
-				"t3",
-				"Welcher Satz macht aus der Meinung „Meerschweinchen sind toll“ ein Faktum?",
-				"Meerschweinchen leben in Gruppen.",
-				[
-					["Meerschweinchen sind wirklich sehr toll.", "Das bleibt eine Meinung, nur lauter."],
-					["Jeder sollte Meerschweinchen haben.", "„Sollte“ zeigt eine Bewertung."],
-				],
-				"Das Leben in Gruppen kann man beobachten.",
-			),
-			choice(
-				"t4",
-				"Eine Schlagzeile lautet: „Der böse Wolf schlägt wieder zu!“ Welche Absicht steckt dahinter?",
-				"Sie will Angst machen.",
-				[
-					["Sie will neutral informieren.", "„Böse“ ist eine Bewertung, keine neutrale Information."],
-					["Sie will Wölfe zählen.", "Eine Zahl kommt nicht vor."],
-				],
-				"Neutral wäre: „Ein Wolf hat zwei Schafe gerissen.“ Bewertende Wörter verraten die Absicht.",
-			),
-		],
-	},
+	own: tap(
+		"t1",
+		"Welcher Teil des Satzes ist eine Bewertung?",
+		["Herdenschutzhunde", "bewachen die Schafe", "und sind die besten Hunde der Welt."],
+		[2],
+		"„Die besten der Welt“ ist ein Urteil. Dass sie Schafe bewachen, lässt sich prüfen.",
+		"Welchen Teil kannst du nicht überprüfen?",
+	),
+	bonus: [
+		choice(
+			"headline",
+			"„Böser Wolf schlägt wieder zu! Zwei arme Schafe tot!“\nWelcher Satz sagt dasselbe, aber neutral?",
+			"Ein Wolf hat zwei Schafe gerissen.",
+			[
+				["Leider sind wieder zwei Schafe tot.", "„Leider“ bewertet, und der Wolf fehlt."],
+				["Ein grausamer Wolf hat zwei Schafe gerissen.", "„Grausam“ ist eine Bewertung."],
+				["Wölfe reißen viel zu viele Schafe.", "„Viel zu viele“ ist ein Urteil. In der Meldung geht es um zwei Schafe."],
+			],
+			"Der Satz nennt nur, was man überprüfen kann. „Böse“ und „arm“ fallen weg.",
+			"Streich in Gedanken alle Wörter, die ein Gefühl oder ein Urteil zeigen.",
+		),
+		choice(
+			"family",
+			"Familie Berger hat am Tag 1 Stunde Zeit und im Monat 60 € für ein Heimtier.\nHund: 2 Stunden, 90 €\nKatze: 1 Stunde, 80 €\nZwei Meerschweinchen: 45 Minuten, 50 €\nWas spricht gegen Katze und Hund?",
+			"Katze: Geld. Hund: Zeit und Geld.",
+			[
+				["Katze: Zeit. Hund: Geld.", "Für die Katze reicht die Stunde genau."],
+				["Katze: Zeit und Geld. Hund: Zeit.", "Für die Katze reicht die Stunde. Und der Hund kostet mehr als 60 €."],
+				["Katze: nichts. Hund: Zeit und Geld.", "80 € sind mehr als 60 €."],
+			],
+			"Die Katze ist zu teuer, der Hund braucht zu viel Zeit und Geld. Nur die Meerschweinchen passen nach beiden Kriterien.",
+			"Prüf bei jedem Tier beide Kriterien einzeln: erst die Zeit, dann das Geld.",
+		),
+	],
 	again: "Die Aussagen A und B noch einmal lesen",
 	jobs: [
 		"Trenne Aussage A und B. Nenne drei Kriterien für ein Kaninchen als Heimtier.",
