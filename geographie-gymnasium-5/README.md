@@ -17,12 +17,12 @@ The start page is „Vom Weltall bis mitten in die Stadt!“: one path with 44 s
 1. **Entdecken:** set or touch a picture that answers at once, for example send the Sun over the sky, melt the glacier in front of the Alps or look for a place for a furniture store.
 2. **Verstehen:** three short pieces with one idea each, and the key rule. „Alles noch einmal lesen“ opens the full text.
 3. **Werkstatt:** three rounds, for example sort, put in order, find on a map, set a picture, check facts or lead a dialogue.
-4. **Üben:** three tasks per level, with a tip on Level 1 and in new situations on Level 2.
-5. **Zeigen:** write freely, then compare with a possible solution. The app does not grade free writing.
+4. **Üben** starts with a quick check and two tasks with tips. Two harder bonus tasks follow in the same row. They are optional and offer help after an incorrect answer.
+5. **Zeigen** invites the learner to write a text and compare it with a model. A second text is optional. The app keeps the drafts and comparisons separate.
 
-The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. A later wrong click takes nothing away, and lessons finished before version 0.1 still count. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
+The three stars represent the workshop, guided practice and bonus. Completing the three workshop goals and all three guided tasks earns the passport stamp. The path, lesson and passport use the same progress record. Practice in this app leaves FSRS mastery in ZAM unchanged.
 
-The package has 132 workshop rounds, 132 tasks on Level 1 (the quick check of each lesson as before, plus two new tasks), 132 new tasks on Level 2 and 88 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off. Each area has its own accent colour in both themes.
+Version 0.2 includes 132 workshop rounds, 132 guided tasks, 88 bonus tasks and 88 writing prompts with models. Earlier stamps and individual answers still count. A completed set of former advanced tasks fills the required row. A partial set earns credit towards the bonus star, and only a matching question gets a filled bonus dot. New bonus answers have separate storage keys. Every drag also works by tapping and with the keyboard. A calm view switches the movement off. Each area has its own accent colour in both themes.
 
 | Folder | Content |
 | --- | --- |
@@ -47,6 +47,7 @@ npm ci
 npm run dev           # http://localhost:5244/geographie-gymnasium-5/
 npx tsc --noEmit
 npm test
+npm run build
 npm run package:zip     # build, ZIP and verify:release
 npm run test:browser
 node scripts/check-curriculum.mjs

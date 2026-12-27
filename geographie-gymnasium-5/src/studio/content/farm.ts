@@ -2,7 +2,7 @@
 import { onBavaria, themes } from "../scenes/home";
 import { crop, daily, FARMS, farmMap, farms, field, gauge, jar, seep, station, TEMPS, village, ways } from "../scenes/farm";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mark, place, spot, talk, tap, tune, type } from "./make";
 
 const rural: StudioLesson = {
 	id: "geogym5-laendlicher-raum",
@@ -85,17 +85,27 @@ const rural: StudioLesson = {
 	],
 	tip: "Was fuhr „vor 20 Jahren“ über alle Felder?",
 	slips: ["Die Felder sind immer noch da.", "Niemand hat sie verboten."],
-	practice: {
-		1: [
-			tap("t1", "Was ist typisch für den *ländlichen Raum*?", ["Felder und Wald", "Hochhäuser", "wenige Einwohner je km²", "Dörfer"], [0, 2, 3], "Hochhäuser stehen in großen Städten.", "Eines gehört in die Großstadt."),
-			choice("c1", "Was ist ein *Pendler*?", "jemand, der regelmäßig zur Arbeit oder Schule hin- und herfährt", [["jemand, der Uhren baut", "Hier geht es ums Fahren."], ["jemand, der einen Hof hat", "Auch das kann sein, aber darum geht es nicht."]], "Viele wohnen im Dorf und arbeiten in der Stadt.", "Wer sitzt morgens im Bus?"),
-		],
-		2: [
-			choice("c2", "In einem alten Bauernhof sind heute Wohnungen. Was zeigt das?", "Das Dorf wird immer mehr zum Wohnort.", [["Das Dorf hat keine Einwohner mehr.", "Es wohnen ja Menschen darin."], ["Dort gibt es wieder mehr Landwirtschaft.", "Der Hof wird nicht mehr als Hof genutzt."]], "Aus Höfen werden Wohnungen, Neubaugebiete kommen dazu."),
-			choice("c3", "Der Dorfladen schließt. Wen trifft das am meisten?", "Menschen ohne Auto", [["Menschen mit großem Auto", "Sie fahren in den nächsten Ort."], ["Urlauber", "Sie sind nur kurz da."]], "Zum Beispiel ältere Menschen und Kinder."),
-			tap("t2", "Welche *neuen Aufgaben* hat der ländliche Raum?", ["Strom erzeugen", "Erholung bieten", "Salz aus dem Meer holen", "Platz zum Wohnen"], [0, 1, 3], "Mit dem Meer hat das Dorf nichts zu tun."),
-		],
-	},
+	practice: [
+		tap("t1", "Was ist typisch für den *ländlichen Raum*?", ["Felder und Wald", "Hochhäuser", "wenige Einwohner je km²", "Dörfer"], [0, 2, 3], "Hochhäuser stehen in großen Städten.", "Eines gehört in die Großstadt."),
+		choice("c1", "Was ist ein *Pendler*?", "jemand, der regelmäßig zur Arbeit oder Schule hin- und herfährt", [["jemand, der Uhren baut", "Hier geht es ums Fahren."], ["jemand, der einen Hof hat", "Auch das kann sein, aber darum geht es nicht."]], "Viele wohnen im Dorf und arbeiten in der Stadt.", "Wer sitzt morgens im Bus?"),
+	],
+	bonus: [
+		bonusTap(
+			"hof",
+			"Eine Scheune wird zum Ferienhaus. Auf dem Dach liefern Solarzellen Energie. Welche zwei Aufgaben übernimmt der Hof damit zusätzlich?",
+			["Getreide lagern", "Erholung anbieten", "Milch liefern", "Strom erzeugen"],
+			[1, 3],
+			"Im Ferienhaus können sich Gäste erholen. Die Solaranlage erzeugt Strom. Getreidelagerung und Milchlieferung ergeben sich aus dem Umbau nicht.",
+			"Welche Nutzung gehört zu den Gästen, welche zur Anlage auf dem Dach?",
+		),
+		choice(
+			"versorgung",
+			"Der letzte Laden schließt. Nur morgens fährt ein Bus in die Stadt. Was ermöglicht Menschen ohne Auto tägliche Einkäufe zu Fuß im Dorf?",
+			"Die Bewohner eröffnen gemeinsam einen täglich geöffneten Dorfladen.",
+			[["Ein zweiter Bus fährt zum Supermarkt in der Stadt.", "Der Bus verbessert die Verbindung. Wo kann man direkt im Dorf einkaufen?"], ["Ein örtlicher Hof öffnet samstags einen Marktstand.", "Der Markt ist im Dorf. An wie vielen Tagen ist er geöffnet?"]],
+			"Ein täglich geöffneter Dorfladen bringt Lebensmittel zurück in den Ort. So können auch Menschen ohne Auto im Dorf einkaufen und sind vom Bus unabhängig.",
+		),
+	],
 	jobs: ["Beschreibe ein Dorf in deiner Umgebung: Merkmale und Wandel.", "Kein Laden mehr, kaum Busse: Entwickle zwei Ideen für das Dorf."],
 	starts: ["Früher gab es …", "Heute arbeiten …", "Damit das Dorf attraktiv bleibt, …"],
 	topic: "Ein Dorf in vier Bildern",
@@ -181,17 +191,27 @@ const weather: StudioLesson = {
 	],
 	tip: "1 mm ist 1 Liter. Und 5 mm?",
 	slips: ["Milliliter wären nur ein paar Tropfen.", "Hier ist eine Null zu viel."],
-	practice: {
-		1: [
-			choice("c1", "Wo hängt das Thermometer richtig?", "im Schatten, etwa 2 m hoch", [["in der Sonne an der Wand", "Dann misst du die Hitze der Wand mit."], ["auf dem Boden", "Dort ist die Luft anders warm."]], "Nur so sind Messwerte vergleichbar.", "Es war der letzte Platz im Bild."),
-			type("w1", "7 Uhr: 5 °C, 14 Uhr: 12 °C, 21 Uhr: 7 °C. Wie hoch ist das Tagesmittel in °C?", ["8", "8 °C"], "(5 + 12 + 7) : 3 = 24 : 3 = 8.", "Zähle die drei Werte zusammen und teile durch 3."),
-		],
-		2: [
-			choice("c2", "Du misst mal um 6 Uhr, mal um 15 Uhr. Was ist das Problem?", "Die Werte lassen sich nicht vergleichen.", [["Das Thermometer geht kaputt.", "Dem Thermometer ist das egal."], ["Nachmittags ist Messen verboten.", "Messen darfst du immer."]], "Nachmittags ist es fast immer wärmer als am Morgen."),
-			choice("c3", "Im April fielen 60 mm. Wie viele Liter sind das auf 1 m²?", "60 Liter", [["6 Liter", "1 mm ist 1 Liter."], ["600 Liter", "Hier ist eine Null zu viel."]], "Millimeter und Liter pro Quadratmeter sind gleich viele."),
-			tap("t1", "Was gehört in die Tabelle deiner *Messwoche*?", ["Datum", "Uhrzeit", "Lieblingsfarbe", "Temperatur"], [0, 1, 3], "Dazu kommt noch der Niederschlag."),
-		],
-	},
+	practice: [
+		choice("c1", "Wo hängt das Thermometer richtig?", "im Schatten, etwa 2 m hoch", [["in der Sonne an der Wand", "Dann misst du die Hitze der Wand mit."], ["auf dem Boden", "Dort ist die Luft anders warm."]], "Nur so sind Messwerte vergleichbar.", "Es war der letzte Platz im Bild."),
+		type("w1", "7 Uhr: 5 °C, 14 Uhr: 12 °C, 21 Uhr: 7 °C. Wie hoch ist das Tagesmittel in °C?", ["8", "8 °C"], "(5 + 12 + 7) : 3 = 24 : 3 = 8.", "Zähle die drei Werte zusammen und teile durch 3."),
+	],
+	bonus: [
+		bonusType(
+			"luecke",
+			"Drei Messungen ergeben im Mittel 9 °C. Morgens waren es 6 °C, abends 8 °C. Welcher Wert fehlt für mittags, in °C?",
+			["13", "13 °C", "13°C", "13 Grad"],
+			"Alle drei Werte zusammen ergeben 3 mal 9, also 27. Nach Abzug von 6 und 8 bleiben für mittags 13 °C.",
+			"Gehe vom Mittelwert zurück zur Summe der drei Messungen.",
+		),
+		bonusTap(
+			"bericht",
+			"Ihr vergleicht Temperatur und Regen über eine Woche. Welche zwei Änderungen machen euren Wetterbericht besser vergleichbar und lesbar?",
+			["Temperatur und Regen auf derselben Skala ohne Einheiten zeigen", "jeweils nur beim ersten Sonnenstrahl messen", "jeden Tag zu denselben Zeiten messen", "Temperatur als Linie und Regen als Säulen zeigen"],
+			[2, 3],
+			"Messungen zu denselben Zeiten lassen sich besser vergleichen. Eine Linie zeigt den Temperaturverlauf, Säulen zeigen die Regenmengen in Millimetern.",
+			"Prüfe den Zeitpunkt der Messung und die passende Darstellung für jede Messgröße.",
+		),
+	],
 	jobs: ["Plane eine Messwoche an deiner Schule: Temperatur und Niederschlag.", "Schule A misst an der Südwand, B im Schatten. Welche Werte sind besser?"],
 	starts: ["Wir messen jeden Tag um …", "Das Thermometer hängt …", "Die Werte zeichnen wir …"],
 	topic: "Messen wie eine Wetterstation",
@@ -281,17 +301,27 @@ const earth: StudioLesson = {
 	],
 	tip: "Was lag schon nach Sekunden unten im Glas?",
 	slips: ["Ton ist so fein, dass er lange schwebt.", "Humus schwimmt oft oben."],
-	practice: {
-		1: [
-			tap("t1", "Woraus besteht *Boden*?", ["Mineralkörner", "Humus", "Plastik", "Luft", "Wasser"], [0, 1, 3, 4], "Plastik gehört nicht in den Boden.", "Eines ist Müll."),
-			choice("c1", "Was ist *Humus*?", "zersetzte Pflanzenreste", [["ein hartes Gestein", "Er ist weich und dunkel."], ["ein Regenwurm", "Regenwürmer helfen, ihn zu bilden."]], "Er macht den Boden dunkel und fruchtbar.", "Er schwamm oben im Glas."),
-		],
-		2: [
-			choice("c2", "Ein Landwirt hat ein Sandfeld und ein Lössfeld. Wohin mit dem Weizen?", "auf das Lössfeld", [["auf das Sandfeld", "Sand speichert zu wenig Wasser und Nährstoffe."], ["Es ist egal.", "Weizen braucht einen guten Boden."]], "Löss speichert viel Wasser und Nährstoffe."),
-			choice("c3", "Deine Topfpflanze steht nach dem Gießen lange im Wasser. Welcher Boden ist es wohl?", "tonreicher Boden", [["Sandboden", "Da liefe das Wasser schnell durch."], ["reiner Kies", "Da liefe es noch schneller durch."]], "In dichtem Ton versickert Wasser kaum. Sand lockert ihn auf."),
-			type("w1", "Wie heißt der fruchtbare Staub, den der Wind in der Eiszeit abgelagert hat?", ["Löss", "Löß"], "Er liegt zum Beispiel im Gäuboden."),
-		],
-	},
+	practice: [
+		tap("t1", "Woraus besteht *Boden*?", ["Mineralkörner", "Humus", "Plastik", "Luft", "Wasser"], [0, 1, 3, 4], "Plastik gehört nicht in den Boden.", "Eines ist Müll."),
+		choice("c1", "Was ist *Humus*?", "zersetzte Pflanzenreste", [["ein hartes Gestein", "Er ist weich und dunkel."], ["ein Regenwurm", "Regenwürmer helfen, ihn zu bilden."]], "Er macht den Boden dunkel und fruchtbar.", "Er schwamm oben im Glas."),
+	],
+	bonus: [
+		choice(
+			"rolle",
+			"Aus einer feuchten Bodenprobe lässt sich eine glänzende Rolle formen. Eine zweite knirscht beim Reiben. In welcher Probe wird Wasser vermutlich schneller versickern?",
+			"in der knirschenden Probe, weil sie groben Sand enthält",
+			[["in der glänzenden Probe, weil Ton viel Wasser speichert", "Wasser speichern und Wasser schnell durchlassen sind zwei verschiedene Eigenschaften."], ["in beiden gleich schnell, weil beide feucht sind", "Die gleiche Feuchtigkeit sagt wenig über die Größe und Dichte der Körner."]],
+			"Die knirschende Probe enthält groben, lockeren Sand. Durch ihn versickert Wasser schneller als durch dichten Ton, der sich zu einer glänzenden Rolle formen lässt.",
+		),
+		bonusTap(
+			"staub",
+			"Ein Acker im Gäuboden liegt auf feinem Staub aus der Eiszeit. Welche zwei Einträge passen in den Steckbrief dieser Ablagerung?",
+			["aus grobem Kies aufgebaut", "aus abgestorbenen Pflanzen entstanden", "vom Wind gebracht", "besonders fruchtbarer Löss"],
+			[2, 3],
+			"Der Wind brachte den feinen Staub in der Eiszeit. Daraus entstand der besonders fruchtbare Löss. Zersetzte Pflanzenreste bilden dagegen Humus.",
+			"Achte auf Korngröße und Transport. Wie gelangte der Staub in den Gäuboden?",
+		),
+	],
 	jobs: ["Beschreibe die Schlämmprobe: Was brauchst du, was tust du, was siehst du?", "Ein Feld mit Sand, eines mit Löss: Was baust du wo an? Begründe."],
 	starts: ["Zuerst fülle ich …", "Ganz unten setzt sich …", "Auf den Löss kommt …"],
 	topic: "Was im Glas nach unten sinkt",
@@ -377,17 +407,27 @@ const factors: StudioLesson = {
 	],
 	tip: "Wie waren Regen, Temperatur und Gelände bei den Kühen?",
 	slips: ["Löss liegt im Gäuboden.", "Im Allgäu regnet es besonders viel."],
-	practice: {
-		1: [
-			choice("c1", "Was ist die *Vegetationszeit*?", "die Zeit im Jahr, in der Pflanzen wachsen können", [["die Zeit, in der geerntet wird", "Die Ernte ist nur der Schluss."], ["die Schulferien", "Darauf achten Pflanzen nicht."]], "Je wärmer ein Ort, desto länger ist sie.", "Vegetation bedeutet Pflanzenwelt."),
-			tap("t1", "Welche sind *natürliche* Einflussfaktoren?", ["Boden", "Relief", "Preis im Laden", "Temperatur"], [0, 1, 3], "Den Preis machen Menschen.", "Eines bestimmen Menschen."),
-		],
-		2: [
-			choice("c2", "Ein Hof liegt an steilen Hängen auf 900 m Höhe. Was passt am besten?", "Weiden und Wald", [["Zuckerrüben", "Sie brauchen ebenen, warmen, fruchtbaren Boden."], ["Weizen auf großen Feldern", "Große Maschinen kommen am Hang nicht zurecht."]], "Kühl und steil: Da wachsen Gras und Bäume."),
-			choice("c3", "Der Weizenpreis steigt stark. Was könnte passieren?", "Mehr Betriebe bauen Weizen an.", [["Es regnet öfter.", "Preise ändern das Wetter nicht."], ["Der Boden wird zu Löss.", "Löss entstand in der Eiszeit."]], "Neben der Natur entscheiden auch Menschen."),
-			type("w1", "Viel Regen, kühl, hügelig: In welcher Region Bayerns gibt es darum viele Milchkühe?", ["Allgäu", "im Allgäu"], "Dort gibt es viel Grünland."),
-		],
-	},
+	practice: [
+		choice("c1", "Was ist die *Vegetationszeit*?", "die Zeit im Jahr, in der Pflanzen wachsen können", [["die Zeit, in der geerntet wird", "Die Ernte ist nur der Schluss."], ["die Schulferien", "Darauf achten Pflanzen nicht."]], "Je wärmer ein Ort, desto länger ist sie.", "Vegetation bedeutet Pflanzenwelt."),
+		tap("t1", "Welche sind *natürliche* Einflussfaktoren?", ["Boden", "Relief", "Preis im Laden", "Temperatur"], [0, 1, 3], "Den Preis machen Menschen.", "Eines bestimmen Menschen."),
+	],
+	bonus: [
+		choice(
+			"maschinen",
+			"Zwei Höfe haben dasselbe Klima und denselben Boden. Hof A liegt in einer Ebene, Hof B am steilen Hang. Warum ist die Ernte mit großen Maschinen bei A leichter?",
+			"Auf ebenem Gelände können die Maschinen leichter fahren.",
+			[["Die Pflanzen haben bei A wegen des Klimas länger Zeit zum Wachsen.", "Das Klima ist gleich. Welche Eigenschaft des Geländes unterscheidet die Höfe?"], ["Der Boden liefert den Pflanzen bei A mehr Nährstoffe.", "Der Boden ist laut Aufgabe gleich. Was beeinflusst die Fahrt der Maschine?"]],
+			"Das Relief macht den Unterschied. Auf der Ebene von Hof A können große Maschinen leichter fahren als am steilen Hang von Hof B.",
+		),
+		bonusTap(
+			"anbau",
+			"Ein Betrieb bei Straubing erwägt mehr Weizen. Welche beiden Gründe sprechen dafür, einer aus der Natur und einer vom Markt?",
+			["fruchtbarer Lössboden", "ein stark fallender Weizenpreis", "ein steigender Weizenpreis", "steile Hänge für große Maschinen"],
+			[0, 2],
+			"Fruchtbarer Lössboden begünstigt das Wachstum. Ein steigender Weizenpreis kann den Verkauf lohnender machen. So wirken Natur und Markt zusammen.",
+			"Suche eine gute Bedingung für die Pflanzen und einen Anreiz für den Verkauf.",
+		),
+	],
 	jobs: ["Erkläre, warum im Gäuboden vor allem Ackerbau betrieben wird.", "Vergleiche Gäuboden und Allgäu. Erkläre die Unterschiede."],
 	starts: ["Im Gäuboden ist der Boden …", "Im Allgäu regnet es …", "Darum wächst dort …"],
 	topic: "Warum Weizen hier, Kühe dort?",
@@ -478,17 +518,27 @@ const regions: StudioLesson = {
 	],
 	tip: "Welches Zeichen lag zwischen Ingolstadt und Landshut?",
 	slips: ["Wein wächst in Mainfranken.", "Reis wird in Bayern nicht angebaut."],
-	practice: {
-		1: [
-			choice("c1", "Was macht man aus Hopfen?", "Bier", [["Käse", "Käse macht man aus Milch."], ["Zucker", "Zucker kommt bei uns aus Zuckerrüben."]], "Hopfen gibt dem Bier seinen Geschmack.", "Es ist ein Getränk für Erwachsene."),
-			type("w1", "In welcher bayerischen Region wächst viel Gemüse, gleich bei Nürnberg?", ["Knoblauchsland", "im Knoblauchsland"], "Der Name verrät ein Gemüse.", "Der Name beginnt mit einem Gewürz, das stark riecht."),
-		],
-		2: [
-			choice("c2", "Joghurt aus dem Allgäu oder Banane aus Ecuador: Was hat den längeren Weg?", "die Banane", [["der Joghurt", "Er bleibt meist in Deutschland."], ["beide gleich", "Ecuador liegt in Südamerika."]], "Sie fährt mit dem Schiff über den Atlantik."),
-			choice("c3", "Gäuboden und Magdeburger Börde haben etwas gemeinsam. Was?", "fruchtbaren Lössboden", [["Weinberge", "Wein wächst in Mainfranken."], ["sehr viel Regen", "Viel Regen gibt es im Allgäu."]], "Darum lohnt sich dort Ackerbau."),
-			tap("t1", "Was erkennst du auf einer *thematischen Karte* zur Landwirtschaft?", ["wo Wein wächst", "wo Ackerbau überwiegt", "wie das Wetter morgen wird"], [0, 1], "Farben und Zeichen zeigen die Nutzung."),
-		],
-	},
+	practice: [
+		choice("c1", "Was macht man aus Hopfen?", "Bier", [["Käse", "Käse macht man aus Milch."], ["Zucker", "Zucker kommt bei uns aus Zuckerrüben."]], "Hopfen gibt dem Bier seinen Geschmack.", "Es ist ein Getränk für Erwachsene."),
+		type("w1", "In welcher bayerischen Region wächst viel Gemüse, gleich bei Nürnberg?", ["Knoblauchsland", "im Knoblauchsland"], "Der Name verrät ein Gemüse.", "Der Name beginnt mit einem Gewürz, das stark riecht."),
+	],
+	bonus: [
+		choice(
+			"c3",
+			"Gäuboden und Magdeburger Börde haben etwas gemeinsam. Was?",
+			"fruchtbaren Lössboden",
+			[["viele Almweiden für Milchvieh", "Almweiden passen zum Alpenraum. Was begünstigt den Ackerbau in beiden Gebieten?"], ["große Weinberge an steilen Hängen", "Weinberge kennst du aus Mainfranken. Welche Bodenart teilen die beiden Ackerbaugebiete?"]],
+			"Beide Gebiete haben fruchtbaren Lössboden. Deshalb eignen sich der Gäuboden und die Magdeburger Börde besonders gut für Ackerbau.",
+		),
+		bonusTap(
+			"lieferung",
+			"Die Milch aus dem Allgäu kommt vom Hof über mehrere Stationen in den Laden. Welche zwei Wege sind direkte Schritte der Lieferkette aus der Lektion?",
+			["Hof zum Großhandel", "Hof zur Molkerei", "Großhandel zum Laden", "Laden zur Molkerei"],
+			[1, 2],
+			"Vom Hof geht die Milch direkt zur Molkerei. Nach der Verarbeitung kommt sie zum Großhandel. Vom Großhandel geht sie direkt zum Laden. Auf beiden gewählten Wegen liegt keine weitere Station dazwischen.",
+			"Wer verarbeitet die Milch vor dem Großhandel? Wer verkauft sie am Schluss?",
+		),
+	],
 	jobs: ["Beschreibe drei Agrarräume in Bayern: Lage und typische Nutzung.", "Verfolge einen Joghurt und eine Banane bis in den Supermarkt. Vergleiche."],
 	starts: ["Im Gäuboden …", "Im Allgäu …", "Die Banane kommt …"],
 	topic: "Weizen, Milch, Hopfen, Wein, Gemüse",
@@ -573,17 +623,27 @@ const organic: StudioLesson = {
 	],
 	tip: "Womit düngt und schützt ein Bio-Hof, womit nicht?",
 	slips: ["Der Wechsel hält den Boden gesund und gehört zu Bio.", "Mist ist der wichtigste Dünger auf Bio-Höfen."],
-	practice: {
-		1: [
-			tap("t1", "Womit düngt ein *Bio-Hof*?", ["Mist", "Mineralstickstoff", "Kompost"], [0, 2], "Mineraldünger aus Stickstoff ist bei Bio verboten.", "Es kommt von Tieren und Pflanzen."),
-			choice("c1", "Wo ist der Ertrag je Fläche meist höher?", "in der konventionellen Landwirtschaft", [["in der ökologischen Landwirtschaft", "Dort ist er meist niedriger."], ["Er ist immer gleich.", "Vergleiche noch einmal die Balken."]], "Mineraldünger und Pflanzenschutz erhöhen den Ertrag.", "Schau auf den obersten Balken."),
-		],
-		2: [
-			choice("c2", "Alle Höfe stellen auf Bio um, und wir essen genauso viel wie vorher. Was folgt?", "Es wird mehr Ackerfläche gebraucht.", [["Es wird weniger Fläche gebraucht.", "Der Ertrag je Fläche ist bei Bio kleiner."], ["Die Preise sinken.", "Bio kostet meist mehr."]], "Darum gehört auch weniger Wegwerfen zur Lösung."),
-			choice("c3", "Welcher Kauf schont die Umwelt am meisten?", "Bio-Karotten vom Hof nebenan im Herbst", [["Bio-Trauben aus Südafrika im Winter", "Der Weg ist sehr lang."], ["eingeflogene Erdbeeren im Januar", "Flugzeuge belasten die Umwelt stark."]], "Bio, regional und saisonal zugleich."),
-			tap("t2", "Was spricht *für* die konventionelle Landwirtschaft?", ["viel Ertrag auf wenig Fläche", "mehr Wildblumen im Feld", "günstige Preise"], [0, 2], "Dafür leiden Insekten und manchmal das Grundwasser."),
-		],
-	},
+	practice: [
+		tap("t1", "Womit düngt ein *Bio-Hof*?", ["Mist", "Mineralstickstoff", "Kompost"], [0, 2], "Mineraldünger aus Stickstoff ist bei Bio verboten.", "Es kommt von Tieren und Pflanzen."),
+		choice("c1", "Wo ist der Ertrag je Fläche meist höher?", "in der konventionellen Landwirtschaft", [["in der ökologischen Landwirtschaft", "Dort ist er meist niedriger."], ["Er ist immer gleich.", "Vergleiche noch einmal die Balken."]], "Mineraldünger und Pflanzenschutz erhöhen den Ertrag.", "Schau auf den obersten Balken."),
+	],
+	bonus: [
+		bonusType(
+			"flaeche",
+			"Zwei Höfe wollen je 24 Tonnen Getreide ernten. Der Bio-Hof erntet 4 Tonnen je Hektar, der andere 6. Wie viele Hektar mehr braucht der Bio-Hof hier?",
+			["2", "2 ha", "2ha", "2 Hektar"],
+			"Für 24 Tonnen braucht der Bio-Hof 24 geteilt durch 4, also 6 Hektar. Der andere braucht 4 Hektar. Der Unterschied beträgt hier 2 Hektar.",
+			"Berechne zuerst für jeden Hof die Fläche. Vergleiche dann beide Flächen.",
+		),
+		bonusTap(
+			"einkauf",
+			"Du erkennst Bio-Karotten am EU-Bio-Siegel. Welche zwei Angaben brauchst du zusätzlich, um kurze Wege und die passende Jahreszeit zu prüfen?",
+			["Farbe des Siegels", "Ort des Anbaus", "Preis pro Kilo", "Erntezeit in der Region"],
+			[1, 3],
+			"Der Anbauort hilft beim Einschätzen des Wegs. Die Erntezeit in der Region zeigt, wann Karotten hier Saison haben. Siegel und Preis verraten beides nicht.",
+			"Woher kommt das Gemüse? Wann wird es bei euch geerntet?",
+		),
+	],
 	jobs: ["Stelle Vorteile und Nachteile beider Arten der Landwirtschaft gegenüber.", "Nur noch Bio in der Mensa? Nimm Stellung: Umwelt, Region, Preis."],
 	starts: ["Konventionelle Betriebe …", "Bio-Höfe …", "Ich finde, die Mensa …"],
 	topic: "Zwei Höfe im Vergleich",
