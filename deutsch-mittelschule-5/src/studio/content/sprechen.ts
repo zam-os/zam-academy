@@ -125,48 +125,39 @@ const zuhoeren: StudioLesson = {
 		"Achte darauf, ob die Notiz stimmt: Wie lange ist die Bücherei zu?",
 		"Eine gute Nachfrage nennt genau die Angabe, die fehlt.",
 	],
-	practice: {
-		1: [
-			tap(
-				"main",
-				"Tippe auf die Hauptaussage der Durchsage.",
-				[
-					"Am Mittwoch ist die Bücherei in der großen Pause zu.",
-					"Die Bücherei hat neue Regale.",
-					"Raum 12 liegt neben dem Fenster.",
-				],
-				[0],
-				"Um die Schließung geht es in der ganzen Durchsage. Regale und Fenster kommen nicht vor.",
-				"Welcher Satz sagt, warum es die Durchsage gibt?",
-			),
+	own: tap(
+		"main",
+		"Tippe auf die Hauptaussage der Durchsage.",
+		[
+			"Am Mittwoch ist die Bücherei in der großen Pause zu.",
+			"Die Bücherei hat neue Regale.",
+			"Raum 12 liegt neben dem Fenster.",
 		],
-		2: [
-			choice(
-				"partner",
-				"Ben sagt: „Am Donnerstag ist die Bücherei zu.“ Was antwortest du?",
-				"„Nein, am Mittwoch. Am Donnerstag kannst du Bücher zurückgeben.“",
-				[
-					"„Ja, und am Freitag auch.“",
-					"„Das ist doch egal.“",
-				],
-				"Du berichtigst den Tag und sagst dazu, was am Donnerstag wirklich möglich ist.",
-			),
-			tap(
-				"note",
-				"„Der Ausflug beginnt um acht Uhr. Treffpunkt ist der Haupteingang. Hoffentlich regnet es nicht.“ Welche zwei Stichwörter notierst du?",
-				["Beginn: 8 Uhr", "Hoffnung", "Haupteingang", "Regen?"],
-				[0, 2],
-				"Uhrzeit und Treffpunkt musst du wissen. Die Hoffnung auf gutes Wetter ändert den Plan nicht.",
-			),
-			choice(
-				"ask",
-				"„Wer mitfahren will, gibt den Zettel bis … krrk … ab.“ Welche Nachfrage passt?",
-				"Bis wann soll ich den Zettel abgeben?",
-				["Welche Farbe hat der Zettel?", "Warum gibt es Zettel?"],
-				"Nach „bis“ fehlt eine Zeitangabe. Genau danach fragst du.",
-			),
-		],
-	},
+		[0],
+		"Um die Schließung geht es in der ganzen Durchsage. Regale und Fenster kommen nicht vor.",
+		"Welcher Satz sagt, warum es die Durchsage gibt?",
+	),
+	bonus: [
+		tap(
+			"wrongnotes",
+			"Durchsage: „Der Ausflug am Freitag beginnt um acht Uhr. Treffpunkt ist der Haupteingang, nicht die Turnhalle. Bringt Regenjacken mit.“\nWelche zwei Stichwörter hat Ben falsch notiert?",
+			["Freitag", "9 Uhr", "Turnhalle", "Regenjacke"],
+			[1, 2],
+			"Der Ausflug beginnt um acht Uhr, und der Treffpunkt ist der Haupteingang. „Freitag“ und „Regenjacke“ stimmen.",
+			"Vergleiche jedes Stichwort mit der Durchsage. Achte auf das Wort „nicht“.",
+		),
+		choice(
+			"shortest",
+			"„Die Lesegruppe trifft sich diese Woche nicht am Dienstag, sondern am Donnerstag zur selben Zeit in Raum 8.“\nWelche Notiz ist kurz und enthält trotzdem alles Wichtige?",
+			"Lesegruppe neu: Donnerstag, gleiche Zeit, Raum 8",
+			[
+				"Lesegruppe: Dienstag fällt aus, dafür anderer Tag",
+				"Neu: Donnerstag, zur gleichen Zeit wie immer, Raum 8",
+			],
+			"Hier steht, wer sich wann und wo trifft. Bei „anderer Tag“ fehlt der neue Termin, und die dritte Notiz verrät nicht, wer sich trifft.",
+			"Prüfe jede Notiz: Wer? Wann? Wo?",
+		),
+	],
 };
 
 const vortrag: StudioLesson = {
@@ -287,50 +278,44 @@ const vortrag: StudioLesson = {
 		"Ein neues Kind weiß noch nichts über den Weg.",
 		"Wer nicht mitkommt, braucht Zeit und etwas zum Hinschauen.",
 	],
-	practice: {
-		1: [
-			tap(
-				"words",
-				"Welche zwei Einträge passen auf einen Stichwortzettel?",
-				[
-					"Treppe hoch",
-					"Danach geht ihr ganz langsam weiter, bis ihr oben seid.",
-					"Tür 12",
-				],
-				[0, 2],
-				"Stichwörter sind kurz. Den ganzen Satz bildest du erst beim Sprechen.",
-				"Such die beiden kürzesten Einträge.",
-			),
+	own: tap(
+		"words",
+		"Welche zwei Einträge passen auf einen Stichwortzettel?",
+		[
+			"Treppe hoch",
+			"Danach geht ihr ganz langsam weiter, bis ihr oben seid.",
+			"Tür 12",
 		],
-		2: [
-			choice(
-				"lend",
-				"Du erklärst Erstklässlern, wie man ein Buch ausleiht. Welches Bild hilft am besten?",
-				"drei Bilder: Buch aussuchen, zur Theke gehen, Ausweis zeigen",
-				["ein Foto vom Schulhaus", "eine Liste mit allen Büchern"],
-				"Die drei Bilder zeigen die Schritte in der richtigen Reihenfolge.",
-			),
-			tap(
-				"pause",
-				"Nach welchen zwei Sätzen ist eine Pause besonders wichtig?",
-				[
-					"„Hallo, ich bin Emre.“",
-					"„Geht an der Turnhalle rechts.“",
-					"„Dann nehmt ihr die zweite Tür links.“",
-					"„Danke fürs Zuhören.“",
-				],
-				[1, 2],
-				"Beide Sätze nennen eine Richtung. Die Zuhörenden stellen sich den Weg erst vor.",
-			),
-			choice(
-				"open",
-				"Welcher Einstieg passt zu einem Vortrag über Igel im Schulgarten?",
-				"„Heute erfahrt ihr, wie wir den Igeln im Schulgarten helfen.“",
-				["„Ich weiß auch nicht, was ich sagen soll.“", "„Igel eins, Igel zwei, Igel drei.“"],
-				"Der Satz nennt das Thema und sagt, was die Zuhörenden erfahren.",
-			),
-		],
-	},
+		[0, 2],
+		"Stichwörter sind kurz. Den ganzen Satz bildest du erst beim Sprechen.",
+		"Such die beiden kürzesten Einträge.",
+	),
+	bonus: [
+		tap(
+			"pause",
+			"Nach welchen zwei Sätzen ist eine Pause besonders wichtig?",
+			[
+				"„Hallo, ich bin Emre.“",
+				"„Geht an der Turnhalle rechts.“",
+				"„Dann nehmt ihr die zweite Tür links.“",
+				"„Danke fürs Zuhören.“",
+			],
+			[1, 2],
+			"„Geht an der Turnhalle rechts“ und „Dann nehmt ihr die zweite Tür links“ nennen eine Richtung. Die Zuhörenden stellen sich den Weg erst vor.",
+			"Wo müssen die Zuhörenden sich etwas merken oder vorstellen?",
+		),
+		choice(
+			"keyword",
+			"Im Vortrag sagst du: „Die Bücherei hat montags und mittwochs in der zweiten Pause geöffnet.“ Welcher Eintrag hilft dir auf dem Stichwortzettel am meisten?",
+			"offen: Mo + Mi, 2. Pause",
+			[
+				"Öffnungszeiten der Bücherei",
+				"Die Bücherei hat montags und mittwochs in der zweiten Pause geöffnet.",
+			],
+			"„Offen: Mo + Mi, 2. Pause“ enthält alle Angaben, ist aber kein Satz zum Ablesen. „Öffnungszeiten“ allein sagt dir nicht, wann.",
+			"Der Eintrag soll kurz sein und dir trotzdem jede Angabe verraten.",
+		),
+	],
 };
 
 const vorlesen: StudioLesson = {
@@ -459,41 +444,38 @@ const vorlesen: StudioLesson = {
 		"Wer zuhört, braucht zuerst einen Ort und eine Figur.",
 		"Lies den Satz probeweise laut. Was klingt natürlich?",
 	],
-	practice: {
-		1: [
-			choice(
-				"tempo",
-				"„Langsam, ganz langsam öffnete sich die Tür.“ Wie liest du den Satz?",
-				"ruhig und mit wenig Tempo",
-				["so schnell wie möglich", "alle Wörter gleich laut gerufen"],
-				"Das Tempo passt zum Inhalt: Die Tür geht langsam auf.",
-				"Lies nach, wie sich die Tür bewegt.",
-			),
-		],
-		2: [
-			tap(
-				"stress",
-				"Welches Wort betonst du, damit die Überraschung ankommt?",
-				["Im", "Koffer", "lag", "eine", "Schlange."],
-				[4],
-				"Mit der Schlange rechnet niemand. Deshalb bekommt sie die Betonung.",
-			),
-			choice(
-				"verse",
-				"„Der Wind erzählt den alten Bäumen / von Schiffen, Meer und Möwenträumen.“ Was machst du beim Schrägstrich?",
-				"ohne Pause weiterlesen, denn der Satz geht weiter",
-				["lange anhalten, denn die Zeile ist zu Ende", "die Stimme ganz senken wie bei einem Punkt"],
-				"„erzählt … von Schiffen“ gehört zusammen. Der Sinn zählt mehr als das Zeilenende.",
-			),
-			choice(
-				"mira",
-				"Du erzählst die Szene aus Miras Sicht. Welcher Satz passt?",
-				"„Ich hielt die Luft an, denn es klopfte schon wieder.“",
-				["„Mira hielt die Luft an, denn es klopfte.“", "„Der Spatz freute sich auf Mira.“"],
-				"Mira sagt „ich“ und erzählt nur, was sie selbst merkt.",
-			),
-		],
-	},
+	own: choice(
+		"tempo",
+		"„Langsam, ganz langsam öffnete sich die Tür.“\nWie liest du den Satz?",
+		"ruhig und mit wenig Tempo",
+		["so schnell wie möglich", "alle Wörter gleich laut gerufen"],
+		"Das Tempo passt zum Inhalt: Die Tür geht langsam auf.",
+		"Lies nach, wie sich die Tür bewegt.",
+	),
+	bonus: [
+		choice(
+			"verse",
+			"„Der Wind erzählt den alten Bäumen / von Schiffen, Meer und Möwenträumen.“\nWas machst du beim Schrägstrich?",
+			"ohne Pause weiterlesen, denn der Satz geht weiter",
+			[
+				"eine lange Pause machen, denn die Zeile ist zu Ende",
+				"die Stimme ganz senken wie bei einem Punkt",
+			],
+			"„Erzählt … von Schiffen“ gehört zusammen. Der Sinn zählt mehr als das Zeilenende.",
+			"Lies beide Zeilen laut. Wo ist der Satz wirklich zu Ende?",
+		),
+		choice(
+			"mira",
+			"Du erzählst die Szene aus Miras Sicht. Welcher Satz passt?",
+			"„Ich hielt die Luft an, denn es klopfte schon wieder.“",
+			[
+				"„Mira hielt die Luft an, denn es klopfte schon wieder.“",
+				"„Ich wartete, und der Spatz freute sich schon sehr auf mich.“",
+			],
+			"Mira sagt „ich“ und erzählt nur, was sie selbst merkt. Was der Spatz fühlt, kann sie nicht wissen.",
+			"Stell dir vor, du bist Mira. Welches Wort benutzt du für dich selbst?",
+		),
+	],
 };
 
 const gespraech: StudioLesson = {
@@ -629,46 +611,43 @@ const gespraech: StudioLesson = {
 		"Wer unterbrochen wird, möchte zu Ende sprechen.",
 		"Wie sprichst du mit Erwachsenen, die du siezt?",
 	],
-	practice: {
-		1: [
-			tap(
-				"isentence",
-				"Welche zwei Sätze sind Ich-Sätze ohne Vorwurf?",
-				[
-					"Ich kann mich so nicht konzentrieren.",
-					"Du nervst!",
-					"Ich hätte gern fünf Minuten Ruhe.",
-					"Immer bist du so laut!",
-				],
-				[0, 2],
-				"Beide sagen, wie es dir geht oder was du brauchst. Die anderen greifen jemanden an.",
-				"Schau auf das erste Wort und auf den Ton.",
-			),
+	own: tap(
+		"isentence",
+		"Welche zwei Sätze sind Ich-Sätze ohne Vorwurf?",
+		[
+			"Ich kann mich so nicht konzentrieren.",
+			"Du nervst!",
+			"Ich hätte gern fünf Minuten Ruhe.",
+			"Immer bist du so laut!",
 		],
-		2: [
-			choice(
-				"table",
-				"Zwei Gruppen brauchen denselben Tisch. Welcher Satz löst das Problem am besten?",
-				"„Ihr braucht Platz zum Kleben, wir zum Lesen. Nehmt ihr den Tisch, und wir setzen uns auf den Teppich?“",
-				["„Wir waren zuerst da, also geht weg.“", "„Dann macht eben niemand weiter.“"],
-				"Der Satz nennt, was beide brauchen, und schlägt eine Lösung für beide vor.",
-			),
-			choice(
-				"sorry",
-				"Du hast Jo aus Versehen unterbrochen. Was sagst du?",
-				"„Entschuldige, ich wollte dich nicht unterbrechen. Sprich bitte weiter.“",
-				["„Du redest ja auch viel zu lange.“", "„Ist doch nicht schlimm, weiter im Text.“"],
-				"Du entschuldigst dich und gibst Jo das Wort zurück.",
-			),
-			choice(
-				"repeat",
-				"Mira sagt: „Ich will nicht mitspielen, weil ihr immer so hart werft.“ Wie zeigst du, dass du zugehört hast?",
-				"„Du hättest Lust, aber die Bälle sind dir zu fest.“",
-				["„Dann lass es eben.“", "„So hart werfen wir gar nicht.“"],
-				"Du gibst Miras Grund mit eigenen Worten wieder. Erst danach sucht ihr eine Lösung.",
-			),
-		],
-	},
+		[0, 2],
+		"Beide sagen, wie es dir geht oder was du brauchst. Die anderen greifen jemanden an.",
+		"Schau auf das erste Wort und auf den Ton.",
+	),
+	bonus: [
+		choice(
+			"hidden",
+			"Du möchtest den Vorwurf „Nie hilfst du beim Aufräumen!“ anders sagen. Welcher Satz ist ein Ich-Satz ohne versteckten Vorwurf?",
+			"„Ich schaffe es nicht allein, weil so viel herumliegt.“",
+			[
+				"„Ich finde, dass du nie hilfst.“",
+				"„Ich räume hier alles alleine auf, und du sitzt nur herum.“",
+			],
+			"„Ich schaffe es nicht allein“ sagt, was du brauchst, und „weil“ nennt den Grund. Die anderen Sätze beginnen auch mit „Ich“, enden aber mit einem Vorwurf.",
+			"Alle drei Sätze beginnen mit „Ich“. In welchem wird niemand beschuldigt?",
+		),
+		choice(
+			"repeat",
+			"Mira sagt: „Ich will nicht mitspielen, weil ihr immer so hart werft.“ Wie zeigst du, dass du zugehört hast?",
+			"„Du hättest Lust, aber die Bälle sind dir zu fest.“",
+			[
+				"„So hart werfen wir gar nicht.“",
+				"„Dann spielen wir eben etwas anderes, vielleicht Karten.“",
+			],
+			"Du gibst Miras Grund mit eigenen Worten wieder: Die Bälle sind zu fest. Ein Vorschlag kommt erst danach.",
+			"Zuerst sagst du mit eigenen Worten, was du verstanden hast.",
+		),
+	],
 };
 
 const interview: StudioLesson = {
@@ -789,41 +768,42 @@ const interview: StudioLesson = {
 		"Lies nach: Wo liegen Sportsachen, wo Wertsachen?",
 		"Du möchtest nicht vor verschlossener Tür stehen.",
 	],
-	practice: {
-		1: [
-			choice(
-				"turn",
-				"Mach aus „Ist die Bücherei schön?“ eine offene Frage.",
-				"Was gefällt dir an der Bücherei?",
-				["Ist die Bücherei sehr schön?", "Die Bücherei ist schön, oder?"],
-				"„Was“ lässt die andere Person erzählen. Auf die beiden anderen reicht ein Ja.",
-				"Offene Fragen beginnen oft mit einem W-Wort.",
-			),
-		],
-		2: [
-			choice(
-				"follow",
-				"Frau Aydin sagt: „Die neuen Bücher kommen bald.“ Wie hakst du nach?",
-				"„An welchem Tag kommen sie ungefähr?“",
-				["„Mögen Sie Bücher?“", "„Kommen sie bald?“"],
-				"„Bald“ ist ungenau. Du fragst nach dem Tag.",
-			),
-			tap(
-				"proof",
-				"„Montags lesen wir den Kleinen vor. Es kommen meistens zwölf Kinder.“ Welche zwei Notizen sind belegt?",
-				["Vorlesen: montags", "Vorlesen macht allen Spaß", "meistens 12 Kinder", "immer 12 Kinder"],
-				[0, 2],
-				"Von Spaß war keine Rede. „Meistens“ ist nicht dasselbe wie „immer“.",
-			),
-			choice(
-				"poster",
-				"Du hast drei Kinder nach ihrem Lieblingsbuch gefragt. Welche Ordnung passt auf dein Plakat?",
-				"Name – Lieblingsbuch – Grund",
-				["alle Antworten in einem langen Satz", "nur die Zahl der Fragen"],
-				"Drei Spalten zeigen auf einen Blick, wer was und warum gern liest.",
-			),
-		],
-	},
+	own: choice(
+		"turn",
+		"Mach aus „Ist die Bücherei schön?“ eine offene Frage.",
+		"Was gefällt dir an der Bücherei?",
+		["Ist die Bücherei sehr schön?", "Die Bücherei ist schön, oder?"],
+		"„Was“ lässt die andere Person erzählen. Auf die beiden anderen reicht ein Ja.",
+		"Offene Fragen beginnen oft mit einem W-Wort.",
+	),
+	bonus: [
+		tap(
+			"proof",
+			"„Montags lesen wir den Kleinen vor. Es kommen meistens zwölf Kinder.“\nWelche zwei Notizen sind belegt?",
+			[
+				"Vorlesen: montags",
+				"Vorlesen macht allen Spaß",
+				"meistens 12 Kinder",
+				"immer 12 Kinder",
+			],
+			[0, 2],
+			"„Montags“ und „meistens 12 Kinder“ stehen genau so in der Antwort. Von Spaß war keine Rede, und „meistens“ ist nicht dasselbe wie „immer“.",
+			"Lies die Antwort Wort für Wort nach. Was wurde wirklich gesagt?",
+		),
+		tap(
+			"gaps",
+			"„Unser Chor probt jede Woche. Zwanzig Kinder singen mit. Das Konzert ist im Mai.“\nWelche zwei Fragen musst du noch stellen?",
+			[
+				"Wie viele Kinder singen mit?",
+				"An welchem Tag probt der Chor?",
+				"In welchem Monat ist das Konzert?",
+				"Wo findet das Konzert statt?",
+			],
+			[1, 3],
+			"„Jede Woche“ nennt keinen Tag, und der Ort des Konzerts fehlt. Zwanzig Kinder und der Mai stehen schon in der Antwort.",
+			"Such zu jeder Frage die Antwort im Text. Bei zweien findest du keine.",
+		),
+	],
 };
 
 const rolle: StudioLesson = {
@@ -961,41 +941,40 @@ const rolle: StudioLesson = {
 		"Verbergen heißt: Sam soll den Riss nicht sehen.",
 		"Fair ist, was beiden hilft und ehrlich ist.",
 	],
-	practice: {
-		1: [
-			tap(
-				"signs",
-				"Eine Figur freut sich heimlich. Welche zwei Zeichen passen?",
-				["ein kleines Lächeln", "ein lautes Schimpfen", "die Hand vor dem Mund", "hängende Schultern"],
-				[0, 2],
-				"Lächeln zeigt Freude. Die Hand vor dem Mund versteckt sie.",
-				"Achte auf beide Wörter: heimlich und freuen.",
-			),
-		],
-		2: [
-			choice(
-				"motive",
-				"Lina sagt „Schöne Mütze“ und verdreht dabei die Augen. Was verrät ihr Blick?",
-				"Sie meint es nicht ernst.",
-				["Sie möchte die Mütze kaufen.", "Sie ist sehr müde."],
-				"Worte und Blick passen nicht zusammen. Der Blick verrät, was Lina wirklich denkt.",
-			),
-			choice(
-				"feedback",
-				"Welche Rückmeldung nennt Beobachtung und Wirkung?",
-				"„Du bist langsam zur Tür gegangen. Da wurde ich gespannt.“",
-				["„War gut.“", "„Du hättest dich mehr anstrengen können.“"],
-				"Der langsame Gang ist die Beobachtung, die Spannung ist die Wirkung.",
-			),
-			tap(
-				"brave",
-				"Nuri soll mutiger wirken. Welche zwei Anweisungen helfen beim Spielen?",
-				["Steh aufrecht.", "Sei halt mutig.", "Sprich deutlich und sieh Sam an.", "Dreh dich zur Wand."],
-				[0, 2],
-				"Beide Anweisungen kann man sofort ausführen. „Sei halt mutig“ sagt nicht, wie.",
-			),
-		],
-	},
+	own: tap(
+		"signs",
+		"Eine Figur freut sich heimlich. Welche zwei Zeichen passen?",
+		["ein kleines Lächeln", "ein lautes Schimpfen", "die Hand vor dem Mund", "hängende Schultern"],
+		[0, 2],
+		"Lächeln zeigt Freude. Die Hand vor dem Mund versteckt sie.",
+		"Achte auf beide Wörter: heimlich und freuen.",
+	),
+	bonus: [
+		tap(
+			"brave",
+			"Nuri soll mutiger wirken. Welche zwei Anweisungen helfen beim Spielen?",
+			[
+				"Steh aufrecht.",
+				"Sei halt mutig.",
+				"Sprich deutlich und sieh Sam an.",
+				"Dreh dich zur Wand.",
+			],
+			[0, 2],
+			"„Steh aufrecht“ und „Sprich deutlich und sieh Sam an“ kann man sofort ausführen, und beides wirkt mutig. „Sei halt mutig“ sagt nicht, wie.",
+			"Was kannst du sofort mit Körper oder Stimme tun?",
+		),
+		choice(
+			"betray",
+			"Nuri sagt: „Es ist nichts.“ Das Publikum soll merken, dass das nicht stimmt. Welche Regieanweisung passt?",
+			"Nuri antwortet viel zu schnell und schaut auf den Boden.",
+			[
+				"Nuri lächelt Sam ruhig und freundlich an und malt dann weiter.",
+				"Nuri zeigt Sam das ganze Plakat mit dem Riss.",
+			],
+			"Die schnelle Antwort und der Blick auf den Boden passen nicht zu den Worten. Ruhiges Lächeln wirkt ehrlich, und wer den Riss zeigt, verbirgt nichts.",
+			"Worte und Körper sollen sich widersprechen.",
+		),
+	],
 };
 
 const lernziel: StudioLesson = {
@@ -1129,41 +1108,38 @@ const lernziel: StudioLesson = {
 		"Beim Rückblick geht es um deinen Text, nicht um andere Kinder.",
 		"Nach einer Rückmeldung solltest du wissen, was du als Nächstes tust.",
 	],
-	practice: {
-		1: [
-			choice(
-				"strength",
-				"Womit beginnst du ein Lerngespräch am besten?",
-				"mit einer Stelle, die schon gut gelingt",
-				["mit einer Entschuldigung", "mit dem Text eines anderen Kindes"],
-				"Eine gelungene Stelle zeigt, worauf du aufbauen kannst.",
-				"Denk an die erste Karte aus der Werkstatt.",
-			),
-		],
-		2: [
-			choice(
-				"sharpen",
-				"„Ich will spannender schreiben.“ Wie wird daraus ein prüfbares Ziel?",
-				"„Ich baue in meine Geschichte zwei Geräusche ein.“",
-				["„Ich will wirklich viel spannender schreiben.“", "„Ich schreibe eine längere Geschichte.“"],
-				"Zwei Geräusche kann man im Text zählen. Eine längere Geschichte ist nicht unbedingt spannender.",
-			),
-			tap(
-				"parts",
-				"Welche zwei Angaben fehlen? „Ich übe das Vorlesen.“",
-				["wie oft", "in welcher Farbe", "bis wann", "wie das Buch riecht"],
-				[0, 2],
-				"Mit „dreimal bis Donnerstag“ wird das Ziel prüfbar.",
-			),
-			choice(
-				"check",
-				"Dein Ziel war: „Ich verlängere zehn Wörter, bevor ich sie schreibe.“ Welche Prüffrage passt?",
-				"Bei wie vielen Wörtern habe ich die Verlängerung notiert?",
-				["Bin ich jetzt gut in Deutsch?", "Hat mir das Üben Spaß gemacht?"],
-				"Die Frage prüft genau das, was du dir vorgenommen hast.",
-			),
-		],
-	},
+	own: choice(
+		"strength",
+		"Womit beginnst du ein Lerngespräch am besten?",
+		"mit einer Stelle, die schon gut gelingt",
+		["mit einer Entschuldigung", "mit dem Text eines anderen Kindes"],
+		"Eine gelungene Stelle zeigt, worauf du aufbauen kannst.",
+		"Denk an die erste Karte aus der Werkstatt.",
+	),
+	bonus: [
+		choice(
+			"next",
+			"Dein Ziel war: „Bis Freitag übe ich zehn schwierige Wörter.“ Am Freitag hast du sechs geschafft. Welcher nächste Schritt passt am besten?",
+			"Ich nehme mir die vier fehlenden Wörter bis Dienstag vor.",
+			[
+				"Ich nehme mir bis Dienstag zwanzig neue schwierige Wörter vor.",
+				"Ich übe ab jetzt einfach mehr.",
+			],
+			"Vier Wörter bis Dienstag sind ein kleines Ziel, das du prüfen kannst. Zwanzig wären noch schwerer zu schaffen, und „einfach mehr“ kann niemand prüfen.",
+			"Das neue Ziel soll klein und prüfbar sein.",
+		),
+		choice(
+			"check",
+			"Dein Ziel war: „Ich verlängere zehn Wörter, bevor ich sie schreibe.“ Welche Prüffrage passt?",
+			"Wie viele Wörter habe ich vorher verlängert?",
+			[
+				"Sind meine Texte jetzt besser als vor einer Woche?",
+				"Habe ich wirklich jeden Tag geübt, auch am Wochenende?",
+			],
+			"Die Frage zählt genau das, was du dir vorgenommen hast: verlängerte Wörter. Bessere Texte und tägliches Üben standen nicht im Ziel.",
+			"Lies das Ziel noch einmal. Was genau kann man dort zählen?",
+		),
+	],
 };
 
 export const SPRECHEN = [

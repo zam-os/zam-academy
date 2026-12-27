@@ -1,7 +1,7 @@
 // The four lessons whose pictures have an engine of their own: the rain of the
 // fable, the melody, the torch and the sentence train.
 import type { StudioLesson, Wagon } from "../types";
-import { c } from "./make";
+import { c, choice, order, write } from "./make";
 
 /* ---------- Eine Hörgeschichte nacherzählen ---------- */
 export const listening: StudioLesson = {
@@ -216,70 +216,42 @@ export const listening: StudioLesson = {
 		"Was passiert im Hörtext direkt, bevor die Maus unter das Blatt kriecht?",
 		"Wer hilft hier wem?",
 	],
-	practice: {
-		1: [
-			{
-				kind: "choice",
-				id: "question",
-				question: "Welche Nachfrage klärt, warum die Maus ihre Meinung ändert?",
-				answer: "Was geschah, als der Regen stärker wurde?",
-				wrong: ["Welche Farbe hatte das Blatt?", "Wie heißt der Käfer?"],
-				explain:
-					"Der stärkere Regen ist der Wendepunkt. Farbe und Name kommen in der Geschichte gar nicht vor.",
-				tip: "Eine gute Nachfrage trifft die Stelle, an der sich etwas ändert.",
-			},
-		],
-		2: [
-			{
-				kind: "choice",
-				id: "order",
-				question:
-					"Ein Kind erzählt: „Die Maus sagt danke, dann trifft sie den Käfer, dann fängt es an zu regnen.“ Was stimmt nicht?",
-				answer: "die Reihenfolge",
-				wrong: ["die Figuren", "der Ort"],
-				explain:
-					"Zuerst regnet es, dann bietet der Käfer Platz an, und erst am Ende bedankt sich die Maus.",
-			},
-			{
-				kind: "tap",
-				id: "turn",
-				question: "An welcher Stelle ändert die Maus ihr Verhalten?",
-				segments: [
-					"Ein Käfer bot ihr Platz an.",
-					"„Du bist viel zu klein“, sagte die Maus.",
-					"Als der Regen stärker wurde, kroch sie doch zu ihm.",
-					"Das Blatt hielt beide trocken.",
-				],
-				answers: [2],
-				explain: "Das Wort „doch“ zeigt es: Die Maus entscheidet sich um.",
-			},
-			{
-				kind: "choice",
-				id: "ending",
-				question: "Welcher Satz nennt den Ausgang, ohne etwas zu erfinden?",
-				answer:
-					"Beide bleiben unter dem Blatt trocken, und die Maus macht dem Käfer Platz.",
-				wrong: [
-					"Die Maus und der Käfer ziehen zusammen in ein Haus.",
-					"Der Käfer fliegt beleidigt davon.",
-				],
-				explain:
-					"Ein gemeinsames Haus und ein beleidigter Käfer kommen im Hörtext nicht vor.",
-			},
-			{
-				kind: "choice",
-				id: "moral",
-				question: "Welche Situation aus dem Alltag passt zur Lehre der Fabel?",
-				answer: "Ein jüngeres Kind zeigt dir, wie eine Aufgabe geht.",
-				wrong: [
-					"Du kaufst dir einen neuen Regenschirm.",
-					"Du siehst im Wald ein großes Tier.",
-				],
-				explain:
-					"Die Fabel zeigt: Auch jemand Kleines kann dir helfen. Um Regen oder Größe allein geht es nicht.",
-			},
-		],
+	own: {
+		kind: "choice",
+		id: "question",
+		question: "Welche Nachfrage klärt, warum die Maus ihre Meinung ändert?",
+		answer: "Was geschah, als der Regen stärker wurde?",
+		wrong: ["Welche Farbe hatte das Blatt?", "Wie heißt der Käfer?"],
+		explain:
+			"Der stärkere Regen ist der Wendepunkt. Farbe und Name kommen in der Geschichte gar nicht vor.",
+		tip: "Eine gute Nachfrage trifft die Stelle, an der sich etwas ändert.",
 	},
+	bonus: [
+		order(
+			"retell",
+			"Erzähle die Fabel nach. Tippe die Sätze in der richtigen Reihenfolge an.",
+			[
+				"Eine Maus sucht Schutz vor dem Regen.",
+				"Ein Käfer bietet ihr Platz unter einem Blatt an.",
+				"Die Maus findet den Käfer zu klein zum Helfen.",
+				"Der Regen wird stärker, und die Maus kriecht doch zu ihm.",
+				"Beide bleiben trocken, und die Maus bedankt sich.",
+			],
+			"Erst kommt das Problem, dann das Angebot und die Ablehnung. Der stärkere Regen bringt die Wende, und am Ende steht der Dank.",
+			"Was ist das Problem der Maus? Damit fängt die Geschichte an.",
+		),
+		choice(
+			"moral",
+			"Welche Situation aus dem Alltag passt zur Lehre der Fabel?",
+			"Ein jüngeres Kind zeigt dir, wie eine Aufgabe geht.",
+			[
+				"Ein älteres Kind trägt dir die schwere Schultasche nach Hause.",
+				"Ein jüngeres Kind bittet dich um Hilfe.",
+			],
+			"Die Fabel zeigt: Auch jemand Kleines kann dir helfen. In den anderen Situationen hilft jemand Größeres, oder du hilfst selbst.",
+			"Wer hilft in der Fabel wem? Such dieselbe Verteilung.",
+		),
+	],
 };
 
 /* ---------- Figuren und ihre Entscheidungen verstehen ---------- */
@@ -477,73 +449,40 @@ export const characters: StudioLesson = {
 		"Was muss passieren, damit Jona überhaupt weitersummen kann?",
 		"Leila macht Platz und lädt Jona ein. Was sagt das über die beiden?",
 	],
-	practice: {
-		1: [
-			{
-				kind: "choice",
-				id: "guess",
-				question: "Welcher Satz ist eine Vermutung?",
-				answer: "Jona möchte Leila wohl Mut machen.",
-				wrong: ["Jona summt weiter.", "Leila probt ein Lied."],
-				explain:
-					"Wörter wie „wohl“ oder „vielleicht“ zeigen: Das ist eine Vermutung.",
-				tip: "Achte auf kleine Wörter, die unsicher klingen.",
-			},
-		],
-		2: [
-			{
-				kind: "choice",
-				id: "evidence",
-				question: "Du vermutest: Leila teilt gern. Welcher Beleg passt?",
-				answer: "Leila rückt zur Seite und lädt Jona ein.",
-				wrong: [
-					"Leila probt am Rand des Pausenhofs.",
-					"Der Großvater hat ihr das Lied beigebracht.",
-				],
-				explain:
-					"Leila gibt einen Teil der Bühne ab. Die beiden anderen Sätze sagen nichts über das Teilen.",
-			},
-			{
-				kind: "choice",
-				id: "because",
-				question: "Welcher Satz verbindet eine Vermutung mit einem Beleg?",
-				answer:
-					"Vielleicht will Jona helfen, denn Jona summt weiter, als Leila stockt.",
-				wrong: [
-					"Jona will helfen, das ist einfach so.",
-					"Jona summt, und der Pausenhof ist laut.",
-				],
-				explain:
-					"„Vielleicht“ kennzeichnet die Vermutung, und nach „denn“ folgt der Beleg.",
-			},
-			{
-				kind: "choice",
-				id: "place",
-				question: "Warum probt Leila wohl gerade am Rand des Pausenhofs?",
-				answer: "Dort ist es vermutlich ruhiger als mitten im Lärm.",
-				wrong: [
-					"Dort wartet ihr Großvater auf sie.",
-					"Dort findet gerade Unterricht statt.",
-				],
-				explain:
-					"Der Text nennt den Pausenhof laut. Vom Großvater oder vom Unterricht an diesem Ort steht nichts da.",
-			},
-			{
-				kind: "tap",
-				id: "nuri",
-				question: "Tippe auf den Satz, der etwas vermutet.",
-				segments: [
-					"Nuri las die Nachricht.",
-					"Nuri legte das Handy weg.",
-					"Vielleicht war Nuri enttäuscht.",
-					"Nuri starrte aus dem Fenster.",
-				],
-				answers: [2],
-				explain:
-					"Die anderen drei Sätze erzählen, was Nuri tut. Die Enttäuschung ist eine Deutung.",
-			},
-		],
+	own: {
+		kind: "choice",
+		id: "guess",
+		question: "Welcher Satz ist eine Vermutung?",
+		answer: "Jona möchte Leila wohl Mut machen.",
+		wrong: ["Jona summt weiter.", "Leila probt ein Lied."],
+		explain:
+			"Wörter wie „wohl“ oder „vielleicht“ zeigen: Das ist eine Vermutung.",
+		tip: "Achte auf kleine Wörter, die unsicher klingen.",
 	},
+	bonus: [
+		choice(
+			"because",
+			"Welcher Satz verbindet eine Vermutung mit einem Beleg?",
+			"Vielleicht will Jona helfen, denn Jona summt weiter, als Leila stockt.",
+			[
+				"Vielleicht will Jona helfen, denn Jona ist bestimmt ein netter Mensch.",
+				"Jona summt weiter, und der Pausenhof ist laut.",
+			],
+			"„Vielleicht“ kennzeichnet die Vermutung, und das Weitersummen steht im Text. „Ein netter Mensch“ steht dort nicht, und der letzte Satz vermutet gar nichts.",
+			"Du brauchst beides: ein unsicheres Wort und eine Stelle, die im Text steht.",
+		),
+		choice(
+			"against",
+			"Jemand behauptet: „Jona summt, um Leila auszulachen.“ Welche Stelle spricht dagegen?",
+			"Leila rückt zur Seite und lädt Jona ein.",
+			[
+				"Leila stockt mitten in der Melodie und singt nicht weiter.",
+				"Der Pausenhof ist laut.",
+			],
+			"Wer sich ausgelacht fühlt, lädt die andere Person nicht auf die Bühne ein. Die beiden anderen Stellen sagen nichts über Jonas Absicht.",
+			"Wie reagiert Leila auf das Summen?",
+		),
+	],
 };
 
 /* ---------- Ein Erlebnis spannend erzählen ---------- */
@@ -780,68 +719,41 @@ export const story: StudioLesson = {
 		"Bei welchem Satz hast du sofort ein Geräusch im Ohr?",
 		"Am Ende muss klar sein, was es mit dem Geräusch auf sich hatte.",
 	],
-	practice: {
-		1: [
-			{
-				kind: "choice",
-				id: "tense",
-				question:
-					"Welches Verb passt in die Lücke? „Sami öffnete die Tür. Dann ___ er in die dunkle Aula.“",
-				answer: "schlich",
-				wrong: ["schleicht", "wird schleichen"],
-				explain:
-					"„Öffnete“ steht im Präteritum. Also bleibt auch „schlich“ im Präteritum.",
-				tip: "In welcher Zeitform steht „öffnete“?",
-			},
-		],
-		2: [
-			{
-				kind: "choice",
-				id: "delay",
-				question: "Welche Stelle zögert den spannendsten Moment hinaus?",
-				answer:
-					"Sami streckte die Hand aus. Er zögerte. Dann zog er langsam den Vorhang zur Seite.",
-				wrong: [
-					"Sami zog den Vorhang weg, und alles war gut.",
-					"Es war ein ganz normaler Nachmittag in der Schule.",
-				],
-				explain:
-					"Mehrere kleine Schritte und das Zögern lassen die Leserinnen und Leser warten.",
-			},
-			{
-				kind: "choice",
-				id: "speech",
-				question: "Wo sind die Zeichen der wörtlichen Rede richtig gesetzt?",
-				answer: "„Wer ist da?“, rief Sami.",
-				wrong: ["„Wer ist da“, rief Sami?", "Wer ist da?, „rief Sami.“"],
-				explain:
-					"Das Fragezeichen gehört zur Frage in die Anführungszeichen. Danach folgt ein Komma.",
-			},
-			{
-				kind: "choice",
-				id: "close",
-				question: "Welcher Satz löst die Geschichte auf?",
-				answer:
-					"Die Hausmeisterin bedankte sich, und Sami nahm endlich seine Jacke mit.",
-				wrong: [
-					"Nach dem Unterricht ging Sami in die Aula.",
-					"Hinter dem Vorhang klirrte es noch einmal.",
-				],
-				explain:
-					"Alles ist geklärt, und Sami hat die Jacke. Der Weg in die Aula gehört an den Anfang, neues Klirren würde nur neue Spannung aufbauen.",
-			},
-			{
-				kind: "choice",
-				id: "show",
-				question:
-					"Welcher Satz zeigt Samis Angst, ohne das Wort „Angst“ zu benutzen?",
-				answer: "Sami hielt die Luft an und rührte sich nicht.",
-				wrong: ["Sami hatte große Angst.", "Sami mochte die Aula sehr."],
-				explain:
-					"Man sieht, was Sami tut, und spürt die Angst selbst. Das wirkt stärker als das Wort.",
-			},
-		],
+	own: {
+		kind: "choice",
+		id: "tense",
+		question:
+			"Welches Verb passt in die Lücke? „Sami öffnete die Tür. Dann ___ er in die dunkle Aula.“",
+		answer: "schlich",
+		wrong: ["schleicht", "wird schleichen"],
+		explain:
+			"„Öffnete“ steht im Präteritum. Also bleibt auch „schlich“ im Präteritum.",
+		tip: "In welcher Zeitform steht „öffnete“?",
 	},
+	bonus: [
+		choice(
+			"delay",
+			"Welche Stelle zögert den spannendsten Moment hinaus?",
+			"Sami streckte die Hand aus. Er zögerte. Dann zog er langsam den Vorhang zur Seite.",
+			[
+				"Sami zog den Vorhang weg, und dahinter stand die Hausmeisterin.",
+				"Es war ein ganz normaler Nachmittag in der Schule, und Sami holte seine Jacke.",
+			],
+			"Mehrere kleine Schritte und das Zögern lassen die Leserinnen und Leser warten. In der zweiten Stelle ist sofort alles verraten.",
+			"Wo musst du beim Lesen am längsten warten?",
+		),
+		choice(
+			"fear",
+			"Welcher Satz zeigt Samis Angst, ohne sie beim Namen zu nennen?",
+			"Sami hielt die Luft an und rührte sich nicht.",
+			[
+				"Sami fürchtete sich schrecklich vor dem Geräusch.",
+				"Sami ging in die Aula und suchte seine Jacke.",
+			],
+			"Man sieht, was Sami tut, und spürt die Angst selbst. „Fürchtete sich“ nennt sie nur, und beim Suchen der Jacke merkt man nichts davon.",
+			"Was macht der Körper, wenn man Angst hat?",
+		),
+	],
 };
 
 /* ---------- Satzglieder finden und verschieben ---------- */
@@ -1119,61 +1031,31 @@ export const sentenceParts: StudioLesson = {
 		"„Wo?“ fragt nach einem Ort.",
 		"Frag vom Verb aus: Wen oder was gibt Nele dem Hund?",
 	],
-	practice: {
-		1: [
-			{
-				kind: "tap",
-				id: "subject",
-				question: "Tippe auf das Subjekt.",
-				segments: ["Im Hof", "bellt", "am Abend", "der kleine Hund."],
-				answers: [3],
-				explain:
-					"Wer oder was bellt? Der kleine Hund. Das Subjekt muss nicht vorne stehen.",
-				tip: "Frag: Wer oder was bellt?",
-			},
-		],
-		2: [
-			{
-				kind: "tap",
-				id: "predicate",
-				question: "Das Prädikat hat hier zwei Teile. Tippe beide an.",
-				segments: ["Am Abend", "hat", "sie", "das Tor", "abgeschlossen."],
-				answers: [1, 4],
-				explain:
-					"„Hat“ und „abgeschlossen“ gehören zusammen, auch wenn sie weit auseinanderstehen.",
-			},
-			{
-				kind: "choice",
-				id: "omit",
-				question:
-					"„Nele füttert im Hof den Hund.“ Was kannst du weglassen, und der Satz ist noch vollständig?",
-				answer: "im Hof",
-				wrong: ["Nele", "füttert"],
-				explain:
-					"„Nele füttert den Hund“ ist ein vollständiger Satz. „Im Hof“ ist eine zusätzliche Ortsangabe.",
-			},
-			{
-				kind: "choice",
-				id: "genitive",
-				question: "Welcher Satz enthält ein Genitivobjekt?",
-				answer: "Wir gedenken der Opfer.",
-				wrong: [
-					"Der Napf des Hundes ist leer.",
-					"Nele gibt dem Hund frisches Wasser.",
-				],
-				explain:
-					"Wessen gedenken wir? Der Opfer. „Des Hundes“ ist dagegen ein Attribut zu „Napf“, und „dem Hund“ steht im Dativ.",
-			},
-			{
-				kind: "choice",
-				id: "whole",
-				question:
-					"„Der kleine Hund von nebenan schläft am Nachmittag.“ Welche Gruppe verschiebst du als Ganzes?",
-				answer: "der kleine Hund von nebenan",
-				wrong: ["der kleine Hund", "von nebenan schläft"],
-				explain:
-					"Umgestellt heißt es: „Am Nachmittag schläft der kleine Hund von nebenan.“ Die ganze Gruppe bleibt zusammen.",
-			},
-		],
+	own: {
+		kind: "tap",
+		id: "subject",
+		question: "Tippe auf das Subjekt.",
+		segments: ["Im Hof", "bellt", "am Abend", "der kleine Hund."],
+		answers: [3],
+		explain:
+			"Wer oder was bellt? Der kleine Hund. Das Subjekt muss nicht vorne stehen.",
+		tip: "Frag: Wer oder was bellt?",
 	},
+	bonus: [
+		write(
+			"move",
+			"„Der kleine Hund von nebenan schläft am Nachmittag.“\nStell den Satz um. Beginne mit „Am Nachmittag“.",
+			["Am Nachmittag schläft der kleine Hund von nebenan."],
+			"Richtig umgestellt heißt der Satz: „Am Nachmittag schläft der kleine Hund von nebenan.“ Die Gruppe bleibt zusammen, und das Verb steht weiter an zweiter Stelle.",
+			"Nach „Am Nachmittag“ kommt gleich das Verb.",
+		),
+		choice(
+			"genitive",
+			"Welcher Satz enthält ein Genitivobjekt?",
+			"Wir gedenken der Opfer.",
+			["Der Napf des Hundes ist leer.", "Nele gibt dem Hund frisches Wasser."],
+			"Wessen gedenken wir? Der Opfer. „Des Hundes“ ist dagegen ein Attribut zu „Napf“, und „dem Hund“ steht im Dativ.",
+			"Frag mit „Wessen?“. Gehört die Antwort zum Verb oder nur zu einem Nomen?",
+		),
+	],
 };

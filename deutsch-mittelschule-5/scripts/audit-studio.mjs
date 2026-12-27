@@ -159,34 +159,31 @@ export async function auditStudio({ send, evaluate, go, shot, base, root }) {
 		);
 		for (const id of ids) {
 			const { title } = lessons.find((l) => l.id === id);
-			for (const level of [1, 2])
-				for (const step of STEP_IDS) {
-					// The first two steps do not depend on the level.
-					if (level === 2 && !["practice", "show"].includes(step)) continue;
-					await go(
-						`${base}#lesson=${id}&level=${level}&step=${step}`,
-						title,
-					);
-					const pages = await evaluate(
-						`document.querySelectorAll('#step [data-page]').length || 1`,
-					);
-					for (let page = 0; page < pages; page++) {
-						if (pages > 1)
-							await evaluate(
-								`document.querySelectorAll('#step [data-page]')[${page}].click()`,
-							);
-						const seen = await evaluate(`(${look})(${width})`);
-						rows.push({ theme, width, id, level, step, page, ...seen });
-						// Pictures for the reviewer: desktop light and phone dark.
-						if ((width === 1280) === (theme === "light"))
-							await shot(`studio-${theme}-${width}-${id}-l${level}-${step}-${page}`);
-					}
+			for (const step of STEP_IDS) {
+				await go(`${base}#lesson=${id}&step=${step}`, title);
+				const pages = await evaluate(
+					`document.querySelectorAll('#step [data-page]').length || 1`,
+				);
+				// Quick check, three tasks and two bonus tasks; two texts.
+				if (step === "practice") assert.equal(pages, 6);
+				if (step === "show") assert.equal(pages, 2);
+				for (let page = 0; page < pages; page++) {
+					if (pages > 1)
+						await evaluate(
+							`document.querySelectorAll('#step [data-page]')[${page}].click()`,
+						);
+					const seen = await evaluate(`(${look})(${width})`);
+					rows.push({ theme, width, id, step, page, ...seen });
+					// Pictures for the reviewer: desktop light and phone dark.
+					if ((width === 1280) === (theme === "light"))
+						await shot(`studio-${theme}-${width}-${id}-${step}-${page}`);
 				}
+			}
 		}
 	}
 	await evaluate("delete document.documentElement.dataset.motion");
 	const where = (r) =>
-		`${r.theme} ${r.width}px ${r.id} L${r.level} ${r.step} ${r.page + 1}`;
+		`${r.theme} ${r.width}px ${r.id} ${r.step} ${r.page + 1}`;
 	const problems = rows.flatMap((r) => [
 		...(r.overflow ? [`${where(r)}: scrolls sideways`] : []),
 		...(r.broken ? [`${where(r)}: broken text`] : []),

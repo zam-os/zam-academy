@@ -21,7 +21,6 @@ export interface NewsroomState {
 	next?: Lesson;
 	open: string;
 	notice: string;
-	levelSelect: string;
 }
 
 const floor = (colour: string, line: string) =>
@@ -133,7 +132,7 @@ export function newsroomHtml(state: NewsroomState): string {
 			return `<button type="button" class="room ${count ? "lit" : ""}" data-stage="${stage.id}" data-room="${stage.id}" aria-pressed="${stage.id === open}"><svg viewBox="0 0 480 270" aria-hidden="true">${DRAW[stage.id]?.(flags) ?? ""}</svg><span class="room-label"><b>${ROOMS[stage.id]}</b><span>${esc(stage.title)}</span></span></button>`;
 		})
 		.join("")}</div></div>${newspaper(state)}</div></section>
-	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Räume zeigen</button>${state.levelSelect}</div>
+	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Räume zeigen</button></div>
 	<div class="stages">${stages
 		.map((stage) => {
 			const own = of(stage.id);

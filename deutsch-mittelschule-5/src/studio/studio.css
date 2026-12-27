@@ -485,6 +485,36 @@ main:has(.studio, .newsroom) {
 	border-color: #a86a00;
 	color: #3d2700;
 }
+/* A solved task keeps its star; the ring shows which one is open. */
+.dots .on[aria-current] {
+	box-shadow:
+		0 0 0 1px var(--surface),
+		0 0 0 4px var(--stage-accent);
+}
+/* Tasks 4 and 5 stand apart: the word says that they are extra. */
+.bonus-word {
+	align-self: center;
+	margin-left: 0.5rem;
+	font-weight: 700;
+	color: var(--gold);
+}
+.row-note {
+	width: fit-content;
+	max-width: 100%;
+	margin: 0.8rem 0;
+	padding: 0.45rem 0.9rem;
+	border: 2px solid var(--gold);
+	border-radius: 0.7rem;
+	background: var(--gold-soft);
+}
+/* On a wide screen it stands level with the row of tasks. */
+#bonus-note {
+	margin-top: 0;
+}
+.row-note > b:first-child {
+	color: var(--gold);
+	margin-right: 0.3rem;
+}
 .portrait {
 	width: 4.2rem;
 	height: 4.2rem;
@@ -1516,6 +1546,70 @@ button.paper-card:hover {
 .question ~ .sheet {
 	margin-top: 1rem;
 }
+/* The text a task is about stands above its question. */
+.given {
+	width: fit-content;
+	max-width: 100%;
+	margin: 1rem 0 0.9rem;
+	padding: 0.2rem 0 0.2rem 1rem;
+	border-left: 4px solid var(--stage-accent);
+	font: 1.15rem / 1.6 ui-serif, Georgia, serif;
+}
+/* On a phone a long line goes on further in, so that lines stay apart. */
+.given span {
+	display: block;
+	padding-left: 1rem;
+	text-indent: -1rem;
+}
+/* Sentences to put in order, one below the other. */
+.sheet.in-order {
+	display: grid;
+	justify-items: start;
+	gap: 0.6rem;
+	line-height: 1.5;
+}
+.rank {
+	color: var(--gold);
+}
+.segment.marked .rank {
+	color: inherit;
+}
+.entry textarea {
+	display: block;
+	width: 100%;
+	max-width: 44rem;
+	margin: 1rem auto 0;
+	padding: 0.7rem 1rem;
+	border: 2px solid var(--line);
+	border-radius: 0.9rem;
+	background: var(--surface);
+	color: var(--ink);
+	font: 1.2rem / 1.4 ui-serif, Georgia, serif;
+	resize: none;
+}
+.entry textarea::placeholder {
+	color: var(--muted);
+	opacity: 1;
+}
+.entry textarea.right {
+	border-color: var(--good);
+	background: color-mix(in srgb, var(--good) 16%, var(--surface));
+}
+.other-star {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.6rem 1rem;
+	margin-top: 1.6rem;
+	padding: 0.7rem 1rem;
+	border: 2px solid var(--gold);
+	border-radius: 0.9rem;
+}
+.other-star p {
+	margin: 0;
+	flex: 1 1 14rem;
+}
 .stages + .lesson-more {
 	max-width: none;
 }
@@ -1976,6 +2070,10 @@ main summary {
 	.dots {
 		float: none;
 	}
+	#bonus-note,
+	#row + .task-prompt {
+		margin-top: 0.8rem;
+	}
 	.stepper button {
 		flex-direction: column;
 		gap: 0.1rem;
@@ -2030,10 +2128,6 @@ main summary {
 		padding: 0.2rem 0;
 		font-size: 0.875rem;
 	}
-	.path-heading .level-select {
-		flex-wrap: wrap;
-		gap: 0.2rem 0.7rem;
-	}
 	/* The stars sit beside the room name, so the title gets the full width. */
 	.studio-head {
 		display: block;
@@ -2046,14 +2140,6 @@ main summary {
 	}
 	.studio-head .eyebrow {
 		padding-right: 5rem;
-	}
-	.lesson-top .level-select {
-		font-size: 0;
-		gap: 0;
-	}
-	.lesson-top .level-select select {
-		font-size: 0.875rem;
-		padding-inline: 0.5rem 0.3rem;
 	}
 	.lesson-top {
 		flex-wrap: nowrap;
