@@ -213,14 +213,13 @@ describe("answer handling, progress and routes", () => {
 		expect(progress.workshopDone).toEqual(["l5-aussprache-betonung"]);
 	});
 
-	it("keeps both task levels and all lesson deep links valid", () => {
+	it("keeps legacy &level= deep links opening every lesson", () => {
 		for (const lesson of LESSONS)
 			for (const level of [1, 2] as const)
 				expect(
 					parseTrainingDeepLink(`#lesson=${lesson.id}&level=${level}`),
 				).toEqual({
 					lessonId: lesson.id,
-					level,
 				});
 		expect(
 			trainingBaseUrl("/latein-gymnasium-5/", "?lesson=l5-aci&level=1&keep=yes"),

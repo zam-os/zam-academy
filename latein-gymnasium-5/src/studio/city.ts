@@ -23,7 +23,6 @@ export interface CityState {
 	arrival?: Lesson;
 	open: string;
 	notice: string;
-	levelSelect: string;
 }
 const [WIDTH, HEIGHT] = [420, 440];
 
@@ -155,7 +154,7 @@ export function cityHtml(state: CityState): string {
 	const laid = lessons.filter((l) => done(l.id)).reverse();
 	return `${state.notice}
 	<section class="journey"><div class="journey-text">${greeting(state)}<button type="button" class="button accent" id="continue">${call} →</button>${next ? `<p class="next">${SITES[next.stage].name}: ${esc(studioLesson(next.id).topic)}</p>` : ""}</div>${map(state)}</section>
-	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Orte zeigen</button>${state.levelSelect}</div>
+	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Orte zeigen</button></div>
 	<div class="stages">${stages
 		.map((stage) => {
 			const own = of(stage.id);

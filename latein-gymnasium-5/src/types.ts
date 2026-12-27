@@ -1,4 +1,5 @@
-export type Level = 1 | 2;
+/** 1 = primary writing prompt of the lesson, 2 = voluntary second text. */
+export type TextSlot = 1 | 2;
 
 export interface Source {
 	id: string;
@@ -49,6 +50,6 @@ export interface Lesson {
 	};
 	takeaway: string;
 	practice: Practice[];
-	tasks: Record<Level, Task>;
+	tasks: Record<TextSlot, Task>;
 	recitation?: boolean;
 }

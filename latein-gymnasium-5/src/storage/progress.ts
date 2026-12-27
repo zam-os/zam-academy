@@ -2,12 +2,16 @@ import { CORE_LESSONS, LESSONS } from "../curriculum";
 import { canReview } from "../practice";
 import { studioLesson } from "../studio/content";
 import {
+	bonusKey,
+	bonusTasks,
 	goalKey,
 	goalsReached,
+	LEGACY_LEVEL2_IDS,
+	LEGACY_LEVEL2_KEY,
 	solvedKey,
 	studioDone,
 } from "../studio/stars";
-import type { Level } from "../types";
+import type { TextSlot } from "../types";
 
 export const STORAGE_KEY = "zam-academy:latein-gymnasium-5:v1";
 export interface RecitationEvidence {
@@ -19,7 +23,6 @@ export interface Progress {
 	/** A confirmed reset must also replace the state held by older tabs. */
 	resetAt: number;
 	activeLessonId: string;
-	level: Level;
 	includeFoundations: boolean;
 	quizDone: string[];
 	practiceDone: string[];
@@ -29,11 +32,16 @@ export interface Progress {
 	recitation: Record<string, RecitationEvidence>;
 	/** Reached workshop goals, "lesson:1" to "lesson:3". */
 	goals: string[];
-	/** Solved practice tasks, "lesson:level:task". */
+	/**
+	 * Solved practice tasks:
+	 * - "lesson:1:short-0" / "lesson:1:short-1" for required tasks
+	 * - "lesson:bonus:<id>" for solved bonus tasks
+	 * - "lesson:2:legacy" when all v0.1 level 2 tasks of a lesson were solved
+	 */
 	solved: string[];
 }
-export const writingKey = (id: string, level: Level): string =>
-	`${id}:${level}`;
+export const writingKey = (id: string, slot: TextSlot): string =>
+	`${id}:${slot}`;
 const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
 const writingKeys = new Set(
 	LESSONS.flatMap((lesson) => [
@@ -44,12 +52,61 @@ const writingKeys = new Set(
 const recitationIds = new Set(
 	LESSONS.filter((lesson) => lesson.recitation).map((lesson) => lesson.id),
 );
+
+const keptBonusIdsByLesson = new Map<string, Set<string>>(
+	LESSONS.map((lesson) => [
+		lesson.id,
+		new Set(
+			bonusTasks(lesson)
+				.map((t) => t.id)
+				.filter((id) => !id.startsWith("b")),
+		),
+	]),
+);
+
+/**
+ * Migrate legacy v0.1 `:2:<tid>` entries cleanly:
+ * - If every v0.1 transfer ID of a lesson was solved, emit `:2:legacy` so the
+ *   finished lesson stays finished with all three stars.
+ * - Copy any kept bonus task (`t1..t4`) into the dedicated `:bonus:<tid>`
+ *   namespace so solved kept tasks stay ticked without colliding with legacy
+ *   half-done level 2 counts.
+ * - Strip raw `:2:<tid>` keys so new bonus answers can never complete a
+ *   half-done former level 2.
+ */
+function migrateLegacyLevel2(raw: string[]): string[] {
+	const set = new Set(raw);
+	const out = new Set<string>();
+	for (const entry of set) {
+		const parts = entry.split(":");
+		if (parts.length !== 3) continue;
+		const [id, kind, tid] = parts;
+		if (!lessonIds.has(id)) continue;
+		if (kind === "2") {
+			if (tid === LEGACY_LEVEL2_KEY) {
+				out.add(entry);
+				continue;
+			}
+			if (keptBonusIdsByLesson.get(id)?.has(tid)) out.add(bonusKey(id, tid));
+			continue;
+		}
+		out.add(entry);
+	}
+	for (const [id, legacyIds] of Object.entries(LEGACY_LEVEL2_IDS)) {
+		if (
+			legacyIds.length > 0 &&
+			legacyIds.every((tid) => set.has(solvedKey(id, 2, tid)))
+		)
+			out.add(solvedKey(id, 2, LEGACY_LEVEL2_KEY));
+	}
+	return [...out];
+}
+
 export function freshProgress(): Progress {
 	return {
 		schema: 1,
 		resetAt: 0,
 		activeLessonId: CORE_LESSONS[0].id,
-		level: 1,
 		includeFoundations: false,
 		quizDone: [],
 		practiceDone: [],
@@ -133,7 +190,6 @@ export function parseProgress(raw: string | null): Progress {
 				lessonIds.has(data.activeLessonId)
 					? data.activeLessonId
 					: base.activeLessonId,
-			level: data.level === 2 ? 2 : 1,
 			includeFoundations: data.includeFoundations === true,
 			quizDone: strings(data.quizDone, lessonIds),
 			practiceDone: strings(data.practiceDone, lessonIds),
@@ -144,7 +200,9 @@ export function parseProgress(raw: string | null): Progress {
 			drafts,
 			recitation,
 			goals: lessonKeys(data.goals, /^[a-z0-9-]+:[123]$/),
-			solved: lessonKeys(data.solved, /^[a-z0-9-]+:[12]:[a-z0-9-]+$/),
+			solved: migrateLegacyLevel2(
+				lessonKeys(data.solved, /^[a-z0-9-]+:(?:[12]|bonus):[a-z0-9-]+$/),
+			),
 		};
 	} catch {
 		return base;
@@ -168,8 +226,13 @@ export function mergeProgress(
 	baseline: Progress,
 ): Progress {
 	if (stored.resetAt > own.resetAt)
-		return { ...stored, activeLessonId: own.activeLessonId, level: own.level };
-	if (own.resetAt > stored.resetAt) return own;
+		return {
+			...stored,
+			activeLessonId: own.activeLessonId,
+			solved: migrateLegacyLevel2(stored.solved),
+		};
+	if (own.resetAt > stored.resetAt)
+		return { ...own, solved: migrateLegacyLevel2(own.solved) };
 	const join = (a: string[], b: string[]) => [...new Set([...a, ...b])];
 	const drafts: Progress["drafts"] = {};
 	for (const key of new Set([
@@ -205,7 +268,11 @@ export function mergeProgress(
 		).filter((key) => canReview(drafts[key] ?? "")),
 		recitation,
 		goals: join(stored.goals, own.goals),
-		solved: join(stored.solved, own.solved),
+		// Migrate each side independently so raw `:2:<tid>` from two tabs never combine.
+		solved: join(
+			migrateLegacyLevel2(stored.solved),
+			migrateLegacyLevel2(own.solved),
+		),
 	};
 }
 
@@ -254,10 +321,10 @@ export function markSyntheticRecitation(progress: Progress, id: string): void {
 export function updateDraft(
 	progress: Progress,
 	id: string,
-	level: Level,
+	slot: TextSlot,
 	text: string,
 ): void {
-	const key = writingKey(id, level);
+	const key = writingKey(id, slot);
 	const trimmed = text.slice(0, 8000);
 	if (progress.drafts[key] !== trimmed) {
 		progress.drafts[key] = trimmed;
@@ -277,14 +344,18 @@ export function recordGoal(progress: Progress, id: string, goal: number): void {
 export function recordTask(
 	progress: Progress,
 	id: string,
-	level: Level,
 	task: string,
+	bonus = false,
 ): void {
 	if (task === "quiz") {
 		add(progress.quizDone, id);
 		return;
 	}
-	add(progress.solved, solvedKey(id, level, task));
+	if (bonus) {
+		add(progress.solved, bonusKey(id, task));
+		return;
+	}
+	add(progress.solved, solvedKey(id, 1, task));
 	const short = LESSONS.find((lesson) => lesson.id === id)?.practice ?? [];
 	if (
 		short.every((_, i) =>
@@ -297,24 +368,27 @@ export function recordTask(
 export function confirmWriting(
 	progress: Progress,
 	id: string,
-	level: Level,
+	slot: TextSlot,
 	compared: string,
 ): boolean {
-	const key = writingKey(id, level);
+	const key = writingKey(id, slot);
 	if (!canReview(compared) || progress.drafts[key] !== compared.slice(0, 8000))
 		return false;
 	add(progress.writingDone, key);
 	return true;
 }
-const written = (progress: Progress, id: string, level: Level): boolean =>
-	progress.writingDone.includes(writingKey(id, level)) &&
-	canReview(progress.drafts[writingKey(id, level)] ?? "");
+export const written = (
+	progress: Progress,
+	id: string,
+	slot: TextSlot,
+): boolean =>
+	progress.writingDone.includes(writingKey(id, slot)) &&
+	canReview(progress.drafts[writingKey(id, slot)] ?? "");
 
 /**
- * Three workshop goals and the tasks of one of the two levels; a writing
- * lesson also needs an own, compared text. The level that is open now plays
- * no part, so a finished lesson stays finished. Everything the first version
- * called complete is complete by this rule as well.
+ * Three workshop goals and the required tasks (or a finished former level 2);
+ * a writing lesson also needs an own, compared text (first or voluntary second).
+ * Bonus tasks never gate completion.
  */
 export function isComplete(progress: Progress, id: string): boolean {
 	const lesson = LESSONS.find((entry) => entry.id === id);

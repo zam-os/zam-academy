@@ -8,9 +8,9 @@ import {
 } from "../src/storage/progress";
 import { STUDIO, studioLesson } from "../src/studio/content";
 import { plain, praise } from "../src/studio/rich";
-import { practiceTasks } from "../src/studio/stars";
+import { bonusPages, practiceTasks, requiredPages } from "../src/studio/stars";
 import type { Control, Explore, Round, StepId } from "../src/studio/types";
-import type { Lesson, Level } from "../src/types";
+import type { Lesson } from "../src/types";
 import { PageNode } from "./mini-page";
 
 /** What stands on the page, with the no-break spaces read as spaces. */
@@ -19,7 +19,7 @@ const shown = (node: { textContent: string | null }): string =>
 
 // The real main.ts runs on the real index.html; mini-page.ts stands in for the
 // browser. The page is opened in the calm view, so nothing waits for motion.
-async function openApp(route = "", initial = freshProgress()) {
+async function openApp(route = "", initial: object = freshProgress()) {
 	vi.resetModules();
 	const stored = new Map<string, string>([
 		[STORAGE_KEY, JSON.stringify(initial)],
@@ -87,10 +87,6 @@ async function openApp(route = "", initial = freshProgress()) {
 			get("#typed").dispatchEvent(new Event("submit", { cancelable: true }));
 			await settled();
 		},
-		async level(level: Level) {
-			get("#level").enter(String(level), "change");
-			await settled();
-		},
 		step: (step: StepId) => get(`[data-step="${step}"]`).click(),
 		say: () => shown(get("#say p")),
 		stars: () => all("#stars .star").map((s) => s.classList.contains("on")),
@@ -107,13 +103,73 @@ const lessonOf = (id: string): Lesson => {
 };
 /** The quick check as the page holds it: a German option carries its mark. */
 const quick = (lesson: Lesson) => {
-	const task = practiceTasks(lesson, 1)[0];
+	const task = practiceTasks(lesson)[0];
 	if (task.kind !== "choice") throw new Error("quick check");
 	return task;
 };
 const at = (lesson: Lesson, step: StepId) =>
-	`#lesson=${lesson.id}&level=1&step=${step}`;
+	`#lesson=${lesson.id}&step=${step}`;
+
 describe("Actual page event handlers", () => {
+	it("removes the level selector from start page and lessons and opens legacy &level= links", async () => {
+		const start = await openApp();
+		expect(start.all("#level")).toHaveLength(0);
+		for (const route of [
+			"#lesson=l5-aci&level=1&step=practice",
+			"#lesson=l5-aci&level=2&step=practice",
+			"?lesson=l5-aci&level=2&from=zam",
+		]) {
+			const app = await openApp(route);
+			expect(app.all("#level")).toHaveLength(0);
+			expect(shown(app.get("h1"))).toBe(lessonOf("l5-aci").title);
+			expect(app.url.hash).not.toContain("level=");
+			expect(app.url.searchParams.has("level")).toBe(false);
+			if (route.includes("from=zam"))
+				expect(app.url.searchParams.get("from")).toBe("zam");
+		}
+	});
+
+	it("places #row-note below #say and shows bonus notice without tips on bonus pages", async () => {
+		const lesson = lessonOf("l5-aci");
+		const initial = {
+			...freshProgress(),
+			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+		};
+		const app = await openApp(at(lesson, "practice"), initial);
+		const stepHtml = app.get("#step").innerHTML;
+		expect(stepHtml.indexOf('id="row-note"')).toBeGreaterThan(
+			stepHtml.indexOf('id="say"'),
+		);
+		await practisePages(app, lesson, requiredPages(lesson));
+		expect(shown(app.get("#row-note"))).toContain("Aufgaben geschafft!");
+		expect(shown(app.get("#row-note"))).toContain("Der Bonus ist freiwillig.");
+		expect(shown(app.get("#step-next"))).toBe("Weiter zum Bonus →");
+		await app.click('[data-page="3"]');
+		expect(app.all(".tip")).toHaveLength(0);
+		expect(shown(app.get("#bonus-note"))).toContain("Bonus");
+	});
+
+	it("jumps from #to-bonus to the first unsolved bonus task using live progress", async () => {
+		const lesson = lessonOf("l5-kalender-zeit");
+		const initial = {
+			...freshProgress(),
+			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+			quizDone: [lesson.id],
+			practiceDone: [lesson.id],
+		};
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(app.all("#to-bonus")).toHaveLength(1);
+		// Simulate bonus 1 solved in another tab before clicking #to-bonus.
+		const remote = app.read();
+		remote.solved.push(`${lesson.id}:bonus:${practiceTasks(lesson)[3].id}`);
+		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		await app.click("#to-bonus");
+		expect(app.get('[data-page="4"]').getAttribute("aria-current")).toBe("true");
+	});
+
 	it("refreshes the city when another tab finishes a lesson", async () => {
 		const lesson = LESSONS[1];
 		const app = await openApp();
@@ -140,19 +196,7 @@ describe("Actual page event handlers", () => {
 		expect(app.url.hash).toContain("lesson=l5-");
 		expect(app.url.hash).not.toContain(`lesson=${lesson.id}`);
 	});
-	it.each(["?level=1&from=zam", "#level=1"])(
-		"clears stale level routes after a select change: %s",
-		async (route) => {
-			const app = await openApp(route);
-			await app.level(2);
-			expect(app.url.hash).toBe("");
-			expect(app.url.searchParams.has("level")).toBe(false);
-			expect(app.read().level).toBe(2);
-			expect(app.get("#level").value).toBe("2");
-			if (route.includes("from=zam"))
-				expect(app.url.searchParams.get("from")).toBe("zam");
-		},
-	);
+
 	it.each(["l5-aci", "l5-kalender-zeit", "l5-olympier"])(
 		"helps with %s after a wrong answer without marking it correct",
 		async (id) => {
@@ -174,21 +218,22 @@ describe("Actual page event handlers", () => {
 			expect(app.read().solved).toEqual([`${id}:1:short-0`]);
 		},
 	);
+
 	it("asks for an answer instead of judging an empty field", async () => {
 		const app = await openApp(at(LESSONS[0], "practice"));
 		await app.click('[data-page="1"]');
 		await app.write("  ");
 		expect(app.say()).toContain("Schreib zuerst");
 	});
-	it("keeps a solved task when the child tries a wrong answer later or changes the level", async () => {
+
+	it("keeps a solved task when the child tries a wrong answer later", async () => {
 		const lesson = LESSONS[0];
 		const app = await openApp(at(lesson, "practice"));
 		await app.answer(quick(lesson).answer);
 		await app.answer(quick(lesson).wrong[0]);
-		await app.level(2);
-		await app.level(1);
 		expect(app.read().quizDone).toEqual([lesson.id]);
 	});
+
 	it("never takes back what another tab has solved", async () => {
 		const lesson = LESSONS[0];
 		const app = await openApp(at(lesson, "practice"));
@@ -199,6 +244,37 @@ describe("Actual page event handlers", () => {
 		expect(app.read().goals).toEqual([`${lesson.id}:2`]);
 		expect(app.read().quizDone).toEqual([lesson.id]);
 	});
+
+	it("preserves both drafts, leading blank lines and updates the mosaic immediately when an ownText draft is edited", async () => {
+		const lesson = lessonOf("l5-vortrag-stellungnahme");
+		const initial = {
+			...freshProgress(),
+			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+			quizDone: [lesson.id],
+			practiceDone: [lesson.id],
+			recitation: { [lesson.id]: { synthetic: false, partner: true } },
+			drafts: {
+				[writingKey(lesson.id, 1)]: "\n\nDer Frieden schützt alle Menschen im Alltag.",
+				[writingKey(lesson.id, 2)]: "\nZweiter freiwilliger Entwurf zum Frieden.",
+			},
+			writingDone: [writingKey(lesson.id, 1)],
+		};
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(app.get("#draft").value).toBe(
+			"\n\nDer Frieden schützt alle Menschen im Alltag.",
+		);
+		expect(app.get("#draft-2").value).toBe(
+			"\nZweiter freiwilliger Entwurf zum Frieden.",
+		);
+		expect(app.get("#second-text").hasAttribute("open")).toBe(true);
+		expect(app.all(".mosaic")).toHaveLength(1);
+		// Editing the confirmed draft immediately removes the mosaic until re-compared.
+		app.get("#draft").enter("Geänderter eigener Entwurf zum Frieden.");
+		await app.settled();
+		expect(app.all(".mosaic")).toHaveLength(0);
+		expect(shown(app.get("#card"))).toContain("dein Text mit Vergleich");
+	});
+
 	it("saves a fresh comparison even if this tab had already confirmed the same text", async () => {
 		const lesson = LESSONS[0];
 		const initial = freshProgress();
@@ -211,35 +287,43 @@ describe("Actual page event handlers", () => {
 		await app.click("#accept");
 		expect(app.read().writingDone).toContain(key);
 	});
-	it("shows a text changed in another tab and does not confirm it unread", async () => {
+
+	it("shows texts changed in another tab on both fields and opens #second-text", async () => {
 		const lesson = LESSONS[0];
 		const initial = freshProgress();
-		const key = writingKey(lesson.id, 1);
-		initial.drafts[key] = "Rom liegt am Tiber und hat sieben Hügel.";
+		const key1 = writingKey(lesson.id, 1);
+		const key2 = writingKey(lesson.id, 2);
+		initial.drafts[key1] = "Rom liegt am Tiber und hat sieben Hügel.";
 		const app = await openApp(at(lesson, "show"), initial);
 		await app.click("#compare");
 		expect(app.get("#accept").disabled).toBe(true);
 		for (const box of app.all(".criterion")) box.tick();
 		const remote = app.read();
-		remote.drafts[key] = "Rom liegt am Tiber, und ich habe das geändert.";
+		remote.drafts[key1] = "Rom liegt am Tiber, und ich habe das geändert.";
+		remote.drafts[key2] = "Ein zweiter Text wurde im anderen Tab angelegt.";
 		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
 		window.dispatchEvent(
 			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
 		);
-		expect(app.read().writingDone).not.toContain(key);
-		expect(app.get("#draft").value).toBe(remote.drafts[key]);
+		expect(app.read().writingDone).not.toContain(key1);
+		expect(app.get("#draft").value).toBe(remote.drafts[key1]);
+		expect(app.get("#draft-2").value).toBe(remote.drafts[key2]);
+		expect(app.get("#second-text").open).toBe(true);
 		expect(app.get("#comparison").innerHTML).toBe("");
 		expect(app.get("#writing-status").textContent).toContain("anderen Tab");
 	});
-	it("shows where a text stays next to every text field", async () => {
+
+	it("shows where a text stays next to both text fields in every lesson", async () => {
 		for (const lesson of LESSONS) {
 			const app = await openApp(at(lesson, "show"));
-			expect(app.get(".privacy").textContent).toContain(
-				"eigenes Benutzerkonto",
-			);
+			const notes = app.all(".privacy");
+			expect(notes).toHaveLength(2);
+			for (const note of notes)
+				expect(note.textContent).toContain("eigenes Benutzerkonto");
 		}
 	});
-	it("deletes texts and stars on reset", async () => {
+
+	it("deletes texts and stars on reset and propagates cross-tab reset cleanly", async () => {
 		const lesson = LESSONS[0];
 		const initial = freshProgress();
 		initial.drafts[writingKey(lesson.id, 1)] = "Das ist mein eigener Text über Rom.";
@@ -251,6 +335,28 @@ describe("Actual page event handlers", () => {
 			...freshProgress(),
 			resetAt: expect.any(Number),
 		});
+
+		// Cross-tab reset while a lesson is open clears stars, dots and drafts.
+		const openInLesson = await openApp(at(lesson, "show"), {
+			...freshProgress(),
+			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+			quizDone: [lesson.id],
+			practiceDone: [lesson.id],
+			drafts: { [writingKey(lesson.id, 1)]: "Alter Entwurf vor dem Zurücksetzen." },
+		});
+		expect(openInLesson.stars()).toEqual([true, true, false]);
+		openInLesson.stored.set(
+			STORAGE_KEY,
+			JSON.stringify({ ...freshProgress(), resetAt: Date.now() + 1000 }),
+		);
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		expect(openInLesson.stars()).toEqual([false, false, false]);
+		expect(openInLesson.get("#step").dataset.step).toBe("discover");
+		openInLesson.step("show");
+		expect(openInLesson.get("#draft").value).toBe("");
+		expect(openInLesson.get("#writing-status").textContent).toBe("");
 	});
 });
 
@@ -321,9 +427,14 @@ function solveRound(app: App, round: Round): void {
 		for (const turn of round.turns)
 			press(`[data-reply="${turn.options.findIndex((o) => o.strong)}"]`);
 }
-async function practise(app: App, lesson: Lesson, level: Level): Promise<void> {
-	const tasks = practiceTasks(lesson, level);
-	for (const [i, task] of tasks.entries()) {
+async function practisePages(
+	app: App,
+	lesson: Lesson,
+	pages: number[],
+): Promise<void> {
+	const tasks = practiceTasks(lesson);
+	for (const i of pages) {
+		const task = tasks[i];
 		await app.click(`[data-page="${i}"]`);
 		expect(shown(app.get(".question"))).toBe(plain(task.question));
 		if (task.kind === "choice") await app.answer(task.answer);
@@ -341,7 +452,7 @@ describe("the whole way through a lesson", () => {
 	it.each(STUDIO.map((s) => s.id))("%s", async (id) => {
 		const lesson = lessonOf(id);
 		const studio = studioLesson(id);
-		const app = await openApp(`#lesson=${id}&level=1`);
+		const app = await openApp(`#lesson=${id}`);
 		// The marks of the content files must never reach the page.
 		const page = () => {
 			const text = shown(app.get("#main"));
@@ -377,7 +488,7 @@ describe("the whole way through a lesson", () => {
 		expect(app.stars()).toEqual([true, false, false]);
 
 		app.step("practice");
-		await practise(app, lesson, 1);
+		await practisePages(app, lesson, requiredPages(lesson));
 		expect(app.stars()).toEqual([true, true, false]);
 
 		app.step("show");
@@ -391,9 +502,8 @@ describe("the whole way through a lesson", () => {
 		expect(shown(app.get(".mosaic"))).toContain(studio.card[0]);
 		expect(shown(app.get(".mosaic"))).toContain(studio.card[1]);
 
-		await app.level(2);
 		app.step("practice");
-		await practise(app, lesson, 2);
+		await practisePages(app, lesson, bonusPages(lesson));
 		expect(app.stars()).toEqual([true, true, true]);
 		page();
 

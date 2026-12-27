@@ -128,8 +128,7 @@ const sound: StudioLesson = {
 		"Ob ein a dahinter steht, ist egal. Entscheidend ist, ob *mi* lang oder kurz ist.",
 		"Auf die letzte Silbe fällt der Ton bei längeren Wörtern nie.",
 	],
-	transfer: [
-		tap("t1", "Tipp die betonte Silbe an: *imperātor*.", ["im", "pe", "rā", "tor"], [2], "Das ā der vorletzten Silbe ist lang."),
+	bonus: [
 		choice(
 			"t2",
 			"Warum wird *fenestra* auf *nes* betont?",
@@ -138,9 +137,8 @@ const sound: StudioLesson = {
 				["~Das e in der Mitte ist lang.", "Über dem e fehlt der Strich. Es ist kurz."],
 				["~Lange Wörter betont man immer in der Mitte.", "*Fēmina* ist auch dreisilbig und klingt anders."],
 			],
-			"*S* und *t* machen die Silbe schwer.",
+			"In *fe-nes-tra* stehen hinter dem kurzen *e* zwei Konsonanten (*s* und *t*), deshalb ist die vorletzte Silbe schwer und trägt die Betonung.",
 		),
-		tap("t3", "Tipp die betonte Silbe an: *gladiātor*.", ["gla", "di", "ā", "tor"], [2], "Das ā ist lang und steht in der vorletzten Silbe."),
 		choice(
 			"t4",
 			"Welches Wort wird vorn betont?",
@@ -149,7 +147,7 @@ const sound: StudioLesson = {
 				["Augustus", "Hinter dem u stehen s und t."],
 				["Rōmānus", "Das ā ist lang."],
 			],
-			"*PO-pu-lus*: Das zweite u ist kurz, dahinter steht nur ein l.",
+			"Bei *PO-pu-lus* ist die vorletzte Silbe (*-pu-*) kurz und offen, deshalb springt der Ton nach vorn (*Au-GUS-tus*: *st*; *Rō-MĀ-nus*: langes *ā*).",
 		),
 	],
 	again: "Text noch einmal lesen",
@@ -271,7 +269,7 @@ const meaning: StudioLesson = {
 		"Frieden ist kein Gegner. Kampf passt nur zu einem Feind.",
 		"Von einem Verkauf steht da nichts. *Petere* heißt nie „verkaufen“.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Puer silvam petit.* Welche Übersetzung passt?",
@@ -280,19 +278,17 @@ const meaning: StudioLesson = {
 				["~Der Junge bittet um einen Wald.", "Ein Wald ist ein Ort, also ein Ziel."],
 				["~Der Junge greift den Wald an.", "Ein Wald ist kein Gegner."],
 			],
-			"Bei Orten heißt *petere* „aufsuchen“ oder „hingehen“.",
+			"Mit einem Ort als Akkusativobjekt (*silvam*) bedeutet *petere* „aufsuchen / laufen in“: Der Junge läuft in den Wald.",
 		),
-		type("t2", "*Servus aquam petit.* Der Sklave ___ Wasser. (ein Verb: Er macht sich auf den Weg und bringt es.)", ["holt"], "„Holt“ ist hier gutes Deutsch für *petit*."),
-		tap("t3", "Welches Wort verrät dir, was *petit* bedeutet?", ["Rōmānus", "cum amīcīs", "urbem", "petit."], [2], "Das Objekt *urbem* („die Stadt“) entscheidet."),
 		choice(
-			"t4",
-			"Warum steht *rēgis* auf der Vokabelkarte von *rēx*?",
-			"~Der Genitiv zeigt den Stamm *rēg-*.",
+			"b1",
+			"Im Text steht: *Cōnsul cum senātōribus dē bellō agit.* Was passt hier am besten für *agit*?",
+			"~verhandelt (spricht mit dem Senat über den Krieg)",
 			[
-				["~*Rēgis* ist die Mehrzahl.", "Die Mehrzahl heißt *rēgēs*."],
-				["~*Rēgis* ist das deutsche Wort.", "Das deutsche Wort ist „König“."],
+				["~treibt vor sich her (wie eine Herde)", "*Dē bellō* nennt ein Gesprächsthema, keine Herde – was tut ein Konsul mit Senatoren über ein politisches Thema?"],
+				["~führt persönlich an der Spitze des Heeres", "Das wäre *exercitum dūcit*; hier berät der Konsul *cum senātōribus*."],
 			],
-			"Mit dem Stamm bildest du alle anderen Formen.",
+			"Zusammen mit *dē* + Ablativ und den Senatoren bedeutet *agere* „verhandeln / beraten über“.",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -411,18 +407,7 @@ const families: StudioLesson = {
 		"Mit der Wortart hat das nichts zu tun. *Amāre* ist ein Verb, *amīcus* ein Nomen.",
 		"Es sind zwei verschiedene Ideen: gleicher Stamm oder gleiches Thema.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Clāmāre* heißt „rufen“. Was ist wohl *clāmor*?",
-			"~das Geschrei",
-			[
-				["~das Schwert", "Achte auf den Stamm *clām-*."],
-				["~der Freund", "Das wäre *amīcus*."],
-			],
-			"Gleicher Stamm, verwandte Bedeutung.",
-		),
-		tap("t2", "Welches Wort ist unveränderlich?", ["Senātor", "in Cūriā", "saepe", "clāmat."], [2], "*Saepe* heißt „oft“ und ist ein Adverb."),
+	bonus: [
 		choice(
 			"t3",
 			"Welche Reihe ist ein Wortfeld?",
@@ -431,9 +416,15 @@ const families: StudioLesson = {
 				["amāre, amīcus, amīcitia", "Diese Wörter teilen den Stamm. Das ist eine Familie."],
 				["rēx, rēgīna, rēgnum", "Auch hier steckt überall *rēg-* drin."],
 			],
-			"Alle drei gehören zum Thema Familie, haben aber verschiedene Stämme.",
+			"*Pater, māter, frāter* teilen das Thema Familie, haben aber verschiedene Stämme – das macht ein Wortfeld aus.",
 		),
-		type("t4", "*Labōrāre* heißt „arbeiten“. *Labor* heißt „die ___“.", ["Arbeit"], "Beide Wörter haben den Stamm *labōr-*."),
+		tap(
+			"b1",
+			"Welche zwei Wörter sind im Lateinischen unveränderlich (nicht flektierbar)? Tipp beide an.",
+			["hodiē", "senātor", "clāmat", "et", "magnus"],
+			[0, 3],
+			"*Hodiē* (Adverb: heute) und *et* (Konjunktion: und) verändern sich nie; *senātor*, *clāmat* und *magnus* werden gebeugt.",
+		),
 	],
 	again: "Beispiele noch einmal lesen",
 	jobs: [
@@ -545,19 +536,13 @@ const building: StudioLesson = {
 		"Der Vorgang würde auf *-iō* enden. Schau dir die Nachsilbe genau an.",
 		"Das *dē-* gehört schon zum Verb. Es verneint hier nichts.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Narrāre* heißt „erzählen“. Wer ist der *nārrātor*?",
-			"~der Erzähler",
-			[
-				["~die Erzählung", "Das wäre *nārrātiō* mit *-tiō*."],
-				["~unerzählt", "Da fehlt die Vorsilbe *in-*."],
-			],
-			"*-tor* bezeichnet einen Menschen, der etwas tut.",
+	bonus: [
+		type(
+			"t2",
+			"*Celer* heißt „schnell“. Was heißt *celeritās*? (ein deutsches Nomen)",
+			["Schnelligkeit", "die Schnelligkeit", "Geschwindigkeit", "die Geschwindigkeit"],
+			"Die Nachsilbe *-tās* macht aus dem Adjektiv *celer* (schnell) die Eigenschaft: Schnelligkeit (oder Geschwindigkeit).",
 		),
-		type("t2", "*Celer* heißt „schnell“. Was heißt *celeritās*? (ein deutsches Nomen)", ["Schnelligkeit", "die Schnelligkeit", "Geschwindigkeit", "die Geschwindigkeit"], "*-tās* macht aus dem Adjektiv eine Eigenschaft."),
-		tap("t3", "Wo steckt in *revocāvit* die Richtung?", ["re", "vocā", "vit"], [0], "*Re-* heißt „zurück“: Er hat zurückgerufen."),
 		choice(
 			"t4",
 			"*Studium* heißt „Eifer“. Was bedeutet *studiōsus*?",
@@ -566,7 +551,7 @@ const building: StudioLesson = {
 				["~ohne Eifer", "*-ōsus* heißt „reich an“, nicht „ohne“."],
 				["~der Lehrer", "Ein Mensch, der etwas tut, endet auf *-tor*."],
 			],
-			"Reich an Eifer, also eifrig.",
+			"Die Nachsilbe *-ōsus* bedeutet „reich an“: *studiōsus* heißt „reich an Eifer“, also „eifrig“.",
 		),
 	],
 	again: "Bausteine noch einmal ansehen",
@@ -687,7 +672,7 @@ const sayings: StudioLesson = {
 		"Hier ist kein einzelner Mensch gemeint. Q. ist nur ein angehängtes „und“.",
 		"Das ist erfunden. Eine Begrüßung meißelt niemand auf jedes Gebäude.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Auf einem Haus steht: *A. D. 1750*. Was erfährst du?",
@@ -696,10 +681,8 @@ const sayings: StudioLesson = {
 				["~Die Hausnummer 1750", "*Annō* heißt „im Jahr“."],
 				["~Das Jahr 1750 vor Christus", "*Annō Dominī* zählt ab Christi Geburt."],
 			],
-			"Meist wurde das Haus in diesem Jahr gebaut.",
+			"*A. D.* steht für *annō Dominī* („im Jahr des Herrn“): Das Jahr 1750 nach Christus – meist das Baujahr des Hauses.",
 		),
-		type("t2", "Schreib die Abkürzung für *et cētera*.", ["etc.", "etc"], "Sie steht am Ende einer Aufzählung."),
-		tap("t3", "Welches Wort heißt „für das Leben“?", ["Nōn", "scholae,", "sed", "vītae", "discimus."], [3], "*Vītae* ist der Dativ von *vīta*."),
 		choice(
 			"t4",
 			"Dein Freund redet lange um etwas herum. Was sagst du?",
@@ -708,7 +691,7 @@ const sayings: StudioLesson = {
 				["Carpe diem!", "Das heißt „Nutze den Tag!“."],
 				["Requiēscat in pāce!", "Das steht auf Grabsteinen."],
 			],
-			"*Ad rem!* heißt „Zur Sache!“.",
+			"*Ad rem!* heißt „Zur Sache!“ – damit bittest du jemanden, auf den Punkt zu kommen.",
 		),
 	],
 	again: "Sprüche noch einmal lesen",
@@ -828,7 +811,7 @@ const europe: StudioLesson = {
 		"Beide Wörter kommen aus dem Lateinischen. Mit Griechisch hat das nichts zu tun.",
 		"Benutzen darfst du beide überall. Achte darauf, wie das Wort klingt und aussieht.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Spanisch *libro*, italienisch *libro*, französisch *livre*. Welches lateinische Wort steckt dahinter?",
@@ -837,20 +820,14 @@ const europe: StudioLesson = {
 				["līber", "Mit langem ī heißt es „frei“."],
 				["līberī", "Das sind die Kinder."],
 			],
-			"*Liber* ist das Buch.",
+			"*Liber* (kurzes *i*) bedeutet „Buch“ und lebt in span./it. *libro* und frz. *livre* weiter (*līber* = frei, *līberī* = Kinder).",
 		),
-		type("t2", "Welches deutsche Wort kommt von *tabula*? Man schreibt in der Klasse darauf.", ["Tafel", "die Tafel"], "Aus b wurde f, wie bei vielen alten Lehnwörtern."),
-		choice(
-			"t3",
-			"Woran erkennst du, dass „Stadium“ ein Fremdwort ist?",
-			"~an der Endung *-ium*",
-			[
-				["~an dem großen Anfangsbuchstaben", "Den haben alle deutschen Nomen."],
-				["~an der Zahl der Silben", "Auch deutsche Wörter haben drei Silben."],
-			],
-			"Lateinische Endungen wie *-ium* sind typisch für Fremdwörter.",
+		type(
+			"t2",
+			"Welches deutsche Wort kommt von *tabula*? Man schreibt in der Klasse darauf.",
+			["Tafel", "die Tafel"],
+			"Aus *tabula* entstand das Lehnwort „Tafel“ – aus *b* wurde *f*, wie bei vielen frühen Lehnwörtern.",
 		),
-		tap("t4", "Welches Wort ist nicht mit *pater* verwandt?", ["~Vater", "~father", "~padre", "~Papier"], [3], "Papier kommt von *papȳrus*. Die anderen heißen alle „Vater“."),
 	],
 	again: "Wortreihen noch einmal lesen",
 	jobs: [

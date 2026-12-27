@@ -133,19 +133,7 @@ const present: StudioLesson = {
 		"Ein i steht in *mittit* und *mittimus*. Bei „sie“ wechselt der Vokal.",
 		"So enden Verben wie *vocāre*. *Mittere* gehört zu einer anderen Gruppe.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Capitis.* Wer fängt etwas?",
-			"~ihr",
-			[
-				["~du", "Das wäre *capis*."],
-				["~sie (mehrere)", "Das wäre *capiunt*."],
-			],
-			"*-tis* heißt immer „ihr“.",
-		),
-		type("t2", "Bilde „wir schreiben“ von *scrībere*.", ["scrībimus"], "Wie *mittimus*: ein i vor der Endung."),
-		tap("t3", "Welches Wort ist ein Befehl?", ["Mārcus", "venit.", "Venī,", "Lūcia!"], [2], "*Venī!* heißt „Komm!“."),
+	bonus: [
 		choice(
 			"t4",
 			"Du willst, dass deine Freunde still sind. Was rufst du?",
@@ -154,7 +142,20 @@ const present: StudioLesson = {
 				["Tacē!", "So sprichst du nur mit einem."],
 				["Tacent!", "Das heißt „Sie schweigen“."],
 			],
-			"Mehrere: Stamm und *-te*.",
+			"An mehrere Personen bildet die e-Konjugation den Imperativ mit Stamm + *-te*: *Tacēte!* (*Tacē!* gilt nur für eine Person, *tacent* ist Aussageform).",
+		),
+		tap(
+			"b1",
+			"In fünf kurzen Sätzen im Präsens oder Imperativ stecken zwei Formenfehler. Tipp beide an.",
+			[
+				"Discipulī epistulās legunt.",
+				"Dīce vērum, amīce!",
+				"Puerī magistrum audiunt.",
+				"Amīcī in forō vocunt.",
+				"Fac id statim, puer!",
+			],
+			[1, 3],
+			"Der Imperativ Singular von *dīcere* lautet kurz *dīc* (nicht *dīce*), und *vocāre* (a-Konjugation) bildet die 3. Person Plural mit *-ant* (*vocant*, nicht *vocunt*).",
 		),
 	],
 	again: "Formen noch einmal lesen",
@@ -274,19 +275,7 @@ const willing: StudioLesson = {
 		"„Du willst nicht“ heißt *nōn vīs*. *Nōlī* ist ein Befehl.",
 		"Von „niemand“ steht nichts da, und es ist auch keine Vergangenheit.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Pater dormīre vult.* Was tust du am besten?",
-			"~Leise sein",
-			[
-				["~Mit ihm spielen", "*Dormīre* heißt „schlafen“."],
-				["~Ihm Essen bringen", "*Vult* heißt „er will“, *dormīre* „schlafen“."],
-			],
-			"Der Vater will schlafen.",
-		),
-		type("t2", "Ergänze „sie können“: *Puerī venīre ___*", ["possunt"], "*Pos-* und *sunt*."),
-		tap("t3", "Welches Wort heißt „ihr wollt“?", ["Nōs", "manēre", "volumus,", "vōs", "lūdere", "vultis."], [5], "*Vultis* mit *-tis* heißt „ihr wollt“."),
+	bonus: [
 		choice(
 			"t4",
 			"Welche Form heißt „er wird sein“?",
@@ -295,7 +284,20 @@ const willing: StudioLesson = {
 				["erat", "Das heißt „er war“."],
 				["est", "Das heißt „er ist“."],
 			],
-			"*Erō, eris, erit*: So heißt die Zukunft von *esse*.",
+			"*Erit* ist die 3. Person Singular Futur I von *esse* („er wird sein“); *erat* ist Imperfekt („er war“), *est* Präsens („er ist“).",
+		),
+		tap(
+			"b1",
+			"In fünf Sätzen mit *esse*, *posse*, *velle*, *nōlle* und *mālle* stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"Mārcus in forō manēre volit.",
+				"Cīvēs adesse nōn possunt.",
+				"Nōlīte clāmat, discipulī!",
+				"Puerī librōs legere mālunt.",
+				"Tū verba audīre potes.",
+			],
+			[0, 2],
+			"Die 3. Person Singular von *velle* heißt unregelmäßig *vult* (nicht *volit*), und nach dem Verbot *nōlīte* steht immer der Infinitiv (*Nōlīte clāmāre!*, nicht *clāmat*).",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -406,28 +408,22 @@ const past: StudioLesson = {
 		"„Er hört“ heißt *audit*, mit i.",
 		"„Er hörte“ heißt *audiēbat*, mit *-ēba-*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Crās magister librum leget.* Wann liest der Lehrer?",
-			"~morgen",
-			[
-				["~gerade jetzt", "Das wäre *legit*. Und *crās* heißt „morgen“."],
-				["~gestern", "Das wäre *legēbat*."],
-			],
-			"*Leget* mit e ist Futur I.",
+	bonus: [
+		type(
+			"t2",
+			"Bilde „ich werde rufen“ von *vocāre*.",
+			["vocābō"],
+			"*Vocāre* gehört zur a-Konjugation und bildet das Futur I mit *-bō, -bis, -bit …*: *vocābō* („ich werde rufen“).",
 		),
-		type("t2", "Bilde „ich werde rufen“ von *vocāre*.", ["vocābō"], "Verb mit a: *-bō*."),
-		tap("t3", "Welche Form steht im Futur?", ["Heri", "clāmābat,", "hodiē", "tacet,", "crās", "clāmābit."], [5], "*-bi-* zeigt das Futur. *Tacet* ist Präsens: *tacēre* ist ein Verb mit e."),
 		choice(
-			"t4",
-			"Warum ist *dīcet* Futur, *videt* aber Präsens?",
-			"~Vidēre hat das e schon im Stamm.",
+			"b1",
+			"*Videt* und *dīcet* enden beide auf *-et*. Warum ist *dīcet* Futur I, *videt* aber Präsens?",
+			"~Bei *vidēre* (e-Konjugation) gehört das *e* zum Stamm; bei *dīcere* (konsonantisch) zeigt *-e-* das Futur I.",
 			[
-				["~Weil vidēre unregelmäßig ist.", "*Vidēre* ist ganz regelmäßig, ein Verb mit e."],
-				["~Weil „sagen“ immer in der Zukunft liegt.", "„Er sagt“ gibt es auch: *dīcit*."],
+				["~Bei *vidēre* fehlt *-b-*, deshalb ist es Präsens; bei *dīcere* zeigt *-et* das Imperfekt.", "Das Imperfekt hat immer *-ba-* oder *-ēba-*, nie nur *-et*."],
+				["~Beide gehören zur selben Gruppe, aber *dīcere* bildet das Futur unregelmäßig.", "*Dīcere* und *vidēre* gehören zu verschiedenen Konjugationsklassen – beide sind regelmäßig."],
 			],
-			"Darum musst du wissen, zu welcher Gruppe ein Verb gehört.",
+			"Bei *vidēre* (e-Konjugation) gehört das *e* zum Präsensstamm (*videt* = er sieht; Futur wäre *vidēbit*); bei *dīcere* (konsonantisch) ist *-e-* das Futurzeichen (*dīcet* = er wird sagen).",
 		),
 	],
 	again: "Formen noch einmal lesen",
@@ -544,8 +540,7 @@ const perfect: StudioLesson = {
 		"Ein v ist nirgends ausgefallen. Schau auf den Buchstaben vor *-ī*.",
 		"Bei einer Verdopplung stünde der Anfang zweimal da, wie bei *cucurrī*.",
 	],
-	transfer: [
-		type("t1", "Bilde „er hat gerufen“ von *vocāre*.", ["vocāvit"], "Perfektstamm *vocāv-* und *-it*."),
+	bonus: [
 		choice(
 			"t2",
 			"Welches Perfekt gehört zu *dūcere* (führen)?",
@@ -554,9 +549,8 @@ const perfect: StudioLesson = {
 				["dūcāvī", "*Dūcere* ist kein Verb wie *vocāre*."],
 				["dūcēbam", "Das ist Imperfekt."],
 			],
-			"c und s werden zu x, wie bei *dīxī*.",
+			"*Dūcere* bildet ein s-Perfekt: *c* und *s* verschmelzen zu *x* → *dūxī* (*dūcēbam* ist Imperfekt).",
 		),
-		tap("t3", "Welche Form steht im Perfekt?", ["Puer", "currit", "et", "clāmat,", "tum", "cecidit."], [5], "*Cecidit* (er ist gefallen) hat den Anfang verdoppelt."),
 		choice(
 			"t4",
 			"*Heri mīles urbem dēfendit.* Warum ist das Perfekt?",
@@ -565,7 +559,7 @@ const perfect: StudioLesson = {
 				["~Weil ein v darin steht.", "Das v fehlt hier."],
 				["~Weil urbem im Akkusativ steht.", "Der Fall des Objekts zeigt keine Zeit."],
 			],
-			"Bei *dēfendit* sehen Präsens und Perfekt gleich aus. Der Zusammenhang hilft.",
+			"Bei *dēfendit* (stammgleiches Perfekt) sehen Präsens und Perfekt gleich aus; erst die Zeitangabe *heri* („gestern“) zeigt hier eindeutig das Perfekt.",
 		),
 	],
 	again: "Formen noch einmal lesen",
@@ -676,7 +670,7 @@ const late: StudioLesson = {
 		"„Sie schickten“ heißt *mittēbant* und steht am Präsensstamm.",
 		"Dafür bräuchte es ein i: *mīserint*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Cōnsul verba fēcerat; tum senātōrēs discessērunt.* Was geschah zuerst?",
@@ -685,19 +679,14 @@ const late: StudioLesson = {
 				["~Die Senatoren gingen.", "*Discessērunt* ist Perfekt, also später."],
 				["~Beides zugleich.", "*Fēcerat* ist Plusquamperfekt und liegt davor."],
 			],
-			"Plusquamperfekt vor Perfekt.",
+			"*Fēcerat* steht im Plusquamperfekt („hatte gesprochen“) und liegt zeitlich vor dem Perfekt *discessērunt* („gingen fort“): Der Konsul sprach zuerst.",
 		),
-		type("t2", "Bilde „ich hatte gesehen“ (Perfektstamm *vīd-*).", ["vīderam"], "*Vīd-* und *-eram*."),
-		tap("t3", "Welche Form ist Futur II?", ["vocāverat", "vocāvit", "vocāverit", "vocābit"], [2], "*Vocāverit*: er wird gerufen haben."),
-		choice(
-			"t4",
-			"Was heißt *fuerat*?",
-			"~er war gewesen",
-			[
-				["~er wird sein", "Das ist *erit*."],
-				["~er war", "Das ist *erat*."],
-			],
-			"Perfektstamm *fu-* und *-erat*.",
+		tap(
+			"t3",
+			"Welche Form ist Futur II?",
+			["vocāverat", "vocāvit", "vocāverit", "vocābit"],
+			[2],
+			"*Vocāverit* verbindet den Perfektstamm *vocāv-* mit *-erit* (Futur II); *vocāverat* ist Plusquamperfekt, *vocāvit* Perfekt, *vocābit* Futur I.",
 		),
 	],
 	again: "Formen noch einmal lesen",
@@ -816,7 +805,7 @@ const story: StudioLesson = {
 		"Eine schnelle Kette von Ereignissen ist die Aufgabe der anderen Zeit.",
 		"Mit der Zukunft hat das Imperfekt nichts zu tun.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Pluēbat; subitō sōl appāruit.* Was ist das Ereignis?",
@@ -825,19 +814,13 @@ const story: StudioLesson = {
 				["~Es regnete.", "*Pluēbat* ist Imperfekt: das Bühnenbild."],
 				["~Beides.", "Nur ein Verb steht im Perfekt."],
 			],
-			"*Appāruit* ist Perfekt und folgt auf *subitō*.",
+			"*Pluēbat* (Imperfekt) schildert den Hintergrund, das Perfekt *appāruit* nach *subitō* nennt das Ereignis: Die Sonne kam heraus.",
 		),
-		tap("t2", "Welches Verb beschreibt eine Gewohnheit?", ["Avus", "saepe", "fābulās", "nārrābat;", "heri", "tacuit."], [3], "*Saepe … nārrābat*: Er erzählte oft Geschichten."),
-		type("t3", "Übersetze im Erzählton: *Canis lātrāvit.* Der Hund ___. (ein Wort)", ["bellte"], "In einer Erzählung steht auf Deutsch das Präteritum."),
-		choice(
-			"t4",
-			"Welche Übersetzung passt zu *Puerī in viā lūdēbant*?",
-			"~Die Jungen spielten gerade auf der Straße.",
-			[
-				["~Die Jungen haben plötzlich auf der Straße gespielt.", "„Plötzlich“ passt zum Perfekt."],
-				["~Die Jungen werden auf der Straße spielen.", "Das wäre *lūdent*."],
-			],
-			"„Gerade“ macht das Andauern deutlich.",
+		type(
+			"t3",
+			"Übersetze im Erzählton: *Canis lātrāvit.* Der Hund ___. (ein Wort)",
+			["bellte"],
+			"Im deutschen Erzählton übersetzt du das lateinische Perfekt meist mit dem Präteritum: Der Hund bellte.",
 		),
 	],
 	again: "Geschichte noch einmal lesen",

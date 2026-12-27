@@ -8,7 +8,7 @@ import {
 	waterway,
 } from "../scenes/colosseum";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, tap, tune, type } from "./make";
+import { c, choice, mark, mixer, place, spot, tap, tune } from "./make";
 
 const hills: StudioLesson = {
 	id: "l5-rom-topografie",
@@ -116,7 +116,7 @@ const hills: StudioLesson = {
 		"Paläste und Wagenrennen gab es, aber an anderen Orten der Karte.",
 		"Schau auf die Karte: Beide Orte liegen mitten in der Stadt.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du bist Händler und kommst mit dem Schiff. Wo betrittst du die Stadt?",
@@ -125,9 +125,8 @@ const hills: StudioLesson = {
 				["~auf dem Esquilin", "Der Esquilin ist ein Hügel weit weg vom Fluss."],
 				["~auf dem Palatin", "Dort wohnten später die Kaiser."],
 			],
-			"Am Tiber lag der Flusshafen der Stadt.",
+			"Der Flusshafen lag am Tiber nahe der Tiberinsel; Esquilin und Palatin sind Hügel abseits des Flusses.",
 		),
-		tap("t2", "Tipp den Namen des Flusses an.", ["Rōma", "in", "septem", "collibus", "ad", "Tiberim", "flūmen", "stat."], [5], "*Tiberim* ist der Akkusativ von *Tiberis*."),
 		choice(
 			"t3",
 			"Zwischen welchen beiden Hügeln liegt der Circus Maximus?",
@@ -136,9 +135,8 @@ const hills: StudioLesson = {
 				["~Kapitol und Quirinal", "Schau auf der Karte weiter unten."],
 				["~Esquilin und Viminal", "Die liegen im Osten, die Rennbahn im Süden."],
 			],
-			"Das lange Tal war wie gemacht für eine Rennbahn.",
+			"Der Circus Maximus lag im langen Tal zwischen Palatin und Aventin.",
 		),
-		type("t4", "Wie viele Hügel hat Rom nach der Überlieferung? (lateinisches Zahlwort)", ["septem"], "*Rōma in septem collibus stat.*"),
 	],
 	again: "Karte noch einmal ansehen",
 	jobs: [
@@ -255,7 +253,7 @@ const games: StudioLesson = {
 		"Theaterstücke gab es im Theater. Und für Rennwagen ist die Arena zu klein.",
 		"Schau auf Bild eins und Bild drei. Sehen die gleich aus?",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"In Trier steht ein antiker Bau mit ovaler Arena. Was war das?",
@@ -264,10 +262,8 @@ const games: StudioLesson = {
 				["~ein Circus", "Ein Circus ist lang und schmal."],
 				["~ein Triumphbogen", "Ein Bogen hat keine Arena."],
 			],
-			"Amphitheater gab es in vielen Städten des Reiches.",
+			"Eine ovale Arena kennzeichnet ein Amphitheater (wie das Kolosseum); ein Circus ist langgestreckt, ein Triumphbogen hat keine Arena.",
 		),
-		tap("t2", "Tipp das Subjekt an: Wer treibt die Pferde an?", ["In", "Circō", "aurīgae", "equōs", "incitant."], [2], "*Aurīgae* sind die Wagenlenker."),
-		type("t3", "Wie viele Pferde zogen eine *quadrīga*? (Zahl)", ["4", "vier"], "In *quadrīga* steckt *quattuor*."),
 		choice(
 			"t4",
 			"Warum bezahlten Kaiser die Spiele?",
@@ -276,7 +272,7 @@ const games: StudioLesson = {
 				["~Das Volk zwang sie dazu.", "Sie taten es freiwillig, aber mit einem Ziel."],
 				["~Sie verdienten am Eintritt.", "Der Eintritt war meist frei."],
 			],
-			"Wer Brot und Spiele gab, wurde bejubelt.",
+			"Der Eintritt war meist frei; Kaiser und Politiker bezahlten die Spiele, um beim Volk beliebt zu bleiben („Brot und Spiele“).",
 		),
 	],
 	again: "Bauten noch einmal ansehen",
@@ -399,7 +395,7 @@ const water: StudioLesson = {
 		"Schiffe fuhren den Tiber hinauf, nicht über die Bogen.",
 		"Eine Mauer mit so vielen Öffnungen hält keinen Angreifer auf.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Ein neuer Aquädukt ist viel zu steil geplant. Was passiert?",
@@ -408,10 +404,8 @@ const water: StudioLesson = {
 				["~Das Wasser bleibt stehen.", "Das passiert bei einer ebenen Leitung."],
 				["~Das Wasser fließt zurück.", "Das passiert, wenn es bergauf gehen soll."],
 			],
-			"Darum maßen die Ingenieure das Gefälle sehr genau.",
+			"Ist das Gefälle zu steil, schießt das Wasser zu schnell hindurch und beschädigt den Kanal (bei ebener Leitung bleibt es stehen).",
 		),
-		type("t2", "In welchem Raum war das Wasser kalt? (lateinisches Wort)", ["frīgidārium"], "*Frīgidus* heißt „kalt“."),
-		tap("t3", "Tipp an, woher das Wasser kommt.", ["Aquaeductūs", "aquam", "pūram", "ex montibus", "in urbem", "dūcunt."], [3], "*Ex montibus*: aus den Bergen."),
 		choice(
 			"t4",
 			"Was unterscheidet Thermen von einem einfachen Bad zu Hause?",
@@ -420,7 +414,7 @@ const water: StudioLesson = {
 				["~Nur Senatoren durften hinein.", "Der Eintritt war für fast alle erschwinglich."],
 				["~Es gab nur kaltes Wasser.", "Es gab drei Temperaturen."],
 			],
-			"Thermen waren auch Treffpunkte.",
+			"Thermen waren erschwingliche Begegnungszentren mit drei Wassertemperaturen, Sportanlagen und Bibliotheken.",
 		),
 	],
 	again: "Wasserweg noch einmal ansehen",
@@ -532,7 +526,7 @@ const art: StudioLesson = {
 		"Der Hafen hieß Ostia. *Caput* heißt „Haupt“.",
 		"*Caput* ist der Kopf, nicht der Rand.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Was passiert, wenn man das Gerüst vor dem Schlussstein wegnimmt?",
@@ -541,9 +535,8 @@ const art: StudioLesson = {
 				["~Der Bogen hält trotzdem.", "Oben fehlt der Stein, der alles festklemmt."],
 				["~Der Bogen wird spitz.", "Die Form ändert sich nicht, aber er hält nicht."],
 			],
-			"Erst der Schlussstein macht den Bogen fest.",
+			"Erst der Schlussstein oben in der Mitte klemmt die Keilsteine fest; ohne ihn stürzt der Bogen ein.",
 		),
-		type("t2", "Welches Wort in *caput mundī* steht im Genitiv?", ["mundī"], "*Mundī*: der Welt. Wessen Haupt? Das der Welt."),
 		choice(
 			"t3",
 			"Eine Büste zeigt einen alten Mann mit Falten und großer Nase. Was passt?",
@@ -552,9 +545,8 @@ const art: StudioLesson = {
 				["~Sie zeigt sicher einen Gott.", "Götter stellte man meist jung und schön dar."],
 				["~Sie ist sicher modern.", "Auch Römer ließen sich so zeigen, wie sie aussahen."],
 			],
-			"Viele römische Porträts zeigen Menschen mit ihren Falten.",
+			"Viele römische Porträtbüsten zeigen Menschen realistisch mit ihren Falten – anders als idealisierte Götterbilder.",
 		),
-		tap("t4", "Welche zwei Bauwerke haben Rundbogen?", ["~Aquädukt", "~Zelt", "~Kolosseum", "~Pyramide"], [0, 2], "Beide bestehen aus vielen Bogen."),
 	],
 	again: "Bogenbau noch einmal ansehen",
 	jobs: [
@@ -669,7 +661,7 @@ const greek: StudioLesson = {
 		"*Graecia capta*: Griechenland wurde erobert, nicht Rom.",
 		"Im Gegenteil: Die Römer sammelten griechische Kunst.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Ein Bau hat Schnecken an den Säulen. Wie heißt dieser Stil?",
@@ -678,20 +670,15 @@ const greek: StudioLesson = {
 				["~dorisch", "Dorische Säulen sind schlicht."],
 				["~korinthisch", "Korinthische Säulen haben Blätter."],
 			],
-			"Die Schnecken nennt man auch Voluten.",
+			"Ionische Säulen erkennt man an den eingerollten Schnecken (Voluten); dorische sind schlicht, korinthische tragen Blätter.",
 		),
-		choice(
-			"t2",
-			"Ein Tempel hat nur vorn eine Treppe. Woher kommt er wahrscheinlich?",
-			"~aus der römischen Welt",
-			[
-				["~aus Griechenland", "Dort gehen die Stufen um den ganzen Tempel."],
-				["~aus Ägypten", "Von dort kennen wir andere Tempel, mit großen Toren."],
-			],
-			"Podium und Treppe vorn sind typisch römisch.",
+		tap(
+			"t4",
+			"Wer wird gefangen genommen? Tipp beide Wörter an.",
+			["Graecia", "capta", "ferum", "victōrem", "cēpit."],
+			[2, 3],
+			"*Ferum* und *victōrem* stehen im Akkusativ („den wilden Sieger“) und bilden das Objekt zu *cēpit*.",
 		),
-		type("t3", "Wie nannten die Römer Athene?", ["Minerva"], "Minerva ist die römische Göttin der Klugheit."),
-		tap("t4", "Wer wird gefangen genommen? Tipp beide Wörter an.", ["Graecia", "capta", "ferum", "victōrem", "cēpit."], [2, 3], "*Ferum victōrem* ist Akkusativ: den wilden Sieger."),
 	],
 	again: "Tempel noch einmal ansehen",
 	jobs: [

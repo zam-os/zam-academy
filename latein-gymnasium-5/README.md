@@ -2,7 +2,7 @@
 
 Ein ZAM-Academy-Lernpaket für Latein als 1. Fremdsprache in Jahrgangsstufe 5 am bayerischen Gymnasium, erstellt nach dem [offiziellen LehrplanPLUS-Fachlehrplan](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/latein/1-fremdsprache) (abgerufen und geprüft am 24. November 2026).
 
-Das Paket umfasst 44 Lektionen in acht Lernbereichen, 132 Werkstatt-Runden (drei je Lektion), 132 Aufgaben auf Level 1 (Kurzcheck und zwei Kurzantworten), 176 Aufgaben auf Level 2 (vier je Lektion), 88 Übersetzungs- und Schreibaufgaben auf zwei Niveaus, 21 Formentabellen und 132 ZAM-Karten. Die Abdeckungsmatrix in `coverage.json` bildet alle 53 übergeordneten Kompetenzerwartungen (`L5-01`–`L5-53`) ab; die offizielle Lehrplanseite nennt keine Stundenangaben je Lernbereich.
+Das Paket umfasst 44 Lektionen in acht Lernbereichen, 132 Werkstatt-Runden (drei je Lektion), 132 Aufgaben mit Tipp (Kurzcheck und zwei Kurzantworten je Lektion), 88 freiwillige Bonusaufgaben ohne Tipp (zwei je Lektion), 44 Schreib- und Übersetzungsaufgaben mit freiwilligem zweiten Text, 21 Formentabellen und 132 ZAM-Karten. Die Abdeckungsmatrix in `coverage.json` bildet alle 53 übergeordneten Kompetenzerwartungen (`L5-01`–`L5-53`) ab; die offizielle Lehrplanseite nennt keine Stundenangaben je Lernbereich.
 
 | Lernbereich | Schwerpunkte |
 | --- | --- |
@@ -24,15 +24,15 @@ Die Startseite ist eine vereinfachte Karte von Rom. Lucia und Marcus bauen die S
 1. **Entdecken:** ein Bild anfassen, das sofort reagiert, zum Beispiel eine Endung an den Wortstein setzen, die Leitung des Aquädukts neigen oder den Rennwagen durch die Zeiten schieben.
 2. **Verstehen:** kurze Stücke mit je einem Gedanken und die Merkkarte. In den elf Lektionen zu den Formen lassen sich dort alle Formen aufklappen.
 3. **Werkstatt:** drei Runden, zum Beispiel Endungen einrasten lassen, Karten zuordnen, im Text markieren, eine Formenmaschine einstellen oder ein Gespräch auf Latein führen.
-4. **Üben:** drei Aufgaben mit Tipp auf Level 1, vier neue Aufgaben auf Level 2.
-5. **Zeigen:** übersetzen oder schreiben und danach mit einem Muster vergleichen.
+4. **Üben:** eine Aufgabenreihe aus Kurzcheck und zwei Aufgaben mit Tipp, danach zwei schwerere freiwillige Bonusaufgaben ohne Tipp.
+5. **Zeigen:** übersetzen oder schreiben und danach mit einem Muster vergleichen; darunter ein freiwilliger zweiter Text.
 
-Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Level 1, Level 2. Eine Lektion ist fertig, wenn die Werkstatt und die Aufgaben eines Levels geschafft sind, egal welches Level gerade eingestellt ist. In den drei Vortragslektionen gehört lautes Lesen dazu (mit der Stimme des Geräts oder vor einem Menschen), in der Lektion zur Stellungnahme auch ein eigener Text mit Mustervergleich. Ein späterer falscher Klick nimmt nichts weg, und alles, was vor Version 0.1 geschafft wurde, zählt weiter. Der Abschluss dokumentiert eigene Übung, keine Leistungsbewertung.
+Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Aufgaben, Bonus. Eine Lektion ist fertig, wenn die Werkstatt und die drei Aufgaben mit Tipp geschafft sind (der Bonus ist freiwillig). In den drei Vortragslektionen gehört lautes Lesen dazu (mit der Stimme des Geräts oder vor einem Menschen), in der Lektion zur Stellungnahme auch ein eigener Text mit Mustervergleich. Ein späterer falscher Klick nimmt nichts weg, und alles, was vor Version 0.2 geschafft war (einschließlich vollständig gelöster ehemaliger Level-2-Lektionen), zählt weiter. Der Abschluss dokumentiert eigene Übung, keine Leistungsbewertung.
 
 | Ordner | Inhalt |
 | --- | --- |
 | `src/curriculum/` | Lehrplanbezüge, Lesetexte, Kurzchecks, Kurzantworten, Schreibaufgaben mit Muster, Quellen |
-| `src/studio/content/` | Erklärungen, Runden und Level-2-Aufgaben der Lektionen |
+| `src/studio/content/` | Erklärungen, Runden und Bonusaufgaben der Lektionen |
 | `src/studio/scenes/` | die Bilder, alle in diesem Repository gezeichnet |
 | `src/studio/forms.ts`, `tables.ts` | Regeln für Deklination und Konjugation, Formentabellen |
 | `src/studio/engine.ts` | Regeln der Runden und Aufgaben, ohne Seite |
