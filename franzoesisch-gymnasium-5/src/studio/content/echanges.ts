@@ -8,7 +8,7 @@ import {
 	twoObjects,
 } from "../scenes/toulouse";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, shunt, talk, tap, type } from "./make";
+import { c, choice, mark, mixer, place, shunt, talk, tap } from "./make";
 
 const questions: StudioLesson = {
 	id: "f5-questions",
@@ -116,29 +116,23 @@ const questions: StudioLesson = {
 		"Diese Frage will wissen, ob du eine Katze hast.",
 		"*Quel âge* fragt nach dem Alter.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Jemand antwortet: *À la gare.* Welche Frage war das?",
-			"Où est-ce que tu es ?",
-			[
-				["Est-ce que tu es à Lyon ?", "Darauf passt *oui* oder *non*."],
-				["Tu as un chat ?", "Darauf passt *oui* oder *non*."],
-			],
-			"*À la gare* ist ein Ort, also *où*.",
-		),
-		type(
-			"t2",
-			"Mach mit *est-ce que* eine Frage daraus: *Elle aime le tennis.* Schreibe: ___ elle aime le tennis ?",
-			["est-ce qu’"],
-			"Vor *elle* wird *que* zu *qu’*.",
-		),
+	bonus: [
 		tap(
 			"t3",
 			"Auf welche Fragen kannst du mit *oui* antworten? Tippe alle an.",
 			["Tu parles français ?", "Tu habites où ?", "Est-ce que tu joues ?", "Tu t’appelles comment ?"],
 			[0, 2],
-			"Fragen ohne Fragewort kannst du mit *oui* oder *non* beantworten.",
+			"*Tu parles français ?* und *Est-ce que tu joues ?* sind Ja-Nein-Fragen ohne Fragewort; *où* und *comment* verlangen eine eigene Angabe.",
+		),
+		choice(
+			"b1",
+			"Du willst mit *est-ce que* fragen, wo Noé wohnt. Welche Frage ist richtig gebaut?",
+			"Où est-ce que Noé habite ?",
+			[
+				["Où est-ce que habite Noé ?", "Nach *est-ce que* bleibt das Subjekt vor dem Verb – nicht wie im Deutschen umgedreht."],
+				["Est-ce que où Noé habite ?", "Das Fragewort *où* steht ganz vorn vor *est-ce que*."],
+			],
+			"Bei Fragen mit *est-ce que* steht das Fragewort zuerst (*Où*), danach *est-ce que*, und dann Subjekt vor Verb (*Noé habite*).",
 		),
 	],
 	again: "Fragen und Antworten noch einmal lesen",
@@ -260,13 +254,7 @@ const quel: StudioLesson = {
 		"*Quel* steht vor männlichen Nomen.",
 		"*Quels* steht vor der männlichen Mehrzahl.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Du fragst nach mehreren Liedern: *une chanson*. Ergänze: ___ chansons ?",
-			["quelles"],
-			"Weiblich und Mehrzahl: *quelles*.",
-		),
+	bonus: [
 		choice(
 			"t2",
 			"Auf dem Foto fehlt Noé. Du fragst nach seinem Wohnort. Welcher Satz stimmt?",
@@ -275,14 +263,14 @@ const quel: StudioLesson = {
 				["Où est-ce que habite Noé ?", "Hier sind zwei Baupläne vermischt."],
 				["Que habite Noé ?", "*Que* fragt nach einer Sache, nicht nach einem Ort."],
 			],
-			"Fragewort, Verb, Name: *Où habite Noé ?*",
+			"Bei einem nominalen Subjekt darf das Verb nach *où* direkt vor dem Namen stehen, ohne *est-ce que*: *Où habite Noé ?*",
 		),
 		tap(
 			"t3",
 			"Welche Fragen sind richtig geschrieben? Tippe alle an.",
 			["Quel jour ?", "Quel heure ?", "Quelles langues ?", "Quelle livres ?"],
 			[0, 2],
-			"Richtig wären auch *Quelle heure ?* und *Quels livres ?*",
+			"*Quel jour ?* (männlich Einzahl) und *Quelles langues ?* (weiblich Mehrzahl) stimmen; bei den anderen müsste es *Quelle heure ?* und *Quels livres ?* heißen.",
 		),
 	],
 	again: "Fragen und Antworten noch einmal lesen",
@@ -409,19 +397,13 @@ const negation: StudioLesson = {
 		"*Ne* muss vor dem Verb stehen.",
 		"*Pas* steht erst hinter dem Verb.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Verneine: *Nous parlons.* Schreibe: Nous ___.",
-			["ne parlons pas"],
-			"*Ne* vor *parlons*, *pas* dahinter.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"Welche zwei Sätze sind falsch?",
 			["Je n’ai pas de chat.", "Je n’ai pas un chien.", "Tu ne es pas là.", "Il n’aime pas le foot."],
 			[1, 2],
-			"Richtig: *pas de chien* und *tu n’es pas là*.",
+			"*Je n’ai pas un chien.* (richtig: *pas de chien*) und *Tu ne es pas là.* (richtig: *tu n’es pas là*) sind falsch.",
 		),
 		choice(
 			"t3",
@@ -431,7 +413,7 @@ const negation: StudioLesson = {
 				["Je n’aime pas de chiens.", "Beim Mögen bleibt der Artikel."],
 				["Je n’ai pas de chiens.", "Das heißt: Ich habe keine Hunde."],
 			],
-			"Im Deutschen steht „keine“, im Französischen *les*.",
+			"Bei Vorlieben (*aimer*) bleibt der bestimmte Artikel auch in der Verneinung erhalten: *Je n’aime pas les chiens.*",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -550,7 +532,7 @@ const objets: StudioLesson = {
 		"Das Subjekt ist *Je*.",
 		"Ein direktes Objekt hätte kein *à*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"„Ich warte auf den Bus.“ Welcher Satz stimmt?",
@@ -559,20 +541,20 @@ const objets: StudioLesson = {
 				["J’attends au bus.", "*Attendre* braucht keine Brücke."],
 				["J’attends sur le bus.", "Das hieße: Ich warte oben auf dem Bus."],
 			],
-			"*Attendre* hat ein direktes Objekt.",
+			"*Attendre* steht mit einem direkten Objekt (*COD*) ohne Präposition: *J’attends le bus.*",
 		),
 		tap(
-			"t2",
-			"Tippe das indirekte Objekt an: *Elle donne une carte à Noé.*",
-			["Elle", "donne", "une carte", "à Noé"],
-			[3],
-			"*À Noé* nennt den Empfänger, mit Brücke.",
-		),
-		type(
-			"t3",
-			"Paul schreibt Inès. Ergänze: Paul écrit ___.",
-			["à Inès"],
-			"Die Empfängerin steht mit *à*.",
+			"b1",
+			"In welchen zwei Sätzen steht ein indirektes Objekt (*COI* mit *à*)? Tippe beide Sätze an.",
+			[
+				"Je lis un livre.",
+				"Tu parles à Lina.",
+				"Nous attendons Noé.",
+				"Elle écrit une carte à Zoé.",
+				"Il aime les jeux.",
+			],
+			[1, 3],
+			"In *Tu parles à Lina.* (*à Lina*) und *Elle écrit une carte à Zoé.* (*à Zoé*) steht ein indirektes Objekt (*COI*) mit *à*; *un livre*, *Noé* und *les jeux* stehen direkt als *COD*.",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -702,29 +684,23 @@ const vouloir: StudioLesson = {
 		"„Ich will! Gib her!“ ist nicht höflich.",
 		"Das heißt: „Ich bin ein Buch.“",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Im Café möchtest du einen Tee (*un thé*). Was sagst du?",
-			"Je voudrais un thé, s’il vous plaît.",
-			[
-				["Je peux un thé.", "*Je peux* heißt „ich kann“."],
-				["Je veux un thé !", "Das klingt wie ein Befehl."],
-			],
-			"Die Wendung passt überall: im Laden, im Café, im Hotel.",
-		),
-		type(
-			"t2",
-			"„Könnt ihr kommen?“ Ergänze: Vous ___ venir ?",
-			["pouvez"],
-			"*Vous* und *-ez*: *vous pouvez*.",
-		),
+	bonus: [
 		tap(
 			"t3",
 			"Welcher Satz ist falsch gebaut?",
 			["Je veux jouer.", "Nous pouvons parlons.", "Ils veulent venir."],
 			[1],
-			"Nach *pouvons* steht der Infinitiv: *parler*.",
+			"*Nous pouvons parlons.* ist falsch: Nach dem konjugierten *pouvons* steht der Infinitiv (*Nous pouvons parler.*).",
+		),
+		choice(
+			"b1",
+			"Welcher Satz drückt genau aus: „Er will spielen, aber er kann nicht kommen“?",
+			"Il veut jouer, mais il ne peut pas venir.",
+			[
+				["Il veux jouer, mais il ne peux pas venir.", "Bei *il* enden *vouloir* und *pouvoir* auf *-t*, nicht auf *-x*."],
+				["Il peut jouer, mais il ne veut pas venir.", "Hier sind „wollen“ (*vouloir*) und „können“ (*pouvoir*) vertauscht."],
+			],
+			"„Er will“ heißt *il veut* (mit *-t*), „er kann nicht“ *il ne peut pas* (ebenfalls *-t*), jeweils gefolgt vom Infinitiv (*jouer*, *venir*).",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",

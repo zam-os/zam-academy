@@ -122,19 +122,13 @@ const ecole: StudioLesson = {
 		"Das klingt logisch, aber diese Form gibt es nicht.",
 		"*Disent* gehört zu *ils* und *elles*.",
 	],
-	transfer: [
+	bonus: [
 		tap(
 			"t1",
 			"Welche drei *vous*-Formen enden nicht auf *-ez*?",
 			["vous dites", "vous lisez", "vous faites", "vous êtes", "vous écrivez"],
 			[0, 2, 3],
-			"*Dites, faites, êtes*: Diese drei lernst du zusammen.",
-		),
-		type(
-			"t2",
-			"„Du schreibst deinen Namen.“ Ergänze: Tu ___ ton nom.",
-			["écris"],
-			"*J’écris, tu écris, il écrit*.",
+			"*Vous dites*, *vous faites* und *vous êtes* enden auf *-tes* statt auf *-ez*; *lisez* und *écrivez* folgen hier dem üblichen Muster.",
 		),
 		choice(
 			"t3",
@@ -144,7 +138,7 @@ const ecole: StudioLesson = {
 				["à la cantine", "Dort isst man."],
 				["dans la cour", "Das ist der Schulhof."],
 			],
-			"*La bibliothèque* ist die Bücherei.",
+			"*La bibliothèque* ist die Schulbücherei (*la cantine* ist die Mensa, *la cour* der Schulhof).",
 		),
 	],
 	again: "Text über die Schule lesen",
@@ -268,29 +262,25 @@ const loisirs: StudioLesson = {
 		"*Prenons* gehört zu *nous*.",
 		"*Prend* gehört zu *il* und *elle*.",
 	],
-	transfer: [
+	bonus: [
 		type(
 			"t1",
 			"*Apprendre* heißt „lernen“ und geht wie *prendre*. Ergänze: Ils ___ le français.",
 			["apprennent"],
-			"Auch hier: zwei n bei *ils*.",
-		),
-		choice(
-			"t2",
-			"Was heißt *Je prends le métro*?",
-			"~Ich fahre mit der U-Bahn.",
-			[
-				["~Ich trage die U-Bahn weg.", "Bei Verkehrsmitteln heißt *prendre* „fahren mit“."],
-				["~Ich spiele U-Bahn.", "„Spielen“ heißt *jouer*."],
-			],
-			"*Prendre* passt zu Bus, Bahn und U-Bahn.",
+			"Wie bei *prendre* verdoppelt sich bei *ils* das *n*: *Ils apprennent le français.*",
 		),
 		tap(
-			"t3",
-			"Bevor du andere fotografierst: Welche Frage ist fair?",
-			["Tu prends le bus ?", "Je peux prendre une photo ?", "Tu as un chat ?"],
-			[1],
-			"Frage immer zuerst: *Je peux prendre une photo ?*",
+			"b1",
+			"In fünf Sätzen über Freizeit und Sport stecken zwei Fehler bei *jouer*, *faire* und *prendre*. Tippe beide falschen Sätze an.",
+			[
+				"Nous faisons au foot.",
+				"Tu prends le bus pour aller au parc.",
+				"Elle fait du vélo après l’école.",
+				"Ils jouent sur une tablette.",
+				"Je joue du sport le samedi.",
+			],
+			[0, 4],
+			"*Nous faisons au foot.* (richtig: *Nous jouons au foot.*) und *Je joue du sport le samedi.* (richtig: *Je fais du sport le samedi.*) sind falsch: Mannschaftssport steht mit *jouer au*, *sport* und *vélo* mit *faire du*.",
 		),
 	],
 	again: "Text über den Nachmittag lesen",
@@ -421,7 +411,7 @@ const heures: StudioLesson = {
 		"3 h 15 ist *trois heures et quart*.",
 		"Vorsicht: *Et demie* kommt nach drei, nicht davor.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Noé sagt: *On joue à cinq heures et demie.* Wann musst du da sein?",
@@ -430,20 +420,14 @@ const heures: StudioLesson = {
 				["~um halb fünf", "Im Deutschen zählt „halb“ zur nächsten Stunde."],
 				["~um Viertel nach fünf", "Das wäre *cinq heures et quart*."],
 			],
-			"*Cinq heures et demie* ist 5:30 Uhr, also halb sechs.",
-		),
-		type(
-			"t2",
-			"Der Zug fährt um 14:15 Uhr. Fahrplanzeit: quatorze heures ___.",
-			["quinze"],
-			"Auf dem Fahrplan stehen die Minuten als Zahl: 15.",
+			"*Cinq heures et demie* heißt 5 Uhr plus eine halbe Stunde (5:30 Uhr), auf Deutsch also um halb sechs.",
 		),
 		tap(
 			"t3",
 			"Welche Angaben meinen 12 Uhr oder 0 Uhr? Tippe alle an.",
 			["midi", "deux heures", "minuit", "dix heures"],
 			[0, 2],
-			"*Midi* ist der Mittag, *minuit* die Mitternacht.",
+			"*Midi* meint 12 Uhr mittags und *minuit* 0 Uhr (Mitternacht).",
 		),
 	],
 	again: "Linas Tag noch einmal lesen",
@@ -569,19 +553,13 @@ const futur: StudioLesson = {
 		"Nur das erste Verb richtet sich nach *nous*.",
 		"Zuerst kommt *allons*, dann der Infinitiv.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Heute: *Il écrit.* Und morgen? Schreibe: Demain, il ___.",
-			["va écrire"],
-			"*Va* und der Infinitiv *écrire*.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"Welche Sätze sind Pläne? Tippe alle an.",
 			["Tu vas chanter.", "Tu vas à Lyon.", "Vous allez manger.", "Elle va à l’école."],
 			[0, 2],
-			"Nur hinter diesen beiden Formen steht ein Infinitiv.",
+			"*Tu vas chanter.* und *Vous allez manger.* sind Pläne (*aller* + Infinitiv); *à Lyon* und *à l’école* nennen nur ein Ortsziel.",
 		),
 		choice(
 			"t3",
@@ -591,7 +569,7 @@ const futur: StudioLesson = {
 				["Nous allons ne jouer pas.", "Die Klammer gehört um *allons*."],
 				["Nous ne jouons pas demain jouer.", "Hier steht das Verb doppelt."],
 			],
-			"*N’* vor *allons*, *pas* dahinter.",
+			"Im *futur proche* umklammert *ne … pas* die Form von *aller* (*n’* vor Vokal), der Infinitiv steht dahinter: *Nous n’allons pas jouer.*",
 		),
 	],
 	again: "Pläne noch einmal lesen",
@@ -715,29 +693,23 @@ const invitation: StudioLesson = {
 		"Montag wird gar nicht erwähnt.",
 		"Von Noés Wohnort steht nichts in der Einladung.",
 	],
-	transfer: [
+	bonus: [
 		tap(
 			"t1",
 			"*Salut, Léo ! Tu veux jouer au foot samedi au parc ?* Welche Angabe fehlt?",
 			["~was", "~Uhrzeit", "~Ort", "~Tag"],
 			[1],
-			"Léo weiß nicht, um wie viel Uhr er kommen soll.",
+			"Die *Uhrzeit* fehlt: *jouer au foot* (was), *samedi* (Tag) und *au parc* (Ort) stehen schon da, aber Léo weiß nicht, wann genau er da sein soll.",
 		),
 		choice(
-			"t2",
-			"Du kannst leider nicht. Welche Antwort ist höflich?",
-			"Merci, mais samedi, je ne peux pas.",
+			"b1",
+			"Noé schreibt: *Je viens au parc ___ j’ai le temps, ___ le tennis est amusant.* Welche beiden Wörter gehören in die Lücken?",
+			"quand … parce que",
 			[
-				["Non !", "Das ist sehr kurz angebunden. Bedanke dich zuerst."],
-				["Oui, à samedi !", "Damit sagst du zu."],
+				["parce que … quand", "Die erste Lücke nennt den Zeitpunkt („wenn ich Zeit habe“), die zweite den Grund."],
+				["quand … mais", "*Mais* („aber“) zeigt einen Gegensatz, hier folgt aber ein Grund."],
 			],
-			"*Merci, mais …* klingt freundlich. *Mais* heißt „aber“.",
-		),
-		type(
-			"t3",
-			"Ergänze den Grund: Je préfère le vélo ___ c’est amusant.",
-			["parce que"],
-			"*Parce que* leitet die Begründung ein.",
+			"*Quand* verbindet die Handlung mit dem Zeitpunkt (*quand j’ai le temps*), *parce que* nennt danach den Grund (*parce que le tennis est amusant*).",
 		),
 	],
 	again: "Einladung noch einmal lesen",

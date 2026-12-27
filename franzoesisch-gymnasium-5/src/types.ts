@@ -1,4 +1,4 @@
-export type Level = 1 | 2;
+export type TextSlot = 1 | 2;
 export interface Source {
 	id: string;
 	label: string;
@@ -44,7 +44,7 @@ export interface Lesson {
 	};
 	takeaway: string;
 	practice: Practice[];
-	tasks: Record<Level, Task>;
+	tasks: Record<TextSlot, Task>;
 	listening?: boolean;
 	speaking?: boolean;
 }

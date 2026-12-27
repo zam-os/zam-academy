@@ -117,29 +117,29 @@ const fetes: StudioLesson = {
 		"Das wünschst du zu Weihnachten.",
 		"Das heißt „Gute Nacht“.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Ein neues Kind in der Klasse feiert kein Weihnachten. Was sagst du?",
-			"Tu aimes les fêtes ?",
+			"b1",
+			"Ein neues Kind in der Klasse erzählt, dass seine Familie kein Weihnachten feiert. Welche Reaktion passt zu *Chaque famille a ses habitudes*?",
+			"~Interessiert fragen, welche Feste es feiert – jede Familie hat eigene Bräuche.",
 			[
-				["Tout le monde aime Noël !", "*Tout le monde* heißt „alle“. Das stimmt nicht."],
-				["Au revoir.", "Damit beendest du das Gespräch."],
+				["~Erklären, dass alle Familien in Frankreich gleich feiern.", "In der Lektion hast du gelernt: *Chaque famille a ses habitudes* – Bräuche unterscheiden sich von Familie zu Familie."],
+				["~Das Thema sofort wechseln, weil man über Feste nicht sprechen darf.", "Offenes Nachfragen zeigt Interesse, ohne jemandem einen bestimmten Brauch vorzuschreiben."],
 			],
-			"Eine offene Frage lässt das Kind selbst erzählen.",
-		),
-		type(
-			"t2",
-			"Ein Kuchen, zwei Kuchen: un gâteau, deux ___",
-			["gâteaux", "gateaux"],
-			"Wörter auf *-eau* bekommen in der Mehrzahl ein x.",
+			"*Chaque famille a ses habitudes* bedeutet „Jede Familie hat ihre Gewohnheiten“: Interessiertes Nachfragen respektiert Unterschiede, statt von einem Beispiel auf alle zu schließen.",
 		),
 		tap(
-			"t3",
-			"Was gehört auf einen Geburtstagstisch? Tippe alles an.",
-			["un gâteau", "un avion", "des bougies", "un cadeau"],
-			[0, 2, 3],
-			"*Un avion* ist ein Flugzeug.",
+			"b2",
+			"Lina schreibt Einladungen und Karten für zwei Feste. In zwei Zeilen steckt ein Fehler. Tippe beide an.",
+			[
+				"Pour son anniversaire, il a deux gâteaus.",
+				"Noé apporte un jeu pour la fête.",
+				"Joyeux Noël, Madame Martin !",
+				"Pour Noël, je dis : Joyeux anniversaire !",
+				"Sur le gâteau, il y a dix bougies.",
+			],
+			[0, 3],
+			"*Pour son anniversaire, il a deux gâteaus.* (richtig: *deux gâteaux* mit *-x*) und *Pour Noël, je dis : Joyeux anniversaire !* (zu Weihnachten wünscht man *Joyeux Noël !*) sind falsch.",
 		),
 	],
 	again: "Text über Feste lesen",
@@ -260,29 +260,23 @@ const comptine: StudioLesson = {
 		"Ein Zug und ein Flugzeug kommen im Reim nicht vor.",
 		"Ein Lehrer und ein Hotel kommen im Reim nicht vor.",
 	],
-	transfer: [
+	bonus: [
 		tap(
 			"t1",
 			"Welche Zeile passt in den Reim und ist richtig gebaut?",
 			["Bonjour, la amie.", "Bonjour, les amis.", "Bonjour, le amis."],
 			[1],
-			"Mehrere Freunde: *les amis*.",
-		),
-		type(
-			"t2",
-			"Tausche die Katze gegen einen Vogel: Bonjour, l’___ .",
-			["oiseau"],
-			"*L’oiseau* ist der Vogel. Vor dem Vokal steht *l’*.",
+			"*Bonjour, les amis.* stimmt: In der Mehrzahl steht *les* (*la amie* müsste *l’amie* heißen, *le amis* passt nicht zur Mehrzahl).",
 		),
 		choice(
-			"t3",
-			"Du trägst den Reim vor, aber dein Partner versteht dich kaum. Was hilft am meisten?",
-			"~langsamer sprechen und Pausen machen",
+			"b1",
+			"Im Reim folgen die Zeilen *Bonjour, le chat. / Le chat est là.* Warum reimen sich *chat* und *là* beim Vorlesen?",
+			"~Das -t am Ende von chat ist stumm – beide Wörter enden hörbar auf /a/.",
 			[
-				["~schneller sprechen", "Dann verschwimmen die Wörter noch mehr."],
-				["~nur noch Bewegungen machen", "Dann fehlt der Text."],
+				["~Man spricht das -t in chat laut mit und hängt ein -t an là.", "Im Französischen sind Konsonanten wie *-t* am Wortende oft stumm; an *là* hängt man nichts an."],
+				["~Sie reimen sich gar nicht, sondern passen nur durch denselben Artikel.", "Sprich beide Zeilen laut: Am Ende hörst du bei beiden denselben Vokal."],
 			],
-			"Langsam und im Takt versteht man dich am besten.",
+			"Das *-t* am Ende von *chat* bleibt stumm; darum klingen *chat* und *là* am Zeilenende beide auf /a/ aus und bilden einen Reim.",
 		),
 	],
 	again: "Reim noch einmal lesen",
@@ -399,7 +393,7 @@ const lexique: StudioLesson = {
 		"Dann weißt du nicht, ob *un* oder *une* dazugehört.",
 		"Eine Farbe allein sagt nichts über das Wort.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du hast zwanzig Wörter dreimal durchgelesen. Morgen ist ein Test. Was hilft jetzt am meisten?",
@@ -408,20 +402,14 @@ const lexique: StudioLesson = {
 				["~ein viertes Mal durchlesen", "Lesen fühlt sich leicht an, prüft aber nichts."],
 				["~die Wörter bunt anmalen", "Das sieht schön aus, holt aber nichts aus dem Gedächtnis."],
 			],
-			"Erst beim Erinnern merkst du, was schon sitzt.",
-		),
-		type(
-			"t2",
-			"Ergänze den Eintrag: un ami – des ___",
-			["amis"],
-			"Die Mehrzahl von *ami* bekommt ein s.",
+			"Abdecken und aus dem Kopf erinnern (*Je cache, je cherche, je vérifie*) zeigt sofort, welche Wörter wirklich sitzen.",
 		),
 		tap(
 			"t3",
 			"Welche Wörter gehören in die Gruppe „Schule“? Tippe alle an.",
 			["un cahier", "un avion", "un stylo", "une banane", "la classe"],
 			[0, 2, 4],
-			"Wörter in Gruppen merkst du dir leichter.",
+			"*Un cahier*, *un stylo* und *la classe* gehören zur Gruppe „Schule“ (*un avion* ist ein Flugzeug, *une banane* eine Banane).",
 		),
 	],
 	again: "Heftseite noch einmal lesen",
@@ -549,29 +537,19 @@ const accents: StudioLesson = {
 		"So baust du den Satz im Deutschen.",
 		"Hier fehlt das Verb.",
 	],
-	transfer: [
+	bonus: [
 		type(
 			"t1",
 			"Schreibe das Wort mit dem richtigen Zeichen: Je parle franc_ais.",
 			["français"],
-			"Mit ç spricht man ein scharfes s.",
-		),
-		choice(
-			"t2",
-			"„Morgen spielen wir Fußball.“ Welcher Satz stimmt?",
-			"Demain, nous jouons au foot.",
-			[
-				["Demain jouons nous au foot.", "Das ist der deutsche Satzbau."],
-				["Demain, nous au foot jouons.", "Das Verb steht direkt nach *nous*."],
-			],
-			"Nach *demain* bleibt *nous* vor dem Verb.",
+			"In *français* sorgt das *ç* (Cédille) vor *a* für ein scharfes s.",
 		),
 		tap(
 			"t3",
 			"In welchen Sätzen fehlt ein Akzent? Tippe alle an.",
 			["Il habite a Paris.", "Elle a un chat.", "Ou est la gare ?", "Du pain ou une pomme ?"],
 			[0, 2],
-			"Richtig: *à Paris* und *Où est la gare ?*",
+			"In *Il habite a Paris.* (richtig: *à Paris*) und *Ou est la gare ?* (richtig: *Où est la gare ?*) fehlt jeweils der Gravis-Akzent; *a* („hat“) und *ou* („oder“) stehen richtig ohne Akzent.",
 		),
 	],
 	again: "Sätze mit Akzenten lesen",
@@ -694,7 +672,7 @@ const projet: StudioLesson = {
 		"Die Farbe sagt nichts darüber, ob etwas stimmt.",
 		"Erfundene Termine führen andere in die Irre.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du findest ein tolles Foto von einem fremden Kind in Paris. Darf es auf dein Plakat im Internet?",
@@ -703,20 +681,17 @@ const projet: StudioLesson = {
 				["~Ja, es ist ja ein schönes Foto.", "Jeder Mensch darf mitentscheiden, wo sein Bild erscheint."],
 				["~Ja, wenn ich es kleiner mache.", "Die Größe ändert daran nichts."],
 			],
-			"Frage immer zuerst. Eine eigene Zeichnung ist die einfachste Lösung.",
+			"Fotos von anderen Personen darfst du nur mit ihrer Erlaubnis zeigen – eine eigene Zeichnung ist die einfachste Lösung.",
 		),
-		type(
-			"t2",
-			"Dein nächstes Plakat handelt von Marseille. Ergänze: Marseille est ___ France.",
-			["en"],
-			"Bei *la France* steht *en*.",
-		),
-		tap(
-			"t3",
-			"Welche Angaben brauchst du bei einem aktuellen Fest unbedingt? Tippe alle an.",
-			["~Datum", "~Ort", "~Lieblingsfarbe", "~Quelle"],
-			[0, 1, 3],
-			"Wann, wo und woher du es weißt.",
+		choice(
+			"b1",
+			"Für dein Frankreich-Plakat findest du im Internet einen langen französischen Text mit vielen unbekannten Wörtern. Wie gehst du vor?",
+			"~Du prüfst Datum, Ort und Quelle mit einem Erwachsenen und schreibst wenige eigene, sichere Sätze.",
+			[
+				["~Du kopierst zehn Sätze wörtlich, damit das Plakat länger aussieht.", "Drei eigene, sichere Sätze sind besser als zehn abgeschriebene, die du nicht verstehst."],
+				["~Du schreibst gar keine Quelle dazu, weil der Text ja im Internet steht.", "Gerade bei aktuellen Angaben im Internet musst du Quelle und Datum prüfen und nennen."],
+			],
+			"Ein gutes Projekt verbindet geprüfte Angaben (Ort, Datum, Quelle mit einem Erwachsenen) mit kurzen, eigenen Sätzen, die du selbst sicher beherrschst.",
 		),
 	],
 	again: "Projekttext noch einmal lesen",

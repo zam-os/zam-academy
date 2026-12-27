@@ -374,12 +374,6 @@ input[type="checkbox"] {
 .notice p {
 	margin: 0.5rem 0;
 }
-.level-select {
-	display: flex;
-	align-items: center;
-	gap: 0.7rem;
-	color: var(--muted);
-}
 select {
 	color: var(--ink);
 	background: var(--surface);

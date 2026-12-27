@@ -40,6 +40,9 @@ export class PageNode extends EventTarget {
 	getAttribute(name: string): string | null {
 		return this.attributes.get(name) ?? null;
 	}
+	hasAttribute(name: string): boolean {
+		return this.attributes.has(name);
+	}
 	setAttribute(name: string, value: string): void {
 		this.attributes.set(name, String(value));
 	}
@@ -95,6 +98,12 @@ export class PageNode extends EventTarget {
 	}
 	set hidden(on: boolean) {
 		this.toggleAttribute("hidden", on);
+	}
+	get open(): boolean {
+		return this.attributes.has("open");
+	}
+	set open(on: boolean) {
+		this.toggleAttribute("open", on);
 	}
 	get value(): string {
 		if (this.written !== null) return this.written;

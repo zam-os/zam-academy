@@ -125,29 +125,22 @@ const bonjour: StudioLesson = {
 		"*Salut* sagst du zu Freunden, nicht zu einer Erwachsenen im Laden.",
 		"*Au revoir* sagst du beim Gehen.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Du triffst Zoé mit ihrem Vater. Wie grüßt du den Vater?",
-			"Bonjour, Monsieur !",
-			[
-				["Salut, Zoé !", "So grüßt du nur Zoé."],
-				["Bonjour, Madame !", "*Madame* ist die Anrede für eine Frau."],
-			],
-			"Der Vater ist erwachsen, also *Bonjour* mit *Monsieur*.",
-		),
-		tap(
-			"t2",
-			"Ein Satz passt nicht zu einem Einkauf. Tipp ihn an.",
-			["Bonjour, Monsieur !", "Salut, mon copain !", "Une baguette, s’il vous plaît.", "Merci !"],
-			[1],
-			"*Salut, mon copain* sagst du zu einem Freund.",
-		),
+	bonus: [
 		type(
 			"t3",
 			"Du möchtest höflich um ein Baguette bitten. Ergänze: Une baguette, ___.",
 			["s’il vous plaît"],
-			"*S’il vous plaît* ist das höfliche „bitte“.",
+			"*S’il vous plaît* ist das höfliche „bitte“ für Erwachsene (*Une baguette, s’il vous plaît.*).",
+		),
+		choice(
+			"b1",
+			"Wann passt *Salut !* im Französischen?",
+			"~unter Freunden – sowohl beim Begrüßen als auch beim Verabschieden",
+			[
+				["~nur beim Begrüßen unter Freunden, nie beim Verabschieden", "Überlege: Welche Wendung aus der Lektion gilt beim Kommen und beim Gehen?"],
+				["~beim Begrüßen von Freunden und fremden Erwachsenen im Laden", "Bei fremden Erwachsenen im Laden gehört die höfliche Begrüßung mit Anrede dazu."],
+			],
+			"Unter Freunden nutzt man *Salut !* sowohl beim Kommen als auch beim Gehen; zu Erwachsenen sagt man *Bonjour, Madame/Monsieur* und *Au revoir*.",
 		),
 	],
 	again: "Dialog noch einmal lesen",
@@ -283,29 +276,23 @@ const moi: StudioLesson = {
 		"*Deux* ist zwei. Im Text steht *dix*.",
 		"Das ist ein Wohnort. Gefragt ist das Alter.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Mila sagt: *J’ai onze ans.* Was weißt du jetzt?",
-			"~Mila ist elf Jahre alt.",
-			[
-				["~Mila hat elf Geschwister.", "*Ans* heißt „Jahre“."],
-				["~Mila wohnt in Onze.", "*Onze* ist eine Zahl: elf."],
-			],
-			"*J’ai … ans* nennt das Alter.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"In Milas Vorstellung ist ein Satz falsch gebaut. Tipp ihn an.",
 			["Je m’appelle Mila.", "Je suis onze ans.", "J’habite à Paris."],
 			[1],
-			"Das Alter steht mit *avoir*: *J’ai onze ans*.",
+			"*Je suis onze ans.* ist falsch: Im Französischen steht das Alter immer mit *avoir* (*J’ai onze ans.*).",
 		),
-		type(
-			"t3",
-			"Mila wohnt in Paris. Ergänze: J’___ à Paris.",
-			["habite"],
-			"Zu *j’* gehört *habite*: *J’habite à Paris*.",
+		choice(
+			"b1",
+			"Warum schreibt man *J’ai dix ans* und *J’habite à Lyon*, aber *Je m’appelle Lina*?",
+			"~Vor Vokal oder stummem h wird je zu j’, vor dem Konsonanten m bleibt je.",
+			[
+				["~Nur beim Alter kürzt man je ab, bei allen anderen Verben nie.", "Schau auf den Anfang von *J’habite à Lyon*: Auch dort wird *je* verkürzt."],
+				["~Vor jedem Verb im Französischen darf man je beliebig zu j’ verkürzen.", "Bei *m’appelle* beginnt das nächste Wort mit *m* – dort ist *j’* falsch."],
+			],
+			"*Je* wird vor Vokal (*ai*) und stummem *h* (*habite*) zu *j’* verkürzt; vor einem Konsonanten (*m’appelle*) bleibt *je* voll erhalten.",
 		),
 	],
 	again: "Vorstellung noch einmal lesen",
@@ -426,33 +413,23 @@ const sons: StudioLesson = {
 		"In *vous* steht *ou*. Das klingt /u/.",
 		"*bon* hat einen Nasenlaut.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Du liest das neue Wort *rue*. Wie klingt das *u*?",
-			"~wie ü in „Tür“",
-			[
-				["~wie u in „Hut“", "Dafür müsste *ou* dastehen."],
-				["~gar nicht", "Stumm ist hier das *e* am Ende."],
-			],
-			"*u* allein klingt /y/.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"Tippe alle Wörter mit /ɔ̃/ an.",
 			["bon", "pain", "bonjour", "père"],
 			[0, 2],
-			"In beiden Wörtern steht *on*.",
+			"In *bon* und *bonjour* steht *on* – beides spricht man mit dem Nasallaut /ɔ̃/ (ohne angehängtes n).",
 		),
 		choice(
-			"t3",
-			"Welches Wort beginnt mit dem geschlossenen /e/?",
-			"école",
+			"b1",
+			"In welchem Wortpaar hörst du zuerst das geschlossene /e/ und dann das offene /ɛ/?",
+			"été – père",
 			[
-				["elle", "Ohne Akzent vor zwei l klingt das e offen."],
-				["un", "*un* ist ein Nasenlaut."],
+				["père – été", "Hier steht das offene /ɛ/ zuerst und das geschlossene /e/ danach."],
+				["été – pain", "Das zweite Wort enthält einen Nasallaut (*ain* = /ɛ̃/), keinen offenen e-Laut."],
 			],
-			"*é* mit diesem Akzent klingt /e/.",
+			"*Été* klingt mit *é* geschlossen (/e/), *père* mit *è* offen (/ɛ/) – also zuerst /e/ und dann /ɛ/.",
 		),
 	],
 	again: "Hörtext noch einmal öffnen",
@@ -587,29 +564,23 @@ const classe: StudioLesson = {
 		"*Fermer* heißt „schließen“. Davon war keine Rede.",
 		"*Quitter la salle* heißt „den Raum verlassen“.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Du hast Madame Martin nicht verstanden. Was sagst du höflich?",
-			"Répétez, s’il vous plaît.",
-			[
-				["Répète !", "So sprichst du mit einem Freund, nicht mit der Lehrerin."],
-				["Merci, au revoir !", "Damit verabschiedest du dich."],
-			],
-			"Die höfliche Form endet auf *-ez*.",
-		),
-		type(
-			"t2",
-			"Sag deinem Freund, er soll zuhören (*écouter*): ___ !",
-			["écoute"],
-			"Bei der *tu*-Form fällt das s weg: *Écoute !*",
-		),
+	bonus: [
 		tap(
 			"t3",
 			"Welche Aufforderungen gehen an mehrere? Tippe alle an.",
 			["Regardez !", "Écoute !", "Cochez !", "Complète !"],
 			[0, 2],
-			"Die Endung *-ez* zeigt mehrere Personen oder die höfliche Form.",
+			"*Regardez !* und *Cochez !* enden auf *-ez* – sie richten sich an mehrere Personen (oder höflich an jemanden).",
+		),
+		choice(
+			"b1",
+			"Lina bittet ihren Freund Noé, den Satz zu ergänzen (*compléter*). Welcher Imperativ stimmt?",
+			"Complète la phrase !",
+			[
+				["Complètes la phrase !", "Im Imperativ der *tu*-Form verliert ein regelmäßiges *-er*-Verb einen Buchstaben am Ende."],
+				["Tu complète la phrase !", "Im Imperativ steht kein Subjektpronomen vor dem Verb."],
+			],
+			"Im Imperativ der *tu*-Form fällt bei regelmäßigen *-er*-Verben das Subjektpronomen (*tu*) und das *-s* weg: *Complète la phrase !*",
 		),
 	],
 	again: "Anweisungen noch einmal lesen",
@@ -742,7 +713,7 @@ const nombres: StudioLesson = {
 		"82 wäre *quatre-vingt-deux*. Hier steht *douze*, also 12.",
 		"72 beginnt mit *soixante*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Dein Los heißt *soixante-dix-huit*. Welche Nummer wird gezogen?",
@@ -751,20 +722,14 @@ const nombres: StudioLesson = {
 				["68", "68 wäre *soixante-huit*. Hier kommt noch *dix* dazu."],
 				["88", "88 beginnt mit *quatre-vingt*."],
 			],
-			"60 + 10 + 8 = 78.",
+			"*Soixante-dix-huit* setzt sich aus 60 + 10 + 8 zusammen und ergibt 78.",
 		),
 		tap(
 			"t2",
 			"Welche Zahlen beginnen mit *quatre-vingt*? Tippe alle an.",
 			["71", "84", "69", "95"],
 			[1, 3],
-			"Von 80 bis 99 beginnt jede Zahl mit 4 · 20.",
-		),
-		type(
-			"t3",
-			"Schreibe 73 als Wort.",
-			["soixante-treize"],
-			"73 = 60 + 13, und 13 heißt *treize*.",
+			"84 (*quatre-vingt-quatre*) und 95 (*quatre-vingt-quinze*) liegen zwischen 80 und 99 und beginnen mit *quatre-vingt* (4 · 20).",
 		),
 	],
 	again: "Zahlenreihe noch einmal lesen",
