@@ -13,7 +13,7 @@ import {
 	whoIsIt,
 } from "../scenes/belfast";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, talk, tap, type } from "./make";
+import { c, choice, mark, mixer, place, spot, talk, tap } from "./make";
 
 const articles: StudioLesson = {
 	id: "e5m-articles-plurals",
@@ -129,7 +129,7 @@ const articles: StudioLesson = {
 		"Die beiden Artikel sind genau vertauscht.",
 		"*University* beginnt mit dem Laut /j/.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Was ist richtig?",
@@ -138,26 +138,20 @@ const articles: StudioLesson = {
 				["a old uniform", "Jetzt steht *old* direkt nach dem Artikel. Womit beginnt es?"],
 				["an uniform", "*Uniform* beginnt mit /j/."],
 			],
-			"Es zählt das Wort direkt nach dem Artikel: *an old …*",
-		),
-		type(
-			"t2",
-			"Schreib die Mehrzahl: *one baby, two ___*",
-			["babies"],
-			"Konsonant und y: *babies*.",
+			"Es zählt der Anfangslaut direkt nach dem Artikel: *old* beginnt mit Vokallaut (*an old uniform*), *uniform* mit /j/ (*a uniform*).",
 		),
 		tap(
-			"t3",
-			"Welche zwei Wörter brauchen *an*?",
-			["dog", "ice cream", "house", "umbrella", "uniform"],
+			"b1",
+			"In fünf kurzen Sätzen stecken zwei Fehler bei *a/an* und der Mehrzahl. Tipp beide Sätze an.",
+			[
+				"I have got an umbrella.",
+				"There are two watchs on the table.",
+				"My sister has got a uniform.",
+				"Three babys sleep in the room.",
+				"We wait for an hour.",
+			],
 			[1, 3],
-			"*Ice cream* und *umbrella* beginnen mit einem Vokallaut.",
-		),
-		type(
-			"t4",
-			"Schreib die Mehrzahl: *one watch, two ___*",
-			["watches"],
-			"Nach dem Zischlaut ch folgt *-es*.",
+			"Nach dem Zischlaut *ch* folgt *-es* (*two watches*), und Konsonant + *y* wird zu *-ies* (*three babies*).",
 		),
 	],
 	again: "Die Beispiele aus der Schultasche noch einmal lesen",
@@ -275,13 +269,7 @@ const irregular: StudioLesson = {
 		"*Womans* und *childs* gibt es nicht.",
 		"Frauen und Kinder sind viele: *eat* ohne s.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Ergänze: *There is one mouse in the box. No, look! There are three ___.*",
-			["mice"],
-			"*One mouse, three mice.*",
-		),
+	bonus: [
 		choice(
 			"t2",
 			"Auf dem Schild im Schwimmbad steht *WOMEN*. Für wen ist die Tür?",
@@ -290,14 +278,7 @@ const irregular: StudioLesson = {
 				["~für genau eine Frau", "Eine Frau heißt *woman*, mit a."],
 				["~für Männer", "Männer heißt *men*."],
 			],
-			"*Women* ist die Mehrzahl von *woman*.",
-		),
-		tap(
-			"t3",
-			"Welche zwei Wörter stehen in der Mehrzahl?",
-			["child", "men", "woman", "mice", "man"],
-			[1, 3],
-			"*Men* und *mice* stehen in der Mehrzahl.",
+			"*Women* (mit *e*) ist die unregelmäßige Mehrzahl von *woman*: für Frauen, mehrere.",
 		),
 		choice(
 			"t4",
@@ -307,7 +288,7 @@ const irregular: StudioLesson = {
 				["The food are great!", "*Food* steht mit *is*."],
 				["The foods is great!", "*Food* steht hier ohne s."],
 			],
-			"*Food* ist ein Sammelwort: *The food is …*",
+			"*Food* ist ein Sammelbegriff ohne Plural-s und steht im Singular mit *is*: *The food is great!*",
 		),
 	],
 	again: "Die Szene im Park noch einmal lesen",
@@ -434,7 +415,7 @@ const pronouns: StudioLesson = {
 		"*It* passt nur zu einem einzigen Ding.",
 		"*We* sagst du nur, wenn du selbst dabei bist.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Where are my shoes? – …*",
@@ -443,26 +424,14 @@ const pronouns: StudioLesson = {
 				["It is under the bed.", "Schuhe sind zwei, also Mehrzahl."],
 				["She is under the bed.", "*She* ist eine weibliche Person."],
 			],
-			"*Shoes* sind mehrere Dinge: *they*.",
-		),
-		type(
-			"t2",
-			"Ergänze: *Mrs Patel is our teacher. ___ is very friendly.*",
-			["She"],
-			"*Mrs* zeigt: Es ist eine Frau, also *She*.",
+			"*Shoes* steht im Plural (mehrere Dinge), deshalb ersetzt du es durch *they*: *They are under the bed.*",
 		),
 		tap(
 			"t3",
 			"Was kannst du durch *it* ersetzen? Tipp zwei an.",
 			["my brother", "the lamp", "two pens", "my school", "Ben and Emma"],
 			[1, 3],
-			"Eine Lampe und eine Schule sind einzelne Dinge.",
-		),
-		type(
-			"t4",
-			"Ergänze: *You and I are a team. ___ are great!*",
-			["We"],
-			"Du und ich, das sind *we*.",
+			"*The lamp* und *my school* sind einzelne Dinge im Singular und werden durch *it* ersetzt (*my brother* = *he*; *two pens* und *Ben and Emma* = *they*).",
 		),
 	],
 	again: "Den Text über die Freunde noch einmal lesen",
@@ -588,7 +557,7 @@ const owners: StudioLesson = {
 		"*His* passt zu einem Jungen oder Mann.",
 		"Dem Namen fehlt der Apostroph, und *it’s* heißt *it is*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*My brothers’ room* – wie viele Brüder sind es?",
@@ -597,26 +566,20 @@ const owners: StudioLesson = {
 				["~genau einer", "Bei einem Bruder heißt es *my brother’s room*."],
 				["~keiner", "Es geht um das Zimmer der Brüder."],
 			],
-			"Der Apostroph nach dem s zeigt: mehrere Brüder.",
-		),
-		type(
-			"t2",
-			"Ergänze: *This is Emma. ___ jacket is red.*",
-			["Her"],
-			"Emma ist *she*: *Her jacket*.",
+			"Der Apostroph hinter dem s (*brothers’*) zeigt die Mehrzahl: mindestens zwei Brüder.",
 		),
 		tap(
-			"t3",
-			"Ein Teil ist falsch. Tipp ihn an.",
-			["My mums’", "car is blue", "and her bike is old."],
-			[0],
-			"Eine Mutter: *my mum’s car*.",
-		),
-		type(
-			"t4",
-			"Ergänze: *We are in Class 5B. This is ___ classroom.*",
-			["our"],
-			"Zu *we* gehört *our*.",
+			"b1",
+			"In fünf Sätzen über Besitz stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"This is my mum’s blue car.",
+				"Look at the dog! Its very fast.",
+				"Our parents’ garden is big.",
+				"The childrens’ books are on the desk.",
+				"That is Tom and his new bike.",
+			],
+			[1, 3],
+			"*Its very fast.* meint *It is* und braucht den Apostroph (*It’s very fast.*), und *children* endet nicht auf s, also *the children’s books*.",
 		),
 	],
 	again: "Wem gehört was? Die Beispiele noch einmal lesen",
@@ -738,7 +701,7 @@ const be: StudioLesson = {
 		"Nach *Yes* darfst du nicht abkürzen.",
 		"Auf eine Frage mit *you* antwortest du mit *I*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Mach eine Frage aus *They are from Leeds.*",
@@ -747,26 +710,20 @@ const be: StudioLesson = {
 				["They are from Leeds.", "Das ist noch die Aussage."],
 				["Is they from Leeds?", "Zu *they* gehört *are*."],
 			],
-			"*Are* und *they* tauschen die Plätze.",
-		),
-		type(
-			"t2",
-			"Ergänze: *Is it cold? – No, it ___.*",
-			["isn't", "is not"],
-			"Zu *it* gehört *is*, verneint *isn’t*.",
+			"In der Frage tauschen *are* und *they* den Platz: *Are they from Leeds?*",
 		),
 		tap(
-			"t3",
-			"Ein Teil ist falsch. Tipp ihn an.",
-			["My brother and I", "am", "in the garden."],
-			[1],
-			"Mein Bruder und ich sind *we*: *are*.",
-		),
-		type(
-			"t4",
-			"Ergänze: *I ___ eleven years old.*",
-			["am", "'m"],
-			"Beim Alter steht *be*: *I am eleven*.",
+			"b1",
+			"In fünf Sätzen mit *to be* stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"I am eleven years old.",
+				"My brother and I am in the garden.",
+				"Is your sister at home? – No, she isn’t.",
+				"Are you and Mia ready? – Yes, we’re.",
+				"Our two cats are under the tree.",
+			],
+			[1, 3],
+			"*My brother and I* sind *we* (*are*), und in einer bejahten Kurzantwort wird nicht verkürzt (*Yes, we are.*).",
 		),
 	],
 	again: "Das Interview auf dem Schulhof noch einmal lesen",
@@ -879,7 +836,7 @@ const have: StudioLesson = {
 		"Hier steht ein *got* zu viel.",
 		"Die Frage beginnt mit *Has*, nicht mit *Does*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Has your school got a canteen?* Welche Antwort passt?",
@@ -888,20 +845,20 @@ const have: StudioLesson = {
 				["No, it hasn’t got.", "*Got* fällt in der Kurzantwort weg."],
 				["No, it isn’t.", "Die Frage beginnt mit *has*, nicht mit *is*."],
 			],
-			"*Has* in der Frage, *hasn’t* in der Antwort.",
-		),
-		type(
-			"t2",
-			"Ergänze: *My grandparents ___ got a big garden.*",
-			["have", "'ve"],
-			"Großeltern sind *they*: *have got*.",
+			"*Your school* ist *it*, die Frage beginnt mit *Has* und in der Kurzantwort fällt *got* weg: *No, it hasn’t.*",
 		),
 		tap(
-			"t3",
-			"Ein Teil ist falsch. Tipp ihn an.",
-			["The rabbit", "have got", "long ears."],
-			[1],
-			"Das Kaninchen ist *it*: *has got*.",
+			"b1",
+			"In fünf Sätzen mit *have got* stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"My grandparents have got a big garden.",
+				"The little rabbit have got long ears.",
+				"Has Ben got a sister? – Yes, he has.",
+				"Have you got a pet? – Yes, I have got.",
+				"We haven’t got school on Sunday.",
+			],
+			[1, 3],
+			"*The little rabbit* ist *it* (*has got*), und in der Kurzantwort fällt *got* weg (*Yes, I have.*).",
 		),
 	],
 	again: "Die Sätze aus dem Baumhaus noch einmal lesen",

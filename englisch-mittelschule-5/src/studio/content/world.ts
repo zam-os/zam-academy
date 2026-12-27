@@ -11,7 +11,7 @@ import {
 	wordList,
 } from "../scenes/london";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spell, spot, talk, tap, type } from "./make";
+import { c, choice, mark, mixer, place, spell, spot, talk, tap } from "./make";
 
 const isles: StudioLesson = {
 	id: "e5m-british-isles",
@@ -120,7 +120,7 @@ const isles: StudioLesson = {
 		"Die *Republic of Ireland* ist ein eigener Staat.",
 		"London, Cardiff und Dublin sind Städte, keine Länder.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Conor sagt: *I live in Belfast.* Was stimmt?",
@@ -129,30 +129,14 @@ const isles: StudioLesson = {
 				["He lives in Great Britain.", "*Great Britain* ist nur die große Insel. Belfast liegt auf der anderen."],
 				["He lives in the Republic of Ireland.", "Dort ist Dublin die Hauptstadt."],
 			],
-			"Belfast liegt in *Northern Ireland*. Das gehört zum *United Kingdom*.",
+			"Belfast liegt in *Northern Ireland*, und das gehört zum *United Kingdom* (nicht zur Insel *Great Britain* und nicht zur *Republic of Ireland*): *He lives in the United Kingdom.*",
 		),
 		tap(
 			"t2",
 			"Welche drei Länder liegen auf der Insel *Great Britain*?",
 			["England", "Northern Ireland", "Scotland", "Republic of Ireland", "Wales"],
 			[0, 2, 4],
-			"*England*, *Scotland* und *Wales* teilen sich die große Insel.",
-		),
-		type(
-			"t3",
-			"Ergänze: *The ___ of the Republic of Ireland is Dublin.*",
-			["capital", "capital city"],
-			"*Capital* heißt Hauptstadt.",
-		),
-		choice(
-			"t4",
-			"Du fliegst nach Dublin. Bist du dann im *UK*?",
-			"No, in the Republic of Ireland.",
-			[
-				["Yes, in Northern Ireland.", "In Nordirland liegt Belfast."],
-				["Yes, in Great Britain.", "Dublin liegt gar nicht auf der großen Insel."],
-			],
-			"Dublin ist die Hauptstadt eines eigenen Staates.",
+			"*England*, *Scotland* und *Wales* liegen auf der Insel *Great Britain* (*Northern Ireland* und die *Republic of Ireland* liegen auf der irischen Insel).",
 		),
 	],
 	again: "Den Steckbrief noch einmal lesen",
@@ -273,29 +257,19 @@ const world: StudioLesson = {
 		"Nur Sam spricht zu Hause Englisch, und er kommt aus Sydney.",
 		"Kenji spricht Japanisch, Mia und Sam aber nicht.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Eine Schulklasse aus Italien trifft eine Klasse aus Bayern. Wie reden sie wohl miteinander?",
-			"In English, their school language.",
-			[
-				["In Japanese.", "Japanisch lernt in beiden Klassen kaum jemand."],
-				["They can’t talk.", "Beide Klassen lernen dieselbe Fremdsprache."],
-			],
-			"Englisch lernen beide Klassen. Darum passt es.",
-		),
+	bonus: [
 		tap(
-			"t2",
-			"Ein Teil stimmt nicht. Tipp ihn an.",
-			["Kenji lives in Tokyo.", "He learns English at school.", "Tokyo is in Australia."],
-			[2],
-			"Tokio liegt in Japan. In Australien liegt Sydney.",
-		),
-		type(
-			"t3",
-			"Ergänze: *English is a world ___.*",
-			["language"],
-			"*Language* heißt Sprache.",
+			"b1",
+			"In fünf Sätzen über Englisch als Weltsprache stecken zwei sachliche Fehler. Tipp beide Sätze an.",
+			[
+				"Sam speaks English at home in Sydney.",
+				"Sydney is a city in Canada.",
+				"Kenji learns English at school in Tokyo.",
+				"Only people in Great Britain speak English.",
+				"English helps children from different countries talk together.",
+			],
+			[1, 3],
+			"*Sydney* liegt in *Australia* (nicht in *Canada*), und Englisch wird weltweit gesprochen – nicht nur in *Great Britain*.",
 		),
 		choice(
 			"t4",
@@ -305,7 +279,7 @@ const world: StudioLesson = {
 				["~Australien", "Australien hat in der Mitte ein *al*: *Australia*."],
 				["~Ostdeutschland", "Es ist ein eigenes Land, ein Nachbar von Bayern."],
 			],
-			"*Austria* ist Österreich, *Australia* ist Australien.",
+			"*Austria* heißt Österreich (*Australia* heißt Australien).",
 		),
 	],
 	again: "Die Geschichte vom Camp noch einmal lesen",
@@ -417,29 +391,23 @@ const phrases: StudioLesson = {
 		"So gibt die Lehrkraft eine Anweisung. Du möchtest aber etwas fragen.",
 		"Das heißt: Schaut an die Tafel! Eine Bitte ist es nicht.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Du kennst das Wort *ruler* nicht. Was fragst du?",
+			"b1",
+			"Du kennst das Wort *ruler* nicht. Was fragst du die Lehrkraft?",
 			"What does ‘ruler’ mean?",
 			[
-				["Where does ‘ruler’ live?", "Du möchtest keine Adresse wissen."],
-				["How old is ‘ruler’?", "So fragst du nach dem Alter."],
+				["Can you spell ‘ruler’, please?", "*Spell* fragt nach den Buchstaben, nicht nach der Bedeutung."],
+				["Can you repeat ‘ruler’, please?", "*Repeat* bittet darum, das Wort noch einmal zu sagen, nicht es zu erklären."],
 			],
-			"*What does … mean?* heißt: Was bedeutet …?",
+			"*What does ‘ruler’ mean?* fragt nach der Bedeutung des Wortes (*spell* = buchstabieren, *repeat* = wiederholen).",
 		),
 		tap(
 			"t2",
 			"Welche zwei Sätze sagt eher ein Kind als die Lehrkraft?",
 			["Open your books, please.", "Sorry, I don’t understand.", "Write the date.", "Can you say that again, please?"],
 			[1, 3],
-			"Beide Sätze bitten um Hilfe.",
-		),
-		type(
-			"t3",
-			"Ergänze das Gegenteil von *open*: *Please ___ the window, it is cold.*",
-			["close", "shut"],
-			"*Open* heißt öffnen, *close* heißt schließen.",
+			"*Sorry, I don’t understand.* und *Can you say that again, please?* sind Bitten um Hilfe von Schülerinnen und Schülern.",
 		),
 	],
 	again: "Die Ansage noch einmal lesen",
@@ -571,7 +539,7 @@ const greetings: StudioLesson = {
 		"So grüßt du am Nachmittag.",
 		"Damit fragst du nach dem Alter.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du triffst um 19 Uhr die Eltern deines Austauschpartners. Was sagst du?",
@@ -580,26 +548,19 @@ const greetings: StudioLesson = {
 				["Hey! What’s up?", "Das ist zu locker für Erwachsene, die du nicht kennst."],
 				["Good night! See you.", "*Good night* sagst du vor dem Schlafengehen."],
 			],
-			"Um 19 Uhr passt *Good evening*.",
-		),
-		type(
-			"t2",
-			"Ergänze die Gegenfrage: *I’m fine, thanks. And ___?*",
-			["you"],
-			"*And you?* heißt: Und dir?",
+			"Um 19 Uhr begrüßt du Erwachsene höflich mit *Good evening! Nice to meet you.* (*Good night!* sagst du erst zum Schlafen).",
 		),
 		tap(
-			"t3",
-			"Ein Satz passt nicht in dieses Gespräch am Morgen. Tipp ihn an.",
-			["Good morning, Mrs Baker!", "I’m Lukas from Munich.", "Good evening!", "Nice to meet you!"],
-			[2],
-			"Am Morgen sagt niemand *Good evening*.",
-		),
-		type(
-			"t4",
-			"Jemand sagt: *Thanks for your help!* Ergänze die Antwort: *Not at ___!*",
-			["all"],
-			"*Not at all* heißt „gern geschehen“.",
+			"b1",
+			"In zwei dieser vier Szenen passt eine Wendung nicht. Tipp beide an.",
+			[
+				"At 8 a.m.: Good morning, Mrs Baker!",
+				"At 7 p.m.: Good night! Nice to meet you.",
+				"Thank you very much! – You’re welcome!",
+				"Thank you for your help! – Please!",
+			],
+			[1, 3],
+			"Um 19 Uhr zur Begrüßung sagst du *Good evening!* (nicht *Good night!*), und auf *Thank you* antwortest du *You’re welcome!* oder *Not at all!* (nicht *Please!*).",
 		),
 	],
 	again: "Das Gespräch in London noch einmal lesen",
@@ -719,7 +680,7 @@ const wordbook: StudioLesson = {
 		"Präpositionen sind Wörter wie *under* und *behind*.",
 		"*Plural* heißt Mehrzahl. Das ist keine Wortart.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"In der Liste steht *walk [v]* und *walk [n]*. Was bedeutet *[n]* hier?",
@@ -728,30 +689,14 @@ const wordbook: StudioLesson = {
 				["~spazieren gehen", "Das tut man. Es ist also das Verb."],
 				["~langsam", "Das wäre ein Adjektiv."],
 			],
-			"*[n]* ist ein Nomen: der Spaziergang.",
+			"*[n]* steht für *noun* (Nomen): *walk [n]* heißt also „der Spaziergang“ (*walk [v]* ist das Verb „spazieren gehen“).",
 		),
 		tap(
 			"t2",
 			"Welche zwei Wörter stehen im *plural*?",
 			["cat", "stories", "book", "children", "child"],
 			[1, 3],
-			"*Stories* sind Geschichten, *children* sind Kinder.",
-		),
-		type(
-			"t3",
-			"Wie heißt das Fachwort? *Big, warm* und *yellow* sind ___s.",
-			["adjective", "adjectives"],
-			"*Adjectives* beschreiben, wie etwas ist.",
-		),
-		choice(
-			"t4",
-			"*Yesterday we played.* Welche Zeitform ist das?",
-			"simple past",
-			[
-				["simple present", "*Yesterday* heißt gestern."],
-				["plural", "*Plural* ist die Mehrzahl, keine Zeitform."],
-			],
-			"*Yesterday* und *-ed* zeigen die Vergangenheit.",
+			"*Stories* (Geschichten, *-y → -ies*) und *children* (Kinder, unregelmäßig) stehen im *plural*.",
 		),
 	],
 	again: "Die Einträge noch einmal lesen",
@@ -861,7 +806,7 @@ const sounds: StudioLesson = {
 		"*Field* ist lang, *friend* ist kurz, trotz der gleichen Buchstaben.",
 		"*Friend* hat das kurze /e/.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du kennst *beach* nicht, siehst aber /biːtʃ/. Wie klingt der Vokal?",
@@ -870,30 +815,14 @@ const sounds: StudioLesson = {
 				["~kurz, wie in „bed“", "Der Doppelpunkt in der Lautschrift bedeutet: lang."],
 				["~wie im deutschen „Bach“", "Schau auf die Lautschrift, nicht auf die Buchstaben."],
 			],
-			"/iː/ ist immer das lange „ieh“.",
+			"Der Doppelpunkt in /iː/ zeigt immer ein langes „ieh“ – also lang, wie in *sheep*.",
 		),
 		tap(
 			"t2",
 			"Welche zwei Wörter haben das kurze /e/?",
 			["tree", "pen", "meal", "friend", "green"],
 			[1, 3],
-			"*Pen* und *friend* haben das kurze /e/.",
-		),
-		choice(
-			"t3",
-			"Bei welchem Satz geht die Stimme am Ende eher nach oben?",
-			"Is she here?",
-			[
-				["She is here.", "Das ist eine Aussage. Die Stimme fällt."],
-				["Thank you very much.", "Hier fällt die Stimme am Ende."],
-			],
-			"Eine Ja-Nein-Frage steigt oft am Ende.",
-		),
-		type(
-			"t4",
-			"Welches Tier auf dem *field* reimt sich auf *sleep*?",
-			["sheep", "the sheep", "a sheep"],
-			"*Sheep* und *sleep* haben beide das lange /iː/.",
+			"*Pen* (/pen/) und *friend* (/frend/) haben das kurze /e/ (*tree*, *meal* und *green* haben das lange /iː/).",
 		),
 	],
 	again: "Den Hörtext noch einmal lesen",

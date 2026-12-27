@@ -11,7 +11,7 @@ Eigenständige Offline-Web-App für Englisch in der **5. Klasse Mittelschule** n
   4. `leisure` — Freizeit, Hobbys, Feste und Schreiben (Hobbys & Gerund nach `like/dislike`, Wünsche & Konjunktionen `and/but/because`, britische Feste, Einladungen & Einkaufslisten, Sprachmittlung, Rätsel & Reime)
   5. `grammar1` — Sprachwerkstatt I: Nomen, Begleiter und Pronomen (`a/an/the` & regelmäßiger Plural, `men/women/children/food/fruit`, Subjektpronomen, Possessivbegleiter & `’s`-Genitiv, `to be`, `have got`)
   6. `grammar2` — Sprachwerkstatt II: Zeiten, Fragen und Satzbau (`simple present` Aussagen & `don't/doesn't/Do/Does`, W-Fragen `who/what/where/when/how/why`, Imperativ, `simple past` mit `was/were/-ed`, unregelmäßigen Verben, `did/didn't` und `SVO`)
-- **108 Werkstatt-Runden** (3 pro Lektion), **108 Aufgaben auf Level 1** (Schnellcheck und zwei Kurzantworten, unverändert seit Version 0.0), **131 Aufgaben auf Level 2** (3 oder 4 pro Lektion), **72 Schreib-/Sprechaufgaben** auf zwei Levels und **108 ZAM-Lernkarten** (`cell.json`, 3 pro Atom).
+- **108 Werkstatt-Runden** (3 pro Lektion), **108 Pflichtaufgaben mit Tipp** (Schnellcheck und zwei Kurzantworten je Lektion, unverändert seit Version 0.0), **72 freiwillige Bonusaufgaben ohne Tipp** (2 pro Lektion), **36 Schreib-/Sprechaufgaben mit freiwilligem zweiten Text** und **108 ZAM-Lernkarten** (`cell.json`, 3 pro Atom).
 - **Lehrplan-Abgrenzung zur 6. Klasse Mittelschule:** `present progressive`, `will-future`, `of-Genitiv`, Objektpronomen, Modalverben-Grammatik (`can/must`), Adjektivsteigerung und das Themenfeld `USA` sind ausdrücklich ausgeklammert und gehören erst zu Jahrgangsstufe 6.
 
 ## So läuft eine Lektion
@@ -21,15 +21,15 @@ Die Startseite ist eine Karte der Britischen Inseln. Mia und Leo reisen durch se
 1. **Entdecken:** ein Bild anfassen, das sofort antwortet, zum Beispiel eine Uhr stellen, Zimmer beleuchten oder das Verb eines Satz-Zugs tauschen.
 2. **Verstehen:** kurze Stücke mit je einem Gedanken, farbige Satzteile und die Merkkarte.
 3. **Werkstatt:** drei Runden, zum Beispiel sortieren, im Text markieren, im Bild suchen, Sätze einstellen oder ein Gespräch führen.
-4. **Üben:** drei Aufgaben auf Level 1 mit Tipp, neue Aufgaben auf Level 2.
-5. **Zeigen:** frei schreiben oder sprechen und danach mit einem möglichen Muster vergleichen.
+4. **Üben:** eine Aufgabenreihe aus Schnellcheck und zwei Aufgaben mit Tipp, danach zwei schwerere freiwillige Bonusaufgaben ohne Tipp.
+5. **Zeigen:** frei schreiben oder sprechen und danach mit einem möglichen Muster vergleichen; darunter ein freiwilliger zweiter Text.
 
-Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Level 1, Level 2. Eine Lektion ist geschafft, wenn die Werkstatt und die Aufgaben eines Levels gelöst sind, egal welches Level gerade eingestellt ist. In den Hörlektionen gehört das Hören dazu (Sprachausgabe oder Vorlesen durch einen Partner), bei Einladungen und Sprachmittlung ein eigener Text mit Mustervergleich. Ein späterer Fehlklick nimmt nichts weg, und alles, was vor Version 0.1 geschafft war, zählt weiter. Das belegt geübte Aufgaben, keine geprüfte Sprachkompetenz.
+Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Aufgaben, Bonus. Eine Lektion ist geschafft, wenn die Werkstatt und die drei Aufgaben mit Tipp gelöst sind (der Bonus ist freiwillig). In den Hörlektionen gehört das Hören dazu (Sprachausgabe oder Vorlesen durch einen Partner), bei Einladungen und Sprachmittlung ein eigener Text mit Mustervergleich. Ein späterer Fehlklick nimmt nichts weg, und alles, was vor Version 0.2 geschafft war (einschließlich vollständig gelöster ehemaliger Level-2-Lektionen), zählt weiter. Das belegt geübte Aufgaben, keine geprüfte Sprachkompetenz.
 
 | Ordner | Inhalt |
 | --- | --- |
 | `src/curriculum/` | Lehrplanbezug, Lesetexte, Schnellcheck, Kurzantworten, Schreibaufgaben mit Mustern, Quellen |
-| `src/studio/content/` | Erklärungen, Runden und Level-2-Aufgaben der Lektionen |
+| `src/studio/content/` | Erklärungen, Runden und Bonusaufgaben der Lektionen |
 | `src/studio/scenes/` | die Bilder, alle in diesem Repository gezeichnet |
 | `src/studio/engine.ts` | Regeln der Runden und Aufgaben, ohne Seite |
 | `src/studio/lesson.ts`, `journey.ts` | Lektionsseite und Reisekarte |

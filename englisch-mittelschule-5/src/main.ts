@@ -16,11 +16,16 @@ import {
 } from "./storage/progress";
 import { studioLesson } from "./studio/content";
 import { bindJourney, journeyHtml } from "./studio/journey";
-import { renderStudioLesson, starsHtml, stopListening } from "./studio/lesson";
+import {
+	forgetPlace,
+	renderStudioLesson,
+	starsHtml,
+	stopListening,
+} from "./studio/lesson";
 import { starsOf } from "./studio/stars";
 import { title } from "./studio/rich";
 import { bindVoice, offerVoice } from "./studio/voice";
-import type { Lesson, Level } from "./types";
+import type { Lesson } from "./types";
 import {
 	parseTrainingDeepLink,
 	trainingBaseUrl,
@@ -63,18 +68,29 @@ function persist(): void {
 	syncSavedState();
 	stats();
 }
-/** Update a draft and the listening line without replacing an open form. */
+/** Update open draft fields when another tab edits them without replacing the form. */
 function syncSavedState(): void {
-	const draft = main.querySelector<HTMLTextAreaElement>("#draft");
-	if (view !== "lesson" || !draft) return;
-	const key = writingKey(progress.activeLessonId, progress.level);
-	const saved = progress.drafts[key] ?? "";
-	if (draft.value === saved) return;
-	draft.value = saved;
-	element<HTMLButtonElement>("#compare").disabled = !canReview(saved);
-	element("#comparison").innerHTML = "";
-	element("#writing-status").textContent =
-		"Der Entwurf wurde in einem anderen Tab geändert. Bitte erneut vergleichen.";
+	if (view !== "lesson") return;
+	for (const [slot, suffix] of [
+		[1, ""],
+		[2, "-2"],
+	] as const) {
+		const draft = main.querySelector<HTMLTextAreaElement>(`#draft${suffix}`);
+		if (!draft) continue;
+		const key = writingKey(progress.activeLessonId, slot);
+		const saved = progress.drafts[key] ?? "";
+		if (draft.value === saved) continue;
+		draft.value = saved;
+		if (slot === 2 && saved) {
+			const details = main.querySelector<HTMLDetailsElement>("#second-text");
+			if (details) details.open = true;
+		}
+		element<HTMLButtonElement>(`#compare${suffix}`).disabled =
+			!canReview(saved);
+		element(`#comparison${suffix}`).innerHTML = "";
+		element(`#writing-status${suffix}`).textContent =
+			"Der Entwurf wurde in einem anderen Tab geändert. Bitte erneut vergleichen.";
+	}
 }
 const pageUrl = (): string =>
 	trainingBaseUrl(location.pathname, location.search);
@@ -89,7 +105,7 @@ function navigate(id?: string): void {
 	} else view = id === "reference" ? "reference" : "path";
 	const hash =
 		view === "lesson"
-			? `#lesson=${id}&level=${progress.level}`
+			? `#lesson=${id}`
 			: view === "reference"
 				? "#view=reference"
 				: "";
@@ -99,8 +115,6 @@ function navigate(id?: string): void {
 	main.focus({ preventScroll: true });
 	toTop();
 }
-const levelSelect = (): string =>
-	`<label class="level-select"><span>Aufgaben</span> <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · mit Tipp</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · neu</option></select></label>`;
 function render(): void {
 	document
 		.querySelectorAll<HTMLButtonElement>("[data-view]")
@@ -127,14 +141,6 @@ function render(): void {
 				),
 		);
 	main.querySelector("#back")?.addEventListener("click", () => navigate());
-	main
-		.querySelector<HTMLSelectElement>("#level")
-		?.addEventListener("change", (event) => {
-			progress.level = Number(
-				(event.target as HTMLSelectElement).value,
-			) as Level;
-			navigate(view === "lesson" ? progress.activeLessonId : undefined);
-		});
 }
 function renderPath(): void {
 	const next = LESSONS.find((lesson) => !isComplete(progress, lesson.id));
@@ -150,7 +156,6 @@ function renderPath(): void {
 		notice: routeNotice
 			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
 			: "",
-		levelSelect: levelSelect(),
 	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Die App bewertet weder Aussprache noch eigene Texte. Echte Gespräche, natürliche Aufnahmen und ein eigenes Vokabelheft gehören zusätzlich dazu. Eine Postkarte zeigt bearbeitete Aufgaben, keine geprüfte Sprachkompetenz. Teilen sich mehrere ein Benutzerkonto, löscht am Ende den Lernstand und die Texte: ganz unten auf der Seite.</p><button type="button" class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></details>`;
 	bindJourney(main, (stage) => {
 		openStop = stage;
@@ -175,23 +180,17 @@ function renderLesson(lesson: Lesson): void {
 			progress: () => progress,
 			persist,
 			navigate,
-			levelSelect,
 			privacyNote,
 			address: (open) =>
 				history.replaceState(
 					null,
 					"",
-					`${pageUrl()}#lesson=${lesson.id}&level=${progress.level}&step=${open}`,
+					`${pageUrl()}#lesson=${lesson.id}&step=${open}`,
 				),
 			arrive: () => {
 				if (isComplete(progress, lesson.id)) arrival = lesson;
 				openStop = "";
 				navigate();
-			},
-			practise: (level) => {
-				progress.level = level;
-				wantedStep = "practice";
-				navigate(lesson.id);
 			},
 		},
 		lesson,
@@ -203,7 +202,7 @@ function renderReference(): void {
 	main.innerHTML = `<div class="reference"><button type="button" class="text-button" id="back">← Zur Karte</button>
 		<h1>Merksätze &amp; Praxis</h1>
 		<p class="intro">Hier findest du alle Merksätze und Ideen zum Weiterüben.</p>
-		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Level 1 hilft dir mit Tipps. In Level 2 wendest du das Gelernte in einer neuen Situation an.</p><p>In jeder Lektion sammelst du drei Sterne: einen in der Werkstatt und je einen für die Aufgaben auf Level 1 und Level 2.</p><p>Sind die Werkstatt und die Aufgaben eines Levels geschafft, bekommst du eine neue Postkarte für dein Album. Bei Hörtexten gehört das Zuhören dazu, bei Einladung und Nachricht auch dein eigener Text.</p></section>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Beim Üben bearbeitest du eine Aufgabenreihe: zuerst den Schnellcheck und die zwei Aufgaben mit Tipp, danach zwei schwerere freiwillige Bonusaufgaben ohne Tipp.</p><p>In jeder Lektion sammelst du drei Sterne: Werkstatt, Aufgaben und Bonus.</p><p>Sind die Werkstatt und die Aufgaben mit Tipp geschafft, bekommst du eine neue Postkarte für dein Album – der Bonus ist freiwillig. Bei Hörtexten gehört das Zuhören dazu, bei Einladung und Sprachmittlung auch dein eigener Text. Darunter wartet bei „Zeigen“ ein freiwilliger zweiter Text.</p></section>
 		<section class="panel"><h2>Mit anderen und außerhalb der App</h2><ul>
 			<li>Die vier Hörtexte liest eine Computerstimme deines Geräts vor. Höre zusätzlich echte Aufnahmen mit verschiedenen Stimmen.</li>
 			<li>Sprich die Dialoge mit einem Partner. Eine Rückmeldung zur Aussprache gibt dir nur ein Mensch.</li>
@@ -235,7 +234,6 @@ function applyRoute(): void {
 	const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
 	const lesson = link.lessonId ? findLesson(link.lessonId) : undefined;
 	routeNotice = "";
-	if (link.level) progress.level = link.level;
 	if (lesson) {
 		progress.activeLessonId = lesson.id;
 		openStop = lesson.stage;
@@ -314,6 +312,7 @@ element("#reset").addEventListener("click", () => {
 	);
 	element("#confirm-reset").addEventListener("click", () => {
 		progress = resetProgress(progress);
+		forgetPlace();
 		dialog.close();
 		navigate();
 	});
@@ -324,9 +323,13 @@ window.addEventListener("storage", (event) => {
 	if (event.key !== STORAGE_KEY) return;
 	// Read the current value: an older queued event must not undo a newer save.
 	const stored = loadProgress();
+	const wasReset = stored.resetAt > progress.resetAt;
 	progress = mergeProgress(stored, progress, baseline);
 	baseline = structuredClone(stored);
-	if (view === "path") render();
+	if (wasReset) {
+		forgetPlace();
+		render();
+	} else if (view === "path") render();
 	else syncSavedState();
 	stats();
 });

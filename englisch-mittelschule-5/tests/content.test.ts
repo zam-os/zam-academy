@@ -5,7 +5,7 @@ import { CORE_LESSONS, LESSONS, SOURCES, STAGES } from "../src/curriculum";
 import { canAccept, canReview } from "../src/practice";
 import { studioLesson } from "../src/studio/content";
 import { optionsOf, solves } from "../src/studio/engine";
-import { practiceTasks } from "../src/studio/stars";
+import { requiredTasks } from "../src/studio/stars";
 import { ZAM_ACADEMY_APP_URL, ZAM_CELL_ID, lessonLink } from "../src/zam/zam-link";
 import contract from "./fixtures/public-contract.json";
 
@@ -43,7 +43,7 @@ describe("englisch-mittelschule-5 curriculum content", () => {
 			expect(lesson.material.length).toBeGreaterThanOrEqual(95);
 
 			// Quick check: three different options, one of them right
-			const [quiz, ...short] = practiceTasks(lesson, 1);
+			const [quiz, ...short] = requiredTasks(lesson);
 			if (quiz.kind !== "choice") throw new Error("quiz");
 			const options = optionsOf(lesson.id, quiz.answer, quiz.wrong);
 			expect(new Set(options).size).toBe(3);
