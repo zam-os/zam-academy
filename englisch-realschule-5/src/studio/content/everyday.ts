@@ -17,7 +17,7 @@ import {
 	yearRound,
 } from "../scenes/bristol";
 import type { StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, talk, tap, type } from "./make";
+import { c, choice, mixer, place, spot, talk, tap } from "./make";
 
 const greetings: StudioLesson = {
 	id: "e5-greetings-politeness",
@@ -131,7 +131,7 @@ const greetings: StudioLesson = {
 		"Leo entschuldigt sich. Welches Wort passt?",
 		"2.30 p.m. ist halb drei am Nachmittag.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Um 18.30 Uhr kommst du in den Sportverein. Wie grüßt du den Trainer?",
@@ -140,30 +140,19 @@ const greetings: StudioLesson = {
 				["Good night, Coach!", "Will der Trainer jetzt schlafen gehen?"],
 				["Good morning, Coach!", "Das passt nur bis zum Mittag."],
 			],
-			"Am Abend grüßt du mit *Good evening*.",
-		),
-		choice(
-			"t2",
-			"Du hast einen Mann im Laden nicht verstanden. Was sagst du?",
-			"Sorry, can you say that again, please?",
-			[
-				["Excuse me, here you are.", "*Here you are* sagst du, wenn du etwas gibst."],
-				["What?", "Das ist kurz, aber unhöflich."],
-			],
-			"*Sorry* und *please* machen die Bitte höflich.",
+			"Um 18.30 Uhr begrüßt du jemanden mit *Good evening, Coach!* (*Good night* sagst du erst zum Abschied vor dem Schlafen.)",
 		),
 		tap(
-			"t3",
-			"Leo möchte Wasser. Tipp das Wort an, das seine Frage höflich macht.",
-			["Could", "I", "have", "some", "water,", "please?"],
-			[5],
-			"*Please* gehört zu jeder Bitte.",
-		),
-		type(
-			"t4",
-			"Du reichst Mia das Brot. Ergänze: *Here ___ are!*",
-			["you"],
-			"*Here you are!* sagst du beim Überreichen.",
+			"b1",
+			"In zwei kurzen Gesprächen passt eine Antwort nicht. Tipp beide an.",
+			[
+				"Excuse me, is this seat free? – Yes, it is.",
+				"Here you are! – Please!",
+				"Oops, sorry! – That’s OK.",
+				"Good night, Mr Green! Can I ask a question?",
+			],
+			[1, 3],
+			"Auf *Here you are!* antwortest du *Thank you!* (nicht *Please!*), und *Good night!* sagst du erst vor dem Schlafen, nicht zum Ansprechen (*Excuse me* oder *Good evening*).",
 		),
 	],
 	again: "Die drei Szenen noch einmal lesen",
@@ -287,7 +276,7 @@ const family: StudioLesson = {
 		"Chloe ist die ältere Schwester. Ihr Alter kommt vor Rubys Alter.",
 		"Es ist der Tag nach Samstag.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*My mum has got a new husband. His name is Paul.* Wer ist Paul für dich?",
@@ -296,7 +285,7 @@ const family: StudioLesson = {
 				["my uncle", "Ein *uncle* ist der Bruder von Mutter oder Vater."],
 				["my cousin", "Ein *cousin* ist das Kind von Tante oder Onkel."],
 			],
-			"Der neue Mann deiner Mutter ist dein *stepfather*.",
+			"Der neue Ehemann deiner Mutter ist dein *my stepfather* (Stiefvater).",
 		),
 		choice(
 			"t2",
@@ -306,20 +295,7 @@ const family: StudioLesson = {
 				["a terraced house", "Das steht in einer Reihe mit anderen."],
 				["a flat", "Das ist eine Wohnung in einem größeren Haus."],
 			],
-			"*Detached* bedeutet frei stehend.",
-		),
-		tap(
-			"t3",
-			"Tipp das Wort an, das ein Gefühl für das Zimmer verrät.",
-			["My", "bedroom", "is", "small", "but", "very", "cosy."],
-			[6],
-			"*Cosy* heißt gemütlich.",
-		),
-		type(
-			"t4",
-			"Wie heißt der Bruder deiner Mutter auf Englisch?",
-			["uncle", "my uncle", "an uncle"],
-			"Tante und Onkel sind *aunt* und *uncle*.",
+			"*A detached house* steht allein (*detached* = freistehend), nicht in einer Reihe (*terraced*) und nicht als Wohnung (*flat*).",
 		),
 	],
 	again: "Sams Nachricht noch einmal lesen",
@@ -444,7 +420,7 @@ const pets: StudioLesson = {
 		"Zähl die weißen Tiere im Gras.",
 		"Der Name der Katze klingt wie das Wort für Mond.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Auf einem Foto stehen vorn drei Hunde. Welcher Satz stimmt?",
@@ -453,30 +429,20 @@ const pets: StudioLesson = {
 				["In the foreground there is three dogs.", "Drei Hunde sind mehrere."],
 				["In the background there are three dogs.", "*Background* ist hinten."],
 			],
-			"Mehrere Tiere vorn: *in the foreground there are*.",
+			"Vorn heißt *in the foreground*, und drei Hunde sind Mehrzahl: *In the foreground there are three dogs.*",
 		),
 		tap(
-			"t2",
-			"Tipp die Ortsangabe an.",
-			["The cat", "is sleeping", "on the right", "and she looks happy."],
-			[2],
-			"*On the right* heißt rechts.",
-		),
-		type(
-			"t3",
-			"Ergänze: *Behind the house there ___ two old trees.*",
-			["are"],
-			"Zwei Bäume: *there are*.",
-		),
-		choice(
-			"t4",
-			"Womit beginnst du eine Bildbeschreibung am besten?",
-			"In the picture I can see a garden.",
+			"b1",
+			"In Leos Text über das Gartenfoto stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["Luna is black.", "Das ist eine Einzelheit. Beginne mit dem Überblick."],
-				["Goodbye!", "So endet ein Gespräch."],
+				"In the picture I can see a small garden.",
+				"In the background there is two tall trees.",
+				"On the left a dog is playing with a ball.",
+				"A black cat is sleeping in the right.",
+				"In the foreground there are two rabbits.",
 			],
-			"Erst der Überblick, dann die Einzelheiten.",
+			[1, 3],
+			"Bei *two tall trees* steht *there are* statt *there is*, und „rechts“ heißt *on the right* (nicht *in the right*).",
 		),
 	],
 	again: "Die Bildbeschreibung noch einmal lesen",
@@ -601,7 +567,7 @@ const festivals: StudioLesson = {
 		"Es knallt, wenn zwei daran ziehen.",
 		"Der Name klingt nach einer Schachtel, *box*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Welche Angabe ist richtig?",
@@ -610,20 +576,7 @@ const festivals: StudioLesson = {
 				["in 5th November", "Ein genaues Datum steht nicht mit *in*."],
 				["on November", "Ein ganzer Monat steht nicht mit *on*."],
 			],
-			"Ein genauer Tag steht mit *on*.",
-		),
-		type(
-			"t2",
-			"Ergänze: *My birthday is ___ summer.*",
-			["in"],
-			"Jahreszeiten stehen mit *in*.",
-		),
-		tap(
-			"t3",
-			"Was ist in Großbritannien anders als bei vielen Familien hier? Tipp den Satz an.",
-			["Families have a festive meal.", "Children open presents on the morning of 25th December.", "There is a Christmas tree."],
-			[1],
-			"Bei uns gibt es Geschenke oft schon am Abend des 24. Dezember.",
+			"Vor einem genauen Tag steht *on* (nicht *in*), vor einem ganzen Monat steht *in*: *on 5th November*.",
 		),
 		choice(
 			"t4",
@@ -633,7 +586,7 @@ const festivals: StudioLesson = {
 				["Pancake Day", "Das Rennen findet am Tag statt, ohne Feuerwerk."],
 				["Christmas Eve", "An diesem Abend hängen die Strümpfe am Kamin."],
 			],
-			"Feuerwerk und Schal passen zum 5. November.",
+			"Dunkelheit, Schals und Feuerwerk am 5. November gehören zu *Bonfire Night*.",
 		),
 	],
 	again: "Den Zeitungsartikel noch einmal lesen",
@@ -764,19 +717,7 @@ const food: StudioLesson = {
 		"*Bread* ist nicht zählbar.",
 		"Such im letzten Satz nach *altogether*.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Ergänze: *How ___ eggs do we need for the cake?*",
-			["many"],
-			"Eier sind zählbar.",
-		),
-		type(
-			"t2",
-			"Ergänze: *How ___ money have you got?*",
-			["much"],
-			"*Money* ist nicht zählbar.",
-		),
+	bonus: [
 		choice(
 			"t3",
 			"Du möchtest zwei Brote kaufen. Was sagst du?",
@@ -785,17 +726,17 @@ const food: StudioLesson = {
 				["Two breads, please.", "*Bread* hat keinen Plural."],
 				["Two bread, please.", "Zähle die Laibe, nicht das Brot."],
 			],
-			"*A loaf, two loaves of bread.*",
+			"*Bread* ist unzählbar und hat keinen Plural; du zählst die Laibe: *Two loaves of bread, please.*",
 		),
 		choice(
-			"t4",
-			"Ein Käse kostet £3.20, die Äpfel kosten £2.00. Wie viel zahlst du?",
-			"£5.20",
+			"b1",
+			"Du willst am Marktstand wissen, was die Äpfel kosten – nicht, wie viele es sind. Wie fragst du richtig?",
+			"How much are the apples?",
 			[
-				["£5.02", "Rechne nach: 3,20 plus 2,00."],
-				["£1.20", "Hier wird zusammengezählt, nicht abgezogen."],
+				["How many are the apples?", "*How many* fragt nach der Stückzahl. Nach dem Preis fragst du auch bei mehreren Äpfeln anders."],
+				["How much is the apples?", "Bei mehreren Äpfeln passt *is* nicht zum Nomen."],
 			],
-			"3,20 + 2,00 = 5,20.",
+			"Nach dem Preis fragst du immer mit *How much*, und bei mehreren Äpfeln steht *are*: *How much are the apples?*",
 		),
 	],
 	again: "Das Gespräch auf dem Markt noch einmal lesen",
@@ -923,7 +864,7 @@ const clothes: StudioLesson = {
 		"Ein Mantel, und er hängt weiter weg.",
 		"Mehrere Schuhe, und sie sind ganz nah.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du hältst zwei Handschuhe in der Hand. Was sagst du?",
@@ -932,26 +873,20 @@ const clothes: StudioLesson = {
 				["I like this gloves.", "Es sind zwei Handschuhe."],
 				["I like those gloves.", "Sie sind in deiner Hand, also nah."],
 			],
-			"Nah und mehrere: *these*.",
-		),
-		type(
-			"t2",
-			"Ergänze: *Can you see ___ bird over there on the roof?*",
-			["that"],
-			"Ein Vogel, weit weg: *that*.",
+			"Zwei Handschuhe in deiner Hand sind nah und Mehrzahl: *I like these gloves.*",
 		),
 		tap(
-			"t3",
-			"Ein Wort passt nicht zum Rest. Tipp es an.",
-			["How", "much", "is", "those", "trousers?"],
-			[2],
-			"*Trousers* sind Plural: *How much are those trousers?*",
-		),
-		type(
-			"t4",
-			"Ergänze: *___ shoes here are too small.*",
-			["these"],
-			"*Here* zeigt nah, *shoes* sind mehrere.",
+			"b1",
+			"In fünf Sätzen aus dem Kleiderladen stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"Excuse me, how much is this green hoodie?",
+				"How much is those blue jeans over there?",
+				"Look at that yellow raincoat on the wall.",
+				"This white trainers here are size 38.",
+				"These black trousers are very warm.",
+			],
+			[1, 3],
+			"*Jeans* und *trainers* stehen immer im Plural: Es heißt *How much are those blue jeans* und *These white trainers here*.",
 		),
 	],
 	again: "Das Gespräch im Laden noch einmal lesen",
@@ -1073,29 +1008,19 @@ const health: StudioLesson = {
 		"Jonas soll es nicht tun. Welche Form ist verneint?",
 		"Such nach einer Uhrzeit mit *a.m.*",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Ergänze: *Your room is a mess. You ___ tidy it up.*",
-			["should"],
-			"Ein Rat steht mit *should*.",
-		),
-		choice(
-			"t2",
-			"Emma hat Husten. Welcher Rat ist richtig geschrieben?",
-			"She should drink warm tea.",
-			[
-				["She should drinks warm tea.", "Nach *should* steht kein -s."],
-				["She shoulds drink warm tea.", "*Should* bekommt nie eine Endung."],
-			],
-			"*Should* und Grundform, immer gleich.",
-		),
+	bonus: [
 		tap(
-			"t3",
-			"Was ist hier überflüssig? Tipp das Wort an.",
-			["You", "should", "to", "go", "to", "bed", "early."],
-			[2],
-			"Nach *should* folgt direkt das Verb.",
+			"b1",
+			"In fünf Sätzen aus dem Krankenzimmer stecken zwei Fehler bei *should*. Tipp beide Sätze an.",
+			[
+				"You should drink warm tea.",
+				"He shoulds stay in bed today.",
+				"She shouldn’t eat ice cream today.",
+				"You should to call your parents.",
+				"My throat hurts when I talk.",
+			],
+			[1, 3],
+			"*Should* bekommt nie ein s (*He should stay*) und steht ohne *to* (*You should call*).",
 		),
 		choice(
 			"t4",
@@ -1105,7 +1030,7 @@ const health: StudioLesson = {
 				["~Du musst jetzt sofort zum Sport.", "Achte auf *shouldn’t*."],
 				["~Du solltest morgen Sport machen.", "*Today* heißt heute."],
 			],
-			"Du gibst den Rat sinngemäß weiter.",
+			"*Shouldn’t* heißt „soll/sollte nicht“ und *today* heißt „heute“: „Du sollst heute nicht mehr in den Sportunterricht.“",
 		),
 	],
 	again: "Das Gespräch im Sanitätsraum noch einmal lesen",
@@ -1223,7 +1148,7 @@ const consumer: StudioLesson = {
 		"Such den Balken mit dem Tauschen.",
 		"Das Geld steckt in der Hosentasche, *pocket*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"In einer anderen Klasse fahren 60 % mit dem Rad und 25 % mit dem Bus. Welcher Satz stimmt?",
@@ -1232,30 +1157,17 @@ const consumer: StudioLesson = {
 				["25 percent cycle, while 60 percent take the bus.", "Vergleiche die Zahlen noch einmal."],
 				["All pupils take the bus.", "*All* heißt alle, also 100 Prozent."],
 			],
-			"*While* stellt die beiden Werte gegenüber.",
-		),
-		tap(
-			"t2",
-			"Tipp die Begründung an.",
-			["I take a cloth bag", "to the supermarket", "because it reduces waste."],
-			[2],
-			"Nach *because* steht der Grund.",
-		),
-		type(
-			"t3",
-			"Ergänze das Gegenteil: *the highest value and the ___ value*",
-			["lowest"],
-			"*Highest* und *lowest* sind Gegensätze.",
+			"*While* stellt 60 % (Rad) und 25 % (Bus) richtig gegenüber: *60 percent cycle, while 25 percent take the bus.*",
 		),
 		choice(
-			"t4",
-			"Dein Fahrradlicht ist kaputt. Was tut ein *smart consumer* zuerst?",
-			"I try to repair it.",
+			"b1",
+			"Dein Fahrradlicht ist kaputt, aber du hast nur wenig *pocket money*. Welcher Satz verbindet Rat und Grund richtig?",
+			"I should repair the light first because it saves money.",
 			[
-				["I buy a new bike.", "Muss wirklich das ganze Rad neu sein?"],
-				["I throw the bike away.", "Das kostet viel und macht Müll."],
+				["I should repair the light first, but it saves money.", "*But* drückt einen Gegensatz aus, keine Begründung."],
+				["I shouldn’t repair the light because repairing saves money.", "Lies *shouldn’t* genau: Wenn Reparieren Geld spart, rätst du nicht davon ab."],
 			],
-			"Erst reparieren, dann leihen oder tauschen, dann kaufen.",
+			"*I should repair the light first because it saves money.* gibt mit *should* den passenden Rat und nennt mit *because* den Grund (kein Gegensatz mit *but* und kein Abraten mit *shouldn’t*).",
 		),
 	],
 	again: "Den Bericht noch einmal lesen",

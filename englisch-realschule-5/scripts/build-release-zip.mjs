@@ -79,10 +79,9 @@ Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
 Du reist mit Mia und Leo über die Britischen Inseln. Jede Lektion hat fünf
-Schritte: Entdecken, Verstehen, Werkstatt, Üben und Zeigen. Üben kannst du auf
-- Level 1 (mit einem Tipp) und
-- Level 2 (neue Situation, ohne Tipp).
-Jede fertige Lektion wird eine Postkarte.
+Schritte: Entdecken, Verstehen, Werkstatt, Üben und Zeigen. Beim Üben folgen
+erst der Schnellcheck und drei Aufgaben mit Tipp, danach zwei schwerere
+freiwillige Bonusaufgaben ohne Tipp. Jede fertige Lektion wird eine Postkarte.
 
 Behalten mit ZAM: Sobald das Paket in der Academy veröffentlicht ist, kannst
 du die Zelle "Englisch 5 Realschule (ZAM Academy)" aufnehmen. Jede Karte

@@ -130,19 +130,12 @@ const sport: StudioLesson = {
 		"Nach *enjoy* bekommt das Verb eine Endung.",
 		"Nach *would like* stehen zwei Wörter: *to* und …",
 	],
-	transfer: [
+	bonus: [
 		type(
 			"t1",
 			"Ergänze *play*, *go* oder *do*: *We ___ climbing every Sunday.*",
 			["go"],
-			"*Climbing* endet auf *-ing*, also *go*.",
-		),
-		tap(
-			"t2",
-			"Ein Teil ist falsch. Tipp es an.",
-			["My sister", "enjoys", "to read", "comics."],
-			[2],
-			"Nach *enjoy* steht *reading*.",
+			"*Climbing* endet auf *-ing*, deshalb nimmst du *go* (*We go climbing*).",
 		),
 		choice(
 			"t3",
@@ -152,13 +145,7 @@ const sport: StudioLesson = {
 				["I’d like to come you.", "Hier kommst du selbst, und *you* steht falsch."],
 				["I like you come.", "Es fehlt *’d* und *to*."],
 			],
-			"*I’d like you to …* heißt: Ich möchte, dass du …",
-		),
-		type(
-			"t4",
-			"Ergänze die richtige Form: *___ (dance) is my favourite hobby.*",
-			["Dancing"],
-			"Am Satzanfang steht *Dancing*. Das e fällt weg.",
+			"Bei „Ich möchte, dass jemand etwas tut“ steht die Person vor *to*: *I’d like you to come.*",
 		),
 	],
 	again: "Die Steckbriefe noch einmal lesen",
@@ -277,22 +264,12 @@ const charity: StudioLesson = {
 		"Such im Text nach *Saturday* und der Zahl vor *km*.",
 		"Rechne 180 + 140 + 260.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Give us £2 for every kilometre!* Zu welcher Aktion gehört das?",
-			"a sponsored run",
-			[
-				["a bake sale", "Dort zahlst du für Kuchen."],
-				["a charity shop", "Dort zahlst du für gebrauchte Sachen."],
-			],
-			"Geld für jeden Kilometer gibt es beim Sponsorenlauf.",
-		),
+	bonus: [
 		type(
 			"t2",
 			"Ava läuft 4 Kilometer. Ihre Oma gibt £3 für jeden. Wie viele Pfund sind das?",
 			["12", "£12", "twelve", "12 pounds"],
-			"4 · 3 = 12, also £12.",
+			"4 Kilometer mal £3 ergibt £12 (*12*).",
 		),
 		choice(
 			"t3",
@@ -302,14 +279,7 @@ const charity: StudioLesson = {
 				["~die Lehrkräfte der Schule", "Die heißen *teachers*."],
 				["~die Tiere im Tierheim", "Tiere heißen *animals*."],
 			],
-			"*Volunteers* sind Freiwillige.",
-		),
-		tap(
-			"t4",
-			"Tipp an, wer das Geld bekommt.",
-			["Class 5b", "sold old books", "and gave the money", "to the children’s hospital."],
-			[3],
-			"*To* zeigt, wer es bekommt.",
+			"*Volunteers* sind Freiwillige – Menschen, die ohne Bezahlung mitarbeiten.",
 		),
 	],
 	again: "Den Newsletter noch einmal lesen",
@@ -436,7 +406,7 @@ const media: StudioLesson = {
 		"Such in Regel 4 das Wort vor *hour*.",
 		"Es ist das Wort für 0 Abende.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Wo steht *often* richtig?",
@@ -445,30 +415,14 @@ const media: StudioLesson = {
 				["She watches often videos.", "Es steht vor dem Verb."],
 				["Often watches she videos.", "Zuerst kommt, wer etwas tut."],
 			],
-			"*Often* steht vor *watches*.",
-		),
-		type(
-			"t2",
-			"Tim liest an sechs von sieben Tagen. Ergänze: *Tim ___ reads in the evening.*",
-			["usually"],
-			"Sechs von sieben Tagen: *usually*, meistens.",
-		),
-		choice(
-			"t3",
-			"Jemand schreibt: *What’s your address? I’ll send you a gift!* Was tust du?",
-			"I don’t answer. I tell my parents.",
-			[
-				["I send my address.", "Du weißt nicht, wer da schreibt."],
-				["I send my phone number instead.", "Auch die Nummer bleibt geheim."],
-			],
-			"Adresse und Nummer gibst du Fremden nie.",
+			"Vor einem Vollverb wie *watches* steht das Häufigkeitswort davor: *She often watches videos.*",
 		),
 		tap(
 			"t4",
 			"Ein Wort steht an der falschen Stelle. Tipp es an.",
 			["He", "always", "is", "friendly", "online."],
 			[1],
-			"Bei *is* steht es dahinter: *He is always friendly.*",
+			"*Always* steht falsch: Nach *am, is, are* steht das Häufigkeitswort dahinter (*He is always friendly online.*).",
 		),
 	],
 	again: "Die Media Charter noch einmal lesen",
@@ -584,7 +538,7 @@ const trips: StudioLesson = {
 		"Such nach *last admission*.",
 		"Such den Familientipp bei *Trip B*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Open 10.00 – 18.00, last admission 17.15.* Du kommst um 17.30 Uhr. Was passiert?",
@@ -593,30 +547,14 @@ const trips: StudioLesson = {
 				["~Ich habe noch eine halbe Stunde.", "Schau auf den letzten Einlass."],
 				["~Es ist schon geschlossen.", "Geschlossen wird erst um 18 Uhr."],
 			],
-			"Der letzte Einlass war um 17.15 Uhr.",
-		),
-		choice(
-			"t2",
-			"Welcher Satz stimmt?",
-			"Tower Bridge goes over the Thames.",
-			[
-				["The Tower of London is a bridge.", "Das ist die Festung."],
-				["The London Eye is a castle.", "Das ist ein Riesenrad."],
-			],
-			"Nur die *Tower Bridge* ist eine Brücke.",
-		),
-		type(
-			"t3",
-			"Ergänze: *Take the ___ to Tower Hill station.* (U-Bahn)",
-			["Underground", "Tube"],
-			"Die Londoner U-Bahn heißt *Underground* oder *Tube*.",
+			"Der letzte Einlass (*last admission*) war schon um 17.15 Uhr: Um 17.30 Uhr kommst du nicht mehr hinein, obwohl erst um 18.00 Uhr geschlossen wird.",
 		),
 		tap(
 			"t4",
 			"Deine Mutter fragt: Dürfen Hunde hinein? Tipp die Antwort an.",
 			["The café is open all day.", "Children pay £5.", "Dogs must stay outside.", "Buses stop at the gate."],
 			[2],
-			"*Dogs must stay outside* heißt: Hunde müssen draußen bleiben.",
+			"*Dogs must stay outside.* beantwortet die Frage: Hunde müssen draußen bleiben.",
 		),
 	],
 	again: "Das Faltblatt noch einmal lesen",
@@ -736,7 +674,7 @@ const plans: StudioLesson = {
 		"Holly spielt gern mit dem Ball.",
 		"Hör auf Hollys letzten Satz: *at half past …*",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Our plane leaves tomorrow at six.* Wann fliegt das Flugzeug?",
@@ -745,30 +683,14 @@ const plans: StudioLesson = {
 				["~gestern", "*Tomorrow* schaut nach vorn."],
 				["~jeden Tag", "Lies das Zeitwort noch einmal."],
 			],
-			"*Tomorrow* heißt morgen.",
+			"*Tomorrow* heißt „morgen“ – das *simple present* zeigt hier eine feste Abfahrtszeit im Fahrplan für morgen.",
 		),
 		tap(
 			"t2",
 			"Tipp die Wörter an, die zeigen, dass es vorbei ist.",
 			["We", "stayed", "in a cottage", "last week."],
 			[1, 3],
-			"*Stayed* und *last week* zeigen die Vergangenheit.",
-		),
-		choice(
-			"t3",
-			"Jemand fragt: *What was the weather like?* Was passt?",
-			"It was windy.",
-			[
-				["I like wind.", "Du sollst das Wetter beschreiben."],
-				["It’s at half past two.", "Das ist eine Uhrzeit."],
-			],
-			"*What was … like?* fragt: Wie war …?",
-		),
-		type(
-			"t4",
-			"Ergänze: *___ Saturday we’re going to the beach.* (nächsten)",
-			["Next"],
-			"*Next Saturday* ist nächsten Samstag.",
+			"*Stayed* (*-ed*) und *last week* („letzte Woche“) zeigen die Vergangenheit.",
 		),
 	],
 	again: "Das Gespräch noch einmal hören oder lesen",
@@ -888,39 +810,26 @@ const postcard: StudioLesson = {
 		"Such den Satz mit *Yesterday*.",
 		"Such den Satz mit *mini-golf*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Wie geht es nach *Hi Emma,* richtig weiter?",
-			"We are in Wales.",
-			[
-				["we are in Wales.", "Schau auf den ersten Buchstaben."],
-				["Wales in we are.", "Schau auf die Reihenfolge der Wörter."],
-			],
-			"Der erste Satz beginnt mit einem Großbuchstaben.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"Welcher Satz erzählt von gestern? Tipp ihn an.",
 			["I’m sitting in a café.", "We climbed up to the castle.", "It’s raining.", "See you on Monday!"],
 			[1],
-			"*Climbed* endet auf *-ed*: Es ist vorbei.",
+			"*We climbed up to the castle.* steht mit *-ed* im *simple past* und erzählt von gestern.",
 		),
-		type(
-			"t3",
-			"Ergänze das Bindewort: *The water is cold, ___ we love it.* (aber)",
-			["but"],
-			"*But* heißt aber.",
-		),
-		choice(
-			"t4",
-			"Welcher Schluss passt zu einer Karte an die Großeltern?",
-			"Lots of love, Mia",
+		tap(
+			"b1",
+			"In Hollys Postkarte stecken zwei Fehler. Tipp beide Zeilen an.",
 			[
-				["Yours, Form 5b", "Du schreibst doch als Enkelkind."],
-				["Hello, Grandma", "So fängt eine Karte an."],
+				"Dear Ben,",
+				"greetings from Brighton!",
+				"Right now we sit on the pebble beach.",
+				"Yesterday we visited the Royal Pavilion.",
+				"Lots of love, Holly",
 			],
-			"*Lots of love* ist herzlich und passt zur Familie.",
+			[1, 2],
+			"Nach *Dear Ben,* geht es groß weiter (*Greetings*), und bei *Right now* steht die Verlaufsform (*we are sitting*).",
 		),
 	],
 	again: "Hollys Postkarte noch einmal lesen",

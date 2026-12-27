@@ -130,7 +130,7 @@ const hello: StudioLesson = {
 		"Megan wohnt dort. Ihre Stadt beginnt mit C.",
 		"Das Wort heißt auf Deutsch „Königreich“.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Ein Kind sagt: *I live in Dublin.* In welchem Staat wohnt es?",
@@ -139,30 +139,20 @@ const hello: StudioLesson = {
 				["the United Kingdom", "Dublin liegt südlich der Grenze auf der irischen Insel."],
 				["Northern Ireland", "Dort ist Belfast die Hauptstadt, nicht Dublin."],
 			],
-			"Dublin ist die Hauptstadt der *Republic of Ireland*.",
+			"Dublin ist die Hauptstadt der *Republic of Ireland*, nicht des *United Kingdom* oder von *Northern Ireland*.",
 		),
 		tap(
-			"t2",
-			"In dieser Vorstellung stimmt ein Satz nicht. Tipp ihn an.",
-			["Hi! I’m Megan.", "I live in Cardiff.", "Cardiff is the capital of Scotland.", "We speak English and Welsh."],
-			[2],
-			"Cardiff ist die Hauptstadt von *Wales*.",
-		),
-		type(
-			"t3",
-			"Ergänze die höfliche Gegenfrage: *I’m fine, thanks. And ___?*",
-			["you", "and you"],
-			"Mit *And you?* fragst du zurück.",
-		),
-		choice(
-			"t4",
-			"Was ist größer: *Great Britain* oder das *United Kingdom*?",
-			"the United Kingdom",
+			"b1",
+			"In Callums Blog über die Britischen Inseln stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["Great Britain", "Zum *UK* kommt noch *Northern Ireland* dazu."],
-				["~Beides ist gleich.", "Zähle nach: drei Landesteile oder vier?"],
+				"Hi, I’m Callum from Edinburgh.",
+				"Edinburgh is the capital of England.",
+				"I’m eleven years old.",
+				"Great Britain has got four countries.",
+				"How are you?",
 			],
-			"Das *UK* hat einen Landesteil mehr: *Northern Ireland*.",
+			[1, 3],
+			"*Edinburgh* ist die Hauptstadt von *Scotland* (nicht *England*), und *Great Britain* umfasst drei Länder (*England, Scotland, Wales*) – erst das *United Kingdom* hat vier.",
 		),
 	],
 	again: "Die vier Vorstellungen noch einmal lesen",
@@ -282,7 +272,7 @@ const facts: StudioLesson = {
 		"Such in der Zeile Wales nach *flag*.",
 		"Such in der Zeile Scotland nach *largest city*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du kaufst in Belfast ein Eis. Womit bezahlst du?",
@@ -291,30 +281,14 @@ const facts: StudioLesson = {
 				["euros", "Belfast liegt in Nordirland, und das gehört zum *UK*."],
 				["dollars", "Dollar gibt es in den USA."],
 			],
-			"Nordirland gehört zum *UK*. Dort gilt das Pfund.",
+			"Belfast liegt in Nordirland und gehört zum *UK*, also bezahlst du mit *pounds*.",
 		),
 		tap(
 			"t2",
 			"Welche zwei Stellen helfen bei der Frage: *How many people live in England?* Tipp sie an.",
 			["England:", "Capital London", "on the River Thames.", "About 57 million people", "live in England."],
 			[0, 3],
-			"Der Name führt dich zur Zeile, die Zahl gibt die Antwort.",
-		),
-		choice(
-			"t3",
-			"Auf einem Straßenschild stehen zwei Sprachen. In welchem Landesteil bist du wahrscheinlich?",
-			"Wales",
-			[
-				["England", "Im Steckbrief steht das bei einem anderen Landesteil."],
-				["Germany", "Wir suchen auf den Britischen Inseln."],
-			],
-			"In Wales sind die Schilder auf Walisisch und Englisch.",
-		),
-		type(
-			"t4",
-			"Im Text steht *lochs (lakes)*. Was ist ein *loch* auf Deutsch?",
-			["See", "ein See", "der See", "Seen"],
-			"Die Klammer erklärt es: *lakes* sind Seen.",
+			"*England:* führt dich zur richtigen Zeile, und *About 57 million people* nennt die gesuchte Zahl.",
 		),
 	],
 	again: "Den Steckbrief noch einmal lesen",
@@ -433,7 +407,7 @@ const around: StudioLesson = {
 		"Lies die letzte Zeile: Welche T-Shirts tragen die Helfer?",
 		"Such nach *free water …*",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*My sister wants to become a vet.* Was möchte sie?",
@@ -442,14 +416,7 @@ const around: StudioLesson = {
 				["~Sie möchte ein Tier bekommen.", "*Become* ist ein falscher Freund. Es heißt nicht bekommen."],
 				["~Sie möchte zum Tierarzt gehen.", "*Go to* steht nicht im Satz."],
 			],
-			"*Become* heißt werden.",
-		),
-		tap(
-			"t2",
-			"Tipp das englische Wort an, das hier *bekommen* heißt.",
-			["Every", "visitor", "gets", "a", "free", "water", "bottle."],
-			[2],
-			"*Get* heißt bekommen.",
+			"*Become* ist ein falscher Freund und heißt „werden“: Sie möchte Tierärztin werden.",
 		),
 		choice(
 			"t3",
@@ -459,13 +426,7 @@ const around: StudioLesson = {
 				["~Ja, der freie Snack ist zur Mittagszeit.", "Beantworte seine Frage: Was bedeutet *free* hier?"],
 				["~Du musst selbst etwas mitbringen.", "Das steht nicht auf dem Schild."],
 			],
-			"Du beantwortest seine Frage und sagst das Wichtigste.",
-		),
-		type(
-			"t4",
-			"Wie heißt „Geschenk“ auf Englisch? Schreib ein Wort.",
-			["gift", "present", "a gift", "a present"],
-			"*Gift* und *present* passen beide.",
+			"*Free* heißt „kostenlos“: Du beantwortest die Frage direkt („Nein, mittags gibt es kostenlos eine Kleinigkeit.“).",
 		),
 	],
 	again: "Den Aushang noch einmal lesen",
@@ -590,39 +551,23 @@ const phrases: StudioLesson = {
 		"Damit spitzt du einen Bleistift.",
 		"Das Wort heißt „wiederholen“ und beginnt mit R.",
 	],
-	transfer: [
+	bonus: [
 		choice(
-			"t1",
-			"Du hast deinen Stift vergessen. Wie fragst du Jonas?",
-			"Can I borrow your pen, please?",
+			"b1",
+			"Jonas kennt das Wort *sharpener*, weiß aber nicht, wie man es schreibt. Was fragt er Mr Evans?",
+			"Can you spell that, please?",
 			[
-				["Can you spell your pen, please?", "*Spell* heißt buchstabieren."],
-				["Give me pen!", "Das klingt unhöflich. Es fehlt eine Bitte."],
+				["Can you repeat that, please?", "*Repeat* bittet darum, das Wort noch einmal zu sagen, nicht Buchstabe für Buchstabe."],
+				["Can I borrow that, please?", "*Borrow* heißt „ausleihen“, nicht buchstabieren."],
 			],
-			"*Borrow* heißt ausleihen, und *please* macht es höflich.",
-		),
-		choice(
-			"t2",
-			"Du kommst zu spät. Was sagst du zuerst?",
-			"Excuse me. Sorry I’m late.",
-			[
-				["Here you are!", "Das passt, wenn du etwas überreichst."],
-				["Good night, Mr Evans!", "*Good night* sagst du vor dem Schlafen."],
-			],
-			"So macht es auch Jonas im Dialog.",
+			"*Spell* heißt „buchstabieren“: Mit *Can you spell that, please?* erfährst du die Schreibweise.",
 		),
 		tap(
 			"t3",
 			"Mr Evans gibt Hausaufgaben auf. Tipp die beiden Aufgaben an.",
 			["For homework,", "please learn the classroom phrases", "on page fifteen", "and finish exercise four."],
 			[1, 3],
-			"Die Tätigkeiten stecken in *learn* und *finish*.",
-		),
-		type(
-			"t4",
-			"Mr Evans buchstabiert: *R-U-L-E-R.* Schreib das Wort.",
-			["ruler", "a ruler"],
-			"*A ruler* ist ein Lineal.",
+			"Die beiden Aufgaben sind *learn the classroom phrases* und *finish exercise four* (*on page fifteen* nennt nur die Seite).",
 		),
 	],
 	again: "Den Dialog noch einmal lesen",
@@ -748,39 +693,19 @@ const dictionary: StudioLesson = {
 		"Vor dem Wort steht *my new*. Welche Wortart folgt darauf?",
 		"Die Kiste lässt sich mit einer Hand tragen. Wie ist sie also?",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Im Text steht *He watches TV.* Welches Wort schlägst du nach?",
-			"watch",
-			[
-				["watches", "Im Wörterbuch steht die Grundform ohne Endung."],
-				["he", "Das kennst du schon. Welches Wort ist das Verb?"],
-			],
-			"Verben stehen in der Grundform im Wörterbuch.",
-		),
+	bonus: [
 		type(
 			"t2",
 			"Welches Wort steht zuerst: *home*, *hobby* oder *horse*?",
 			["hobby"],
-			"h-o-b kommt vor h-o-m und h-o-r.",
+			"Bei *hobby*, *home* und *horse* entscheidet der dritte Buchstabe: *h-o-b* kommt vor *h-o-m* und *h-o-r*, also *hobby*.",
 		),
 		tap(
 			"t3",
 			"Tipp das Wort an, das hier ein Verb ist.",
 			["My", "watch", "is", "broken,", "but", "we", "can", "watch", "the", "clock."],
 			[7],
-			"Hinter *can* steht ein Verb. Das erste *watch* ist die Uhr.",
-		),
-		choice(
-			"t4",
-			"Wie heißt *a light blue bag* auf Deutsch?",
-			"~eine hellblaue Tasche",
-			[
-				["~eine Lampe blaue Tasche", "Prüfe die Wortart: *light* steht vor einer Farbe."],
-				["~eine leichte blaue Tasche", "Direkt vor einer Farbe heißt *light* „hell“."],
-			],
-			"*Light* vor einer Farbe heißt hell.",
+			"Das zweite *watch* (hinter *can*) ist das Verb „anschauen“; das erste *watch* nach *My* ist das Nomen „Uhr“.",
 		),
 	],
 	again: "Die Einträge noch einmal lesen",

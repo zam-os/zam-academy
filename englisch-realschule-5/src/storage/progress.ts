@@ -1,8 +1,17 @@
 import { CORE_LESSONS, LESSONS } from "../curriculum";
 import { canReview } from "../practice";
 import { studioLesson } from "../studio/content";
-import { goalKey, solvedKey, studioDone } from "../studio/stars";
-import type { Level } from "../types";
+import {
+	bonusTasks,
+	goalKey,
+	isBonus,
+	LEGACY_LEVEL2_IDS,
+	LEGACY_LEVEL2_KEY,
+	practiceTasks,
+	solvedKey,
+	studioDone,
+} from "../studio/stars";
+import type { Lesson, Level } from "../types";
 
 export const STORAGE_KEY = "englisch_rs5_academy_progress_v1";
 export interface ListeningEvidence {
@@ -13,7 +22,6 @@ export interface Progress {
 	/** A confirmed reset must also replace the state held by older tabs. */
 	resetAt: number;
 	activeLessonId: string;
-	level: Level;
 	includeFoundations: boolean;
 	quizDone: string[];
 	practiceDone: string[];
@@ -22,11 +30,14 @@ export interface Progress {
 	listening: Record<string, ListeningEvidence>;
 	/** Reached workshop goals, "lesson:1" to "lesson:3". */
 	goals: string[];
-	/** Solved practice tasks, "lesson:level:task". */
+	/**
+	 * Solved practice tasks: "lesson:1:short-0" to "lesson:1:short-2" are the
+	 * required tasks with a tip, "lesson:2:<id>" the bonus tasks. A marker
+	 * "lesson:2:legacy" stands for a finished level 2 of an older version.
+	 */
 	solved: string[];
 }
-export const writingKey = (id: string, level: Level): string =>
-	`${id}:${level}`;
+export const writingKey = (id: string, slot: Level): string => `${id}:${slot}`;
 const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
 const writingKeys = new Set(
 	LESSONS.flatMap((lesson) => [
@@ -37,11 +48,36 @@ const writingKeys = new Set(
 const listeningIds = new Set(
 	LESSONS.filter((lesson) => lesson.listening).map((lesson) => lesson.id),
 );
+const allowedSolvedKeys = new Set(
+	LESSONS.flatMap((lesson) => [
+		...lesson.practice.map((_, i) => solvedKey(lesson.id, 1, `short-${i}`)),
+		...bonusTasks(lesson).map((task) => solvedKey(lesson.id, 2, task.id)),
+		...LEGACY_LEVEL2_IDS.map((tid) => solvedKey(lesson.id, 2, tid)),
+		solvedKey(lesson.id, 2, LEGACY_LEVEL2_KEY),
+	]),
+);
+/**
+ * The former level 2 had four tasks (t1 to t4). All four still count as the
+ * finished tasks and bonus of a lesson via "lesson:2:legacy". Retired ids from
+ * a partial old level 2 are dropped so a later bonus answer can never complete
+ * it and an old answer never counts for a newly written bonus question.
+ */
+function migrateLegacyLevel2(solved: string[]): string[] {
+	const kept = new Set(solved);
+	for (const lesson of LESSONS) {
+		const { id } = lesson;
+		const bonusIds = new Set(bonusTasks(lesson).map((task) => task.id));
+		if (LEGACY_LEVEL2_IDS.every((tid) => kept.has(solvedKey(id, 2, tid))))
+			kept.add(solvedKey(id, 2, LEGACY_LEVEL2_KEY));
+		for (const tid of LEGACY_LEVEL2_IDS)
+			if (!bonusIds.has(tid)) kept.delete(solvedKey(id, 2, tid));
+	}
+	return [...kept];
+}
 export function freshProgress(): Progress {
 	return {
 		resetAt: 0,
 		activeLessonId: CORE_LESSONS[0].id,
-		level: 1,
 		includeFoundations: false,
 		quizDone: [],
 		practiceDone: [],
@@ -52,7 +88,7 @@ export function freshProgress(): Progress {
 		solved: [],
 	};
 }
-/** Keys written by the step-by-step lessons; the tasks behind them may grow. */
+/** Keys written by the step-by-step lessons. */
 const lessonKeys = (value: unknown, shape: RegExp): string[] =>
 	Array.isArray(value)
 		? [
@@ -123,7 +159,6 @@ export function parseProgress(raw: string | null): Progress {
 				lessonIds.has(data.activeLessonId)
 					? data.activeLessonId
 					: base.activeLessonId,
-			level: data.level === 2 ? 2 : 1,
 			includeFoundations: data.includeFoundations === true,
 			quizDone: strings(data.quizDone, lessonIds),
 			practiceDone: strings(data.practiceDone, lessonIds),
@@ -133,7 +168,7 @@ export function parseProgress(raw: string | null): Progress {
 			drafts,
 			listening,
 			goals: lessonKeys(data.goals, /^[a-z0-9-]+:[123]$/),
-			solved: lessonKeys(data.solved, /^[a-z0-9-]+:[12]:[a-z0-9-]+$/),
+			solved: migrateLegacyLevel2(strings(data.solved, allowedSolvedKeys)),
 		};
 	} catch {
 		return base;
@@ -157,7 +192,7 @@ export function mergeProgress(
 	baseline: Progress,
 ): Progress {
 	if (stored.resetAt > own.resetAt)
-		return { ...stored, activeLessonId: own.activeLessonId, level: own.level };
+		return { ...stored, activeLessonId: own.activeLessonId };
 	if (own.resetAt > stored.resetAt) return own;
 	const join = (a: string[], b: string[]) => [...new Set([...a, ...b])];
 	const drafts: Progress["drafts"] = {};
@@ -242,10 +277,10 @@ export function markSyntheticListening(progress: Progress, id: string): void {
 export function updateDraft(
 	progress: Progress,
 	id: string,
-	level: Level,
+	slot: Level,
 	text: string,
 ): void {
-	const key = writingKey(id, level);
+	const key = writingKey(id, slot);
 	const trimmed = text.slice(0, 8000);
 	if (progress.drafts[key] !== trimmed) {
 		progress.drafts[key] = trimmed;
@@ -263,44 +298,51 @@ export function recordGoal(progress: Progress, id: string, goal: number): void {
 /** The quick check and the short answers stay readable for older versions. */
 export function recordTask(
 	progress: Progress,
-	id: string,
-	level: Level,
-	task: string,
+	lesson: Lesson,
+	page: number,
 ): void {
-	if (task === "quiz") {
-		add(progress.quizDone, id);
+	const task = practiceTasks(lesson)[page];
+	if (!task) return;
+	if (task.id === "quiz") {
+		add(progress.quizDone, lesson.id);
 		return;
 	}
-	add(progress.solved, solvedKey(id, level, task));
-	const short = LESSONS.find((lesson) => lesson.id === id)?.practice ?? [];
+	const level: Level = isBonus(lesson, page) ? 2 : 1;
+	add(progress.solved, solvedKey(lesson.id, level, task.id));
 	if (
-		short.every((_, i) =>
-			progress.solved.includes(solvedKey(id, 1, `short-${i}`)),
+		level === 1 &&
+		lesson.practice.every((_, i) =>
+			progress.solved.includes(solvedKey(lesson.id, 1, `short-${i}`)),
 		)
 	)
-		add(progress.practiceDone, id);
+		add(progress.practiceDone, lesson.id);
 }
 /** Counts only for the exact text that was compared with the model. */
 export function confirmWriting(
 	progress: Progress,
 	id: string,
-	level: Level,
+	slot: Level,
 	compared: string,
 ): boolean {
-	const key = writingKey(id, level);
+	const key = writingKey(id, slot);
 	if (!canReview(compared) || progress.drafts[key] !== compared.slice(0, 8000))
 		return false;
 	add(progress.writingDone, key);
 	return true;
 }
-const written = (progress: Progress, id: string, level: Level): boolean =>
-	progress.writingDone.includes(writingKey(id, level)) &&
-	canReview(progress.drafts[writingKey(id, level)] ?? "");
+export const written = (
+	progress: Progress,
+	id: string,
+	slot: Level,
+): boolean =>
+	progress.writingDone.includes(writingKey(id, slot)) &&
+	canReview(progress.drafts[writingKey(id, slot)] ?? "");
 
 /**
- * Step by step: three workshop goals and the tasks of one level; writing
- * lessons also need an own, compared text. A lesson finished before the
- * step-by-step form existed keeps counting by its old rule.
+ * Step by step: three workshop goals and the required tasks with a tip (or a
+ * finished former level 2); the bonus is extra. Writing lessons also need an
+ * own, compared text. A lesson finished before the step-by-step form existed
+ * keeps counting by its old rule.
  */
 export function isComplete(progress: Progress, id: string): boolean {
 	const lesson = LESSONS.find((entry) => entry.id === id);
