@@ -46,10 +46,17 @@ const listeningIds = new Set(
 	LESSONS.filter((lesson) => lesson.listening).map((lesson) => lesson.id),
 );
 const keptBonusIds = new Map(
-	LESSONS.map((lesson) => [
-		lesson.id,
-		new Set(studioLesson(lesson.id).bonus.map((task) => task.id)),
-	]),
+	LESSONS.map((lesson) => {
+		const legacy = new Set(LEGACY_LEVEL2_IDS[lesson.id] ?? []);
+		return [
+			lesson.id,
+			new Set(
+				studioLesson(lesson.id)
+					.bonus.map((task) => task.id)
+					.filter((id) => legacy.has(id)),
+			),
+		];
+	}),
 );
 
 export function freshProgress(): Progress {

@@ -555,7 +555,7 @@ const voyage: StudioLesson = {
 		),
 		type(
 			"t2",
-			"Du suchst den Ausgang: Où est la ___ ?",
+			"Du suchst den Ausgang: *Où est la ___ ?*",
 			["sortie"],
 			"*La sortie* ist der Ausgang: *Où est la sortie ?*",
 		),

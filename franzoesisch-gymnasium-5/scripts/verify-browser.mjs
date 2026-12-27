@@ -294,7 +294,7 @@ async function qa() {
 			themeColours.light,
 		);
 		await send("Emulation.setEmulatedMedia", { features: [] });
-		// Exercise actual UI completion and reload persistence on both text fields.
+		// Exercise actual UI completion (required row, #row-note contrast, bonus task & both writing fields) and reload persistence.
 		const lesson = lessons[0];
 		await go(`${base}#lesson=${lesson.id}&step=practice`, lesson.title);
 		const answer = (text) =>
@@ -314,6 +314,51 @@ async function qa() {
 		assert.equal(await answer(quick.concept), `Richtig! ${quiz.explanation}`);
 		await pause(20);
 		assert.equal(await quizDone(), true);
+		for (const [i, item] of lesson.practice.entries()) {
+			await evaluate(`document.querySelector('[data-page="${i + 1}"]').click()`);
+			await pause(20);
+			await evaluate(
+				`{const inp=document.querySelector('#short');inp.value=${JSON.stringify(item.answers[0])};inp.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#typed').requestSubmit()}`,
+			);
+			await pause(20);
+		}
+		const rowCheck = await evaluate(`(() => {
+			const say = document.querySelector('#say').getBoundingClientRect();
+			const note = document.querySelector('#row-note .row-note');
+			const b = note.querySelector('b');
+			const parseRgb = (s) => {
+				const nums = s.match(/[\\d.]+/g).slice(0, 3).map(Number);
+				return s.startsWith('color(') ? nums : nums.map((v) => v / 255);
+			};
+			const lum = (rgb) => rgb.map((c) =>
+				c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4
+			).reduce((acc, v, i) => acc + v * [0.2126, 0.7152, 0.0722][i], 0);
+			const l1 = lum(parseRgb(getComputedStyle(b).color));
+			const l2 = lum(parseRgb(getComputedStyle(note).backgroundColor));
+			return {
+				below: note.getBoundingClientRect().top >= say.bottom - 1,
+				text: note.textContent,
+				contrast: (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05),
+			};
+		})()`);
+		assert.equal(rowCheck.below, true);
+		assert.match(rowCheck.text, /Aufgaben geschafft!.*Der Bonus ist freiwillig\./);
+		assert.ok(
+			rowCheck.contrast >= 4.5,
+			`Expected #row-note b contrast >= 4.5, got ${rowCheck.contrast.toFixed(2)}`,
+		);
+		await evaluate("document.querySelector('#step-next').click()");
+		await pause(20);
+		await evaluate(
+			`{const inp=document.querySelector('#short');inp.value='s’il vous plaît';inp.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#typed').requestSubmit()}`,
+		);
+		await pause(20);
+		assert.equal(
+			await evaluate(
+				`JSON.parse(localStorage.getItem('${STORE}')).solved.includes('${lesson.id}:bonus:t3')`,
+			),
+			true,
+		);
 		await go(`${base}#lesson=${lesson.id}&step=show`, lesson.title);
 		for (const [slot, suffix] of [
 			[1, ""],
@@ -338,11 +383,17 @@ async function qa() {
 		}
 		await send("Page.reload");
 		await pause(150);
-		assert.equal(
-			await evaluate(
-				`JSON.parse(localStorage.getItem('${STORE}')).writingDone.length`,
-			),
-			2,
+		assert.deepEqual(
+			await evaluate(`(() => {
+				const s = JSON.parse(localStorage.getItem('${STORE}'));
+				return {
+					quiz: s.quizDone.includes('${lesson.id}'),
+					practice: s.practiceDone.includes('${lesson.id}'),
+					bonus: s.solved.includes('${lesson.id}:bonus:t3'),
+					writing: s.writingDone.length,
+				};
+			})()`),
+			{ quiz: true, practice: true, bonus: true, writing: 2 },
 		);
 		// The listening text is read by a voice of the device; this browser may
 		// have none. Then the page must say so, and a partner can read aloud.

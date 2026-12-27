@@ -745,7 +745,7 @@ class LessonApp {
 				pageSolved(this.progress, lesson, page) || (!bonus && legacy);
 			const label =
 				page === 0
-					? "Kurzcheck"
+					? "Schnellcheck"
 					: bonus
 						? `Bonus, Aufgabe ${page}`
 						: `Aufgabe ${page}`;

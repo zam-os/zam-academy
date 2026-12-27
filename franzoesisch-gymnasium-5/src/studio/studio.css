@@ -559,6 +559,10 @@ main:has(.studio) {
 	border-color: #a86a00;
 	color: #3d2700;
 }
+.dots .on[aria-current] {
+	border-color: var(--stage-accent);
+	box-shadow: 0 0 0 2px var(--stage-accent);
+}
 .portrait {
 	width: 4.2rem;
 	height: 4.2rem;
@@ -1510,7 +1514,7 @@ button.paper-card:hover {
 	font-size: 0.95rem;
 }
 .row-note b {
-	color: var(--good);
+	color: color-mix(in srgb, var(--good) 70%, var(--ink));
 	margin-right: 0.35rem;
 }
 .row-note.bonus-note {
@@ -1877,6 +1881,27 @@ main summary {
 		width: min(100%, 30rem);
 	}
 }
+@media (max-width: 740px) {
+	.stepper {
+		grid-template-columns: repeat(5, auto);
+	}
+	.stepper button {
+		position: relative;
+		flex-direction: column;
+		gap: 0.1rem;
+		font-size: 0.875rem;
+	}
+	.stepper button:not([aria-current]) span {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+	.stepper [aria-current] span {
+		white-space: nowrap;
+	}
+}
 @media (max-width: 640px) {
 	.stop span {
 		font-size: 0.875rem;
@@ -2036,26 +2061,5 @@ main summary {
 	}
 	.bars i {
 		width: 5px;
-	}
-}
-@media (max-width: 740px) {
-	.stepper {
-		grid-template-columns: repeat(5, auto);
-	}
-	.stepper button {
-		position: relative;
-		flex-direction: column;
-		gap: 0.1rem;
-		font-size: 0.875rem;
-	}
-	.stepper button:not([aria-current]) span {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip-path: inset(50%);
-	}
-	.stepper [aria-current] span {
-		white-space: nowrap;
 	}
 }

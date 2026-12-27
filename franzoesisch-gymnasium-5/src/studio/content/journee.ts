@@ -124,11 +124,11 @@ const ecole: StudioLesson = {
 	],
 	bonus: [
 		tap(
-			"t1",
-			"Welche drei *vous*-Formen enden nicht auf *-ez*?",
-			["vous dites", "vous lisez", "vous faites", "vous êtes", "vous écrivez"],
-			[0, 2, 3],
-			"*Vous dites*, *vous faites* und *vous êtes* enden auf *-tes* statt auf *-ez*; *lisez* und *écrivez* folgen hier dem üblichen Muster.",
+			"b1",
+			"Bei welchen drei Verben endet die *vous*-Form nicht auf *-ez*? Tippe alle drei an.",
+			["lire", "dire", "écrire", "faire", "être"],
+			[1, 3, 4],
+			"Bei *dire* (*vous dites*), *faire* (*vous faites*) und *être* (*vous êtes*) endet die *vous*-Form auf *-tes* statt auf *-ez*; *lire* (*vous lisez*) und *écrire* (*vous écrivez*) enden auf *-ez*.",
 		),
 		choice(
 			"t3",
@@ -265,7 +265,7 @@ const loisirs: StudioLesson = {
 	bonus: [
 		type(
 			"t1",
-			"*Apprendre* heißt „lernen“ und geht wie *prendre*. Ergänze: Ils ___ le français.",
+			"*Apprendre* heißt „lernen“ und geht wie *prendre*. Ergänze: *Ils ___ le français.*",
 			["apprennent"],
 			"Wie bei *prendre* verdoppelt sich bei *ils* das *n*: *Ils apprennent le français.*",
 		),
@@ -699,17 +699,17 @@ const invitation: StudioLesson = {
 			"*Salut, Léo ! Tu veux jouer au foot samedi au parc ?* Welche Angabe fehlt?",
 			["~was", "~Uhrzeit", "~Ort", "~Tag"],
 			[1],
-			"Die *Uhrzeit* fehlt: *jouer au foot* (was), *samedi* (Tag) und *au parc* (Ort) stehen schon da, aber Léo weiß nicht, wann genau er da sein soll.",
+			"Die Uhrzeit fehlt: *jouer au foot* (was), *samedi* (Tag) und *au parc* (Ort) stehen schon da, aber Léo weiß nicht, wann genau er da sein soll.",
 		),
 		choice(
 			"b1",
-			"Noé schreibt: *Je viens au parc ___ j’ai le temps, ___ le tennis est amusant.* Welche beiden Wörter gehören in die Lücken?",
-			"quand … parce que",
+			"Lina fragt Noé: *___ est-ce que tu joues au parc ? – Samedi. Et pourquoi ? – ___ c’est amusant !* Welche beiden Wörter passen in die Lücken?",
+			"Quand … Parce que",
 			[
-				["parce que … quand", "Die erste Lücke nennt den Zeitpunkt („wenn ich Zeit habe“), die zweite den Grund."],
-				["quand … mais", "*Mais* („aber“) zeigt einen Gegensatz, hier folgt aber ein Grund."],
+				["Parce que … Quand", "*Parce que* leitet keine Frage nach der Zeit ein, und *quand* nennt keinen Grund."],
+				["Où … Parce que", "Die Antwort *Samedi* nennt einen Zeitpunkt, keinen Ort."],
 			],
-			"*Quand* verbindet die Handlung mit dem Zeitpunkt (*quand j’ai le temps*), *parce que* nennt danach den Grund (*parce que le tennis est amusant*).",
+			"*Quand* fragt nach dem Zeitpunkt (*Samedi*), und *Parce que* beantwortet *pourquoi* mit dem Grund (*Parce que c’est amusant !*).",
 		),
 	],
 	again: "Einladung noch einmal lesen",

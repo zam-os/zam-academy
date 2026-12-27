@@ -128,7 +128,7 @@ const bonjour: StudioLesson = {
 	bonus: [
 		type(
 			"t3",
-			"Du möchtest höflich um ein Baguette bitten. Ergänze: Une baguette, ___.",
+			"Du möchtest höflich um ein Baguette bitten. Ergänze: *Une baguette, ___.*",
 			["s’il vous plaît"],
 			"*S’il vous plaît* ist das höfliche „bitte“ für Erwachsene (*Une baguette, s’il vous plaît.*).",
 		),
@@ -137,7 +137,7 @@ const bonjour: StudioLesson = {
 			"Wann passt *Salut !* im Französischen?",
 			"~unter Freunden – sowohl beim Begrüßen als auch beim Verabschieden",
 			[
-				["~nur beim Begrüßen unter Freunden, nie beim Verabschieden", "Überlege: Welche Wendung aus der Lektion gilt beim Kommen und beim Gehen?"],
+				["~nur beim Begrüßen unter Freunden, nie beim Verabschieden", "*Salut !* verwendest du unter Freunden nicht nur beim Kommen."],
 				["~beim Begrüßen von Freunden und fremden Erwachsenen im Laden", "Bei fremden Erwachsenen im Laden gehört die höfliche Begrüßung mit Anrede dazu."],
 			],
 			"Unter Freunden nutzt man *Salut !* sowohl beim Kommen als auch beim Gehen; zu Erwachsenen sagt man *Bonjour, Madame/Monsieur* und *Au revoir*.",
@@ -289,7 +289,7 @@ const moi: StudioLesson = {
 			"Warum schreibt man *J’ai dix ans* und *J’habite à Lyon*, aber *Je m’appelle Lina*?",
 			"~Vor Vokal oder stummem h wird je zu j’, vor dem Konsonanten m bleibt je.",
 			[
-				["~Nur beim Alter kürzt man je ab, bei allen anderen Verben nie.", "Schau auf den Anfang von *J’habite à Lyon*: Auch dort wird *je* verkürzt."],
+				["~Vor kurzen Verben kürzt man je ab, vor langen Wörtern bleibt je.", "Die Länge des Wortes zählt nicht – entscheidend ist der erste Laut."],
 				["~Vor jedem Verb im Französischen darf man je beliebig zu j’ verkürzen.", "Bei *m’appelle* beginnt das nächste Wort mit *m* – dort ist *j’* falsch."],
 			],
 			"*Je* wird vor Vokal (*ai*) und stummem *h* (*habite*) zu *j’* verkürzt; vor einem Konsonanten (*m’appelle*) bleibt *je* voll erhalten.",

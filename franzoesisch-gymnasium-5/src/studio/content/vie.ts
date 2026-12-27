@@ -429,7 +429,7 @@ const animaux: StudioLesson = {
 		),
 		type(
 			"t2",
-			"Das neue Wort *un journal* (Zeitung) funktioniert wie *animal*. Schreibe: des ___.",
+			"Das neue Wort *un journal* (Zeitung) funktioniert wie *animal*. Schreibe: *des ___.*",
 			["journaux"],
 			"Wie bei *animal → animaux* wird *-al* in der Mehrzahl zu *-aux*: *des journaux*.",
 		),
@@ -565,7 +565,7 @@ const maison: StudioLesson = {
 		),
 		type(
 			"t3",
-			"„die Tür des Hauses“ heißt: la porte ___ maison.",
+			"„die Tür des Hauses“ heißt: *la porte ___ maison.*",
 			["de la"],
 			"Vor *la* verschmilzt *de* nicht, sondern bleibt getrennt: *la porte de la maison*.",
 		),

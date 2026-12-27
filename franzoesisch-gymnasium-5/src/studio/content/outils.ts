@@ -124,7 +124,7 @@ const fetes: StudioLesson = {
 			"~Interessiert fragen, welche Feste es feiert – jede Familie hat eigene Bräuche.",
 			[
 				["~Erklären, dass alle Familien in Frankreich gleich feiern.", "In der Lektion hast du gelernt: *Chaque famille a ses habitudes* – Bräuche unterscheiden sich von Familie zu Familie."],
-				["~Das Thema sofort wechseln, weil man über Feste nicht sprechen darf.", "Offenes Nachfragen zeigt Interesse, ohne jemandem einen bestimmten Brauch vorzuschreiben."],
+				["~Das Thema sofort wechseln, weil man über Feste nicht sprechen darf.", "Über Feste darf man respektvoll sprechen – das Thema sofort abzubrechen zeigt kein Interesse."],
 			],
 			"*Chaque famille a ses habitudes* bedeutet „Jede Familie hat ihre Gewohnheiten“: Interessiertes Nachfragen respektiert Unterschiede, statt von einem Beispiel auf alle zu schließen.",
 		),
@@ -273,8 +273,8 @@ const comptine: StudioLesson = {
 			"Im Reim folgen die Zeilen *Bonjour, le chat. / Le chat est là.* Warum reimen sich *chat* und *là* beim Vorlesen?",
 			"~Das -t am Ende von chat ist stumm – beide Wörter enden hörbar auf /a/.",
 			[
-				["~Man spricht das -t in chat laut mit und hängt ein -t an là.", "Im Französischen sind Konsonanten wie *-t* am Wortende oft stumm; an *là* hängt man nichts an."],
-				["~Sie reimen sich gar nicht, sondern passen nur durch denselben Artikel.", "Sprich beide Zeilen laut: Am Ende hörst du bei beiden denselben Vokal."],
+				["~Sie reimen sich nur auf dem Papier wegen des a – das -t spricht man mit.", "Im Französischen sind Konsonanten wie *-t* am Wortende oft stumm; sprich *chat* laut."],
+				["~Das -t in chat lässt man nur im Reim ausnahmsweise weg, sonst spricht man es.", "Auch außerhalb eines Reims bleibt das *-t* am Ende von *chat* immer stumm."],
 			],
 			"Das *-t* am Ende von *chat* bleibt stumm; darum klingen *chat* und *là* am Zeilenende beide auf /a/ aus und bilden einen Reim.",
 		),
@@ -540,7 +540,7 @@ const accents: StudioLesson = {
 	bonus: [
 		type(
 			"t1",
-			"Schreibe das Wort mit dem richtigen Zeichen: Je parle franc_ais.",
+			"Schreibe das Wort mit dem richtigen Zeichen: *Je parle fran_ais.*",
 			["français"],
 			"In *français* sorgt das *ç* (Cédille) vor *a* für ein scharfes s.",
 		),
@@ -686,10 +686,10 @@ const projet: StudioLesson = {
 		choice(
 			"b1",
 			"Für dein Frankreich-Plakat findest du im Internet einen langen französischen Text mit vielen unbekannten Wörtern. Wie gehst du vor?",
-			"~Du prüfst Datum, Ort und Quelle mit einem Erwachsenen und schreibst wenige eigene, sichere Sätze.",
+			"~Du prüfst Quelle und Datum mit einem Erwachsenen und schreibst wenige eigene, sichere Sätze.",
 			[
-				["~Du kopierst zehn Sätze wörtlich, damit das Plakat länger aussieht.", "Drei eigene, sichere Sätze sind besser als zehn abgeschriebene, die du nicht verstehst."],
-				["~Du schreibst gar keine Quelle dazu, weil der Text ja im Internet steht.", "Gerade bei aktuellen Angaben im Internet musst du Quelle und Datum prüfen und nennen."],
+				["~Du übernimmst zehn schwierige Sätze wörtlich aus dem Text, damit das Plakat länger wirkt.", "Drei eigene, sichere Sätze sind besser als zehn abgeschriebene, die du nicht verstehst."],
+				["~Du lässt Quelle und Datum ganz weg, weil der lange Text ja öffentlich im Internet steht.", "Gerade bei aktuellen Angaben im Internet musst du Quelle und Datum prüfen und nennen."],
 			],
 			"Ein gutes Projekt verbindet geprüfte Angaben (Ort, Datum, Quelle mit einem Erwachsenen) mit kurzen, eigenen Sätzen, die du selbst sicher beherrschst.",
 		),

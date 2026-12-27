@@ -264,11 +264,11 @@ const er: StudioLesson = {
 	],
 	bonus: [
 		tap(
-			"t2",
-			"Welche Formen klingen gleich? Tippe alle drei an.",
+			"b1",
+			"Bei welchen drei Formen bleibt die Verbendung stumm? Tippe alle drei an.",
 			["tu aimes", "nous aimons", "elle aime", "ils aiment", "vous aimez"],
 			[0, 2, 3],
-			"*Tu aimes*, *elle aime* und *ils aiment* klingen gleich, weil *-es*, *-e* und *-ent* am Verb stumm bleiben.",
+			"Bei *tu aimes*, *elle aime* und *ils aiment* bleiben die Verbendungen *-es*, *-e* und *-ent* stumm (nur *-ons* und *-ez* spricht man hörbar).",
 		),
 		choice(
 			"t3",

@@ -124,7 +124,9 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	"f5-sons:t2": (task) => {
 		const tap = task as TapTask;
 		expect(findLesson("f5-sons")!.takeaway).toContain("Nasallaute");
-		const hits = matchingIndices(tap, (seg) => /on/i.test(seg));
+		expect(clean(tap.question)).toContain("/ɔ̃/");
+		// Nasal /ɔ̃/: "on" not followed by a vowel or another n (so "bonne" is excluded).
+		const hits = matchingIndices(tap, (seg) => /on(?![aeiouyéèêàîïôùûün])/i.test(seg));
 		expect(hits).toEqual(tap.answers);
 	},
 	"f5-sons:b1": (task) => {
@@ -201,8 +203,12 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"f5-maison:t1": (task) => {
 		const c = task as ChoiceTask;
-		expect(clean(c.question)).toContain("l’école");
-		expect(onlyOption(c, (o) => o.includes("à l’école"))).toBe(c.answer);
+		// Parse the elided noun (l’<noun>) from the question and verify à does not contract before l’.
+		const noun = /\*l’([a-zàâçéèêëîïôùûüœ]+)\*/i.exec(c.question)?.[1] ?? "";
+		expect(noun).toBeTruthy();
+		expect(
+			onlyOption(c, (o) => new RegExp(`(?:^|\\s)à l’${noun}(?:[\\s.!?]|$)`, "i").test(o)),
+		).toBe(c.answer);
 	},
 	"f5-fiche:t2": (task) => {
 		const t = task as TypeTask;
@@ -214,9 +220,10 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		expect(solves(t, `le ${day}er avril`)).toBe(false);
 	},
 	// verbes.ts
-	"f5-er:t2": (task) => {
+	"f5-er:b1": (task) => {
 		const tap = task as TapTask;
-		// Silent -er endings (-e, -es, -ent) sound identical; -ons and -ez are pronounced.
+		expect(clean(tap.question)).toContain("Verbendung stumm");
+		// Silent -er endings (-e, -es, -ent); audible plural endings (-ons, -ez) are excluded.
 		const hits = matchingIndices(tap, (seg) => /\b\w+(?:e|es|ent)$/.test(seg));
 		expect(hits).toEqual(tap.answers);
 	},
@@ -287,9 +294,18 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"f5-questions:b1": (task) => {
 		const c = task as ChoiceTask;
-		// Question word first, then est-ce que, then subject before verb.
+		expect(clean(c.question)).toContain("est-ce que");
+		expect(clean(c.question)).toContain("wo");
+		const subject = /(?:^|\s)([A-ZÉ][a-zàâçéèê]+)(?=\s)/.exec(
+			clean(c.question).replace(/^Du /, ""),
+		)?.[1];
+		expect(subject).toBeTruthy();
+		// Structure rule: question word Où + est-ce que + nominal subject before verb + ?.
 		expect(
-			onlyOption(c, (o) => /^Où est-ce que Noé habite \?$/.test(o)),
+			onlyOption(
+				c,
+				(o) => new RegExp(`^Où est-ce que ${subject} [a-zàâçéèê]+\\s\\?$`).test(o),
+			),
 		).toBe(c.answer);
 	},
 	"f5-quel:t2": (task) => {
@@ -326,7 +342,12 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"f5-objets:b1": (task) => {
 		const tap = task as TapTask;
-		const hits = matchingIndices(tap, (seg) => /(?:^|\s)à [A-Z]/.test(seg));
+		const cities = new Set(Object.keys(FRANCE_CITIES));
+		// COI = à + person (not a city in FRANCE_CITIES, which with habiter is a place adverbial).
+		const hits = matchingIndices(tap, (seg) => {
+			const target = /(?:^|\s)à ([A-ZÉ][a-zàâçéèê]+)/.exec(seg)?.[1];
+			return Boolean(target && !cities.has(target));
+		});
 		expect(hits).toEqual(tap.answers);
 	},
 	"f5-vouloir-pouvoir:t3": (task) => {
@@ -339,9 +360,24 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 		expect(wrong).toEqual(tap.answers);
 	},
 	// journee.ts
-	"f5-ecole:t1": (task) => {
+	"f5-ecole:b1": (task) => {
 		const tap = task as TapTask;
-		const hits = matchingIndices(tap, (seg) => !/ez$/.test(seg));
+		// Cross-check each infinitive's taught vous-form against the lessons/studio corpus.
+		const corpus = [
+			...LESSONS.flatMap((l) => [l.takeaway, ...l.paragraphs, l.quiz.explanation]),
+			...STUDIO.flatMap((s) =>
+				s.pieces.flatMap((p) =>
+					p.kind === "text" ? [p.text, ...(p.chips ?? []).flat().map((c) => c.text)] : [],
+				),
+			),
+		].join(" ");
+		const vousForm = (inf: string): string => {
+			const stem = inf === "être" ? "êt" : inf === "écrire" ? "écriv" : inf.slice(0, 2);
+			const m = new RegExp(`\\bvous (${stem}[a-zàâçéèê]+)\\b`, "i").exec(corpus);
+			expect(m, `vous-form for ${inf}`).toBeTruthy();
+			return m![1].toLocaleLowerCase("fr");
+		};
+		const hits = matchingIndices(tap, (seg) => !vousForm(seg).endsWith("ez"));
 		expect(hits).toEqual(tap.answers);
 	},
 	"f5-loisirs:t1": (task) => {
@@ -450,65 +486,71 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	// outils.ts
 	"f5-accents:t3": (task) => {
 		const tap = task as TapTask;
-		const wrong = matchingIndices(
-			tap,
-			(seg) => /\bhabite a\b/.test(seg) || /^Ou est\b/.test(seg),
-		);
+		const cities = new Set(Object.keys(FRANCE_CITIES));
+		// General accent grave rules: "a" before a city (preposition à, not verb avoir) or sentence-initial "Ou" in a question (où, not conjunction ou).
+		const wrong = matchingIndices(tap, (seg) => {
+			const afterA = /\ba ([A-ZÉ][a-zàâçéèê]+)/.exec(seg)?.[1];
+			return Boolean((afterA && cities.has(afterA)) || (/^Ou\b/.test(seg) && seg.endsWith("?")));
+		});
 		expect(wrong).toEqual(tap.answers);
 	},
 };
 
 /* ---------- 2. Hand-verified semantic, cultural & pragmatic tasks (43 of 80) ---------- */
 
-const HAND_CHECKED: Record<string, string | number[]> = {
-	"f5-bonjour:t3": "s’il vous plaît",
-	"f5-bonjour:b1": "~unter Freunden – sowohl beim Begrüßen als auch beim Verabschieden",
-	"f5-moi:t2": [1],
-	"f5-moi:b1": "~Vor Vokal oder stummem h wird je zu j’, vor dem Konsonanten m bleibt je.",
-	"f5-articles:t1": "Le chat est noir.",
-	"f5-famille:t1": "~sein Vater oder ihr Vater",
-	"f5-famille:t3": [0, 2],
-	"f5-maison:t3": "de la",
-	"f5-fiche:t1": [1, 3],
-	"f5-etre-avoir:t1": [0, 2],
-	"f5-etre-avoir:t3": "~Wir sind in Marseille.",
-	"f5-re:t2": "Nous attendons Noé.",
-	"f5-negation:t3": "Je n’aime pas les chiens.",
-	"f5-objets:t1": "J’attends le bus.",
-	"f5-vouloir-pouvoir:b1": "Il veut jouer, mais il ne peut pas venir.",
-	"f5-ecole:t3": "à la bibliothèque",
-	"f5-futur:t3": "Nous n’allons pas jouer.",
-	"f5-invitation:t1": [1],
-	"f5-invitation:b1": "quand … parce que",
-	"f5-paris:t1": "~Das geht nicht. Schau in den aktuellen Fahrplan.",
-	"f5-paris:t2": [3],
-	"f5-bretagne:t1": "~Es ist ein bekanntes Gericht, aber nicht jeder isst es ständig.",
-	"f5-bretagne:t2": [0, 2],
-	"f5-voyage:t1": "~zu Bahnsteig 6",
-	"f5-voyage:t2": "sortie",
-	"f5-ecouter-moi:t2": [1],
-	"f5-ecouter-moi:b1": "~weiter zuhören, zuerst Thema und Situation sichern, Einzelheiten erst beim zweiten Hören klären",
-	"f5-ecouter-courses:t1": "5",
-	"f5-ecouter-courses:t3": [0, 2, 4],
-	"f5-affiche:t1": "~um Musik am Freitagabend",
-	"f5-mediation:t1": "~Zu Bahnsteig 3.",
-	"f5-mediation:t2": "combien",
-	"f5-message:t1": [1, 3],
-	"f5-message:t2": "Vous pouvez répéter, s’il vous plaît ?",
-	"f5-fetes:b1": "~Interessiert fragen, welche Feste es feiert – jede Familie hat eigene Bräuche.",
-	"f5-fetes:b2": [0, 3],
-	"f5-comptine:t1": [1],
-	"f5-comptine:b1": "~Das -t am Ende von chat ist stumm – beide Wörter enden hörbar auf /a/.",
-	"f5-lexique:t1": "~abdecken und aus dem Kopf aufsagen",
-	"f5-lexique:t3": [0, 2, 4],
-	"f5-accents:t1": "français",
-	"f5-projet:t1": "~Nein, nicht ohne Erlaubnis.",
-	"f5-projet:b1": "~Du prüfst Datum, Ort und Quelle mit einem Erwachsenen und schreibst wenige eigene, sichere Sätze.",
+type HandEntry =
+	| string
+	| { answers: number[]; texts: string[]; note: string };
+
+const HAND_CHECKED: Record<string, HandEntry> = {
+	"f5-bonjour:t3": "s’il vous plaît", // polite request in shop
+	"f5-bonjour:b1": "~unter Freunden – sowohl beim Begrüßen als auch beim Verabschieden", // register of Salut !
+	"f5-moi:t2": { answers: [1], texts: ["Je suis onze ans."], note: "age uses avoir, not être" },
+	"f5-moi:b1": "~Vor Vokal oder stummem h wird je zu j’, vor dem Konsonanten m bleibt je.", // elision rule
+	"f5-articles:t1": "Le chat est noir.", // definite vs indefinite article in context
+	"f5-famille:t1": "~sein Vater oder ihr Vater", // son depends on noun gender, not owner
+	"f5-famille:t3": { answers: [0, 2], texts: ["Lina et Inès", "Zoé et Nathalie"], note: "female pairs take elles, mixed pairs take ils" },
+	"f5-maison:t3": "de la", // no contraction of de before la
+	"f5-fiche:t1": { answers: [1, 3], texts: ["ma date de naissance", "mon adresse"], note: "private personal data not shared publicly" },
+	"f5-etre-avoir:t1": { answers: [0, 2], texts: ["Nous êtes amis.", "Ils sont dix ans."], note: "wrong verb form / être instead of avoir for age" },
+	"f5-etre-avoir:t3": "~Wir sind in Marseille.", // nous sommes + location
+	"f5-re:t2": "Nous attendons Noé.", // regular -re plural -ons
+	"f5-negation:t3": "Je n’aime pas les chiens.", // elided n’ + definite article preserved after aimer
+	"f5-objets:t1": "J’attends le bus.", // attendre takes direct object (COD)
+	"f5-vouloir-pouvoir:b1": "Il veut jouer, mais il ne peut pas venir.", // vouloir vs negated pouvoir + infinitive
+	"f5-ecole:t3": "à la bibliothèque", // school room semantics
+	"f5-futur:t3": "Nous n’allons pas jouer.", // ne ... pas brackets aller, not infinitive
+	"f5-invitation:t1": { answers: [1], texts: ["Uhrzeit"], note: "missing time in invitation" },
+	"f5-invitation:b1": "Quand … Parce que", // time question (Samedi) vs reason answer (pourquoi)
+	"f5-paris:t1": "~Das geht nicht. Schau in den aktuellen Fahrplan.", // source awareness
+	"f5-paris:t2": { answers: [3], texts: ["Après,"], note: "sequence connector for a day plan" },
+	"f5-bretagne:t1": "~Es ist ein bekanntes Gericht, aber nicht jeder isst es ständig.", // stereotype check
+	"f5-bretagne:t2": { answers: [0, 2], texts: ["À gauche, il y a une maison.", "Le chat est devant la porte."], note: "spatial sentences for picture description" },
+	"f5-voyage:t1": "~zu Bahnsteig 6", // quai vs heure/chambre
+	"f5-voyage:t2": "sortie", // travel sign vocabulary
+	"f5-ecouter-moi:t2": { answers: [1], texts: ["Emma, 11, Nice"], note: "onze = 11, Nice = city" },
+	"f5-ecouter-moi:b1": "~weiterhören, zuerst das Thema sichern und Einzelheiten erst beim zweiten Hören klären", // global-before-detail listening
+	"f5-ecouter-courses:t1": "5", // cinq pommes = 5 apples
+	"f5-ecouter-courses:t3": { answers: [0, 2, 4], texts: ["trois", "un peu de", "beaucoup de"], note: "quantity expressions" },
+	"f5-affiche:t1": "~um Musik am Freitagabend", // poster cues: notes + concert + vendredi 18 h
+	"f5-mediation:t1": "~Zu Bahnsteig 3.", // selective mediation for location question
+	"f5-mediation:t2": "combien", // price question
+	"f5-message:t1": { answers: [1, 3], texts: ["Tag", "Ort"], note: "missing day and place in message" },
+	"f5-message:t2": "Vous pouvez répéter, s’il vous plaît ?", // polite register to teacher
+	"f5-fetes:b1": "~Interessiert fragen, welche Feste es feiert – jede Familie hat eigene Bräuche.", // intercultural respect
+	"f5-fetes:b2": { answers: [0, 3], texts: ["Pour son anniversaire, il a deux gâteaus.", "Pour Noël, je dis : Joyeux anniversaire !"], note: "gâteaux plural + wrong festival wish" },
+	"f5-comptine:t1": { answers: [1], texts: ["Bonjour, les amis."], note: "correct plural article les" },
+	"f5-comptine:b1": "~Das -t am Ende von chat ist stumm – beide Wörter enden hörbar auf /a/.", // silent final -t creates rhyme
+	"f5-lexique:t1": "~abdecken und aus dem Kopf aufsagen", // active recall strategy
+	"f5-lexique:t3": { answers: [0, 2, 4], texts: ["un cahier", "un stylo", "la classe"], note: "school word field" },
+	"f5-accents:t1": "français", // ç before a for soft /s/
+	"f5-projet:t1": "~Nein, nicht ohne Erlaubnis.", // image rights
+	"f5-projet:b1": "~Du prüfst Quelle und Datum mit einem Erwachsenen und schreibst wenige eigene, sichere Sätze.", // source check & own short sentences
 };
 
 /** Exact kept (t1..t3) vs newly written (b1/b2) bonus IDs across all 40 lessons. */
-const KEPT_COUNT = 66;
-const NEW_COUNT = 14;
+const KEPT_COUNT = 64;
+const NEW_COUNT = 16;
 
 describe("bonus tasks: quality rules and independent verification", () => {
 	it("gives every lesson exactly two bonus tasks without tips and pins kept vs new IDs", () => {
@@ -596,7 +638,7 @@ describe("bonus tasks: quality rules and independent verification", () => {
 		const newTaps = allBonus.filter(
 			({ task }) => task.id.startsWith("b") && task.kind === "tap",
 		);
-		expect(newTaps).toHaveLength(3);
+		expect(newTaps).toHaveLength(5);
 		const pairs = newTaps.map(({ task }) => (task as TapTask).answers.join(","));
 		expect(new Set(pairs).size).toBe(newTaps.length);
 	});
@@ -637,8 +679,12 @@ describe("bonus tasks: quality rules and independent verification", () => {
 		({ key, task }) => {
 			const expected = HAND_CHECKED[key];
 			if (task.kind === "choice") expect(task.answer).toBe(expected);
-			else if (task.kind === "tap") expect(task.answers).toEqual(expected);
-			else expect(task.answers).toContain(expected);
+			else if (task.kind === "tap") {
+				const entry = expected as { answers: number[]; texts: string[]; note: string };
+				expect(entry.note.length).toBeGreaterThan(5);
+				expect(task.answers).toEqual(entry.answers);
+				expect(task.answers.map((i) => clean(task.segments[i]))).toEqual(entry.texts);
+			} else expect(task.answers).toContain(expected);
 		},
 	);
 });
@@ -780,6 +826,35 @@ describe("legacy progress protection (AGENTS.md section 3)", () => {
 			bonusKey(lesson.id, "t1"),
 			bonusKey(lesson.id, "t2"),
 		]);
+	});
+
+	it("never migrates a synthetic :2:b1 key into :bonus:b1", () => {
+		const lesson = samples[4]; // f5-fetes (b1, b2)
+		const p = parseProgress(
+			JSON.stringify({
+				...freshProgress(),
+				solved: [solvedKey(lesson.id, 2, "b1")],
+			}),
+		);
+		expect(p.solved).toEqual([]);
+		expect(pageSolved(p, lesson, bonusPages(lesson)[0])).toBe(false);
+	});
+
+	it("migrates raw :2: keys in both resetAt branches of mergeProgress", () => {
+		const lesson = samples[0]; // f5-france
+		const newer = {
+			...freshProgress(),
+			resetAt: 200,
+			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+			solved: [solvedKey(lesson.id, 2, "t1"), solvedKey(lesson.id, 2, "t3")],
+		};
+		const older = { ...freshProgress(), resetAt: 100 };
+		const fromStored = mergeProgress(newer, older, freshProgress());
+		expect(fromStored.solved).toEqual([bonusKey(lesson.id, "t1")]);
+		expect(tasksSolved(fromStored, lesson)).toBe(false);
+		const fromOwn = mergeProgress(older, newer, freshProgress());
+		expect(fromOwn.solved).toEqual([bonusKey(lesson.id, "t1")]);
+		expect(tasksSolved(fromOwn, lesson)).toBe(false);
 	});
 
 	it("opens legacy &level=1 and &level=2 links cleanly", () => {

@@ -127,10 +127,10 @@ const ecouterMoi: StudioLesson = {
 		choice(
 			"b1",
 			"Du hörst einen neuen Hörtext zum ersten Mal und verstehst zwei Wörter nicht. Wie gehst du nach der Hörstrategie vor?",
-			"~weiter zuhören, zuerst Thema und Situation sichern, Einzelheiten erst beim zweiten Hören klären",
+			"~weiterhören, zuerst das Thema sichern und Einzelheiten erst beim zweiten Hören klären",
 			[
-				["~sofort stoppen und die unbekannten Wörter im Wörterbuch nachschlagen", "Wenn du sofort abbrichst, verpasst du den Zusammenhang – vieles klärt sich aus dem Rest."],
-				["~versuchen, jeden Satz Wort für Wort mitzuschreiben", "Beim ersten Hören reichen kurze Stichwörter; ganze Sätze sind zu langsam."],
+				["~sofort stoppen und die zwei unbekannten Wörter zuerst im Wörterbuch nachschlagen", "Wenn du sofort abbrichst, verpasst du den Zusammenhang – vieles klärt sich aus dem Rest."],
+				["~beim ersten Hören sofort versuchen, jeden Satz vollständig Wort für Wort mitzuschreiben", "Beim ersten Hören geht es um den groben Überblick; Einzelheiten notierst du erst beim zweiten Hören."],
 			],
 			"Beim ersten Hören sicherst du zuerst den Überblick (Wer spricht? Worum geht es?), ohne dich an einzelnen Wörtern festzuhalten; beim zweiten Hören folgen Stichwörter zu den Einzelheiten.",
 		),
@@ -391,7 +391,7 @@ const affiche: StudioLesson = {
 				["~um Sport am Freitag", "Noten und *concert* zeigen ein anderes Thema."],
 				["~um Musik am Samstag", "*Vendredi* ist Freitag."],
 			],
-			"Das Bild mit Noten und *concert* verweisen auf Musik; *vendredi, 18 h* bedeutet Freitagabend.",
+			"Das Bild mit Noten und das Wort *concert* verweisen auf Musik; *vendredi, 18 h* bedeutet Freitagabend.",
 		),
 		type(
 			"t2",
@@ -525,7 +525,7 @@ const mediation: StudioLesson = {
 		),
 		type(
 			"t2",
-			"Ben sagt: „Frag bitte, was das kostet.“ Ergänze: C’est ___ ?",
+			"Ben sagt: „Frag bitte, was das kostet.“ Ergänze: *C’est ___ ?*",
 			["combien"],
 			"*C’est combien ?* fragt kurz und klar nach dem Preis.",
 		),
@@ -659,7 +659,7 @@ const message: StudioLesson = {
 			"*Salut, Léo ! Le club commence à seize heures. À bientôt !* Was fehlt noch?",
 			["~Uhrzeit", "~Tag", "~Gruß", "~Ort"],
 			[1, 3],
-			"In der Nachricht fehlen *Tag* und *Ort*: Léo kennt zwar Uhrzeit und Gruß, weiß aber weder, an welchem Tag noch wo der Club stattfindet.",
+			"In der Nachricht fehlen Tag und Ort: Léo kennt zwar Uhrzeit und Gruß, weiß aber weder, an welchem Tag noch wo der Club stattfindet.",
 		),
 		choice(
 			"t2",

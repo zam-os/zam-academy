@@ -299,6 +299,48 @@ describe("Actual page event handlers", () => {
 		expect(app.get("#comparison").innerHTML).toBe("");
 		expect(app.get("#writing-status").textContent).toContain("anderen Tab");
 	});
+	it("syncs the voluntary second text across tabs and opens it when updated remotely", async () => {
+		const lesson = lessonOf("f5-message");
+		const app = await openApp(at(lesson, "show"));
+		expect(app.get("#second-text").open).toBe(false);
+		const key2 = writingKey(lesson.id, 2);
+		const remote = app.read();
+		remote.drafts[key2] = "Bonjour, Madame. Le club commence à seize heures.";
+		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		expect(app.get("#second-text").open).toBe(true);
+		expect(app.get("#draft-2").value).toBe(remote.drafts[key2]);
+		expect(app.get("#comparison-2").innerHTML).toBe("");
+		expect(app.get("#writing-status-2").textContent).toContain("anderen Tab");
+	});
+	it("hides the diary page immediately when editing a confirmed text on an ownText lesson", async () => {
+		const lesson = lessonOf("f5-message");
+		const initial = freshProgress();
+		initial.goals = [1, 2, 3].map((g) => `${lesson.id}:${g}`);
+		initial.quizDone = [lesson.id];
+		initial.practiceDone = [lesson.id];
+		const key = writingKey(lesson.id, 1);
+		initial.drafts[key] = lesson.tasks[1].model;
+		initial.writingDone = [key];
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(app.all(".diary-page")).toHaveLength(1);
+		app.get("#draft").enter(`${lesson.tasks[1].model} Merci !`);
+		await app.settled();
+		expect(app.all(".diary-page")).toHaveLength(0);
+		expect(app.read().writingDone).not.toContain(key);
+	});
+	it("opens legacy &level=1 and &level=2 links on live hashchange and strips the level parameter", async () => {
+		const app = await openApp("");
+		for (const level of ["1", "2"]) {
+			app.url.hash = `#lesson=f5-france&level=${level}&step=practice`;
+			window.dispatchEvent(new Event("hashchange"));
+			await app.settled();
+			expect(app.get("h1").textContent).toBe("La France sur la carte");
+			expect(app.url.hash).not.toContain("level=");
+		}
+	});
 	it("resets open lesson cleanly when another tab triggers a confirmed reset", async () => {
 		const lesson = LESSONS[0];
 		const initial = freshProgress();
