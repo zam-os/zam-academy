@@ -14,7 +14,18 @@ import {
 } from "../scenes/archiv";
 import { filmSet } from "../scenes/film";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, tap, tune } from "./make";
+import {
+	c,
+	choice,
+	mark,
+	mixer,
+	order,
+	place,
+	spot,
+	tap,
+	tune,
+	write,
+} from "./make";
 
 const lesespuren: StudioLesson = {
 	id: "d5-lesespuren",
@@ -137,41 +148,37 @@ const lesespuren: StudioLesson = {
 		"Stell zwei Fragen: Eine beantwortet der Aushang, die andere nicht.",
 	],
 	starts: ["Dienstag: …", "Mittwoch: …", "Donnerstag: …"],
-	practice: {
-		1: [
-			tap(
-				"where",
-				"Welche Stelle beantwortet die Frage „Wo gebe ich mein Buch ab?“",
-				["Dienstag:", "Bücher", "in der Aula", "abgeben."],
-				[2],
-				"„Wo“ fragt nach dem Ort. Der Ort ist die Aula.",
-				"Such einen Ort, keinen Tag.",
-			),
-		],
-		2: [
-			choice(
-				"arrow",
-				"„Der Igel sucht im Herbst einen Laubhaufen. Dort schläft er bis zum Frühling. Dann geht er wieder auf Futtersuche.“ Welche Lesespur passt?",
-				"Laubhaufen suchen → schlafen → Futter suchen",
-				["schlafen → Laubhaufen suchen → Futter suchen", "Futter suchen → schlafen → Laubhaufen suchen"],
-				"Die Wörter „im Herbst“, „bis zum Frühling“ und „dann“ geben die Reihenfolge vor.",
-			),
-			choice(
-				"word",
-				"„Der Bach war versiegt. Wir liefen trocken über die Steine.“ Was heißt „versiegt“?",
-				"Er führte kein Wasser mehr.",
-				["Er war sehr laut.", "Er war zugefroren."],
-				"„Trocken über die Steine“ verrät es: Da ist kein Wasser mehr.",
-			),
-			tap(
-				"open",
-				"„Am Freitag zeigt die Klasse 5b ihr Theaterstück.“ Welche zwei Fragen bleiben offen?",
-				["Welche Klasse spielt?", "Um wie viel Uhr geht es los?", "An welchem Tag ist es?", "Was kostet der Eintritt?"],
-				[1, 3],
-				"Klasse und Tag stehen im Satz. Uhrzeit und Eintritt fehlen.",
-			),
-		],
-	},
+	own: tap(
+		"where",
+		"Welche Stelle beantwortet die Frage „Wo gebe ich mein Buch ab?“",
+		["Dienstag:", "Bücher", "in der Aula", "abgeben."],
+		[2],
+		"„Wo“ fragt nach dem Ort. Der Ort ist die Aula.",
+		"Such einen Ort, keinen Tag.",
+	),
+	bonus: [
+		choice(
+			"dry",
+			"„Der Bach war versiegt. Der Boden darin war staubig und rissig.“\nWas heißt „versiegt“?",
+			"Er führte kein Wasser mehr.",
+			["Er war zugefroren.", "Er war schmutziger als sonst."],
+			"Staubig und rissig wird der Boden nur ohne Wasser. Bei Frost wäre dort Eis, und schmutziges Wasser wäre immer noch nass.",
+			"Lies den zweiten Satz genau. Wie fühlt sich der Boden an?",
+		),
+		tap(
+			"open",
+			"„Am Freitag zeigt die Klasse 5b ihr Theaterstück.“\nWelche zwei Fragen bleiben offen?",
+			[
+				"Welche Klasse spielt?",
+				"Um wie viel Uhr geht es los?",
+				"An welchem Tag ist es?",
+				"Was kostet der Eintritt?",
+			],
+			[1, 3],
+			"Uhrzeit und Eintritt fehlen. Klasse und Tag stehen im Satz: die 5b, am Freitag.",
+			"Leg den Finger auf die Stelle, die antwortet. Bei zwei Fragen gibt es keine.",
+		),
+	],
 };
 
 const textsorten: StudioLesson = {
@@ -297,41 +304,40 @@ const textsorten: StudioLesson = {
 		"Schreib über die Krähe zweimal: als Fabel und fürs Tierlexikon.",
 	],
 	starts: ["Text A ist …", "Das erkenne ich an …"],
-	practice: {
-		1: [
-			choice(
-				"lesson",
-				"Die Krähe prahlt und verliert ihr Futter. Welche Lehre passt?",
-				"Wer nur mit sich angibt, übersieht leicht etwas Wichtiges.",
-				["Krähen fressen gern Nüsse.", "Füchse können nicht fliegen."],
-				"Eine Lehre gilt auch für Menschen. Die beiden anderen Sätze sind Sachinformationen.",
-				"Welcher Satz könnte auch einem Menschen helfen?",
-			),
-		],
-		2: [
-			choice(
-				"both",
-				"Welcher Satz über einen Igel gehört in einen Sachtext?",
-				"Igel suchen ihre Nahrung meistens nachts.",
-				["Der Igel schwor, nie wieder zu lügen.", "Der Igel öffnete die goldene Tür."],
-				"Nur dieser Satz informiert über wirkliche Igel.",
-			),
-			tap(
-				"tale",
-				"Welche zwei Stellen sprechen für ein Märchen?",
-				["Ein Mädchen ging in den Wald.", "Der Brunnen flüsterte ihren Namen.", "Es war kühl.", "Drei Prüfungen musste sie bestehen."],
-				[1, 3],
-				"Ein flüsternder Brunnen ist ein Wunder, und Prüfungen sind typisch für Märchen.",
-			),
-			choice(
-				"poem",
-				"„Regen auf dem Dach. / Ich zähle Tropfen / bis zum Schlaf.“ Ist das ein Gedicht?",
-				"Ja, es hat Verse und ein Bild, auch ohne Reim.",
-				["Nein, denn es reimt sich nicht.", "Nein, denn es ist zu kurz."],
-				"Ein Reim ist möglich, aber nicht nötig. Auch kurze Gedichte sind Gedichte.",
-			),
-		],
-	},
+	own: choice(
+		"lesson",
+		"Die Krähe prahlt und verliert ihr Futter. Welche Lehre passt?",
+		"Wer nur mit sich angibt, übersieht leicht etwas Wichtiges.",
+		["Krähen fressen gern Nüsse.", "Füchse können nicht fliegen."],
+		"Eine Lehre gilt auch für Menschen. Die beiden anderen Sätze sind Sachinformationen.",
+		"Welcher Satz könnte auch einem Menschen helfen?",
+	),
+	bonus: [
+		tap(
+			"strays",
+			"In einen Sachtext über Füchse sind zwei Sätze aus einer Fabel geraten. Welche?",
+			[
+				"Füchse fressen Mäuse und Beeren.",
+				"„Ich bin klüger als ihr alle“, sagte der Fuchs.",
+				"Ihre Jungen kommen im Frühjahr zur Welt.",
+				"Da schämte sich der Fuchs und teilte seine Beute.",
+			],
+			[1, 3],
+			"Ein Fuchs, der prahlt oder sich schämt, verhält sich wie ein Mensch. Das gehört in eine Fabel. Nahrung und Junge beschreiben wirkliche Füchse.",
+			"Wo benimmt sich der Fuchs wie ein Mensch?",
+		),
+		choice(
+			"stag",
+			"„Ein sprechender Hirsch gab der Müllerstochter drei Aufgaben. Als sie alle gelöst hatte, wurde er ein Prinz.“\nWarum ist das eher ein Märchen als eine Fabel?",
+			"Es gibt Prüfungen und eine Verwandlung.",
+			[
+				"Ein Tier spricht, und das gibt es nur im Märchen.",
+				"In einer Fabel kommen nie Menschen vor.",
+			],
+			"Prüfungen und Wunder wie die Verwandlung sind typisch für Märchen. Auch in Fabeln sprechen Tiere, und Menschen können dort ebenfalls vorkommen.",
+			"Welche Merkmale von Märchen kennst du? Such zwei davon im Text.",
+		),
+	],
 };
 
 const klang: StudioLesson = {
@@ -495,41 +501,34 @@ const klang: StudioLesson = {
 		"Schreib zwei Verse über Regen, mit einem Geräuschwort.",
 	],
 	starts: ["Es reimen sich …", "Das Bild „…“ wirkt …"],
-	practice: {
-		1: [
-			tap(
-				"verse",
-				"„Klack! Ein Kiesel springt und lacht, / dann wird es still in dieser Nacht.“ Tippe die zwei Reimwörter an.",
-				["Klack", "lacht", "still", "Nacht"],
-				[1, 3],
-				"„lacht“ und „Nacht“ klingen vom a an gleich.",
-				"Schau auf die letzten Wörter der beiden Verse.",
-			),
-		],
-		2: [
-			choice(
-				"image",
-				"„Der Wind klopft ans Fenster und will herein.“ Was macht das Bild mit dem Wind?",
-				"Es lässt ihn wie einen Menschen handeln.",
-				["Es nennt seine genaue Geschwindigkeit.", "Es macht ihn zu einem Reimwort."],
-				"Klopfen und hineinwollen, das tun sonst Menschen.",
-			),
-			tap(
-				"sound",
-				"Welche zwei Wörter sind lautmalerisch?",
-				["summen", "blau", "zischen", "Tisch"],
-				[0, 2],
-				"„summen“ klingt wie eine Biene, „zischen“ wie heißer Dampf.",
-			),
-			choice(
-				"effect",
-				"„Alles schläft. / Rumms! / Alles wach.“ Wie wirkt das Wort „Rumms“?",
-				"Es schreckt auf, weil es zuvor ganz ruhig war.",
-				["Es beruhigt.", "Es sorgt für einen Reim."],
-				"Der Gegensatz macht die Wirkung: erst Stille, dann ein lautes Geräusch.",
-			),
-		],
-	},
+	own: tap(
+		"verse",
+		"„Klack! Ein Kiesel springt und lacht, / dann wird es still in dieser Nacht.“ Tippe die zwei Reimwörter an.",
+		["Klack", "lacht", "still", "Nacht"],
+		[1, 3],
+		"„lacht“ und „Nacht“ klingen vom a an gleich.",
+		"Schau auf die letzten Wörter der beiden Verse.",
+	),
+	bonus: [
+		write(
+			"rhyme",
+			"„Der Regen trommelt auf das Dach.\nKein Kind schläft ein, sie sind noch …“\nWelches Reimwort fehlt?",
+			["wach"],
+			"„Wach“ reimt sich auf „Dach“ und passt zum Sinn: Wer nicht schläft, ist wach.",
+			"Das Wort reimt sich auf „Dach“ und ist das Gegenteil von „schlafend“.",
+		),
+		choice(
+			"effect",
+			"„Alles schläft.\nRumms!\nAlles wach.“\nWie wirkt das Wort „Rumms“?",
+			"Es schreckt auf, weil es zuvor ganz ruhig war.",
+			[
+				"Es beruhigt, weil es allein in einer Zeile steht.",
+				"Es macht die Strophe rund, weil es sich reimt.",
+			],
+			"Der Gegensatz macht die Wirkung: erst Stille, dann ein lautes Geräusch. „Rumms“ reimt sich hier auf kein anderes Wort.",
+			"Lies die drei Zeilen laut. Was passiert bei „Rumms“?",
+		),
+	],
 };
 
 const lesetagebuch: StudioLesson = {
@@ -659,41 +658,35 @@ const lesetagebuch: StudioLesson = {
 		"Wähl ein Buch und plane eine Vorstellung von einer Minute.",
 	],
 	starts: ["Ich frage mich, ob …", "Ich lese weiter, weil …"],
-	practice: {
-		1: [
-			tap(
-				"own",
-				"Tippe die zwei Sätze an, die einen Eindruck zeigen.",
-				["Ich musste laut lachen.", "Der Hund bellt.", "Das Kapitel war mir zu lang.", "Amira geht in den Garten."],
-				[0, 2],
-				"Lachen und „zu lang“ sagen etwas über dich als Leserin oder Leser.",
-				"In welchen Sätzen geht es um dich?",
-			),
-		],
-		2: [
-			choice(
-				"recommend",
-				"Welche Empfehlung ist gut begründet?",
-				"„Lies es, wenn du Tiere magst. Im ersten Kapitel wartet Amira eine Stunde neben dem Hund.“",
-				["„Lies es, es ist einfach super.“", "„Lies es, es hat 180 Seiten.“"],
-				"Die Stelle zeigt, warum das Buch zu Tierfreunden passt.",
-			),
-			choice(
-				"choose",
-				"Du magst kurze, lustige Texte. Wie prüfst du, ob ein Buch passt?",
-				"Ich lese den Klappentext und eine Seite Probe.",
-				["Ich nehme das Buch mit dem schönsten Umschlag.", "Ich zähle die Bilder."],
-				"Erst beim Lesen merkst du, wie erzählt wird und ob es dich zum Lachen bringt.",
-			),
-			choice(
-				"entry",
-				"„Kapitel 3 war spannend.“ Was fehlt diesem Eintrag?",
-				"das Ereignis, das spannend war",
-				["die Farbe des Umschlags", "die Meinung eines anderen Kindes"],
-				"Ohne das Ereignis weißt du später nicht mehr, was dich gefesselt hat.",
-			),
-		],
-	},
+	own: tap(
+		"own",
+		"Tippe die zwei Sätze an, die einen Eindruck zeigen.",
+		["Ich musste laut lachen.", "Der Hund bellt.", "Das Kapitel war mir zu lang.", "Amira geht in den Garten."],
+		[0, 2],
+		"Lachen und „zu lang“ sagen etwas über dich als Leserin oder Leser.",
+		"In welchen Sätzen geht es um dich?",
+	),
+	bonus: [
+		choice(
+			"recommend",
+			"Welche Empfehlung ist gut begründet?",
+			"„Lies es, wenn du Tiere magst. Im ersten Kapitel wartet Amira eine Stunde neben dem Hund.“",
+			[
+				"„Lies es, wenn du Tiere magst. Ich finde das Buch einfach super, und meine Schwester auch.“",
+				"„Lies es, denn am Ende bleibt der Hund für immer bei Amira.“",
+			],
+			"Das Beispiel aus dem ersten Kapitel zeigt, warum das Buch zu Tierfreunden passt. „Einfach super“ ist kein Beispiel, und das Ende verrätst du nicht.",
+			"Eine gute Empfehlung nennt ein Beispiel und verrät nicht das Ende.",
+		),
+		choice(
+			"missing",
+			"„Kapitel 3: Ich war richtig aufgeregt, weil es so spannend war.“\nWas fehlt diesem Eintrag?",
+			"das Ereignis, das spannend war",
+			["die Fundstelle, also das Kapitel", "der eigene Eindruck beim Lesen"],
+			"Ohne das Ereignis weißt du später nicht mehr, was dich gefesselt hat. Die Fundstelle „Kapitel 3“ und dein Eindruck stehen schon da.",
+			"Such im Eintrag: Fundstelle, Ereignis, Eindruck. Was findest du nicht?",
+		),
+	],
 };
 
 const sachtext: StudioLesson = {
@@ -833,41 +826,40 @@ const sachtext: StudioLesson = {
 		"Schreib zwei Plakatsätze: Einer informiert, einer fordert auf.",
 	],
 	starts: ["Zuerst …", "Dann …", "[Abgabe] → [Auswahl]"],
-	practice: {
-		1: [
-			choice(
-				"fun",
-				"„Wenigstens spare ich mir damit die Hanteln.“ Wozu steht der Satz in der Schülerzeitung?",
-				"Er soll zum Schmunzeln bringen.",
-				["Er soll Hanteln verkaufen.", "Er soll den Termin ändern."],
-				"Ein Buch mit 400 Seiten ist schwer. Aus dieser Übertreibung entsteht der Witz.",
-				"Stell dir vor, wie jemand mit dem dicken Buch turnt.",
-			),
-		],
-		2: [
-			tap(
-				"table",
-				"Plan: Montag – Chor – Raum 3. Mittwoch – Theater – Aula. Welche zwei Aussagen stimmen?",
-				["Der Chor singt in Raum 3.", "Das Theater ist am Montag.", "Am Mittwoch ist die Aula belegt.", "Der Chor singt in der Aula."],
-				[0, 2],
-				"Lies jede Zeile für sich: Chor, Montag, Raum 3. Theater, Mittwoch, Aula.",
-			),
-			choice(
-				"purpose",
-				"„Unser Pausenhof hat nur eine einzige Bank. Das reicht nicht für 300 Kinder.“ Welche Absicht hat der Text?",
-				"Er kritisiert etwas und nennt einen Grund.",
-				["Er lädt zu einem Fest ein.", "Er erzählt eine lustige Geschichte."],
-				"„Das reicht nicht“ zeigt die Kritik. Die Zahlen begründen sie.",
-			),
-			choice(
-				"turn",
-				"„Der Büchertausch ist am Dienstag.“ Wie wird daraus eine Aufforderung?",
-				"„Komm am Dienstag und tausch dein Buch!“",
-				["„Am Dienstag findet der Büchertausch statt.“", "„War der Büchertausch am Dienstag?“"],
-				"„Komm“ und „tausch“ sprechen dich direkt an.",
-			),
-		],
-	},
+	own: choice(
+		"fun",
+		"„Wenigstens spare ich mir damit die Hanteln.“ Wozu steht der Satz in der Schülerzeitung?",
+		"Er soll zum Schmunzeln bringen.",
+		["Er soll Hanteln verkaufen.", "Er soll den Termin ändern."],
+		"Ein Buch mit 400 Seiten ist schwer. Aus dieser Übertreibung entsteht der Witz.",
+		"Stell dir vor, wie jemand mit dem dicken Buch turnt.",
+	),
+	bonus: [
+		tap(
+			"rows",
+			"Montag – Chor – Raum 3 – 14 Uhr\nMittwoch – Theater – Aula – 15 Uhr\nDonnerstag – Schach – Raum 3 – 15 Uhr\nWelche zwei Aussagen stimmen?",
+			[
+				"Raum 3 wird an zwei Tagen gebraucht.",
+				"Chor und Schach beginnen zur gleichen Zeit.",
+				"Theater und Schach beginnen zur gleichen Zeit.",
+				"Am Donnerstag ist die Aula belegt.",
+			],
+			[0, 2],
+			"Raum 3 steht bei Montag und bei Donnerstag. Theater und Schach beginnen beide um 15 Uhr, der Chor schon um 14 Uhr. Die Aula ist am Mittwoch belegt.",
+			"Vergleiche die Zeilen miteinander: zuerst die Räume, dann die Uhrzeiten.",
+		),
+		choice(
+			"purpose",
+			"„Unser Pausenhof hat nur eine einzige Bank. Das reicht nicht für 300 Kinder.“\nWelche Absicht hat der Text?",
+			"Er kritisiert etwas und nennt einen Grund.",
+			[
+				"Er informiert nur darüber, wie viele Bänke es gibt.",
+				"Er fordert alle auf, eine Bank zu bauen.",
+			],
+			"„Das reicht nicht“ zeigt die Kritik, und die Zahlen begründen sie. Eine Aufforderung wie „Baut mit!“ steht nicht da.",
+			"Achte auf „nur“ und „reicht nicht“.",
+		),
+	],
 };
 
 const medienwahl: StudioLesson = {
@@ -1003,41 +995,38 @@ const medienwahl: StudioLesson = {
 		"Schau auf deinen Medientag: Wozu, wie lange, wie geht es dir danach?",
 	],
 	starts: ["Ich wähle …", "Das Angebot passt, weil …"],
-	practice: {
-		1: [
-			tap(
-				"criteria",
-				"Welche zwei Angaben helfen dir, wenn du nur 20 Minuten Zeit hast?",
-				["Dauer", "Farbe des Covers", "Beginn", "Name des Senders"],
-				[0, 2],
-				"Dauer und Beginn zeigen, ob das Angebot in deine Zeit passt.",
-				"Es geht um die Zeit.",
-			),
-		],
-		2: [
-			choice(
-				"trailer",
-				"Ein Trailer zeigt nur Explosionen. Im Film geht es um eine Freundschaft. Was lernst du daraus?",
-				"Ein Trailer zeigt ausgewählte Stellen und nicht den ganzen Film.",
-				["Trailer zeigen immer das Ende.", "Filme über Freundschaft sind langweilig."],
-				"Der Trailer soll Lust machen. Eine Inhaltsangabe sagt dir mehr.",
-			),
-			choice(
-				"small",
-				"Deine Schwester ist sechs und mag Tiere. Was schlägst du ihr vor?",
-				"die Zeitschrift gemeinsam ansehen",
-				["das Interview ab 9 Jahren allein hören", "ein Lexikon für Erwachsene"],
-				"Bilder helfen ihr beim Verstehen, und du kannst ihr vorlesen.",
-			),
-			choice(
-				"effect",
-				"„Ich wollte nur kurz schauen, und plötzlich war eine Stunde um.“ Was nimmst du dir für morgen vor?",
-				"Ich lege vorher fest, was ich ansehe und wann Schluss ist.",
-				["Ich schaue morgen einfach schneller.", "Ich schalte den Ton ab."],
-				"Mit einem Ziel und einem Ende entscheidest du selbst.",
-			),
-		],
-	},
+	own: tap(
+		"criteria",
+		"Welche zwei Angaben helfen dir, wenn du nur 20 Minuten Zeit hast?",
+		["Dauer", "Farbe des Covers", "Beginn", "Name des Senders"],
+		[0, 2],
+		"Dauer und Beginn zeigen, ob das Angebot in deine Zeit passt.",
+		"Es geht um die Zeit.",
+	),
+	bonus: [
+		choice(
+			"bedtime",
+			"Deine Schwester ist sechs, mag Tiere und geht um halb acht ins Bett. Was schlägst du für heute Abend vor?",
+			"die Zeitschrift mit Bildern und Quiz",
+			[
+				"den Film ab 6 Jahren, Beginn 19 Uhr, Dauer 65 Minuten",
+				"das Interview ab 9 Jahren, Dauer 7 Minuten",
+			],
+			"Die Zeitschrift könnt ihr vor dem Schlafen ansehen. Der Film endet erst um 20:05 Uhr, und das Interview ist für ältere Kinder gemacht.",
+			"Prüfe bei jedem Angebot zwei Dinge: das Alter und das Ende.",
+		),
+		choice(
+			"trailer",
+			"Ein Trailer zeigt nur Explosionen. Im Film geht es um eine Freundschaft. Was lernst du daraus?",
+			"Ein Trailer zeigt ausgewählte Stellen und nicht den ganzen Film.",
+			[
+				"Ein Trailer fasst immer die ganze Handlung vom Anfang bis zum Ende zusammen.",
+				"Ein Film mit Explosionen kann nicht von Freundschaft handeln.",
+			],
+			"Der Trailer soll Lust machen und zeigt nur ausgesuchte Stellen. Worum es geht, sagt dir eher eine Inhaltsangabe.",
+			"Wozu wird ein Trailer gemacht?",
+		),
+	],
 };
 
 const recherche: StudioLesson = {
@@ -1169,48 +1158,38 @@ const recherche: StudioLesson = {
 		"Welche Igelarten leben hier? Plane deine Suche.",
 	],
 	starts: ["Am Samstag …", "Das steht auf …"],
-	practice: {
-		1: [
-			tap(
-				"date",
-				"Welche zwei Angaben brauchst du, um einen Treffer zu prüfen?",
-				["wer ihn geschrieben hat", "wie bunt die Seite ist", "von wann er ist", "wie lang er ist"],
-				[0, 2],
-				"Verfasser und Datum zeigen, ob du der Angabe trauen kannst.",
-				"Denk an die beiden Prüffragen.",
-			),
-		],
-		2: [
-			choice(
-				"conflict",
-				"Zwei Seiten nennen verschiedene Zeiten für das Schulfest: der Elternbrief von gestern und ein Beitrag aus dem letzten Jahr. Was gilt?",
-				"der Elternbrief, denn er ist aktuell und kommt von der Schule",
-				["der ältere Beitrag, denn er stand zuerst da", "die Zeit genau in der Mitte"],
-				"Neuer und zuständig: Beides spricht für den Elternbrief.",
-			),
-			choice(
-				"igel",
-				"„Welche Igelart lebt bei uns?“ Wo fängst du in der Bücherei an?",
-				"im Tierlexikon unter „Igel“",
-				["in einem Märchenbuch mit einem Igel", "in der Zeitung von heute"],
-				"Ein Lexikon informiert über wirkliche Tiere und ist nach Stichwörtern geordnet.",
-			),
-			tap(
-				"keywords",
-				"„Wie alt kann eine Schildkröte werden?“ Welche zwei Suchwörter nimmst du?",
-				["Schildkröte", "kann", "Alter", "eine"],
-				[0, 2],
-				"Tier und Thema reichen. „kann“ und „eine“ stehen in fast jedem Text.",
-			),
-			choice(
-				"signature",
-				"Im Katalog steht bei einem Igelbuch die Signatur „Tie 4 IGE“. Was sagt sie dir?",
-				"in welchem Regal das Buch steht",
-				["auf welcher Seite die Igel vorkommen", "wie viele Igelarten es gibt"],
-				"Die Signatur führt dich zum Regal. Seitenzahlen stehen erst im Buch.",
-			),
-		],
-	},
+	own: tap(
+		"date",
+		"Welche zwei Angaben brauchst du, um einen Treffer zu prüfen?",
+		["wer ihn geschrieben hat", "wie bunt die Seite ist", "von wann er ist", "wie lang er ist"],
+		[0, 2],
+		"Verfasser und Datum zeigen, ob du der Angabe trauen kannst.",
+		"Denk an die beiden Prüffragen.",
+	),
+	bonus: [
+		choice(
+			"three",
+			"Wann beginnt das Schulfest? Du findest drei Angaben. Worauf verlässt du dich?",
+			"Elternbrief der Schule von gestern: 15 Uhr",
+			[
+				"Internetseite der Schule vom letzten Jahr: 14 Uhr",
+				"Klassenchat von heute: „Ich glaube, um 16 Uhr.“",
+			],
+			"Der Elternbrief ist neu und kommt von der Schule. Die Internetseite ist veraltet, und im Chat vermutet nur jemand etwas.",
+			"Stell beide Prüffragen: Wer sagt das? Und von wann ist es?",
+		),
+		choice(
+			"trace",
+			"Du hast im Lexikon etwas über Igel gefunden. Mit welcher Notiz können andere die Stelle nachprüfen?",
+			"„Das große Tierlexikon“, Seite 42, Stichwort „Igel“",
+			[
+				"ein dickes Buch über Tiere, Stadtbücherei, zweites Regal",
+				"Tierlexikon, hat viele Fotos",
+			],
+			"Mit Titel, Seite und Stichwort findet jeder die Stelle wieder. In einem Regal stehen viele dicke Bücher, und Lexika mit Fotos gibt es viele.",
+			"Stell dir vor, du sollst die Stelle in fünf Minuten wiederfinden.",
+		),
+	],
 };
 
 const film: StudioLesson = {
@@ -1349,41 +1328,39 @@ const film: StudioLesson = {
 		"Plane zwei Bilder für eine lustige Türszene.",
 	],
 	starts: ["Bild A wirkt …", "Bild B wirkt …"],
-	practice: {
-		1: [
-			tap(
-				"calm",
-				"Welche zwei Mittel lassen eine Szene eher friedlich wirken?",
-				["Vogelstimmen", "lautes Knarren", "helles Licht", "viele schnelle Schnitte"],
-				[0, 2],
-				"Vogelstimmen und helles Licht wirken oft ruhig. Knarren und schnelle Schnitte machen eher unruhig.",
-				"Denk an einen sonnigen Morgen im Garten.",
-			),
-		],
-		2: [
-			choice(
-				"explain",
-				"Welche Erklärung nennt Mittel, Stelle und Wirkung?",
-				"„Als die Tür aufgeht, wird es ganz still. Das macht mich gespannt.“",
-				["„Der Film war spannend.“", "„In dem Film gibt es eine Tür und Stille.“"],
-				"Das Mittel ist die Stille, die Stelle ist die Tür, die Wirkung ist Spannung.",
-			),
-			choice(
-				"music",
-				"Ein Hund läuft über eine Wiese. Einmal hörst du fröhliche Musik, einmal ein tiefes Brummen. Was ändert sich?",
-				"meine Erwartung, was gleich passiert",
-				["die Rasse des Hundes", "die Länge der Wiese"],
-				"Das Bild ist gleich. Der Ton lässt dich etwas Schönes oder etwas Schlimmes erwarten.",
-			),
-			choice(
-				"race",
-				"Ein Wettlauf soll hektisch wirken. Welcher Plan passt?",
-				"viele kurze Bilder: Füße, Gesicht, Ziellinie",
-				["eine lange Totale von einer leeren Laufbahn", "ein einziges ruhiges Bild von einer Bank"],
-				"Schnelle Schnitte zwischen Füßen, Gesicht und Ziel geben der Szene Tempo.",
-			),
-		],
-	},
+	own: tap(
+		"calm",
+		"Welche zwei Mittel lassen eine Szene eher friedlich wirken?",
+		["Vogelstimmen", "lautes Knarren", "helles Licht", "viele schnelle Schnitte"],
+		[0, 2],
+		"Vogelstimmen und helles Licht wirken oft ruhig. Knarren und schnelle Schnitte machen eher unruhig.",
+		"Denk an einen sonnigen Morgen im Garten.",
+	),
+	bonus: [
+		choice(
+			"explain",
+			"Welche Erklärung nennt Mittel, Stelle und Wirkung?",
+			"„Als die Tür aufgeht, wird es ganz still. Das macht mich gespannt.“",
+			[
+				"„Als die Tür aufgeht, wird es ganz still, und dann kommt der Hund.“",
+				"„Die Szene an der Tür ist spannend, weil sie so gut gemacht ist.“",
+			],
+			"Das Mittel ist die Stille, die Stelle ist die Tür, die Wirkung ist Spannung. Im Satz mit dem Hund fehlt die Wirkung, und „gut gemacht“ nennt kein Mittel.",
+			"Such in jedem Satz drei Dinge: Was macht der Film? Wo? Wie wirkt es?",
+		),
+		order(
+			"closer",
+			"Die Kamera kommt immer näher. Ordne die Bilder von der Totalen bis zum Detail.",
+			[
+				"der ganze Bahnhof mit allen Gleisen",
+				"Mira am Bahnsteig, von Kopf bis Fuß",
+				"Miras Gesicht",
+				"eine Träne an Miras Wimper",
+			],
+			"In der Totalen siehst du den ganzen Bahnhof. Dann füllt erst Mira das Bild, danach ihr Gesicht, und die Detailaufnahme zeigt nur noch die Träne.",
+			"Auf welchem Bild ist am meisten zu sehen? Damit beginnst du.",
+		),
+	],
 };
 
 const maerchen: StudioLesson = {
@@ -1536,41 +1513,40 @@ const maerchen: StudioLesson = {
 		"Erfinde eine neue Prüfung für das Kind.",
 	],
 	starts: ["Eine Märchenspur ist …", "Im Text steht: „…“"],
-	practice: {
-		1: [
-			choice(
-				"opening",
-				"Welcher Anfang passt zu einem Märchen?",
-				"„Vor langer Zeit lebte in einem fernen Land eine Königin.“",
-				["„Am Montag um acht fuhr der Bus nach Passau.“", "„Der Igel frisst Käfer und Würmer.“"],
-				"Zeit und Ort bleiben offen. Die anderen Sätze berichten etwas Genaues.",
-				"Welcher Satz lässt Zeit und Ort offen?",
-			),
-		],
-		2: [
-			choice(
-				"claim",
-				"„Ohne drei Aufgaben ist es kein Märchen.“ Was antwortest du?",
-				"„Drei Aufgaben sind häufig, aber kein Muss.“",
-				["„Stimmt, diese Regel gilt immer.“", "„Zahlen spielen in Märchen nie eine Rolle.“"],
-				"Merkmale sind typisch. Einzelne dürfen fehlen.",
-			),
-			tap(
-				"wonder",
-				"Welche zwei Stellen erzählen von einem Wunder?",
-				["Der Müller mahlte das Korn.", "Über Nacht wuchs die Bohne bis in die Wolken.", "Die Königin trug einen roten Mantel.", "Der Besen kehrte ganz allein."],
-				[1, 3],
-				"Keine Bohne wächst so schnell, und kein Besen kehrt allein.",
-			),
-			choice(
-				"shows",
-				"Das Kind teilt sein letztes Brot mit einem Fremden. Was zeigt das über das Kind?",
-				"Es ist hilfsbereit, obwohl es selbst wenig hat.",
-				["Es hat überhaupt keinen Hunger.", "Es will schnell nach Hause."],
-				"„Letztes“ verrät es: Das Kind gibt etwas her, das es selbst braucht.",
-			),
-		],
-	},
+	own: choice(
+		"opening",
+		"Welcher Anfang passt zu einem Märchen?",
+		"„Vor langer Zeit lebte in einem fernen Land eine Königin.“",
+		["„Am Montag um acht fuhr der Bus nach Passau.“", "„Der Igel frisst Käfer und Würmer.“"],
+		"Zeit und Ort bleiben offen. Die anderen Sätze berichten etwas Genaues.",
+		"Welcher Satz lässt Zeit und Ort offen?",
+	),
+	bonus: [
+		choice(
+			"busride",
+			"„Es war einmal ein Mädchen. Es fuhr mit dem Bus in die Stadt und kaufte dort ein Heft.“\nWarum wirkt das trotzdem nicht wie ein Märchen?",
+			"Nur der Anfang klingt so. Ein Wunder oder eine Prüfung fehlt.",
+			[
+				"Die Zahl Drei kommt nicht vor. Ohne sie ist es kein Märchen.",
+				"Es fehlt der Schluss „Und wenn sie nicht gestorben sind“.",
+			],
+			"„Es war einmal“ passt, doch danach geschieht nichts Wunderbares, und niemand muss sich bewähren. Die Drei und der bekannte Schlusssatz sind häufig, aber keine Pflicht.",
+			"Lies Satz für Satz: Welche Märchenmerkmale findest du, und was fehlt?",
+		),
+		order(
+			"quest",
+			"Tippe die Sätze so an, dass ein Märchen entsteht.",
+			[
+				"In einem Dorf trocknete der einzige Brunnen aus.",
+				"Da zog die jüngste Tochter des Müllers aus, um Wasser zu suchen.",
+				"Unterwegs half sie einer Ameise, einem Raben und einem Fisch.",
+				"Zum Dank zeigten ihr die drei Tiere eine verborgene Quelle.",
+				"Seitdem hatte das Dorf wieder genug Wasser.",
+			],
+			"Am Anfang fehlt das Wasser, dann zieht die Tochter aus und bewährt sich dreimal. Der Dank der Tiere löst das Problem, und am Ende ist alles gut.",
+			"Was fehlt den Leuten im Dorf? Damit beginnt das Märchen.",
+		),
+	],
 };
 
 const fabel: StudioLesson = {
@@ -1703,41 +1679,40 @@ const fabel: StudioLesson = {
 		"Verlege die Fabel in die Schule, ganz ohne Tiere.",
 	],
 	starts: ["Am Anfang …", "Dann lobt der Fuchs …", "Daraus lernt man …"],
-	practice: {
-		1: [
-			choice(
-				"animals",
-				"Woran erkennst du hier die Welt der Fabel?",
-				"Fuchs und Krähe sprechen und planen wie Menschen.",
-				["Es kommt ein Stück Käse vor.", "Die Geschichte spielt im Freien."],
-				"Käse und Bäume gibt es auch in anderen Geschichten. Sprechende Tiere, die Menschen gleichen, sind typisch für Fabeln.",
-				"Was können echte Tiere nicht?",
-			),
-		],
-		2: [
-			choice(
-				"hare",
-				"Ein Hase lacht über die langsame Schildkröte, schläft beim Rennen ein und verliert. Welche Lehre passt?",
-				"Wer andere unterschätzt, kann verlieren.",
-				["Schildkröten sind schneller als Hasen.", "Man soll niemals schlafen."],
-				"Der Hase verliert, weil er die Schildkröte nicht ernst nimmt. Das gilt auch für Menschen.",
-			),
-			choice(
-				"school",
-				"Welche Szene gleicht der Fabel von Fuchs und Krähe?",
-				"Jemand lobt dein Referat, damit du die Arbeit der ganzen Gruppe machst.",
-				["Jemand lobt dein Referat, weil es gelungen ist.", "Jemand vergisst sein Pausenbrot."],
-				"Hier dient das Lob einem eigenen Ziel, wie beim Fuchs.",
-			),
-			tap(
-				"proof",
-				"Welche zwei Sätze zeigen, dass der Fuchs listig ist?",
-				["Eine Krähe hält Käse im Schnabel.", "Der Fuchs lobt ihre Federn.", "Er bittet um ein Lied.", "Die Krähe singt."],
-				[1, 2],
-				"Lob und Bitte gehören zu seinem Plan. Die anderen Sätze erzählen von der Krähe.",
-			),
-		],
-	},
+	own: choice(
+		"animals",
+		"Woran erkennst du hier die Welt der Fabel?",
+		"Fuchs und Krähe sprechen und planen wie Menschen.",
+		["Es kommt ein Stück Käse vor.", "Die Geschichte spielt im Freien."],
+		"Käse und Bäume gibt es auch in anderen Geschichten. Sprechende Tiere, die Menschen gleichen, sind typisch für Fabeln.",
+		"Was können echte Tiere nicht?",
+	),
+	bonus: [
+		choice(
+			"otherend",
+			"Neuer Ausgang: Die Krähe legt den Käse auf den Ast, hält ihn mit dem Fuß fest und singt.\nWelche Lehre passt jetzt?",
+			"Freu dich über ein Lob, aber bleib dabei wachsam.",
+			[
+				"Wer andere geschickt lobt, bekommt am Ende, was er will.",
+				"Wer stolz auf seine Stimme ist, verliert alles.",
+			],
+			"Die Krähe nimmt das Lob an und behält ihren Käse trotzdem. Der Fuchs geht leer aus, also passt die Lehre über das geschickte Lob nicht mehr.",
+			"Wer hat am Ende den Käse? Und warum?",
+		),
+		tap(
+			"flattery",
+			"In welchen zwei Sätzen lobt jemand wie der Fuchs?",
+			[
+				"„Du malst so schön! Machst du mein Plakat gleich mit?“",
+				"„Du malst so schön! Der Himmel ist dir besonders gelungen.“",
+				"„Toller Pulli! Leihst du mir heute dein Rad?“",
+				"„Toller Pulli! Die Farbe steht dir.“",
+			],
+			[0, 2],
+			"Bei „Machst du mein Plakat gleich mit?“ und „Leihst du mir heute dein Rad?“ dient das Lob einem eigenen Ziel. Die anderen beiden wollen nichts dafür haben.",
+			"Will die Person nach dem Lob etwas haben?",
+		),
+	],
 };
 
 const spielszene: StudioLesson = {
@@ -1879,41 +1854,38 @@ const spielszene: StudioLesson = {
 		"Schreib die Szene weiter: je ein Satz für Tom und Mia.",
 	],
 	starts: ["Ein Rollenname ist …", "Die Regieanweisung „…“ zeigt …", "Die Figur sagt: …"],
-	practice: {
-		1: [
-			choice(
-				"quote",
-				"Braucht Toms Satz in der Spielszene Anführungszeichen?",
-				"Nein, der Rollenname zeigt schon, wer spricht.",
-				["Ja, wie in jeder Erzählung.", "Nur, wenn Tom laut ruft."],
-				"Hinter dem Doppelpunkt beginnt die Figurenrede. Mehr Zeichen braucht es nicht.",
-				"Schau in den Ausschnitt. Stehen dort welche?",
-			),
-		],
-		2: [
-			choice(
-				"convert",
-				"„Leise fragte Lea, ob jemand da sei.“ Wie sieht das in einer Spielszene aus?",
-				"LEA (leise): Ist da jemand?",
-				["LEA: Leise fragte sie, ob jemand da sei.", "(LEA) leise: „Ist da jemand?“"],
-				"Rollenname, Klammer, Rede: in dieser Reihenfolge und ohne Anführungszeichen.",
-			),
-			tap(
-				"playable",
-				"Welche zwei Anweisungen kann man auf der Bühne zeigen?",
-				["(reibt sich die Augen)", "(hat im Mai Geburtstag)", "(stampft auf)", "(wohnt in Kempten)"],
-				[0, 2],
-				"Augen reiben und stampfen sieht man. Geburtstag und Wohnort nicht.",
-			),
-			choice(
-				"feeling",
-				"JO (lässt die Schultern hängen): Toll, danke. – Wie meint Jo das?",
-				"Jo ist enttäuscht.",
-				["Jo freut sich riesig.", "Jo hat nichts verstanden."],
-				"Die Bewegung passt nicht zum Wort „toll“. Die Regieanweisung verrät das wahre Gefühl.",
-			),
-		],
-	},
+	own: choice(
+		"quote",
+		"Braucht Toms Satz in der Spielszene Anführungszeichen?",
+		"Nein, der Rollenname zeigt schon, wer spricht.",
+		["Ja, wie in jeder Erzählung.", "Nur, wenn Tom laut ruft."],
+		"Hinter dem Doppelpunkt beginnt die Figurenrede. Mehr Zeichen braucht es nicht.",
+		"Schau in den Ausschnitt. Stehen dort welche?",
+	),
+	bonus: [
+		choice(
+			"rewrite",
+			"Mia zögerte. „Ich war es nicht“, sagte sie leise.\nWelche Zeile macht daraus eine Spielszene?",
+			"MIA (zögert, dann leise): Ich war es nicht.",
+			[
+				"MIA (zögert): „Ich war es nicht“, sagt sie leise.",
+				"MIA: Ich zögere und sage leise, dass ich es nicht war.",
+			],
+			"Zögern und leise Stimme stehen als Regieanweisung in der Klammer. Danach kommt nur noch, was Mia spricht: ohne Anführungszeichen und ohne „sagt sie“.",
+			"Was spricht Mia? Alles andere gehört in die Klammer.",
+		),
+		choice(
+			"clock",
+			"TOM (schaut auf die Uhr, seufzt): Wie schön, dass du schon da bist.\nWie meint Tom das?",
+			"Er ärgert sich, weil er lange warten musste.",
+			[
+				"Er freut sich, weil der andere so früh gekommen ist.",
+				"Er langweilt sich und möchte lieber wieder gehen.",
+			],
+			"Der Blick auf die Uhr und das Seufzen passen nicht zu „wie schön“. Tom meint das Gegenteil von dem, was er sagt.",
+			"Vergleiche die Regieanweisung mit den Worten. Passen sie zusammen?",
+		),
+	],
 };
 
 const VOTES = ["0", "1", "2", "3", "4", "5", "6", "7", "8"];
@@ -2041,41 +2013,37 @@ const diagramme: StudioLesson = {
 		"„Alle Kinder lieben Abenteuer!“ Stell das richtig.",
 	],
 	starts: ["Befragt wurden …", "Die meisten Kinder …", "Mehr Kinder … als …"],
-	practice: {
-		1: [
-			choice(
-				"sum",
-				"Wie viele Kinder haben Fantasie oder Sachbuch gewählt?",
-				"sechs",
-				["vier", "acht"],
-				"Vier und zwei ergeben sechs.",
-				"Zähl die beiden Werte zusammen.",
-			),
-		],
-		2: [
-			choice(
-				"headline",
-				"25 Kinder einer Schule sagen, wie sie zur Schule kommen. Welche Überschrift ist ehrlich?",
-				"„Schulwege von 25 Kindern unserer Schule“",
-				["„So kommt Bayern zur Schule“", "„Alle fahren Rad!“"],
-				"Sie nennt Thema und Gruppe und behauptet nicht mehr, als gefragt wurde.",
-			),
-			choice(
-				"compare",
-				"Rad: 10 Kinder, Bus: 5 Kinder, zu Fuß: 10 Kinder. Welcher Satz stimmt?",
-				"Mit dem Bus kommen halb so viele Kinder wie mit dem Rad.",
-				["Mit dem Bus kommen fünf Kinder mehr als mit dem Rad.", "Die meisten Kinder kommen mit dem Bus."],
-				"Fünf ist die Hälfte von zehn. Rad und zu Fuß liegen gleichauf vorn.",
-			),
-			tap(
-				"missing",
-				"Unter einem Balken steht nur „Blau“. Welche zwei Angaben brauchst du, um ihn zu verstehen?",
-				["was gezählt wurde", "wer das Diagramm gezeichnet hat", "wer befragt wurde", "wie dick der Balken ist"],
-				[0, 2],
-				"Ohne Einheit und Gruppe sagt dir der Balken nichts.",
-			),
-		],
-	},
+	own: choice(
+		"sum",
+		"Wie viele Kinder haben Fantasie oder Sachbuch gewählt?",
+		"sechs",
+		["vier", "acht"],
+		"Vier und zwei ergeben sechs.",
+		"Zähl die beiden Werte zusammen.",
+	),
+	bonus: [
+		tap(
+			"covered",
+			"So kamen 24 Kinder der 5b heute zur Schule:\nRad: 12 Kinder, Bus: 6 Kinder, zu Fuß: 6 Kinder\nWelche zwei Aussagen sind durch die Daten gedeckt?",
+			[
+				"Die Hälfte der Befragten kam mit dem Rad.",
+				"Die meisten Kinder der Schule kommen mit dem Rad.",
+				"Mit dem Bus kamen so viele Kinder wie zu Fuß.",
+				"Auch im Winter fährt die Hälfte der 5b Rad.",
+			],
+			[0, 2],
+			"Zwölf von 24 ist die Hälfte, und Bus und zu Fuß haben beide den Wert sechs. Über die ganze Schule oder über den Winter sagen die Daten nichts.",
+			"Wer wurde gefragt? Und nach welchem Tag?",
+		),
+		choice(
+			"axis",
+			"5a: 42 gelesene Bücher, 5b: 44 gelesene Bücher\nDie Balken beginnen im Diagramm bei 40 statt bei 0. Der Balken der 5b ist deshalb doppelt so hoch. Was stimmt?",
+			"Die 5b hat zwei Bücher mehr gelesen.",
+			["Die 5b hat doppelt so viele Bücher gelesen.", "Die 5b hat vier Bücher mehr gelesen."],
+			"44 minus 42 ergibt zwei. Der Balken sieht nur doppelt so hoch aus, weil die Zeichnung unter 40 abgeschnitten ist. Es zählt der Wert, nicht die Höhe.",
+			"Vergleiche die beiden Zahlen, nicht die Höhe der Balken.",
+		),
+	],
 };
 
 export const LESEN = [

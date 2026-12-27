@@ -1,8 +1,9 @@
 // What a step-by-step lesson counts. Stars come only from solved tasks: one
-// for the three workshop goals, one for the practice tasks of each level.
+// for the three workshop goals, one for the tasks and one for the bonus.
 import { checkCases } from "../practice";
-import type { Lesson, Level } from "../types";
+import type { Lesson } from "../types";
 import { studioLesson } from "./content";
+import { FORMER_LEVEL_2 } from "./former-level";
 import type { ChoiceTask, PracticeTask } from "./types";
 
 export interface Evidence {
@@ -11,17 +12,23 @@ export interface Evidence {
 	goals: string[];
 	solved: string[];
 }
+/**
+ * Where a solved task is stored. "1" and "2" are the two levels the lessons
+ * had until version 0.2. The lesson's own task keeps its place under "1".
+ * Nothing is written under "2" any more, so a bonus answer can never complete
+ * a level 2 that was only half done.
+ */
+export type TaskGroup = "1" | "2" | "bonus";
 export const goalKey = (id: string, goal: number): string => `${id}:${goal}`;
-export const solvedKey = (id: string, level: Level, task: string): string =>
-	`${id}:${level}:${task}`;
+export const solvedKey = (id: string, group: TaskGroup, task: string): string =>
+	`${id}:${group}:${task}`;
 
 /**
- * Level 1 starts with the quick check and the two cases of the lesson, whose
- * text stays in cell.json and lessons.json; level 2 holds transfer tasks.
+ * The quick check and the two cases of the lesson, whose text stays in
+ * cell.json and lessons.json, and one task of its own.
  */
-export function practiceTasks(lesson: Lesson, level: Level): PracticeTask[] {
+export function requiredTasks(lesson: Lesson): PracticeTask[] {
 	const studio = studioLesson(lesson.id);
-	if (level === 2) return studio.practice[2];
 	const quick: ChoiceTask = {
 		kind: "choice",
 		id: "quiz",
@@ -43,45 +50,88 @@ export function practiceTasks(lesson: Lesson, level: Level): PracticeTask[] {
 			tip: studio.tips[i + 1],
 		}),
 	);
-	return [quick, ...cases, ...studio.practice[1]];
+	return [quick, ...cases, studio.own];
 }
+export const bonusTasks = (lesson: Lesson): PracticeTask[] =>
+	studioLesson(lesson.id).bonus;
+/** The one row of tasks: quick check, tasks 1 to 3, bonus tasks 4 and 5. */
+export const taskRow = (lesson: Lesson): PracticeTask[] => [
+	...requiredTasks(lesson),
+	...bonusTasks(lesson),
+];
+export const isBonus = (lesson: Lesson, page: number): boolean =>
+	page >= requiredTasks(lesson).length;
+
+/** Whether this very task was solved. */
 export function taskSolved(
 	progress: Evidence,
 	lesson: Lesson,
-	level: Level,
-	task: string,
+	page: number,
 ): boolean {
-	if (task === "quiz") return progress.quizDone.includes(lesson.id);
-	const index = /^case-(\d)$/.exec(task);
+	const { id } = taskRow(lesson)[page];
+	const has = (group: TaskGroup) =>
+		progress.solved.includes(solvedKey(lesson.id, group, id));
+	if (isBonus(lesson, page)) return has("bonus") || has("2");
+	if (id === "quiz") return progress.quizDone.includes(lesson.id);
+	const index = /^case-(\d)$/.exec(id);
 	if (index)
 		return (
 			checkCases(lesson.cases, progress.cases[lesson.id] ?? [])[
 				Number(index[1])
 			] === true
 		);
-	return progress.solved.includes(solvedKey(lesson.id, level, task));
+	return has("1");
+}
+const formerTasks = (lesson: Lesson): string[] =>
+	(FORMER_LEVEL_2[lesson.id] ?? "").split(" ").filter(Boolean);
+const formerSolved = (progress: Evidence, lesson: Lesson): string[] =>
+	formerTasks(lesson).filter((task) =>
+		progress.solved.includes(solvedKey(lesson.id, "2", task)),
+	);
+/** The whole former level 2 finished a lesson, and it still does. */
+const formerLevelDone = (progress: Evidence, lesson: Lesson): boolean => {
+	const all = formerTasks(lesson);
+	return all.length > 0 && formerSolved(progress, lesson).length === all.length;
+};
+/**
+ * The marks the row shows. A task of the former level 2 that is no longer in
+ * the row still counts: it marks a bonus task that is open.
+ */
+export function rowMarks(progress: Evidence, lesson: Lesson): boolean[] {
+	const row = taskRow(lesson);
+	const former = formerLevelDone(progress, lesson);
+	const marks = row.map((_, page) => taskSolved(progress, lesson, page));
+	let spare = formerSolved(progress, lesson).filter(
+		(id) => !bonusTasks(lesson).some((task) => task.id === id),
+	).length;
+	return marks.map((done, page) => {
+		if (done) return true;
+		if (!isBonus(lesson, page)) return former;
+		return spare-- > 0;
+	});
 }
 export const goalsReached = (progress: Evidence, id: string): number =>
 	[1, 2, 3].filter((goal) => progress.goals.includes(goalKey(id, goal))).length;
-export function levelSolved(
-	progress: Evidence,
-	lesson: Lesson,
-	level: Level,
-): boolean {
-	return practiceTasks(lesson, level).every((task) =>
-		taskSolved(progress, lesson, level, task.id),
+/** How many of the required tasks are still open. */
+export const tasksOpen = (progress: Evidence, lesson: Lesson): number =>
+	rowMarks(progress, lesson).filter(
+		(done, page) => !done && !isBonus(lesson, page),
+	).length;
+export const tasksSolved = (progress: Evidence, lesson: Lesson): boolean =>
+	tasksOpen(progress, lesson) === 0;
+export const bonusSolved = (progress: Evidence, lesson: Lesson): boolean =>
+	rowMarks(progress, lesson).every(
+		(done, page) => done || !isBonus(lesson, page),
 	);
-}
-/** Workshop, level 1, level 2. */
+/** Workshop, tasks, bonus. */
 export const starsOf = (
 	progress: Evidence,
 	lesson: Lesson,
 ): [boolean, boolean, boolean] => [
 	goalsReached(progress, lesson.id) === 3,
-	levelSolved(progress, lesson, 1),
-	levelSolved(progress, lesson, 2),
+	tasksSolved(progress, lesson),
+	bonusSolved(progress, lesson),
 ];
-/** The workshop and all tasks of one of the two levels. */
+/** Workshop and tasks; the bonus is never needed. */
 export const studioDone = (progress: Evidence, lesson: Lesson): boolean =>
-	goalsReached(progress, lesson.id) === 3 &&
-	(levelSolved(progress, lesson, 1) || levelSolved(progress, lesson, 2));
+	goalsReached(progress, lesson.id) === 3 && tasksSolved(progress, lesson);

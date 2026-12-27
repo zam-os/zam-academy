@@ -3,6 +3,7 @@
 import type {
 	MarkRound,
 	MixerRound,
+	OrderTask,
 	PlaceRound,
 	PracticeTask,
 	Round,
@@ -11,7 +12,15 @@ import type {
 	TalkRound,
 	TuneRound,
 	Wagon,
+	WriteTask,
 } from "./types";
+
+export const hash = (value: string): number => {
+	let seed = 2166136261;
+	for (const character of value)
+		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
+	return seed;
+};
 
 export interface PlaceState {
 	kind: "place";
@@ -259,19 +268,60 @@ export function depart(
 /** Is the answer to a practice task right? */
 export function solves(task: PracticeTask, answer: string | number[]): boolean {
 	if (task.kind === "choice") return answer === task.answer;
+	if (task.kind === "write")
+		return (
+			typeof answer === "string" &&
+			task.accept.some((right) => tidy(right) === tidy(answer))
+		);
+	if (!Array.isArray(answer)) return false;
+	if (task.kind === "order")
+		return (
+			answer.length === task.parts.length && answer.every((part, i) => part === i)
+		);
 	return (
-		Array.isArray(answer) &&
 		answer.length === task.answers.length &&
 		task.answers.every((i) => answer.includes(i))
 	);
+}
+/**
+ * Spaces, the kind of hyphen, a missing full stop and quotation marks copied
+ * from the task are no mistakes.
+ */
+const tidy = (text: string): string =>
+	text
+		.normalize("NFC")
+		.replace(/[\u2010\u2011\u2013]/g, "-")
+		.replace(/[„“”"»«]/g, "")
+		.replace(/\s*,\s*/g, ", ")
+		.replace(/\s+/g, " ")
+		.trim()
+		.replace(/\s*[.!]$/, "");
+/** What to look at when only the capitals or the signs are wrong. */
+export function nearly(task: WriteTask, answer: string): string {
+	const typed = tidy(answer);
+	// Copying the faulty sentence from the task is not nearly right.
+	if (!typed || tidy(task.question).includes(typed)) return "";
+	const same = (alike: (text: string) => string) =>
+		task.accept.some((right) => alike(tidy(right)) === alike(typed));
+	if (same((text) => text.toLowerCase()))
+		return "Fast richtig! Prüfe große und kleine Buchstaben.";
+	if (same((text) => text.replace(/[^\p{L}\p{N} ]/gu, "")))
+		return "Fast richtig! Prüfe die Zeichen.";
+	return "";
+}
+/** The parts in a steady mixed order that is never the right one. */
+export function laidOut(task: OrderTask): number[] {
+	const order = task.parts
+		.map((_, i) => i)
+		.sort((a, b) => hash(task.parts[a]) - hash(task.parts[b]));
+	return order.every((part, i) => part === i)
+		? [...order.slice(1), order[0]]
+		: order;
 }
 
 /** A stable order of the options, so the right one is not always first. */
 export function optionsOf(id: string, answer: string, wrong: string[]): string[] {
 	const options = [answer, ...wrong];
-	let seed = 2166136261;
-	for (const character of id)
-		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
-	const offset = seed % options.length;
+	const offset = hash(id) % options.length;
 	return [...options.slice(offset), ...options.slice(0, offset)];
 }

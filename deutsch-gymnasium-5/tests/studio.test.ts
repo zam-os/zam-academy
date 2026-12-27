@@ -1,7 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { findLesson, LESSONS, STAGES } from "../src/curriculum";
 import {
-	completion,
 	freshProgress,
 	isComplete,
 	loadProgress,
@@ -33,9 +32,17 @@ import {
 	startRound,
 	tapTarget,
 } from "../src/studio/engine";
+import { FORMER_LEVEL_2 } from "../src/studio/former-level";
 import { type NewsroomState, newsroomHtml, ROOMS } from "../src/studio/newsroom";
 import { type Picture, pictureHtml } from "../src/studio/scenes/picture";
-import { practiceTasks, starsOf } from "../src/studio/stars";
+import {
+	bonusTasks,
+	requiredTasks,
+	rowMarks,
+	solvedKey,
+	starsOf,
+	tasksOpen,
+} from "../src/studio/stars";
 import type {
 	Control,
 	Explore,
@@ -43,7 +50,7 @@ import type {
 	ShuntRound,
 	TuneRound,
 } from "../src/studio/types";
-import type { Lesson, Level } from "../src/types";
+import type { Lesson } from "../src/types";
 
 const lessonOf = (id: string): Lesson => {
 	const lesson = findLesson(id);
@@ -412,20 +419,13 @@ describe("the sentence train", () => {
 
 describe("practice tasks", () => {
 	const tasks = STUDIO.flatMap((s) =>
-		([1, 2] as Level[]).map((level) => ({
+		(["required", "bonus"] as const).map((part) => ({
 			id: s.id,
-			level,
-			list: practiceTasks(lessonOf(s.id), level),
+			part,
+			list: (part === "bonus" ? bonusTasks : requiredTasks)(lessonOf(s.id)),
 		})),
 	);
-	it.each(tasks)("$id level $level: at least three different tasks", ({
-		list,
-	}) => {
-		expect(list.length).toBeGreaterThanOrEqual(3);
-		expect(new Set(list.map((t) => t.id)).size).toBe(list.length);
-		expect(new Set(list.map((t) => t.question)).size).toBe(list.length);
-	});
-	it.each(tasks)("$id level $level: accepts only the right answer", ({
+	it.each(tasks)("$id, $part: accepts only the right answer", ({
 		id,
 		list,
 	}) => {
@@ -436,7 +436,7 @@ describe("practice tasks", () => {
 				const options = optionsOf(id + task.id, task.answer, task.wrong);
 				expect(new Set(options).size).toBe(task.wrong.length + 1);
 				if (task.hints) expect(task.hints).toHaveLength(task.wrong.length);
-			} else {
+			} else if (task.kind === "tap") {
 				expect(solves(task, task.answers)).toBe(true);
 				task.segments.forEach((_, i) => {
 					expect(solves(task, [i])).toBe(
@@ -446,10 +446,6 @@ describe("practice tasks", () => {
 				expect(solves(task, task.segments.map((_, i) => i))).toBe(false);
 			}
 		}
-	});
-	it("helps on level 1 and leaves level 2 to the child", () => {
-		for (const { level, list } of tasks)
-			for (const task of list) expect(Boolean(task.tip)).toBe(level === 1);
 	});
 	it("does not always put the right answer first", () => {
 		const first = tasks.flatMap(({ id, list }) =>
@@ -671,11 +667,6 @@ describe("text rules", () => {
 				expect(slip.toLowerCase(), s.id).not.toContain(answer.toLowerCase());
 		}
 	});
-	it("gives every level three tasks", () => {
-		for (const lesson of LESSONS)
-			for (const level of [1, 2] as Level[])
-				expect(practiceTasks(lesson, level).length).toBeGreaterThanOrEqual(3);
-	});
 	it("keeps the words before the first action short", () => {
 		for (const s of STUDIO)
 			expect(s.hook.split(/\s+/).length).toBeLessThanOrEqual(20);
@@ -687,18 +678,27 @@ describe("text rules", () => {
 	});
 });
 
-function solveLevel(progress: Progress, lesson: Lesson, level: Level): void {
-	for (const task of practiceTasks(lesson, level)) {
-		if (task.id === "quiz") recordQuizAnswer(progress, lesson.id, true);
-		else if (task.id.startsWith("case-"))
-			submitCaseAnswers(
-				progress,
-				lesson.id,
-				lesson.cases.map((c) => c.answer),
-			);
-		else recordSolved(progress, lesson.id, level, task.id);
+function solve(
+	progress: Progress,
+	lesson: Lesson,
+	part: "required" | "bonus",
+): void {
+	if (part === "bonus") {
+		for (const task of bonusTasks(lesson))
+			recordSolved(progress, lesson.id, "bonus", task.id);
+		return;
 	}
+	recordQuizAnswer(progress, lesson.id, true);
+	submitCaseAnswers(
+		progress,
+		lesson.id,
+		lesson.cases.map((c) => c.answer),
+	);
+	recordSolved(progress, lesson.id, "1", studioLesson(lesson.id).own.id);
 }
+const reachGoals = (progress: Progress, id: string): void => {
+	for (const goal of [1, 2, 3]) recordGoal(progress, id, goal);
+};
 describe("stars and stored progress", () => {
 	const story = lessonOf("d5-figuren");
 	const writing = lessonOf("d5-erzaehlen");
@@ -710,21 +710,34 @@ describe("stars and stored progress", () => {
 		expect(starsOf(progress, story)).toEqual([false, false, false]);
 		recordGoal(progress, story.id, 3);
 		expect(starsOf(progress, story)).toEqual([true, false, false]);
-		solveLevel(progress, story, 1);
+		expect(isComplete(progress, story.id)).toBe(false);
+		solve(progress, story, "required");
 		expect(starsOf(progress, story)).toEqual([true, true, false]);
 		expect(isComplete(progress, story.id)).toBe(true);
-		solveLevel(progress, story, 2);
+		solve(progress, story, "bonus");
 		expect(starsOf(progress, story)).toEqual([true, true, true]);
 	});
+	it("never finishes a lesson through the bonus", () => {
+		for (const lesson of LESSONS) {
+			const progress = freshProgress();
+			reachGoals(progress, lesson.id);
+			solve(progress, lesson, "bonus");
+			expect(starsOf(progress, lesson)).toEqual([true, false, true]);
+			expect(tasksOpen(progress, lesson)).toBe(4);
+			expect(isComplete(progress, lesson.id)).toBe(false);
+		}
+	});
 	it("asks for a text where writing is the competence", () => {
-		const progress = freshProgress();
-		for (const goal of [1, 2, 3]) recordGoal(progress, writing.id, goal);
-		solveLevel(progress, writing, 1);
-		expect(isComplete(progress, writing.id)).toBe(false);
-		const key = writingKey(writing.id, 1);
-		progress.drafts[key] = "Nach dem Unterricht holte Sami die Jacke.";
-		progress.writingDone.push(key);
-		expect(isComplete(progress, writing.id)).toBe(true);
+		for (const text of [1, 2] as const) {
+			const progress = freshProgress();
+			reachGoals(progress, writing.id);
+			solve(progress, writing, "required");
+			expect(isComplete(progress, writing.id)).toBe(false);
+			const key = writingKey(writing.id, text);
+			progress.drafts[key] = "Nach dem Unterricht holte Sami die Jacke.";
+			progress.writingDone.push(key);
+			expect(isComplete(progress, writing.id)).toBe(true);
+		}
 	});
 	it("keeps every mark and text stored before the redesign", () => {
 		const text = "Mein eigener Text aus dem alten Lernpaket.";
@@ -738,35 +751,81 @@ describe("stars and stored progress", () => {
 			writingDone: LESSONS.map((l) => `${l.id}:2`),
 		};
 		const progress = parseProgress(JSON.stringify(old));
-		expect(progress).toEqual({ ...old, goals: [], solved: [] });
+		const { level: _, ...kept } = old;
+		expect(progress).toEqual({ ...kept, goals: [], solved: [] });
 		for (const lesson of LESSONS)
 			expect(isComplete(progress, lesson.id)).toBe(true);
-		// The quick check and the cases already count towards the level 1 star.
-		const tasks = practiceTasks(story, 1).map((t) => t.id);
-		recordSolved(progress, story.id, 1, tasks[3]);
+		// The quick check and the cases already count towards the second star.
+		recordSolved(progress, story.id, "1", studioLesson(story.id).own.id);
 		expect(starsOf(progress, story)).toEqual([false, true, false]);
 	});
-	it("keeps a finished lesson finished when the level changes", () => {
-		for (const level of [1, 2] as Level[]) {
-			const progress = freshProgress();
-			progress.level = level;
-			for (const goal of [1, 2, 3]) recordGoal(progress, story.id, goal);
-			solveLevel(progress, story, level);
-			expect(isComplete(progress, story.id)).toBe(true);
-			progress.level = level === 1 ? 2 : 1;
-			expect(isComplete(progress, story.id)).toBe(true);
-			expect(completion(progress).completed).toBe(1);
+	/** Progress as version 0.2 stored it, with these tasks of level 2. */
+	const formerProgress = (lesson: Lesson, tasks: string[]): Progress => {
+		const progress = parseProgress(
+			JSON.stringify({
+				level: 2,
+				goals: [1, 2, 3].map((goal) => `${lesson.id}:${goal}`),
+				solved: tasks.map((task) => `${lesson.id}:2:${task}`),
+			}),
+		);
+		expect(progress.solved).toHaveLength(tasks.length);
+		return progress;
+	};
+	const formerTasks = (lesson: Lesson) => FORMER_LEVEL_2[lesson.id].split(" ");
+	it("keeps every lesson that was finished on the former level 2", () => {
+		for (const lesson of LESSONS) {
+			const progress = formerProgress(lesson, formerTasks(lesson));
+			expect(starsOf(progress, lesson)).toEqual([true, true, true]);
+			expect(rowMarks(progress, lesson)).toEqual(Array(6).fill(true));
+			if (lesson.stage === "schreiben") {
+				expect(isComplete(progress, lesson.id)).toBe(false);
+				const key = writingKey(lesson.id, 2);
+				progress.drafts[key] = "Mein Text aus dem alten Level zwei.";
+				progress.writingDone.push(key);
+			}
+			expect(isComplete(progress, lesson.id)).toBe(true);
 		}
+	});
+	it("counts one task of the former level 2 as one bonus task", () => {
+		for (const lesson of LESSONS)
+			for (const task of formerTasks(lesson)) {
+				const progress = formerProgress(lesson, [task]);
+				const marks = rowMarks(progress, lesson);
+				expect(marks.slice(0, 4)).toEqual([false, false, false, false]);
+				const at = bonusTasks(lesson).findIndex((t) => t.id === task);
+				expect(marks.slice(4)).toEqual([at !== 1, at === 1]);
+			}
+	});
+	it("does not let a bonus answer complete a half-done level 2", () => {
+		for (const lesson of LESSONS)
+			for (const open of formerTasks(lesson)) {
+				const progress = formerProgress(
+					lesson,
+					formerTasks(lesson).filter((task) => task !== open),
+				);
+				solve(progress, lesson, "bonus");
+				expect(starsOf(progress, lesson)).toEqual([true, false, true]);
+				expect(isComplete(progress, lesson.id)).toBe(false);
+				expect(progress.solved).not.toContain(solvedKey(lesson.id, "2", open));
+			}
 	});
 	it("drops unknown goals and tasks from a damaged state", () => {
 		const progress = parseProgress(
 			JSON.stringify({
 				goals: ["d5-figuren:1", "d5-figuren:1", "d5-figuren:4", "x:1", 7],
-				solved: ["d5-figuren:2:evidence", "d5-figuren:3:evidence", "nope:1:a"],
+				solved: [
+					"d5-figuren:2:evidence",
+					"d5-figuren:bonus:against",
+					"d5-figuren:3:evidence",
+					"nope:1:a",
+				],
 			}),
 		);
 		expect(progress.goals).toEqual(["d5-figuren:1"]);
-		expect(progress.solved).toEqual(["d5-figuren:2:evidence"]);
+		expect(progress.solved).toEqual([
+			"d5-figuren:2:evidence",
+			"d5-figuren:bonus:against",
+		]);
 	});
 	it("merges goals and tasks from two open tabs", async () => {
 		const stored = new Map<string, string>();
@@ -780,14 +839,14 @@ describe("stars and stored progress", () => {
 		recordGoal(one, story.id, 1);
 		await saveProgress(one);
 		recordGoal(two, story.id, 2);
-		recordSolved(two, story.id, 2, "evidence");
+		recordSolved(two, story.id, "bonus", "against");
 		await saveProgress(two);
 		const merged = parseProgress(stored.get(STORAGE_KEY) ?? null);
 		expect([...merged.goals].sort()).toEqual([
 			`${story.id}:1`,
 			`${story.id}:2`,
 		]);
-		expect(merged.solved).toEqual([`${story.id}:2:evidence`]);
+		expect(merged.solved).toEqual([`${story.id}:bonus:against`]);
 		vi.unstubAllGlobals();
 	});
 });
@@ -803,7 +862,6 @@ describe("newsroom", () => {
 			next: LESSONS[0],
 			open: STAGES[0].id,
 			notice: "",
-			levelSelect: "",
 			...more,
 		});
 	const count = (html: string, part: string) => html.split(part).length - 1;
