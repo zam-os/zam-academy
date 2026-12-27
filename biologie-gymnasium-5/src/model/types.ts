@@ -1,4 +1,8 @@
-export type Level = 1 | 2;
+/**
+ * The writing tasks of a lesson. Text 1 belongs to the lesson, text 2 is a
+ * second, voluntary one. They were the texts of the former levels 1 and 2.
+ */
+export type TextNumber = 1 | 2;
 
 export interface Source {
 	id: string;
@@ -33,7 +37,7 @@ export interface Lesson {
 	takeaway: string;
 	sourceIds: string[];
 	quiz: Check;
-	tasks: Record<Level, WrittenTask>;
+	tasks: Record<TextNumber, WrittenTask>;
 	/** Earlier school knowledge this lesson repeats, e.g. "Wiederholung aus HSU 3/4". */
 	review?: string;
 }

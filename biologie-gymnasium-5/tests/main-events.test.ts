@@ -9,9 +9,21 @@ import {
 import { STUDIO, studioLesson } from "../src/studio/content";
 import { FINDS } from "../src/studio/fieldbook";
 import { plain, praise } from "../src/studio/rich";
-import { practiceTasks } from "../src/studio/stars";
-import type { Control, Explore, Round, StepId } from "../src/studio/types";
-import type { Lesson, Level } from "../src/model/types";
+import { FORMER_LEVEL_1, FORMER_LEVEL_2 } from "../src/studio/former-level";
+import {
+	bonusTasks,
+	isBonus,
+	solvedKey,
+	taskRow,
+} from "../src/studio/stars";
+import type {
+	Control,
+	Explore,
+	OrderTask,
+	Round,
+	StepId,
+} from "../src/studio/types";
+import type { Lesson } from "../src/model/types";
 import { PageNode } from "./mini-page";
 
 /** What stands on the page, without soft hyphens and no-break spaces. */
@@ -91,8 +103,8 @@ async function openApp(route = "", initial = freshProgress()) {
 			get("#typed").dispatchEvent(new Event("submit", { cancelable: true }));
 			await settled();
 		},
-		async level(level: Level) {
-			get("#level").enter(String(level), "change");
+		async tap(parts: number[]) {
+			for (const part of parts) get(`[data-segment="${part}"]`).click();
 			await settled();
 		},
 		step: (step: StepId) => get(`[data-step="${step}"]`).click(),
@@ -110,12 +122,12 @@ const lessonOf = (id: string): Lesson => {
 	return lesson;
 };
 const quick = (lesson: Lesson) => {
-	const task = practiceTasks(lesson, 1)[0];
+	const task = taskRow(lesson)[0];
 	if (task.kind !== "choice") throw new Error("quick check");
 	return task;
 };
 const at = (lesson: Lesson, step: StepId) =>
-	`#lesson=${lesson.id}&level=1&step=${step}`;
+	`#lesson=${lesson.id}&step=${step}`;
 describe("Actual page event handlers", () => {
 	it("refreshes the way when another tab finishes a lesson", async () => {
 		const lesson = LESSONS[1];
@@ -144,19 +156,54 @@ describe("Actual page event handlers", () => {
 		expect(app.url.hash).toContain("lesson=bg5-");
 		expect(app.url.hash).not.toContain(`lesson=${lesson.id}`);
 	});
-	it.each(["?level=1&from=zam", "#level=1"])(
-		"clears stale level routes after a select change: %s",
-		async (route) => {
-			const app = await openApp(route);
-			await app.level(2);
-			expect(app.url.hash).toBe("");
-			expect(app.url.searchParams.has("level")).toBe(false);
-			expect(app.read().level).toBe(2);
-			expect(app.get("#level").value).toBe("2");
-			if (route.includes("from=zam"))
-				expect(app.url.searchParams.get("from")).toBe("zam");
-		},
-	);
+	it("opens links and progress of the version with two levels", async () => {
+		const lesson = LESSONS[0];
+		const old = { ...freshProgress(), level: 2 };
+		for (const level of [1, 2]) {
+			const app = await openApp(
+				`?from=zam#lesson=${lesson.id}&level=${level}&step=practice`,
+				old,
+			);
+			expect(shown(app.get(".question"))).toBe(read(lesson.quiz.question));
+			expect(app.all("#level")).toHaveLength(0);
+			await app.answer(quick(lesson).answer);
+			expect(app.url.hash).toBe(`#lesson=${lesson.id}&step=practice`);
+			expect(app.url.searchParams.get("from")).toBe("zam");
+			expect(app.read()).not.toHaveProperty("level");
+		}
+		const start = await openApp("?level=2&from=zam#level=2", old);
+		await start.click("#continue");
+		expect(start.url.hash).toContain(`lesson=${lesson.id}`);
+		expect(start.url.href).not.toContain("level");
+	});
+	it("shows a lesson finished on the former level 1 as finished", async () => {
+		const lesson = LESSONS[0];
+		const old = {
+			...freshProgress(),
+			level: 1,
+			quizDone: [lesson.id],
+			goals: [1, 2, 3].map((goal) => `${lesson.id}:${goal}`),
+			solved: FORMER_LEVEL_1[lesson.id]
+				.split(" ")
+				.map((task) => solvedKey(lesson.id, "1", task)),
+		};
+		const app = await openApp("", old);
+		const link = () =>
+			app.get(`.lesson-link[data-lesson="${lesson.id}"]`).classList;
+		expect(link().contains("complete")).toBe(true);
+		await app.click(`.lesson-link[data-lesson="${lesson.id}"]`);
+		expect(app.read().earlier).toEqual([lesson.id]);
+		expect(app.stars()).toEqual([true, true, false]);
+		app.step("practice");
+		expect(app.all("[data-page]").map((dot) => dot.textContent)).toEqual([
+			"★",
+			"★",
+			"★",
+			"★",
+			"4",
+			"5",
+		]);
+	});
 	it.each(["bg5-mikroskop", "bg5-verdauung", "bg5-bestimmen"])(
 		"helps with %s after a wrong answer without marking it correct",
 		async (id) => {
@@ -171,25 +218,24 @@ describe("Actual page event handlers", () => {
 		},
 	);
 	it("asks for an answer instead of judging an empty field", async () => {
-		const id = "bg5-puls-atmung";
-		const page = practiceTasks(lessonOf(id), 1).findIndex((t) => t.kind === "type");
-		const app = await openApp(at(lessonOf(id), "practice"));
-		await app.click(`[data-page="${page}"]`);
+		const lesson = lessonOf("bg5-arbeitstechniken");
+		const app = await openApp(at(lesson, "practice"));
+		await app.click('[data-page="4"]');
 		await app.write("  ");
-		expect(app.say()).toContain("Schreib zuerst");
-		await app.write("20");
+		expect(app.say()).toBe("Schreib zuerst deine Antwort in das Feld.");
+		await app.write("4");
 		expect(app.say()).toContain("Noch nicht.");
 		expect(app.read().solved).toEqual([]);
-		await app.write("80 Schläge");
-		expect(app.read().solved).toEqual([`${id}:1:t1`]);
+		await app.write("0,5 g");
+		expect(app.read().solved).toEqual([`${lesson.id}:bonus:bean`]);
 	});
-	it("keeps a solved task when the child tries a wrong answer later or changes the level", async () => {
+	it("keeps a solved task when the child tries a wrong answer later or turns the page", async () => {
 		const lesson = LESSONS[0];
 		const app = await openApp(at(lesson, "practice"));
 		await app.answer(quick(lesson).answer);
 		await app.answer(quick(lesson).wrong[0]);
-		await app.level(2);
-		await app.level(1);
+		await app.click('[data-page="4"]');
+		await app.click('[data-page="0"]');
 		expect(app.read().quizDone).toEqual([lesson.id]);
 	});
 	it("never takes back what another tab has solved", async () => {
@@ -317,27 +363,37 @@ function solveRound(app: App, round: Round): void {
 		for (const turn of round.turns)
 			press(`[data-reply="${turn.options.findIndex((o) => o.strong)}"]`);
 }
-async function practise(app: App, lesson: Lesson, level: Level): Promise<void> {
-	const tasks = practiceTasks(lesson, level);
-	for (const [i, task] of tasks.entries()) {
-		await app.click(`[data-page="${i}"]`);
-		expect(shown(app.get(".question"))).toBe(read(task.question));
-		if (task.kind === "choice") await app.answer(task.answer);
-		else if (task.kind === "type") await app.write(task.answers[0]);
-		else {
-			for (const answer of task.answers)
-				app.get(`[data-segment="${answer}"]`).click();
-			if (task.answers.length > 1) app.get("#check").click();
-			await app.settled();
-		}
-		expect(app.say()).toBe(read(praise(task.explain)));
+async function solveTask(app: App, lesson: Lesson, page: number): Promise<void> {
+	const task = taskRow(lesson)[page];
+	await app.click(`[data-page="${page}"]`);
+	// The facts a task is about stand above its question, line by line.
+	const lines = task.question.split("\n").map(read);
+	expect(shown(app.get(".question"))).toBe(lines.pop());
+	expect(app.all(".given").map(shown)).toEqual(
+		lines.length ? [lines.join("")] : [],
+	);
+	// A tip stands above the required tasks only.
+	expect(app.all(".tip")).toHaveLength(isBonus(lesson, page) ? 0 : 1);
+	expect(app.all("#bonus-note")).toHaveLength(isBonus(lesson, page) ? 1 : 0);
+	if (task.kind === "choice") await app.answer(task.answer);
+	if (task.kind === "type") await app.write(task.answers[0]);
+	if (task.kind === "tap") {
+		await app.tap(task.answers);
+		if (task.answers.length > 1) await app.click("#check");
 	}
+	if (task.kind === "order") {
+		await app.tap(task.parts.map((_, i) => i));
+		await app.click("#check");
+	}
+	expect(app.say()).toBe(read(praise(task.explain)));
 }
+const REQUIRED = [0, 1, 2, 3];
+const BONUS = [4, 5];
 describe("the whole way through a lesson", () => {
 	it.each(STUDIO.map((s) => s.id))("%s", async (id) => {
 		const lesson = lessonOf(id);
 		const studio = studioLesson(id);
-		const app = await openApp(`#lesson=${id}&level=1`);
+		const app = await openApp(`#lesson=${id}`);
 		// The marks of the content files must never reach the page.
 		const page = () => {
 			const text = shown(app.get("#main"));
@@ -372,18 +428,30 @@ describe("the whole way through a lesson", () => {
 		expect(app.stars()).toEqual([true, false, false]);
 
 		app.step("practice");
-		await practise(app, lesson, 1);
+		expect(shown(app.get("#row-note"))).toBe("");
+		for (const task of REQUIRED) await solveTask(app, lesson, task);
 		expect(app.stars()).toEqual([true, true, false]);
+		expect(shown(app.get("#row-note"))).toBe(
+			"Aufgaben geschafft! Dein Feldbuch bekommt eine neue Seite. Der Bonus ist freiwillig.",
+		);
+		expect(app.get("#step-next").textContent).toBe("Zum Bonus →");
 
 		app.step("show");
 		expect(shown(app.get(".field-page"))).toContain(FINDS[id]);
 		expect(shown(app.get(".field-page"))).toContain(studio.note);
 
-		await app.level(2);
-		app.step("practice");
-		await practise(app, lesson, 2);
+		// The third star is still open: the page offers the way to it.
+		await app.click("#to-bonus");
+		expect(
+			app.get('[data-step="practice"]').getAttribute("aria-current"),
+		).toBeTruthy();
+		for (const task of BONUS) await solveTask(app, lesson, task);
 		expect(app.stars()).toEqual([true, true, true]);
+		expect(shown(app.get("#row-note"))).toBe("");
 		page();
+
+		app.step("show");
+		expect(app.all("#to-bonus")).toHaveLength(0);
 
 		await app.click("#back");
 		expect(app.get(".tray").textContent).toBe(
@@ -392,5 +460,169 @@ describe("the whole way through a lesson", () => {
 		expect(
 			app.get(`.lesson-link[data-lesson="${id}"]`).classList.contains("complete"),
 		).toBe(true);
+	});
+});
+
+describe("the bonus", () => {
+	const lesson = lessonOf("bg5-zyklus-befruchtung");
+	it("helps only after a wrong answer", async () => {
+		for (const own of LESSONS) {
+			const app = await openApp(at(own, "practice"));
+			for (const page of BONUS) {
+				const task = taskRow(own)[page];
+				await app.click(`[data-page="${page}"]`);
+				expect(shown(app.get("#step"))).not.toContain(read(task.tip));
+				if (task.kind === "choice")
+					for (const [i, wrong] of task.wrong.entries()) {
+						await app.answer(wrong);
+						expect(app.say()).toBe(read(task.hints?.[i] ?? ""));
+					}
+				if (task.kind === "type") await app.write("7");
+				if (task.kind === "tap") {
+					const wrong = task.segments
+						.map((_, i) => i)
+						.filter((i) => !task.answers.includes(i));
+					await app.tap(wrong.slice(0, task.answers.length));
+					await app.click("#check");
+				}
+				if (task.kind === "order") {
+					await app.tap(task.parts.map((_, i) => i).reverse());
+					await app.click("#check");
+				}
+				if (task.kind !== "choice")
+					expect(app.say()).toBe(read(`Noch nicht. ${task.tip}`));
+				expect(app.read().solved).toEqual([]);
+			}
+		}
+	});
+	it("numbers the steps in the order of the taps", async () => {
+		const app = await openApp(at(lesson, "practice"));
+		await app.click('[data-page="5"]');
+		const ranks = () =>
+			(taskRow(lesson)[5] as OrderTask).parts.map(
+				(_, i) => app.get(`[data-segment="${i}"] .rank`).textContent,
+			);
+		await app.tap([3, 0, 1]);
+		expect(ranks()).toEqual(["2. ", "3. ", "", "1. ", ""]);
+		// A second tap takes the step out, and the others move up.
+		await app.tap([3]);
+		expect(ranks()).toEqual(["1. ", "2. ", "", "", ""]);
+		await app.click("#check");
+		expect(app.say()).toContain("Noch nicht.");
+		await app.tap([2, 3, 4]);
+		await app.click("#check");
+		expect(app.say()).toContain("Richtig!");
+		expect(app.all(".segment").every((s) => s.classList.contains("marked"))).toBe(
+			true,
+		);
+	});
+	it("shows no open task where the whole former level 2 was solved", async () => {
+		const initial = freshProgress();
+		initial.solved = FORMER_LEVEL_2[lesson.id]
+			.split(" ")
+			.map((task) => solvedKey(lesson.id, "2", task));
+		const app = await openApp(at(lesson, "practice"), initial);
+		const dots = app.all("[data-page]");
+		expect(dots).toHaveLength(6);
+		for (const dot of dots) {
+			expect(dot.textContent).toBe("★");
+			expect(dot.getAttribute("aria-label")).toMatch(/, geschafft$/);
+		}
+		expect(shown(app.get("#row-note"))).toContain("Aufgaben geschafft!");
+	});
+	it("keeps a lesson open whose level 2 was only half done before", async () => {
+		const initial = freshProgress();
+		initial.goals = [1, 2, 3].map((goal) => `${lesson.id}:${goal}`);
+		initial.solved = FORMER_LEVEL_2[lesson.id]
+			.split(" ")
+			.slice(0, 2)
+			.map((task) => solvedKey(lesson.id, "2", task));
+		const app = await openApp(at(lesson, "practice"), initial);
+		expect(app.stars()).toEqual([true, false, true]);
+		for (const page of BONUS) await solveTask(app, lesson, page);
+		expect(app.stars()).toEqual([true, false, true]);
+		expect(app.get("#row-note").textContent).toBe("");
+		await app.click("#back");
+		expect(app.all(".lesson-link.complete")).toHaveLength(0);
+	});
+	it("names every task for a screen reader and says at once when it is done", async () => {
+		const app = await openApp(at(lesson, "practice"));
+		const labels = () =>
+			app.all("[data-page]").map((dot) => dot.getAttribute("aria-label"));
+		expect(labels()).toEqual([
+			"Schnellcheck",
+			"Aufgabe 1",
+			"Aufgabe 2",
+			"Aufgabe 3",
+			"Bonus, Aufgabe 4",
+			"Bonus, Aufgabe 5",
+		]);
+		await solveTask(app, lesson, 0);
+		await solveTask(app, lesson, 5);
+		expect(labels()[0]).toBe("Schnellcheck, geschafft");
+		expect(labels()[5]).toBe("Bonus, Aufgabe 5, geschafft");
+	});
+	it("leads from the finished page to the open bonus task", async () => {
+		const app = await openApp(at(lesson, "practice"));
+		for (const page of [...REQUIRED, 4]) await solveTask(app, lesson, page);
+		const initial = app.read();
+		initial.goals = [1, 2, 3].map((goal) => `${lesson.id}:${goal}`);
+		const shown = await openApp(at(lesson, "show"), initial);
+		await shown.click("#to-bonus");
+		expect(shown.get('[data-page="5"]').getAttribute("aria-current")).toBe("true");
+		await solveTask(shown, lesson, 5);
+		shown.step("show");
+		expect(shown.all("#to-bonus")).toHaveLength(0);
+	});
+	it("offers more than ticking boxes", () => {
+		const kinds = LESSONS.flatMap(bonusTasks).map((task) => task.kind);
+		const count = (kind: string) => kinds.filter((k) => k === kind).length;
+		expect(["choice", "tap", "order", "type"].map(count)).toEqual([68, 3, 4, 13]);
+	});
+});
+
+describe("the second text", () => {
+	const lesson = lessonOf("bg5-protokoll-diagramme");
+	const write = async (app: App, text: string) => {
+		app.get("#draft").enter(text);
+		await app.click("#compare");
+		for (const box of app.all(".criterion")) box.tick();
+		await app.click("#accept");
+	};
+	it("stands on a page of its own and keeps its own draft", async () => {
+		const app = await openApp(at(lesson, "show"));
+		const { jobs } = studioLesson(lesson.id);
+		expect(shown(app.get("#step h2"))).toBe(read(jobs[0]));
+		expect(app.get(".task-prompt").textContent).toBe(lesson.tasks[1].prompt);
+		await write(app, lesson.tasks[1].model);
+		await app.click('[data-page="1"]');
+		expect(shown(app.get("#step h2"))).toBe(read(jobs[1]));
+		expect(app.get(".task-prompt").textContent).toBe(lesson.tasks[2].prompt);
+		// Beginnings of sentences help with the first text only.
+		expect(app.all("[data-start]")).toHaveLength(0);
+		expect(app.get("#bonus-note").textContent).toBe(
+			"Extra Noch ein Text, wenn du magst. Deine Lektion zählt auch ohne ihn.",
+		);
+		expect(app.get("#draft").value).toBe("");
+		await write(app, lesson.tasks[2].model);
+		expect(app.read().drafts).toEqual({
+			[writingKey(lesson.id, 1)]: lesson.tasks[1].model,
+			[writingKey(lesson.id, 2)]: lesson.tasks[2].model,
+		});
+		expect(app.read().writingDone).toHaveLength(2);
+		expect(app.all("[data-page]").map((dot) => dot.textContent)).toEqual([
+			"★",
+			"★",
+		]);
+	});
+	it("lets nobody pass it on the way to the next lesson", async () => {
+		const app = await openApp(at(lesson, "show"));
+		expect(app.get("#step-next").textContent).toBe("Zurück zur Station →");
+		await app.click('[data-page="1"]');
+		await app.click("#step-back");
+		expect(app.get(".task-prompt").textContent).toBe(lesson.tasks[1].prompt);
+		await app.click("#step-next");
+		expect(app.url.hash).not.toContain("lesson=");
+		expect(app.all(".lesson-link")).toHaveLength(LESSONS.length);
 	});
 });

@@ -1,6 +1,8 @@
 // Short spellings for lesson content. Cards are written in the order of the
 // solution; mixed() lays them out differently, the same way every time.
+import { hash } from "../engine";
 import type { Who } from "../people";
+import { held } from "../rich";
 import type { Picture } from "../scenes/picture";
 import type {
 	Card,
@@ -9,6 +11,7 @@ import type {
 	Control,
 	MarkRound,
 	Option,
+	OrderTask,
 	PlaceRound,
 	Role,
 	Segment,
@@ -26,12 +29,6 @@ export const c = (role: Role, text: string, label?: string): Chip => ({
 	...(label ? { label } : {}),
 });
 
-const hash = (value: string): number => {
-	let seed = 2166136261;
-	for (const character of value)
-		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
-	return seed;
-};
 /** A steady shuffle that never leaves the cards in the order of the solution. */
 export function mixed(cards: Card[]): Card[] {
 	const order = [...cards].sort((a, b) => hash(a.text + a.id) - hash(b.text + b.id));
@@ -174,16 +171,16 @@ export const choice = (
 	answer: string,
 	wrong: WrongRow[],
 	explain: string,
-	tip?: string,
+	tip: string,
 ): ChoiceTask => ({
 	kind: "choice",
 	id,
-	question,
-	answer,
-	wrong: wrong.map(([text]) => text),
-	hints: wrong.map(([, hint]) => hint),
-	explain,
-	...(tip ? { tip } : {}),
+	question: held(question),
+	answer: held(answer),
+	wrong: wrong.map(([text]) => held(text)),
+	hints: wrong.map(([, hint]) => held(hint)),
+	explain: held(explain),
+	tip: held(tip),
 });
 export const tap = (
 	id: string,
@@ -191,27 +188,42 @@ export const tap = (
 	segments: string[],
 	answers: number[],
 	explain: string,
-	tip?: string,
+	tip: string,
 ): TapTask => ({
 	kind: "tap",
 	id,
-	question,
-	segments,
+	question: held(question),
+	segments: segments.map(held),
 	answers,
-	explain,
-	...(tip ? { tip } : {}),
+	explain: held(explain),
+	tip: held(tip),
+});
+/** Parts to put in order, written here in the right one. */
+export const order = (
+	id: string,
+	question: string,
+	parts: string[],
+	explain: string,
+	tip: string,
+): OrderTask => ({
+	kind: "order",
+	id,
+	question: held(question),
+	parts: parts.map(held),
+	explain: held(explain),
+	tip: held(tip),
 });
 export const type = (
 	id: string,
 	question: string,
 	answers: string[],
 	explain: string,
-	tip?: string,
+	tip: string,
 ): TypeTask => ({
 	kind: "type",
 	id,
-	question,
+	question: held(question),
 	answers,
-	explain,
-	...(tip ? { tip } : {}),
+	explain: held(explain),
+	tip: held(tip),
 });

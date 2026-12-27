@@ -15,7 +15,7 @@ import {
   updateDraft,
 } from "../src/storage/progress";
 import { studioLesson } from "../src/studio/content";
-import { practiceTasks } from "../src/studio/stars";
+import { requiredTasks } from "../src/studio/stars";
 import {
   ZAM_CELL_ID,
   lessonLink,
@@ -39,8 +39,8 @@ function learnerText(l: (typeof LESSONS)[number]): string {
     l.quiz.answer,
     ...l.quiz.wrong,
     l.quiz.explanation,
-    ...[1, 2].flatMap((level) => {
-      const t = l.tasks[level as 1 | 2];
+    ...[1, 2].flatMap((text) => {
+      const t = l.tasks[text as 1 | 2];
       return [t.prompt, ...t.hints, t.model, ...t.criteria];
     }),
   ].join("\n");
@@ -224,15 +224,16 @@ describe("ZAM cell and public contract", () => {
   it("builds lesson deep links and tracks completion", () => {
     expect(STORAGE_KEY).toBe("biologie_gy5_academy_progress_v1");
     expect(lessonLink("bg5-zellen")).toBe(`${APP}#lesson=bg5-zellen`);
-    expect(parseTrainingDeepLink("#lesson=bg5-zellen&level=2")).toEqual({ lessonId: "bg5-zellen", level: 2 });
+    // Links from the time of the two levels still open their lesson.
+    expect(parseTrainingDeepLink("#lesson=bg5-zellen&level=2")).toEqual({ lessonId: "bg5-zellen" });
     const p = freshProgress();
     const id = LESSONS[0].id;
     updateDraft(p, id, 1, LESSONS[0].tasks[1].model);
     expect(confirmWriting(p, id, 1, LESSONS[0].tasks[1].model)).toBe(true);
     for (const goal of [1, 2, 3]) recordGoal(p, id, goal);
-    // The writing task is an extra; the workshop and one level of tasks count.
+    // The writing task is an extra; the workshop and the required tasks count.
     expect(isComplete(p, id)).toBe(false);
-    for (const task of practiceTasks(LESSONS[0], 1)) recordTask(p, id, 1, task.id);
+    for (const task of requiredTasks(LESSONS[0])) recordTask(p, id, "1", task.id);
     expect(isComplete(p, id)).toBe(true);
     expect(completion(p)).toMatchObject({ completed: 1, total: 44 });
   });

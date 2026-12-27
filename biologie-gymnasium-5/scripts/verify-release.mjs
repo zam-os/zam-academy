@@ -34,7 +34,8 @@ const instructions = execFileSync(
 );
 assert.match(instructions, /BIOLOGIE 5 GYMNASIUM/);
 assert.match(instructions, /Entdecken, Verstehen, Werkstatt, Üben und Zeigen/);
-assert.match(instructions, /Level 1 .* oder Level 2/);
+assert.match(instructions, /Der Bonus ist freiwillig/);
+assert.doesNotMatch(instructions, /Level/);
 assert.doesNotMatch(instructions, /GESCHICHTE|MITTELSCHULE|REALSCHULE|Oben in der App/);
 for (const starter of ["Start-Mac.command", "start-linux.sh"])
   execFileSync("sh", ["-n", join(root, "release", name, starter)]);

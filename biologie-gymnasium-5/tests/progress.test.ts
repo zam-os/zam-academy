@@ -51,13 +51,11 @@ describe("two open tabs", () => {
 		first.progress.workshopDone.push(id);
 		first.save();
 		stale.progress.activeLessonId = plainId;
-		stale.progress.level = 2;
 		stale.save();
 		expect(loadProgress().drafts[key]).toBe(firstText);
 		expect(loadProgress().writingDone).toEqual([key]);
 		expect(loadProgress().workshopDone).toEqual([id]);
 		expect(stale.progress.activeLessonId).toBe(plainId);
-		expect(stale.progress.level).toBe(2);
 	});
 
 	it("joins work on different drafts without treating stale drafts as edits", () => {
@@ -104,19 +102,17 @@ describe("two open tabs", () => {
 		expect(loadProgress().quizDone).toContain(plainId);
 	});
 
-	it("adopts a storage event without changing this tab's lesson or level", () => {
+	it("adopts a storage event without changing this tab's lesson", () => {
 		const baseline = freshProgress();
 		const own = structuredClone(baseline);
 		const stored = freshProgress();
 		own.activeLessonId = plainId;
-		own.level = 2;
 		updateDraft(stored, id, 1, firstText);
 		stored.writingDone.push(key);
 		const merged = mergeProgress(stored, own, baseline);
 		expect(merged.drafts[key]).toBe(firstText);
 		expect(merged.writingDone).toContain(key);
 		expect(merged.activeLessonId).toBe(plainId);
-		expect(merged.level).toBe(2);
 	});
 
 	it("keeps an unsaved local edit while receiving unrelated storage changes", () => {

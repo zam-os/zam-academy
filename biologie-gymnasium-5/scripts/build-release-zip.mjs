@@ -80,8 +80,9 @@ Dein Fortschritt bleibt im Browser gespeichert.
 
 Jede Lektion hat fünf Schritte:
 Entdecken, Verstehen, Werkstatt, Üben und Zeigen.
-Beim Üben wählst du Level 1 (mit Tipp) oder Level 2 (ohne Tipp).
-Eine Lektion ist fertig, wenn du die Werkstatt und ein Level geschafft hast.
+Beim Üben kommen ein Schnellcheck, drei Aufgaben mit Tipp und zwei schwerere
+Bonusaufgaben. Eine Lektion ist fertig, wenn du die Werkstatt und die Aufgaben
+mit Tipp geschafft hast. Der Bonus ist freiwillig.
 
 Behalten mit ZAM: Die Zelle "Biologie 5 Gymnasium (ZAM Academy)"
 hält, was du hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.
