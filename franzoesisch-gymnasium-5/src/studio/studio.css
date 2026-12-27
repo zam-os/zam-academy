@@ -396,9 +396,6 @@ main:has(.studio) {
 	flex: 1;
 	min-width: 0;
 }
-.studio-head .level-select {
-	font-size: 0.875rem;
-}
 .studio-head h1 {
 	font-size: clamp(1.4rem, 2.6vw, 1.9rem);
 	line-height: 1.2;
@@ -440,6 +437,7 @@ main:has(.studio) {
 }
 .stepper button {
 	width: 100%;
+	height: 100%;
 	min-height: 2.75rem;
 	display: flex;
 	align-items: center;
@@ -529,10 +527,17 @@ main:has(.studio) {
 	float: right;
 	display: flex;
 	flex-wrap: wrap;
+	align-items: center;
 	gap: 0.4rem;
 	list-style: none;
 	padding: 0;
-	margin: 0;
+	margin: 0 0 0.4rem 0.9rem;
+}
+.dots .bonus-word {
+	font-size: 0.875rem;
+	font-weight: 700;
+	color: var(--gold);
+	margin-left: 0.35rem;
 }
 .dots button {
 	width: 2rem;
@@ -553,6 +558,10 @@ main:has(.studio) {
 	background: #f7b52c;
 	border-color: #a86a00;
 	color: #3d2700;
+}
+.dots .on[aria-current] {
+	border-color: var(--stage-accent);
+	box-shadow: 0 0 0 2px var(--stage-accent);
 }
 .portrait {
 	width: 4.2rem;
@@ -1493,6 +1502,47 @@ button.paper-card:hover {
 	color: var(--gold);
 	margin-right: 0.3rem;
 }
+.row-note {
+	display: flow-root;
+	width: fit-content;
+	max-width: 100%;
+	margin: 0.9rem 0 0;
+	padding: 0.55rem 0.95rem;
+	border-radius: 0.75rem;
+	border: 1.5px solid var(--good);
+	background: color-mix(in srgb, var(--good) 12%, var(--surface));
+	font-size: 0.95rem;
+}
+.row-note b {
+	color: color-mix(in srgb, var(--good) 70%, var(--ink));
+	margin-right: 0.35rem;
+}
+.row-note.bonus-note {
+	margin: 0 0 0.6rem;
+	border-color: var(--gold);
+	background: var(--gold-soft);
+}
+.row-note.bonus-note b {
+	color: var(--gold);
+}
+.second-text {
+	margin-top: 1.2rem;
+	border: 1px solid var(--line);
+	border-radius: 0.9rem;
+	padding: 0.7rem 1rem;
+	background: var(--bg);
+}
+.second-text > summary {
+	color: var(--accent);
+	font-size: 0.95rem;
+}
+.second-text h3 {
+	font-size: 1.05rem;
+	margin: 0.7rem 0 0.4rem;
+}
+.second-text .task-prompt {
+	margin: 0.3rem 0 0.7rem;
+}
 .answers {
 	display: grid;
 	gap: 0.7rem;
@@ -1831,6 +1881,27 @@ main summary {
 		width: min(100%, 30rem);
 	}
 }
+@media (max-width: 740px) {
+	.stepper {
+		grid-template-columns: repeat(5, auto);
+	}
+	.stepper button {
+		position: relative;
+		flex-direction: column;
+		gap: 0.1rem;
+		font-size: 0.875rem;
+	}
+	.stepper button:not([aria-current]) span {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+	.stepper [aria-current] span {
+		white-space: nowrap;
+	}
+}
 @media (max-width: 640px) {
 	.stop span {
 		font-size: 0.875rem;
@@ -1870,27 +1941,7 @@ main summary {
 	}
 	.dots {
 		float: none;
-	}
-	.stepper button {
-		flex-direction: column;
-		gap: 0.1rem;
-		font-size: 0.875rem;
-	}
-	.stepper button:not([aria-current]) span {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip-path: inset(50%);
-	}
-	.stepper {
-		grid-template-columns: repeat(5, auto);
-	}
-	.stepper button {
-		position: relative;
-	}
-	.stepper [aria-current] span {
-		white-space: nowrap;
+		margin: 0 0 0.6rem;
 	}
 	/* "Zur Karte" already leads back; the lesson gets the height. */
 	body:has(.studio) :is(.header nav, #zam) {
@@ -1918,11 +1969,7 @@ main summary {
 		padding: 0.7rem 0.8rem;
 		white-space: nowrap;
 	}
-	.path-heading .level-select {
-		flex-wrap: wrap;
-		gap: 0.2rem 0.7rem;
-	}
-	/* One row for the way back, stars and level; the title gets its own. */
+	/* One row for the way back and stars; the title gets its own. */
 	.studio-head {
 		flex-wrap: wrap;
 		justify-content: space-between;
@@ -1934,17 +1981,6 @@ main summary {
 	}
 	.studio-head .eyebrow {
 		display: none;
-	}
-	.studio-head .level-select > span {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip-path: inset(50%);
-	}
-	.studio-head .level-select select {
-		font-size: 0.875rem;
-		padding-inline: 0.5rem 0.3rem;
 	}
 	.studio-head .star {
 		width: 1.5rem;

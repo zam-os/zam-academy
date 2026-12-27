@@ -131,7 +131,7 @@ const articles: StudioLesson = {
 		"*Une* steht nur vor einem einzelnen, weiblichen Nomen.",
 		"*Le livre* ist immer noch nur ein Buch.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Zuerst: *Il y a un chat.* Danach sprichst du über denselben Kater. Wie?",
@@ -140,20 +140,14 @@ const articles: StudioLesson = {
 				["Un chat est noir.", "*Un* führt etwas Neues ein. Den Kater kennt man schon."],
 				["Les chat est noir.", "*Les* steht vor der Mehrzahl."],
 			],
-			"Bekanntes bekommt den bestimmten Artikel.",
-		),
-		type(
-			"t2",
-			"Aus *une trousse* werden mehrere, irgendwelche. Schreibe Artikel und Nomen.",
-			["des trousses"],
-			"*Une* wird zu *des*, *trousse* bekommt ein s.",
+			"Wenn ein Nomen schon bekannt ist, steht der bestimmte Artikel in der Einzahl: *Le chat est noir.*",
 		),
 		tap(
 			"t3",
 			"Vor welchen Wörtern steht *l’*? Tippe alle an.",
 			["école", "table", "ami", "livre"],
 			[0, 2],
-			"Beide Wörter beginnen mit einem Vokal.",
+			"Vor *école* und *ami* steht *l’*, weil beide Wörter mit einem Vokal beginnen (*l’école*, *l’ami*).",
 		),
 	],
 	again: "Text über das Klassenzimmer lesen",
@@ -290,7 +284,7 @@ const famille: StudioLesson = {
 		"*Mon* steht vor männlichen Wörtern oder vor einem Vokal.",
 		"*Mes* steht vor der Mehrzahl.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Son père habite à Lyon.* Wessen Vater kann das sein?",
@@ -299,20 +293,14 @@ const famille: StudioLesson = {
 				["~nur sein Vater", "*Son* richtet sich nach *père*, nicht nach dem Kind."],
 				["~nur ihr Vater", "*Son* kann auch zu einem Jungen gehören."],
 			],
-			"*Son* verrät nur: *Père* ist männlich.",
-		),
-		type(
-			"t2",
-			"Du und deine Schwester sprecht: „unsere Eltern“ heißt ___ parents.",
-			["nos"],
-			"Wir und Mehrzahl: *nos*.",
+			"*Son* richtet sich im Französischen nach dem Besitzwort (*père*, männlich) – es bedeutet deshalb „sein Vater“ oder „ihr Vater“.",
 		),
 		tap(
 			"t3",
 			"Bei welchen Gruppen sagst du *elles*? Tippe alle an.",
 			["Lina et Inès", "Lina et Paul", "Zoé et Nathalie", "Noé et Léo"],
 			[0, 2],
-			"*Elles* steht nur für rein weibliche Gruppen.",
+			"Nur *Lina et Inès* und *Zoé et Nathalie* sind rein weibliche Gruppen (*elles*); sobald ein Junge oder Mann dabei ist, steht *ils*.",
 		),
 	],
 	again: "Text über die Familie lesen",
@@ -431,29 +419,19 @@ const animaux: StudioLesson = {
 		"So heißt es auf Englisch.",
 		"*Deux* verlangt die Mehrzahl.",
 	],
-	transfer: [
+	bonus: [
 		tap(
 			"t1",
 			"Auf dem Zettel sind zwei Fehler. Tippe sie an.",
 			["des animals", "des chats", "des jeus", "des livres"],
 			[0, 2],
-			"Richtig heißt es *des animaux* und *des jeux*.",
+			"*Des animals* (richtig: *des animaux*) und *des jeus* (richtig: *des jeux*) sind falsch; *chats* und *livres* bilden die Mehrzahl regelmäßig auf *-s*.",
 		),
 		type(
 			"t2",
-			"Das neue Wort *un journal* (Zeitung) funktioniert wie *animal*. Schreibe: des ___.",
+			"Das neue Wort *un journal* (Zeitung) funktioniert wie *animal*. Schreibe: *des ___.*",
 			["journaux"],
-			"Aus *-al* wird *-aux*: *journaux*.",
-		),
-		choice(
-			"t3",
-			"Du kennst *un cadeau, des cadeaux*. Wie heißt die Mehrzahl von *un gâteau* (Kuchen)?",
-			"des gâteaux",
-			[
-				["des gâteaus", "Auch *gâteau* endet auf *-eau*."],
-				["des gâtaux", "*-eau* bleibt erhalten."],
-			],
-			"*Gâteau* endet wie *cadeau* auf *-eau* und bekommt ein x.",
+			"Wie bei *animal → animaux* wird *-al* in der Mehrzahl zu *-aux*: *des journaux*.",
 		),
 	],
 	again: "Text über den Geburtstag lesen",
@@ -574,7 +552,7 @@ const maison: StudioLesson = {
 		"*À* und *le* stehen nie nebeneinander.",
 		"*Aux* ist *à + les*, also Mehrzahl.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du gehst zur Schule: *l’école*. Welcher Satz stimmt?",
@@ -583,20 +561,13 @@ const maison: StudioLesson = {
 				["Je vais au école.", "*Au* ist *à + le*. Hier steht *l’*."],
 				["Je vais du école.", "*Du* kommt von *de + le*."],
 			],
-			"Vor *l’* bleibt *à* getrennt.",
-		),
-		tap(
-			"t2",
-			"Im Bild steht das Haus links, der Park rechts. Welcher Satz ist falsch?",
-			["À gauche, il y a une maison.", "Le parc est à gauche.", "À droite, il y a un parc."],
-			[1],
-			"Der Park ist rechts: *à droite*.",
+			"Vor *l’* verschmilzt *à* nicht, sondern bleibt getrennt: *Je vais à l’école.*",
 		),
 		type(
 			"t3",
-			"„die Tür des Hauses“ heißt: la porte ___ maison.",
+			"„die Tür des Hauses“ heißt: *la porte ___ maison.*",
 			["de la"],
-			"Vor *la* bleibt *de* getrennt.",
+			"Vor *la* verschmilzt *de* nicht, sondern bleibt getrennt: *la porte de la maison*.",
 		),
 	],
 	again: "Beschreibung des Viertels lesen",
@@ -728,29 +699,19 @@ const fiche: StudioLesson = {
 		"Martin steht hinter *Nom*, das ist der Nachname.",
 		"Lyon ist die Stadt in der Adresse.",
 	],
-	transfer: [
+	bonus: [
 		tap(
 			"t1",
 			"Eine öffentliche Einladung zum Club: Welche zwei Angaben lässt du besser weg?",
 			["le 6 juin", "ma date de naissance", "au parc", "mon adresse"],
 			[1, 3],
-			"Geburtsdatum und eigene Adresse sind privat.",
+			"*Ma date de naissance* (Geburtsdatum) und *mon adresse* (Adresse) sind persönliche Daten und gehören nicht in eine öffentliche Einladung.",
 		),
 		type(
 			"t2",
 			"Schreibe „am 3. April“ auf Französisch, mit Ziffer.",
 			["le 3 avril", "le trois avril"],
-			"Nach *le* steht die normale Zahl, dann der Monat.",
-		),
-		choice(
-			"t3",
-			"Das Fest ist *le 1er juillet*. Wann ist das?",
-			"~am 1. Juli",
-			[
-				["~am 1. Juni", "Juni heißt *juin*."],
-				["~am 11. Juli", "*1er* ist die Abkürzung für *premier*."],
-			],
-			"*Juillet* ist der Juli.",
+			"Nach *le* steht ab dem 2. Tag die normale Zahl und dann der klein geschriebene Monat: *le 3 avril*.",
 		),
 	],
 	again: "Ausgefülltes Formular lesen",

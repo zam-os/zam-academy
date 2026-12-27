@@ -134,13 +134,13 @@ const france: StudioLesson = {
 		"*Le Rhône* fließt durch Lyon.",
 		"*La Garonne* fließt durch Toulouse und Bordeaux.",
 	],
-	transfer: [
+	bonus: [
 		tap(
 			"t1",
 			"Welche zwei Städte liegen am selben Fluss?",
 			["Paris", "Toulouse", "Marseille", "Bordeaux"],
 			[1, 3],
-			"Beide liegen an der Garonne.",
+			"*Toulouse* und *Bordeaux* liegen beide an der Garonne (*Paris* liegt an der Seine, *Marseille* am Mittelmeer).",
 		),
 		choice(
 			"t2",
@@ -150,13 +150,7 @@ const france: StudioLesson = {
 				["~am Atlantik", "Dorthin fließen Loire und Garonne."],
 				["~am Ärmelkanal", "Dorthin fließt die Seine."],
 			],
-			"Die Rhône mündet westlich von Marseille ins Mittelmeer.",
-		),
-		type(
-			"t3",
-			"Ergänze die Himmelsrichtung: Marseille est au ___ de la France.",
-			["sud"],
-			"*Sud* heißt „Süden“.",
+			"Lyon liegt an der Rhône, die nach Süden fließt und westlich von Marseille ins Mittelmeer mündet.",
 		),
 	],
 	again: "Sätze zur Karte lesen",
@@ -279,7 +273,7 @@ const paris: StudioLesson = {
 		"Ein Flugzeug kommt im Text nicht vor.",
 		"Die Seine kommt vor, aber kein Schiff.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Zoé will aus dem Bild die Abfahrtszeit der U-Bahn ablesen. Was sagst du ihr?",
@@ -288,20 +282,14 @@ const paris: StudioLesson = {
 				["~Die U-Bahn fährt genau um 15 Uhr.", "Diese Angabe wäre erfunden."],
 				["~Miss die Strecke mit dem Lineal.", "Die Skizze hat keinen Maßstab."],
 			],
-			"Eine Skizze zeigt Orte, aber keine Zeiten.",
+			"Eine Skizze zeigt nur Orte im Überblick – Abfahrtszeiten musst du im aktuellen Fahrplan nachsehen.",
 		),
 		tap(
 			"t2",
 			"Welches Wort sagt, dass etwas danach kommt? Tippe es an.",
 			["Nous", "regardons", "la Seine.", "Après,", "nous mangeons."],
 			[3],
-			"*Après* heißt „danach“.",
-		),
-		type(
-			"t3",
-			"„Wir fahren mit dem Bus.“ Ergänze: Nous ___ le bus.",
-			["prenons"],
-			"Bei Verkehrsmitteln steht *prendre*.",
+			"*Après,* heißt „danach“ und ordnet den nächsten Schritt des Tagesplans ein.",
 		),
 	],
 	again: "Bericht aus Paris lesen",
@@ -417,7 +405,7 @@ const bretagne: StudioLesson = {
 		"Im Südosten liegen die Alpen.",
 		"Paris ist die Hauptstadt des ganzen Landes.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Jemand sagt: „In der Bretagne essen alle immer Crêpes.“ Was antwortest du?",
@@ -426,20 +414,14 @@ const bretagne: StudioLesson = {
 				["~Stimmt, auf dem Foto ist eine Crêpe.", "Ein Foto sagt nichts über alle Menschen."],
 				["~Nein, dort isst niemand Crêpes.", "Das ist genauso übertrieben."],
 			],
-			"„Alle“ und „immer“ passen selten auf Menschen.",
+			"Ein Beispiel beschreibt nie alle Menschen: Verallgemeinerungen wie „alle“ und „immer“ treffen auf ganze Regionen nicht zu.",
 		),
 		tap(
 			"t2",
 			"Welche Sätze beschreiben nur ein Foto? Tippe alle an.",
 			["À gauche, il y a une maison.", "Tout le monde est content.", "Le chat est devant la porte."],
 			[0, 2],
-			"*Tout le monde est content* kann man nicht sehen.",
-		),
-		type(
-			"t3",
-			"Frage Zoé, ob sie Crêpes mag: Tu ___ les crêpes ?",
-			["aimes"],
-			"Zu *tu* gehört *aimes*.",
+			"*À gauche, il y a une maison.* und *Le chat est devant la porte.* nennen nur Sichtbares; *Tout le monde est content* („alle sind zufrieden“) lässt sich an einem Foto nicht ablesen.",
 		),
 	],
 	again: "Text zur Bretagne lesen",
@@ -560,7 +542,7 @@ const voyage: StudioLesson = {
 		"*Chambre dix* gehört zum Hotel.",
 		"Am Flughafen fragt jemand nach dem Ausgang.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du hörst: *Le train pour Paris, quai six, à dix heures.* Wohin musst du?",
@@ -569,20 +551,13 @@ const voyage: StudioLesson = {
 				["~zu Bahnsteig 10", "*Dix heures* ist die Uhrzeit."],
 				["~zu Zimmer 6", "*Quai* ist der Bahnsteig."],
 			],
-			"*Quai six*: Bahnsteig 6. Um 10 Uhr fährt der Zug.",
+			"*Quai six* nennt den Bahnsteig (Bahnsteig 6); *à dix heures* ist die Abfahrtszeit (10 Uhr).",
 		),
 		type(
 			"t2",
-			"Du suchst den Ausgang: Où est la ___ ?",
+			"Du suchst den Ausgang: *Où est la ___ ?*",
 			["sortie"],
-			"*La sortie* ist der Ausgang.",
-		),
-		tap(
-			"t3",
-			"Welche Antworten sagen dir, wohin du gehen musst? Tippe alle an.",
-			["À droite.", "Dix euros.", "Quai deux.", "Merci !"],
-			[0, 2],
-			"*À droite* und *quai deux* zeigen den Weg.",
+			"*La sortie* ist der Ausgang: *Où est la sortie ?*",
 		),
 	],
 	again: "Reisedialoge noch einmal lesen",
@@ -699,7 +674,7 @@ const achats: StudioLesson = {
 		"Nach *beaucoup* steht *de*, auch in der Mehrzahl.",
 		"Zwischen *beaucoup* und dem Nomen fehlt ein Wort.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du hast 4 € und willst zwei Äpfel (je 1 €) und ein Baguette (1,50 €). Reicht das?",
@@ -708,20 +683,14 @@ const achats: StudioLesson = {
 				["~Nein, es fehlen 0,50 €.", "Rechne: 2 € + 1,50 €."],
 				["~Ja, es bleibt 1 €.", "2 € + 1,50 € sind 3,50 €."],
 			],
-			"2 € + 1,50 € = 3,50 €. Von 4 € bleiben 0,50 €.",
-		),
-		type(
-			"t2",
-			"„viele Bücher“: beaucoup ___ livres",
-			["de"],
-			"*Beaucoup de*, auch bei der Mehrzahl.",
+			"Zwei Äpfel (2 €) plus ein Baguette (1,50 €) kosten zusammen 3,50 €; von 4 € bleiben 0,50 € übrig.",
 		),
 		tap(
 			"t3",
 			"Welche zwei Mengen sind falsch?",
 			["un peu d’eau", "deux de pommes", "beaucoup des livres", "trois oranges"],
 			[1, 2],
-			"Richtig: *deux pommes* und *beaucoup de livres*.",
+			"*Deux de pommes* (nach Zahlen steht kein *de*: *deux pommes*) und *beaucoup des livres* (nach *beaucoup* steht nur *de*: *beaucoup de livres*) sind falsch.",
 		),
 	],
 	again: "Marktszene noch einmal lesen",

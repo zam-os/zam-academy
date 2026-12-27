@@ -31,7 +31,7 @@ import {
 } from "../src/zam/zam-link";
 import { studioLesson } from "../src/studio/content";
 import { solves } from "../src/studio/engine";
-import { goalReached, practiceTasks } from "../src/studio/stars";
+import { goalReached, requiredTasks } from "../src/studio/stars";
 import { clockLabel, numberParts, numberWord } from "../src/studio/tools";
 const items = cell.atoms.flatMap((a) => a.practice_items);
 
@@ -71,7 +71,7 @@ describe("Grade 5 first-language French teaching contract", () => {
 				expect(p.answers.length).toBeGreaterThan(0);
 				expect(p.feedback.length).toBeGreaterThan(10);
 			}
-			const [quick, ...short] = practiceTasks(l, 1);
+			const [quick, ...short] = requiredTasks(l);
 			expect(solves(quick, l.quiz.answer)).toBe(true);
 			for (const wrong of l.quiz.wrong) expect(solves(quick, wrong)).toBe(false);
 			short.forEach((task, i) => {
@@ -168,7 +168,7 @@ describe("answer handling, progress and routes", () => {
 		expect(normalise(" D’ABORD. ")).toBe("d'abord");
 		expect(normalise("e\u0301cole")).toBe("école");
 		const l = findLesson("f5-accents")!;
-		const [, a, at] = practiceTasks(l, 1);
+		const [, a, at] = requiredTasks(l);
 		expect([solves(a, "a"), solves(at, "à")]).toEqual([true, true]);
 		expect([solves(a, "à"), solves(at, "a")]).toEqual([false, false]);
 		expect(solves(at, "")).toBe(false);
@@ -203,12 +203,14 @@ describe("answer handling, progress and routes", () => {
 		);
 		expect(p.workshopDone).toEqual(["f5-bonjour"]);
 	});
-	it("keeps both task levels and all lesson deep links valid", () => {
+	it("opens legacy &level= links and all lesson deep links cleanly", () => {
 		for (const l of LESSONS)
-			for (const level of [1, 2])
-				expect(parseTrainingDeepLink(`#lesson=${l.id}&level=${level}`)).toEqual(
-					{ lessonId: l.id, level },
-				);
+			for (const route of [
+				`#lesson=${l.id}`,
+				`#lesson=${l.id}&level=1`,
+				`#lesson=${l.id}&level=2`,
+			])
+				expect(parseTrainingDeepLink(route)).toEqual({ lessonId: l.id });
 		expect(trainingBaseUrl("/app/", "?lesson=f5-mois&level=1&keep=yes")).toBe(
 			"/app/?keep=yes",
 		);

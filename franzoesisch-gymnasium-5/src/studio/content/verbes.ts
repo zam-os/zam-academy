@@ -10,7 +10,7 @@ import {
 	WAITING,
 } from "../scenes/marseille";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, shunt, tap, tune, type } from "./make";
+import { c, choice, mark, mixer, place, shunt, tap, tune } from "./make";
 
 const PEOPLE: Control[] = [
 	{ id: "p", label: "Wer?", stops: ["je", "tu", "elle", "nous", "vous", "ils"] },
@@ -122,19 +122,13 @@ const etreAvoir: StudioLesson = {
 		"*Nous sommes* heißt „wir sind“.",
 		"*Ont* gehört zu *ils* oder *elles*.",
 	],
-	transfer: [
+	bonus: [
 		tap(
 			"t1",
 			"Welche beiden Sätze sind falsch? Tippe sie an.",
 			["Nous êtes amis.", "Tu es à Lyon.", "Ils sont dix ans.", "Elle a un chat."],
 			[0, 2],
-			"Richtig: *Nous sommes amis* und *Ils ont dix ans*.",
-		),
-		type(
-			"t2",
-			"„Wir haben zwei Hunde.“ Ergänze: Nous ___ deux chiens.",
-			["avons"],
-			"Besitz steht mit *avoir*: *nous avons*.",
+			"*Nous êtes amis.* (richtig: *Nous sommes amis.*) und *Ils sont dix ans.* (Alter mit *avoir*: *Ils ont dix ans.*) sind falsch.",
 		),
 		choice(
 			"t3",
@@ -144,7 +138,7 @@ const etreAvoir: StudioLesson = {
 				["~Er hat Marseille.", "*Est* kommt von *être*, sein."],
 				["~Ihr seid in Marseille.", "„Ihr seid“ heißt *vous êtes*."],
 			],
-			"*On* bedeutet im Gespräch oft „wir“.",
+			"*On* bedeutet im Gespräch oft „wir“ und steht mit der 3. Person Singular (*est*): „Wir sind in Marseille.“",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -268,19 +262,13 @@ const er: StudioLesson = {
 		"*-ons* gehört zu *nous*.",
 		"*-ent* gehört zu *ils* und *elles*.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"*Chanter* heißt „singen“. Schreibe „wir singen“.",
-			["nous chantons"],
-			"Stamm *chant-* und die Endung *-ons*.",
-		),
+	bonus: [
 		tap(
-			"t2",
-			"Welche Formen klingen gleich? Tippe alle drei an.",
+			"b1",
+			"Bei welchen drei Formen bleibt die Verbendung stumm? Tippe alle drei an.",
 			["tu aimes", "nous aimons", "elle aime", "ils aiment", "vous aimez"],
 			[0, 2, 3],
-			"*-es*, *-e* und *-ent* sind stumm.",
+			"Bei *tu aimes*, *elle aime* und *ils aiment* bleiben die Verbendungen *-es*, *-e* und *-ent* stumm (nur *-ons* und *-ez* spricht man hörbar).",
 		),
 		choice(
 			"t3",
@@ -290,7 +278,7 @@ const er: StudioLesson = {
 				["elle parle", "Zwei Mädchen: Du brauchst die Mehrzahl."],
 				["elles parle", "Das Subjekt stimmt, aber die Endung fehlt."],
 			],
-			"Zu *elles* gehört *-ent*, auch wenn du es nicht hörst.",
+			"Für zwei Mädchen steht *elles*, und dazu gehört die stumme Mehrzahlendung *-ent*: *elles parlent*.",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -407,13 +395,7 @@ const erEcriture: StudioLesson = {
 		"Ohne e klingt das g hart wie in „Gong“.",
 		"*-ent* gehört zu *ils*, nicht zu *nous*.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"*Nager* heißt „schwimmen“ und funktioniert wie *manger*. Schreibe „wir schwimmen“.",
-			["nous nageons"],
-			"Vor o braucht das g ein e: *nageons*.",
-		),
+	bonus: [
 		choice(
 			"t2",
 			"*Lancer* heißt „werfen“. Welche *nous*-Form stimmt?",
@@ -422,14 +404,14 @@ const erEcriture: StudioLesson = {
 				["nous lancons", "So klingt das c wie k."],
 				["nous lanceons", "Bei c hilft kein e, sondern der Haken."],
 			],
-			"Wie bei *commencer*: *ç* vor o.",
+			"Wie bei *commencer* bleibt das *c* vor *o* mit Cédille weich: *nous lançons*.",
 		),
 		tap(
 			"t3",
 			"In welchen Lücken steht *è*? Tippe alle an.",
 			["tu ach_tes", "nous ach_tons", "elle préf_re", "vous préf_rez"],
 			[0, 2],
-			"Nur vor einer stummen Endung steht *è*.",
+			"Bei *tu achètes* und *elle préfère* ist die Endung stumm, darum steht *è*; bei *nous achetons* und *vous préférez* hörst du die Endung.",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",
@@ -546,13 +528,7 @@ const re: StudioLesson = {
 		"Das s gehört zu *je* und *tu*.",
 		"*-ons* gehört zu *nous*.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"*Répondre* heißt „antworten“. Schreibe „sie antwortet“ mit *elle*.",
-			["elle répond"],
-			"Nur der Stamm: *répond*.",
-		),
+	bonus: [
 		choice(
 			"t2",
 			"„Wir warten auf Noé.“ Welcher Satz stimmt?",
@@ -561,14 +537,14 @@ const re: StudioLesson = {
 				["Nous attendons sur Noé.", "Für „auf“ brauchst du hier kein Wort."],
 				["Nous attends Noé.", "Zu *nous* gehört *-ons*."],
 			],
-			"*Attendre* steht direkt vor der Person.",
+			"*Attendre* schließt das Objekt direkt ohne Präposition an, und zu *nous* gehört *-ons*: *Nous attendons Noé.*",
 		),
 		tap(
 			"t3",
 			"Zu welchen Subjekten passt *vends*? Tippe alle an.",
 			["je", "elle", "tu", "ils"],
 			[0, 2],
-			"*Je* und *tu* haben beide *-s*.",
+			"*Vends* passt zu *je* und *tu* (beide auf *-s*); *elle* hat keine Endung (*vend*) und *ils* endet auf *-ent*.",
 		),
 	],
 	again: "Bahnhofsszene noch einmal lesen",
@@ -695,19 +671,13 @@ const allerFaire: StudioLesson = {
 		"Das klingt logisch, aber *faire* ist unregelmäßig.",
 		"*Font* gehört zu *ils*.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"„Du gehst in die Schule.“ Ergänze: Tu ___ à l’école.",
-			["vas"],
-			"*Je vais, tu vas, il va*.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"In welchen Sätzen macht jemand etwas (*faire*)? Tippe alle an.",
 			["Ils font du tennis.", "Ils vont au parc.", "On fait un jeu.", "Tu vas à Lyon."],
 			[0, 2],
-			"*Font* und *fait* kommen von *faire*.",
+			"In *Ils font du tennis.* (*font*) und *On fait un jeu.* (*fait*) steckt *faire* („machen“); *vont* und *vas* gehören zu *aller*.",
 		),
 		choice(
 			"t3",
@@ -717,7 +687,7 @@ const allerFaire: StudioLesson = {
 				["On allons au stade.", "Nach *on* steht die Form wie bei *il*."],
 				["On vont au stade.", "*Vont* gehört zu *ils*."],
 			],
-			"*On* meint „wir“, das Verb steht wie bei *elle*.",
+			"*On* meint im Gespräch „wir“, das Verb steht aber immer in der 3. Person Singular wie bei *il/elle*: *On va au stade.*",
 		),
 	],
 	again: "Beispielsätze noch einmal lesen",

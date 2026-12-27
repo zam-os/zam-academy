@@ -23,9 +23,11 @@ The geography activity names the Seine, Loire, Rhône and Garonne, Paris, Marsei
 
 All four displayed source links were opened and their actual titles read; `source-checks.json` records URLs, titles, dates and response hashes. Teacher videos are intentionally left to the separate video step required by the package standard.
 
-## Form of the lessons since version 0.1
+## Form of the lessons since version 0.1 / 0.2
 
-Since 24 December 2026 every lesson runs in five steps: Entdecken, Verstehen, Werkstatt, Üben, Zeigen. Lesson and card ids, links, materials, quiz and gap items, production tasks and the curriculum mapping are the same as before; the matrix stays unchanged. New are the pictures that react, the explanations in short pieces, the three workshop rounds of each lesson, which replace the former three construction goals, and the Level 2 tasks. The cards in `cell.json` are unchanged.
+Since version 0.1 (24 December 2026) every lesson runs in five steps: Entdecken, Verstehen, Werkstatt, Üben, Zeigen. Lesson and card ids, links, materials, quiz and gap items, production tasks and the curriculum mapping are the same as before; the matrix stays unchanged. The cards in `cell.json` are unchanged.
+
+Since version 0.2 (27 December 2026) the level selector is removed in favour of a single row of tasks per lesson: the quick check and two required tasks with tips complete the practice step, followed by two harder voluntary bonus tasks without tips (help appears only after a wrong answer). The three stars stand for workshop, required tasks and bonus. In „Zeigen“ the first production task remains the main task and the second becomes a collapsible voluntary second text (`Zweiter Text (freiwillig)`). Saved progress from earlier versions (including lessons completed on former Level 2 and old `&level=` links) stays protected, while a half-finished former Level 2 cannot be completed by new bonus answers.
 
 The map lesson keeps the named cities, rivers, seas and mountains; the start page uses the same schematic of the mainland. Tests check that the taught cities lie on their rivers, that the rivers end at the coast and that the Rhône reaches the sea west of Marseille. The current checks are described in the [package README](../franzoesisch-gymnasium-5/README.md).
 

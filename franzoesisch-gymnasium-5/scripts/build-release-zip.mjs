@@ -79,9 +79,11 @@ Progress and drafts stay in this browser. Some file:// browsers restrict
 local storage; the app explains when saving is unavailable.
 
 Lina and Noé travel through France by train. Every lesson has five steps:
-Entdecken, Verstehen, Werkstatt, Üben and Zeigen. Tasks come on Level 1
-(with a tip) and Level 2 (new situation, no tip). The workshop and the tasks
-of one level finish a lesson and add a page to the travel diary.
+Entdecken, Verstehen, Werkstatt, Üben and Zeigen. Üben runs as a single row
+of tasks: the quick check and two tasks with tips, followed by two harder
+voluntary bonus tasks without tips. The workshop and the required tasks
+finish a lesson and add a page to the travel diary; the bonus tasks and a
+second writing prompt in Zeigen are voluntary.
 Listening uses only an already installed French voice. If none is available,
 a partner can read the accessible transcript. Source links need internet.
 

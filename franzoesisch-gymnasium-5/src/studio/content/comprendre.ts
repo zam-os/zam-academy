@@ -116,29 +116,23 @@ const ecouterMoi: StudioLesson = {
 		"Dort wohnt Noé, nicht Lina.",
 		"Diese Stadt kommt im Text nicht vor.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Du verstehst beim ersten Hören ein Wort nicht. Was tust du?",
-			"~weiter zuhören und auf das Thema achten",
-			[
-				["~sofort im Wörterbuch suchen", "Dann verpasst du den Rest."],
-				["~aufhören", "Der Rest hilft dir oft, das Wort zu erraten."],
-			],
-			"Der Überblick kommt zuerst. Einzelheiten holst du beim zweiten Hören.",
-		),
+	bonus: [
 		tap(
 			"t2",
 			"*Elle s’appelle Emma. Elle a onze ans. Elle habite à Nice.* Welche Notiz passt?",
 			["~Emma, 12, Nice", "~Emma, 11, Nice", "~Emma, 11, Lyon"],
 			[1],
-			"*Onze* ist 11, und sie wohnt in Nizza: *Nice*.",
+			"*Emma, 11, Nice* passt: *onze* heißt 11 (nicht 12) und ihr Wohnort ist *Nice* (nicht *Lyon*).",
 		),
-		type(
-			"t3",
-			"Du hörst: *Mon ami a douze ans.* Notiere das Alter als Ziffer.",
-			["12"],
-			"*Douze* ist 12.",
+		choice(
+			"b1",
+			"Du hörst einen neuen Hörtext zum ersten Mal und verstehst zwei Wörter nicht. Wie gehst du nach der Hörstrategie vor?",
+			"~weiterhören, zuerst das Thema sichern und Einzelheiten erst beim zweiten Hören klären",
+			[
+				["~sofort stoppen und die zwei unbekannten Wörter zuerst im Wörterbuch nachschlagen", "Wenn du sofort abbrichst, verpasst du den Zusammenhang – vieles klärt sich aus dem Rest."],
+				["~beim ersten Hören sofort versuchen, jeden Satz vollständig Wort für Wort mitzuschreiben", "Beim ersten Hören geht es um den groben Überblick; Einzelheiten notierst du erst beim zweiten Hören."],
+			],
+			"Beim ersten Hören sicherst du zuerst den Überblick (Wer spricht? Worum geht es?), ohne dich an einzelnen Wörtern festzuhalten; beim zweiten Hören folgen Stichwörter zu den Einzelheiten.",
 		),
 	],
 	again: "Vorstellung noch einmal hören",
@@ -259,29 +253,19 @@ const ecouterCourses: StudioLesson = {
 		"Diese Zahl gehört zu *pommes*.",
 		"*Une* gehört zu *baguette*.",
 	],
-	transfer: [
+	bonus: [
 		type(
 			"t1",
 			"Du hörst: *Six œufs, deux baguettes et cinq pommes.* Wie viele Äpfel? Schreibe die Ziffer.",
 			["5"],
-			"*Cinq pommes*: fünf Äpfel. Die Zahl steht direkt vor der Ware.",
-		),
-		choice(
-			"t2",
-			"Am Ende hörst du: *Et aussi trois bananes !* Was machst du mit deiner Liste?",
-			"~eine neue Zeile ergänzen",
-			[
-				["~alles durchstreichen", "Die anderen Waren bleiben auf der Liste."],
-				["~nichts, die Liste ist fertig", "*Aussi* heißt „auch“: Es kommt etwas dazu."],
-			],
-			"Nach *aussi* wird die Liste länger.",
+			"*Cinq pommes* sind 5 Äpfel: Die Zahl steht immer direkt vor der Ware.",
 		),
 		tap(
 			"t3",
 			"Welche Wörter nennen eine Menge? Tippe alle an.",
 			["trois", "pommes", "un peu de", "merci", "beaucoup de"],
 			[0, 2, 4],
-			"Zahlen, *un peu de* und *beaucoup de* sagen, wie viel.",
+			"*Trois*, *un peu de* und *beaucoup de* nennen eine Menge; *pommes* ist eine Ware und *merci* ein Dank.",
 		),
 	],
 	again: "Einkaufsliste noch einmal hören",
@@ -398,7 +382,7 @@ const affiche: StudioLesson = {
 		"Ein Bahnhof kommt nicht vor.",
 		"Ein Hotel kommt nicht vor.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Auf einem Plakat siehst du ein Bild mit Noten und *CONCERT, vendredi, 18 h*. Worum geht es?",
@@ -407,20 +391,13 @@ const affiche: StudioLesson = {
 				["~um Sport am Freitag", "Noten und *concert* zeigen ein anderes Thema."],
 				["~um Musik am Samstag", "*Vendredi* ist Freitag."],
 			],
-			"*Concert* und die Noten passen zusammen. *Vendredi* ist Freitag.",
+			"Das Bild mit Noten und das Wort *concert* verweisen auf Musik; *vendredi, 18 h* bedeutet Freitagabend.",
 		),
 		type(
 			"t2",
 			"*De 14 h à 17 h*: Wie viele Stunden dauert das? Schreibe die Ziffer.",
 			["3"],
-			"Von 14 bis 17 Uhr sind es drei Stunden.",
-		),
-		tap(
-			"t3",
-			"Welche Angaben fehlen auf diesem Plakat? *Club de foot, samedi, au stade*",
-			["~Tag", "~Uhrzeit", "~Ort", "~Preis"],
-			[1, 3],
-			"Wann genau es losgeht und was es kostet, steht nicht da.",
+			"Von 14 bis 17 Uhr sind es 3 Stunden (17 − 14 = 3).",
 		),
 	],
 	again: "Plakat noch einmal lesen",
@@ -535,7 +512,7 @@ const mediation: StudioLesson = {
 		"So viel kostet das Baguette.",
 		"*Quinze* ist die Uhrzeit, nicht der Preis.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Deine Oma fragt: „Wo müssen wir hin?“ Du liest: *Le train pour Lille, quai trois, 10 h.* Was sagst du?",
@@ -544,20 +521,13 @@ const mediation: StudioLesson = {
 				["~Um 10 Uhr.", "Das ist die Zeit. Sie fragt nach dem Ort."],
 				["~Der Zug nach Lille, Bahnsteig drei, zehn Uhr, sagt das Schild.", "Das ist mehr, als sie wissen will."],
 			],
-			"Sie fragt nach dem Ort: *quai trois*.",
+			"Beim Vermitteln gibst du genau die gesuchte Information weiter: Sie fragt nach dem Ort (*quai trois* = Bahnsteig 3).",
 		),
 		type(
 			"t2",
-			"Ben sagt: „Frag bitte, was das kostet.“ Ergänze: C’est ___ ?",
+			"Ben sagt: „Frag bitte, was das kostet.“ Ergänze: *C’est ___ ?*",
 			["combien"],
-			"*C’est combien ?* fragt nach dem Preis.",
-		),
-		tap(
-			"t3",
-			"*Club de foot, mercredi, 16 h, au stade, 3 €.* Ben will wissen, an welchem Tag. Was sagst du?",
-			["~Fußball", "~Mittwoch", "~16 Uhr", "~3 Euro"],
-			[1],
-			"*Mercredi* ist Mittwoch. Der Rest war nicht gefragt.",
+			"*C’est combien ?* fragt kurz und klar nach dem Preis.",
 		),
 	],
 	again: "Hinweise noch einmal lesen",
@@ -683,13 +653,13 @@ const message: StudioLesson = {
 		"Noé schreibt die Nachricht.",
 		"Sie kommt in dieser Nachricht nicht vor.",
 	],
-	transfer: [
+	bonus: [
 		tap(
 			"t1",
 			"*Salut, Léo ! Le club commence à seize heures. À bientôt !* Was fehlt noch?",
 			["~Uhrzeit", "~Tag", "~Gruß", "~Ort"],
 			[1, 3],
-			"Léo weiß nicht, an welchem Tag und wo der Club ist.",
+			"In der Nachricht fehlen Tag und Ort: Léo kennt zwar Uhrzeit und Gruß, weiß aber weder, an welchem Tag noch wo der Club stattfindet.",
 		),
 		choice(
 			"t2",
@@ -699,13 +669,7 @@ const message: StudioLesson = {
 				["Tu peux répéter, s’il te plaît ?", "Das ist die Form für Freunde."],
 				["Répète !", "Das ist ein Befehl und klingt unhöflich."],
 			],
-			"*Vous* und *s’il vous plaît* gehören zusammen.",
-		),
-		type(
-			"t3",
-			"Beende die Nachricht an Zoé: À ___ !",
-			["bientôt", "bientot"],
-			"*À bientôt !* heißt „Bis bald!“ und hat ein Dach auf dem o.",
+			"Gegenüber einer Lehrerin gehören *vous* und *s’il vous plaît* zusammen: *Vous pouvez répéter, s’il vous plaît ?*",
 		),
 	],
 	again: "Noés Nachricht noch einmal lesen",
