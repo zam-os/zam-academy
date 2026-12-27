@@ -21,7 +21,6 @@ import {
 	spell,
 	talk,
 	tap,
-	type,
 } from "./make";
 
 const contrast: StudioLesson = {
@@ -131,9 +130,7 @@ const contrast: StudioLesson = {
 		"*Every Tuesday* gehört zum Kalender. Zara ist *she*.",
 		"*Like* steht ohne *-ing*. Verneine mit *doesn’t*.",
 	],
-	transfer: [
-		type("t1", "Ergänze: *Be quiet! The baby ___ (sleep).*", ["is sleeping", "'s sleeping"], "Es passiert gerade: *is sleeping*."),
-		type("t2", "Ergänze: *My mum ___ (drink) tea every morning.*", ["drinks"], "*Every morning* gehört zum Kalender: *drinks*."),
+	bonus: [
 		choice(
 			"t3",
 			"Du rufst Leo an und fragst, was er in diesem Moment tut. Was sagst du?",
@@ -142,14 +139,14 @@ const contrast: StudioLesson = {
 				["What do you do?", "So fragst du nach dem, was er regelmäßig tut."],
 				["What you doing?", "Da fehlt ein Teil."],
 			],
-			"In diesem Moment: *are you doing*.",
+			"Nach dem, was genau jetzt passiert, fragst du im *present progressive*: *What are you doing?* (*What do you do?* fragt nach Gewohnheit oder Beruf.)",
 		),
 		tap(
 			"t4",
 			"Ein Verb passt nicht. Tipp es an.",
 			["I", "am knowing", "the answer", "now."],
 			[1],
-			"*Know* steht ohne *-ing*: *I know the answer.*",
+			"*Am knowing* ist falsch: *Know* steht auch mit *now* im *simple present* (*I know the answer now.*).",
 		),
 	],
 	again: "Die Kontrast-Karten noch einmal lesen",
@@ -275,8 +272,7 @@ const was: StudioLesson = {
 		"Aus dem y wird ein i, dann kommt *-ed*.",
 		"Verneine *was* mit Apostroph.",
 	],
-	transfer: [
-		type("t1", "Ergänze: *We ___ (plan) a party last week.*", ["planned"], "Kurzer Vokal, also doppeltes n: *planned*."),
+	bonus: [
 		choice(
 			"t2",
 			"*Were you at home yesterday?* Welche Antwort passt?",
@@ -285,16 +281,15 @@ const was: StudioLesson = {
 				["No, I weren’t.", "Zu *I* gehört eine andere Form."],
 				["No, I’m not.", "Die Frage geht um gestern."],
 			],
-			"*Were you …?* – *I was* oder *I wasn’t*.",
+			"Auf *Were you …?* antwortest du über dich mit *I* in der Vergangenheit: *No, I wasn’t.*",
 		),
 		tap(
-			"t3",
-			"Welches Zeitwort zeigt die Vergangenheit? Tipp es an.",
+			"b1",
+			"Welche Zeitangabe zeigt die Vergangenheit? Tipp sie an.",
 			["every week", "tomorrow", "two days ago", "right now"],
 			[2],
-			"*Ago* heißt vor: vor zwei Tagen.",
+			"*Two days ago* heißt „vor zwei Tagen“ und zeigt die Vergangenheit (*ago* = vor).",
 		),
-		type("t4", "Ergänze: *The shops ___ closed on Sunday.* (*was* oder *were*)", ["were"], "Mehrere Läden: *were*."),
 	],
 	again: "Den Bericht vom Museum noch einmal lesen",
 	jobs: [
@@ -421,14 +416,19 @@ const did: StudioLesson = {
 		"Nach *didn’t* wird aus *took* wieder …",
 		"Bei der Frage fehlt das Wort mit der Sanduhr.",
 	],
-	transfer: [
-		type("t1", "Ergänze: *I ___ (see) a fox in our garden last night.*", ["saw"], "*See* wird zu *saw*."),
+	bonus: [
 		tap(
-			"t2",
-			"Ein Wort ist falsch. Tipp es an.",
-			["We", "didn’t", "found", "the key."],
-			[2],
-			"Nach *didn’t* steht *find*.",
+			"b1",
+			"In fünf Sätzen im *simple past* stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"I saw a fox in our garden last night.",
+				"We didn’t found the key.",
+				"Did you have fun? – Yes, we did.",
+				"Yesterday we goed to the beach.",
+				"Megan bought a present for Grandpa.",
+			],
+			[1, 3],
+			"Nach *didn’t* steht die Grundform (*didn’t find*), und *go* ist unregelmäßig (*went*, nicht *goed*).",
 		),
 		choice(
 			"t3",
@@ -438,9 +438,8 @@ const did: StudioLesson = {
 				["Did he came home late?", "Hier sind zwei Sanduhren im Satz."],
 				["Came he home late?", "Ein Vollverb braucht *did* als Helfer."],
 			],
-			"*Did* + Person + Grundform.",
+			"In der Frage steht *Did* vorn und dahinter die Grundform *come*: *Did he come home late?*",
 		),
-		type("t4", "Antworte kurz: *Did you have fun?* – *Yes, we ___.*", ["did"], "*Did* in der Frage, *did* in der Antwort."),
 	],
 	again: "Megans Tagebuch noch einmal lesen",
 	jobs: [
@@ -566,7 +565,7 @@ const modals: StudioLesson = {
 		"Ein höfliches Wort mit drei Buchstaben passt gut.",
 		"Es ist Pflicht.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Auf dem Schild steht *You cannot swim here.* Was heißt das?",
@@ -575,25 +574,20 @@ const modals: StudioLesson = {
 				["~Du hast nicht schwimmen gelernt.", "Ein Schild kennt dich nicht. Es nennt eine Regel."],
 				["~Du musst hier schwimmen.", "Das wäre *must*."],
 			],
-			"*Cannot* auf einem Schild ist ein Verbot.",
+			"*You cannot swim here.* auf einem Schild nennt eine Regel: „Schwimmen ist hier verboten.“",
 		),
-		type("t2", "Ergänze: *When Grandma was young, she ___ run very fast.* (konnte)", ["could"], "*Could* ist die Vergangenheit von *can*."),
 		tap(
-			"t3",
-			"Ein Wort ist zu viel. Tipp es an.",
-			["You", "must", "to", "drink", "more water."],
-			[2],
-			"Nach *must* steht kein *to*.",
-		),
-		choice(
-			"t4",
-			"Du möchtest im Unterricht zur Toilette. Was sagst du?",
-			"May I go to the toilet, please?",
+			"b1",
+			"In fünf Sätzen mit Modalverben stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["I must to the toilet go!", "Frag höflich und achte auf die Reihenfolge."],
-				["Can you go to the toilet?", "So fragst du, ob die Lehrkraft gehen kann."],
+				"May I open the window, please?",
+				"You must to drink water after sports.",
+				"When Grandma was young, she could run fast.",
+				"My brother cans play the drums.",
+				"Every cyclist must wear a helmet.",
 			],
-			"*May I …, please?* bittet um Erlaubnis.",
+			[1, 3],
+			"Nach *must* steht kein *to* (*You must drink*), und Modalverben bekommen nie ein s (*My brother can*).",
 		),
 	],
 	again: "Die Regeln der Kletterhalle noch einmal lesen",
@@ -723,8 +717,7 @@ const questions: StudioLesson = {
 		"*Did* in der Frage. Die Antwort ist nein.",
 		"*Sisters* sind mehrere. Beim Alter steht *to be*.",
 	],
-	transfer: [
-		type("t1", "Ergänze: *When ___ the shop open?* – *It opens at nine.*", ["does"], "*The shop* ist *it*, *open* ist ein Vollverb: *does*."),
+	bonus: [
 		choice(
 			"t2",
 			"*Were the shops open?* Welche Antwort passt?",
@@ -733,14 +726,7 @@ const questions: StudioLesson = {
 				["Yes, they did.", "Such den Helfer in der Frage."],
 				["Yes, they are.", "Die Frage geht um früher."],
 			],
-			"*Were* in der Frage, *were* in der Antwort.",
-		),
-		tap(
-			"t3",
-			"Ein Wort ist falsch. Tipp es an.",
-			["Does", "your brother", "plays", "chess?"],
-			[2],
-			"*Does* trägt das s: *Does your brother play chess?*",
+			"Die Antwort wiederholt den Helfer *were* aus der Frage in der Vergangenheit: *Yes, they were.*",
 		),
 		choice(
 			"t4",
@@ -750,7 +736,7 @@ const questions: StudioLesson = {
 				["Who did open the door?", "Hier fragst du nach der Person selbst. Da braucht es keinen Helfer."],
 				["Who opened did the door?", "Ein Wort ist zu viel."],
 			],
-			"*Who* ist hier das Subjekt.",
+			"*Who* ist hier das Subjekt („wer?“), deshalb steht kein *did*: *Who opened the door?*",
 		),
 	],
 	again: "Die Frageformel noch einmal lesen",
@@ -870,7 +856,7 @@ const imperatives: StudioLesson = {
 		"Das Wort heißt „lasst uns“ und hat einen Apostroph.",
 		"Such in Regel 1 das Verb vor *on*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Deine Freundin will bei Rot über die Straße. Was rufst du?",
@@ -879,17 +865,21 @@ const imperatives: StudioLesson = {
 				["Stop! Not go!", "Ein Verbot beginnt mit *Don’t*."],
 				["Let’s go!", "Dann würdet ihr beide gehen."],
 			],
-			"*Don’t* und die Grundform.",
+			"Ein Verbot beginnt immer mit *Don’t* und der Grundform: *Stop! Don’t go!*",
 		),
-		type("t2", "Ergänze den Vorschlag: *It’s sunny. ___ go to the beach!*", ["Let's", "Let us"], "*Let’s* macht einen Vorschlag für alle."),
 		tap(
-			"t3",
-			"Welcher Satz ist ein Verbot? Tipp ihn an.",
-			["Sit down, please.", "Don’t feed the ducks.", "Let’s sing."],
-			[1],
-			"*Don’t* verbietet etwas.",
+			"b1",
+			"Auf fünf Schildern in Schule und Park stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"Be quiet, please! The baby is sleeping.",
+				"Not feed the ducks in the park!",
+				"Let’s meet at the school gate.",
+				"Don’t runs in the corridor!",
+				"Put on your helmet, please.",
+			],
+			[1, 3],
+			"Ein Verbot braucht *Don’t* (*Don’t feed the ducks*), und danach steht immer die Grundform ohne s (*Don’t run*).",
 		),
-		type("t4", "Ergänze: *___ quiet, please! The baby is sleeping.* (*be*)", ["Be"], "Die Grundform steht vorn: *Be quiet!*"),
 	],
 	again: "Die Laborregeln noch einmal lesen",
 	jobs: [
@@ -1000,7 +990,7 @@ const order: StudioLesson = {
 		"Es heißt weil und nennt den Grund.",
 		"Auch nach der Zeit steht die Person vor dem Verb.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Wie sagst du „Morgens trinke ich Kakao“?",
@@ -1009,15 +999,7 @@ const order: StudioLesson = {
 				["In the morning drink I cocoa.", "Die Person steht vor dem Verb."],
 				["I drink in the morning cocoa.", "Verb und Objekt bleiben zusammen."],
 			],
-			"Zeit vorn, dann Person, Verb und Objekt.",
-		),
-		type("t2", "Ergänze: *I can’t come ___ I’m ill.*", ["because"], "Der zweite Teil nennt den Grund."),
-		tap(
-			"t3",
-			"Welcher Teil gehört ganz ans Ende? Tipp ihn an.",
-			["She", "reads", "at five o’clock", "a book", "in her room."],
-			[2],
-			"Die Zeit steht hinter dem Ort: *in her room at five o’clock*.",
+			"Zeitangabe vorn, danach bleibt S-V-O (Person vor Verb und Objekt): *In the morning I drink cocoa.*",
 		),
 		choice(
 			"t4",
@@ -1027,7 +1009,7 @@ const order: StudioLesson = {
 				["He is tired because he early up got.", "Nach *because* bleibt die Reihenfolge."],
 				["He is tired because got he up early.", "Die Person steht vor dem Verb."],
 			],
-			"Auch nach *because*: Person vor Verb.",
+			"Auch nach *because* bleibt die englische Reihenfolge Subjekt vor Verb: *He is tired because he got up early.*",
 		),
 	],
 	again: "Die Baukarte für Sätze noch einmal lesen",
@@ -1145,17 +1127,7 @@ const sounds: StudioLesson = {
 		"Sprich *an hour* laut. Welchen Buchstaben hörst du nicht?",
 		"Leg die Hand an den Hals und sag *mother*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"In welchem Wort ist ein Buchstabe stumm?",
-			"knife",
-			[
-				["kite", "Hier hörst du das k."],
-				["kitchen", "Hier hörst du das k."],
-			],
-			"In *knife* ist das k stumm.",
-		),
+	bonus: [
 		choice(
 			"t2",
 			"Im Wörterbuch steht /ˈwɪndəʊ/. Welche Silbe betonst du?",
@@ -1164,16 +1136,15 @@ const sounds: StudioLesson = {
 				["~die zweite", "Schau, wo der kleine Strich steht."],
 				["~beide gleich", "Der Strich zeigt genau eine Silbe."],
 			],
-			"Der Strich steht direkt vor der betonten Silbe.",
+			"Der Betonungsstrich ˈ steht direkt vor der betonten Silbe: bei /ˈwɪndəʊ/ ist es die erste Silbe.",
 		),
 		tap(
 			"t3",
 			"Tipp die zwei Wörter mit runden Lippen (/w/) an.",
 			["five", "west", "village", "Wales"],
 			[1, 3],
-			"*West* und *Wales* beginnen mit /w/.",
+			"*West* und *Wales* beginnen mit /w/ (runde Lippen); in *five* und *village* hörst du /v/.",
 		),
-		type("t4", "Welches Wort ist das? /θriː/ Es ist eine Zahl.", ["three"], "/θ/, r und ein langes i: *three*."),
 	],
 	again: "Die Lautschrift-Übersicht noch einmal lesen",
 	jobs: [

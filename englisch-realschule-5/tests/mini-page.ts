@@ -96,6 +96,12 @@ export class PageNode extends EventTarget {
 	set hidden(on: boolean) {
 		this.toggleAttribute("hidden", on);
 	}
+	get open(): boolean {
+		return this.attributes.has("open");
+	}
+	set open(on: boolean) {
+		this.toggleAttribute("open", on);
+	}
 	get value(): string {
 		if (this.written !== null) return this.written;
 		if (this.tag === "textarea") return this.textContent;

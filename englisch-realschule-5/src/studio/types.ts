@@ -1,4 +1,3 @@
-import type { Level } from "../types";
 import type { Who } from "./people";
 import type { Picture } from "./scenes/picture";
 
@@ -234,15 +233,15 @@ export interface StudioLesson {
 	found: string;
 	pieces: Piece[];
 	rounds: [Round, Round, Round];
-	/** Help for the quick check and the three short answers on level 1. */
+	/** Help for the quick check and the three short answers. */
 	tips: [string, string, string, string];
-	/** Transfer tasks for level 2; level 1 comes from the lesson itself. */
-	transfer: PracticeTask[];
+	/** Two harder voluntary bonus tasks without a tip. */
+	bonus: [PracticeTask, PracticeTask];
 	/** Opens the material again in the later steps. */
 	again: string;
-	/** What to do in the last step, in short German, for level 1 and 2. */
+	/** What to do in the last step, in short German: main task and optional second text. */
 	jobs: [string, string];
-	/** Beginnings of sentences that help on level 1. */
+	/** Beginnings of sentences that help with the writing task. */
 	starts: string[];
 	/** The topic in a few German words, for the list of lessons. */
 	topic: string;
@@ -251,4 +250,3 @@ export interface StudioLesson {
 	/** Writing lessons count only with an own, compared text. */
 	ownText?: true;
 }
-export type TasksByLevel = Record<Level, PracticeTask[]>;

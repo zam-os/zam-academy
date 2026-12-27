@@ -10,13 +10,12 @@ import {
 	isComplete,
 	loadProgress,
 	saveProgress,
-	writingKey,
 } from "./storage/progress";
 import { studioLesson } from "./studio/content";
 import { renderStudioLesson, starsHtml } from "./studio/lesson";
 import { bindNewsroom, newsroomHtml } from "./studio/newsroom";
 import { starsOf } from "./studio/stars";
-import type { Lesson, Level } from "./types";
+import type { Lesson } from "./types";
 import { parseTrainingDeepLink, trainingBaseUrl } from "./zam/zam-link";
 
 function element<T extends Element = HTMLElement>(selector: string): T {
@@ -63,7 +62,7 @@ async function persist(): Promise<void> {
 	}
 	const draft = main.querySelector<HTMLTextAreaElement>("#draft");
 	if (view === "lesson" && draft) {
-		const current = progress.drafts[writingKey(lessonId, progress.level)] ?? "";
+		const current = progress.drafts[draft.dataset.key ?? ""] ?? "";
 		if (draft.value !== current) {
 			draft.value = current;
 			element<HTMLButtonElement>("#compare").disabled = !canReview(current);
@@ -87,7 +86,7 @@ function navigate(id?: string): void {
 	} else view = id === "reference" ? "reference" : "path";
 	const hash =
 		view === "lesson"
-			? `#lesson=${id}&level=${progress.level}`
+			? `#lesson=${lessonId}`
 			: view === "reference"
 				? "#view=reference"
 				: "";
@@ -97,8 +96,6 @@ function navigate(id?: string): void {
 	main.focus({ preventScroll: true });
 	toTop();
 }
-const levelSelect = (): string =>
-	`<label class="level-select"><span>Aufgaben</span> <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · mit Tipp</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · neu</option></select></label>`;
 function render(): void {
 	document
 		.querySelectorAll<HTMLButtonElement>("[data-view]")
@@ -125,14 +122,6 @@ function render(): void {
 				),
 		);
 	main.querySelector("#back")?.addEventListener("click", () => navigate());
-	main
-		.querySelector<HTMLSelectElement>("#level")
-		?.addEventListener("change", (event) => {
-			progress.level = Number(
-				(event.target as HTMLSelectElement).value,
-			) as Level;
-			navigate(view === "lesson" ? lessonId : undefined);
-		});
 }
 function renderPath(): void {
 	const next = LESSONS.find((lesson) => !isComplete(progress, lesson.id));
@@ -149,7 +138,6 @@ function renderPath(): void {
 		notice: routeNotice
 			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
 			: "",
-		levelSelect: levelSelect(),
 	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Die App bewertet eigene Texte nicht. Manche Aufgaben brauchen andere Menschen, ein ganzes Kinder- oder Jugendbuch oder eine Quelle aus der Bibliothek. Ein fertiger Artikel zeigt bearbeitete Aufgaben und die eigene Einschätzung des Kindes. Teilen sich mehrere ein Benutzerkonto, löscht am Ende den Lernstand und die Texte: ganz unten auf der Seite.</p><button type="button" class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></details>`;
 	bindNewsroom(main, (stage) => {
 		openRoom = stage;
@@ -173,23 +161,17 @@ function renderLesson(lesson: Lesson): void {
 			progress: () => progress,
 			persist: () => void persist(),
 			navigate,
-			levelSelect,
 			privacyNote,
 			address: (open) =>
 				history.replaceState(
 					null,
 					"",
-					`${pageUrl()}#lesson=${lesson.id}&level=${progress.level}&step=${open}`,
+					`${pageUrl()}#lesson=${lesson.id}&step=${open}`,
 				),
 			arrive: () => {
 				if (isComplete(progress, lesson.id)) arrival = lesson;
 				openRoom = "";
 				navigate();
-			},
-			practise: (level) => {
-				progress.level = level;
-				wantedStep = "practice";
-				navigate(lesson.id);
 			},
 		},
 		lesson,
@@ -201,7 +183,7 @@ function renderReference(): void {
 	main.innerHTML = `<div class="reference"><button type="button" class="text-button" id="back">← Zur Redaktion</button>
 		<h1>Quellen &amp; Praxis</h1>
 		<p class="intro">Hier findest du die Merksätze und Ideen zum Weiterüben.</p>
-		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Level 1 führt dich Schritt für Schritt. In Level 2 wendest du das Gelernte in einer neuen Situation an.</p><p>In jeder Lektion sammelst du drei Sterne: einen in der Werkstatt und je einen für die Aufgaben auf Level 1 und Level 2.</p><p>Sind die Werkstatt und die Aufgaben eines Levels geschafft, erscheint dein Artikel in der Pausenpost. Beim Schreiben gehört auch dein eigener Text dazu, den du mit einem Muster vergleichst. Dein Browser speichert deine Entwürfe, Sterne und Häkchen. Teilen sich mehrere Kinder ein Benutzerkonto, lösche am Ende den Lernstand und die Texte.</p></section>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Beim Üben löst du den Schnellcheck und drei Aufgaben mit Tipp. Danach kommen zwei Bonusaufgaben: Sie sind schwerer und freiwillig.</p><p>In jeder Lektion kannst du drei Sterne sammeln: für die Werkstatt, für die Aufgaben und für den Bonus.</p><p>Sind Werkstatt und Aufgaben geschafft, erscheint dein Artikel in der Pausenpost. Den Bonus brauchst du dafür nicht. Beim Schreiben gehört auch dein eigener Text dazu, den du mit einem Muster vergleichst. Dein Browser speichert deine Entwürfe, Sterne und Häkchen. Teilen sich mehrere Kinder ein Benutzerkonto, lösche am Ende den Lernstand und die Texte.</p></section>
 		<section class="panel"><h2>Mit anderen und außerhalb der App</h2><ul>
 			<li>Höre weitere Beiträge, führe ein Gespräch oder Interview und hole Rückmeldung zu einem Vortrag oder Rollenspiel ein.</li>
 			<li>Lies ein ganzes Kinder- oder Jugendbuch, führe ein Lesetagebuch und tausche Leseempfehlungen aus.</li>
@@ -233,7 +215,6 @@ function applyRoute(): void {
 	const lesson = link.lessonId ? findLesson(link.lessonId) : undefined;
 	routeNotice = "";
 	arrival = undefined;
-	if (link.level) progress.level = link.level;
 	if (lesson) {
 		lessonId = lesson.id;
 		openRoom = lesson.stage;

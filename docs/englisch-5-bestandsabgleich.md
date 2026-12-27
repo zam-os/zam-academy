@@ -67,6 +67,17 @@ Schnellcheck, Kurzaufgaben, Sprachaufgaben und die Lehrplanzuordnung sind
 dieselben wie vorher; neu sind die Bilder, die Erklärungen in kurzen Stücken und
 die drei Werkstattrunden je Lektion. Die Karten in `cell.json` sind unverändert.
 
+Seit Version 0.2 (27. Dezember 2026) entfällt die Level-Auswahl (Entscheidung
+von Thomas vom 26. Dezember 2026). „Üben“ zeigt eine einzige Reihe aus
+Schnellcheck und den drei Aufgaben mit Tipp, gefolgt von zwei schwereren
+freiwilligen Bonusaufgaben ohne Tipp (65 aus den bisherigen Transferaufgaben
+übernommen, 21 neu geschrieben mit neuen Kennungen). Die drei Sterne stehen für
+Werkstatt, Aufgaben und Bonus; Werkstatt und Aufgaben mit Tipp genügen für die
+Postkarte. Bei „Zeigen“ bleibt der erste Text die Aufgabe der Lektion, der
+zweite steht darunter als freiwilliger zweiter Text. Alte Lernstände
+(einschließlich vollständig gelöster ehemaliger Level-2-Lektionen und
+gespeicherter Entwürfe) sowie alte `&level=`-Links bleiben gültig.
+
 ## Quellen und eigene Materialien
 
 Erfundene Materialien (Dialoge, Familien-Sprachnachricht, Schul-Umfragen,

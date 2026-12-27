@@ -15,8 +15,10 @@ import {
 	completion,
 	freshProgress,
 	isComplete,
+	isWritten,
 	loadProgress,
 	parseProgress,
+	STORAGE_KEY,
 	saveProgress,
 	updateDraft,
 	writingKey,
@@ -150,9 +152,11 @@ describe("Grade 5 Gymnasium package contract", () => {
 			expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
 			expect(l.tasks[1].model).not.toBe(l.tasks[2].model);
 			expect(l.tasks[1].criteria).not.toEqual(l.tasks[2].criteria);
-			for (const level of [1, 2] as const) {
-				expect(l.tasks[level].criteria).toHaveLength(3);
-				expect(canReview(l.tasks[level].model)).toBe(true);
+			for (const text of [1, 2] as const) {
+				expect(l.tasks[text].criteria).toHaveLength(3);
+				expect(new Set(l.tasks[text].criteria).size).toBe(3);
+				expect(l.tasks[text].prompt.length).toBeGreaterThan(35);
+				expect(canReview(l.tasks[text].model)).toBe(true);
 			}
 			const atom = cell.atoms.find((a) => a.slug === l.id);
 			if (!atom) throw new Error("Missing lesson atom");
@@ -267,6 +271,7 @@ describe("Learner boundaries", () => {
 		p.writingDone = [key];
 		expect(isComplete(p, l.id)).toBe(true);
 		updateDraft(p, l.id, 1, "Ein anderer Entwurf mit neuen Aussagen.");
+		expect(isWritten(p, l.id, 1)).toBe(false);
 		expect(isComplete(p, l.id)).toBe(false);
 		expect(completion(p).completed).toBe(0);
 	});
@@ -293,16 +298,15 @@ describe("Learner boundaries", () => {
 		);
 		expect(normalise("  Drei   Wörter! ")).toBe("drei wörter");
 	});
-	it("supports stable lesson links and rejects invalid levels", () => {
-		expect(parseTrainingDeepLink("#lesson=d5-fabel&level=2")).toMatchObject({
-			lessonId: "d5-fabel",
-			level: 2,
-		});
-		expect(
-			parseTrainingDeepLink("#lesson=d5-fabel&level=99").level,
-		).toBeUndefined();
+	it("supports stable lesson links and drops the former level", () => {
+		for (const link of ["#lesson=d5-fabel", "#lesson=d5-fabel&level=2"])
+			expect(parseTrainingDeepLink(link)).toEqual({ lessonId: "d5-fabel" });
+		expect(parseTrainingDeepLink("#lesson=%3Cscript%3E&level=9")).toEqual({});
 		expect(
 			trainingBaseUrl("/deutsch-gymnasium-5/", "?lesson=old&level=1&from=zam"),
 		).toBe("/deutsch-gymnasium-5/?from=zam");
+	});
+	it("keeps the key under which every child's progress is stored", () => {
+		expect(STORAGE_KEY).toBe("deutsch_gym5_progress_v1");
 	});
 });

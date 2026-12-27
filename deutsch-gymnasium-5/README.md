@@ -3,9 +3,9 @@
 50 lessons follow the shared Bavarian LehrplanPLUS Grade 5 German curriculum:
 7 on speaking and listening, 13 on reading and media, 8 on writing and 22 on
 language and spelling. The package has 150 workshop rounds (three per lesson),
-200 tasks on Level 1 (the quick check and two cases of each lesson as before,
-plus one new task), 158 new tasks on Level 2, 100 writing and speaking tasks
-with a model on two levels and 100 ZAM cards.
+200 required tasks (the quick check, two cases and one more task of each
+lesson), 100 voluntary bonus tasks, 100 writing and speaking tasks with a model
+(two per lesson, the second one voluntary) and 100 ZAM cards.
 
 ## How a lesson runs
 
@@ -21,16 +21,26 @@ start and run in the same five steps:
 2. **Verstehen:** short pieces with one idea each, coloured words and the key rule.
 3. **Werkstatt:** three rounds, for example sort, put in order, mark in a text or
    choose the words that work.
-4. **Üben:** tasks with a tip on Level 1, new transfer tasks on Level 2.
+4. **Üben:** one row of tasks: the quick check and three tasks with a tip, then
+   two harder bonus tasks.
 5. **Zeigen:** write or speak freely, then compare with a possible solution and
-   three criteria. The app does not grade free writing.
+   three criteria. The app does not grade free writing. A second text is
+   voluntary.
 
-The three stars stand for solved tasks only: workshop, Level 1, Level 2. A
-lesson is finished with its workshop and the tasks of one level, whichever level
-is selected at the moment. The eight writing lessons also require a text of the
-learner's own, compared with the model. A later wrong click takes nothing away,
-and lessons finished before version 0.2 still count. Completion records
-practice, not demonstrated mastery.
+The bonus shows no tip, help comes only after a wrong answer. Learners choose,
+tap, put sentences in order or type the answer, and the app checks all of it.
+
+The three stars stand for solved tasks only: workshop, required tasks, bonus. A
+lesson is finished with its workshop and the required tasks; the bonus never
+finishes it. The eight writing lessons also require a text of the learner's own,
+compared with the model. A later wrong click takes nothing away. Completion
+records practice, not demonstrated mastery.
+
+Until version 0.2 the lessons had two levels. Every task solved on either level
+still counts, a finished lesson stays finished, and old links with `&level=`
+open the lesson. `src/studio/former-level.ts` keeps the ids of the former
+Level 2 for this; a bonus answer never completes a Level 2 that was only half
+done.
 
 | Folder | Content |
 | --- | --- |
@@ -74,7 +84,8 @@ empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks
 `dist/index.html`. It opens every step of every lesson in the light and the dark
 theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40
 before the first action, no text below 14 px (pictures included), contrast
-4.5:1, no sideways scrolling. In windows of 1280×800, 1366×650 and 375×700 it
+4.5:1, no sideways scrolling. At 1280, 320 and 768 pixels no text may lie below
+the row of dots. In windows of 1280×800, 1366×650 and 375×700 it
 checks that the first action is visible when a lesson opens and that card and
 tip stay visible after a wrong card. It also checks the quick check, the
 comparison with a model, reloading, both recordings and the dialogs, and

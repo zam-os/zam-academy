@@ -13,7 +13,7 @@ import {
 	yard,
 } from "../scenes/york";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, spot, talk, tap, type } from "./make";
+import { c, choice, mark, mixer, place, spot, talk, tap } from "./make";
 
 const be: StudioLesson = {
 	id: "e5-to-be",
@@ -132,7 +132,7 @@ const be: StudioLesson = {
 		"Peter ist *he*. Welches Wort gehört dazu?",
 		"Bei *yes* steht die lange Form.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Welche Frage stimmt?",
@@ -141,26 +141,20 @@ const be: StudioLesson = {
 				["Your sister is at school?", "Im Englischen tauschen zwei Wörter den Platz."],
 				["Are your sister at school?", "Deine Schwester ist *she*."],
 			],
-			"*Is* steht vorn, dann folgt die Person.",
-		),
-		type(
-			"t2",
-			"Ergänze die kurze Verneinung: *It’s sunny. It ___ cold.*",
-			["isn't"],
-			"*It is not* wird zu *It isn’t*.",
+			"Bei einer Frage steht *Is* vor der Person (*your sister* = *she*): *Is your sister at school?*",
 		),
 		tap(
-			"t3",
-			"Ein Wort ist falsch. Tipp es an.",
-			["My parents", "is", "in the kitchen."],
-			[1],
-			"Zwei Eltern sind *they*: *My parents are …*",
-		),
-		type(
-			"t4",
-			"Antworte kurz: *Are they late?* – *Yes, they ___.*",
-			["are"],
-			"*Are* in der Frage, *are* in der Antwort.",
+			"b1",
+			"In fünf Sätzen mit *to be* stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"I’m eleven years old.",
+				"My parents is in the kitchen.",
+				"Are you and Leo ready? – Yes, we’re.",
+				"Is Mia at home? – No, she isn’t.",
+				"Our cat is on the sofa.",
+			],
+			[1, 2],
+			"*My parents* sind *they* (*are*), und nach *Yes* wird nicht verkürzt (*Yes, we are.*).",
 		),
 	],
 	again: "Die Übersicht zu *to be* noch einmal lesen",
@@ -280,29 +274,19 @@ const got: StudioLesson = {
 		"*You* passt zu derselben Form wie *I*.",
 		"Lass *got* weg und verneine *has*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"*Has your aunt got a car?* Welche Antwort passt?",
-			"No, she hasn’t.",
-			[
-				["No, she hasn’t got.", "Ein Wort muss weg."],
-				["No, she isn’t.", "Die Frage beginnt mit *has*."],
-			],
-			"*Has* in der Frage, *hasn’t* in der Antwort.",
-		),
-		type(
-			"t2",
-			"Ergänze: *My grandparents ___ got a big garden.*",
-			["have", "'ve"],
-			"Großeltern sind zwei Personen: *have got*.",
-		),
+	bonus: [
 		tap(
-			"t3",
-			"Ein Teil ist falsch. Tipp es an.",
-			["The dog", "have got", "a long tail."],
-			[1],
-			"Der Hund ist *it*: *has got*.",
+			"b1",
+			"In fünf Sätzen mit *have got* stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"My grandparents have got a big garden.",
+				"The dog have got a long tail.",
+				"Have you got a pet? – Yes, I have got.",
+				"Tom hasn’t got a smartphone.",
+				"Has Mia got a bike? – Yes, she has.",
+			],
+			[1, 2],
+			"*The dog* ist *it* (*has got*), und in der Kurzantwort fällt *got* weg (*Yes, I have.*).",
 		),
 		choice(
 			"t4",
@@ -312,7 +296,7 @@ const got: StudioLesson = {
 				["~Sie ist kalt.", "*Got* zeigt: Sie *hat* etwas."],
 				["~Ihr ist kalt.", "Das hieße *She’s cold*."],
 			],
-			"*A cold* ist eine Erkältung.",
+			"*She’s got* ist kurz für *She has got* („sie hat“), und *a cold* ist eine Erkältung: Sie ist erkältet.",
 		),
 	],
 	again: "Die Sätze zur Schultasche noch einmal lesen",
@@ -444,7 +428,7 @@ const nouns: StudioLesson = {
 		"Nach x kommt *-es*.",
 		"Welcher Laut beginnt das Wort *school*?",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Was ist richtig?",
@@ -453,16 +437,14 @@ const nouns: StudioLesson = {
 				["a old house", "Der Laut direkt danach zählt: *old*."],
 				["an house", "In *house* hörst du das h."],
 			],
-			"*An* richtet sich nach dem Wort, das direkt folgt.",
+			"*Old* beginnt mit einem Vokallaut (*an old house*), und bei *house* hörst du das h (*a house*).",
 		),
-		type("t2", "Schreib die Mehrzahl: *one city, two ___*", ["cities"], "Konsonant + y wird zu *-ies*."),
-		type("t3", "Schreib die Mehrzahl: *one tooth, two ___*", ["teeth"], "Wie *foot – feet* geht *tooth – teeth*."),
 		tap(
 			"t4",
 			"Zwei Wörter sind falsch. Tipp sie an.",
 			["Three", "womans", "carry", "two", "boxs", "of apples."],
 			[1, 4],
-			"Richtig sind *women* und *boxes*.",
+			"*Womans* und *boxs* sind falsch: Richtig sind *women* (unregelmäßig) und *boxes* (nach x kommt *-es*).",
 		),
 	],
 	again: "Die Tabelle zu *a/an* und Mehrzahl noch einmal lesen",
@@ -588,35 +570,29 @@ const whose: StudioLesson = {
 		"Es sind mehrere Mädchen, also *they*.",
 		"Ohne Strich! *It’s* wäre *it is*.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Zwei Hunde haben eine Hütte. Was ist richtig?",
-			"the dogs’ house",
-			[
-				["the dog’s house", "So ist es nur ein Hund."],
-				["the dogs house", "Es fehlt der Strich."],
-			],
-			"Mehrere Hunde: Der Strich steht hinter dem s.",
-		),
-		type(
-			"t2",
-			"Ergänze *its* oder *it’s*: *Look at the bird. ___ singing!*",
-			["It's", "It is"],
-			"Setz *it is* ein: *It is singing.* Das passt.",
-		),
+	bonus: [
 		tap(
-			"t3",
-			"Tipp an, wem etwas gehört.",
-			["That is", "the children’s", "favourite", "game."],
-			[1],
-			"*The children’s* zeigt, wem das Spiel gehört.",
+			"b1",
+			"In fünf Sätzen mit Genitiv und *its*/*it’s* stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"That is the children’s favourite game.",
+				"Look at the bird! Its singing.",
+				"Please close the door of the room.",
+				"The womens’ bags are on the bench.",
+				"My parents’ house is in Bristol.",
+			],
+			[1, 3],
+			"*Its singing.* braucht *It’s* (= *It is*), und *women* endet nicht auf s, also *the women’s bags*.",
 		),
-		type(
-			"t4",
-			"Ergänze: *We love ___ school.* (unsere)",
-			["our"],
-			"Zu *we* gehört *our*.",
+		choice(
+			"b2",
+			"An einer Tür steht *the teachers’ room*, an der nächsten *my friend’s room*. Wie viele Personen gehören jeweils dazu?",
+			"~mehrere Lehrkräfte und eine Freundin oder ein Freund",
+			[
+				["~eine Lehrkraft und mehrere Freunde", "Schau genau, ob der Apostroph vor oder nach dem s steht."],
+				["~mehrere Lehrkräfte und mehrere Freunde", "Bei *friend’s* steht der Apostroph vor dem s."],
+			],
+			"*Teachers’* hat den Apostroph nach dem s (mehrere Lehrkräfte), *friend’s* davor (eine Person).",
 		),
 	],
 	again: "Das Gespräch an der Fundkiste noch einmal lesen",
@@ -738,13 +714,7 @@ const pronouns: StudioLesson = {
 		"Nach *for* steht die zweite Form von *we*.",
 		"Zwei Säfte zur Auswahl: Das Fragewort beginnt mit *Wh-* und endet mit *-ch*.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Ersetze die Namen: *Can you see Ben and Zara?* → *Can you see ___?*",
-			["them"],
-			"Zwei Personen hinter dem Verb: *them*.",
-		),
+	bonus: [
 		choice(
 			"t2",
 			"Welcher Satz stimmt?",
@@ -753,14 +723,7 @@ const pronouns: StudioLesson = {
 				["Her plays with me.", "Vor dem Verb steht die andere Form."],
 				["She plays with I.", "Nach *with* steht die andere Form."],
 			],
-			"Vor dem Verb *she*, nach *with* *me*.",
-		),
-		tap(
-			"t3",
-			"Ein Wort ist falsch. Tipp es an.",
-			["Grandma", "often", "tells", "we", "funny stories."],
-			[3],
-			"Hinter dem Verb steht *us*.",
+			"Vor dem Verb steht das Subjektpronomen *She*, nach *with* das Objektpronomen *me*: *She plays with me.*",
 		),
 		choice(
 			"t4",
@@ -770,7 +733,7 @@ const pronouns: StudioLesson = {
 				["Who is this pen?", "*Who* fragt nach einer Person."],
 				["Which pen is this?", "Gefragt war, wem er gehört."],
 			],
-			"*Whose* fragt nach dem Besitzer.",
+			"Nach dem Besitzer fragst du mit *Whose* (*Who* fragt nach einer Person, *Which* nach einer Auswahl): *Whose pen is this?*",
 		),
 	],
 	again: "Den Picknick-Chat noch einmal lesen",
@@ -895,19 +858,20 @@ const present: StudioLesson = {
 		"Leo ist *he*. Das Hilfswort trägt das s.",
 		"Bei *is* steht das Häufigkeitswort dahinter.",
 	],
-	transfer: [
-		type("t1", "Ergänze die richtige Form: *My dad ___ (watch) football.*", ["watches"], "Nach ch steht *-es*."),
-		choice(
-			"t2",
-			"Welcher Satz stimmt?",
-			"Callum doesn’t like cheese.",
+	bonus: [
+		tap(
+			"b1",
+			"In fünf Sätzen im *simple present* stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["Callum doesn’t likes cheese.", "Nach *doesn’t* steht kein s mehr."],
-				["Callum don’t like cheese.", "Callum ist *he*."],
+				"My dad watches football on Saturdays.",
+				"Callum doesn’t likes cheese.",
+				"Does the shop open at nine? – Yes, it does.",
+				"My friends lives in Bristol.",
+				"Our school bus is always on time.",
 			],
-			"*Doesn’t* und dann die Grundform.",
+			[1, 3],
+			"Nach *doesn’t* steht die Grundform (*doesn’t like*), und *My friends* sind *they* ohne s (*live*).",
 		),
-		type("t3", "Antworte kurz: *Does the shop open at nine?* – *Yes, it ___.*", ["does"], "*Does* in der Frage, *does* in der Antwort."),
 		choice(
 			"t4",
 			"*Tomorrow the train leaves at 9.15.* Was bedeutet das?",
@@ -916,7 +880,7 @@ const present: StudioLesson = {
 				["~Der Zug ist gestern gefahren.", "*Tomorrow* heißt morgen."],
 				["~Der Zug fährt jeden Tag.", "Es geht nur um morgen."],
 			],
-			"Mit *tomorrow* zeigt das *simple present* einen festen Fahrplan.",
+			"Mit *tomorrow* zeigt das *simple present* eine feste Abfahrtszeit im Fahrplan für morgen.",
 		),
 	],
 	again: "Den Tag der Familie Miller noch einmal lesen",
@@ -1038,15 +1002,7 @@ const progressive: StudioLesson = {
 		"Zwei Teile: *is* und *write* ohne das stumme e.",
 		"Bei *you* steht dieselbe Form wie bei *they*.",
 	],
-	transfer: [
-		type("t1", "Ergänze: *Look! The dog ___ (swim) in the lake.*", ["is swimming", "'s swimming"], "Zwei Teile und doppeltes m: *is swimming*."),
-		tap(
-			"t2",
-			"Welcher Satz ist kaputt? Tipp ihn an.",
-			["We are dancing.", "She reading a book.", "They aren’t sleeping."],
-			[1],
-			"Es fehlt *is*: *She is reading a book.*",
-		),
+	bonus: [
 		choice(
 			"t3",
 			"*Is it raining?* Welche Antwort passt?",
@@ -1055,17 +1011,17 @@ const progressive: StudioLesson = {
 				["No, it doesn’t.", "Die Frage beginnt mit *is*."],
 				["No, it raining.", "Da fehlt ein Teil."],
 			],
-			"*Is* in der Frage, *isn’t* in der Antwort.",
+			"Die Frage beginnt mit *Is*, also antwortest du mit *isn’t*: *No, it isn’t.*",
 		),
 		choice(
 			"t4",
 			"*We are meeting Tom at three o’clock tomorrow.* Was bedeutet das?",
 			"~Wir sind morgen mit Tom verabredet.",
 			[
-				["~Wir treffen Tom jetzt gerade.", "Achte auf das Zeitwort am Ende."],
+				["~Wir treffen Tom jetzt gerade.", "Achte auf die Zeitangabe am Ende."],
 				["~Wir haben Tom gestern getroffen.", "*Tomorrow* heißt morgen."],
 			],
-			"Mit *tomorrow* zeigt die Form eine feste Verabredung.",
+			"Mit *tomorrow* zeigt das *present progressive* eine feste Verabredung für morgen: „Wir sind morgen mit Tom verabredet.“",
 		),
 	],
 	again: "Den Live-Bericht vom Schulhof noch einmal lesen",

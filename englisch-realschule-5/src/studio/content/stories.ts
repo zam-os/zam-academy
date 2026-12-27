@@ -8,7 +8,7 @@ import {
 	reader,
 } from "../scenes/edinburgh";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, tap, type } from "./make";
+import { c, choice, mark, mixer, place, tap } from "./make";
 
 const detective: StudioLesson = {
 	id: "e5-reading-detective",
@@ -114,7 +114,7 @@ const detective: StudioLesson = {
 		"Barnaby ist ein Hund. Was hat er unten an den Beinen?",
 		"Die Tür führt in den Raum mit den alten Matten.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*The soup was so hot that I burned my tongue.* Was ist *tongue*?",
@@ -123,26 +123,15 @@ const detective: StudioLesson = {
 				["~Löffel", "Was verbrennst du dir an heißer Suppe?"],
 				["~Teller", "Ein Teller verbrennt sich nicht."],
 			],
-			"Der Satz verrät es: heiße Suppe und verbrannt.",
-		),
-		choice(
-			"t2",
-			"Was ist wohl ein *snowstorm*?",
-			"~ein Schneesturm",
-			[
-				["~ein Schneemann", "Der zweite Teil heißt *storm*."],
-				["~ein Regenschirm", "Zerlege das Wort: *snow* und *storm*."],
-			],
-			"*Snow* und *storm* ergeben zusammen Schneesturm.",
+			"Heiße Suppe und *burned* (verbrannt) verraten den Zusammenhang: *tongue* heißt „Zunge“.",
 		),
 		tap(
 			"t3",
 			"Tipp an, wo und wann die Geschichte spielt.",
 			["One cold night", "in an old castle", "two children", "heard a noise."],
 			[0, 1],
-			"*One cold night* sagt wann, *in an old castle* sagt wo.",
+			"*One cold night* nennt wann und *in an old castle* nennt wo die Geschichte spielt.",
 		),
-		type("t4", "*A book + a shop*: Wie heißt der Laden auf Englisch?", ["bookshop", "book shop", "a bookshop"], "Zwei kurze Wörter ergeben *bookshop*."),
 	],
 	again: "Die Geschichte vom Pokal noch einmal lesen",
 	jobs: [
@@ -266,7 +255,7 @@ const book: StudioLesson = {
 		"Such bei Nora das Wort nach *curious*.",
 		"Such im letzten Satz von Kapitel 1.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"*Tom hides behind his mum when guests arrive.* Wie ist Tom?",
@@ -275,14 +264,7 @@ const book: StudioLesson = {
 				["brave", "Mutig wäre er, wenn er sie begrüßt."],
 				["clever", "Ob er klug ist, verrät der Satz nicht."],
 			],
-			"Er versteckt sich vor Gästen: *shy*, schüchtern.",
-		),
-		tap(
-			"t2",
-			"Tipp die Angabe zum *setting* an.",
-			["Emma", "finds an old map", "in the attic of her house", "and smiles."],
-			[2],
-			"*In the attic of her house* sagt, wo es spielt.",
+			"Er versteckt sich vor Gästen – das zeigt die Eigenschaft *shy* (schüchtern).",
 		),
 		choice(
 			"t3",
@@ -292,9 +274,8 @@ const book: StudioLesson = {
 				["The book has got a blue cover and 64 pages.", "Das sagt nichts über die Geschichte."],
 				["Then he said, and then she said, and then …", "Schreib nur das Wichtigste."],
 			],
-			"Ein Satz nennt das wichtigste Ereignis.",
+			"*In Chapter 2 they find an old chest.* fasst ein wichtiges Ereignis knapp zusammen.",
 		),
-		type("t4", "Ergänze das Adjektiv: *Ella wants to know everything. She is very ___.* (neugierig)", ["curious"], "*Curious* heißt neugierig."),
 	],
 	again: "Das Muster-Lesetagebuch noch einmal lesen",
 	jobs: [
@@ -418,7 +399,7 @@ const poems: StudioLesson = {
 		"Das Wort reimt sich auf *bill*.",
 		"Es ist ein Wort für das Meer.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Was reimt sich auf *bread*?",
@@ -427,16 +408,8 @@ const poems: StudioLesson = {
 				["bead", "Es sieht ähnlich aus, klingt aber anders."],
 				["break", "Sprich das Ende laut."],
 			],
-			"*Bread* und *red* klingen am Ende gleich.",
+			"Beim Reim zählt der Klang, nicht die Schreibweise: *bread* (/bred/) reimt sich auf *red*.",
 		),
-		tap(
-			"t2",
-			"Welche zwei Wörter reimen sich? Tipp sie an.",
-			["blue", "boat", "shoe", "blow"],
-			[0, 2],
-			"*Blue* und *shoe* klingen gleich, obwohl sie anders aussehen.",
-		),
-		type("t3", "Finde das Reimwort: *It is dark in the p…*", ["park"], "*Dark* reimt sich auf *park*."),
 		choice(
 			"t4",
 			"Die Zeilen enden auf *cat*, *hat*, *sun*, *fun*. Welches Muster ist das?",
@@ -445,7 +418,7 @@ const poems: StudioLesson = {
 				["ABCB", "Hier reimen sich die ersten zwei Zeilen."],
 				["ABAB", "Schau, welche Zeilen direkt aufeinanderfolgen."],
 			],
-			"*Cat – hat* und *sun – fun*: immer zwei Zeilen nacheinander.",
+			"*Cat – hat* (A–A) und *sun – fun* (B–B) reimen sich paarweise direkt nacheinander: *AABB*.",
 		),
 	],
 	again: "Beide Gedichte noch einmal lesen",
@@ -569,7 +542,7 @@ const writing: StudioLesson = {
 		"Es heißt zum Schluss und beginnt mit F.",
 		"Es ist das kürzeste Wort für dich selbst.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Welcher Anfang verrät wer, wann und wo?",
@@ -578,25 +551,20 @@ const writing: StudioLesson = {
 				["It was very exciting.", "Wer war da, und wo?"],
 				["Then she ran away.", "So beginnt keine Geschichte. Was war davor?"],
 			],
-			"*One night*, *Emma*, *in the old museum*: alles da.",
+			"*One night Emma stood in the old museum.* nennt wann (*One night*), wer (*Emma*) und wo (*in the old museum*).",
 		),
-		type("t2", "Verbessere das Wort: *We speak english in class.*", ["English"], "Sprachen schreibt man groß: *English*."),
 		tap(
-			"t3",
-			"Ein Verb steht in der falschen Zeit. Tipp es an.",
-			["Yesterday", "we walked", "to the beach", "and find", "a shell."],
-			[3],
-			"Es war gestern: *and found a shell*.",
-		),
-		choice(
-			"t4",
-			"Welches Wort passt? *We were asleep. … there was a loud bang!*",
-			"Suddenly",
+			"b1",
+			"In fünf Sätzen aus einer Geschichte stecken zwei Fehler. Tipp beide Sätze an.",
 			[
-				["Finally", "Das kommt erst am Schluss."],
-				["First", "Vorher schliefen sie ja schon."],
+				"First, we walked to the old park.",
+				"In class we speak english and German.",
+				"Suddenly, a brown dog ran past us.",
+				"Yesterday we find a blue ball in the grass.",
+				"Finally, I gave the ball back to the boy.",
 			],
-			"*Suddenly* bringt die Überraschung.",
+			[1, 3],
+			"Sprachen stehen im Englischen immer groß (*English*), und bei *Yesterday* brauchst du die Vergangenheit (*Yesterday we found*).",
 		),
 	],
 	again: "Leos Geschichte noch einmal lesen",

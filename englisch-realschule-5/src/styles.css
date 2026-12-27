@@ -381,12 +381,6 @@ input[type="checkbox"] {
 	gap: 1rem;
 	font-size: 0.875rem;
 }
-.level-select {
-	display: flex;
-	align-items: center;
-	gap: 0.7rem;
-	color: var(--muted);
-}
 select {
 	color: var(--ink);
 	background: var(--surface);
