@@ -69,9 +69,11 @@ SOFORT-START OHNE INSTALLATION
 Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: Leitfragen helfen) und
-- 🦅 Level 2 (Transfer: selbstständig begründen).
+Jede Lektion hat fünf Schritte:
+Entdecken, Verstehen, Werkstatt, Üben und Zeigen.
+Beim Üben kommen ein Schnellcheck, drei Aufgaben mit Tipp und zwei schwerere
+Bonusaufgaben. Eine Lektion ist fertig, wenn du die Werkstatt und die Aufgaben
+mit Tipp geschafft hast. Der Bonus ist freiwillig.
 
 Behalten mit ZAM: Die Zelle "Geschichte 6 Realschule (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

@@ -1,4 +1,8 @@
-export type Level = 1 | 2;
+/**
+ * The writing tasks of a lesson. Text 1 belongs to the lesson, text 2 is a
+ * second, voluntary one. They were the texts of the former levels 1 and 2.
+ */
+export type TextNumber = 1 | 2;
 
 export interface Source {
   id: string;
@@ -15,59 +19,6 @@ export interface Check {
   explanation: string;
 }
 
-/** A deliberately authored task; reconstructed material is never called an original. */
-export interface Workshop {
-  kind: "timeline" | "classify";
-  title: string;
-  instruction: string;
-  material?: string;
-  materialLabel?: string;
-  /**
-   * A short original text in a translation written for this app. The link
-   * leads to the original wording, so learners can check what was translated.
-   */
-  sourceExcerpt?: {
-    title: string;
-    author: string;
-    date: string;
-    audience: string;
-    text: string;
-    sourceId: string;
-    context: string;
-  };
-  categories: string[];
-  entries: Array<{ text: string; target: number; feedback: string }>;
-  conclusion: string;
-}
-
-/**
- * A drawn model of the lesson's key structure. "pyramid" lists ranks from
- * the top down (narrow to wide), "layers" a cross-section from the top down
- * (all equally wide), "steps" a sequence (that starts again when it
- * repeats), "compare" two columns of matching rows.
- */
-export type Diagram =
-  | {
-      kind: "pyramid" | "layers";
-      title: string;
-      layers: Array<{ label: string; note: string }>;
-      caption: string;
-    }
-  | {
-      kind: "steps";
-      title: string;
-      steps: Array<{ label: string; note: string }>;
-      repeats: boolean;
-      caption: string;
-    }
-  | {
-      kind: "compare";
-      title: string;
-      columns: [string, string];
-      rows: Array<{ aspect: string; values: [string, string] }>;
-      caption: string;
-    };
-
 export interface WrittenTask {
   prompt: string;
   hints: [string, string];
@@ -75,6 +26,21 @@ export interface WrittenTask {
   criteria: [string, string, string];
 }
 
+/**
+ * A short original text in a translation written for this app. The link
+ * leads to the original wording, so learners can check what was translated.
+ */
+export interface Excerpt {
+  title: string;
+  author: string;
+  date: string;
+  audience: string;
+  text: string;
+  sourceId: string;
+  context: string;
+}
+
+/** The text of a lesson; its pictures and tasks are in src/studio/content. */
 export interface Lesson {
   /** Public contract once published: every card links to this anchor. */
   id: string;
@@ -88,22 +54,19 @@ export interface Lesson {
    */
   span: [number, number];
   intro: string;
+  /** The whole explanation, opened again beneath the later steps. */
   paragraphs: string[];
   takeaway: string;
   sourceIds: string[];
   quiz: Check;
-  diagram?: Diagram;
-  workshop: Workshop;
-  tasks: Record<Level, WrittenTask>;
+  excerpt?: Excerpt;
+  tasks: Record<TextNumber, WrittenTask>;
 }
 
 export interface Stage {
   lb: number;
   title: string;
   shortTitle: string;
-  icon: string;
-  /** Accent hue of the stage; light and dark tones derive from it in styles.css. */
-  hue: number;
   hours?: number;
 }
 

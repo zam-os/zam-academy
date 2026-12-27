@@ -9,24 +9,14 @@ import {
   isComplete,
   loadProgress,
   parseProgress,
+  recordGoal,
+  recordTask,
   saveProgress,
   writingKey,
 } from "../src/storage/progress";
-import {
-  assignLanes,
-  canAcceptSelfAssessment,
-  canReviewDraft,
-  checkWorkshop,
-  esc,
-  initialOrder,
-  moveEntry,
-  shuffle,
-  spreadPins,
-  stripPosition,
-  stripRange,
-  yearLabel,
-  yearOf,
-} from "../src/workshop";
+import { requiredTasks } from "../src/studio/stars";
+import { canAccept, canReview, esc } from "../src/practice";
+import { spanLabel, stripHtml, stripPosition, stripRange, yearLabel } from "../src/timeline";
 import {
   lessonLink,
   parseTrainingDeepLink,
@@ -104,9 +94,8 @@ const lessonText = (lesson: (typeof LESSONS)[number]) =>
     ...lesson.quiz.wrong,
     ...lesson.quiz.whyWrong,
     lesson.quiz.explanation,
-    lesson.workshop.material ?? "",
-    lesson.workshop.conclusion,
-    ...lesson.workshop.entries.flatMap((entry) => [entry.text, entry.feedback]),
+    lesson.excerpt?.context ?? "",
+    lesson.excerpt?.text ?? "",
     ...Object.values(lesson.tasks).flatMap((task) => [task.prompt, task.model, ...task.hints]),
   ].join(" ");
 
@@ -121,13 +110,7 @@ describe("curriculum and public lesson contract", () => {
     expect(STAGES.map((stage) => stage.hours ?? null)).toEqual([null, 8, 6, 10, 12, 10, 5, 5]);
   });
 
-  it("gives every stage its own accent hue and icon", () => {
-    expect(new Set(STAGES.map((stage) => stage.hue)).size).toBe(STAGES.length);
-    expect(new Set(STAGES.map((stage) => stage.icon)).size).toBe(STAGES.length);
-    for (const stage of STAGES) expect(stage.hue >= 0 && stage.hue < 360).toBe(true);
-  });
-
-  it.each(LESSONS)("has reviewed material, sources and two distinct writing tasks: $id", (lesson) => {
+  it.each(LESSONS)("has a full explanation, sources and two distinct writing tasks: $id", (lesson) => {
     expect(lesson.paragraphs.length).toBeGreaterThanOrEqual(3);
     expect(lesson.paragraphs.join(" ").length).toBeGreaterThan(900);
     expect(lesson.sourceIds.length).toBeGreaterThan(0);
@@ -143,9 +126,6 @@ describe("curriculum and public lesson contract", () => {
       expect(task.criteria).toHaveLength(3);
       expect(task.hints).toHaveLength(2);
     }
-    expect(lesson.workshop.entries.length).toBeGreaterThanOrEqual(4);
-    if (lesson.workshop.material)
-      expect(lesson.workshop.materialLabel).toMatch(/keine historische Originalquelle/);
   });
 
   it("uses German conventions in all learner text", () => {
@@ -183,37 +163,6 @@ describe("curriculum and public lesson contract", () => {
     expect(stripPosition(-753)).toBeLessThan(stripPosition(-450));
   });
 
-  it("gives overlapping lessons of a Geschichtsfries row their own lanes", () => {
-    for (const stage of STAGES.filter((entry) => entry.lb >= 2)) {
-      const ranges = LESSONS.filter((lesson) => lesson.lb === stage.lb).map((lesson) =>
-        stripRange(lesson.span),
-      );
-      const lanes = assignLanes(ranges);
-      for (let a = 0; a < ranges.length; a++)
-        for (let b = a + 1; b < ranges.length; b++) {
-          if (lanes[a] !== lanes[b]) continue;
-          const [first, second] = ranges[a].left <= ranges[b].left ? [ranges[a], ranges[b]] : [ranges[b], ranges[a]];
-          expect(first.left + first.width, `LB ${stage.lb}`).toBeLessThanOrEqual(second.left);
-        }
-    }
-    // Reported in review: Stadt Rom and Juden, Provinzen and Erbe Roms shared a lane.
-    const rome = LESSONS.filter((lesson) => lesson.lb === 5);
-    const lanes = assignLanes(rome.map((lesson) => stripRange(lesson.span)));
-    const lane = (id: string) => lanes[rome.findIndex((lesson) => lesson.id === id)];
-    expect(lane("g6-stadt-rom")).not.toBe(lane("g6-juden"));
-    expect(lane("g6-provinzen")).not.toBe(lane("g6-erbe-roms"));
-  });
-
-  it("spreads the pins of close years on the solved timeline", () => {
-    const positions = [-500, -490, -480, -479, -478, -462].map((year) => stripPosition(year));
-    const spread = spreadPins(positions);
-    for (let i = 1; i < spread.length; i++) expect(spread[i] - spread[i - 1]).toBeGreaterThanOrEqual(3.999);
-    const mean = (values: number[]) => values.reduce((sum, value) => sum + value, 0) / values.length;
-    expect(Math.abs(mean(spread) - mean(positions))).toBeLessThan(0.01);
-    // Pins far apart stay where they are.
-    expect(spreadPins([20, 50, 80])).toEqual([20, 50, 80]);
-  });
-
   it("teaches the century rule with the boundary of full hundreds", () => {
     const text = findLesson("g6-zeitleiste")!.paragraphs.join(" ");
     expect(text).toContain("Teile die Jahreszahl durch 100 und runde auf");
@@ -223,37 +172,14 @@ describe("curriculum and public lesson contract", () => {
     expect([century(753), century(500), century(501), century(100), century(1)]).toEqual([8, 5, 6, 1, 1]);
   });
 
-  it("reads years before and after Christ", () => {
-    expect(yearOf("753 v. Chr.: Romulus")).toBe(-753);
-    expect(yearOf("478/477 v. Chr.: Seebund")).toBe(-478);
-    expect(yearOf("117 n. Chr.: größte Ausdehnung")).toBe(117);
-    expect(yearOf("ohne Jahr")).toBeNull();
+  it("names years and spans before and after Christ", () => {
     expect(yearLabel(-3000)).toBe("3000 v. Chr.");
     expect(yearLabel(800)).toBe("800 n. Chr.");
-  });
-
-  it("draws 21 Schaubilder with complete content", () => {
-    const drawn = LESSONS.filter((lesson) => lesson.diagram);
-    expect(drawn).toHaveLength(21);
-    expect(coverage.rows.find((row) => row.lb === 1 && row.lessons.includes("g6-karten"))!.evidence).toContain(
-      "21 Lektionen ein Schaubild",
-    );
-    for (const lesson of drawn) {
-      const diagram = lesson.diagram!;
-      expect(diagram.title.length, lesson.id).toBeGreaterThan(5);
-      expect(diagram.caption.length, lesson.id).toBeGreaterThan(40);
-      if (diagram.kind === "compare") {
-        expect(diagram.rows.length).toBeGreaterThanOrEqual(3);
-        for (const row of diagram.rows) expect(row.values.every(Boolean)).toBe(true);
-      } else if (diagram.kind === "steps") {
-        expect(diagram.steps.length).toBeGreaterThanOrEqual(3);
-      } else {
-        expect(diagram.layers.length).toBeGreaterThanOrEqual(4);
-      }
-    }
-    expect(findLesson("g6-nil")!.diagram).toMatchObject({ kind: "steps", repeats: true });
-    expect(findLesson("g6-pharao")!.diagram!.kind).toBe("pyramid");
-    expect(findLesson("g6-technik-antike")!.diagram!.kind).toBe("layers");
+    expect(spanLabel(findLesson("g6-altsteinzeit")!.span)).toBe("Vorgeschichte, vor 3000 v. Chr.");
+    expect(spanLabel([-753, 117])).toBe("753 v. Chr. bis 117 n. Chr.");
+    expect(spanLabel([800, 800])).toBe("um 800 n. Chr.");
+    for (const lesson of LESSONS)
+      expect(stripHtml(lesson.span), lesson.id).toContain(`aria-label="Zeitstreifen: ${spanLabel(lesson.span)}"`);
   });
 
   it("links every source at least once and labels it as checked", () => {
@@ -267,7 +193,7 @@ describe("curriculum and public lesson contract", () => {
 
   it("quotes two original sources in a marked translation with the Latin text linked", () => {
     const excerpts = LESSONS.flatMap((lesson) =>
-      lesson.workshop.sourceExcerpt ? [[lesson.id, lesson.workshop.sourceExcerpt] as const] : [],
+      lesson.excerpt ? [[lesson.id, lesson.excerpt] as const] : [],
     );
     expect(excerpts.map(([id]) => id)).toEqual(["g6-caesar-augustus", "g6-christentum"]);
     for (const [, excerpt] of excerpts) {
@@ -314,14 +240,12 @@ describe("coverage of the Kompetenzerwartungen", () => {
     }
     expect(
       coverage.rows.filter((row) => row.status === "supported").map((row) => row.lessons[0]),
-    ).toEqual(["g6-erzaehlen", "g6-karten", "g6-informieren", "g6-polis", "g6-rom-anfaenge", "g6-dreiteilung"]);
-    // The app describes historical maps but shows none: every map row says which map the learner needs.
+    ).toEqual(["g6-erzaehlen", "g6-karten", "g6-informieren"]);
+    // The app draws its own simplified maps: every map row names the better ones as well.
     const mapRows = coverage.rows.filter((row) => row.competence.includes("Geschichtskarte"));
     expect(mapRows).toHaveLength(4);
-    for (const row of mapRows) {
-      expect(row.status).toBe("supported");
-      expect(row.evidence).toContain("aus Schulbuch oder Geschichtsatlas");
-    }
+    for (const row of mapRows) expect(row.evidence).toContain("aus Schulbuch oder Geschichtsatlas");
+    for (const row of coverage.rows) expect(row.evidence).not.toMatch(/Level|Schaubild(?!;)|beschriebene/);
     const covered = new Set(coverage.rows.flatMap((row) => row.lessons));
     for (const lesson of LESSONS) expect(covered.has(lesson.id), lesson.id).toBe(true);
   });
@@ -346,99 +270,37 @@ describe("coverage of the Kompetenzerwartungen", () => {
   });
 });
 
-describe("workshops", () => {
-  it.each(LESSONS)("checks complete, wrong and missing answers: $id", (lesson) => {
-    const work = lesson.workshop;
-    const correct =
-      work.kind === "timeline" ? work.entries.map((_, i) => i) : work.entries.map((entry) => entry.target);
-    expect(checkWorkshop(work, correct).every(Boolean)).toBe(true);
-    expect(checkWorkshop(work, []).every(Boolean)).toBe(false);
-    expect(checkWorkshop(work, correct.map(() => -1)).every(Boolean)).toBe(false);
-    expect(checkWorkshop(work, correct.map(() => 1000)).every(Boolean)).toBe(false);
-    expect(checkWorkshop(work, [...correct, 0]).every(Boolean)).toBe(false);
-    if (work.kind === "timeline") {
-      expect(work.entries.map((entry) => entry.target)).toEqual(correct);
-      expect(checkWorkshop(work, [...correct].reverse()).every(Boolean)).toBe(false);
-      for (let seed = 0; seed < 100; seed++) {
-        const order = initialOrder(work, `${lesson.id}:${seed}`);
-        expect([...order].sort((a, b) => a - b)).toEqual(correct);
-        expect(checkWorkshop(work, order).every(Boolean)).toBe(false);
-      }
-      // The goal is not reached when the lesson opens.
-      expect(checkWorkshop(work, initialOrder(work, lesson.id)).every(Boolean)).toBe(false);
-    } else {
-      expect(work.categories.length).toBeGreaterThanOrEqual(2);
-      expect(work.categories.length).toBeLessThanOrEqual(4);
-      for (const entry of work.entries)
-        expect(entry.target >= 0 && entry.target < work.categories.length).toBe(true);
-      // Every category is needed, so guessing one category for all entries fails.
-      expect(new Set(work.entries.map((entry) => entry.target)).size).toBe(work.categories.length);
-      for (let category = 0; category < work.categories.length; category++)
-        expect(checkWorkshop(work, work.entries.map(() => category)).every(Boolean)).toBe(false);
-    }
-  });
-
-  it("orders every timeline by its dates, before and after Christ", () => {
-    const timelines = LESSONS.filter((lesson) => lesson.workshop.kind === "timeline");
-    expect(timelines.map((lesson) => lesson.id)).toEqual([
-      "g6-zeitleiste",
-      "g6-perserkriege",
-      "g6-rom-anfaenge",
-      "g6-juden",
-      "g6-alexander",
-    ]);
-    for (const lesson of timelines) {
-      const years = lesson.workshop.entries.map((entry) => yearOf(entry.text));
-      expect(years.every((year) => year !== null), lesson.id).toBe(true);
-      expect(years, lesson.id).toEqual([...years].sort((a, b) => a! - b!));
-    }
-  });
-
-  it("moves one entry without losing or mutating any entry", () => {
-    const original = [2, 0, 1];
-    expect(moveEntry(original, 0, 1)).toEqual([0, 2, 1]);
-    expect(moveEntry(original, 2, -1)).toEqual([2, 1, 0]);
-    expect(moveEntry(original, 0, -1)).toEqual(original);
-    expect(moveEntry(original, 3, -1)).toEqual(original);
-    expect(original).toEqual([2, 0, 1]);
-  });
-
-  it("keeps option order reproducible and permits a non-first correct answer", () => {
-    expect(shuffle([0, 1, 2], "same")).toEqual(shuffle([0, 1, 2], "same"));
-    const firsts = new Set(LESSONS.map((lesson) => shuffle([0, 1, 2], `${lesson.id}:quiz`)[0]));
-    expect(firsts.size).toBe(3);
-  });
-
+describe("own texts", () => {
   it("requires a real draft and all three self-assessment criteria", () => {
-    expect(canReviewDraft("     ")).toBe(false);
-    expect(canReviewDraft("Zu kurz")).toBe(false);
-    expect(canAcceptSelfAssessment("Ein begründeter eigener Gedankengang.", [true, true, false])).toBe(false);
-    expect(canAcceptSelfAssessment("Ein begründeter eigener Gedankengang.", [])).toBe(false);
-    expect(canAcceptSelfAssessment("Ein begründeter eigener Gedankengang.", [true, true, true])).toBe(true);
-    expect(canAcceptSelfAssessment("kurz", [true, true, true])).toBe(false);
+    expect(canReview("     ")).toBe(false);
+    expect(canReview("Zu kurz")).toBe(false);
+    expect(canAccept("Ein begründeter eigener Gedankengang.", [true, true, false])).toBe(false);
+    expect(canAccept("Ein begründeter eigener Gedankengang.", [])).toBe(false);
+    expect(canAccept("Ein begründeter eigener Gedankengang.", [true, true, true])).toBe(true);
+    expect(canAccept("kurz", [true, true, true])).toBe(false);
   });
 });
 
 describe("learner progress and offline storage", () => {
-  it("requires quiz, workshop and level-1 self-assessment", () => {
-    const progress = freshProgress(),
-      id = CORE_LESSONS[0].id;
-    progress.quizDone.push(id);
-    progress.workshopDone.push(id);
-    progress.writingDone.push(writingKey(id, 2));
-    expect(isComplete(progress, id)).toBe(false);
-    progress.writingDone.push(writingKey(id, 1));
-    expect(isComplete(progress, id)).toBe(true);
+  it("is complete with three workshop goals and the required tasks, without a text or the bonus", () => {
+    const progress = freshProgress();
+    const lesson = CORE_LESSONS[0];
+    for (const goal of [1, 2, 3]) recordGoal(progress, lesson.id, goal);
+    const required = requiredTasks(lesson).map((task) => task.id);
+    expect(required).toHaveLength(4);
+    for (const id of required.slice(1)) recordTask(progress, lesson.id, "1", id);
+    expect(isComplete(progress, lesson.id)).toBe(false);
+    recordTask(progress, lesson.id, "1", required[0]);
+    expect(isComplete(progress, lesson.id)).toBe(true);
     expect(completion(progress)).toEqual({ completed: 1, total: 42, percent: 2 });
   });
 
-  it("round trips separate drafts for both levels", () => {
+  it("round trips both own texts", () => {
     const progress = freshProgress();
     const key = writingKey(progress.activeLessonId, 1);
     progress.drafts[key] = "Eine eigene begründete Antwort bleibt erhalten.";
     progress.drafts[writingKey(progress.activeLessonId, 2)] = "Eine andere Antwort für den Transfer.";
     progress.writingDone.push(key);
-    progress.level = 2;
     expect(parseProgress(JSON.stringify(progress))).toEqual(progress);
   });
 
@@ -478,7 +340,7 @@ describe("learner progress and offline storage", () => {
     });
     try {
       expect(loadProgress()).toEqual(freshProgress());
-      expect(saveProgress(freshProgress())).toBe(false);
+      expect(saveProgress(freshProgress(), freshProgress())).toBe(false);
     } finally {
       vi.unstubAllGlobals();
     }
@@ -587,13 +449,12 @@ describe("cell", () => {
     ).toEqual(publicContract);
   });
 
-  it("uses only real lesson anchors and resolves level-specific deep links safely", () => {
+  it("uses only real lesson anchors and opens links from the time of the two levels", () => {
     expect(ZAM_ACADEMY_APP_URL).toBe("https://academy.zam-os.org/geschichte-realschule-6/");
     for (const id of LESSON_IDS)
-      expect(parseTrainingDeepLink(`#lesson=${id}&level=2`)).toEqual({ lessonId: id, level: 2 });
+      expect(parseTrainingDeepLink(`#lesson=${id}&level=2`)).toEqual({ lessonId: id });
     expect(parseTrainingDeepLink("#lesson=g6-nil&level=2", "?lesson=g6-karl&level=1")).toEqual({
       lessonId: "g6-nil",
-      level: 2,
     });
     expect(parseTrainingDeepLink("#lesson=%3Cscript%3E&level=3")).toEqual({});
     expect(parseTrainingDeepLink("#unrelated=value")).toEqual({});

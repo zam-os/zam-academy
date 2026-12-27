@@ -1,5 +1,5 @@
 import type { Lesson } from "../model/types";
-import { check, classify, timeline, writing } from "./helpers";
+import { check, writing } from "./helpers";
 
 /** Lernbereich 8: Menschen machen Geschichte (Längsschnitt). */
 export const people: Lesson[] = [
@@ -28,54 +28,6 @@ export const people: Lesson[] = [
         "Ihr Stiefsohn war noch ein Kind und hatte keine Macht über sie.",
       ],
       "Der Bart war ein Zeichen des Königtums. Hatschepsut zeigte sich so, wie ein Pharao aussehen musste.",
-    ),
-    diagram: {
-      kind: "compare",
-      title: "Möglichkeiten und Grenzen einer Herrscherin",
-      columns: ["Was ihr half", "Was sie begrenzte"],
-      rows: [
-        { aspect: "Herkunft", values: ["Tochter und Ehefrau eines Pharaos", "der Thron war für einen Sohn vorgesehen"] },
-        { aspect: "Unterstützung", values: ["hohe Beamte und Priester", "die Ordnung erwartete einen Mann als Pharao"] },
-        { aspect: "Darstellung", values: ["Bilder mit Königsbart und Krone", "nach ihrem Tod wurden Bilder entfernt"] },
-      ],
-      caption: "Eine einzelne Person kann viel bewegen, aber immer innerhalb der Grenzen ihrer Zeit.",
-    },
-    workshop: classify(
-      "Hatschepsuts Möglichkeiten und Grenzen",
-      ["Was ihre Herrschaft ermöglichte", "Was ihre Herrschaft begrenzte", "Wie sie sich darstellte"],
-      [
-        [
-          "Sie ist Tochter eines Pharaos.",
-          0,
-          "Königliche Herkunft gab ihr einen Anspruch.",
-        ],
-        [
-          "Nach ägyptischer Vorstellung muss ein Pharao ein Mann sein.",
-          1,
-          "Dieses Rollenbild stand ihr entgegen.",
-        ],
-        [
-          "Statuen zeigen sie mit männlichem Körper und Königsbart.",
-          2,
-          "So passte sie sich dem Bild des Pharaos an.",
-        ],
-        [
-          "Hohe Beamte unterstützen ihre Herrschaft.",
-          0,
-          "Ohne Helfer hätte sie nicht regieren können.",
-        ],
-        [
-          "Nach ihrem Tod werden ihre Namen an Bauwerken entfernt.",
-          1,
-          "Die Erinnerung an sie sollte begrenzt werden.",
-        ],
-        [
-          "Ihr Tempel in Deir el-Bahari zeigt die Expedition nach Punt.",
-          2,
-          "Bauten und Bilder verkündeten ihre Erfolge.",
-        ],
-      ],
-      "Herkunft, Helfer und Bilder öffneten Hatschepsut den Weg; Rollenbilder und das spätere Auslöschen zeigen die Grenzen.",
     ),
     tasks: {
       1: writing(
@@ -118,46 +70,6 @@ export const people: Lesson[] = [
       ],
       "Alexanders Feldherren, die Diadochen, teilten das Reich in mehrere Königreiche auf.",
     ),
-    diagram: {
-      kind: "compare",
-      title: "Ein Mann, zwei Sichtweisen",
-      columns: ["Aus Sicht der Griechen und Makedonen", "Aus Sicht vieler Besiegter"],
-      rows: [
-        { aspect: "Eroberungen", values: ["Sieg über den mächtigen Perserkönig", "Krieg, Zerstörung und Tod"] },
-        { aspect: "Städte", values: ["neue Zentren für Handel und Wissen", "fremde Herren und Siedler im Land"] },
-        { aspect: "Kultur", values: ["griechische Bildung verbreitet sich", "Persepolis brennt, alte Ordnung endet"] },
-      ],
-      caption: "Ob eine Person „groß“ genannt wird, hängt davon ab, wer urteilt.",
-    },
-    workshop: timeline(
-      [
-        [
-          "356 v. Chr.: Alexander wird in Makedonien geboren.",
-          "Sein Vater Philipp II. baut ein starkes Heer auf.",
-        ],
-        [
-          "336 v. Chr.: Mit zwanzig Jahren wird Alexander König.",
-          "Sein Vater war ermordet worden.",
-        ],
-        [
-          "333 v. Chr.: Sieg über den Perserkönig bei Issos.",
-          "Der Weg nach Syrien und Ägypten ist frei.",
-        ],
-        [
-          "331 v. Chr.: Gründung von Alexandria in Ägypten.",
-          "Die Stadt wird ein Zentrum von Handel und Wissenschaft.",
-        ],
-        [
-          "326 v. Chr.: In Indien verweigern die Soldaten den Weitermarsch.",
-          "Auch ein großer Feldherr braucht seine Armee.",
-        ],
-        [
-          "323 v. Chr.: Alexander stirbt in Babylon.",
-          "Seine Feldherren beginnen, um das Reich zu kämpfen.",
-        ],
-      ],
-      "In nur dreizehn Jahren als König veränderte Alexander die Welt vom Mittelmeer bis Indien. Sein Reich überlebte ihn nicht.",
-    ),
     tasks: {
       1: writing(
         "Nenne drei Leistungen Alexanders und erkläre, warum sein Reich nach seinem Tod zerfiel.",
@@ -198,43 +110,6 @@ export const people: Lesson[] = [
         "Augustus starb erst mit 75 Jahren im Jahr 14 n. Chr.",
       ],
       "Die Statuen sind Selbstdarstellung: Sie sollten Stärke, Ruhe und Dauer der Herrschaft vermitteln.",
-    ),
-    workshop: classify(
-      "Selbstdarstellung, Erinnerung oder Kritik?",
-      ["Selbstdarstellung zu Lebzeiten", "Erinnerung heute", "Kritische Sicht"],
-      [
-        [
-          "Münzen zeigen den Kopf des Augustus mit seinem Ehrennamen.",
-          0,
-          "Augustus ließ sein Bild im ganzen Reich verbreiten.",
-        ],
-        [
-          "Die Stadt Aachen verleiht jedes Jahr den Karlspreis.",
-          1,
-          "Heutige Erinnerung ehrt Karl als Europäer.",
-        ],
-        [
-          "Sächsische Familien verlieren im Krieg Karls ihre Angehörigen.",
-          2,
-          "Aus Sicht der Sachsen war Karl ein Eroberer.",
-        ],
-        [
-          "Karl lässt Säulen aus Italien für seine Kapelle in Aachen holen.",
-          0,
-          "Der Bau sollte zeigen, dass er an Rom anknüpft.",
-        ],
-        [
-          "Die Stadt Augsburg trägt den Namen des Augustus.",
-          1,
-          "Der Name erinnert bis heute an den Kaiser.",
-        ],
-        [
-          "Caesars Krieg in Gallien tötete sehr viele Menschen.",
-          2,
-          "Bewunderung für den Feldherrn verdeckt oft die Opfer.",
-        ],
-      ],
-      "Wer eine Person beurteilt, prüft ihre Selbstdarstellung, die spätere Erinnerung und die Sicht derer, die unter ihr litten.",
     ),
     tasks: {
       1: writing(
