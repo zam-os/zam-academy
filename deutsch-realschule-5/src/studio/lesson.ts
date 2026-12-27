@@ -7,6 +7,7 @@ import { canAccept, canReview, esc } from "../practice";
 import {
 	confirmWriting,
 	isComplete,
+	isWritten,
 	type Progress,
 	recordGoal,
 	recordQuizAnswer,
@@ -15,28 +16,44 @@ import {
 	updateDraft,
 	writingKey,
 } from "../storage/progress";
-import type { Lesson } from "../types";
+import type { Lesson, TextNumber } from "../types";
 import { DISCOVERY_TRAIN } from "./content";
-import { optionsOf, type RoundState, sentenceOf, solves, startRound } from "./engine";
+import {
+	laidOut,
+	nearly,
+	optionsOf,
+	type RoundState,
+	sentenceOf,
+	solves,
+	startRound,
+} from "./engine";
 import { type Mood, portrait, type Who } from "./people";
 import { melodyScene, setBeat } from "./scenes/melody";
 import { pictureHtml, setLook } from "./scenes/picture";
 import { aimLight, FINDS, torchScene } from "./scenes/torch";
 import {
+	bonusSolved,
 	goalKey,
 	goalsReached,
-	levelSolved,
-	practiceTasks,
+	isBonus,
+	rowMarks,
 	starsOf,
+	taskRow,
 	taskSolved,
+	tasksOpen,
+	tasksSolved,
 } from "./stars";
 import {
 	type Chip,
 	type Explore,
+	type OrderTask,
+	type PracticeTask,
 	type Spot,
 	STEPS,
 	type StepId,
 	type StudioLesson,
+	type TapTask,
+	type WriteTask,
 } from "./types";
 import { drawRound, drawYard, type Tone } from "./workshop";
 
@@ -45,7 +62,6 @@ export interface StudioHost {
 	progress: () => Progress;
 	persist: () => void;
 	navigate: (id?: string) => void;
-	levelSelect: () => string;
 	privacyNote: () => string;
 	/** Keeps the open step in the address so a reload returns to it. */
 	address: (step: StepId) => void;
@@ -58,6 +74,8 @@ interface Place {
 	piece: number;
 	round: number;
 	task: number;
+	/** Page 2 of the last step holds the second, voluntary text. */
+	text: number;
 	rounds: (RoundState | null)[];
 	found: string[];
 }
@@ -69,6 +87,7 @@ function freshPlace(lesson: string, step: StepId = "discover"): Place {
 		piece: 0,
 		round: 0,
 		task: 0,
+		text: 0,
 		rounds: [null, null, null],
 		found: [],
 	};
@@ -79,7 +98,7 @@ const isStep = (value: string | null): value is StepId =>
 const star = (on: boolean, label: string): string =>
 	`<svg class="star ${on ? "on" : ""}" viewBox="0 0 24 24" role="img" aria-label="${label}: ${on ? "geschafft" : "noch offen"}"><path d="M12 2.200l2.900 6.200 6.700.8-5 4.600 1.300 6.700L12 17.200l-5.900 3.300 1.300-6.700-5-4.600 6.700-.8Z"/></svg>`;
 export const starsHtml = (stars: [boolean, boolean, boolean]): string =>
-	`<span class="stars">${star(stars[0], "Werkstatt")}${star(stars[1], "Level 1")}${star(stars[2], "Level 2")}</span>`;
+	`<span class="stars">${star(stars[0], "Werkstatt")}${star(stars[1], "Aufgaben")}${star(stars[2], "Bonus")}</span>`;
 
 const chipHtml = (chip: Chip, i: number): string =>
 	`<span class="chip" data-role="${chip.role}" style="--i:${i}">${chip.label ? `<small>${esc(chip.label)}</small>` : ""}${esc(chip.text)}</span>`;
@@ -96,7 +115,7 @@ export function renderStudioLesson(
 	if (place.lesson !== lesson.id) place = freshPlace(lesson.id);
 	if (isStep(wanted)) place.step = wanted;
 	const stage = STAGES.find((s) => s.id === lesson.stage);
-	main.innerHTML = `<div class="lesson-top"><button class="text-button" id="back">← Zur Redaktion</button>${host.levelSelect()}</div>
+	main.innerHTML = `<div class="lesson-top"><button class="text-button" id="back">← Zur Redaktion</button></div>
 	<article class="studio" data-stage="${lesson.stage}"><header class="studio-head"><div><p class="eyebrow">${esc(stage?.title ?? "")}</p><h1>${esc(lesson.title)}</h1></div><div id="stars"></div></header>
 	<nav aria-label="Schritte dieser Lektion"><ol class="stepper">${STEPS.map((s, i) => `<li><button type="button" data-step="${s.id}"><i>${i + 1}</i><span>${s.label}</span></button></li>`).join("")}</ol></nav>
 	<section class="step" id="step" tabindex="-1"></section>
@@ -142,6 +161,7 @@ class LessonApp {
 			if (step === "understand") place.piece = 0;
 			if (step === "workshop") place.round = 0;
 			if (step === "practice") place.task = 0;
+			if (step === "show") place.text = 0;
 		}
 		place.step = step;
 		this.show(true);
@@ -152,16 +172,15 @@ class LessonApp {
 			return [place.piece, this.studio.pieces.length + 1];
 		if (place.step === "workshop") return [place.round, 3];
 		if (place.step === "practice")
-			return [
-				place.task,
-				practiceTasks(this.lesson, this.progress.level).length,
-			];
-		return [0, 1];
+			return [place.task, taskRow(this.lesson).length];
+		// From either text the way leads on; nobody has to pass the second one.
+		return [place.text, place.text + 1];
 	}
 	private turn(page: number): void {
 		if (place.step === "understand") place.piece = page;
 		if (place.step === "workshop") place.round = page;
 		if (place.step === "practice") place.task = page;
+		if (place.step === "show") place.text = page;
 	}
 	go(direction: 1 | -1): void {
 		const [page, count] = this.pages();
@@ -205,8 +224,8 @@ class LessonApp {
 		const { progress, lesson } = this;
 		const finished: Partial<Record<StepId, boolean>> = {
 			workshop: goalsReached(progress, lesson.id) === 3,
-			practice: levelSolved(progress, lesson, progress.level),
-			show: progress.writingDone.includes(writingKey(lesson.id, progress.level)),
+			practice: tasksSolved(progress, lesson),
+			show: isWritten(progress, lesson.id, 1) || isWritten(progress, lesson.id, 2),
 		};
 		for (const button of this.host.main.querySelectorAll<HTMLElement>("[data-step]")) {
 			const id = button.dataset.step as StepId;
@@ -220,7 +239,11 @@ class LessonApp {
 		if (next)
 			next.textContent =
 				page + 1 < count
-					? "Weiter →"
+					? place.step === "practice" &&
+						!isBonus(lesson, page) &&
+						isBonus(lesson, page + 1)
+						? "Zum Bonus →"
+						: "Weiter →"
 					: STEPS[index + 1]
 						? `Weiter: ${STEPS[index + 1].label} →`
 						: this.host.next
@@ -610,35 +633,76 @@ class LessonApp {
 	}
 
 	/* ---------- 4 Üben ---------- */
+	/** The quick check, tasks 1 to 3 and, set apart, the bonus tasks 4 and 5. */
+	private row(): string {
+		const { lesson } = this;
+		const dots = rowMarks(this.progress, lesson).map((done, page) => {
+			const bonus = isBonus(lesson, page);
+			const name = page
+				? `${bonus ? "Bonus, " : ""}Aufgabe ${page}`
+				: "Schnellcheck";
+			const word =
+				bonus && !isBonus(lesson, page - 1)
+					? '<li class="bonus-word">Bonus</li>'
+					: "";
+			return `${word}<li><button type="button" data-page="${page}" class="${done ? "on" : ""}" ${page === place.task ? 'aria-current="true"' : ""} aria-label="${name}${done ? ", geschafft" : ""}">${done ? "★" : page || "?"}</button></li>`;
+		});
+		return `<ol class="dots" aria-label="Aufgaben">${dots.join("")}</ol>`;
+	}
+	private drawRow(): void {
+		const box = this.root.querySelector<HTMLElement>("#row");
+		if (!box) return;
+		box.innerHTML = this.row();
+		this.bindDots();
+	}
+	/** Says below the answer that the tasks are done and the bonus is extra. */
+	private rowNote(): void {
+		const box = this.root.querySelector<HTMLElement>("#row-note");
+		const { lesson, progress } = this;
+		if (!box || isBonus(lesson, place.task) || !tasksSolved(progress, lesson))
+			return;
+		const missing = this.missing();
+		box.innerHTML = `<p class="row-note"><b>Aufgaben geschafft!</b> ${missing ? `Für deinen Artikel fehlt noch: ${missing}.` : "Dein Artikel ist gedruckt."} Der Bonus ist freiwillig.</p>`;
+	}
+	private taskBody(task: PracticeTask): string {
+		const check =
+			'<div class="center"><button type="button" class="button secondary" id="check">Prüfen</button></div>';
+		if (task.kind === "choice")
+			return `<div class="answers">${optionsOf(this.lesson.id + task.id, task.answer, task.wrong)
+				.map((o) => `<button type="button" class="answer">${esc(o)}</button>`)
+				.join("")}</div>`;
+		if (task.kind === "write")
+			return `<div class="entry"><textarea id="entry" rows="${task.accept[0].length > 24 ? 2 : 1}" maxlength="200" aria-label="Deine Antwort" placeholder="Deine Antwort" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea></div>${check}`;
+		if (task.kind === "order")
+			return `<div class="sheet text in-order">${laidOut(task)
+				.map(
+					(part) =>
+						`<button type="button" class="segment" data-segment="${part}" aria-pressed="false"><b class="rank"></b>${esc(task.parts[part])}</button>`,
+				)
+				.join("")}</div>${check}`;
+		return `<div class="sheet text">${task.segments.map((s, i) => `<button type="button" class="segment" data-segment="${i}" aria-pressed="false">${esc(s)}</button>`).join(" ")}</div>${task.answers.length > 1 ? check : ""}`;
+	}
 	private practice(): void {
 		const { lesson } = this;
-		const { level } = this.progress;
-		const tasks = practiceTasks(lesson, level);
-		place.task = Math.min(place.task, tasks.length - 1);
-		const task = tasks[place.task];
-		const solved = tasks.map((t) =>
-			taskSolved(this.progress, lesson, level, t.id),
-		);
-		const body =
-			task.kind === "choice"
-				? `<div class="answers">${optionsOf(lesson.id + task.id, task.answer, task.wrong)
-						.map((o) => `<button type="button" class="answer">${esc(o)}</button>`)
-						.join("")}</div>`
-				: `<div class="sheet text">${task.segments.map((s, i) => `<button type="button" class="segment" data-segment="${i}" aria-pressed="false">${esc(s)}</button>`).join(" ")}</div>${task.answers.length > 1 ? '<div class="center"><button type="button" class="button secondary" id="check">Prüfen</button></div>' : ""}`;
-		this.root.innerHTML = `${this.dots(place.task, solved, "Aufgabe")}<h2 class="question">${esc(task.question)}</h2>${task.tip ? `<p class="tip"><b>Tipp</b> ${esc(task.tip)}</p>` : ""}${body}<div id="say" class="say-line" role="status"></div>${this.material()}`;
-		this.bindDots();
-		const settle = (right: boolean, pressed: Element | null) => {
+		const page = place.task;
+		const task = taskRow(lesson)[page];
+		const bonus = isBonus(lesson, page);
+		const given = task.question.split("\n");
+		const asked = given.pop() ?? "";
+		this.root.innerHTML = `<div id="row"></div>${bonus ? '<p class="row-note" id="bonus-note"><b>Bonus</b> Schwerer und ohne Tipp. Deine Lektion zählt auch ohne ihn.</p>' : ""}${given.length ? `<p class="given">${given.map((line) => `<span>${esc(line)}</span>`).join("")}</p>` : ""}<h2 class="question">${esc(asked)}</h2>${bonus ? "" : `<p class="tip"><b>Tipp</b> ${esc(task.tip)}</p>`}${this.taskBody(task)}<div id="say" class="say-line" role="status"></div><div id="row-note" role="status"></div>${this.material()}`;
+		this.drawRow();
+		this.rowNote();
+		const settle = (right: boolean, pressed: Element | null, close = "") => {
 			if (!right) {
-				this.say(
-					task.tip ? "Noch nicht. Schau auf den Tipp und versuch es noch einmal." : "Noch nicht. Lies genau nach und versuch es noch einmal.",
-					"hint",
-				);
+				const help = bonus
+					? task.tip
+					: "Schau auf den Tipp und versuch es noch einmal.";
+				this.say(`${close || "Noch nicht."} ${help}`, "hint");
 				replay(pressed, "shake");
 				return;
 			}
 			this.say(`Richtig! ${task.explain}`, "good");
-			if (solved[place.task]) return;
-			solved[place.task] = true;
+			if (taskSolved(this.progress, lesson, page)) return;
 			if (task.id === "quiz") recordQuizAnswer(this.progress, lesson.id, true);
 			else if (task.id.startsWith("case-")) {
 				const values = lesson.cases.map(
@@ -646,8 +710,11 @@ class LessonApp {
 				);
 				values[Number(task.id.slice(5))] = (task as { answer: string }).answer;
 				submitCaseAnswers(this.progress, lesson.id, values);
-			} else recordSolved(this.progress, lesson.id, level, task.id);
+			} else
+				recordSolved(this.progress, lesson.id, bonus ? "bonus" : "1", task.id);
 			this.host.persist();
+			this.drawRow();
+			this.rowNote();
 			this.earned();
 		};
 		for (const button of this.root.querySelectorAll<HTMLElement>(".answer"))
@@ -656,29 +723,69 @@ class LessonApp {
 				button.classList.add(right ? "right" : "wrong");
 				settle(right, button);
 			});
-		const pressed = () =>
-			[...this.root.querySelectorAll<HTMLElement>('.segment[aria-pressed="true"]')].map(
-				(s) => Number(s.dataset.segment),
-			);
-		for (const segment of this.root.querySelectorAll<HTMLElement>(".segment"))
+		if (task.kind === "write") this.bindEntry(task, settle);
+		else if (task.kind !== "choice") this.bindSegments(task, settle);
+	}
+	private bindEntry(
+		task: WriteTask,
+		settle: (right: boolean, pressed: Element | null, close?: string) => void,
+	): void {
+		const entry = this.root.querySelector<HTMLTextAreaElement>("#entry");
+		if (!entry) return;
+		const check = () => {
+			if (!entry.value.trim()) {
+				this.say("Schreib zuerst deine Antwort in das Feld.", "hint");
+				return;
+			}
+			const right = solves(task, entry.value);
+			entry.classList.toggle("right", right);
+			settle(right, entry, nearly(task, entry.value));
+		};
+		entry.addEventListener("input", () => entry.classList.remove("right"));
+		entry.addEventListener("keydown", (event) => {
+			if (event.key !== "Enter") return;
+			event.preventDefault();
+			check();
+		});
+		this.root.querySelector("#check")?.addEventListener("click", check);
+	}
+	/** Words and sentences to tap: some of them, or all of them in order. */
+	private bindSegments(
+		task: TapTask | OrderTask,
+		settle: (right: boolean, pressed: Element | null) => void,
+	): void {
+		const segments = [
+			...this.root.querySelectorAll<HTMLElement>(".segment"),
+		];
+		const at = (segment: HTMLElement) => Number(segment.dataset.segment);
+		const single = task.kind === "tap" && task.answers.length === 1;
+		/** What is tapped, in the order of the taps. */
+		let tapped: number[] = [];
+		for (const segment of segments)
 			segment.addEventListener("click", () => {
-				if (task.kind !== "tap") return;
-				if (task.answers.length > 1) {
-					segment.setAttribute(
-						"aria-pressed",
-						String(segment.getAttribute("aria-pressed") !== "true"),
-					);
+				const part = at(segment);
+				if (single) {
+					const right = solves(task, [part]);
+					segment.classList.toggle("marked", right);
+					settle(right, segment);
 					return;
 				}
-				const right = solves(task, [Number(segment.dataset.segment)]);
-				segment.classList.toggle("marked", right);
-				settle(right, segment);
+				tapped = tapped.includes(part)
+					? tapped.filter((other) => other !== part)
+					: [...tapped, part];
+				for (const other of segments) {
+					const rank = tapped.indexOf(at(other)) + 1;
+					other.setAttribute("aria-pressed", String(rank > 0));
+					other.classList.remove("marked");
+					const number = other.querySelector(".rank");
+					if (number) number.textContent = rank ? `${rank}. ` : "";
+				}
 			});
 		this.root.querySelector("#check")?.addEventListener("click", () => {
-			const right = solves(task, pressed());
+			const right = solves(task, tapped);
 			if (right)
-				for (const s of this.root.querySelectorAll('.segment[aria-pressed="true"]'))
-					s.classList.add("marked");
+				for (const segment of segments)
+					segment.classList.toggle("marked", tapped.includes(at(segment)));
 			settle(right, this.root.querySelector(".sheet"));
 		});
 	}
@@ -693,28 +800,41 @@ class LessonApp {
 			return `<div class="frame small-frame">${torchScene({ beat: 3, found: ["what"] })}</div>`;
 		return "";
 	}
+	/** Text 1 belongs to the lesson, text 2 is voluntary and earns no star. */
+	private drawTexts(): void {
+		const box = this.root.querySelector<HTMLElement>("#row");
+		if (!box) return;
+		const dots = ["Text 1", "Extra, Text 2"].map((name, page) => {
+			const done = isWritten(this.progress, this.lesson.id, page ? 2 : 1);
+			return `<li><button type="button" data-page="${page}" class="${done ? "on" : ""}" ${page === place.text ? 'aria-current="true"' : ""} aria-label="${name}${done ? ", geschafft" : ""}">${done ? "★" : page + 1}</button></li>`;
+		});
+		box.innerHTML = `<ol class="dots" aria-label="Texte">${dots.join('<li class="bonus-word">Extra</li>')}</ol>`;
+		this.bindDots();
+	}
 	private present(): void {
 		const { lesson } = this;
-		const { level } = this.progress;
-		const task = lesson.tasks[level];
-		const key = writingKey(lesson.id, level);
+		const number: TextNumber = place.text ? 2 : 1;
+		const task = lesson.tasks[number];
+		const key = writingKey(lesson.id, number);
 		const draft = this.progress.drafts[key] ?? "";
 		const aloud = lesson.stage === "sprechen";
-		this.root.innerHTML = `<p class="task-prompt lead">${esc(task.prompt)}</p>${this.support()}${this.material()}
-		<label class="answer-label" for="draft">${aloud ? "Schreib es auf oder erzähl es jemandem laut." : "Dein Text"}</label><textarea id="draft" maxlength="8000" rows="${lesson.stage === "schreiben" ? 8 : 4}">${esc(draft)}</textarea>${this.host.privacyNote()}
+		this.root.innerHTML = `<div id="row"></div>${number === 2 ? '<p class="row-note" id="bonus-note"><b>Extra</b> Noch ein Text, wenn du magst. Deine Lektion zählt auch ohne ihn.</p>' : ""}<p class="task-prompt lead">${esc(task.prompt)}</p>${this.support()}${this.material()}
+		<label class="answer-label" for="draft">${aloud ? "Schreib es auf oder erzähl es jemandem laut." : "Dein Text"}</label><textarea id="draft" data-key="${key}" maxlength="8000" rows="${lesson.stage === "schreiben" ? 8 : 4}">${esc(draft)}</textarea>${this.host.privacyNote()}
 		<div class="self-actions"><button type="button" class="button secondary" id="compare" ${canReview(draft) ? "" : "disabled"}>Mit einem Muster vergleichen</button>${aloud ? '<button type="button" class="button secondary" id="told">Ich habe es laut erzählt</button>' : ""}</div><div id="comparison"></div><p class="done-mark" id="writing-status" role="status">${this.progress.writingDone.includes(key) ? "Verglichen und selbst eingeschätzt ✓" : ""}</p><div id="clipping"></div>`;
+		this.drawTexts();
 		const text = this.root.querySelector<HTMLTextAreaElement>("#draft");
 		const compare = this.root.querySelector<HTMLButtonElement>("#compare");
 		const status = this.root.querySelector<HTMLElement>("#writing-status");
 		const comparison = this.root.querySelector<HTMLElement>("#comparison");
 		if (!text || !compare || !status || !comparison) return;
 		text.addEventListener("input", () => {
-			updateDraft(this.progress, lesson.id, level, text.value);
+			updateDraft(this.progress, lesson.id, number, text.value);
 			compare.disabled = !canReview(text.value);
 			comparison.innerHTML = "";
 			status.textContent = "";
 			this.host.persist();
 			this.frame();
+			this.drawTexts();
 		});
 		const open = (told: boolean) => {
 			const compared = text.value;
@@ -731,12 +851,14 @@ class LessonApp {
 						status.textContent = "Stark erzählt! Alle drei Punkte sind dabei.";
 				});
 			accept?.addEventListener("click", () => {
-				if (!confirmWriting(this.progress, lesson.id, level, compared)) return;
+				const printed = isComplete(this.progress, lesson.id);
+				if (!confirmWriting(this.progress, lesson.id, number, compared)) return;
 				status.textContent = "Verglichen und selbst eingeschätzt ✓";
 				accept.disabled = true;
 				this.host.persist();
 				this.frame();
-				this.clipping(true);
+				this.drawTexts();
+				this.clipping(!printed);
 			});
 		};
 		compare.addEventListener("click", () => {
@@ -750,24 +872,37 @@ class LessonApp {
 		const box = this.root.querySelector<HTMLElement>("#clipping");
 		if (!box) return;
 		const { lesson, progress, studio } = this;
-		const { level } = progress;
 		if (isComplete(progress, lesson.id)) {
-			box.innerHTML = `<div class="clipping"><p class="eyebrow">Neu in der Pausenpost</p><h3>${esc(studio.headline)}</h3><p>Dein Artikel ist gedruckt. Du findest ihn in der Redaktion.</p></div>`;
+			box.innerHTML = `<div class="clipping"><p class="eyebrow">Neu in der Pausenpost</p><h3>${esc(studio.headline)}</h3><p>Dein Artikel ist gedruckt. Du findest ihn in der Redaktion.</p></div>${bonusSolved(progress, lesson) ? "" : '<div class="other-star"><p>Ein Stern ist noch offen: der Bonus. Das sind zwei schwerere Aufgaben.</p><button type="button" class="button secondary" id="to-bonus">Zum Bonus</button></div>'}`;
 			if (fresh) {
 				replay(box.firstElementChild, "print");
 				this.burst(box);
 			}
+			box.querySelector("#to-bonus")?.addEventListener("click", () => {
+				place.step = "practice";
+				place.task = rowMarks(progress, lesson).findIndex(
+					(done, page) => !done && isBonus(lesson, page),
+				);
+				this.show(true);
+			});
 			return;
 		}
+		box.innerHTML = `<p class="missing">Für deinen Artikel in der Pausenpost fehlt noch: ${this.missing()}.</p>`;
+	}
+	/** What the article still waits for; empty once the lesson is finished. */
+	private missing(): string {
+		const { lesson, progress } = this;
+		if (isComplete(progress, lesson.id)) return "";
 		const goals = 3 - goalsReached(progress, lesson.id);
-		const tasks = practiceTasks(lesson, level).filter(
-			(t) => !taskSolved(progress, lesson, level, t.id),
-		).length;
-		const missing = [
+		const tasks = tasksOpen(progress, lesson);
+		return [
 			goals ? `${goals} ${goals === 1 ? "Ziel" : "Ziele"} in der Werkstatt` : "",
 			tasks ? `${tasks} ${tasks === 1 ? "Aufgabe" : "Aufgaben"} beim Üben` : "",
-			lesson.stage === "schreiben" && !goals && !tasks ? "dein Text mit Vergleich" : "",
-		].filter(Boolean);
-		box.innerHTML = `<p class="missing">Für deinen Artikel in der Pausenpost fehlt noch: ${missing.join(" und ")}.</p>`;
+			lesson.stage === "schreiben" && !goals && !tasks
+				? "dein Text mit Vergleich"
+				: "",
+		]
+			.filter(Boolean)
+			.join(" und ");
 	}
 }

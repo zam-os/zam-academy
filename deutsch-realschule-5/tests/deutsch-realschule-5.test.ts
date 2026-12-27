@@ -15,8 +15,10 @@ import {
 	completion,
 	freshProgress,
 	isComplete,
+	isWritten,
 	loadProgress,
 	parseProgress,
+	STORAGE_KEY,
 	saveProgress,
 	updateDraft,
 	writingKey,
@@ -189,9 +191,9 @@ describe("Lernpfad und veröffentlichbarer Vertrag", () => {
 			expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
 			expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);
 			expect(lesson.tasks[1].criteria).not.toEqual(lesson.tasks[2].criteria);
-			for (const level of [1, 2] as const) {
-				expect(lesson.tasks[level].criteria).toHaveLength(3);
-				expect(canReview(lesson.tasks[level].model)).toBe(true);
+			for (const text of [1, 2] as const) {
+				expect(lesson.tasks[text].criteria).toHaveLength(3);
+				expect(canReview(lesson.tasks[text].model)).toBe(true);
 			}
 			const atom = tile.atoms.find((a) => a.slug === lesson.id);
 			if (!atom) throw new Error("Missing atom");
@@ -346,26 +348,23 @@ describe("Fortschritt mit getrennter Selbsteinschätzung", () => {
 		p.writingDone.push(writingKey(lesson.id, 1));
 		return p;
 	}
-	it("requires every evidence component and uses the selected level", () => {
+	it("requires every evidence component", () => {
 		const p = completed();
 		expect(isComplete(p, lesson.id)).toBe(true);
 		expect(completion(p)).toEqual({ completed: 1, total: 37 });
-		p.level = 2;
-		expect(isComplete(p, lesson.id)).toBe(false);
-		p.level = 1;
 		p.cases[lesson.id][0] = "wrong";
 		expect(isComplete(p, lesson.id)).toBe(false);
 		p.cases[lesson.id] = lesson.cases.map((c) => c.answer);
 		p.quizDone = [];
 		expect(isComplete(p, lesson.id)).toBe(false);
 	});
-	it("invalidates only the edited draft and preserves level separation on reload", () => {
+	it("invalidates only the edited draft and keeps the two texts apart on reload", () => {
 		const p = completed();
 		updateDraft(
 			p,
 			lesson.id,
 			2,
-			"Ein anderer Transfertext auf dem zweiten Niveau.",
+			"Ein anderer, freiwilliger Text zur selben Lektion.",
 		);
 		p.writingDone.push(writingKey(lesson.id, 2));
 		updateDraft(
@@ -374,11 +373,11 @@ describe("Fortschritt mit getrennter Selbsteinschätzung", () => {
 			1,
 			"Mein geänderter Entwurf braucht einen neuen Vergleich.",
 		);
-		expect(isComplete(p, lesson.id, 1)).toBe(false);
-		expect(isComplete(p, lesson.id, 2)).toBe(true);
+		expect(isWritten(p, lesson.id, 1)).toBe(false);
+		expect(isWritten(p, lesson.id, 2)).toBe(true);
 		const restored = parseProgress(JSON.stringify(p));
 		expect(restored).toEqual(p);
-		expect(isComplete(restored, lesson.id, 2)).toBe(true);
+		expect(isWritten(restored, lesson.id, 2)).toBe(true);
 	});
 	it("does not invalidate an unchanged draft, and cannot accept empty criteria", () => {
 		const p = completed();
@@ -393,6 +392,10 @@ describe("Fortschritt mit getrennter Selbsteinschätzung", () => {
 			canAccept("Eine genügend lange eigene Antwort.", [true, true, true]),
 		).toBe(true);
 	});
+	it("keeps its own place in the browser, apart from the other packages", () => {
+		// All packages share one origin, so a copied key would mix their progress.
+		expect(STORAGE_KEY).toBe("deutsch_rs5_progress_v1");
+	});
 	it.each(["{", "null", "[]", "7", '"text"'])(
 		"recovers from invalid stored data: %s",
 		(raw) => {
@@ -403,14 +406,12 @@ describe("Fortschritt mit getrennter Selbsteinschätzung", () => {
 		const key = writingKey(lesson.id, 1);
 		const p = parseProgress(
 			JSON.stringify({
-				level: 7,
 				quizDone: [lesson.id, lesson.id, "unknown"],
 				cases: { [lesson.id]: ["<script>", 123], unknown: ["yes"] },
 				drafts: { [key]: "", unknown: "x" },
 				writingDone: [key, "unknown"],
 			}),
 		);
-		expect(p.level).toBe(1);
 		expect(p.quizDone).toEqual([lesson.id]);
 		expect(p.cases).toEqual({ [lesson.id]: ["", ""] });
 		expect(p.writingDone).toEqual([]);
@@ -444,7 +445,7 @@ describe("Navigation und sichere Textdarstellung", () => {
 				"#lesson=d5-figuren&level=2",
 				"?lesson=d5-lesespuren&level=1",
 			),
-		).toEqual({ lessonId: "d5-figuren", level: 2 });
+		).toEqual({ lessonId: "d5-figuren" });
 		expect(parseTrainingDeepLink("", "?lesson=d5-lesespuren")).toEqual({
 			lessonId: "d5-lesespuren",
 		});
