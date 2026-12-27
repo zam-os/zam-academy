@@ -131,4 +131,3 @@ export const society: Picture = {
 		),
 	).join("")}`,
 };
-

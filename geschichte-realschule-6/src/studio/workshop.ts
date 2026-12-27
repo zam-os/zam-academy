@@ -92,7 +92,13 @@ function drawPlace(host: RoundHost, round: PlaceRound, state: PlaceState): void 
 	const open = round.cards.filter((c) => !state.placed[c.id]);
 	const done = roundDone(round, state);
 	const zones = round.zones.map((_, i) => zoneHtml(round, state, i)).join("");
-	body.innerHTML = `<div class="${round.layout}" style="--count:${round.zones.length}">${zones}</div><div class="cards" role="group" aria-label="Kärtchen">${open.map((c, i) => `<button type="button" class="paper-card" data-card="${c.id}" data-move="${c.id}" aria-pressed="false" style="--tilt:${[-2, 1.5, -1, 2, -1.5, 1][i % 6]}deg">${rich(c.text)}</button>`).join("")}</div>`;
+	const scene = round.picture
+		? `<div class="frame">${pictureHtml(round.picture, round.look ?? "0")}</div>`
+		: "";
+	const pieces = `<div class="${round.layout}" style="--count:${round.zones.length}">${zones}</div><div class="cards" role="group" aria-label="Kärtchen">${open.map((c, i) => `<button type="button" class="paper-card" data-card="${c.id}" data-move="${c.id}" aria-pressed="false" style="--tilt:${[-2, 1.5, -1, 2, -1.5, 1][i % 6]}deg">${rich(c.text)}</button>`).join("")}</div>`;
+	body.innerHTML = scene
+		? `<div class="beside">${scene}<div>${pieces}</div></div>`
+		: pieces;
 
 	const select = (id: string) => {
 		selected = selected === id ? "" : id;

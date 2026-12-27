@@ -239,7 +239,7 @@ const maps: StudioLesson = {
 		place(
 			"boxes",
 			"Welcher Baustein ist das?",
-			"Wo auf der Karte steht das? Leg die Karten dazu.",
+			"Lies die Karte. Wo steht das?",
 			[["t", "Titel", "sun"], ["l", "Legende", "fire"], ["m", "Maßstab", "law"], ["a", "Aussage", "people"]],
 			[
 				["Der Zug Alexanders, 334 bis 323 v. Chr.", "t", "Hier stehen Thema und Zeit."],
@@ -249,6 +249,8 @@ const maps: StudioLesson = {
 				["Alexander kam bis an den Indus.", "a", "Das hast du selbst aus der Karte herausgelesen."],
 			],
 			"Du findest dich auf jeder Karte zurecht!",
+			historyMap,
+			"0 name",
 		),
 		spot(
 			"Lies das Schaubild",
@@ -265,7 +267,7 @@ const maps: StudioLesson = {
 		),
 		talk(
 			"War Rom immer so groß?",
-			"Eine Karte zeigt das Römische Reich im Jahr *117 n. Chr.*",
+			"Levent hat im Atlas eine Karte vom Römischen Reich im Jahr *117 n. Chr.* gefunden.",
 			"pupil",
 			"levent",
 			[
@@ -515,8 +517,8 @@ const telling: StudioLesson = {
 	rounds: [
 		place(
 			"boxes",
-			"Prüfe das Bild",
-			"Ein Dorf um 5000 v. Chr. Wohin gehört jede Einzelheit?",
+			"Prüfe deine Ideen",
+			"Du zeichnest ein Dorf um 5000 v. Chr. Wohin gehört jede Idee?",
 			[["b", "durch Funde belegt", "earth"], ["e", "erfunden, passt aber", "land"], ["a", "falsche Zeit", "fire"]],
 			[
 				["Langhaus aus Holz und Lehm", "b", "Die Pfostenlöcher im Boden beweisen es."],

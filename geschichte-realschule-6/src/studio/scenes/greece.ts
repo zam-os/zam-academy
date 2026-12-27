@@ -23,7 +23,8 @@ export const greekMap: Picture = {
 	art: `${greekLand()}${RIDGES.map(([lon, lat]) => at(...gr.on(lon, lat), ridge, 1.15)).join("")}
 	${when("0 meer", `${[[23.73, 37.98], [22.43, 37.07], [22.88, 37.91], [23.32, 38.32]].map(([lon, lat]) => dot(lon, lat)).join("")}`)}
 	${when("staedte", `${pin(gr.on(22.43, 37.07), 120, 300, "Sparta")}${pin(gr.on(22.88, 37.91), 120, 214, "Korinth")}${pin(gr.on(23.32, 38.32), 610, 120, "Theben")}${pin(gr.on(23.73, 37.98), 620, 206, "Athen", RED, 42)}`)}
-	${when("meer", `<g fill="none" stroke="${BLUE}" stroke-width="6" stroke-dasharray="4 13" stroke-linecap="round"><path d="M${gr.on(23.6, 37.8).join(" ")}C420 270 480 250 ${gr.on(27.0, 37.6).join(" ")}"/><path d="M${gr.on(23.9, 37.5).join(" ")}C410 320 440 350 ${gr.on(25.1, 35.6).join(" ")}"/><path d="M${gr.on(24.2, 38.1).join(" ")}C440 160 500 90 ${gr.on(26.3, 40.0).join(" ")}"/></g>${label(610, 330, "Ägäis", "#fffdf6", BLUE, 42)}`)}`,
+	${when("meer", `<g fill="none" stroke="${BLUE}" stroke-width="6" stroke-dasharray="4 13" stroke-linecap="round"><path d="M${gr.on(23.6, 37.8).join(" ")}C420 270 480 250 ${gr.on(27.0, 37.6).join(" ")}"/><path d="M${gr.on(23.9, 37.5).join(" ")}C410 320 440 350 ${gr.on(25.1, 35.6).join(" ")}"/><path d="M${gr.on(24.2, 38.1).join(" ")}C440 160 500 90 ${gr.on(26.3, 40.0).join(" ")}"/></g>`)}
+	${when("meer name", `<path d="M640 330L${gr.on(25.05, 38.75).join(" ")}" stroke="${BLUE}" stroke-width="4"/>${label(640, 330, "Ägäis", "#fffdf6", BLUE, 42)}`)}`,
 };
 const house = (x: number, y: number, s = 1): string => at(x, y, '<path d="M-26 0V-34H26V0Z" fill="#fbf6ea"/><path d="M-32-34L0-52 32-34Z" fill="#c8693c"/><path d="M-6 0V-20H8V0Z" fill="#7a5236"/>', s);
 /** A city with everything that belongs to it. */

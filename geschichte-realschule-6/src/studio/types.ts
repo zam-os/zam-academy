@@ -67,6 +67,9 @@ export interface PlaceRound {
 	layout: "boxes" | "steps" | "rows";
 	title: string;
 	prompt: string;
+	/** What the cards talk about, when they are read off a picture. */
+	picture?: Picture;
+	look?: string;
 	zones: Zone[];
 	cards: Card[];
 	done: string;

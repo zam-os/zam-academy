@@ -1007,6 +1007,22 @@ main:has(.studio) {
 		max-width: none;
 	}
 }
+/* A picture to read and the places for the cards stay in one view. */
+.beside {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem 1.4rem;
+	align-items: start;
+}
+.beside > .frame {
+	width: 100%;
+}
+.beside .boxes {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.beside .boxes .zone {
+	min-height: 6.4rem;
+}
 .cards {
 	display: flex;
 	flex-wrap: wrap;
@@ -1502,6 +1518,10 @@ main *,
 .split > .frame {
 		max-width: min(100%, (100dvh - 23rem) * 2);
 	}
+.beside {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0.7rem;
+	}
 .journey {
 		grid-template-columns: 1fr;
 	}
@@ -1653,6 +1673,24 @@ body:has(.studio) .brand small {
 	}
 .steps .zone + .zone::before {
 		content: none;
+	}
+/* Below a picture the places stand in pairs, the name above the cards. */
+.beside .boxes:has(.zone) {
+		gap: 0.5rem;
+	}
+.beside .boxes:has(.zone) .zone {
+		display: flex;
+		align-items: stretch;
+		min-height: 3.6rem;
+	}
+.beside .boxes:has(.zone) .zone-label {
+		height: auto;
+		padding: 0.2rem 0.4rem;
+		border-radius: 0;
+	}
+.beside .cards {
+		margin-top: 0.7rem;
+		gap: 0.45rem;
 	}
 /* Six or more places in a row of time: lower rows, eight in two columns. */
 .steps:has(.zone:nth-child(6)) {

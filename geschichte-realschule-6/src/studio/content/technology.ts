@@ -104,7 +104,7 @@ const survival: StudioLesson = {
 	tip: "Probier das Feuermachen noch einmal aus.",
 	practice: [
 		type("t1", "Wie heißt der *Baumpilz*, den Ötzi zum Feuermachen bei sich trug?", ["Zunderschwamm", "der Zunderschwamm", "Zunderpilz", "Zunder"], "Der Pilz fängt Funken auf und glimmt lange weiter.", "Im Namen steckt das Wort Zunder."),
-		choice("c1", "Welchen Vorteil hatte *gekochtes* Essen?", "Es ist leichter zu kauen und zu verdauen.", [["Es wird durch das Kochen mehr.", "Die Menge bleibt etwa gleich."], ["Man braucht dafür kein Holz.", "Gerade fürs Kochen brauchte man Holz."]], "Viele Pflanzen und Fleisch werden erst durch Hitze richtig bekömmlich.", "Vergleiche eine rohe und eine gekochte Kartoffel."),
+		choice("c1", "Welchen Vorteil hatte *gekochtes* Essen?", "Es ist leichter zu kauen und zu verdauen.", [["Es wird durch das Kochen mehr.", "Die Menge bleibt etwa gleich."], ["Man braucht dafür kein Holz.", "Gerade fürs Kochen brauchte man Holz."]], "Viele Pflanzen und Fleisch werden erst durch Hitze richtig bekömmlich.", "Denk an ein rohes und ein gebratenes Stück Fleisch."),
 		order("t2", "Ordne die Werkzeuge vom *ältesten* zum *jüngsten*.", ["Faustkeil", "Speer aus Holz", "Speerschleuder", "Beil aus Kupfer"], "Der Faustkeil ist über eine Million Jahre alt. Kupfer kam erst gegen Ende der Jungsteinzeit.", "Metall kam zuletzt."),
 	],
 	bonus: [

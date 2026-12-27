@@ -138,7 +138,7 @@ const FACTS: [string, number, Record<string, string[]>][] = [
 	["g6-pyramiden",1,{"Herrschaft":["Nur ein König bekam so ein riesiges Grab.","Tausende wurden eingeteilt und versorgt."],"Glaube":["Der tote König wurde mumifiziert.","Speisen und Möbel lagen im Grab."],"Wissen":["Die Seiten zeigen genau nach Norden, Osten, Süden und Westen."]}],
 	["g6-hochkultur",0,{"Staat":["Ein König lässt Abgaben eintreiben."],"Schrift und Wissen":["Gelehrte beobachten Mond und Sterne.","Schreiber drücken Zeichen in Tontafeln."],"Religion":["Auf dem Stufenturm steht ein Tempel."],"Arbeitsteilung":["Töpfer, Weber und Händler haben eigene Berufe."]}],
 	["g6-hochkultur",1,{"nur in Ägypten":["Beamte, die Abgaben zählen","Schrift"],"in beiden":["Felder mit Getreide","Werkzeug aus Kupfer","feste Häuser"]}],
-	["g6-polis",0,{"sehe ich auf der Karte":["Berge bedecken den größten Teil des Landes.","Die grünen Ebenen sind klein.","In der Ägäis liegen sehr viele Inseln."],"schließe ich daraus":["Jede Ebene bildete ihre eigene Gemeinschaft.","Man reiste lieber mit dem Schiff."]}],
+	["g6-polis",0,{"sehe ich auf der Karte":["Überall im Land stehen Berge.","Die Küste hat viele Buchten.","In der Ägäis liegen viele Inseln."],"schließe ich daraus":["Jede Ebene bildete ihre eigene Gemeinschaft.","Man reiste lieber mit dem Schiff."]}],
 	["g6-polis",1,{"trennt die Poleis":["eigene Gesetze","ein eigenes Heer"],"verbindet alle Griechen":["Götter wie Zeus und Athene","die Spiele in Olympia","die griechische Sprache"]}],
 	["g6-kolonisation",0,{"zuerst":["In der Heimat wird das Land knapp."],"dann":["Die Gruppe fragt das Orakel in Delphi um Rat."],"danach":["Ein Anführer segelt mit der Gruppe los."],"später":["An der fremden Küste baut sie eine Stadt."],"zuletzt":["Die Tochterstadt regiert sich selbst."]}],
 	["g6-kolonisation",1,{"nur damals":["Eine Gruppe gründet eine eigene Stadt.","Man fragt ein Orakel."],"nur heute":["Man kann Asyl beantragen."],"damals und heute":["Man hofft auf ein besseres Leben.","Sprache und Rezepte reisen mit."]}],
@@ -426,6 +426,9 @@ describe("pictures", () => {
 			for (const p of other.pieces)
 				if (p.picture === picture)
 					for (const part of (p.look ?? "0").split(" ")) known.add(part);
+		for (const r of STUDIO.flatMap((other) => other.rounds))
+			if (r.kind === "place" && r.picture === picture)
+				for (const part of (r.look ?? "0").split(" ")) known.add(part);
 		const parts = partsOf(picture.art).filter((part) => !/^\d$/.test(part));
 		expect(parts.filter((part) => !known.has(part))).toEqual([]);
 		// A look the child cannot reach alone is an extra one with its own drawing.
@@ -436,6 +439,18 @@ describe("pictures", () => {
 				expect(seen).not.toContain(pictureHtml(picture, look));
 		// The picture answers: the first touch already changes what is shown.
 		expect(new Set(seen).size).toBe(looks.length);
+	});
+	it("shows the map or picture that a round tells the child to read", () => {
+		const names = /(^|[^\p{L}])(Karte|Schaubild|Bild|Zeichnung|Plan|Foto)(?!\p{L})/u;
+		const blind = STUDIO.flatMap(({ id, rounds }) =>
+			rounds.flatMap((r, i) => {
+				if (r.kind !== "place" && r.kind !== "mark") return [];
+				const words = [r.title, r.prompt, ...(r.kind === "place" ? r.zones.map((z) => z.label) : [])];
+				const shown = r.kind === "place" && r.picture;
+				return names.test(words.join(" ")) && !shown ? [`${id}, round ${i + 1}`] : [];
+			}),
+		);
+		expect(blind).toEqual([]);
 	});
 	it("shows every part of its further pictures somewhere", () => {
 		const others = new Map<string, Set<string>>();
@@ -448,6 +463,7 @@ describe("pictures", () => {
 		for (const { pieces, rounds } of STUDIO) {
 			for (const p of pieces) uses(p.picture, [p.look ?? "0"]);
 			for (const r of rounds) {
+				if (r.kind === "place") uses(r.picture, [r.look ?? "0"]);
 				if (r.kind === "spot") uses(r.picture, [r.look, ...r.targets.map((t) => t.id)]);
 				if (r.kind === "tune")
 					uses(r.picture, settings(r.controls).map((setting) => lookOf(r, setting)));
@@ -470,7 +486,7 @@ describe("pictures", () => {
 	const drawings: { id: string; picture: Picture }[] = drawn.flatMap((s) => [
 		{ id: s.id, picture: s.picture },
 		...s.rounds.flatMap((r, i) =>
-			(r.kind === "spot" || r.kind === "tune" || r.kind === "mixer") && r.picture
+			r.kind !== "mark" && r.kind !== "talk" && r.picture
 				? [{ id: `${s.id}, round ${i + 1}`, picture: r.picture }]
 				: [],
 		),

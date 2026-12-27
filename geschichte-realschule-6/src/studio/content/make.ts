@@ -45,12 +45,15 @@ export function place(
 	zones: ZoneRow[],
 	cards: CardRow[],
 	done: string,
+	picture?: Picture,
+	look = "0",
 ): PlaceRound {
 	return {
 		kind: "place",
 		layout,
 		title,
 		prompt,
+		...(picture ? { picture, look } : {}),
 		zones: zones.map(([id, label, role]): Zone => ({ id, label, role })),
 		cards: mixed(
 			cards.map(([text, zone, hint], i): Card => ({ id: `c${i}`, text, zone, hint })),
