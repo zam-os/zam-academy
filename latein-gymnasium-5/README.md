@@ -2,7 +2,7 @@
 
 Ein ZAM-Academy-Lernpaket für Latein als 1. Fremdsprache in Jahrgangsstufe 5 am bayerischen Gymnasium, erstellt nach dem [offiziellen LehrplanPLUS-Fachlehrplan](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/latein/1-fremdsprache) (abgerufen und geprüft am 24. November 2026).
 
-Das Paket umfasst 44 Lektionen in acht Lernbereichen, 132 Werkstatt-Runden (drei je Lektion), 132 Aufgaben mit Tipp (Kurzcheck und zwei Kurzantworten je Lektion), 88 freiwillige Bonusaufgaben ohne Tipp (zwei je Lektion), 44 Schreib- und Übersetzungsaufgaben mit freiwilligem zweitem Text, 21 Formentabellen und 132 ZAM-Karten. Die Abdeckungsmatrix in `coverage.json` bildet alle 53 übergeordneten Kompetenzerwartungen (`L5-01`–`L5-53`) ab; die offizielle Lehrplanseite nennt keine Stundenangaben je Lernbereich.
+Das Paket umfasst 44 Lektionen in acht Lernbereichen, 132 Werkstatt-Runden (drei je Lektion), 132 Aufgaben mit Tipp (Kurzcheck und zwei Kurzantworten je Lektion), 88 freiwillige Bonusaufgaben ohne Tipp (zwei je Lektion), 44 Schreib- und Übersetzungsaufgaben mit freiwilligem zweiten Text, 21 Formentabellen und 132 ZAM-Karten. Die Abdeckungsmatrix in `coverage.json` bildet alle 53 übergeordneten Kompetenzerwartungen (`L5-01`–`L5-53`) ab; die offizielle Lehrplanseite nennt keine Stundenangaben je Lernbereich.
 
 | Lernbereich | Schwerpunkte |
 | --- | --- |

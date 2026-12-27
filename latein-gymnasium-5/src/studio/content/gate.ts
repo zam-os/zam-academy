@@ -285,7 +285,7 @@ const meaning: StudioLesson = {
 			"Im Text steht: *Cōnsul cum senātōribus dē bellō agit.* Was passt hier am besten für *agit*?",
 			"~verhandelt (spricht mit dem Senat über den Krieg)",
 			[
-				["~treibt vor sich her (wie eine Herde)", "Über ein Thema mit *dē* verhandelt man – man treibt keinen Krieg wie Vieh."],
+				["~treibt vor sich her (wie eine Herde)", "*Dē bellō* nennt ein Gesprächsthema, keine Herde – was tut ein Konsul mit Senatoren über ein politisches Thema?"],
 				["~führt persönlich an der Spitze des Heeres", "Das wäre *exercitum dūcit*; hier berät der Konsul *cum senātōribus*."],
 			],
 			"Zusammen mit *dē* + Ablativ und den Senatoren bedeutet *agere* „verhandeln / beraten über“.",
@@ -421,9 +421,9 @@ const families: StudioLesson = {
 		tap(
 			"b1",
 			"Welche zwei Wörter sind im Lateinischen unveränderlich (nicht flektierbar)? Tipp beide an.",
-			["saepe", "senātor", "clāmat", "et", "magnus"],
+			["hodiē", "senātor", "clāmat", "et", "magnus"],
 			[0, 3],
-			"*Saepe* (Adverb: oft) und *et* (Konjunktion: und) verändern sich nie; *senātor*, *clāmat* und *magnus* werden gebeugt.",
+			"*Hodiē* (Adverb: heute) und *et* (Konjunktion: und) verändern sich nie; *senātor*, *clāmat* und *magnus* werden gebeugt.",
 		),
 	],
 	again: "Beispiele noch einmal lesen",

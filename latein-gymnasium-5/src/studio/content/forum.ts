@@ -257,13 +257,13 @@ const names: StudioLesson = {
 	bonus: [
 		choice(
 			"t2",
-			"*Quīntus Fabius Māximus*: Welcher Teil ist das *cognōmen*?",
-			"Māximus",
+			"*Quīntus Fabius Maximus*: Welcher Teil ist das *cognōmen*?",
+			"Maximus",
 			[
 				["Quīntus", "Das ist der Vorname."],
 				["Fabius", "Das ist der Familienname."],
 			],
-			"*Māximus* („der Größte“) ist das *cognōmen* (Beiname); *Quīntus* ist das *praenōmen*, *Fabius* das *nōmen gentīle*.",
+			"*Maximus* („der Größte“) ist das *cognōmen* (Beiname); *Quīntus* ist das *praenōmen*, *Fabius* das *nōmen gentīle*.",
 		),
 		tap(
 			"b1",
@@ -273,7 +273,7 @@ const names: StudioLesson = {
 				"~Der *pater familiās* leitete rechtlich den ganzen Haushalt.",
 				"~Die Abkürzung *C.* stand beim Vornamen für *Gāius*.",
 				"~Zwei Töchter unterschied man oft mit *Māior* und *Minor*.",
-				"~Auch Frauen trugen meist alle drei *tria nōmina*.",
+				"~Auch Frauen trugen meist die *tria nōmina*.",
 			],
 			[0, 4],
 			"Zur römischen *familia* gehörten auch die Haussklaven (nicht nur Eltern und Kinder), und Frauen trugen meist die weibliche Form des Familiennamens statt der *tria nōmina*.",

@@ -385,7 +385,7 @@ async function qa() {
 			lessons: lessons.length,
 			states,
 			voice,
-			levelCompletionAndReload: true,
+			bonusCompletionAndReload: true,
 			mobileOverflow: false,
 			themeAccentsVerified: true,
 			helpAfterWrongAnswer: true,

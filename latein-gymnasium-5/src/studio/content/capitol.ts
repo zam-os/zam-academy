@@ -121,7 +121,7 @@ const worship: StudioLesson = {
 	bonus: [
 		tap(
 			"t2",
-			"Tipp den Ort des Opfers an.",
+			"Tipp beide Ortsangaben zum Opfer an.",
 			["Sacerdōs", "ante templum", "ad āram", "dōna", "dat."],
 			[1, 2],
 			"*Ante templum* (vor dem Tempel) und *ad āram* (am Altar) nennen den Ort des Opfers – geopfert wurde draußen, nicht in der *cella*.",
@@ -677,7 +677,7 @@ const founding: StudioLesson = {
 			"~Er lebte Jahrhunderte später, und aus der Frühzeit Roms gab es kaum Aufzeichnungen.",
 			[
 				["~Er schrieb auf Griechisch und kannte die Sagen nur aus Übersetzungen.", "Livius schrieb auf Latein (*Ab urbe conditā*)."],
-				["~Er dichtete nur ein Versepos über Aeneas und ließ die Könige aus.", "Das Versepos *Aeneis* schrieb Vergil, nicht Livius."],
+				["~Er dichtete nur ein Versepos über Aeneas und ließ die Könige aus.", "Das Versepos *Aenēis* schrieb Vergil, nicht Livius."],
 			],
 			"Livius lebte rund sieben Jahrhunderte nach der sagenhaften Gründung Roms (753 v. Chr.) und konnte sich nicht auf zeitgenössische Augenzeugen stützen.",
 		),

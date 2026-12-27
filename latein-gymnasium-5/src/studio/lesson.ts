@@ -254,9 +254,7 @@ class LessonApp {
 		const finished: Partial<Record<StepId, boolean>> = {
 			workshop: goalsReached(progress, lesson.id) === 3,
 			practice: tasksSolved(progress, lesson),
-			show: ([1, 2] as const).some((slot) =>
-				progress.writingDone.includes(writingKey(lesson.id, slot)),
-			),
+			show: ([1, 2] as const).some((slot) => written(progress, lesson.id, slot)),
 		};
 		for (const button of this.host.main.querySelectorAll<HTMLElement>(
 			"[data-step]",
@@ -754,7 +752,7 @@ class LessonApp {
 				page === 0
 					? "Kurzcheck"
 					: bonus
-						? `Bonus ${page - firstBonus + 1}`
+						? `Bonus, Aufgabe ${page}`
 						: `Aufgabe ${page}`;
 			const text = done ? "★" : page === 0 ? "?" : String(page);
 			const marker =
@@ -947,7 +945,8 @@ class LessonApp {
 		const key2 = writingKey(lesson.id, 2);
 		const draft1 = this.progress.drafts[key1] ?? "";
 		const draft2 = this.progress.drafts[key2] ?? "";
-		const done2 = this.progress.writingDone.includes(key2);
+		const done1 = written(this.progress, lesson.id, 1);
+		const done2 = written(this.progress, lesson.id, 2);
 		const lang1 = mainTask.language ?? "de";
 		const lang2 = secondTask.language ?? "de";
 		const starts = studio.starts.length
@@ -957,7 +956,7 @@ class LessonApp {
 		// The short job comes first; the full task is one tap away.
 		this.root.innerHTML = `<h2>${rich(studio.jobs[0])}</h2><details class="full-task"><summary>Genaue Aufgabe</summary><p class="task-prompt">${esc(mainTask.prompt)}</p></details><div class="split"><div class="frame">${this.picture(studio.finalLook)}</div><div class="do">
 		${starts}<label class="answer-label" for="draft">Dein Text</label><textarea id="draft" lang="${lang1}" maxlength="8000" rows="${studio.ownText ? 8 : 5}"></textarea>${this.host.privacyNote()}
-		<div class="self-actions"><button type="button" class="button secondary" id="compare" ${canReview(draft1) ? "" : "disabled"}>Mit einem Muster vergleichen</button></div></div></div>${this.material()}<div id="comparison"></div><p class="done-mark" id="writing-status" role="status">${this.progress.writingDone.includes(key1) ? "Verglichen und selbst eingeschätzt ✓" : ""}</p>${second}<div id="card"></div>`;
+		<div class="self-actions"><button type="button" class="button secondary" id="compare" ${canReview(draft1) ? "" : "disabled"}>Mit einem Muster vergleichen</button></div></div></div>${this.material()}<div id="comparison"></div><p class="done-mark" id="writing-status" role="status">${done1 ? "Verglichen und selbst eingeschätzt ✓" : ""}</p>${second}<div id="card"></div>`;
 		this.bindWriter(1, "");
 		this.bindWriter(2, "-2");
 		this.card(false);

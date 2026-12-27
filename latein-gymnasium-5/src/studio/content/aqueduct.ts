@@ -279,7 +279,7 @@ const government: StudioLesson = {
 		),
 		tap(
 			"t3",
-			"Welche zwei Wörter gehören zusammen?",
+			"Welche zwei getrennten Wörter gehören zusammen?",
 			["Multōs", "in", "forō", "amīcōs", "vidēmus."],
 			[0, 3],
 			"*Multōs* und *amīcōs* stehen getrennt (Sperrung), gehören aber durch ihre gemeinsame Endung *-ōs* (Akkusativ Plural maskulin) zusammen.",

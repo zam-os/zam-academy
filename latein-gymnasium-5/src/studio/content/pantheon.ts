@@ -257,7 +257,7 @@ const third: StudioLesson = {
 			"*Nautae ___ amant.* (das Meer)",
 			"mare",
 			[
-				["marem", "*Mare* ist sächlich. Akkusativ und Nominativ sind gleich."],
+				["marem", "Das Wort für „Meer“ ist sächlich: Im Neutrum sind Nominativ und Akkusativ Singular gleich."],
 				["marī", "Das ist Dativ oder Ablativ."],
 			],
 			"*Mare, maris* ist sächlich (i-Stamm): Nominativ und Akkusativ Singular lauten gleich (*mare*, nicht *marem*).",
@@ -539,11 +539,11 @@ const match: StudioLesson = {
 				"nauta bonus",
 				"cum mīlitibus fortibus",
 				"manus dexter",
-				"fēminārum prūdentum",
-				"in templīs antīquīs",
+				"templa antīquae",
+				"in urbe magnā",
 			],
 			[2, 3],
-			"*Manus* ist weiblich (*manus dextra*, nicht *dexter*), und Adjektive der 3. Deklination bilden den Genitiv Plural auf *-ium* (*fēminārum prūdentium*, nicht *prūdentum*).",
+			"*Manus* ist weiblich (*manus dextra*, nicht *dexter*), und *templa* ist Neutrum Plural (*templa antīqua*, nicht das weibliche *antīquae*).",
 		),
 		choice(
 			"b2",

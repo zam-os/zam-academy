@@ -384,7 +384,7 @@ const speech: StudioLesson = {
 		),
 		choice(
 			"b1",
-			"Eine Mitschülerin schreibt zu *Pāx optima rērum est*: „Der Text lobt den Frieden. Ich finde das gut.“ Was fehlt zu einer begründeten Stellungnahme?",
+			"Eine Mitschülerin schreibt zu *Pāx optima rērum est*: „Der Text lobt den Frieden. Ich finde das gut.“ Was fehlt zu einer vollständigen Stellungnahme?",
 			"~eine eigene Begründung mit Beispiel aus Antike oder Gegenwart",
 			[
 				["~eine wörtliche Wiederholung des lateinischen Satzes", "Die Textaussage hat sie schon genannt – zum Urteil fehlt das „Warum?“."],

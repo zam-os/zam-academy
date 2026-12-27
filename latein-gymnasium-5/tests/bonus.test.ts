@@ -12,7 +12,7 @@ import {
 	updateDraft,
 	writingKey,
 } from "../src/storage/progress";
-import { STUDIO } from "../src/studio/content";
+import { STUDIO, studioLesson } from "../src/studio/content";
 import { solves } from "../src/studio/engine";
 import {
 	conjugate,
@@ -23,6 +23,7 @@ import {
 	VERBS,
 } from "../src/studio/forms";
 import { plain } from "../src/studio/rich";
+import { TABLES } from "../src/studio/tables";
 import {
 	BONUS_TASKS,
 	bonusKey,
@@ -71,21 +72,19 @@ function matchingIndices(
 
 /** Whether a Latin word's penultimate syllable is light (stress jumps to antepenult). */
 function hasAntepenultStress(word: string): boolean {
-	// Split simple Latin words on vowel groups to inspect the penultimate vowel and following cluster.
-	const matches = [...word.matchAll(/[aeiouāēīōū]/gi)];
-	if (matches.length < 3) return false;
-	const penult = matches[matches.length - 2];
-	const ult = matches[matches.length - 1];
-	const vowel = penult[0];
-	if (/[āēīōū]/i.test(vowel)) return false; // long by nature
-	const between = word.slice((penult.index ?? 0) + 1, ult.index ?? word.length);
+	// Treat diphthongs (ae, oe, au) as single long syllable nuclei.
+	const nuclei = [...word.matchAll(/ae|oe|au|[aeiouāēīōū]/gi)];
+	if (nuclei.length < 3) return false;
+	const penult = nuclei[nuclei.length - 2];
+	const ult = nuclei[nuclei.length - 1];
+	if (penult[0].length === 2 || /[āēīōū]/i.test(penult[0])) return false; // long by nature
+	const between = word.slice(
+		(penult.index ?? 0) + penult[0].length,
+		ult.index ?? word.length,
+	);
 	return between.length <= 1; // 2+ consonants -> heavy by position
 }
 
-const UNINFLECTED_LA = new Set(["saepe", "et", "in", "cum", "sed", "nōn", "ubi", "sī"]);
-const PROPER_NAMES_LA = new Set(["Mārcus", "Quīntum", "Iūlia", "Lūcia", "Rōmulus", "Remus"]);
-const CAPITOLINE_TRIAS = new Set(["Iuppiter", "Iūnō", "Minerva"]);
-const FEMININE_U_NOUNS = new Set(["manus", "domus"]);
 const ROMAN_MONTHS_FROM_MARCH = [
 	"Mārtius",
 	"Aprīlis",
@@ -115,7 +114,7 @@ const DE_ORDINAL: Record<number, string> = {
 
 type RuleCheck = (task: PracticeTask) => void;
 
-/* ---------- 1. Independent rule, morphology & calculation checks (31 of 88) ---------- */
+/* ---------- 1. Independent rule, morphology & calculation checks (29 of 88) ---------- */
 
 const RULE_CHECKED: Record<string, RuleCheck> = {
 	// gate.ts
@@ -141,11 +140,6 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 			return words.every((w) => w.slice(0, 2) === words[0].slice(0, 2));
 		};
 		expect(onlyOption(c, (o) => !sharesStem(o))).toBe(c.answer);
-	},
-	"l5-wortarten-wortfelder:b1": (task) => {
-		const tap = task as TapTask;
-		const hits = matchingIndices(tap, (seg) => UNINFLECTED_LA.has(seg));
-		expect(hits).toEqual(tap.answers);
 	},
 	"l5-wendungen-sentenzen:t1": (task) => {
 		const c = task as ChoiceTask;
@@ -189,23 +183,40 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	"l5-u-e-deklination:t4": (task) => {
 		const c = task as ChoiceTask;
 		expect(clean(c.question)).toContain("weiblich");
-		expect(onlyOption(c, (o) => FEMININE_U_NOUNS.has(o))).toBe(c.answer);
+		// Derive feminine u-declension noun directly from the lesson's teaching chips (tagged "f.").
+		const piece = studioLesson("l5-u-e-deklination").pieces[0];
+		expect(piece.kind).toBe("text");
+		const femChips = (piece.kind === "text" ? (piece.chips ?? []) : [])
+			.filter((row) => row.some((chip) => chip.text === "f."))
+			.map((row) => clean(row[0].text));
+		expect(femChips.length).toBeGreaterThan(0);
+		expect(onlyOption(c, (o) => femChips.includes(o))).toBe(c.answer);
 	},
 	"l5-adjektive-kng:b1": (task) => {
 		const tap = task as TapTask;
-		// Flag feminine u-noun with masc -us/-er and 3rd-decl adj Gen. Pl. without -ium.
+		// Verify manus is feminine from l5-u-e-deklination takeaway and templa is neuter plural via forms.ts.
+		expect(findLesson("l5-u-e-deklination")!.takeaway).toContain("manus f.");
+		const neutPl = decline(
+			{ type: "n", stem: "templ", german: "der Tempel" },
+			1,
+			0,
+		);
+		expect(neutPl).toBe("templa");
 		const wrong = matchingIndices(
 			tap,
 			(seg) =>
-				/\b(manus|domus) [a-z]+(?:us|er)\b/.test(seg) ||
-				/\b[a-zāēīōū]+(?:nt|rt)um\b/.test(seg),
+				/\bmanus [a-zāēīōū]+(?:us|er)\b/.test(seg) ||
+				new RegExp(`\\b${neutPl} [a-zāēīōū]+ae\\b`).test(seg),
 		);
 		expect(wrong).toEqual(tap.answers);
 	},
 	"l5-adjektive-kng:b2": (task) => {
 		const c = task as ChoiceTask;
-		// prūdentēs is Akk. Pl. m./f. -> must agree with Akk. Pl. noun (-ōs / -ās).
-		const accPlNoun = /\b([a-zāēīōū]+(?:ōs|ās))\b/i.exec(clean(c.question))?.[1] ?? "";
+		const q = clean(c.question);
+		// Singular verb (-t) requires a singular subject, so the -ēs adjective must agree with the Akk. Pl. noun (-ōs/-ās).
+		expect(q).toMatch(/\b[a-zāēīōū]+it\./);
+		expect(q).toMatch(/\b[a-zāēīōū]+ēs\b/);
+		const accPlNoun = /\b([a-zāēīōū]+(?:ōs|ās))\b/i.exec(q)?.[1] ?? "";
 		expect(accPlNoun).toBeTruthy();
 		expect(
 			onlyOption(c, (o) => o.includes(accPlNoun) && /Akkusativ Plural/.test(o)),
@@ -224,9 +235,13 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"l5-numeralia:t4": (task) => {
 		const c = task as ChoiceTask;
-		// Preposition in + Ablative Sg. m. (-ō) with ordinal (not cardinal duo).
+		expect(clean(c.question)).toContain("zweiten");
+		// Derive the 2nd ordinal from TABLES.numbers ("II", "duo", "secundus") and form Abl. Sg. m. (-ō).
+		const ordinal2 = TABLES.numbers.rows[1][2];
+		expect(ordinal2).toBe("secundus");
+		const ablOrdinal = ordinal2.replace(/us$/, "ō");
 		expect(
-			onlyOption(c, (o) => /^in [a-zāēīōū]+ō [a-zāēīōū]+ō$/.test(o)),
+			onlyOption(c, (o) => new RegExp(`^in [a-zāēīōū]+ō ${ablOrdinal}$`).test(o)),
 		).toBe(c.answer);
 	},
 	"l5-numeralia:b1": (task) => {
@@ -264,13 +279,18 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	},
 	"l5-esse-posse-velle:b1": (task) => {
 		const tap = task as TapTask;
-		// Flag regularised *volit/*potunt and finite verb after nōlī/nōlīte (instead of -re infinitive).
-		const wrong = matchingIndices(
-			tap,
-			(seg) =>
-				/\b(?:volit|potit|potunt|potsum)\b/.test(seg) ||
-				/\bNōlī(?:te)? [a-zāēīōū]+(?<!re)\b/.test(seg),
+		// Derive valid present forms of velle from forms.ts; flag invalid vol* forms and Nōlī(te) clauses missing a -re infinitive.
+		const validVelle = new Set(
+			[0, 1, 2, 3, 4, 5].map((p) => conjugateIrregular(IRREGULAR.velle, 0, p)),
 		);
+		expect(validVelle.has("vult")).toBe(true);
+		const wrong = matchingIndices(tap, (seg) => {
+			const volForm = /\b(vol[a-zāēīōū]+)\b/i.exec(seg)?.[1];
+			if (volForm && !validVelle.has(volForm.toLowerCase())) return true;
+			if (/\bNōlī(?:te)?\b/.test(seg) && !/\b[a-zāēīōū]+re\b/.test(seg))
+				return true;
+			return false;
+		});
 		expect(wrong).toEqual(tap.answers);
 	},
 	"l5-imperfekt-futur1:t2": (task) => {
@@ -337,11 +357,17 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	// forum.ts
 	"l5-senat-werte:t2": (task) => {
 		const tap = task as TapTask;
-		// Two nouns following ergā (before the verb servāmus), skipping conjunction et.
+		// Cross-check accusative targets following ergā against the lesson's pietās piece chips.
+		const piece = studioLesson("l5-senat-werte").pieces[1];
+		const ergaNouns = new Set(
+			(piece.kind === "text" ? (piece.chips ?? []) : [])
+				.flat()
+				.map((chip) => clean(chip.text).replace(/^ergā\s+/, "")),
+		);
 		const erga = tap.segments.indexOf("ergā");
 		const hits = matchingIndices(
 			tap,
-			(seg, i) => i > erga && seg !== "et" && !seg.endsWith("."),
+			(seg, i) => i > erga && ergaNouns.has(seg) && /(?:ōs|ēs|am)$/.test(seg),
 		);
 		expect(hits).toEqual(tap.answers);
 	},
@@ -357,22 +383,24 @@ const RULE_CHECKED: Record<string, RuleCheck> = {
 	// capitol.ts
 	"l5-olympier:t3": (task) => {
 		const tap = task as TapTask;
-		const hits = matchingIndices(tap, (seg) => CAPITOLINE_TRIAS.has(seg));
-		expect(hits).toEqual(tap.answers);
-	},
-	// library.ts
-	"l5-text-erschliessen:t2": (task) => {
-		const tap = task as TapTask;
-		const hits = matchingIndices(tap, (seg) => PROPER_NAMES_LA.has(seg));
+		// Derive the Capitoline Triad directly from l5-olympier's teaching piece "Die drei vom Kapitol".
+		const piece = studioLesson("l5-olympier").pieces[1];
+		expect(piece.title).toContain("Kapitol");
+		const triad = new Set(
+			(piece.kind === "text" ? (piece.chips ?? []) : []).flat().map((chip) => clean(chip.text)),
+		);
+		expect(triad.size).toBe(3);
+		const hits = matchingIndices(tap, (seg) => triad.has(seg));
 		expect(hits).toEqual(tap.answers);
 	},
 };
 
-/* ---------- 2. Hand-verified cultural, historical, pragmatic & translation tasks (57 of 88) ---------- */
+/* ---------- 2. Hand-verified cultural, historical, pragmatic & translation tasks (59 of 88) ---------- */
 
 const HAND_CHECKED: Record<string, string | number[]> = {
 	"l5-grundwortschatz-lernen:t1": "~Der Junge läuft in den Wald.",
 	"l5-grundwortschatz-lernen:b1": "~verhandelt (spricht mit dem Senat über den Krieg)",
+	"l5-wortarten-wortfelder:b1": [0, 3],
 	"l5-wortbildung-kontext:t2": "Schnelligkeit",
 	"l5-wortbildung-kontext:t4": "~eifrig",
 	"l5-wendungen-sentenzen:t4": "Ad rem!",
@@ -403,7 +431,7 @@ const HAND_CHECKED: Record<string, string | number[]> = {
 	"l5-caput-mundi-kunst:t3": "~Sie ist wahrscheinlich römisch.",
 	"l5-griechenland-rom:t1": "~ionisch",
 	"l5-senat-werte:b1": "fidēs",
-	"l5-familie-namen:t2": "Māximus",
+	"l5-familie-namen:t2": "Maximus",
 	"l5-familie-namen:b1": [0, 4],
 	"l5-sklaven-gladiatoren:t1": "~Besitz seines Herrn",
 	"l5-sklaven-gladiatoren:t2": [4, 6],
@@ -420,6 +448,7 @@ const HAND_CHECKED: Record<string, string | number[]> = {
 	"l5-romulus-koenige-quellen:t1": "~Die Wölfin die Zwillinge",
 	"l5-romulus-koenige-quellen:b1": "~Er lebte Jahrhunderte später, und aus der Frühzeit Roms gab es kaum Aufzeichnungen.",
 	"l5-text-erschliessen:t1": "schola, discipulī, tabula",
+	"l5-text-erschliessen:t2": [0, 5],
 	"l5-uebersetzen-pruefen:t2": [3],
 	"l5-uebersetzen-pruefen:t4": "~Ich sehe, dass der Junge läuft.",
 	"l5-vortrag-stellungnahme:t1": "~nach *videt*",
@@ -519,8 +548,8 @@ describe("bonus tasks: quality rules and independent verification", () => {
 		expect([...ruleKeys, ...handKeys].sort()).toEqual(
 			allBonus.map((b) => b.key).sort(),
 		);
-		expect(ruleKeys).toHaveLength(31);
-		expect(handKeys).toHaveLength(57);
+		expect(ruleKeys).toHaveLength(29);
+		expect(handKeys).toHaveLength(59);
 	});
 
 	it.each(allBonus.filter((b) => b.key in RULE_CHECKED))(

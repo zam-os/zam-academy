@@ -288,7 +288,7 @@ const willing: StudioLesson = {
 		),
 		tap(
 			"b1",
-			"In fünf Sätzen mit *esse*, *posse*, *velle* und *nōlle* stecken zwei Fehler. Tipp beide Sätze an.",
+			"In fünf Sätzen mit *esse*, *posse*, *velle*, *nōlle* und *mālle* stecken zwei Fehler. Tipp beide Sätze an.",
 			[
 				"Mārcus in forō manēre volit.",
 				"Cīvēs adesse nōn possunt.",
