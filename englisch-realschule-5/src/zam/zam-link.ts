@@ -1,5 +1,3 @@
-import type { Level } from "../types";
-
 /** Where this app is served; every ZAM card about it cites a lesson here. */
 export const ZAM_ACADEMY_APP_URL =
 	"https://academy.zam-os.org/englisch-realschule-5/";
@@ -24,22 +22,19 @@ export function trainingBaseUrl(pathname: string, search: string): string {
 	return `${pathname}${query ? `?${query}` : ""}`;
 }
 
-/** Read a public lesson/level link from hash or query; the caller checks existence. */
+/**
+ * Reads `#lesson=<lesson id>` from the URL hash or query. A `level=1|2` from
+ * an older link has no meaning any more and is ignored.
+ */
 export function parseTrainingDeepLink(
 	hash: string,
 	search = "",
-): { lessonId?: string; level?: Level } {
+): { lessonId?: string } {
 	const params = new URLSearchParams(
 		[hash.replace(/^#/, ""), search.replace(/^\?/, "")]
 			.filter(Boolean)
 			.join("&"),
 	);
 	const lessonId = params.get("lesson")?.trim();
-	const level = params.get("level");
-	return {
-		...(lessonId && /^[a-z0-9-]{1,64}$/.test(lessonId) ? { lessonId } : {}),
-		...(level === "1" || level === "2"
-			? { level: Number(level) as Level }
-			: {}),
-	};
+	return lessonId && /^[a-z0-9-]{1,64}$/.test(lessonId) ? { lessonId } : {};
 }

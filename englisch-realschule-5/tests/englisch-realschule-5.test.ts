@@ -533,7 +533,6 @@ describe("local progress and routes", () => {
 			}),
 		);
 		expect(p.activeLessonId).toBe(base.activeLessonId);
-		expect(p.level).toBe(1);
 		expect(p.quizDone).toEqual([base.activeLessonId]);
 		expect(p.drafts[key]).toHaveLength(8000);
 		expect(p.drafts.unknown).toBeUndefined();
@@ -562,14 +561,12 @@ describe("local progress and routes", () => {
 			vi.unstubAllGlobals();
 		}
 	});
-	it("parses public links and refuses markup, paths and unsupported levels", () => {
+	it("parses public links, accepts legacy level params and refuses markup or paths", () => {
 		expect(parseTrainingDeepLink("#lesson=e5-school-life&level=2")).toEqual({
 			lessonId: "e5-school-life",
-			level: 2,
 		});
 		expect(parseTrainingDeepLink("", "?lesson=e5-to-be&level=1")).toEqual({
 			lessonId: "e5-to-be",
-			level: 1,
 		});
 		expect(parseTrainingDeepLink("#lesson=%3Cscript%3E&level=99")).toEqual({});
 		expect(parseTrainingDeepLink("#lesson=../../etc/passwd")).toEqual({});

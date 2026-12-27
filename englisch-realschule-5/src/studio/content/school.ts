@@ -133,7 +133,7 @@ const day: StudioLesson = {
 		"Das Wort klingt ein wenig wie „Kantine“.",
 		"Such im Text nach *Robotics Club*.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Auf einem Formular steht *Emergency contact*. Was trägst du ein?",
@@ -142,30 +142,20 @@ const day: StudioLesson = {
 				["~dein Lieblingsfach", "*Emergency* heißt Notfall."],
 				["~deinen Vornamen", "Dafür gibt es das Feld *First name*."],
 			],
-			"Im Notfall ruft die Schule dort an.",
-		),
-		choice(
-			"t2",
-			"Der Club dauert von 14.50 bis 15.50 Uhr. Wie lange ist das?",
-			"one hour",
-			[
-				["two hours", "Zähle von 14.50 bis 15.50 Uhr."],
-				["half an hour", "Das wäre um 15.20 Uhr zu Ende."],
-			],
-			"Von 14.50 bis 15.50 Uhr ist es eine Stunde.",
+			"*Emergency* heißt „Notfall“: Bei *Emergency contact* trägst du die Telefonnummer deiner Eltern ein.",
 		),
 		tap(
-			"t3",
-			"Was gibt es an Olivers Schule, an vielen bayerischen Schulen aber nicht? Tipp es an.",
-			["Pupils have maths lessons.", "Pupils wear a blazer and a tie.", "There is a break in the morning."],
-			[1],
-			"Die Schuluniform ist der große Unterschied.",
-		),
-		type(
-			"t4",
-			"Wie heißt der Vorname auf dem Formular? Ergänze: *___ name*",
-			["First", "first name"],
-			"*First name* ist der Vorname.",
+			"b1",
+			"In Olivers Text über die Oakfield School stecken zwei Fehler. Tipp beide Sätze an.",
+			[
+				"My first name is Oliver.",
+				"My surname is Year 7.",
+				"At lunchtime we eat in the canteen.",
+				"In England Year 7 is for seven-year-old children.",
+				"Our Robotics Club meets on Wednesdays.",
+			],
+			[1, 3],
+			"*Surname* ist der Nachname (nicht *Year 7*), und *Year 7* beginnt in England mit elf Jahren (nicht mit sieben).",
 		),
 	],
 	again: "Tagesplan und Anmeldekarte noch einmal lesen",
@@ -293,39 +283,25 @@ const places: StudioLesson = {
 		"Such im Text nach *dictionaries*.",
 		"Du bist früh genug da, bevor etwas beginnt.",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Vor dir steht ein großer Baum. Dein Freund versteckt sich, du siehst nur seinen Fuß. Wo ist er?",
-			"behind the tree",
-			[
-				["in front of the tree", "Dann würdest du ihn ganz sehen."],
-				["on the tree", "Dann säße er oben."],
-			],
-			"*Behind* heißt hinter.",
-		),
+	bonus: [
 		type(
 			"t2",
 			"Ergänze: *The train leaves at 8.00, and it’s 8.00 now. The train is ___ time.*",
-			["on"],
-			"Pünktlich nach Plan heißt *on time*.",
+			["on", "on time"],
+			"Pünktlich genau nach Fahrplan heißt *on time* (*in time* wäre „rechtzeitig vor Beginn“).",
 		),
 		tap(
-			"t3",
-			"Tipp die Ortsangabe an.",
-			["My brother", "is sitting", "next to the window", "and reading."],
-			[2],
-			"*Next to* heißt neben.",
-		),
-		choice(
-			"t4",
-			"Was ist richtig?",
-			"I’m on the bus.",
+			"b1",
+			"In fünf Sätzen über Schule und Weg stecken zwei Fehler bei den Präpositionen. Tipp beide Sätze an.",
 			[
-				["I’m in the bus school.", "Lies den Satz noch einmal: Ergibt er Sinn?"],
-				["I’m at the bus floor.", "Die Wendung für „im Bus“ ist kürzer."],
+				"Form Room 7B is between the music room and the gym.",
+				"I’m in the bus on my way to school.",
+				"The dictionaries are under the window.",
+				"My friend is sitting between the door.",
+				"Please be in time for registration.",
 			],
-			"Im Bus heißt *on the bus*.",
+			[1, 3],
+			"Im Bus heißt *on the bus* (nicht *in the bus*), und *between* braucht zwei Orte mit *and* (nicht nur *the door*).",
 		),
 	],
 	again: "Den Wegweiser noch einmal lesen",
@@ -456,28 +432,12 @@ const numbers: StudioLesson = {
 		"Anders als *four*: Hier fehlt ein Buchstabe.",
 		"Nach *first* kommt …",
 	],
-	transfer: [
-		choice(
-			"t1",
-			"Der Film beginnt um *half past six*. Wann musst du da sein?",
-			"18.30",
-			[
-				["17.30", "Vorsicht, Falle: *half past six* ist nicht halb sechs."],
-				["18.15", "Das wäre *quarter past six*."],
-			],
-			"*Half past six* ist eine halbe Stunde nach sechs.",
-		),
-		type(
-			"t2",
-			"Schreib die Zahl 30 als englisches Wort.",
-			["thirty"],
-			"30 heißt *thirty*, 13 heißt *thirteen*.",
-		),
+	bonus: [
 		type(
 			"t3",
 			"Ergänze das Wort: *December is the ___ month of the year.* (12th)",
 			["twelfth"],
-			"*Twelve* wird zu *twelfth*.",
+			"Aus *twelve* wird die Ordnungszahl *twelfth* (mit f statt ve).",
 		),
 		choice(
 			"t4",
@@ -487,7 +447,7 @@ const numbers: StudioLesson = {
 				["twenty past eleven", "Nach der halben Stunde zählst du zur nächsten Stunde hin."],
 				["forty to ten", "Wie viele Minuten fehlen bis elf Uhr?"],
 			],
-			"Es fehlen zwanzig Minuten bis elf.",
+			"Um 10.40 Uhr fehlen zwanzig Minuten bis elf, also *twenty to eleven*.",
 		),
 	],
 	again: "Den Stundenplan noch einmal lesen",
@@ -602,29 +562,13 @@ const way: StudioLesson = {
 		"Such den Balken mit dem Fahrrad.",
 		"Ein Bus ist ein Fahrzeug.",
 	],
-	transfer: [
-		type(
-			"t1",
-			"Ergänze: *We go to London ___ train.*",
-			["by"],
-			"Vor Fahrzeugen steht *by*.",
-		),
-		choice(
-			"t2",
-			"In einer Klasse kommen 12 Kinder mit dem Bus und 7 zu Fuß. Welcher Satz stimmt?",
-			"Twelve pupils come by bus, seven walk.",
-			[
-				["Seven pupils come by bus, twelve walk.", "Vergleiche die Zahlen noch einmal."],
-				["Twelve pupils come by foot.", "Zu Fuß heißt anders, und die Zahl passt nicht."],
-			],
-			"12 mit dem Bus, 7 zu Fuß.",
-		),
+	bonus: [
 		tap(
 			"t3",
 			"Ein Wort ist zu viel. Tipp es an.",
 			["My", "sister", "goes", "to", "work", "by", "the", "car."],
 			[6],
-			"Nach *by* steht kein Artikel: *by car*.",
+			"*The* ist zu viel: Nach *by* steht vor Fahrzeugen kein Artikel (*by car*).",
 		),
 		choice(
 			"t4",
@@ -634,7 +578,7 @@ const way: StudioLesson = {
 				["I go by bus.", "Gefragt ist nach der Dauer, nicht nach dem Fahrzeug."],
 				["At eight o’clock.", "Das ist eine Uhrzeit, keine Dauer."],
 			],
-			"*How long* fragt nach der Dauer.",
+			"*How long* fragt nach der Dauer, nicht nach Fahrzeug oder Uhrzeit: *It takes me ten minutes.*",
 		),
 	],
 	again: "Die Umfrage noch einmal lesen",
@@ -763,7 +707,7 @@ const study: StudioLesson = {
 		"Such auf der Karte *Opposites*.",
 		"Aufstehen besteht aus zwei Wörtern. Das zweite steht schon da.",
 	],
-	transfer: [
+	bonus: [
 		choice(
 			"t1",
 			"Du lernst das Wort *late*. Was schreibst du am besten dazu?",
@@ -772,26 +716,20 @@ const study: StudioLesson = {
 				["late, late, late, late", "Abschreiben allein vernetzt nichts."],
 				["late = spät", "Das hilft ein wenig. Es geht noch besser."],
 			],
-			"Gegenteil und Beispielsatz geben dem Wort Halt.",
-		),
-		type(
-			"t2",
-			"Ergänze: *I can’t find my keys. I’m looking ___ them.*",
-			["for"],
-			"*Look for* heißt suchen.",
+			"*Early – late: I’m late for school.* verbindet das Wort mit seinem Gegenteil und einem Beispielsatz.",
 		),
 		tap(
-			"t3",
-			"Ein Wort passt nicht ins Netz *furniture* (Möbel). Tipp es an.",
-			["desk", "chair", "homework", "shelf"],
-			[2],
-			"*Homework* ist kein Möbelstück.",
-		),
-		type(
-			"t4",
-			"Ergänze: *We ___ lunch at half past twelve.*",
-			["have"],
-			"*Have lunch* ist eine feste Verbindung.",
+			"b1",
+			"In fünf Sätzen aus Mias Alltag stecken zwei falsche Wortpaare. Tipp beide Sätze an.",
+			[
+				"I get up at half past six.",
+				"Don’t worry if you do a mistake.",
+				"We have lunch in the school canteen.",
+				"After school I make my homework.",
+				"I’m looking for my blue pen.",
+			],
+			[1, 3],
+			"Im Englischen macht man einen Fehler mit *make* (*make a mistake*) und Hausaufgaben mit *do* (*do my homework*).",
 		),
 	],
 	again: "Mias Lernblatt noch einmal lesen",

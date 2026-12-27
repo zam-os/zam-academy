@@ -17,7 +17,6 @@ export interface JourneyState {
 	next?: Lesson;
 	open: string;
 	notice: string;
-	levelSelect: string;
 }
 /** The map stands 44 units from the left and 6 from the top of the sea. */
 const [LEFT, TOP, WIDTH, HEIGHT] = [44, 6, 400, 412];
@@ -66,7 +65,7 @@ export function journeyHtml(state: JourneyState): string {
 	const stopOf = next ? STOPS[next.stage].name : "";
 	return `${state.notice}
 	<section class="journey"><div class="journey-text"><h1>Quer über die Britischen Inseln</h1><p>Reise mit Mia und Leo. Jede fertige Lektion wird eine Postkarte.</p><p class="tray"><b>${cards}</b> von ${lessons.length} Postkarten</p><button type="button" class="button accent" id="continue">${next ? `Weiter in ${stopOf === "Oakfield School" ? "der Oakfield School" : stopOf}` : "Noch einmal vertiefen"} →</button>${next ? `<p class="next" lang="en">${esc(next.title)}</p>` : ""}</div>${map(state)}</section>
-	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Orte zeigen</button>${state.levelSelect}</div>
+	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Orte zeigen</button></div>
 	<div class="stages">${stages
 		.map((stage) => {
 			const own = of(stage.id);
