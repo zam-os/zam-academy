@@ -41,8 +41,9 @@ writeFileSync(
 1. ZIP entpacken.
 2. ${app} im Browser öffnen oder den passenden Starter nutzen.
 
-25 Lektionen in fünf Schritten mit Bildern zum Anfassen, 75 Werkstattrunden und
-Aufgaben auf zwei Stufen. Karten lassen sich ziehen oder antippen.
+25 Lektionen in fünf Schritten mit Bildern zum Anfassen und 75 Werkstattrunden.
+Beim Üben kommen ein Schnellcheck, drei Aufgaben mit Tipp und zwei freiwillige
+Bonusaufgaben. Karten lassen sich ziehen oder antippen.
 Keine Installation und kein Server nötig. Fortschritt und eigene Entwürfe
 bleiben im Browser. Bei gesperrtem Speicher erscheint ein Hinweis.
 

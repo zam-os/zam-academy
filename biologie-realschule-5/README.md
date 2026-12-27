@@ -18,12 +18,16 @@ Die Startseite ist die Karte einer erfundenen Forschungsstation am Waldrand. Rom
 1. **Entdecken**: ein Bild anfassen, das sofort reagiert.
 2. **Verstehen**: vier kurze Stücke mit Bild oder Kärtchen und der Merksatz. „Alles genau nachlesen“ enthält die ausführliche Erklärung.
 3. **Werkstatt**: drei Runden, zum Beispiel Karten zuordnen, im Bild suchen, Stellen im Text markieren, ein Gespräch führen oder ein Modell einstellen.
-4. **Üben**: drei Aufgaben auf Level 1 mit Tipp, neue Aufgaben auf Level 2.
-5. **Zeigen**: selbst schreiben, dann mit einem möglichen Muster vergleichen.
+4. **Üben**: eine Aufgabenreihe mit Schnellcheck, drei Aufgaben mit Tipp und zwei schwereren Bonusaufgaben.
+5. **Zeigen**: selbst schreiben, dann mit einem möglichen Muster vergleichen. Ein zweiter Text ist freiwillig.
 
 Fünf Runden sind einstellbare Modelle: Lichtmikroskop (Präparat, Okular, Objektiv, Schärfe), Zellbau, Torso, Arm mit Beuger und Strecker und ein Rinderstall.
 
-Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Level 1, Level 2. Eine Lektion ist geschafft, wenn die Werkstatt und die Aufgaben eines Levels fertig sind; bei „Modelle, Protokolle und Darstellungsformen“ gehört der eigene Text dazu. Freie Texte werden nicht automatisch bewertet. Was vor Version 0.1 geschafft war, zählt weiter.
+Die 50 Bonusaufgaben zeigen keinen Tipp, Hilfe kommt erst nach einer falschen Antwort. Sie fragen nach etwas anderem als die Pflichtaufgaben: Versuche auswerten, Messwerte vergleichen, Schritte ordnen, aus dem Körperbau auf die Lebensweise schließen.
+
+Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Aufgaben, Bonus. Eine Lektion ist geschafft, wenn die Werkstatt und die Aufgaben mit Tipp fertig sind; bei „Modelle, Protokolle und Darstellungsformen“ gehört der eigene Text dazu. Der Bonus ist freiwillig. Freie Texte werden nicht automatisch bewertet.
+
+Bis Version 0.1 hatten die Lektionen zwei Levels. Jede dort gelöste Aufgabe zählt weiter, eine geschaffte Lektion bleibt geschafft, und alte Links mit `&level=` öffnen die Lektion. Dafür hält `src/studio/former-level.ts` die alten Aufgabennamen fest. Eine Bonusantwort macht ein halb fertiges altes Level 2 nicht voll.
 
 | Ordner | Inhalt |
 | --- | --- |
@@ -43,7 +47,7 @@ npm run build
 npm run package:zip
 ```
 
-`npm run test:browser` prüft die gebaute App in einem eigenen Chrome ohne Fenster, das mit `--remote-debugging-port=9441` und leerem `--user-data-dir` läuft. Es öffnet jeden Schritt jeder Lektion und misst ihn so, wie er aufgeht: höchstens 120 Wörter auf einmal, höchstens 40 vor der ersten Handlung, kein Text unter 14 px (auch in Bildern), Kontrast 4,5:1, kein seitliches Scrollen bei 320 px. Außerdem spielt es Lektionen auf beiden Levels durch und lädt sie neu. Der Lauf löscht den Lernstand dieser App in diesem Profil. `CHROME_DEBUG_PORT` und `BROWSER_QA_DIR` wählen Port und Ordner für Bildschirmfotos; `BROWSER_QA_PART` (`studio` oder `lessons`) und `BROWSER_QA_VIEWS` (zum Beispiel `light-1280,dark-320`) prüfen nur einen Teil.
+`npm run test:browser` prüft die gebaute App in einem eigenen Chrome ohne Fenster, das mit `--remote-debugging-port=9441` und leerem `--user-data-dir` läuft. Es öffnet jeden Schritt jeder Lektion und misst ihn so, wie er aufgeht: höchstens 120 Wörter auf einmal, höchstens 40 vor der ersten Handlung, kein Text unter 14 px (auch in Bildern), Kontrast 4,5:1, kein seitliches Scrollen bei 320 px, bei 1280, 768 und 320 px kein Text unter den Aufgabenpunkten. Außerdem füllt es beide Texte jeder Lektion aus und lädt eine Lektion neu. Der Lauf löscht den Lernstand dieser App in diesem Profil. `CHROME_DEBUG_PORT` und `BROWSER_QA_DIR` wählen Port und Ordner für Bildschirmfotos; `BROWSER_QA_PART` (`studio` oder `lessons`) und `BROWSER_QA_VIEWS` (zum Beispiel `light-1280,dark-320`) prüfen nur einen Teil.
 
 ## Datenschutz und Abgrenzung
 

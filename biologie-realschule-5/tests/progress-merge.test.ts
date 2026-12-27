@@ -48,7 +48,6 @@ describe("Saving independently loaded tabs", () => {
 	it("preserves another tab's draft, confirmation, quiz and submitted cases", async () => {
 		const a = loadProgress();
 		const b = loadProgress();
-		a.level = 2;
 		updateDraft(a, first.id, 2, "Mein neuer Transfertext aus dem ersten Tab.");
 		confirmWriting(a, first.id, 2, a.drafts[key]);
 		recordQuizAnswer(a, first.id, true);
@@ -74,23 +73,20 @@ describe("Saving independently loaded tabs", () => {
 		);
 		expect(result.cases[first.id]).toEqual(first.cases.map((c) => c.answer));
 		expect(result.cases[second.id]).toEqual(second.cases.map((c) => c.answer));
-		expect(isComplete(result, first.id, 2)).toBe(true);
-		expect(b.level).toBe(1);
+		expect(isComplete(result, first.id)).toBe(true);
 	});
-	it("merges separate levels of the same lesson without moving the visible level", async () => {
+	it("merges the two texts of the same lesson", async () => {
 		const a = loadProgress();
 		const b = loadProgress();
-		a.level = 2;
-		updateDraft(a, first.id, 2, "Die Antwort für Level zwei bleibt erhalten.");
+		updateDraft(a, first.id, 2, "Der zweite Text bleibt erhalten.");
 		expect(await saveProgress(a)).toBe(true);
-		updateDraft(b, first.id, 1, "Die Antwort für Level eins steht separat.");
+		updateDraft(b, first.id, 1, "Der erste Text steht für sich allein.");
 		expect(await saveProgress(b)).toBe(true);
 		const result = loadProgress();
 		expect(result.drafts[writingKey(first.id, 1)]).toBe(
 			b.drafts[writingKey(first.id, 1)],
 		);
 		expect(result.drafts[key]).toBe(a.drafts[key]);
-		expect(b.level).toBe(1);
 	});
 	it("does not resurrect removed evidence when an older tab saves unrelated work", async () => {
 		const seed = loadProgress();
@@ -129,7 +125,7 @@ describe("Saving independently loaded tabs", () => {
 		expect(result.writingDone).not.toContain(key);
 		expect(result.quizDone).not.toContain(first.id);
 		expect(result.cases[first.id]).toEqual(editor.cases[first.id]);
-		expect(isComplete(result, first.id, 2)).toBe(false);
+		expect(isComplete(result, first.id)).toBe(false);
 	});
 	it("cannot confirm another tab's changed text with a stale comparison", async () => {
 		const seed = loadProgress();
@@ -198,7 +194,6 @@ describe("Saving independently loaded tabs", () => {
 		expect(JSON.parse(stored.get(STORAGE_KEY) ?? "null")).toEqual(
 			freshProgress(),
 		);
-		stale.level = 2;
 		await saveProgress(stale);
 		expect(loadProgress().drafts).toEqual({});
 		expect(loadProgress().quizDone).toEqual([]);
