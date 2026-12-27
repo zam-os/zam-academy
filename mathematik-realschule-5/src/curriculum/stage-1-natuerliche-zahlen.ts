@@ -1636,7 +1636,7 @@ const primfaktoren = makeLesson(1, 16, 3, {
           [pick("Antwort:", ["ja", "nein"], yes ? 0 : 1)],
           "Prüfe die Teiler 2, 3, 5 und 7.",
           yes ? `${n} hat nur die Teiler 1 und ${n}.` : `${n} hat auch den Teiler ${teiler[1]}: ${teiler[1]} · ${n / teiler[1]} = ${n}.`,
-          yes ? `${n} ist eine Primzahl.` : `${n} ist keine Primzahl.`,
+          yes ? `Ja, ${n} ist eine Primzahl.` : `Nein, ${n} ist keine Primzahl.`,
           { n },
         );
       },

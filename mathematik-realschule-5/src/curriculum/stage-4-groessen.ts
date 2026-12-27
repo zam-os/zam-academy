@@ -748,7 +748,7 @@ const dreisatz = L(6, {
           `Ein Drucker druckt ${pages} Seiten in ${pages * minutes} Sekunden. Wie lange braucht er für ${target} Seiten? Passt hier der Dreisatz? Antworte in Sekunden.`,
           [pick("Dreisatz passt:", ["ja, doppelt so viele Seiten brauchen doppelt so lange", "nein, das lässt sich nicht berechnen"], 0), num("Dauer:", target * minutes, "s", 0)],
           "1 Seite zuerst, dann die gesuchte Anzahl",
-          `Doppelt so viele Seiten brauchen doppelt so lange. 1 Seite: ${pages * minutes} s : ${pages} = ${minutes} s. ${target} Seiten: ${target} · ${minutes} s.`,
+          `Jede Seite dauert gleich lang, deshalb passt der Dreisatz. 1 Seite: ${pages * minutes} s : ${pages} = ${minutes} s. ${target} Seiten: ${target} · ${minutes} s.`,
           `Ja, der Dreisatz passt. Der Drucker braucht ${target * minutes} s.`,
           { pages, minutes, target },
         );

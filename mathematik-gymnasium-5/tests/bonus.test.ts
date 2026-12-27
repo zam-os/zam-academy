@@ -6,7 +6,7 @@ import type { ExerciseTask } from "../src/model/types";
 // Reads each bonus task the way a child does, from its words, and calculates
 // the answer a second time without the numbers inside the generator.
 const strip = (html: string): string =>
-	html.replace(/<\/?span[^>]*>/g, "").replace(/<[^>]+>/g, " ").replace(/&lt;/g, "<");
+	html.replace(/<\/?span[^>]*>/g, "").replace(/<\/?[a-z][^>]*>/gi, " ").replace(/&lt;/g, "<");
 const read = (text: string): number =>
 	Number(text.replace(/\./g, "").replace("−", "-").replace(",", "."));
 const numbers = (text: string): number[] =>
@@ -804,14 +804,13 @@ describe("the bonus tasks, calculated a second time from their words", () => {
 				for (const level of [1, 2] as const)
 					for (let seed = 1; seed <= 100; seed++) {
 						const { fields, steps } = make(createRng(seed), level);
-						if (fields.length < 2) continue;
 						seen++;
 						const way = strip(steps.join(" ")).replace(/\s+/g, " ").toLowerCase();
 						const shown = [...numbers(way), ...(way.match(/:\d\d/g) ?? []).map((m) => Number(m.slice(1)))];
 						for (const field of fields) {
 							const named =
 								field.kind === "number"
-									? shown.includes(Number(field.answer))
+									? shown.includes(Number(field.answer)) || (field.answer === 0 && /\bkein/.test(way))
 									: strip(field.options[field.correctIndex])
 											.toLowerCase()
 											.replace(/\.$/, "")
@@ -821,7 +820,25 @@ describe("the bonus tasks, calculated a second time from their words", () => {
 						}
 					}
 		expect([...open]).toEqual([]);
-		expect(seen).toBeGreaterThan(500);
+		expect(seen).toBeGreaterThan(10_000);
+	});
+	it("asks for nothing it has no field for", () => {
+		const open = new Set<string>();
+		let twice = 0;
+		for (const lesson of ALL_LESSONS)
+			for (const { id, make } of lesson.exercises)
+				for (const level of [1, 2] as const)
+					for (let seed = 1; seed <= 100; seed++) {
+						const { prompt, fields } = make(createRng(seed), level);
+						const text = strip(prompt).replace(/\s+/g, " ").trim();
+						const asked =
+							(text.match(/[\p{L}\d²³€%)“]\?(?!\d)/gu) ?? []).length +
+							(text.match(/ und (?:um )?(?:wie|was|wo|welche[rs]?) /g) ?? []).length;
+						if (asked > 1) twice++;
+						if (asked > fields.length) open.add(`${lesson.id}/${id} level ${level}`);
+					}
+		expect([...open]).toEqual([]);
+		expect(twice).toBeGreaterThan(100);
 	});
 	it("keeps a number or an equation with a gap on one line", () => {
 		const open = new Set<string>();
