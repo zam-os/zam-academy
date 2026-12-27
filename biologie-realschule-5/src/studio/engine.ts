@@ -4,6 +4,7 @@ import { normalise } from "../practice";
 import type {
 	MarkRound,
 	MixerRound,
+	OrderTask,
 	PlaceRound,
 	PracticeTask,
 	Round,
@@ -11,6 +12,13 @@ import type {
 	TalkRound,
 	TuneRound,
 } from "./types";
+
+export const hash = (value: string): number => {
+	let seed = 2166136261;
+	for (const character of value)
+		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
+	return seed;
+};
 
 export interface PlaceState {
 	kind: "place";
@@ -199,19 +207,30 @@ export function solves(task: PracticeTask, answer: string | number[]): boolean {
 			task.answers.some((a) => normalise(a) === normalise(answer))
 		);
 	if (task.kind === "choice") return answer === task.answer;
+	if (!Array.isArray(answer)) return false;
+	if (task.kind === "order")
+		return (
+			answer.length === task.parts.length && answer.every((part, i) => part === i)
+		);
 	return (
-		Array.isArray(answer) &&
 		answer.length === task.answers.length &&
 		task.answers.every((i) => answer.includes(i))
 	);
 }
 
+/** The parts in a steady mixed order that is never the right one. */
+export function laidOut(task: OrderTask): number[] {
+	const mixed = task.parts
+		.map((_, i) => i)
+		.sort((a, b) => hash(task.parts[a]) - hash(task.parts[b]));
+	return mixed.every((part, i) => part === i)
+		? [...mixed.slice(1), mixed[0]]
+		: mixed;
+}
+
 /** A stable order of the options, so the right one is not always first. */
 export function optionsOf(id: string, answer: string, wrong: string[]): string[] {
 	const options = [answer, ...wrong];
-	let seed = 2166136261;
-	for (const character of id)
-		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
-	const offset = seed % options.length;
+	const offset = hash(id) % options.length;
 	return [...options.slice(offset), ...options.slice(0, offset)];
 }

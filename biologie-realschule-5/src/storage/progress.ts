@@ -1,25 +1,29 @@
 import { findLesson, LESSONS } from "../curriculum";
 import { canReview, checkCases } from "../practice";
 import { studioLesson } from "../studio/content";
-import { goalKey, solvedKey, studioDone } from "../studio/stars";
-import type { Level } from "../types";
+import { FORMER_LEVEL_1 } from "../studio/former-level";
+import {
+	goalKey,
+	solvedKey,
+	studioDone,
+	type TaskGroup,
+} from "../studio/stars";
+import type { TextNumber } from "../types";
 
 export const STORAGE_KEY = "biologie_rs5_progress_v1";
-export const writingKey = (id: string, level: Level): string =>
-	`${id}:${level}`;
+export const writingKey = (id: string, text: TextNumber): string =>
+	`${id}:${text}`;
 export interface Progress {
-	level: Level;
 	quizDone: string[];
 	cases: Record<string, string[]>;
 	drafts: Record<string, string>;
 	writingDone: string[];
 	/** Workshop goals reached, as "lesson:goal" (goal 1 to 3). */
 	goals: string[];
-	/** Practice tasks solved, as "lesson:level:task". */
+	/** Tasks solved, as "lesson:group:task"; see TaskGroup. */
 	solved: string[];
 }
 export const freshProgress = (): Progress => ({
-	level: 1,
 	quizDone: [],
 	cases: {},
 	drafts: {},
@@ -60,7 +64,6 @@ export function parseProgress(raw: string | null): Progress {
 					c.options.includes(answers[i]) ? answers[i] : "",
 				);
 		}
-		base.level = data.level === 2 ? 2 : 1;
 		base.quizDone = list(data.quizDone, ids);
 		base.writingDone = list(data.writingDone, keys).filter((k) =>
 			canReview(base.drafts[k] ?? ""),
@@ -81,7 +84,19 @@ export function parseProgress(raw: string | null): Progress {
 					]
 				: [];
 		base.goals = known(data.goals, /^[a-z0-9-]+:[123]$/);
-		base.solved = known(data.solved, /^[a-z0-9-]+:[12]:[a-z0-9-]+$/);
+		base.solved = known(data.solved, /^[a-z0-9-]+:(?:1|2|bonus):[a-z0-9-]+$/);
+		// Only progress from the time of the two levels names a level. There the
+		// quick check and both cases were the whole level 1; it stays finished.
+		if ("level" in data)
+			for (const lesson of LESSONS) {
+				const key = solvedKey(lesson.id, "1", FORMER_LEVEL_1);
+				if (
+					base.quizDone.includes(lesson.id) &&
+					checkCases(lesson.cases, base.cases[lesson.id] ?? []).every(Boolean) &&
+					!base.solved.includes(key)
+				)
+					base.solved.push(key);
+			}
 		return base;
 	} catch {
 		return base;
@@ -139,9 +154,6 @@ function mergeProgress(
 	changes: PendingChanges,
 ): Progress {
 	const merged = copyProgress(latest);
-	// The visible task level belongs to this tab. Adopting another tab's
-	// selection would route the current textarea into the wrong level.
-	merged.level = local.level;
 	for (const id of changes.quiz.keys()) {
 		merged.quizDone = merged.quizDone.filter((value) => value !== id);
 		if (local.quizDone.includes(id)) merged.quizDone.push(id);
@@ -264,20 +276,20 @@ export function recordGoal(progress: Progress, id: string, goal: number): void {
 export function recordSolved(
 	progress: Progress,
 	id: string,
-	level: Level,
+	group: Exclude<TaskGroup, "2">,
 	task: string,
 ): void {
-	const key = solvedKey(id, level, task);
+	const key = solvedKey(id, group, task);
 	mark(progress, "solved", key);
 	if (!progress.solved.includes(key)) progress.solved.push(key);
 }
 export function confirmWriting(
 	progress: Progress,
 	id: string,
-	level: Level,
+	number: TextNumber,
 	comparedText: string,
 ): boolean {
-	const key = writingKey(id, level);
+	const key = writingKey(id, number);
 	if (progress.drafts[key] !== comparedText || !canReview(comparedText))
 		return false;
 	mark(progress, "writing", key);
@@ -287,10 +299,10 @@ export function confirmWriting(
 export function updateDraft(
 	progress: Progress,
 	id: string,
-	level: Level,
+	number: TextNumber,
 	text: string,
 ): void {
-	const key = writingKey(id, level);
+	const key = writingKey(id, number);
 	const bounded = text.slice(0, 8000);
 	if (bounded === progress.drafts[key]) return;
 	mark(progress, "drafts", key);
@@ -298,27 +310,35 @@ export function updateDraft(
 	progress.drafts[key] = bounded;
 	progress.writingDone = progress.writingDone.filter((k) => k !== key);
 }
-export function isComplete(
+/** Whether a text of the child's own was compared with its model. */
+export const isWritten = (
 	progress: Progress,
 	id: string,
-	level = progress.level,
-): boolean {
+	number: TextNumber,
+): boolean => {
+	const key = writingKey(id, number);
+	return (
+		progress.writingDone.includes(key) && canReview(progress.drafts[key] ?? "")
+	);
+};
+/**
+ * The rule of the first version (quick check, both cases and one compared
+ * text) stays valid, so no earned mark is lost.
+ */
+export function isComplete(progress: Progress, id: string): boolean {
 	const lesson = findLesson(id);
 	if (!lesson) return false;
-	const key = writingKey(id, level);
-	const written =
-		progress.writingDone.includes(key) && canReview(progress.drafts[key] ?? "");
-	// The original rule stays valid everywhere, so no earned mark is lost.
+	// Either text will do: the second one finished a lesson on level 2.
+	const written = isWritten(progress, id, 1) || isWritten(progress, id, 2);
 	const original =
 		progress.quizDone.includes(id) &&
 		checkCases(lesson.cases, progress.cases[id] ?? []).every(Boolean) &&
 		written;
-	// A step-by-step lesson counts through its workshop and practice tasks;
-	// a text of one's own is required only where writing is the competence.
+	// A step-by-step lesson counts through its workshop and the required
+	// tasks; a text of one's own is required only where writing is the goal.
 	return (
 		original ||
-		(studioDone(progress, lesson, level) &&
-			(!studioLesson(id).ownText || written))
+		(studioDone(progress, lesson) && (!studioLesson(id).ownText || written))
 	);
 }
 export function completion(progress: Progress): {

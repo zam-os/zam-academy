@@ -1,4 +1,3 @@
-import type { Level } from "../types";
 import type { Who } from "./people";
 import type { Picture } from "./scenes/picture";
 
@@ -158,36 +157,41 @@ export type Round =
 	| TuneRound
 	| TalkRound;
 
-export interface ChoiceTask {
-	kind: "choice";
+interface TaskBase {
 	id: string;
+	/** The last line asks. Lines above it are the facts the task is about. */
 	question: string;
+	explain: string;
+	/**
+	 * Stands above a required task from the start. A bonus task shows no tip;
+	 * there the companion says it after a wrong answer.
+	 */
+	tip: string;
+}
+export interface ChoiceTask extends TaskBase {
+	kind: "choice";
 	answer: string;
 	wrong: string[];
 	/** What a wrong answer shows, in the order of `wrong`. */
 	hints?: string[];
-	explain: string;
-	tip?: string;
 }
-export interface TapTask {
+export interface TapTask extends TaskBase {
 	kind: "tap";
-	id: string;
-	question: string;
 	segments: string[];
 	answers: number[];
-	explain: string;
-	tip?: string;
+}
+export interface OrderTask extends TaskBase {
+	kind: "order";
+	/** In the right order; the page lays them out differently. */
+	parts: string[];
 }
 /** A single word or number typed by the child. */
-export interface TypeTask {
+export interface TypeTask extends TaskBase {
 	kind: "type";
-	id: string;
-	question: string;
+	/** Every spelling that is right; the first one is the model. */
 	answers: string[];
-	explain: string;
-	tip?: string;
 }
-export type PracticeTask = ChoiceTask | TapTask | TypeTask;
+export type PracticeTask = ChoiceTask | TapTask | OrderTask | TypeTask;
 
 export interface Spot extends Target {
 	ask: string;
@@ -222,15 +226,17 @@ export interface StudioLesson {
 	found: string;
 	pieces: Piece[];
 	rounds: [Round, Round, Round];
-	/** Help for the quick check and the two cases on level 1. */
+	/** Tips for the quick check and the two cases. */
 	tips: [string, string, string];
-	/** Further tasks; level 1 starts with the lesson's own check and cases. */
-	practice: Record<Level, PracticeTask[]>;
+	/** Task 3 of the row, after the quick check and the two cases. */
+	own: PracticeTask;
+	/** Tasks 4 and 5: harder, voluntary and without a tip. */
+	bonus: [PracticeTask, PracticeTask];
 	/** Opens the material again in the later steps. */
 	again: string;
-	/** What to do in the last step, in short, for level 1 and 2. */
+	/** What to do in the last step, in short, for text 1 and 2. */
 	jobs: [string, string];
-	/** Beginnings of sentences that help on level 1. */
+	/** Beginnings of sentences that help with text 1. */
 	starts: string[];
 	/** The line under the drawing in the field book. */
 	note: string;

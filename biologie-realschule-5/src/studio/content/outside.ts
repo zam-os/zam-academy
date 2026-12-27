@@ -122,38 +122,40 @@ const wild: StudioLesson = {
 		"Wo schläft der Igel im Winter? Was frisst er?",
 		"Zwei Seiten wollen Verschiedenes: Schutz und Nutzung.",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Ein Tier hat Grabschaufeln an den Vorderpfoten, winzige Augen und lebt unter der Wiese. Welches ist es?",
-				"Maulwurf",
-				[
-					["Eichhörnchen", "Es lebt oben in den Bäumen."],
-					["Reh", "Es hat lange Beine und große Augen."],
-				],
-				"Der Körper passt zum Leben unter der Erde.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Dinge helfen dem Igel im Garten?",
-				["Schotterfläche", "Reisighaufen", "kurz gemähter Rasen", "dichte Hecke"],
-				[1, 3],
-				"Hecke und Reisig bieten Verstecke und viele Insekten.",
-			),
-			choice(
-				"t3",
-				"Ein Biber staut einen Bach. Die Wiese eines Bauern steht unter Wasser. Was ist eine faire Lösung?",
-				"den Biber schützen und den Schaden ausgleichen",
-				[
-					["alle Biber einfangen", "Dann verliert ein geschütztes Tier seinen Lebensraum."],
-					["den Bauern allein lassen", "Auch seine Interessen zählen."],
-				],
-				"Bei einem Interessenkonflikt sucht man einen Weg, der beide Seiten beachtet.",
-			),
-		],
-	},
+	own: tap(
+		"t2",
+		"Welche zwei Dinge helfen dem Igel im Garten?",
+		["Schotterfläche", "Reisighaufen", "kurz gemähter Rasen", "dichte Hecke"],
+		[1, 3],
+		"Hecke und Reisig bieten Verstecke und viele Insekten.",
+		"Wo findet der Igel Käfer und ein Versteck?",
+	),
+	bonus: [
+		choice(
+			"unknown",
+			"Ein Säugetier hat Schwimmhäute, ein wasserdichtes Fell und kräftige Nagezähne.\nWie lebt es?",
+			"am Bach, es frisst Rinde und Pflanzen",
+			[
+				["am Bach, es frisst vor allem Fische", "Der Ort passt. Wer Fische fängt, braucht aber spitze Zähne."],
+				["in Bäumen, es frisst Nüsse und Zapfen", "Die Zähne passen. Wozu dann Schwimmhäute?"],
+				["unter der Erde, es frisst Würmer", "Schwimmhäute und Nagezähne passen nicht dazu."],
+			],
+			"Es ist der Biber. Schwimmhäute und Fell passen zum Wasser, Nagezähne zu Rinde und Zweigen.",
+			"Schließ aus jedem Merkmal einzeln: Wozu Schwimmhäute? Wozu Nagezähne?",
+		),
+		choice(
+			"weight",
+			"Ein Igel wiegt im November 1000 g und im April nur noch 700 g. Er ist gesund.\nWie erklärst du das?",
+			"Er lebte im Winterschlaf von seinem Fett.",
+			[
+				["Er hat im Winter seine Vorräte gefressen.", "Vorräte versteckt das Eichhörnchen. Der Igel schläft."],
+				["Er hat über den Winter alle Stacheln verloren.", "Der Igel behält sein Stachelkleid."],
+				["Er hat im Winter besonders viel gejagt.", "Im Winter gibt es kaum Käfer. Der Igel schläft dann."],
+			],
+			"Im Winterschlaf frisst der Igel nichts. Sein Körper zehrt vom Fett, das er sich im Herbst angefressen hat.",
+			"Was macht der Igel zwischen November und April? Frisst er dabei?",
+		),
+	],
 	again: "Die beiden Steckbriefe noch einmal lesen",
 	jobs: [
 		"Beschreibe Igel oder Eichhörnchen: Nahrung, zwei Körpermerkmale, Lebensweise.",
@@ -274,38 +276,40 @@ const breeds: StudioLesson = {
 		"Vergleiche Fell, Farbe und Scheu.",
 		"Was bekommst du vom Schaf? Und was macht es auf der Wiese?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Ein Mann zieht einen Wolfswelpen auf. Er frisst ihm aus der Hand. Ist er jetzt ein Haushund?",
-				"Nein, er ist nur gezähmt.",
-				[
-					["Ja, denn er ist zutraulich.", "Seine Jungen wären wieder wilde Wölfe."],
-					["Ja, denn er lebt im Haus.", "Der Wohnort macht keinen Hund."],
-				],
-				"Domestizierung dauert viele Generationen und verändert die Tiere dauerhaft.",
-			),
-			tap(
-				"t2",
-				"Tipp die zwei Merkmale an, die Wolf und Hund gemeinsam haben.",
-				["scheu gegenüber Menschen", "gute Nase", "viele Rassen", "kräftiges Raubtiergebiss"],
-				[1, 3],
-				"Gute Sinne und das Gebiss sind geblieben. Scheu ist der Wolf, viele Rassen hat der Hund.",
-			),
-			choice(
-				"t3",
-				"Warum kann es schaden, wenn man nur auf eine besonders kurze Schnauze züchtet?",
-				"Die Hunde bekommen schlecht Luft.",
-				[
-					["Die Hunde werden wieder zu Wölfen.", "Züchtung läuft nicht zurück."],
-					["Die Hunde verlernen das Bellen.", "Das hat mit der Schnauze nichts zu tun."],
-				],
-				"Gesundheit muss wichtiger sein als das Aussehen.",
-			),
-		],
-	},
+	own: tap(
+		"t2",
+		"Tipp die zwei Merkmale an, die Wolf und Hund gemeinsam haben.",
+		["scheu gegenüber Menschen", "gute Nase", "viele Rassen", "kräftiges Raubtiergebiss"],
+		[1, 3],
+		"Gute Sinne und das Gebiss sind geblieben. Scheu ist der Wolf, viele Rassen hat der Hund.",
+		"Ein Merkmal passt nur zum Wolf und eines nur zum Hund.",
+	),
+	bonus: [
+		choice(
+			"wool",
+			"Hirte A lässt nur die Schafe mit der meisten Wolle Junge bekommen.\nHirte B schert alle seine Schafe besonders oft.\nWessen Lämmer haben nach vielen Jahren mehr Wolle?",
+			"die von A, denn er wählt die Eltern aus",
+			[
+				["die von B, denn er schert öfter", "Scheren verändert nur das einzelne Schaf, nicht seine Lämmer."],
+				["bei beiden, denn Wolle wächst immer nach", "Sie wächst nach, aber dadurch nicht dichter."],
+				["bei keinem, denn Lämmer haben keine Wolle", "Auch Lämmer bekommen Wolle."],
+			],
+			"Züchtung heißt: Die passenden Eltern auswählen. Ihre Lämmer erben die dichte Wolle.",
+			"Was bekommen Lämmer von ihren Eltern mit? Und was nicht?",
+		),
+		choice(
+			"fox",
+			"Forscher wählten bei Füchsen über viele Generationen immer die zutraulichsten Eltern aus. Heute sind schon die Welpen zutraulich.\nWas zeigt der Versuch?",
+			"So kann eine Domestizierung beginnen.",
+			[
+				["So wird ein einzelner Fuchs gezähmt.", "Beim Zähmen wären die Jungen wieder scheu."],
+				["So wird aus einem Fuchs ein Wolf.", "Es bleiben Füchse, nur sind sie zutraulicher."],
+				["So verlernen Füchse das Jagen.", "Um das Jagen geht es in dem Versuch nicht."],
+			],
+			"Viele Generationen, gezielte Auswahl und zutrauliche Junge: So ähnlich wurde wohl auch aus dem Wolf der Hund.",
+			"Es geht um viele Generationen, und schon die Welpen sind verändert. Ist das noch Zähmen?",
+		),
+	],
 	again: "Den Vergleich von Wolf und Hund noch einmal lesen",
 	jobs: [
 		"Vergleiche Wolf und Hund. Was ist Domestizierung, was ist Züchtung?",
@@ -419,38 +423,36 @@ const cattle: StudioLesson = {
 		"Wie zerkleinert man harte Halme?",
 		"Was brauchen Tiere, um sich natürlich zu verhalten?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Schweine wühlen gern mit dem Rüssel. Was folgt daraus für den Stall?",
-				"Sie brauchen Stroh oder Erde zum Wühlen.",
-				[
-					["Sie brauchen einen glatten, leeren Boden.", "Dort können sie nicht wühlen."],
-					["Sie brauchen eine Kletterwand.", "Schweine klettern nicht."],
-				],
-				"Aus dem natürlichen Verhalten leitest du ab, was artgerecht ist.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Bedürfnisse verletzt eine dauerhafte Anbindehaltung?",
-				["Bewegung", "Trinken", "freier Kontakt zu Artgenossen", "Verdauen"],
-				[0, 2],
-				"Angebunden kann das Rind weder gehen noch andere Tiere frei aufsuchen.",
-			),
-			choice(
-				"t3",
-				"Woran erkennst du am Gebiss, dass das Rind Pflanzen frisst?",
-				"an den breiten Mahlzähnen",
-				[
-					["an spitzen Reißzähnen", "Die hat ein Fleischfresser."],
-					["an fehlenden Zähnen", "Ohne Zähne könnte es nicht mahlen."],
-				],
-				"Breite, raue Mahlzähne zerreiben harte Halme.",
-			),
-		],
-	},
+	own: tap(
+		"t2",
+		"Welche zwei Bedürfnisse verletzt eine dauerhafte Anbindehaltung?",
+		["Bewegung", "Trinken", "freier Kontakt zu Artgenossen", "Verdauen"],
+		[0, 2],
+		"Angebunden kann das Rind weder gehen noch andere Tiere frei aufsuchen.",
+		"Was kann ein Rind an einer kurzen Kette nicht mehr tun?",
+	),
+	bonus: [
+		tap(
+			"hens",
+			"Wilde Hühner schlafen auf Ästen, scharren nach Futter und baden im Staub.\nWelche drei Dinge gehören deshalb in einen Hühnerstall?",
+			["Sitzstangen", "ein Teich", "lockere Streu", "ein Sandbad", "ein glatter, leerer Boden"],
+			[0, 2, 3],
+			"Zu jedem Verhalten gehört etwas im Stall: Stangen zum Schlafen, Streu zum Scharren, Sand zum Baden.",
+			"Such zu jedem Verhalten etwas Passendes: schlafen, scharren, baden.",
+		),
+		choice(
+			"lying",
+			"Gesunde Kühe liegen am Tag etwa 12 Stunden.\nIn einem Stall liegen sie nur 7 Stunden und stehen viel herum.\nWas prüfst du zuerst?",
+			"ob der Liegeplatz weich und groß genug ist",
+			[
+				["ob die Kühe zu viel Heu bekommen", "Heu ist gutes Futter und hält nicht vom Liegen ab."],
+				["ob die Kühe zu viel Auslauf haben", "Auslauf tut ihnen gut."],
+				["ob die Kühe oft genug gebürstet werden", "Das mögen Kühe gern. Zum Liegen brauchen sie etwas anderes."],
+			],
+			"Auf hartem oder engem Boden legen sich Kühe ungern hin. Ihr Verhalten verrät, was im Stall nicht stimmt.",
+			"Wo legst du dich lieber hin: auf Beton oder auf Stroh?",
+		),
+	],
 	again: "Den Steckbrief des Hausrinds noch einmal lesen",
 	jobs: [
 		"Beschreibe Körperbau und Lebensweise des Rinds. Leite vier Bedürfnisse ab.",
@@ -576,38 +578,35 @@ const pets: StudioLesson = {
 		"Was passiert mit Zähnen, die immer weiterwachsen?",
 		"Ein Hund braucht jeden Tag Zeit. Und im Urlaub?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Goldhamster leben in der Natur allein und sind nachts wach. Was folgt für die Haltung?",
-				"Ein Hamster lebt allein und will am Tag schlafen.",
-				[
-					["Hamster hält man immer zu viert.", "Hamster sind Einzelgänger, anders als Kaninchen."],
-					["Man weckt ihn mittags zum Spielen.", "Dann bekommt er zu wenig Schlaf."],
-				],
-				"Artgerecht heißt nicht für jedes Tier dasselbe. Es kommt auf die Lebensweise an.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Fragen gehören auf die Checkliste vor dem Kauf?",
-				["Wer versorgt das Tier in den Ferien?", "Welche Farbe passt zu meinem Zimmer?", "Können wir den Tierarzt bezahlen?", "Bekomme ich dafür viele Likes?"],
-				[0, 2],
-				"Betreuung und Kosten sind sachliche Kriterien.",
-			),
-			choice(
-				"t3",
-				"Warum ist ein Tier kein Spielzeug?",
-				"Es fühlt und braucht jeden Tag Fürsorge.",
-				[
-					["Es ist teurer als Spielzeug.", "Auf den Preis kommt es nicht an."],
-					["Es macht mehr Lärm.", "Das ist kein Grund für Verantwortung."],
-				],
-				"Tiere sind Mitgeschöpfe. Man kann sie nicht weglegen, wenn es langweilig wird.",
-			),
-		],
-	},
+	own: tap(
+		"t2",
+		"Welche zwei Fragen gehören auf die Checkliste vor dem Kauf?",
+		["Wer versorgt das Tier in den Ferien?", "Welche Farbe passt zu meinem Zimmer?", "Können wir den Tierarzt bezahlen?", "Bekomme ich dafür viele Likes?"],
+		[0, 2],
+		"Betreuung und Kosten sind sachliche Kriterien.",
+		"Es geht um das Wohl des Tieres und nicht um dein Zimmer oder um Likes.",
+	),
+	bonus: [
+		choice(
+			"hamster",
+			"Goldhamster leben in der Natur allein in ihrem Bau. Tom hält einen Goldhamster.\nMia sagt: „Du brauchst zwei. Kaninchen darf man auch nie allein halten!“\nHat Mia recht?",
+			"Nein, Hamster sind Einzelgänger.",
+			[
+				["Ja, jedes Tier braucht einen Partner.", "Schau, wie Goldhamster in der Natur leben."],
+				["Nein, kleine Tiere fühlen nichts.", "Auch kleine Tiere fühlen Schmerz und Angst."],
+				["Ja, Hamster sind kleine Kaninchen.", "Es sind verschiedene Tierarten mit verschiedenen Bedürfnissen."],
+			],
+			"Artgerecht heißt nicht für jede Art dasselbe. Zwei Goldhamster in einem Gehege würden kämpfen.",
+			"Artgerecht heißt: so, wie es zur Lebensweise dieser Tierart passt.",
+		),
+		type(
+			"costs",
+			"Zwei Kaninchen kosten im Monat 50 € für Futter und Einstreu.\nDazu kommen im Jahr zwei Besuche beim Tierarzt für je 60 €.\nWie viel Euro sind das in einem Jahr?",
+			["720", "720 €", "720 Euro", "720€"],
+			"12 · 50 € = 600 €, dazu 2 · 60 € = 120 €. Zusammen sind das 720 €, und das viele Jahre lang.",
+			"Ein Jahr hat 12 Monate. Zähl dann beide Besuche beim Tierarzt dazu.",
+		),
+	],
 	again: "Die Haltungen A und B noch einmal lesen",
 	jobs: [
 		"Beurteile Haltung A und B mit vier Kriterien.",
@@ -734,38 +733,39 @@ const organsOfPlants: StudioLesson = {
 		"Welches Organ steckt in der Erde?",
 		"Die Sprossachse hat zwei Aufgaben: tragen und leiten.",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Du isst eine Karotte. Welches Pflanzenorgan ist das?",
-				"Wurzel",
-				[
-					["Blüte", "Aus der Blüte entstehen Samen und Früchte."],
-					["Laubblatt", "Das Laubblatt ist das Grün oben an der Karotte."],
-				],
-				"Die Karotte ist eine dicke Wurzel. Sie speichert Nährstoffe.",
-			),
-			tap(
-				"t2",
-				"Welche drei Dinge braucht das Laubblatt, um Zucker zu bilden?",
-				["Licht", "Erde", "Wasser", "Kohlenstoffdioxid", "Insekten"],
-				[0, 2, 3],
-				"Das Wasser kommt über die Sprossachse, das Kohlenstoffdioxid aus der Luft.",
-			),
-			choice(
-				"t3",
-				"Ein Reh frisst alle Blätter eines kleinen Baumes. Was fehlt dem Baum jetzt vor allem?",
-				"die Nährstoffe aus den Blättern",
-				[
-					["der Halt im Boden", "Dafür sorgt die Wurzel."],
-					["das Wasser im Boden", "Das nimmt weiter die Wurzel auf."],
-				],
-				"Ohne Laubblätter kann er kaum Zucker bilden.",
-			),
+	own: choice(
+		"t1",
+		"Du isst eine Karotte. Welches Pflanzenorgan ist das?",
+		"Wurzel",
+		[
+			["Blüte", "Aus der Blüte entstehen Samen und Früchte."],
+			["Laubblatt", "Das Laubblatt ist das Grün oben an der Karotte."],
 		],
-	},
+		"Die Karotte ist eine dicke Wurzel. Sie speichert Nährstoffe.",
+		"Welcher Teil der Pflanze wächst unter der Erde?",
+	),
+	bonus: [
+		tap(
+			"leaves",
+			"Gemüse kann von jedem Pflanzenorgan stammen.\nBei welchen zwei Gemüsen isst du Laubblätter?",
+			["Karotte", "Spinat", "Spargel", "Kopfsalat", "Tomate"],
+			[1, 3],
+			"Die Karotte ist eine Wurzel und der Spargel eine Sprossachse. Die Tomate ist eine Frucht und entsteht aus der Blüte.",
+			"Denk an die ganze Pflanze: Was wächst unten, was ist ein Stängel, was entsteht aus einer Blüte?",
+		),
+		choice(
+			"ink",
+			"Romy schneidet eine weiße Tulpe ab und stellt sie in blau gefärbtes Wasser. Am nächsten Tag ist die Blüte bläulich.\nWas zeigt der Versuch?",
+			"Die Sprossachse leitet Wasser.",
+			[
+				["Die Wurzel nimmt die Farbe auf.", "Die abgeschnittene Tulpe hat keine Wurzel mehr."],
+				["Die Blüte bildet nachts blaue Farbe.", "Ohne gefärbtes Wasser bliebe die Tulpe weiß."],
+				["Die Blätter fangen blaues Licht ein.", "Die Farbe kommt aus dem Wasser und nicht vom Licht."],
+			],
+			"Die Farbe reist mit dem Wasser durch die Leitungsbahnen im Stängel bis in die Blüte.",
+			"Woher kommt die blaue Farbe? Und welches Organ liegt zwischen Wasser und Blüte?",
+		),
+	],
 	again: "Den Grundbauplan noch einmal lesen",
 	jobs: [
 		"Nenne die vier Organe einer Blütenpflanze und ihre Hauptaufgabe.",
@@ -899,38 +899,41 @@ const blossoms: StudioLesson = {
 		"Welcher Teil liegt ganz außen und ist grün?",
 		"Insekten brauchen vom Frühling bis zum Herbst Futter.",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Du isst eine Kirsche. Aus welchem Blütenteil ist sie entstanden?",
-				"aus dem Fruchtknoten",
-				[
-					["aus einem Kronblatt", "Kronblätter welken und fallen ab."],
-					["aus einem Staubblatt", "Staubblätter bilden nur den Blütenstaub."],
-				],
-				"Im Fruchtknoten liegen die Samenanlagen. Er wächst nach der Bestäubung zur Frucht.",
-			),
-			tap(
-				"t2",
-				"Welche drei Teile gehören zum Stempel?",
-				["Narbe", "Staubbeutel", "Griffel", "Kelchblatt", "Fruchtknoten"],
-				[0, 2, 4],
-				"Narbe, Griffel, Fruchtknoten: von oben nach unten.",
-			),
-			choice(
-				"t3",
-				"Auf einer Wiese wächst nur noch eine einzige Blumenart. Sie blüht im Mai. Was bedeutet das für Bienen?",
-				"Ab Juni finden sie dort kaum noch Nahrung.",
-				[
-					["Für sie ist das ideal.", "Sie brauchen von Frühling bis Herbst Futter."],
-					["Sie fressen dann Gras.", "Bienen sammeln Nektar und Blütenstaub."],
-				],
-				"Erst viele Arten mit verschiedenen Blühzeiten ernähren Insekten das ganze Jahr.",
-			),
+	own: choice(
+		"petal",
+		"Welche Teile der Kirschblüte locken Insekten an?",
+		"die Kronblätter",
+		[
+			["die Kelchblätter", "Sie sind grün und schützen die Knospe."],
+			["die Fruchtknoten", "Sie sitzen tief in der Mitte und enthalten die Samenanlagen."],
 		],
-	},
+		"Die weißen Kronblätter leuchten weit. Der süße Nektar lockt zusätzlich.",
+		"Bei der Kirsche sind diese Teile weiß und fallen von Weitem auf.",
+	),
+	bonus: [
+		choice(
+			"t1",
+			"Du isst eine Kirsche. Aus welchem Blütenteil ist sie entstanden?",
+			"aus dem Fruchtknoten",
+			[
+				["aus einem Kronblatt", "Kronblätter welken und fallen ab."],
+				["aus einem Staubblatt", "Staubblätter bilden nur den Blütenstaub."],
+			],
+			"Im Fruchtknoten liegen die Samenanlagen. Er wächst nach der Bestäubung zur Frucht.",
+			"In einer Kirsche steckt ein Kern mit dem Samen. In welchem Blütenteil liegen die Samenanlagen?",
+		),
+		choice(
+			"gap",
+			"Auf einer Wiese blühen nur zwei Arten:\nSchneeglöckchen im Februar und März\nWilde Möhren von Juni bis September\nWelche Pflanze hilft den Insekten dort am meisten?",
+			"Löwenzahn, er blüht im April und Mai",
+			[
+				["Krokus, er blüht im Februar und März", "Dann blüht schon das Schneeglöckchen."],
+				["Königskerze, sie blüht ab Juli", "Im Juli blühen schon die Wilden Möhren."],
+			],
+			"Im April und Mai blüht dort sonst nichts. Der Löwenzahn schließt diese Lücke.",
+			"Zähl die Monate von Februar bis September auf. In welchen blüht dort nichts?",
+		),
+	],
 	again: "Die Untersuchung der zwei Blüten noch einmal lesen",
 	jobs: [
 		"Beschreibe die Kirschblüte von außen nach innen mit den Aufgaben.",
@@ -1047,38 +1050,42 @@ const crops: StudioLesson = {
 		"Die Knolle wächst über der Erde am Stängel.",
 		"Bitterstoffe und Stacheln schützen eine Pflanze. Was, wenn sie fehlen?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Warum ist es für Wildgras gut, wenn die Körner leicht ausfallen?",
-				"So verbreitet es seine Samen.",
-				[
-					["So lässt es sich besser ernten.", "Für die Ernte ist das gerade schlecht."],
-					["So werden die Körner größer.", "Das Ausfallen macht sie nicht größer."],
-				],
-				"Was der Wildpflanze hilft, stört den Menschen beim Ernten.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Gründe sprechen dafür, alte Landsorten zu bewahren?",
-				["Sie vertragen oft Trockenheit.", "Sie sehen immer hübscher aus.", "Mit ihnen kann man neue Sorten züchten.", "Sie liefern den höchsten Ertrag."],
-				[0, 2],
-				"Ihre robusten Eigenschaften sind eine Reserve für die Zukunft.",
-			),
-			choice(
-				"t3",
-				"Du willst besonders süße Erdbeeren züchten. Welche Samen säst du aus?",
-				"die von den süßesten Erdbeeren",
-				[
-					["die von den größten Blättern", "Du willst süße Früchte, keine großen Blätter."],
-					["irgendwelche", "Ohne Auswahl keine Züchtung."],
-				],
-				"Züchtung bedeutet gezielte Auswahl nach dem gewünschten Merkmal.",
-			),
+	own: choice(
+		"t3",
+		"Du willst besonders süße Erdbeeren züchten. Welche Samen säst du aus?",
+		"die von den süßesten Erdbeeren",
+		[
+			["die von den größten Blättern", "Du willst süße Früchte, keine großen Blätter."],
+			["irgendwelche", "Ohne Auswahl keine Züchtung."],
 		],
-	},
+		"Züchtung bedeutet gezielte Auswahl nach dem gewünschten Merkmal.",
+		"Welches Merkmal sollen die neuen Pflanzen bekommen?",
+	),
+	bonus: [
+		choice(
+			"t1",
+			"Warum ist es für Wildgras gut, wenn die Körner leicht ausfallen?",
+			"So verbreitet es seine Samen.",
+			[
+				["So lässt es sich besser ernten.", "Für die Ernte ist das gerade schlecht."],
+				["So werden die Körner größer.", "Das Ausfallen macht sie nicht größer."],
+			],
+			"Was der Wildpflanze hilft, stört den Menschen beim Ernten.",
+			"Denk nicht an den Menschen, sondern an die Pflanze: Was soll aus ihren Körnern werden?",
+		),
+		choice(
+			"broccoli",
+			"Bleibt Brokkoli zu lange auf dem Beet, öffnen sich daran viele kleine gelbe Blüten.\nWelchen Teil des Wildkohls haben Menschen beim Brokkoli vergrößert?",
+			"den Blütenstand",
+			[
+				["die Laubblätter", "Die Blätter sind beim Weißkohl und beim Grünkohl vergrößert."],
+				["die Sprossachse", "Die dicke Sprossachse gehört zum Kohlrabi."],
+				["die Wurzel", "Aus einer Wurzel öffnen sich keine Blüten."],
+			],
+			"Die grünen Röschen sind lauter Knospen. Der Brokkoli ist also ein naher Verwandter des Blumenkohls.",
+			"Die grünen Röschen werden zu Blüten. Bei welcher Kohlsorte ist derselbe Teil verdickt?",
+		),
+	],
 	again: "Den Vergleich von Kohl und Weizen noch einmal lesen",
 	jobs: [
 		"Beschreibe an Kohl oder Weizen, was Menschen durch Züchtung verändert haben.",
@@ -1214,39 +1221,43 @@ const cereals: StudioLesson = {
 		"Schau auf deine Kleidung und auf Möbel.",
 		"Was passiert, wenn Schädlinge jedes Jahr ihr Lieblingsessen finden?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Welcher Teil der Kartoffelpflanze liegt auf deinem Teller?",
-				"eine Knolle der Sprossachse",
-				[
-					["eine Frucht", "Die Früchte sind grüne, giftige Beeren."],
-					["eine Blüte", "Die Blüten sitzen oben und werden nicht gegessen."],
-				],
-				"Die Knollen sind verdickte Teile der Sprossachse und speichern Stärke.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Maßnahmen helfen gegen die Nachteile großer Felder?",
-				["jedes Jahr dieselbe Pflanze", "Fruchtwechsel", "alle Hecken entfernen", "Blühstreifen am Rand"],
-				[1, 3],
-				"Abwechslung bremst Schädlinge, Blühstreifen ernähren Insekten.",
-			),
-			choice(
-				"t3",
-				"Du findest einen Halm mit dichter Ähre und besonders langen Grannen. Was ist es?",
-				"Gerste",
-				[
-					["Weizen", "Weizen hat kaum Grannen."],
-					["Hafer", "Hafer hat eine lockere Rispe."],
-				],
-				"Die sehr langen Grannen sind typisch für Gerste.",
-			),
-			type("t4", "Welchen Nährstoff speichert die Kartoffel in ihren Knollen?", ["Stärke", "die Stärke"], "Stärke macht satt und liefert Energie."),
+	own: choice(
+		"t3",
+		"Du findest einen Halm mit dichter Ähre und besonders langen Grannen. Was ist es?",
+		"Gerste",
+		[
+			["Weizen", "Weizen hat kaum Grannen."],
+			["Hafer", "Hafer hat eine lockere Rispe."],
 		],
-	},
+		"Die sehr langen Grannen sind typisch für Gerste.",
+		"Kolben, Rispe oder Ähre? Und wie lang sind die Grannen?",
+	),
+	bonus: [
+		choice(
+			"eyes",
+			"Kartoffelknollen wachsen unter der Erde. Trotzdem gehören sie zur Sprossachse und nicht zur Wurzel.\nWoran erkennst du das?",
+			"Aus ihren „Augen“ wachsen neue Triebe.",
+			[
+				["Sie liegen nur knapp unter der Erde.", "Auch Wurzeln können dicht unter der Erde liegen."],
+				["Sie speichern sehr viel Stärke.", "Auch manche Wurzeln speichern Nährstoffe, zum Beispiel die Karotte."],
+				["Sie haben eine braune Schale.", "Die Farbe verrät nicht, welches Organ es ist."],
+			],
+			"Die „Augen“ sind Knospen. Knospen sitzen an der Sprossachse, an einer Wurzel gibt es keine.",
+			"Denk an eine alte Kartoffel im Keller. Was passiert an ihren „Augen“?",
+		),
+		choice(
+			"rotation",
+			"Ein Schädling überwintert im Boden und frisst nur Kartoffeln.\nWelcher Plan für vier Jahre macht es ihm am schwersten?",
+			"Kartoffel, Weizen, Klee, Roggen",
+			[
+				["Kartoffel, Kartoffel, Weizen, Roggen", "Im zweiten Jahr findet er sofort wieder Futter."],
+				["Kartoffel, Weizen, Kartoffel, Klee", "Er muss nur ein Jahr warten, dann gibt es wieder Kartoffeln."],
+				["Weizen, Kartoffel, Kartoffel, Klee", "Zwei Jahre Kartoffeln hintereinander: Da vermehrt er sich."],
+			],
+			"Nach den Kartoffeln findet er drei Jahre lang kein Futter. So wirkt der Fruchtwechsel.",
+			"Zähl bei jedem Plan: Wie viele Jahre muss der Schädling ohne Kartoffeln auskommen?",
+		),
+	],
 	again: "Den Überblick zu Getreide und Kartoffel noch einmal lesen",
 	jobs: [
 		"Beschreibe die Kartoffel und nenne zu fünf Getreidearten eine Verwendung.",

@@ -12,7 +12,7 @@ import {
 	torso,
 } from "../scenes/body";
 import type { StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, tap, tune, type } from "./make";
+import { c, choice, mixer, order, place, spot, tap, tune, type } from "./make";
 
 const SYSTEMS: [name: string, organs: string][] = [
 	["Stütz- und Bewegungssystem", "Knochen, Gelenke, Muskeln, Sehnen, Bänder"],
@@ -135,38 +135,44 @@ const organs: StudioLesson = {
 		"Der Brustkorb schützt beide Organe.",
 		"Jeder macht das, was er am besten kann.",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Du isst ein Brot und fährst danach Rad. Welche Reihenfolge passt?",
-				"Verdauung liefert Nährstoffe, Kreislauf verteilt sie, Muskeln arbeiten.",
-				[
-					["Muskeln verdauen das Brot, die Lunge verteilt es.", "Verdaut wird im Magen und Darm."],
-					["Das Gehirn pumpt das Brot in die Beine.", "Gepumpt wird im Herzen, und zwar Blut."],
-				],
-				"Jedes System übernimmt eine Teilaufgabe. Erst zusammen klappt es.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Organe gehören zum selben Organsystem?",
-				["Herz", "Magen", "Gehirn", "Dünndarm", "Lunge"],
-				[1, 3],
-				"Magen und Dünndarm gehören zum Verdauungssystem.",
-			),
-			choice(
-				"t3",
-				"Zu welchem Organsystem gehört das Rückenmark?",
-				"Nervensystem",
-				[
-					["Stütz- und Bewegungssystem", "Dazu gehört die Wirbelsäule, die es schützt."],
-					["Verdauungssystem", "Mit Nahrung hat es nichts zu tun."],
-				],
-				"Das Rückenmark leitet Signale. Es liegt geschützt im Wirbelkanal.",
-			),
+	own: choice(
+		"t3",
+		"Zu welchem Organsystem gehört das Rückenmark?",
+		"Nervensystem",
+		[
+			["Stütz- und Bewegungssystem", "Dazu gehört die Wirbelsäule, die es schützt."],
+			["Verdauungssystem", "Mit Nahrung hat es nichts zu tun."],
 		],
-	},
+		"Das Rückenmark leitet Signale. Es liegt geschützt im Wirbelkanal.",
+		"Es verbindet das Gehirn mit dem ganzen Körper.",
+	),
+	bonus: [
+		order(
+			"bread",
+			"Du isst ein Brot und fährst danach Rad.\nTipp die Schritte in der richtigen Reihenfolge an.",
+			[
+				"Die Zähne zerkauen das Brot.",
+				"Magen und Darm zerlegen es in Nährstoffe.",
+				"Das Blut nimmt die Nährstoffe auf.",
+				"Das Herz pumpt sie in die Beine.",
+				"Die Beinmuskeln treten in die Pedale.",
+			],
+			"Verdauung, Kreislauf und Bewegung geben die Arbeit weiter. Das ist Arbeitsteilung.",
+			"Das Brot muss erst zerlegt werden, bevor etwas ins Blut kann. Wer bringt es dann zu den Muskeln?",
+		),
+		choice(
+			"kidney",
+			"Bei einem kranken Menschen filtern die Nieren nicht mehr.\nWarum leidet darunter der ganze Körper?",
+			"Das Blut verteilt die Abfallstoffe überall.",
+			[
+				["Die Nieren pumpen kein Blut mehr.", "Fürs Pumpen ist das Herz zuständig."],
+				["Die Lunge bekommt keine Luft mehr.", "Luft holt das Atmungssystem herein, nicht die Niere."],
+				["Der Magen kann kein Essen mehr zerlegen.", "Das ist Aufgabe der Verdauung, nicht der Nieren."],
+			],
+			"Die Abfallstoffe bleiben im Blut, und das Blut fließt zu jedem Organ. Fällt ein Teil aus, spüren es alle.",
+			"Was bleibt im Blut, wenn die Nieren nicht filtern? Und wohin fließt das Blut?",
+		),
+	],
 	again: "Die Übersicht der Organsysteme noch einmal lesen",
 	jobs: [
 		"Ordne fünf Organsysteme mit je einem Organ ihrem Platz im Körper zu.",
@@ -297,39 +303,38 @@ const breathing: StudioLesson = {
 		"In der Nase sind Härchen und eine feuchte Haut.",
 		"Denk an ein Ventil am Fahrradreifen.",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Du rennst schnell. Warum atmest du schneller und dein Herz schlägt öfter?",
-				"Die Muskeln brauchen mehr Sauerstoff.",
-				[
-					["Die Lunge verdaut schneller.", "Verdaut wird im Magen und Darm."],
-					["Das Blut soll stehen bleiben.", "Es fließt sogar schneller."],
-				],
-				"Mehr Atemzüge laden mehr Sauerstoff auf, mehr Herzschläge liefern ihn schneller aus.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Aussagen gelten für Lungenbläschen?",
-				["Sie sind dick und fest.", "Sie sind sehr dünn.", "Um sie fließt Blut.", "Sie verdauen Nahrung."],
-				[1, 2],
-				"Dünn und stark durchblutet: So gehen die Gase schnell hin und her.",
-			),
-			type("t3", "Welches Gas gibt das Blut in der Lunge ab?", ["Kohlenstoffdioxid", "Kohlendioxid", "CO2", "CO₂"], "Kohlenstoffdioxid atmest du aus."),
-			choice(
-				"t4",
-				"Eine Herzklappe schließt nicht mehr richtig. Was passiert?",
-				"Ein Teil des Blutes fließt zurück.",
-				[
-					["Die Luftröhre fällt zusammen.", "Die Luftröhre wird von Knorpel offen gehalten."],
-					["Die Lunge bildet Blut.", "Das hat mit der Herzklappe nichts zu tun."],
-				],
-				"Die Klappen sorgen dafür, dass das Blut nur in eine Richtung strömt.",
-			),
+	own: choice(
+		"t1",
+		"Du rennst schnell. Warum atmest du schneller und dein Herz schlägt öfter?",
+		"Die Muskeln brauchen mehr Sauerstoff.",
+		[
+			["Die Lunge verdaut schneller.", "Verdaut wird im Magen und Darm."],
+			["Das Blut soll stehen bleiben.", "Es fließt sogar schneller."],
 		],
-	},
+		"Mehr Atemzüge laden mehr Sauerstoff auf, mehr Herzschläge liefern ihn schneller aus.",
+		"Was brauchen deine Beine beim Rennen in größerer Menge?",
+	),
+	bonus: [
+		type(
+			"pulse",
+			"Nach einem Sprint fühlt Malik seinen Puls.\nEr zählt 35 Herzschläge in 15 Sekunden.\nWie viele Schläge sind das in einer Minute?",
+			["140", "140 Schläge", "140 Herzschläge", "140-mal", "140 mal"],
+			"15 Sekunden passen viermal in eine Minute: 4 · 35 = 140. In Ruhe schlägt das Herz deutlich langsamer.",
+			"Eine Minute hat 60 Sekunden. Wie oft passen 15 Sekunden hinein?",
+		),
+		choice(
+			"fewer",
+			"Bei einer Lungenkrankheit gehen viele Lungenbläschen kaputt.\nWarum sind diese Menschen schnell außer Atem?",
+			"Die Fläche für den Gasaustausch ist kleiner.",
+			[
+				["Die Luftröhre fällt beim Einatmen zusammen.", "Knorpelspangen halten die Luftröhre offen."],
+				["Das Herz pumpt keine Luft mehr.", "Das Herz pumpt Blut und nie Luft."],
+				["Die Nase kann die Luft nicht mehr erwärmen.", "Die Nase ist nicht betroffen."],
+			],
+			"Weniger Lungenbläschen haben zusammen weniger Oberfläche. So gelangt bei jedem Atemzug weniger Sauerstoff ins Blut.",
+			"Wozu sind es so viele Lungenbläschen? Was haben sie zusammen?",
+		),
+	],
 	again: "Den Weg der Atemluft und den Bau des Herzens noch einmal lesen",
 	jobs: [
 		"Beschreibe den Weg der Luft bis zu den Lungenbläschen und die Aufgabe von Herz und Blutgefäßen.",
@@ -447,39 +452,39 @@ const digestion: StudioLesson = {
 		"Es gibt zwei davon. Sie reinigen das Blut.",
 		"Hören, verarbeiten, stehen bleiben: Welches System leitet Signale?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Warum ist der Dünndarm lang und innen gefaltet statt kurz und glatt?",
-				"So nimmt er mehr Nährstoffe auf.",
-				[
-					["So passt mehr Luft hinein.", "Luft gehört in die Lunge."],
-					["So wird die Nahrung kälter.", "Im Körper bleibt es warm."],
-				],
-				"Falten vergrößern die Oberfläche. Dasselbe Prinzip kennst du von den Lungenbläschen.",
-			),
-			tap(
-				"t2",
-				"Du fasst auf eine heiße Herdplatte. Welcher Teil nennt den Reiz?",
-				["Die Hitze", "läuft als Signal", "durch die Nerven", "und die Hand zuckt weg."],
-				[0],
-				"Die Hitze ist der Reiz. Das Wegzucken ist die Reaktion.",
-			),
-			type("t3", "Welches Organ entzieht den Nahrungsresten Wasser?", ["Dickdarm", "der Dickdarm"], "Im Dickdarm wird das Wasser zurückgewonnen."),
-			choice(
-				"t4",
-				"Warum reichen Nerven bis in jede Fingerspitze?",
-				"Damit Reize von überall schnell gemeldet werden.",
-				[
-					["Damit das Blut besser fließt.", "Blut fließt in Blutgefäßen."],
-					["Damit die Finger länger werden.", "Nerven leiten Signale, sie strecken nichts."],
-				],
-				"Das verzweigte Netz verbindet den ganzen Körper mit Rückenmark und Gehirn.",
-			),
-		],
-	},
+	own: type(
+		"t3",
+		"Welches Organ entzieht den Nahrungsresten Wasser?",
+		["Dickdarm", "der Dickdarm"],
+		"Im Dickdarm wird das Wasser zurückgewonnen.",
+		"Das Organ kommt gleich nach dem Dünndarm.",
+	),
+	bonus: [
+		order(
+			"water",
+			"Du trinkst ein Glas Wasser. Später musst du auf die Toilette.\nTipp den Weg des Wassers in der richtigen Reihenfolge an.",
+			[
+				"Es fließt durch Speiseröhre und Magen.",
+				"Es geht durch die Darmwand ins Blut.",
+				"Die Nieren filtern es aus dem Blut.",
+				"Die Harnblase speichert den Harn.",
+			],
+			"Vom Magen führt kein Rohr zur Harnblase. Das Wasser nimmt den Weg über das Blut.",
+			"Nieren filtern das Blut. Wie kommt das Wasser vorher ins Blut?",
+		),
+		choice(
+			"ruler",
+			"Malik lässt ein Lineal fallen, Romy fängt es.\n1. Versuch: Es fällt 20 cm weit.\n5. Versuch: Es fällt 12 cm weit.\nWas ist beim 5. Versuch anders?",
+			"Romy reagiert schneller.",
+			[
+				["Das Lineal fällt langsamer.", "Das Lineal fällt jedes Mal gleich schnell."],
+				["Romy reagiert langsamer.", "Dann würde das Lineal weiter fallen."],
+				["Romys Arm ist kürzer.", "Der Arm bleibt gleich lang."],
+			],
+			"Auge, Nerven, Gehirn und Hand brauchen weniger Zeit. Deshalb fällt das Lineal nicht so weit.",
+			"Je länger Romy braucht, desto weiter fällt das Lineal.",
+		),
+	],
 	again: "Die Steckbriefe der zwei Systeme noch einmal lesen",
 	jobs: [
 		"Beschreibe in vier Schritten den Weg des Apfels. Was tun die Nieren?",
@@ -606,29 +611,34 @@ const skeleton: StudioLesson = {
 		"Rippen und Brustbein bilden einen Käfig.",
 		"Kannst du einen Besenstiel biegen?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Am Abend bist du etwas kleiner als am Morgen. Woran liegt das?",
-				"Die Bandscheiben werden tagsüber zusammengedrückt.",
-				[
-					["Die Knochen schrumpfen jeden Tag.", "Knochen sind hart und schrumpfen nicht an einem Tag."],
-					["Das Gehirn wird leichter.", "Das Gehirn ändert deine Größe nicht."],
-				],
-				"Nachts im Liegen werden die Bandscheiben entlastet und wieder dicker.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Dinge machen die Wirbelsäule beweglich und federnd?",
-				["die Bandscheiben", "der Schädel", "die vielen einzelnen Wirbel", "das Brustbein"],
-				[0, 2],
-				"Einzelne Wirbel lassen Bewegung zu, die Bandscheiben dazwischen dämpfen.",
-			),
-			type("t3", "Was liegt geschützt im Wirbelkanal?", ["Rückenmark", "das Rückenmark"], "Das Rückenmark leitet Signale zwischen Gehirn und Körper."),
-		],
-	},
+	own: type(
+		"t3",
+		"Was liegt geschützt im Wirbelkanal?",
+		["Rückenmark", "das Rückenmark"],
+		"Das Rückenmark leitet Signale zwischen Gehirn und Körper.",
+		"Es gehört zum Nervensystem und führt vom Gehirn den Rücken hinunter.",
+	),
+	bonus: [
+		choice(
+			"t1",
+			"Am Abend bist du etwas kleiner als am Morgen. Woran liegt das?",
+			"Die Bandscheiben werden tagsüber zusammengedrückt.",
+			[
+				["Die Knochen schrumpfen jeden Tag.", "Knochen sind hart und schrumpfen nicht an einem Tag."],
+				["Das Gehirn wird leichter.", "Das Gehirn ändert deine Größe nicht."],
+			],
+			"Nachts im Liegen werden die Bandscheiben entlastet und wieder dicker.",
+			"Zwischen den Wirbeln liegt etwas Elastisches. Was passiert damit, wenn du den ganzen Tag stehst und gehst?",
+		),
+		tap(
+			"rib",
+			"Nach einem Sturz vom Rad ist eine Rippe gebrochen.\nWelche zwei Organe untersucht die Ärztin jetzt besonders genau?",
+			["Gehirn", "Lunge", "Harnblase", "Herz", "Rückenmark"],
+			[1, 3],
+			"Die Rippen gehören zum Brustkorb. Er schützt Lunge und Herz. Eine gebrochene Rippe könnte sie verletzen.",
+			"Zu welchem Teil des Skeletts gehören die Rippen? Was liegt dahinter?",
+		),
+	],
 	again: "Den Bauplan des Skeletts noch einmal lesen",
 	jobs: [
 		"Nenne die drei Abschnitte, zwei Schutzaufgaben und den Aufbau der Wirbelsäule.",
@@ -759,38 +769,43 @@ const muscle: StudioLesson = {
 		"Muskel und Knochen: Welche Verbindung ist das?",
 		"Was macht die Knochenenden glatt und rutschig?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Du machst Liegestütze und drückst dich hoch. Dein Arm wird gestreckt. Welcher Armmuskel arbeitet vor allem?",
-				"der Trizeps",
-				[
-					["der Bizeps", "Der Bizeps beugt den Arm."],
-					["keiner von beiden", "Ohne Muskel bewegt sich nichts."],
-				],
-				"Beim Strecken zieht sich der Trizeps zusammen.",
-			),
-			tap(
-				"t2",
-				"Welcher Teil des Satzes ist falsch?",
-				["Beim Beugen", "verkürzt sich der Bizeps", "und der Trizeps", "drückt den Arm nach oben."],
-				[3],
-				"Muskeln können nicht drücken. Der Trizeps ist beim Beugen entspannt und wird gedehnt.",
-			),
-			choice(
-				"t3",
-				"Warum hat fast jeder Muskel einen Gegenspieler?",
-				"Weil er sich nur zusammenziehen, aber nicht selbst strecken kann.",
-				[
-					["Weil zwei Muskeln schöner aussehen.", "Es geht um die Aufgabe."],
-					["Weil ein Muskel nur einmal im Leben arbeitet.", "Er arbeitet sehr oft."],
-				],
-				"Der Partner zieht in die andere Richtung und dehnt ihn dabei wieder.",
-			),
+	own: choice(
+		"t3",
+		"Warum hat fast jeder Muskel einen Gegenspieler?",
+		"Weil er sich nur zusammenziehen, aber nicht selbst strecken kann.",
+		[
+			["Weil zwei Muskeln schöner aussehen.", "Es geht um die Aufgabe."],
+			["Weil ein Muskel nur einmal im Leben arbeitet.", "Er arbeitet sehr oft."],
 		],
-	},
+		"Der Partner zieht in die andere Richtung und dehnt ihn dabei wieder.",
+		"Kann ein Muskel drücken oder nur ziehen?",
+	),
+	bonus: [
+		choice(
+			"knee",
+			"Am Oberschenkel liegt vorn der Strecker und hinten der Beuger des Knies.\nDu sitzt auf einem Stuhl und streckst ein Bein nach vorn aus.\nWas passiert mit den beiden Muskeln?",
+			"Der vordere zieht, der hintere wird gedehnt.",
+			[
+				["Der hintere zieht, der vordere wird gedehnt.", "So würdest du das Knie beugen."],
+				["Der vordere zieht, der hintere drückt.", "Ein Muskel kann nur ziehen."],
+				["Beide ziehen sich gleich stark zusammen.", "Dann würde sich das Knie kaum bewegen."],
+			],
+			"Es ist wie am Arm: Der Strecker zieht sich zusammen, sein Gegenspieler wird gedehnt.",
+			"Vergleiche mit dem Arm: Was macht der Bizeps, wenn der Trizeps den Arm streckt?",
+		),
+		choice(
+			"calf",
+			"Nach einem Sprung kann sich Jonas nicht mehr auf die Zehenspitzen stellen. Der Wadenmuskel und alle Knochen sind heil.\nWas ist wohl gerissen?",
+			"eine Sehne",
+			[
+				["ein Band", "Ein Band verbindet Knochen mit Knochen. Dann wäre das Gelenk wackelig."],
+				["der Gelenkknorpel", "Er polstert die Knochenenden. Kraft überträgt er nicht."],
+				["die Gelenkkapsel", "Sie umhüllt das Gelenk. Mit dem Wadenmuskel hat sie nichts zu tun."],
+			],
+			"Der Muskel zieht, aber die Kraft kommt nicht mehr am Knochen an. Diese Verbindung ist die Sehne, hier die Achillessehne.",
+			"Muskel und Knochen sind heil. Was verbindet die beiden?",
+		),
+	],
 	again: "Die Bauteile am Oberarm noch einmal lesen",
 	jobs: [
 		"Beschreibe Beugen und Strecken mit Bizeps, Trizeps, Sehnen und Gelenk.",
@@ -908,38 +923,41 @@ const health: StudioLesson = {
 		"Denk an einen Schwamm, der gedrückt und losgelassen wird.",
 		"Was liegt unter dem Schädelknochen?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Was ist der Unterschied zwischen Belastung und Überlastung?",
-				"Gesunde Belastung wechselt mit Pausen ab, Überlastung ist zu viel oder einseitig.",
-				[
-					["Es gibt keinen Unterschied.", "Sport tut gut, dauerndes Fehltragen schadet."],
-					["Belastung ist immer schädlich.", "Muskeln und Knochen brauchen Belastung."],
-				],
-				"Anspannen und Erholen machen stark. Dauerndes falsches Tragen schadet.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Tipps entlasten Mias Rücken?",
-				["beide Gurte benutzen", "den Ranzen tiefer hängen lassen", "unnötige Bücher zu Hause lassen", "nur noch rechts tragen"],
-				[0, 2],
-				"Gleichmäßig verteilt und leichter: So trägt der Rücken gut.",
-			),
-			choice(
-				"t3",
-				"Du sitzt sechs Schulstunden. Was hilft deinem Rücken am meisten?",
-				"zwischendurch aufstehen und gehen",
-				[
-					["ganz still sitzen bleiben", "Dann werden die Bandscheiben schlecht versorgt."],
-					["den Ranzen auf den Schoß nehmen", "Das drückt nur zusätzlich."],
-				],
-				"Der Wechsel versorgt die Bandscheiben und lockert die Muskeln.",
-			),
-		],
-	},
+	own: tap(
+		"t2",
+		"Welche zwei Tipps entlasten Mias Rücken?",
+		["beide Gurte benutzen", "den Ranzen tiefer hängen lassen", "unnötige Bücher zu Hause lassen", "nur noch rechts tragen"],
+		[0, 2],
+		"Gleichmäßig verteilt und leichter: So trägt der Rücken gut.",
+		"Das Gewicht soll klein sein und auf beiden Seiten gleich ziehen.",
+	),
+	bonus: [
+		choice(
+			"space",
+			"Im Weltall schweben Astronautinnen und Astronauten. Sie spüren ihr Gewicht nicht.\nWarum trainieren sie dort trotzdem jeden Tag?",
+			"Ohne Belastung werden Muskeln und Knochen schwach.",
+			[
+				["Im Weltall sind ihre Körper viel schwerer.", "Sie schweben. Ihre Beine tragen gar kein Gewicht."],
+				["Ohne Training wachsen ihre Bandscheiben zusammen.", "Wirbel und Bandscheiben bleiben getrennt."],
+				["Vom Schweben bekommen sie zu starke Muskeln.", "Beim Schweben arbeiten viele Muskeln kaum."],
+			],
+			"Der Körper baut ab, was er nicht braucht. Das gilt im Weltall und beim langen Sitzen.",
+			"Was passiert mit Muskeln, die lange nichts zu tun haben?",
+		),
+		tap(
+			"overload",
+			"Belastung hält gesund, Überlastung schadet.\nWelche zwei Kinder überlasten ihren Körper?",
+			[
+				"Mia trainiert dreimal pro Woche und ruht sich dazwischen aus.",
+				"Tom übt trotz Schmerzen jeden Tag weiter.",
+				"Lea trägt ein Jahr lang alles nur links.",
+				"Ben geht in jeder Pause eine Runde.",
+			],
+			[1, 2],
+			"Tom gönnt sich keine Erholung, Lea belastet immer dieselbe Seite. Mia und Ben wechseln ab: Das hält gesund.",
+			"Überlastung heißt: zu viel, ohne Erholung oder immer einseitig.",
+		),
+	],
 	again: "Die drei Situationen noch einmal lesen",
 	jobs: [
 		"Gib Jonas, Mia und Lukas je einen Rat und begründe ihn.",

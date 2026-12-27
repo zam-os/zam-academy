@@ -9,13 +9,12 @@ import {
 	isComplete,
 	loadProgress,
 	saveProgress,
-	writingKey,
 } from "./storage/progress";
 import { studioLesson } from "./studio/content";
 import { renderStudioLesson, starsHtml } from "./studio/lesson";
 import { starsOf } from "./studio/stars";
 import { bindStation, stationHtml } from "./studio/station";
-import type { Lesson, Level } from "./types";
+import type { Lesson, TextNumber } from "./types";
 import { parseTrainingDeepLink, trainingBaseUrl } from "./zam/zam-link";
 
 function element<T extends Element = HTMLElement>(selector: string): T {
@@ -37,7 +36,7 @@ let wantedStep: string | null = null;
 function stats(): void {
 	const count = completion(progress);
 	element("#progress-strip").innerHTML =
-		`<label for="path-progress">Level ${progress.level}: ${count.completed} von ${count.total} bearbeitet</label><progress id="path-progress" value="${count.completed}" max="${count.total}"></progress>`;
+		`<label for="path-progress">${count.completed} von ${count.total} bearbeitet</label><progress id="path-progress" value="${count.completed}" max="${count.total}"></progress>`;
 }
 async function persist(): Promise<void> {
 	const active = progress;
@@ -52,7 +51,7 @@ async function persist(): Promise<void> {
 	}
 	const draft = main.querySelector<HTMLTextAreaElement>("#draft");
 	if (view === "lesson" && draft) {
-		const current = progress.drafts[writingKey(lessonId, progress.level)] ?? "";
+		const current = progress.drafts[draft.dataset.key ?? ""] ?? "";
 		if (draft.value !== current) {
 			draft.value = current;
 			element<HTMLButtonElement>("#compare").disabled = !canReview(current);
@@ -72,7 +71,7 @@ function navigate(id?: string): void {
 	} else view = id === "reference" ? "reference" : "path";
 	const hash =
 		view === "lesson"
-			? `#lesson=${lessonId}&level=${progress.level}`
+			? `#lesson=${lessonId}`
 			: view === "reference"
 				? "#view=reference"
 				: "";
@@ -86,8 +85,6 @@ function navigate(id?: string): void {
 	main.focus();
 	window.scrollTo({ top: 0, behavior: "instant" });
 }
-const levelSelect = (): string =>
-	`<label class="level-select">Aufgabenstufe <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · Anwenden</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · Transfer</option></select></label>`;
 function render(): void {
 	document
 		.querySelectorAll<HTMLButtonElement>("[data-view]")
@@ -114,14 +111,6 @@ function render(): void {
 				),
 		);
 	main.querySelector("#back")?.addEventListener("click", () => navigate());
-	main
-		.querySelector<HTMLSelectElement>("#level")
-		?.addEventListener("change", (event) => {
-			progress.level = Number(
-				(event.target as HTMLSelectElement).value,
-			) as Level;
-			navigate(view === "lesson" ? lessonId : undefined);
-		});
 }
 function renderPath(): void {
 	const next = LESSONS.find((l) => !isComplete(progress, l.id));
@@ -135,7 +124,6 @@ function renderPath(): void {
 		notice: routeNotice
 			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
 			: "",
-		levelSelect: levelSelect(),
 	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Die App bewertet eigene Texte nicht. Mikroskopieren, Versuche mit echten Pflanzen, Unterrichtsgänge und Vorträge gehören in den Unterricht; die App bereitet darauf vor. Eine fertige Seite im Feldbuch zeigt bearbeitete Aufgaben, keine Note.</p><button class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></details>`;
 	bindStation(main, (stage) => {
 		openPlace = stage;
@@ -160,13 +148,12 @@ function renderLesson(lesson: Lesson): void {
 			progress: () => progress,
 			persist: () => void persist(),
 			navigate,
-			levelSelect,
 			privacyNote,
 			address: (open) =>
 				history.replaceState(
 					null,
 					"",
-					`${trainingBaseUrl(location.pathname, location.search)}#lesson=${lesson.id}&level=${progress.level}&step=${open}`,
+					`${trainingBaseUrl(location.pathname, location.search)}#lesson=${lesson.id}&step=${open}`,
 				),
 			next: LESSONS[at + 1],
 		},
@@ -175,11 +162,13 @@ function renderLesson(lesson: Lesson): void {
 		step,
 	);
 }
+const textName = (text: TextNumber): string =>
+	text === 1 ? "Text 1" : "Text 2 (extra)";
 function renderReference(): void {
 	main.innerHTML = `<div class="reference"><button class="text-button" id="back">← Zur Station</button>
 		<h1>Quellen &amp; Praxis</h1>
 		<p class="intro">Hier findest du die Merksätze, Ideen für draußen und die Quellen.</p>
-		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Level 1 führt dich Schritt für Schritt. In Level 2 wendest du dein Wissen in einer neuen Situation an.</p><p>In jeder Lektion sammelst du drei Sterne: einen in der Werkstatt und je einen für die Aufgaben auf Level 1 und Level 2.</p><p>Sind Werkstatt und Aufgaben geschafft, bekommt dein Feldbuch eine neue Seite. Beim Protokoll gehört auch dein eigener Text dazu, den du mit einem Muster vergleichst. Dein Browser speichert deine Entwürfe, Sterne und Häkchen. Teilen sich mehrere Kinder ein Benutzerkonto, lösche am Ende den Lernstand und die Texte.</p></section>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Beim Üben löst du den Schnellcheck und drei Aufgaben mit Tipp. Danach kommen zwei Bonusaufgaben: Sie sind schwerer und freiwillig.</p><p>In jeder Lektion kannst du drei Sterne sammeln: für die Werkstatt, für die Aufgaben und für den Bonus.</p><p>Sind Werkstatt und Aufgaben geschafft, bekommt dein Feldbuch eine neue Seite. Den Bonus brauchst du dafür nicht. Beim Protokoll gehört auch dein eigener Text dazu, den du mit einem Muster vergleichst. Dein Browser speichert deine Entwürfe, Sterne und Häkchen. Teilen sich mehrere Kinder ein Benutzerkonto, lösche am Ende den Lernstand und die Texte.</p></section>
 		<section class="panel"><h2>Im Unterricht und draußen</h2><ul>
 			<li>Benutze Lupe, Messgeräte und Mikroskop selbst und stelle ein echtes Präparat her.</li>
 			<li>Untersuche Pflanzen am Original. Bestimme draußen Arten und achte dabei auf geschützte Pflanzen und Tiere.</li>
@@ -198,17 +187,17 @@ function renderReference(): void {
 					)
 					.join("")}</ul></details>`,
 		).join("")}</section>
-		<section class="panel"><h2>Lernkarten und Unterlagen</h2><p>50 ZAM-Karten gehören zu den ${LESSONS.length} Lektionen und führen direkt dorthin zurück.</p><button class="button secondary" id="print-material">Aufgaben und Lösungen drucken</button><p class="small">Die Druckansicht enthält alle Erklärungen, beide Aufgabenstufen und getrennte Musterlösungen, aber keine eigenen Texte.</p></section>
+		<section class="panel"><h2>Lernkarten und Unterlagen</h2><p>50 ZAM-Karten gehören zu den ${LESSONS.length} Lektionen und führen direkt dorthin zurück.</p><button class="button secondary" id="print-material">Aufgaben und Lösungen drucken</button><p class="small">Die Druckansicht enthält alle Erklärungen, zwei Schreibaufgaben je Lektion und getrennte Musterlösungen, aber keine eigenen Texte.</p></section>
 		<section class="panel"><h2>Quellen</h2><p class="small">Die Bilder sind vereinfachte Zeichnungen. Übungstexte und Fallbeispiele sind eigens geschrieben. Lehrplanabgleich am 13. November 2026. Die Quellen öffnen erst auf deinen Klick.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></li>`).join("")}</ul></section>
 	</div>`;
 	element("#print-material").addEventListener("click", () => {
 		const pages = LESSONS.map(
 			(lesson) =>
-				`<section class="print-unit"><h2>${esc(lesson.title)}</h2>${lesson.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}<p>${esc(lesson.material)}</p>${([1, 2] as const).map((level) => `<h3>Level ${level}</h3><p>${esc(lesson.tasks[level].prompt)}</p><div class="print-space"></div>`).join("")}</section>`,
+				`<section class="print-unit"><h2>${esc(lesson.title)}</h2>${lesson.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}<p>${esc(lesson.material)}</p>${([1, 2] as const).map((text) => `<h3>${textName(text)}</h3><p>${esc(lesson.tasks[text].prompt)}</p><div class="print-space"></div>`).join("")}</section>`,
 		).join("");
 		const answers = LESSONS.map(
 			(lesson) =>
-				`<section class="print-unit"><h2>${esc(lesson.title)}</h2>${([1, 2] as const).map((level) => `<h3>Mögliche Lösung · Level ${level}</h3><p>${esc(lesson.tasks[level].model)}</p><ul>${lesson.tasks[level].criteria.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`).join("")}</section>`,
+				`<section class="print-unit"><h2>${esc(lesson.title)}</h2>${([1, 2] as const).map((text) => `<h3>Mögliche Lösung · ${textName(text)}</h3><p>${esc(lesson.tasks[text].model)}</p><ul>${lesson.tasks[text].criteria.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`).join("")}</section>`,
 		).join("");
 		element("#print-area").innerHTML =
 			`<h1>Biologie 5 · Aufgaben</h1><p>Realschule Bayern · 25 Lektionen · Lösungen im zweiten Teil</p>${pages}<h1 class="print-break">Musterlösungen und Kriterien</h1>${answers}<h2>Quellen</h2><ul>${SOURCES.map((s) => `<li>${esc(s.label)}: ${esc(s.url)}</li>`).join("")}</ul>`;
@@ -224,7 +213,6 @@ function applyRoute(): void {
 	const link = parseTrainingDeepLink(location.hash, location.search);
 	const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
 	routeNotice = "";
-	if (link.level) progress.level = link.level;
 	if (link.lessonId && findLesson(link.lessonId)) {
 		lessonId = link.lessonId;
 		openPlace = findLesson(link.lessonId)?.stage ?? "";

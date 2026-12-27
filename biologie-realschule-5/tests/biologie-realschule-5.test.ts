@@ -192,7 +192,7 @@ describe("Interactive cases, self-checked writing and storage resilience", () =>
 				writingDone: [key, "other"],
 			}),
 		);
-		expect(p.level).toBe(1);
+		expect(p).not.toHaveProperty("level");
 		expect(p.quizDone).toEqual([lesson.id]);
 		expect(p.writingDone).toEqual([]);
 		expect(isComplete(p, lesson.id)).toBe(false);
@@ -221,7 +221,7 @@ describe("Safe routes and user text", () => {
 				"#lesson=b5-mikroskop&level=2",
 				"?lesson=b5-geraete&level=1",
 			),
-		).toEqual({ lessonId: "b5-mikroskop", level: 2 });
+		).toEqual({ lessonId: "b5-mikroskop" });
 		expect(parseTrainingDeepLink("#lesson=%3Cscript%3E&level=9")).toEqual({});
 		expect(
 			trainingBaseUrl(

@@ -17,7 +17,6 @@ export interface StationState {
 	next?: Lesson;
 	open: string;
 	notice: string;
-	levelSelect: string;
 }
 const [WIDTH, HEIGHT] = [800, 590];
 const sign = (stage: string): string =>
@@ -43,7 +42,7 @@ export function stationHtml(state: StationState): string {
 	const pages = lessons.filter((l) => done(l.id)).length;
 	return `${state.notice}
 	<section class="station"><div class="station-text"><h1>Die Forschungsstation am Waldrand</h1><div class="team">${portrait("romy")}${portrait("malik")}<p>Forsche mit Romy und Malik. Jede fertige Lektion wird eine Seite in deinem Feldbuch.</p></div><p class="tray"><b>${pages}</b> von ${lessons.length} Seiten</p><button type="button" class="button accent" id="continue">${next ? `Weiter ${PLACES[next.stage].inside}` : "Noch einmal vertiefen"} →</button>${next ? `<p class="next">${esc(next.title)}</p>` : ""}</div>${map(state)}</section>
-	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-places" aria-pressed="false">Alle Bereiche zeigen</button>${state.levelSelect}</div>
+	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-places" aria-pressed="false">Alle Bereiche zeigen</button></div>
 	<div class="stages">${stages
 		.map((stage) => {
 			const own = lessons.filter((l) => l.stage === stage.id);

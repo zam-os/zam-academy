@@ -2,7 +2,7 @@
 // from a cell to an organism.
 import { alive, beanDays, cells, levels } from "../scenes/life";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, tap, tune, type } from "./make";
+import { c, choice, mark, mixer, order, place, tap, tune } from "./make";
 
 const signs: StudioLesson = {
 	id: "b5-kennzeichen-tier",
@@ -111,39 +111,39 @@ const signs: StudioLesson = {
 		"Das Licht ist ein Reiz. Der Wurm antwortet darauf.",
 		"Größer werden allein reicht nicht. Hat der Kristall Zellen?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Ein Fluss bewegt sich und wird nach Regen größer. Warum ist er kein Lebewesen?",
-				"Er hat keine Zellen, keinen Stoffwechsel und keine Nachkommen.",
-				[
-					["Weil Wasser nass ist.", "Das ist kein Kennzeichen."],
-					["Weil er sich nicht schnell genug bewegt.", "Auch langsame Tiere leben."],
-				],
-				"Einzelne Merkmale können täuschen. Es müssen alle Kennzeichen da sein.",
-			),
-			tap(
-				"t2",
-				"Welcher Teil zeigt die Reizbarkeit?",
-				["Die Katze hört ein Rascheln", "und spitzt die Ohren.", "Danach frisst sie ihr Futter", "und schläft."],
-				[0, 1],
-				"Das Rascheln ist der Reiz, das Ohrenspitzen die Reaktion.",
-			),
-			type("t3", "Wie heißt die Naturwissenschaft von den Lebewesen?", ["Biologie", "die Biologie"], "Die Biologie erforscht alle Lebewesen."),
-			choice(
-				"t4",
-				"Ein Küken schlüpft und wird zum Huhn. Welches Kennzeichen ist das?",
-				"Wachstum und Entwicklung",
-				[
-					["Reizbarkeit", "Dann müsste es auf einen Reiz antworten."],
-					["Stoffwechsel", "Dabei geht es um aufgenommene und abgegebene Stoffe."],
-				],
-				"Vom Küken zum Huhn verändern sich Größe und Körperbau.",
-			),
+	own: choice(
+		"t4",
+		"Ein Küken schlüpft und wird zum Huhn. Welches Kennzeichen ist das?",
+		"Wachstum und Entwicklung",
+		[
+			["Reizbarkeit", "Dann müsste es auf einen Reiz antworten."],
+			["Stoffwechsel", "Dabei geht es um aufgenommene und abgegebene Stoffe."],
 		],
-	},
+		"Vom Küken zum Huhn verändern sich Größe und Körperbau.",
+		"Was verändert sich an dem Tier im Lauf der Wochen?",
+	),
+	bonus: [
+		choice(
+			"box",
+			"Eine Schachtel ist halb hell und halb dunkel. Zehnmal setzt Romy einen Regenwurm in die Mitte. Neunmal kriecht er ins Dunkle.\nWas zeigt der Versuch?",
+			"Der Wurm nimmt Licht wahr und meidet es.",
+			[
+				["Der Wurm braucht Licht zum Fressen.", "Dann würde er öfter ins Helle kriechen."],
+				["Der Wurm sieht so gut wie ein Mensch.", "Er spürt hell und dunkel. Mehr zeigt der Versuch nicht."],
+				["Der Wurm kriecht zufällig irgendwohin.", "Bei Zufall wäre er etwa fünfmal im Hellen."],
+			],
+			"Licht ist der Reiz, das Wegkriechen die Reaktion. Neunmal von zehn: Das ist wohl kein Zufall.",
+			"Wohin kriecht er fast immer? Und worauf antwortet er damit?",
+		),
+		tap(
+			"cow",
+			"Fünf Sätze über eine Kuh.\nWelche zwei gehören zum Stoffwechsel?",
+			["Sie atmet Luft ein und aus.", "Sie dreht die Ohren zum Geräusch.", "Sie bekommt ein Kalb.", "Sie frisst Gras und gibt Kot ab.", "Sie läuft über die Weide."],
+			[0, 3],
+			"Auch Atmen gehört dazu: Die Kuh nimmt Sauerstoff auf. Beim Stoffwechsel geht es immer um Stoffe, die hinein- und hinausgehen.",
+			"Bei welchen Sätzen gehen Stoffe in den Körper hinein und andere wieder hinaus?",
+		),
+	],
 	again: "Den Vergleich von Wurm und Auto noch einmal lesen",
 	jobs: [
 		"Belege am Regenwurm alle sechs Kennzeichen. Was erforscht also die Biologie?",
@@ -270,38 +270,40 @@ const plants: StudioLesson = {
 		"Aus Samen werden neue Pflanzen. Wie heißt dieses Kennzeichen?",
 		"Auch Wurzeln brauchen Luft.",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Malik dreht den Topf um. Die Bohne zeigt jetzt vom Fenster weg. Was passiert in den nächsten Tagen?",
-				"Sie wächst wieder zum Licht hin.",
-				[
-					["Sie bleibt für immer so stehen.", "Pflanzen reagieren auf Licht, nur langsam."],
-					["Sie wächst zurück in den Samen.", "Entwicklung läuft nicht rückwärts."],
-				],
-				"Das Licht kommt nun von der anderen Seite. Die Pflanze antwortet auf diesen Reiz.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Sätze gehören zum Stoffwechsel der Bohne?",
-				["Sie nimmt Wasser auf.", "Sie steht im Klassenzimmer.", "Ihre Blätter bilden Baustoffe.", "Sie heißt Feuerbohne."],
-				[0, 2],
-				"Stoffe aufnehmen und umwandeln: Das ist Stoffwechsel.",
-			),
-			choice(
-				"t3",
-				"Warum sagen viele, eine Pflanze bewege sich nicht?",
-				"Weil sie sich so langsam bewegt, dass man es nicht sieht.",
-				[
-					["Weil nur der Wind sie bewegt.", "Sie biegt sich auch ohne Wind zum Licht."],
-					["Weil sie keine Zellen hat.", "Pflanzen bestehen aus Zellen."],
-				],
-				"Erst im Vergleich mehrerer Tage wird die Bewegung sichtbar.",
-			),
-		],
-	},
+	own: tap(
+		"t2",
+		"Welche zwei Sätze gehören zum Stoffwechsel der Bohne?",
+		["Sie nimmt Wasser auf.", "Sie steht im Klassenzimmer.", "Ihre Blätter bilden Baustoffe.", "Sie heißt Feuerbohne."],
+		[0, 2],
+		"Stoffe aufnehmen und umwandeln: Das ist Stoffwechsel.",
+		"Stoffwechsel heißt: Stoffe aufnehmen, umwandeln und abgeben.",
+	),
+	bonus: [
+		choice(
+			"lamp",
+			"Unter dem Fenster steht eine Heizung. Malik fragt: Biegt sich die Bohne zum Licht oder zur Wärme?\nWelcher Versuch gibt ihm die Antwort?",
+			"Lampe links, Wärmflasche rechts",
+			[
+				["Lampe und Wärmflasche links", "Dann weißt du nicht, wohin sich die Bohne wegen des Lichts biegt und wohin wegen der Wärme."],
+				["nur eine Wärmflasche, keine Lampe", "Ohne Lampe prüfst du nur die Wärme."],
+				["keine Lampe, dafür doppelt gießen", "Nach dem Wasser hat Malik nicht gefragt."],
+			],
+			"Licht und Wärme kommen von verschiedenen Seiten. So siehst du, wohin sich die Bohne biegt: zum Licht.",
+			"Licht und Wärme müssen sich trennen lassen. Bei welchem Versuch kommen sie von verschiedenen Seiten?",
+		),
+		choice(
+			"cupboard",
+			"Zwei Bohnen bekommen gleich viel Wasser.\nAm Fenster: nach zwei Wochen 15 cm hoch, kräftig und grün\nIm dunklen Schrank: 25 cm hoch, dünn und blass\nNach vier Wochen ist die Bohne im Schrank tot. Warum?",
+			"Ohne Licht bildet sie keine Baustoffe.",
+			[
+				["Im Dunkeln kann keine Bohne wachsen.", "Sie ist sogar höher geworden als die am Fenster."],
+				["Sie hat zu wenig Wasser bekommen.", "Beide Bohnen bekamen gleich viel Wasser."],
+				["Sie hat im Schrank zu viel Licht verbraucht.", "Im Schrank ist es dunkel. Was fehlt ihr dort?"],
+			],
+			"Zuerst lebte sie von den Vorräten im Samen. Sind sie leer, braucht sie Licht, um eigene Baustoffe herzustellen.",
+			"Am Anfang hilft der Vorrat im Samen. Was braucht eine Bohne danach, um Baustoffe herzustellen?",
+		),
+	],
 	again: "Das Protokoll der Feuerbohne noch einmal lesen",
 	jobs: [
 		"Begründe mit vier Kennzeichen aus dem Protokoll: Die Feuerbohne lebt.",
@@ -430,39 +432,41 @@ const cell: StudioLesson = {
 		"Grün und rechteckig: Von wem stammt diese Zelle?",
 		"Was ist an jeder Pflanzenzelle außen besonders fest?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Im Mikroskop siehst du eckige Zellen ohne grüne Körner. Was könnte es sein?",
-				"Zwiebelhaut",
-				[
-					["Mundschleimhaut", "Tierzellen sind rundlich und haben keine Zellwand."],
-					["ein grünes Wasserpestblatt", "Dort siehst du viele grüne Körner."],
-				],
-				"Eckig bedeutet Zellwand, also Pflanze. Ohne Grün wuchs sie im Dunkeln.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Teile halten eine Pflanze aufrecht?",
-				["Zellkern", "Zellwand", "Chloroplast", "gefüllte Vakuole"],
-				[1, 3],
-				"Die Zellwand ist fest, die gefüllte Vakuole spannt sie von innen.",
-			),
-			choice(
-				"t3",
-				"Ein Salatblatt liegt lange ohne Wasser und wird schlapp. Welcher Bestandteil ist nicht mehr prall gefüllt?",
-				"die Vakuole",
-				[
-					["der Zellkern", "Er steuert, speichert aber kein Wasser."],
-					["der Chloroplast", "Er nutzt Licht. Der Wasserspeicher ist er nicht."],
-				],
-				"Ohne Wasser fehlt der Druck von innen und das Blatt hängt.",
-			),
-			type("t4", "Wie heißt der kleinste gemeinsame Baustein aller Lebewesen?", ["Zelle", "die Zelle", "Zellen"], "Jedes Lebewesen besteht aus mindestens einer Zelle."),
+	own: choice(
+		"light",
+		"Welcher Teil der Zelle nutzt das Licht?",
+		"der Chloroplast",
+		[
+			["der Zellkern", "Er steuert die Zelle."],
+			["die Zellwand", "Sie gibt der Zelle Halt."],
 		],
-	},
+		"In den Chloroplasten bildet die Pflanze mit Licht Nährstoffe.",
+		"Der Teil ist grün. Du findest ihn nur in grünen Pflanzenteilen.",
+	),
+	bonus: [
+		choice(
+			"t3",
+			"Ein Salatblatt liegt lange ohne Wasser und wird schlapp. Welcher Bestandteil ist nicht mehr prall gefüllt?",
+			"die Vakuole",
+			[
+				["der Zellkern", "Er steuert, speichert aber kein Wasser."],
+				["der Chloroplast", "Er nutzt Licht. Der Wasserspeicher ist er nicht."],
+			],
+			"Ohne Wasser fehlt der Druck von innen und das Blatt hängt.",
+			"Der gesuchte Teil speichert Wasser und drückt von innen gegen die Zellwand.",
+		),
+		choice(
+			"claim",
+			"Malik behauptet: „Alle Pflanzenzellen sind grün.“\nMit welchem Präparat kannst du ihn widerlegen?",
+			"mit einer Zwiebelhaut",
+			[
+				["mit einem Wasserpestblatt", "Es ist grün. Das passt sogar zu seiner Behauptung."],
+				["mit einer Mundschleimhaut", "Sie ist nicht grün, aber es sind keine Pflanzenzellen."],
+			],
+			"Die Zwiebelhaut stammt von einer Pflanze und hat trotzdem keine Chloroplasten. Ein Gegenbeispiel genügt.",
+			"Du brauchst Zellen, die von einer Pflanze stammen und nicht grün sind.",
+		),
+	],
 	again: "Die Auswertung der zwei Präparate noch einmal lesen",
 	jobs: [
 		"Vergleiche Pflanzen- und Tierzelle. Nenne zu jedem der sechs Teile die Aufgabe.",
@@ -595,38 +599,38 @@ const organism: StudioLesson = {
 		"Womit fängt alles an? Was siehst du nur im Mikroskop?",
 		"Ohne Wurzel und Stängel: Kann das Blatt weiterleben?",
 	],
-	practice: {
-		1: [],
-		2: [
-			choice(
-				"t1",
-				"Auf welcher Ebene steht die Lunge?",
-				"Organ",
-				[
-					["Zelle", "Die Lunge besteht aus sehr vielen Zellen."],
-					["Organismus", "Allein kann sie nicht leben."],
-				],
-				"Die Lunge hat eine bestimmte Aufgabe im Atmungssystem. Sie ist ein Organ.",
-			),
-			tap(
-				"t2",
-				"Welche zwei Begriffe sind Organismen?",
-				["Gänseblümchen", "Wurzel", "Verdauungssystem", "Regenwurm", "Blutzelle"],
-				[0, 3],
-				"Gänseblümchen und Regenwurm leben eigenständig und vermehren sich.",
-			),
-			choice(
-				"t3",
-				"Speiseröhre, Magen und Darm arbeiten zusammen. Wie heißt diese Ebene?",
-				"Organsystem",
-				[
-					["Organ", "Das wäre nur eines davon."],
-					["Zelle", "Zellen sind viel kleiner."],
-				],
-				"Mehrere Organe mit einer gemeinsamen Aufgabe bilden ein Organsystem.",
-			),
+	own: choice(
+		"t1",
+		"Auf welcher Ebene steht die Lunge?",
+		"Organ",
+		[
+			["Zelle", "Die Lunge besteht aus sehr vielen Zellen."],
+			["Organismus", "Allein kann sie nicht leben."],
 		],
-	},
+		"Die Lunge hat eine bestimmte Aufgabe im Atmungssystem. Sie ist ein Organ.",
+		"Die Lunge besteht aus vielen Zellen und hat eine bestimmte Aufgabe.",
+	),
+	bonus: [
+		order(
+			"levels",
+			"Hier ist sogar etwas dabei, das kleiner ist als eine Zelle.\nTipp alles vom Kleinsten bis zum Größten an.",
+			["Zellkern", "Zelle der Magenwand", "Magen", "Verdauungssystem", "Hund"],
+			"Der Zellkern ist nur ein Teil der Zelle. Danach folgen Zelle, Organ, Organsystem und Organismus.",
+			"Der Zellkern liegt in einer Zelle. Was besteht aus vielen Zellen, was aus mehreren Organen?",
+		),
+		choice(
+			"single",
+			"Ein Einzeller im Teich und eine Blutzelle bestehen beide nur aus einer Zelle.\nWarum ist nur der Einzeller ein Organismus?",
+			"Er lebt allein und vermehrt sich.",
+			[
+				["Er ist viel größer als eine Blutzelle.", "Auf die Größe kommt es nicht an."],
+				["Er hat ein eigenes Herz.", "Ein Herz besteht aus vielen Zellen. Der Einzeller hat nur eine."],
+				["Er lebt im Wasser.", "Auch das Blut ist flüssig. Der Ort entscheidet nicht."],
+			],
+			"Die Blutzelle ist auf den Körper angewiesen. Der Einzeller schafft alles mit einer einzigen Zelle.",
+			"Was kann ein Organismus, das eine Blutzelle allein nicht kann?",
+		),
+	],
 	again: "Die Ordnungskärtchen noch einmal lesen",
 	jobs: [
 		"Ordne die vier Kärtchen von klein nach groß und nenne jeweils die Ebene.",
