@@ -671,7 +671,7 @@ describe("tasks beside each other", () => {
 		for (const s of STUDIO) {
 			const lesson = lessonOf(s.id);
 			const quiz = words(`${lesson.quiz.question} ${lesson.quiz.answer}`);
-			// The old cases repeated it in 26 lessons, often with the same answer.
+			// In version 0.0 a case did so in 26 lessons.
 			for (const task of requiredTasks(lesson).slice(1)) {
 				const own = words(
 					`${task.question} ${task.kind === "choice" ? task.answer : ""}`,
