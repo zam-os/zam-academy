@@ -7,7 +7,7 @@ import {
 	redString,
 } from "../scenes/schreibtisch";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, tap } from "./make";
+import { c, choice, mark, mixer, place, tap, write } from "./make";
 
 const schreibplan: StudioLesson = {
 	id: "d5-schreibplan",
@@ -125,41 +125,41 @@ const schreibplan: StudioLesson = {
 		"Eine Erzählung beginnt mit einer Figur und einem Geschehen.",
 		"Wer eine Meinung begründet, nennt einen Grund.",
 	],
-	practice: {
-		1: [
-			tap(
-				"needed",
-				"Du informierst über ein Spielefest. Welche zwei Ideen brauchst du?",
-				["Samstag, 14 Uhr", "Meine Schwester mag Karten.", "Turnhalle", "Der Himmel ist blau."],
-				[0, 2],
-				"Zeit und Ort braucht jeder, der kommen möchte.",
-				"Frag dich: Wann und wo?",
-			),
-		],
-		2: [
-			choice(
-				"goal",
-				"Du möchtest, dass es mehr Bänke im Pausenhof gibt. Welcher Einstieg passt?",
-				"„Wir brauchen mehr Bänke, denn viele Kinder sitzen auf dem Boden.“",
-				["„Eines Nachts begann die Bank zu sprechen.“", "„Eine Bank besteht aus Holz und Metall.“"],
-				"Du willst überzeugen. Dafür brauchst du eine Meinung und einen Grund.",
-			),
-			choice(
-				"order",
-				"Ideen: „mitbringen: Schwimmsachen“, „Klassenausflug ins Freibad“, „Rückkehr 15 Uhr“, „Abfahrt 9 Uhr“. Womit beginnt der Elternbrief?",
-				"Klassenausflug ins Freibad",
-				["Rückkehr 15 Uhr", "mitbringen: Schwimmsachen"],
-				"Zuerst müssen die Eltern wissen, worum es geht. Danach folgen Zeiten und Sachen.",
-			),
-			tap(
-				"cut",
-				"Du erzählst von einem Gewitter beim Zelten. Welche zwei Ideen streichst du?",
-				["Der Donner krachte.", "Zelte gibt es ab 40 Euro.", "Lina hielt die Lampe fest.", "Mein Lieblingsessen ist Pizza."],
-				[1, 3],
-				"Preis und Lieblingsessen bringen die Geschichte nicht voran.",
-			),
-		],
-	},
+	own: tap(
+		"needed",
+		"Du informierst über ein Spielefest. Welche zwei Ideen brauchst du?",
+		["Samstag, 14 Uhr", "Meine Schwester mag Karten.", "Turnhalle", "Der Himmel ist blau."],
+		[0, 2],
+		"Zeit und Ort braucht jeder, der kommen möchte.",
+		"Frag dich: Wann und wo?",
+	),
+	bonus: [
+		choice(
+			"persuade",
+			"Du willst überzeugen: Die Schule soll eine dritte Tischtennisplatte kaufen. Welcher Einstieg passt?",
+			"„Wir brauchen eine dritte Platte, denn viele Kinder warten die ganze Pause.“",
+			[
+				"„An unserer Schule stehen zwei Tischtennisplatten aus Beton.“",
+				"„Plötzlich krachte es, und die zweite Platte brach mitten im Spiel zusammen.“",
+			],
+			"Zum Überzeugen brauchst du eine Meinung und einen Grund. „Plötzlich krachte es“ beginnt eine Erzählung, und der Satz über die Platten aus Beton informiert nur.",
+			"Such den Satz mit einer Forderung und einem Grund.",
+		),
+		tap(
+			"storm",
+			"Du erzählst von einem Gewitter beim Zelten. Welche zwei Ideen streichst du?",
+			[
+				"Der Donner krachte.",
+				"Zelte gibt es ab 40 Euro.",
+				"Lina hielt die Lampe fest.",
+				"Blitze entstehen in hohen Wolken.",
+				"Regen tropfte auf meinen Schlafsack.",
+			],
+			[1, 3],
+			"Der Preis und die Erklärung über Blitze informieren nur. In deiner Geschichte zählt, was ihr seht, hört und tut.",
+			"Was erlebt ihr im Zelt? Alles andere kann weg.",
+		),
+	],
 };
 
 const weiterschreiben: StudioLesson = {
@@ -291,41 +291,38 @@ const weiterschreiben: StudioLesson = {
 		"Es gibt zwei Hinweise: die Schnur und das Piepsen.",
 		"Der Anfang heißt „Ich stand“. In welcher Zeit steht das?",
 	],
-	practice: {
-		1: [
-			tap(
-				"tense",
-				"Welche zwei Verben passen zu einer Geschichte im Präteritum?",
-				["ich lief", "ich laufe", "ich rief", "ich rufe"],
-				[0, 2],
-				"„lief“ und „rief“ stehen im Präteritum. Die anderen stehen im Präsens.",
-				"Denk dir „gestern“ davor.",
-			),
-		],
-		2: [
-			choice(
-				"view",
-				"Anfang: „Wir schlichen über den Dachboden. Eine Kiste wackelte.“ Welcher Satz passt?",
-				"„Wir hielten uns an den Händen und gingen näher.“",
-				["„Sie halten sich an den Händen und gehen näher.“", "„Die Kiste überlegte, wen sie erschrecken sollte.“"],
-				"„Wir“ und das Präteritum bleiben. Was eine Kiste denkt, kann niemand wissen.",
-			),
-			choice(
-				"solve",
-				"Welcher Schluss löst Schnur und Piepsen auf?",
-				"„Die Schnur gehörte zu einem Wecker, der noch piepste.“",
-				["„Die Schnur war rot, und das war schön.“", "„Am nächsten Tag schien die Sonne.“"],
-				"Nur dieser Satz erklärt beide Hinweise auf einmal.",
-			),
-			choice(
-				"new",
-				"Du möchtest eine neue Figur einführen. Was passt zum Anfang in der Bücherei?",
-				"eine Bibliothekarin, die ihr Wollknäuel sucht",
-				["ein König, der ein Schloss kauft", "ein Taucher im Meer"],
-				"Sie gehört an diesen Ort, und das Wollknäuel erklärt die rote Schnur.",
-			),
-		],
-	},
+	own: tap(
+		"tense",
+		"Welche zwei Verben passen zu einer Geschichte im Präteritum?",
+		["ich lief", "ich laufe", "ich rief", "ich rufe"],
+		[0, 2],
+		"„lief“ und „rief“ stehen im Präteritum. Die anderen stehen im Präsens.",
+		"Denk dir „gestern“ davor.",
+	),
+	bonus: [
+		choice(
+			"view",
+			"Anfang: „Wir schlichen über den Dachboden. Eine Kiste wackelte.“ Welcher Satz passt?",
+			"„Wir hielten uns an den Händen und gingen näher.“",
+			[
+				"„Sie halten sich an den Händen und gehen näher.“",
+				"„Die Kiste überlegte, wen sie erschrecken sollte.“",
+			],
+			"„Wir“ und das Präteritum bleiben. Was eine Kiste denkt, können die Kinder nicht wissen.",
+			"Prüfe zwei Dinge: Wer erzählt? In welcher Zeitform?",
+		),
+		choice(
+			"solve",
+			"Welcher Schluss löst Schnur und Piepsen auf?",
+			"„Die Schnur gehörte zu einem Wecker, der noch piepste.“",
+			[
+				"„Hinter dem Regal piepste ein kleiner Vogel und flog davon.“",
+				"„Die Schnur gehörte zu einem Wollknäuel.“",
+			],
+			"Der Wecker erklärt beide Hinweise auf einmal. Der Vogel erklärt nur das Piepsen, das Wollknäuel nur die Schnur.",
+			"Es gibt zwei Hinweise. Der Schluss muss beide erklären.",
+		),
+	],
 };
 
 const tierbeschreibung: StudioLesson = {
@@ -454,41 +451,31 @@ const tierbeschreibung: StudioLesson = {
 		"Belegen heißt: Es steht auf der Karte.",
 		"Such eine Ordnung, der man mit den Augen folgen kann.",
 	],
-	practice: {
-		1: [
-			tap(
-				"visible",
-				"Welche zwei Angaben helfen, eine Katze wiederzuerkennen?",
-				["weiße Pfoten", "sehr niedlich", "ein Knick im linken Ohr", "mag bestimmt Fisch"],
-				[0, 2],
-				"Pfoten und Ohr kann man sehen. „Niedlich“ findet jeder etwas anderes.",
-				"Was würdest du auf einem Foto erkennen?",
-			),
-		],
-		2: [
-			choice(
-				"compare",
-				"Gesucht wird ein großer, schwarzer Hund mit weißem Fleck am Hals. Gefunden wurde ein kleiner, brauner mit Fleck an der Brust. Was sagst du?",
-				"„Das ist ein anderer Hund. Größe, Farbe und Fleck passen nicht.“",
-				["„Das ist er, denn er hat einen weißen Fleck.“", "„Hunde sehen doch alle gleich aus.“"],
-				"Ein Merkmal allein reicht nicht. Vergleiche alle Angaben.",
-			),
-			choice(
-				"verb",
-				"Der Igel hat kurze Beine und macht viele kleine Schritte. Welches Verb beschreibt das am genauesten?",
-				"trippeln",
-				["gehen", "rasen"],
-				"„Trippeln“ heißt: mit vielen kleinen Schritten. „Gehen“ ist ungenau, „rasen“ falsch.",
-			),
-			tap(
-				"present",
-				"Welche zwei Sätze passen in eine Tierbeschreibung?",
-				["Der Papagei hat einen gebogenen Schnabel.", "Der Papagei hatte gestern Hunger.", "Seine Flügel sind an den Spitzen blau.", "Papageien sind besser als Hunde."],
-				[0, 2],
-				"Beide Sätze stehen im Präsens und nennen ein sichtbares Merkmal.",
-			),
-		],
-	},
+	own: tap(
+		"visible",
+		"Welche zwei Angaben helfen, eine Katze wiederzuerkennen?",
+		["weiße Pfoten", "sehr niedlich", "ein Knick im linken Ohr", "mag bestimmt Fisch"],
+		[0, 2],
+		"Pfoten und Ohr kann man sehen. „Niedlich“ findet jeder etwas anderes.",
+		"Was würdest du auf einem Foto erkennen?",
+	),
+	bonus: [
+		tap(
+			"differ",
+			"Gesucht: großer, schwarzer Hund, weißer Fleck am Hals, lange Ohren\nGefunden: großer, schwarzer Hund, weißer Fleck an der Pfote, kurze Ohren\nWelche zwei Merkmale zeigen, dass es ein anderer Hund ist?",
+			["die Größe", "die Farbe des Fells", "die Stelle des Flecks", "die Länge der Ohren"],
+			[2, 3],
+			"Der Fleck sitzt an der Pfote statt am Hals, und die Ohren sind kurz statt lang. Größe und Farbe sind gleich.",
+			"Vergleiche beide Beschreibungen Merkmal für Merkmal.",
+		),
+		write(
+			"now",
+			"„Der Hund lief mit kleinen Schritten.“\nSchreib den Satz so, wie er in einer Tierbeschreibung steht: im Präsens.",
+			["Der Hund läuft mit kleinen Schritten."],
+			"Im Präsens heißt es: „Der Hund läuft mit kleinen Schritten.“ So beschreibst du, wie er immer läuft.",
+			"Beginne mit „Der Hund“. Was tut er heute und morgen auch noch?",
+		),
+	],
 };
 
 const brief: StudioLesson = {
@@ -616,41 +603,35 @@ const brief: StudioLesson = {
 		"Mina hat geschrieben, dass sie am Donnerstag nicht kann.",
 		"In Deutschland steht nach „Viele Grüße“ üblicherweise nichts.",
 	],
-	practice: {
-		1: [
-			choice(
-				"subject",
-				"Du schreibst eine E-Mail wegen eines vergessenen Hefts. Welcher Betreff passt?",
-				"Heft im Klassenzimmer vergessen",
-				["Hallo", "Wichtig!!!"],
-				"Der Betreff sagt schon vor dem Öffnen, worum es geht.",
-				"Welcher Betreff verrät das Thema?",
-			),
-		],
-		2: [
-			tap(
-				"errors",
-				"„Lieber Opa, / Danke für das Paket. / Viele Grüße, / Ben“ An welchen zwei Stellen stimmt etwas nicht?",
-				["Lieber Opa,", "Danke für das Paket.", "Viele Grüße,", "Ben"],
-				[1, 2],
-				"Nach dem Komma schreibst du „danke“ klein. Nach „Viele Grüße“ steht kein Komma.",
-			),
-			choice(
-				"propose",
-				"Du schlägst Frau Aydin per E-Mail einen zweiten Büchertausch vor. Welcher Satz begründet das am besten?",
-				"„Viele Kinder haben kein Buch mehr bekommen, deshalb wäre ein zweiter Termin schön.“",
-				["„Machen Sie das bitte.“", "„Bücher sind aus Papier.“"],
-				"Du nennst einen Grund, den Frau Aydin nachvollziehen kann.",
-			),
-			choice(
-				"noun",
-				"Welche Zeile ist nach „Liebe Mina,“ richtig?",
-				"Büchertausch war super, und du hast gefehlt!",
-				["büchertausch war super, und du hast gefehlt!", "Und Der Büchertausch war super!"],
-				"„Büchertausch“ ist ein Nomen. Deshalb bleibt es auch nach dem Komma groß.",
-			),
-		],
-	},
+	own: choice(
+		"subject",
+		"Du schreibst eine E-Mail wegen eines vergessenen Hefts. Welcher Betreff passt?",
+		"Heft im Klassenzimmer vergessen",
+		["Hallo", "Wichtig!!!"],
+		"Der Betreff sagt schon vor dem Öffnen, worum es geht.",
+		"Welcher Betreff verrät das Thema?",
+	),
+	bonus: [
+		tap(
+			"errors",
+			"„Lieber Opa,\nDanke für das Paket.\nViele Grüße,\nBen“\nAn welchen zwei Stellen stimmt etwas nicht?",
+			["Lieber Opa,", "Danke für das Paket.", "Viele Grüße,", "Ben"],
+			[1, 2],
+			"Nach der Anrede mit Komma schreibst du „danke“ klein. Nach „Viele Grüße“ steht kein Komma.",
+			"Prüfe den Buchstaben nach der Anrede und das Satzzeichen beim Gruß.",
+		),
+		choice(
+			"replyboth",
+			"Mina schreibt: „Ich war krank und habe den Tausch verpasst. Welches Buch hast du genommen?“ Wie schreibst du nach „Liebe Mina,“ weiter, damit du auf beides eingehst?",
+			"„schade, dass du krank warst. Ich habe ein Buch über Eisvögel genommen.“",
+			[
+				"„ich habe ein Buch über Eisvögel genommen. Es hat viele Bilder.“",
+				"„gute Besserung! Der Tausch war richtig schön, und es kamen viele Kinder.“",
+			],
+			"Du gehst auf Minas Krankheit ein und beantwortest die Frage nach dem Buch. In den anderen Anfängen fehlt eines davon.",
+			"Minas Nachricht hat zwei Teile. Such zu jedem eine Antwort.",
+		),
+	],
 };
 
 const ueberarbeiten: StudioLesson = {
@@ -761,41 +742,36 @@ const ueberarbeiten: StudioLesson = {
 		"Die Rückmeldung fragt nach Ort und Zeit.",
 		"Such die Fassung mit einem Punkt zwischen den beiden Schritten.",
 	],
-	practice: {
-		1: [
-			choice(
-				"first",
-				"Mira bemerkt einen Tippfehler und dass der Treffpunkt fehlt. Was verbessert sie zuerst?",
-				"den fehlenden Treffpunkt",
-				["den Tippfehler", "die Farbe der Schrift"],
-				"Der Inhalt kommt zuerst. Vielleicht schreibt Mira den Satz danach sowieso neu.",
-				"Denk an die Reihenfolge der drei Runden.",
-			),
-		],
-		2: [
-			choice(
-				"verb",
-				"„Dann sucht wir uns ein Buch aus.“ Was stimmt hier nicht?",
-				"Das Verb passt nicht zu „wir“.",
-				["Der Satz ist zu lang.", "Der Ort ist falsch."],
-				"Es heißt „wir suchen“. „Sucht“ passt zu „ihr“ oder „er“.",
-			),
-			choice(
-				"feedback",
-				"Welche Rückmeldung hilft beim Überarbeiten?",
-				"„Im zweiten Satz weiß ich nicht, wer mit ‚er‘ gemeint ist.“",
-				["„Ist ganz okay.“", "„Mir gefällt so etwas nicht.“"],
-				"Sie nennt eine genaue Stelle und sagt, was unklar ist.",
-			),
-			tap(
-				"stumble",
-				"In welchen zwei Sätzen steckt noch ein Fehler?",
-				["Wir geben die Bücher ab.", "Danach gehen wir in die bücherei.", "Dort suchen wir uns eins aus.", "Frau Aydin helft uns dabei."],
-				[1, 3],
-				"„Bücherei“ ist ein Nomen, und es heißt „Frau Aydin hilft“.",
-			),
-		],
-	},
+	own: choice(
+		"first",
+		"Mira bemerkt einen Tippfehler und dass der Treffpunkt fehlt. Was verbessert sie zuerst?",
+		"den fehlenden Treffpunkt",
+		["den Tippfehler", "die Farbe der Schrift"],
+		"Der Inhalt kommt zuerst. Vielleicht schreibt Mira den Satz danach sowieso neu.",
+		"Denk an die Reihenfolge der drei Runden.",
+	),
+	bonus: [
+		tap(
+			"stumble",
+			"In welchen zwei Sätzen steckt noch ein Fehler?",
+			[
+				"Wir geben die Bücher ab.",
+				"Danach gehen wir in die bücherei.",
+				"Dort suchen wir uns eins aus.",
+				"Frau Aydin helft uns dabei.",
+			],
+			[1, 3],
+			"„Bücherei“ ist ein Nomen und wird großgeschrieben. Und es heißt „Frau Aydin hilft“.",
+			"Prüfe in jedem Satz die Nomen und die Verben.",
+		),
+		write(
+			"repair",
+			"„Am Mittwoch sortiert wir die bücher.“\nSchreib den Satz ohne Fehler auf.",
+			["Am Mittwoch sortieren wir die Bücher."],
+			"Zu „wir“ gehört „sortieren“, und „Bücher“ ist ein Nomen. Richtig ist: „Am Mittwoch sortieren wir die Bücher.“",
+			"Es sind zwei Fehler: einer beim Verb, einer bei der Großschreibung.",
+		),
+	],
 };
 
 export const SCHREIBEN = [

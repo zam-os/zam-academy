@@ -608,7 +608,8 @@ The [French 8 package](franzoesisch-realschule-8/) adds 40 core lessons, two opt
 
 [Grade 5 German for Bavarian Realschule](deutsch-realschule-5/) is published
 with 37 lessons and 77 ZAM cards. Every lesson runs in five steps, with a picture
-that reacts and three workshop rounds. Run
+that reacts, three workshop rounds and one row of tasks with two voluntary bonus
+tasks. Run
 `npm ci && npm run dev` from the package folder (port 5222), or use
 `npm run package:zip` for a self-contained offline build.
 [Curriculum coverage and legacy card inventory](docs/deutsch-5-coverage.md)

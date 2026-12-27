@@ -763,7 +763,7 @@
           "Abgabe am Dienstag in der Aula."
         ],
         "answer": "Warum der Tauschtermin für Buskinder ungünstig ist.",
-        "feedback": "Die erste Überschrift kündigt einen Einwand und eine Begründung an."
+        "feedback": "„Warum … ungünstig ist“ kündigt einen Einwand und eine Begründung an."
       }
     ],
     "tasks": {
@@ -1018,7 +1018,7 @@
           "Als Lina in die Aula kam, lag ein nasses Buch vor der Tür."
         ],
         "answer": "Als Lina in die Aula kam, lag ein nasses Buch vor der Tür.",
-        "feedback": "Der erste Satz führt Figur, Ort und ein ungewöhnliches Ereignis ein."
+        "feedback": "Der Satz mit Lina führt Figur, Ort und ein ungewöhnliches Ereignis ein."
       },
       {
         "prompt": "Welcher Satz begründet eine Meinung?",
@@ -1606,7 +1606,7 @@
           "Das Heft."
         ],
         "answer": "Mira.",
-        "feedback": "Die erste Person im Zusammenhang ist Mira und „sie“ ersetzt hier ihren Namen."
+        "feedback": "Im Satz davor ist von Mira die Rede, und „sie“ ersetzt hier ihren Namen."
       },
       {
         "prompt": "Welche Fassung sagt eindeutig, wer gefunden hat?",
@@ -1932,7 +1932,7 @@
           "Nimm den Schirm mit!"
         ],
         "answer": "Nimm den Schirm mit!",
-        "feedback": "„Nimm“ ist hier eine Aufforderungsform. Der zweite Satz fragt nach einer Entscheidung."
+        "feedback": "„Nimm“ ist hier eine Aufforderungsform. „Nimmst du …?“ fragt nach einer Entscheidung."
       },
       {
         "prompt": "Welche Fassung hat einen eingeschobenen Nebensatz?",

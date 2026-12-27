@@ -186,6 +186,12 @@ export class PageNode extends EventTarget {
 		this.value = value;
 		this.dispatchEvent(new Event(event));
 	}
+	/** Presses a key; tells whether the page kept the browser from acting. */
+	key(name: string): boolean {
+		const event = new Event("keydown", { cancelable: true });
+		Object.defineProperty(event, "key", { value: name });
+		return !this.dispatchEvent(event);
+	}
 	tick(on = true): void {
 		this.checked = on;
 		this.dispatchEvent(new Event("change"));
