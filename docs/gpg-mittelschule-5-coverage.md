@@ -46,7 +46,28 @@ Version 0.1 (2026-12-25, rank 10 of the [Grade 5 upgrade](plans/2026-12-24-grade
 - Every lesson runs in five steps (Entdecken, Verstehen, Werkstatt, Üben, Zeigen) around a picture that reacts. The start page is a journey through time with 34 stones, a find per lesson and a timeline of the finds.
 - The three key facts of a lesson stand in short pieces; the key rule is unchanged, and the full text of version 0.0 stays readable under „Alles noch einmal lesen“. All 68 cards were compared with the shown text of their lesson by a word search; one missing fact (a globe shows shapes and sizes without distortion) was added to the short text.
 - The old drawings and single workshops became the reacting pictures and the 102 rounds. Quick checks, writing tasks, models, sources, lesson ids, links, cards and the curriculum mapping are unchanged. In `coverage.json` only the `evidence` texts changed; they name what the app shows now.
-- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its Level 1 star, and drafts stay.
+- Version 0.0 completions retain the workshop and practice stars. Both drafts remain available.
+
+## One row of tasks in version 0.2
+
+In each of the 34 lessons, three workshop goals, the quick check and the two
+guided tasks earn a find. The trail, timeline and lesson use the same rule.
+The next two tasks are optional and give help after an incorrect answer.
+The first writing prompt opens by default and the second is optional.
+Both keep their own text, model and self-assessment.
+
+Of the 68 bonus questions, 15 retain their prompt, answer and id from version
+0.1. The other 53 have new ids. A rotated plan, a relief map, a dated timeline
+and a vote chart supply evidence for four tasks. The diagrams also describe
+the evidence in text.
+
+[Bonus tests](../gpg-mittelschule-5/tests/bonus.test.ts) derive 16 answers from
+the question or lesson material. A hand-written key checks the other 52 against
+the lesson text. Both groups check reasons. The tests try every selection on
+multi-select questions and every subset of each old set of practice tasks.
+An earlier complete set covers all guided tasks. Retired solutions still count
+towards the bonus star. Separate keys prevent a new bonus answer from completing
+an unfinished older set, including after a reload or a merge across tabs.
 
 ## Existing ZAM cards
 

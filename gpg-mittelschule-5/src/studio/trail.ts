@@ -22,7 +22,6 @@ export interface TrailState {
 	arrival?: Lesson;
 	open: string;
 	notice: string;
-	levelSelect: string;
 }
 const [WIDTH, HEIGHT] = [420, 452];
 
@@ -135,7 +134,7 @@ export function trailHtml(state: TrailState): string {
 	const found = lessons.filter((l) => done(l.id)).sort(byTime);
 	return `${state.notice}
 	<section class="journey"><div class="journey-text">${greeting(state)}<button type="button" class="button accent" id="continue">${call} →</button>${next ? `<p class="next">Nächste Lektion: ${esc(studioLesson(next.id).topic)}</p>` : ""}</div>${map(state)}</section>
-	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Bereiche zeigen</button>${state.levelSelect}</div>
+	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Bereiche zeigen</button></div>
 	<div class="stages">${stages
 		.map((stage) => {
 			const own = lessons.filter((l) => l.lb === stage.lb);

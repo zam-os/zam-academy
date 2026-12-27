@@ -1,4 +1,5 @@
 // Lernbereich 4: quarrels, rules, votes, families and taking part.
+import { votes } from "../scenes/bonus";
 import {
 	access,
 	carePicture,
@@ -17,7 +18,7 @@ import {
 	stairs,
 } from "../scenes/together";
 import type { StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mixer, place, spot, talk, tap, tune } from "./make";
 
 const quarrel: StudioLesson = {
 	id: "gpg5-konflikte",
@@ -110,17 +111,27 @@ const quarrel: StudioLesson = {
 	],
 	tip: "Auf welcher Stufe reden beide noch ruhig?",
 	slips: ["Dann sind schon viele Gefühle verletzt.", "Von selbst wird Streit oft größer."],
-	practice: {
-		1: [
-			tap("ursachen", "Tippe drei häufige Ursachen für Streit an.", ["verschiedene Wünsche", "schönes Wetter", "Missverständnisse", "verletzte Gefühle", "gute Laune"], [0, 2, 3], "Diese drei stecken hinter vielen Konflikten.", "Denk an die drei Bilder."),
-			choice("hilfe", "Ein Kind wird geschlagen. Was tust du?", "sofort einen Erwachsenen holen", [["abwarten", "Das Kind braucht jetzt Hilfe."], ["das Handy zum Filmen holen", "Filmen hilft dem Kind nicht."]], "Bei Gewalt ist Hilfe holen kein Petzen.", "Allein ist es zu gefährlich."),
-		],
-		2: [
-			choice("auslachen", "Eine Mitschülerin wird immer wieder ausgelacht. Zu welcher Stufe gehört das?", "Beleidigen und Ausgrenzen", [["Verschiedene Wünsche", "Hier geht es nicht um einen Wunsch."], ["Vorwürfe", "Auslachen ist schlimmer als ein Vorwurf."]], "Der Konflikt ist schon weit oben. Jetzt müssen andere helfen."),
-			tap("tun", "Was hilft der Mitschülerin? Tippe drei an.", ["zu ihr halten", "mitlachen", "es im Klassenrat ansprechen", "wegschauen", "die Klassenleitung holen"], [0, 2, 4], "Niemand muss das allein aushalten."),
-			choice("chat", "Kofi liest: „Kommst du auch mal?“ Er ist beleidigt. Gemeint war eine Einladung. Was hilft?", "nachfragen, wie es gemeint war", [["sofort böse antworten", "Dann steigt der Streit eine Stufe."], ["die Gruppe verlassen", "Dann bleibt das Missverständnis bestehen."]], "Ein Missverständnis löst sich oft mit einer Frage."),
-		],
-	},
+	practice: [
+		tap("ursachen", "Tippe drei häufige Ursachen für Streit an.", ["verschiedene Wünsche", "schönes Wetter", "Missverständnisse", "verletzte Gefühle", "gute Laune"], [0, 2, 3], "Diese drei stecken hinter vielen Konflikten.", "Denk an die drei Bilder."),
+		choice("hilfe", "Ein Kind wird geschlagen. Was tust du?", "sofort einen Erwachsenen holen", [["abwarten", "Das Kind braucht jetzt Hilfe."], ["das Handy zum Filmen holen", "Filmen hilft dem Kind nicht."]], "Bei Gewalt ist Hilfe holen kein Petzen.", "Allein ist es zu gefährlich."),
+	],
+	bonus: [
+		choice(
+			"chat",
+			"Kofi liest: „Kommst du auch mal?“ Er ist beleidigt. Gemeint war eine Einladung. Was hilft?",
+			"nachfragen, wie es gemeint war",
+			[["vorsichtshalber absagen, ohne zu fragen", "Dann weiß Kofi immer noch nicht, wie der Satz gemeint war."], ["andere raten lassen, was gemeint war", "Wer kann die Absicht sicher erklären?"]],
+			"Kofi kann nachfragen, wie es gemeint war. So kann die andere Person die Einladung erklären und das Missverständnis klären.",
+		),
+		bonusTap(
+			"stufen",
+			"Die Gruppe sagt erst „Du machst alles falsch!“ und dann „Du darfst nie mehr mitmachen!“ Welche zwei Stufen erkennst du?",
+			["Vorwurf", "Sachlicher Meinungsaustausch", "Körperliche Gewalt", "Ausgrenzen"],
+			[0, 3],
+			"„Du machst alles falsch!“ ist ein Vorwurf. Wer ein Kind ganz vom Mitmachen ausschließt, grenzt es aus. Der Streit wird heftiger.",
+			"Was wirft der erste Satz jemandem vor? Was passiert im zweiten mit der Teilnahme?",
+		),
+	],
 	jobs: ["Beschreibe einen Konflikt und seine Ursache. Nenne keine echten Namen.", "Eine Mitschülerin wird ausgelacht. Was könnt ihr tun?"],
 	starts: ["Es ging um …", "Die Ursache war …", "Geholfen hätte …"],
 	topic: "wie ein Streit Stufe für Stufe wächst",
@@ -228,17 +239,27 @@ const fair: StudioLesson = {
 	],
 	tip: "Such den Satz, der mit einem eigenen Gefühl beginnt.",
 	slips: ["„Du … nie“ ist ein Vorwurf.", "Das ist eine Beleidigung."],
-	practice: {
-		1: [
-			tap("teile", "Welche drei Teile hat eine Ich-Botschaft?", ["was passiert ist", "wer schuld ist", "wie ich mich fühle", "was ich mir wünsche", "eine Strafe"], [0, 2, 3], "Passiert, gefühlt, gewünscht: Das sind die drei Teile.", "Ein Vorwurf gehört nicht dazu."),
-			choice("zuhoeren", "Was gehört zum aktiven Zuhören?", "mit eigenen Worten wiederholen", [["schon die Antwort planen", "Dann hörst du nicht mehr zu."], ["dazwischenreden", "Lass den anderen ausreden."]], "So merkt der andere, dass du ihn verstehst.", "Der andere soll merken, dass du ihn verstanden hast."),
-		],
-		2: [
-			choice("verwandeln", "Verwandle „Du kommst immer zu spät!“ in eine Ich-Botschaft.", "„Ich habe lange gewartet und war enttäuscht. Schreib mir bitte, wenn es später wird.“", [["„Ich finde, du bist unzuverlässig.“", "Das beginnt mit „Ich“, ist aber ein Vorwurf."], ["„Du könntest auch mal pünktlich sein!“", "Auch das greift an."]], "Nicht jedes „Ich“ am Anfang macht eine Ich-Botschaft."),
-			choice("neutral", "Tonis beste Freundin streitet mit Jonas. Soll Toni schlichten?", "Besser nicht. Toni ist vielleicht nicht neutral.", [["Ja, so kann Toni ihr helfen.", "Schlichter sind für niemanden Partei."], ["Ja, Schlichten kann jeder immer.", "Beide Seiten müssen ihm vertrauen können."]], "Wer schlichtet, steht auf keiner Seite."),
-			tap("gewalt", "Wann reicht eine Streitschlichtung nicht und ein Erwachsener muss sofort ran?", ["zwei wollen denselben Platz", "jemand wird geschlagen", "jemand wird bedroht"], [1, 2], "Bei Gewalt und Bedrohung geht Sicherheit vor."),
-		],
-	},
+	practice: [
+		tap("teile", "Welche drei Teile hat eine Ich-Botschaft?", ["was passiert ist", "wer schuld ist", "wie ich mich fühle", "was ich mir wünsche", "eine Strafe"], [0, 2, 3], "Passiert, gefühlt, gewünscht: Das sind die drei Teile.", "Ein Vorwurf gehört nicht dazu."),
+		choice("zuhoeren", "Was gehört zum aktiven Zuhören?", "mit eigenen Worten wiederholen", [["schon die Antwort planen", "Dann hörst du nicht mehr zu."], ["dazwischenreden", "Lass den anderen ausreden."]], "So merkt der andere, dass du ihn verstehst.", "Der andere soll merken, dass du ihn verstanden hast."),
+	],
+	bonus: [
+		choice(
+			"vermittlung",
+			"Zwei Kinder können sich allein nicht einigen. Wer leitet das Gespräch neutral?",
+			"Jemand, der beide Seiten anhört und für keine Partei ergreift",
+			[["Ein Freund, der für eines der Kinder argumentiert", "Für eine Seite zu sprechen ist etwas anderes, als zwischen beiden zu vermitteln."], ["Jemand, der die Schuld schon vorher verteilt", "Wer schon entschieden hat, kann den Streit schwer offen anhören."]],
+			"Eine neutrale Person hört beide Seiten an und ergreift für keine Partei. So können die Kinder selbst eine Lösung suchen.",
+		),
+		bonusTap(
+			"vereinbarung",
+			"Beide Kinder haben erzählt, was sie stört. Welche zwei Schritte führen jetzt zu einer gemeinsamen Vereinbarung?",
+			["Zusammen Lösungen sammeln", "Eine Einigung aufschreiben", "Die Schlichtung allein entscheiden lassen", "Nur den ersten Vorschlag festhalten"],
+			[0, 1],
+			"Die Kinder sammeln zusammen Lösungen und schreiben ihre Einigung auf. Beide müssen mit der Vereinbarung leben können.",
+			"Wer soll am Ende mit der Lösung einverstanden sein? Wie bleibt sie in Erinnerung?",
+		),
+	],
 	jobs: ["Verwandle: „Du störst mich immer bei den Hausaufgaben!“", "Ein Handy fiel hinunter. Wie läuft die Schlichtung ab?"],
 	starts: ["Wenn du …", "Dann fühle ich mich …", "Ich wünsche mir, dass …"],
 	topic: "Du-Botschaft und Ich-Botschaft",
@@ -332,17 +353,27 @@ const agreements: StudioLesson = {
 	],
 	tip: "Welche Regel sagt, was du tun sollst?",
 	slips: ["Was „blöd“ ist, versteht jeder anders.", "Regeln gelten für alle gleich, auch für Klassensprecher."],
-	practice: {
-		1: [
-			tap("zeichen", "Wie ist eine gute Regel? Tippe drei an.", ["klar", "geheim", "für alle gleich", "gemeinsam beschlossen", "möglichst streng"], [0, 2, 3], "Außerdem ist sie positiv formuliert.", "Denk an die vier Zeichen."),
-			choice("aendern", "Eine Klassenregel klappt nicht. Was macht die Klasse?", "Sie ändert die Regel gemeinsam.", [["Sie schafft alle Regeln ab.", "Dann gibt es wieder Durcheinander."], ["Jeder macht seine eigene Regel.", "Regeln gelten für alle gleich."]], "Regeln sind nicht für immer festgeschrieben.", "Wer hat die Regel beschlossen?"),
-		],
-		2: [
-			choice("bus", "„Wer zu spät kommt, muss nachsitzen.“ Der Bus hat oft Verspätung. Was ist das Problem?", "Die Regel bestraft Kinder, die nichts dafür können.", [["Die Regel ist zu lang.", "Die Länge ist kein Problem."], ["Busse dürfen keine Regeln haben.", "Es geht um die Kinder."]], "Eine Folge ist nur fair, wenn man etwas falsch gemacht hat."),
-			choice("besser", "Welche neue Regel ist besser?", "„Wer ohne Grund zu spät kommt, holt das Verpasste nach.“", [["„Wer mit dem Bus fährt, darf immer später kommen.“", "Dann gilt sie nicht für alle gleich."], ["„Kommt halt pünktlicher!“", "Das hilft den Kindern im Bus nicht."]], "Sie ist klar, fair und passt zum Fehler."),
-			tap("wo", "Wo schützen Regeln Schwächere? Tippe zwei an.", ["Autos halten am Zebrastreifen", "Der Stärkste wählt zuerst", "Kleine Kinder dürfen im Bus sitzen"], [0, 2], "Gute Regeln helfen denen, die es schwerer haben."),
-		],
-	},
+	practice: [
+		tap("zeichen", "Wie ist eine gute Regel? Tippe drei an.", ["klar", "geheim", "für alle gleich", "gemeinsam beschlossen", "möglichst streng"], [0, 2, 3], "Außerdem ist sie positiv formuliert.", "Denk an die vier Zeichen."),
+		choice("aendern", "Eine Klassenregel klappt nicht. Was macht die Klasse?", "Sie ändert die Regel gemeinsam.", [["Sie schafft alle Regeln ab.", "Dann gibt es wieder Durcheinander."], ["Jeder macht seine eigene Regel.", "Regeln gelten für alle gleich."]], "Regeln sind nicht für immer festgeschrieben.", "Wer hat die Regel beschlossen?"),
+	],
+	bonus: [
+		choice(
+			"bus",
+			"„Wer zu spät kommt, muss nachsitzen.“ Der Bus hat oft Verspätung. Was ist das Problem?",
+			"Die Regel bestraft Kinder, die nichts dafür können.",
+			[["Die Regel lässt offen, welche Folge droht.", "Die Folge steht genau im Satz. Prüfe, ob sie auch fair ist."], ["Die Regel gilt nur für Kinder im Bus.", "Die Regel nennt alle, die zu spät kommen. Wer konnte die Verspätung verhindern?"]],
+			"Die Regel bestraft Kinder, die nichts dafür können. Kommt der Bus unverschuldet zu spät, ist Nachsitzen dafür unfair.",
+		),
+		bonusTap(
+			"plakat",
+			"Beim Toben zerreißt Ben ein Klassenplakat. Welche zwei Folgen machen gerade diesen Schaden wieder gut?",
+			["Den Tafeldienst übernehmen", "Die Risse zusammenkleben", "Die Pausenregel abschreiben", "Fehlende Teile neu zeichnen"],
+			[1, 3],
+			"Ben kann die Risse zusammenkleben und fehlende Teile neu zeichnen. Beides macht das kaputte Plakat wieder brauchbar.",
+			"Überlege, welche Handlungen direkt am beschädigten Gegenstand helfen.",
+		),
+	],
 	jobs: ["Formuliere drei gute Klassenregeln. Begründe eine.", "Verbessere die Regel: „Wer zu spät kommt, muss nachsitzen.“"],
 	starts: ["Wir …", "Diese Regel ist wichtig, weil …", "Besser wäre …"],
 	topic: "was eine Regel gut macht",
@@ -457,17 +488,27 @@ const voting: StudioLesson = {
 	],
 	tip: "Was könnte passieren, wenn alle deine Stimme sehen?",
 	slips: ["Die Klasse entscheidet, nicht die Lehrkraft.", "Das Ergebnis erfahren alle."],
-	practice: {
-		1: [
-			tap("grund", "Welche drei Wörter beschreiben eine faire Wahl?", ["geheim", "laut", "frei", "gleich", "schnell"], [0, 2, 3], "Geheim, frei und gleich.", "Denk an Lena hinter dem Sichtschutz."),
-			choice("aufgabe", "Was ist eine Aufgabe der Klassensprecherin?", "Sie gibt Wünsche der Klasse weiter.", [["Sie verteilt Noten.", "Das machen die Lehrkräfte."], ["Sie bestimmt allein.", "Sie vertritt die Klasse."]], "Sie vertritt die Interessen der ganzen Klasse.", "Für wen spricht sie?"),
-		],
-		2: [
-			choice("freund", "Kofi wählt immer seine beste Freundin. Was wäre klüger?", "die Person wählen, die die Klasse gut vertritt", [["die Person mit den coolsten Schuhen", "Schuhe helfen der Klasse nicht."], ["gar nicht wählen", "Dann entscheiden nur die anderen."]], "Überlege, wer zuhören und mit Erwachsenen reden kann."),
-			type("stimmen", "24 Kinder wählen. Mira bekommt 13 Stimmen, Kofi den Rest. Wie viele Stimmen hat Kofi?", ["11", "elf"], "24 − 13 = 11"),
-			tap("eigenschaften", "Welche Eigenschaften helfen einer Klassensprecherin? Tippe zwei an.", ["gut zuhören", "am lautesten sein", "sich trauen, mit Erwachsenen zu sprechen", "nur an sich denken"], [0, 2], "Sie ist für alle da, nicht nur für ihre Freunde."),
-		],
-	},
+	practice: [
+		tap("grund", "Welche drei Wörter beschreiben eine faire Wahl?", ["geheim", "laut", "frei", "gleich", "schnell"], [0, 2, 3], "Geheim, frei und gleich.", "Denk an Lena hinter dem Sichtschutz."),
+		choice("aufgabe", "Was ist eine Aufgabe der Klassensprecherin?", "Sie gibt Wünsche der Klasse weiter.", [["Sie verteilt Noten.", "Das machen die Lehrkräfte."], ["Sie bestimmt allein.", "Sie vertritt die Klasse."]], "Sie vertritt die Interessen der ganzen Klasse.", "Für wen spricht sie?"),
+	],
+	bonus: [
+		{ ...bonusType(
+			"wahlbild",
+			"Alle 24 Kinder haben je eine gültige Stimme abgegeben. Das Bild zeigt die erste Zählung. Wie viele Stimmen fehlen in der Liste noch?",
+			["3", "drei", "3 Stimmen", "drei Stimmen"],
+			"Es fehlen 3 Stimmen. In der Liste stehen 9 plus 7 plus 5, also 21 Stimmen. Bis 24 fehlen noch 3.",
+			"Zähle alle drei Ergebnisse zusammen und vergleiche die Summe mit der Zahl der Kinder.",
+		), diagram: votes },
+		bonusTap(
+			"schulwahl",
+			"Die Schule sucht eine Vertretung für alle Klassen. Welche zwei Schritte führen laut Lektion von der Klasse zur Schülervertretung?",
+			["Die Schulleitung ernennt die Schülersprecher.", "Die Lehrkräfte wählen die Klassensprecher.", "Die Klasse wählt ihre Klassensprecher.", "Die Klassensprecherversammlung wählt die Schülersprecher."],
+			[2, 3],
+			"Die Klasse wählt zuerst ihre Klassensprecher. In der Klassensprecherversammlung wählen diese dann die Schülersprecher für die ganze Schule.",
+			"Überlege, wer zuerst die Klasse vertritt und wer danach in der Versammlung abstimmt.",
+		),
+	],
 	jobs: ["Welche Aufgaben haben Klassensprecher?", "Schreibe deine eigene Wahlrede."],
 	starts: ["Eine Klassensprecherin …", "Wichtig ist, dass …", "Ich möchte …"],
 	topic: "eine geheime und faire Wahl",
@@ -560,17 +601,27 @@ const circle: StudioLesson = {
 	],
 	tip: "Wer gibt bei einem Kompromiss etwas nach?",
 	slips: ["Dann ist die andere Seite unzufrieden.", "Ein Kompromiss beendet den Streit gerade."],
-	practice: {
-		1: [
-			choice("protokoll", "Wer schreibt die Beschlüsse auf?", "das Protokoll", [["der Zeitwächter", "Er schaut auf die Uhr."], ["die Leitung", "Sie führt durch das Gespräch."]], "So weiß später jeder, was beschlossen wurde.", "Denk an Kofi mit dem Papier."),
-			tap("regeln", "Tippe drei gute Gesprächsregeln an.", ["Wir lassen andere ausreden.", "Wer laut ist, hat recht.", "Wir melden uns.", "Wir bleiben beim Thema."], [0, 2, 3], "Mit diesen Regeln kommen alle zu Wort.", "Eine Regel davon ist unfair."),
-		],
-		2: [
-			choice("musik", "Die einen wollen in der Pause Musik hören, die anderen Ruhe. Was ist ein Kompromiss?", "Musik gibt es nur in einer Ecke des Hofs.", [["Musik gibt es überall, die Mehrheit will es.", "Hier gibt nur eine Seite nach."], ["Alle gehen nach Hause.", "Das ist keine Lösung für die Pause."]], "Beide Seiten geben etwas nach und bekommen etwas."),
-			choice("vergessen", "Die Klasse beschließt einen Putzplan. Nach zwei Wochen macht keiner mehr mit. Was fehlte?", "Niemand schrieb auf, wer wann dran ist.", [["Der Beschluss war geheim.", "Alle waren dabei."], ["Es gab zu viele Stühle.", "Das hat mit dem Plan nichts zu tun."]], "Ein Beschluss nützt nur, wenn ihr ihn umsetzt."),
-			tap("begruendet", "Welche zwei Sätze begründen eine Meinung?", ["„Tierpark, weil wir Tiere aus dem Unterricht sehen.“", "„Tierpark! Tierpark!“", "„Schwimmbad, denn es ist billiger.“", "„Schwimmbad ist halt toll.“"], [0, 2], "„Weil“ und „denn“ leiten einen Grund ein."),
-		],
-	},
+	practice: [
+		choice("protokoll", "Wer schreibt die Beschlüsse auf?", "das Protokoll", [["der Zeitwächter", "Er schaut auf die Uhr."], ["die Leitung", "Sie führt durch das Gespräch."]], "So weiß später jeder, was beschlossen wurde.", "Denk an Kofi mit dem Papier."),
+		tap("regeln", "Tippe drei gute Gesprächsregeln an.", ["Wir lassen andere ausreden.", "Wer laut ist, hat recht.", "Wir melden uns.", "Wir bleiben beim Thema."], [0, 2, 3], "Mit diesen Regeln kommen alle zu Wort.", "Eine Regel davon ist unfair."),
+	],
+	bonus: [
+		choice(
+			"termin",
+			"Im Protokoll steht „Mia besorgt die Farben.“ Bei der nächsten Sitzung fehlen sie noch. Welche Ergänzung macht den Auftrag zeitlich überprüfbar?",
+			"bis Freitag vor der Pause",
+			[["für unser Klassenplakat", "Das beschreibt den Zweck. Bis wann braucht die Klasse die Farben?"], ["gemeinsam mit Toni", "Ein zweiter Name sagt noch nichts über den Zeitpunkt."]],
+			"„Bis Freitag vor der Pause“ legt eine Frist fest. Wer was erledigt, steht schon im Protokoll. Jetzt lässt sich auch der Termin prüfen.",
+		),
+		bonusTap(
+			"rollen",
+			"Kinder reden durcheinander und die Sitzung dauert schon zu lange. Welche zwei Rollen achten ausdrücklich auf diese beiden Probleme?",
+			["Protokoll", "Gesprächsleitung", "Regelwächter", "Zeitwächter"],
+			[2, 3],
+			"Der Regelwächter erinnert an das Ausredenlassen. Der Zeitwächter achtet darauf, dass der Klassenrat pünktlich endet.",
+			"Unterscheide die Aufsicht über Regeln und Zeit von der Leitung und dem Aufschreiben der Beschlüsse.",
+		),
+	],
 	jobs: ["Nenne vier Gesprächsregeln. Welche ist besonders wichtig?", "Schwimmbad oder Kletterpark? Beschreibe den Weg zum Beschluss."],
 	starts: ["Zuerst …", "Dann stimmen wir …", "Ein Kompromiss wäre …"],
 	topic: "Rollen und Kompromiss im Klassenrat",
@@ -686,17 +737,27 @@ const families: StudioLesson = {
 	],
 	tip: "Eine Patchworkdecke besteht aus vielen Teilen.",
 	slips: ["Das ist eine Ein-Eltern-Familie.", "Das sind drei Generationen unter einem Dach."],
-	practice: {
-		1: [
-			choice("regenbogen", "Was ist eine Regenbogenfamilie?", "Kinder haben zwei Mütter oder zwei Väter.", [["Die Familie hat ein buntes Haus.", "Die Farbe des Hauses ist egal."], ["Oma und Opa wohnen mit im Haus.", "Das sind drei Generationen."]], "Der Regenbogen steht für Vielfalt.", "Schau noch einmal in Haus 4."),
-			tap("wichtig", "Was macht jede gute Familie aus? Tippe zwei an.", ["füreinander sorgen", "ein großes Auto", "einander zuhören", "gleicher Nachname"], [0, 2], "Die Form ist nicht entscheidend.", "Denk an das Bild mit den drei Szenen."),
-		],
-		2: [
-			choice("mehrere", "Zoe lebt mit Mutter und Stiefvater. Am Wochenende ist sie beim Vater. Was stimmt?", "Mutter und Vater bleiben beide ihre Eltern.", [["Der Vater gehört nicht mehr zur Familie.", "Er bleibt ihr Vater."], ["Zoe muss sich entscheiden.", "Kinder dürfen beide gernhaben."]], "Kinder haben ein Recht auf Kontakt zu beiden Eltern, wenn es ihnen guttut."),
-			choice("satz", "Welcher Satz ist respektvoll?", "„Bei dir leben zwei Papas? Erzähl mal!“", [["„Das ist doch keine richtige Familie.“", "Familie ist, wo Menschen füreinander sorgen."], ["„Wer ist denn da die Mama?“", "Die Frage macht sich über die Familie lustig."]], "Freundliches Interesse ist in Ordnung."),
-			tap("ohne", "Welche Form fehlt in den sechs Häusern? Tippe an.", ["Paar ohne Kinder", "Kind mit einem Elternteil", "Kind mit Großeltern im Haus"], [0], "Auch Paare ohne Kinder leben als Gemeinschaft."),
-		],
-	},
+	practice: [
+		choice("regenbogen", "Was ist eine Regenbogenfamilie?", "Kinder haben zwei Mütter oder zwei Väter.", [["Die Familie hat ein buntes Haus.", "Die Farbe des Hauses ist egal."], ["Oma und Opa wohnen mit im Haus.", "Das sind drei Generationen."]], "Der Regenbogen steht für Vielfalt.", "Schau noch einmal in Haus 4."),
+		tap("wichtig", "Was macht jede gute Familie aus? Tippe zwei an.", ["füreinander sorgen", "ein großes Auto", "einander zuhören", "gleicher Nachname"], [0, 2], "Die Form ist nicht entscheidend.", "Denk an das Bild mit den drei Szenen."),
+	],
+	bonus: [
+		choice(
+			"mehrere",
+			"Zoe lebt mit Mutter und Stiefvater. Am Wochenende ist sie beim Vater. Was stimmt?",
+			"Mutter und Vater bleiben beide ihre Eltern.",
+			[["Nur wer im selben Haushalt wohnt, bleibt Elternteil.", "Auch am Wochenende gehört Zoe zur Familie ihres Vaters."], ["Der Stiefvater ersetzt automatisch den Vater.", "Ein neuer Partner ändert nichts daran, wer Zoes Eltern sind."]],
+			"Mutter und Vater bleiben beide ihre Eltern. Die Trennung ändert den Wohnort oder den Alltag, aber nicht diese Beziehung.",
+		),
+		bonusTap(
+			"haushalt",
+			"Nuri lebt mit seiner Mutter, Oma und Opa in einer Wohnung. Welche zwei Aussagen kannst du daraus sicher ableiten?",
+			["Mehrere Generationen wohnen zusammen.", "Seine Eltern sind geschieden.", "Nuri wohnt mit einem Elternteil.", "Die Großeltern übernehmen die ganze Betreuung."],
+			[0, 2],
+			"Nuri wohnt mit einem Elternteil, seiner Mutter. Mit Oma und Opa leben mehrere Generationen zusammen. Über eine Scheidung oder die Betreuung steht dort nichts.",
+			"Unterscheide, wer dort wohnt, von Vermutungen über das Leben der Familie.",
+		),
+	],
 	jobs: ["Beschreibe drei Familienformen. Was haben alle gemeinsam?", "Die Eltern eines Kindes haben sich getrennt, andere lachen. Wie reagierst du?"],
 	starts: ["In einer … lebt …", "Alle Familien …", "Ich würde sagen: …"],
 	topic: "Familien haben viele Formen",
@@ -816,17 +877,27 @@ const shift: StudioLesson = {
 	],
 	tip: "Es ist noch gar nicht so lange her.",
 	slips: ["1949 entstand das Grundgesetz.", "1990 wurde Deutschland wieder eins."],
-	practice: {
-		1: [
-			tap("gruende", "Warum sind Familien heute vielfältiger? Tippe drei an.", ["Gleichberechtigung", "größere Fernseher", "Berufe beider Eltern", "neue Gesetze", "mehr Regen"], [0, 2, 3], "Dazu kommen neue Einstellungen.", "Denk an Gesetzbuch und Koffer."),
-			choice("grundgesetz", "Was steht im Grundgesetz?", "Männer und Frauen sind gleichberechtigt.", [["Mütter bleiben zu Hause.", "Das war früher oft so, steht aber nicht im Grundgesetz."], ["Väter kochen am Abend.", "Das regelt jede Familie selbst."]], "Gleichberechtigung ist ein Grundrecht.", "Es geht um gleiche Rechte."),
-		],
-		2: [
-			choice("umzug", "Familie Yıldız zieht wegen einer neuen Stelle nach Hamburg. Oma bleibt in Augsburg. Welcher Bereich steckt dahinter?", "Arbeit", [["Gesetze", "Niemand muss wegen eines Gesetzes umziehen."], ["Einstellung", "Der Grund ist die neue Stelle."]], "Arbeit verändert, wo und mit wem Familien leben."),
-			choice("quelle", "Du suchst eine aktuelle Zahl zu Alleinerziehenden. Wo schaust du nach?", "beim Statistischen Bundesamt", [["in einem Buch von 1960", "Die Zahl soll aktuell sein."], ["bei einem Freund, der es ungefähr weiß", "Eine Zahl braucht eine sichere Quelle."]], "Schreibe immer das Jahr und die Quelle dazu."),
-			tap("frueher", "Was galt vor einigen Jahrzehnten meist als normal? Tippe zwei an.", ["Der Vater verdient das Geld.", "Zwei Männer heiraten.", "Die Mutter kümmert sich um den Haushalt."], [0, 2], "Dieses Bild hat sich stark verändert."),
-		],
-	},
+	practice: [
+		tap("gruende", "Warum sind Familien heute vielfältiger? Tippe drei an.", ["Gleichberechtigung", "größere Fernseher", "Berufe beider Eltern", "neue Gesetze", "mehr Regen"], [0, 2, 3], "Dazu kommen neue Einstellungen.", "Denk an Gesetzbuch und Koffer."),
+		choice("grundgesetz", "Was steht im Grundgesetz?", "Männer und Frauen sind gleichberechtigt.", [["Mütter bleiben zu Hause.", "Das war früher oft so, steht aber nicht im Grundgesetz."], ["Väter kochen am Abend.", "Das regelt jede Familie selbst."]], "Gleichberechtigung ist ein Grundrecht.", "Es geht um gleiche Rechte."),
+	],
+	bonus: [
+		choice(
+			"quelle",
+			"Du suchst eine aktuelle Zahl zu Alleinerziehenden. Wo schaust du nach?",
+			"beim Statistischen Bundesamt",
+			[["in den Ergebnissen der letzten Klassenumfrage", "Eine Klasse steht nicht für alle Familien in Deutschland."], ["in der Erinnerung einer früheren Generation", "Ein persönlicher Bericht erzählt von früher. Er liefert keine aktuelle Statistik."]],
+			"Beim Statistischen Bundesamt findest du aktuelle Zahlen für ganz Deutschland. Einzelne Erinnerungen oder eine Klassenumfrage reichen dafür nicht.",
+		),
+		bonusTap(
+			"umzugsplan",
+			"Beide Eltern arbeiten bis nachmittags. Wegen einer neuen Stelle zieht die Familie weit weg von den Großeltern. Welche zwei Folgen lassen sich aus dem Text ableiten?",
+			["Die Großeltern holen das Kind wie bisher täglich ab.", "Der Weg zu den Großeltern wird länger.", "Betreuung am Nachmittag kann nötig werden.", "Ein Elternteil muss den Beruf aufgeben."],
+			[1, 2],
+			"Der Umzug verlängert den Weg zu den Großeltern. Weil beide Eltern arbeiten, kann eine Betreuung am Nachmittag helfen, etwa in der Ganztagsschule.",
+			"Prüfe getrennt, was sich durch die Entfernung und was sich durch die Arbeitszeiten ändert.",
+		),
+	],
 	jobs: ["Nenne drei Ursachen für den Wandel. Erkläre eine.", "Suche beim Statistischen Bundesamt eine Zahl zu Familien. Erkläre sie."],
 	starts: ["Früher war …", "Heute …", "Ein Grund dafür ist …"],
 	topic: "Familie um 1960 und heute",
@@ -924,17 +995,27 @@ const inclusion: StudioLesson = {
 	],
 	tip: "Wer weiß am besten, was die Mitschülerin braucht?",
 	slips: ["Das ist übergriffig. Vielleicht will sie allein fahren.", "Sprich direkt mit ihr."],
-	practice: {
-		1: [
-			choice("inklusion", "Was heißt Inklusion?", "Alle gehören von Anfang an dazu.", [["Jeder bleibt für sich.", "Es geht ums Mitmachen."], ["Nur manche dürfen mitmachen.", "Dann wären andere ausgeschlossen."]], "Dafür baut man Barrieren ab.", "Denk an die Schule nach dem Umbau."),
-			tap("barrieren", "Welche zwei Dinge sind Barrieren für Mira im Rollstuhl?", ["hohe Bordsteinkante", "breite Tür", "Treppe ohne Aufzug", "Rampe"], [0, 2], "Stufen halten Räder auf.", "Wo kommen Räder nicht weiter?"),
-		],
-		2: [
-			choice("kino", "Lena möchte ins Kino. Welche Hilfe baut für sie eine Barriere ab?", "Untertitel auf der Leinwand", [["eine Rampe", "Die hilft Menschen mit Rollstuhl."], ["ein weicherer Sitz", "Lena hört schlecht, sie sitzt nicht schlecht."]], "Jede Barriere braucht ihre passende Lösung."),
-			choice("hilfe", "Ein blinder Mann steht an der Ampel. Was tust du zuerst?", "ihn ansprechen und fragen, ob er Hilfe möchte", [["ihn am Arm über die Straße ziehen", "Ungefragt anfassen macht Angst."], ["laut über ihn reden", "Sprich mit ihm, nicht über ihn."]], "Er entscheidet selbst, ob er Hilfe braucht."),
-			tap("rampe", "Wem hilft eine Rampe noch? Tippe zwei an.", ["Eltern mit Kinderwagen", "nur Mira", "Menschen mit schwerem Koffer"], [0, 2], "Was Barrieren abbaut, nützt oft vielen."),
-		],
-	},
+	practice: [
+		choice("inklusion", "Was heißt Inklusion?", "Alle gehören von Anfang an dazu.", [["Jeder bleibt für sich.", "Es geht ums Mitmachen."], ["Nur manche dürfen mitmachen.", "Dann wären andere ausgeschlossen."]], "Dafür baut man Barrieren ab.", "Denk an die Schule nach dem Umbau."),
+		tap("barrieren", "Welche zwei Dinge sind Barrieren für Mira im Rollstuhl?", ["hohe Bordsteinkante", "breite Tür", "Treppe ohne Aufzug", "Rampe"], [0, 2], "Stufen halten Räder auf.", "Wo kommen Räder nicht weiter?"),
+	],
+	bonus: [
+		choice(
+			"durchsage",
+			"Die Durchsage zum Raumwechsel erreicht ein gehörloses Kind nicht. Wie kann es den neuen Raum gleichzeitig mit den anderen selbst erfahren?",
+			"Den Raum zur selben Zeit auf einem Bildschirm anzeigen",
+			[["Die Durchsage noch einmal lauter abspielen", "Die Information kommt wieder nur als Ton an."], ["Den Raum später im Klassenheft eintragen", "Ein Eintrag wäre lesbar. Wann braucht das Kind die Nachricht?"]],
+			"Ein Bildschirm zeigt den Raum zur selben Zeit als Text. Das Kind kann ihn selbst lesen, auch wenn es die Durchsage nicht hört.",
+		),
+		bonusTap(
+			"projekt",
+			"Eine Gruppe plant einen Film mit einem gehörlosen Mitschüler. Welche zwei Entscheidungen ermöglichen ihm, von Anfang an mitzuarbeiten?",
+			["Die Aufgaben nur in Sprachnachrichten verteilen", "Ihn direkt nach seiner Wunschaufgabe fragen", "Seine Begleitung für ihn entscheiden lassen", "Absprachen auch schriftlich festhalten"],
+			[1, 3],
+			"Die Gruppe fragt ihn direkt nach seiner Wunschaufgabe. Schriftliche Absprachen kann er selbst lesen. So kann er mitentscheiden und mitarbeiten.",
+			"Wer soll über die Aufgabe entscheiden und wie erreichen ihn die Absprachen?",
+		),
+	],
 	jobs: ["Was ist eine Barriere und wie baut man sie ab?", "Plant ein Theaterstück, bei dem alle mitmachen können."],
 	starts: ["Eine Barriere ist …", "Zum Beispiel …", "Damit alle mitmachen können, …"],
 	topic: "eine Schule ohne Barrieren",

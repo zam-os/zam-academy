@@ -2,7 +2,7 @@
 // democracy and the legacy of the Greeks.
 import { assembly, deciders, legacy, shards, society, twoKinds, work } from "../scenes/athens";
 import type { StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mixer, place, spot, talk, tap, tune, type } from "./make";
 
 const daily: StudioLesson = {
 	id: "gpg5-aegypten-alltag",
@@ -118,17 +118,27 @@ const daily: StudioLesson = {
 	],
 	tip: "Was konnte ein Schreiber, was fast niemand konnte?",
 	slips: ["Schwere Feldarbeit mussten sie gerade nicht machen.", "Schreiber wurde man durch Lernen."],
-	practice: {
-		1: [
-			tap("merkmale", "Tippe drei Merkmale einer Hochkultur an.", ["Schrift", "nur ein Beruf", "große Bauwerke", "Leben im Zelt", "Staat mit Herrscher"], [0, 2, 4], "Dazu kommen Städte, Religion und viele Berufe.", "Denk an Pharao, Papyrus und Pyramide."),
-			choice("lohn", "Womit wurden die Arbeiter auf der Baustelle bezahlt?", "mit Brot, Bier und Kleidung", [["mit Euro", "Den Euro gibt es erst seit wenigen Jahren."], ["gar nicht", "Die Arbeiter bekamen Lohn."]], "Lohn gab es in Dingen, die man brauchte.", "Was braucht man jeden Tag?"),
-		],
-		2: [
-			choice("jaeger", "Waren die Jäger und Sammler der Altsteinzeit eine Hochkultur?", "Nein, sie hatten keine Städte, keine Schrift und keinen Staat.", [["Ja, sie hatten schließlich Feuer.", "Feuer ist kein Merkmal einer Hochkultur."], ["Ja, sie hatten einen Pharao.", "Den Pharao gab es nur in Ägypten."]], "Prüfe immer die Merkmale."),
-			choice("flut", "Warum arbeiteten Bauern gerade in der Flutzeit auf Baustellen?", "Ihre Felder standen unter Wasser.", [["Dann war es am kühlsten.", "Die Flut kam im Sommer."], ["Dann brauchten sie kein Essen.", "Sie bekamen sogar Brot als Lohn."]], "Auf dem Feld gab es in dieser Zeit nichts zu tun."),
-			tap("frauen", "Was konnten Frauen im alten Ägypten? Tippe zwei an.", ["Besitz haben", "nur zu Hause bleiben", "vor Gericht gehen"], [0, 2], "Sie konnten auch Verträge schließen."),
-		],
-	},
+	practice: [
+		tap("merkmale", "Tippe drei Merkmale einer Hochkultur an.", ["Schrift", "nur ein Beruf", "große Bauwerke", "Leben im Zelt", "Staat mit Herrscher"], [0, 2, 4], "Dazu kommen Städte, Religion und viele Berufe.", "Denk an Pharao, Papyrus und Pyramide."),
+		choice("lohn", "Womit wurden die Arbeiter auf der Baustelle bezahlt?", "mit Brot, Bier und Kleidung", [["mit Euro", "Den Euro gibt es erst seit wenigen Jahren."], ["gar nicht", "Die Arbeiter bekamen Lohn."]], "Lohn gab es in Dingen, die man brauchte.", "Was braucht man jeden Tag?"),
+	],
+	bonus: [
+		choice(
+			"feldpause",
+			"Auf einer Baustelle arbeiten plötzlich viele Bauern. Gleichzeitig steht das Wasser hoch auf ihren Feldern. Was erklärt den Wechsel am besten?",
+			"Während der Flut konnten sie die Felder kaum bearbeiten.",
+			[["Die Bauern hatten gerade mit der Aussaat im Wasser begonnen.", "Überlege, ob man gleichzeitig auf dem Feld und auf der Baustelle arbeiten kann."], ["Die Arbeit am Bau ersetzte von jetzt an dauerhaft den Ackerbau.", "Was geschah, wenn das Wasser wieder zurückging?"]],
+			"Während der Flut standen die Felder unter Wasser. Die Bauern konnten sie dann kaum bearbeiten und halfen in dieser Zeit auf Baustellen.",
+		),
+		bonusTap(
+			"erntebuch",
+			"Im Büro liegen Listen mit Erntemengen und Abgaben. Welche zwei Arbeiten erklären, warum man dort Schreiber brauchte?",
+			["Den Tempel mit Bildern schmücken", "Den Acker am Nil bestellen", "Die Ernte zählen", "Den Anteil für den Pharao berechnen"],
+			[2, 3],
+			"Schreiber zählten die Ernte und berechneten daraus den Anteil für den Pharao. Sie hielten die Ergebnisse in Listen fest.",
+			"Welche Tätigkeiten führen direkt zu den Zahlen in den Listen?",
+		),
+	],
 	jobs: ["Vergleiche Bauer und Schreiber.", "Warum war Ägypten eine Hochkultur?"],
 	starts: ["Der Bauer arbeitete …", "Der Schreiber dagegen …", "Angesehener war …"],
 	topic: "Berufe und Hochkultur",
@@ -226,17 +236,27 @@ const ladder: StudioLesson = {
 	],
 	tip: "Welche Stufe ist die breiteste?",
 	slips: ["Priester gab es nur wenige.", "Nur wenige Menschen konnten schreiben."],
-	practice: {
-		1: [
-			choice("spitze", "Wer stand an der Spitze?", "der Pharao", [["der Wesir", "Er verwaltete das Land für jemanden über ihm."], ["der Schreiber", "Schreiber standen in der Mitte."]], "Der Pharao war oberster Herrscher.", "Er galt als Sohn des Sonnengottes."),
-			tap("breite", "Was zeigt die Breite einer Stufe?", ["wie viele Menschen dazugehören", "wie reich sie sind", "wie alt sie sind"], [0], "Unten ist die Pyramide breit: Dort sind die meisten Menschen.", "Vergleiche die Punkte bei Pharao und Bauern."),
-		],
-		2: [
-			choice("aufstieg", "Der Sohn eines Bauern lernt Hieroglyphen. Was passiert mit seiner Stellung?", "Er kann aufsteigen.", [["Er wird Pharao.", "Pharao wurde man meist durch Geburt."], ["Er wird Sklave.", "Schreiben zu können brachte Ansehen."]], "Einzelne konnten aufsteigen. Die Pyramide ist nur ein Modell."),
-			choice("abgaben", "Was wäre passiert, wenn die Bauern keine Abgaben mehr geliefert hätten?", "Alle Gruppen über ihnen hätten nichts zu essen gehabt.", [["Nichts, die anderen hatten eigene Felder.", "Schreiber und Priester pflügten nicht selbst."], ["Der Nil wäre ausgetrocknet.", "Der Fluss hängt nicht von Abgaben ab."]], "Die Bauern trugen die ganze Pyramide."),
-			tap("wenig", "Welche zwei Gruppen hatten am wenigsten Macht?", ["Bauern", "Beamte", "Sklaven und Unfreie", "Priester"], [0, 2], "Bauern waren viele, Sklaven waren eine kleine Gruppe."),
-		],
-	},
+	practice: [
+		choice("spitze", "Wer stand an der Spitze?", "der Pharao", [["der Wesir", "Er verwaltete das Land für jemanden über ihm."], ["der Schreiber", "Schreiber standen in der Mitte."]], "Der Pharao war oberster Herrscher.", "Er galt als Sohn des Sonnengottes."),
+		tap("breite", "Was zeigt die Breite einer Stufe?", ["wie viele Menschen dazugehören", "wie reich sie sind", "wie alt sie sind"], [0], "Unten ist die Pyramide breit: Dort sind die meisten Menschen.", "Vergleiche die Punkte bei Pharao und Bauern."),
+	],
+	bonus: [
+		choice(
+			"aufstieg",
+			"Der Sohn eines Bauern lernt Hieroglyphen. Was passiert mit seiner Stellung?",
+			"Er kann aufsteigen.",
+			[["Seine Stellung bleibt durch den Beruf des Vaters festgelegt.", "Die Pyramide zeigt Gruppen. Sie legt den Weg eines einzelnen Menschen nicht fest."], ["Er bekommt damit das Amt des Wesirs.", "Die Schule bildet zunächst für eine bestimmte Arbeit in der Verwaltung aus."]],
+			"Er kann als Schreiber aufsteigen. Schreiber arbeiteten in der Verwaltung und standen in der Pyramide höher als Bauern.",
+		),
+		bonusTap(
+			"verwalten",
+			"Der Pharao braucht Hilfe beim Verwalten des Landes. Wem gibt er die Leitung und wer erledigt Schreibarbeiten? Wähle zwei Gruppen oder Ämter.",
+			["Wesir", "Soldaten", "Schreiber", "Händler"],
+			[0, 2],
+			"Der Wesir leitet für den Pharao die Verwaltung des Landes. Schreiber erledigen dort die Schreibarbeiten.",
+			"Suche den Stellvertreter des Pharaos und die Menschen, die in seiner Verwaltung schreiben.",
+		),
+	],
 	jobs: ["Wer hatte viel Macht und wer wenig?", "„Ohne Bauern stürzt die Pyramide ein.“ Erkläre."],
 	starts: ["Ganz oben stand …", "Darunter kamen …", "Die größte Gruppe waren …"],
 	topic: "oben Macht, unten Menschen",
@@ -328,17 +348,27 @@ const gathering: StudioLesson = {
 	],
 	tip: "Wer blieb im Bild am Ende in Farbe übrig?",
 	slips: ["Die meisten Menschen in Athen waren ausgeschlossen.", "Der Rat bereitete die Beschlüsse nur vor."],
-	practice: {
-		1: [
-			choice("scherben", "Was geschah beim Scherbengericht?", "Ein zu mächtiger Politiker wurde für zehn Jahre verbannt.", [["Alte Töpfe wurden verkauft.", "Auf den Scherben standen Namen."], ["Die Bürger kochten zusammen.", "Mit Essen hat es nichts zu tun."]], "So schützte sich Athen vor einem Alleinherrscher.", "Denk an den Mann mit dem Bündel."),
-			tap("aufgaben", "Worüber entschied die Volksversammlung? Tippe zwei an.", ["Gesetze", "das Wetter", "Krieg und Frieden", "die Nilflut"], [0, 2], "Sie wählte auch die Heerführer.", "Worüber kann man abstimmen?"),
-		],
-		2: [
-			choice("frau", "Eine Frau aus einer alten Athener Familie möchte über einen Krieg mitentscheiden. Was antwortet man ihr damals?", "Frauen dürfen nicht abstimmen.", [["Ja, denn du kommst aus Athen.", "Die Herkunft reichte für Frauen nicht."], ["Ja, wenn du 18 bist.", "Diese Regel gilt heute in Deutschland."]], "Frauen waren in Athen ausgeschlossen."),
-			choice("mehrheit", "Bei einer Abstimmung heben 2100 Bürger die Hand für ein Gesetz und 1900 dagegen. Was gilt?", "Das Gesetz ist beschlossen.", [["Das Gesetz ist abgelehnt.", "Vergleiche beide Zahlen."], ["Der Rat entscheidet neu.", "Der Rat bereitet nur vor."]], "Es entscheidet die Mehrheit."),
-			tap("schutz", "Wovor sollte das Scherbengericht schützen?", ["vor zu viel Regen", "vor der Herrschaft eines Einzelnen", "vor leeren Töpfen"], [1], "Niemand sollte zu mächtig werden."),
-		],
-	},
+	practice: [
+		choice("scherben", "Was geschah beim Scherbengericht?", "Ein zu mächtiger Politiker wurde für zehn Jahre verbannt.", [["Alte Töpfe wurden verkauft.", "Auf den Scherben standen Namen."], ["Die Bürger kochten zusammen.", "Mit Essen hat es nichts zu tun."]], "So schützte sich Athen vor einem Alleinherrscher.", "Denk an den Mann mit dem Bündel."),
+		tap("aufgaben", "Worüber entschied die Volksversammlung? Tippe zwei an.", ["Gesetze", "das Wetter", "Krieg und Frieden", "die Nilflut"], [0, 2], "Sie wählte auch die Heerführer.", "Worüber kann man abstimmen?"),
+	],
+	bonus: [
+		choice(
+			"mehrheit",
+			"Bei einer Abstimmung heben 2100 Bürger die Hand für ein Gesetz und 1900 dagegen. Was gilt?",
+			"Das Gesetz ist beschlossen.",
+			[["Der Rat der 500 entscheidet nun endgültig.", "Der Rat bereitet die Beschlüsse vor. Wer stimmt darüber ab?"], ["Es fehlen Stimmen bis zur Grenze von 6000.", "Die Zahl 6000 gehört zum Scherbengericht. Hier geht es um ein Gesetz."]],
+			"Das Gesetz ist beschlossen. Mit 2100 gegen 1900 Stimmen hat es die Mehrheit der abgegebenen Stimmen.",
+		),
+		bonusTap(
+			"ratsarbeit",
+			"Ein Bürger wird in den Rat der 500 aufgenommen. Welche zwei Einträge passen in seinen Bericht über dieses Amt?",
+			["Das Los hat mich bestimmt.", "Wir bereiten Beschlüsse vor.", "Die Heerführer haben mich ernannt.", "Wir beschließen allein alle Gesetze."],
+			[0, 1],
+			"Das Los bestimmte die 500 Bürger im Rat. Sie bereiteten Beschlüsse vor. Über Gesetze stimmte die Volksversammlung ab.",
+			"Trenne die Auswahl der Ratsmitglieder von der Abstimmung in der Volksversammlung.",
+		),
+	],
 	jobs: ["Wer durfte mitbestimmen und worüber?", "Wovor schützte das Scherbengericht?"],
 	starts: ["Teilnehmen durften …", "Ausgeschlossen waren …", "Die Versammlung entschied über …"],
 	topic: "wer in Athen abstimmen durfte",
@@ -456,17 +486,27 @@ const democracy: StudioLesson = {
 	],
 	tip: "„Dēmos“ ist das Volk. Was macht es?",
 	slips: ["Die Herrschaft eines Königs heißt Monarchie.", "Geld kommt im Wort nicht vor."],
-	practice: {
-		1: [
-			choice("direkt", "Was bedeutet „direkte Demokratie“?", "Bürger stimmen selbst über Gesetze ab.", [["Ein König entscheidet schnell.", "Dann hätte das Volk nichts zu sagen."], ["Abgeordnete entscheiden für alle.", "Das heißt repräsentative Demokratie."]], "So war es in der Volksversammlung.", "Denk an die erhobenen Hände."),
-			type("alter", "Ab wie viel Jahren darf man in Deutschland den Bundestag wählen?", ["18", "achtzehn", "ab 18"], "Ab 18 Jahren.", "Dann ist man volljährig."),
-		],
-		2: [
-			choice("klasse", "Eure Klasse stimmt selbst ab, wohin der Ausflug geht. Welcher Form ähnelt das?", "der direkten Demokratie", [["der repräsentativen Demokratie", "Dann würden gewählte Vertreter entscheiden."], ["der Herrschaft des Pharaos", "Dann würde einer allein entscheiden."]], "Alle Betroffenen entscheiden selbst."),
-			tap("vertreter", "Wer entscheidet für andere, weil er gewählt wurde? Tippe zwei an.", ["Abgeordnete im Bundestag", "Bürger auf der Pnyx", "Klassensprecherin", "Pharao"], [0, 2], "Gewählte vertreten andere. Das ist repräsentativ."),
-			choice("urteil", "Welcher Satz ist ein faires Urteil über Athen?", "Athen war ein wichtiger Anfang, aber viele durften nicht mitbestimmen.", [["In Athen war alles perfekt.", "Denk an Frauen und Sklaven."], ["Athen hatte mit Demokratie nichts zu tun.", "Sogar das Wort kommt von dort."]], "Ein faires Urteil nennt beide Seiten."),
-		],
-	},
+	practice: [
+		choice("direkt", "Was bedeutet „direkte Demokratie“?", "Bürger stimmen selbst über Gesetze ab.", [["Ein König entscheidet schnell.", "Dann hätte das Volk nichts zu sagen."], ["Abgeordnete entscheiden für alle.", "Das heißt repräsentative Demokratie."]], "So war es in der Volksversammlung.", "Denk an die erhobenen Hände."),
+		type("alter", "Ab wie viel Jahren darf man in Deutschland den Bundestag wählen?", ["18", "achtzehn", "ab 18"], "Ab 18 Jahren.", "Dann ist man volljährig."),
+	],
+	bonus: [
+		choice(
+			"abgeordnete",
+			"Samira wählt mit ihrer Klasse zwei Kinder. Diese entscheiden für die Klasse im Schulforum. Welchem Teil der Demokratie in Deutschland ähnelt das?",
+			"Die Gewählten entscheiden für andere.",
+			[["Alle stimmen selbst über jeden Vorschlag ab.", "Wer trifft nach der Wahl die Entscheidung im Forum?"], ["Das Los verteilt die Ämter unter allen.", "Wie kamen die beiden Kinder ins Schulforum?"]],
+			"Die Gewählten entscheiden für andere. Ähnlich wählen die Menschen in Deutschland Abgeordnete, die für sie Gesetze beschließen.",
+		),
+		bonusTap(
+			"abwaegen",
+			"Welche zwei Beobachtungen stützen das Urteil „Athen war ein Fortschritt, aber viele blieben ausgeschlossen“?",
+			["Auch einfache Bürger konnten Ämter erhalten.", "Nur ein Herrscher bestimmte die Gesetze.", "Frauen durften nicht mitentscheiden.", "Zugezogene hatten dieselben Rechte wie Bürger."],
+			[0, 2],
+			"Durch das Los konnten auch einfache Bürger Ämter erhalten. Frauen blieben dagegen von den Entscheidungen ausgeschlossen. Das zeigt Fortschritt und Grenze zugleich.",
+			"Suche je ein Beispiel für neue Möglichkeiten und für Menschen ohne Stimmrecht.",
+		),
+	],
 	jobs: ["Vergleiche Athen und Deutschland heute.", "War Athen schon eine Demokratie? Urteile."],
 	starts: ["In Athen durften …", "Heute dürfen …", "Gemeinsam ist …"],
 	topic: "Herrschaft des Volkes damals und heute",
@@ -571,17 +611,27 @@ const heritage: StudioLesson = {
 	],
 	tip: "Wie hieß der Stadtstaat auf Griechisch?",
 	slips: ["„Polizei“ hat zwar denselben Ursprung, ist aber nicht die Quelle.", "„Populus“ ist Latein, nicht Griechisch."],
-	practice: {
-		1: [
-			choice("zeus", "Zu wessen Ehren fanden die ersten Olympischen Spiele statt?", "für den Gott Zeus", [["für den Pharao", "Der herrschte in Ägypten."], ["für Kaiser Trajan", "Er lebte viel später in Rom."]], "Zeus war der höchste Gott der Griechen.", "Es war ein griechischer Gott."),
-			type("jahr", "Seit welchem Jahr v. Chr. gab es die Olympischen Spiele?", ["776", "776 v. Chr.", "seit 776"], "Seit 776 v. Chr.", "Es war mehr als 700 Jahre vor Christus."),
-		],
-		2: [
-			tap("alltag", "Aylin sammelt griechische Spuren in ihrem Alltag. Tippe drei an.", ["Theater-AG", "Kuckucksuhr", "Bundesjugendspiele mit Weitsprung", "Buchstaben Alpha und Beta", "Brezel"], [0, 2, 3], "Theater, Sportfeste und das Alphabet haben griechische Wurzeln."),
-			choice("rathaus", "Warum haben manche Rathäuser vorne Säulen?", "Die Baumeister nahmen griechische Tempel als Vorbild.", [["Weil dort Götter wohnen.", "Im Rathaus arbeitet die Verwaltung."], ["Damit es nicht hineinregnet.", "Dafür reicht ein Dach."]], "Säulen erinnern an griechische Tempel."),
-			choice("polis", "„Politik betrifft nur Politiker.“ Was würden die alten Griechen antworten?", "Politik geht alle in der Gemeinschaft an.", [["Stimmt, nur der König entscheidet.", "In Athen gab es keinen König mehr."], ["Politik ist ein Sport.", "Sport gab es in Olympia."]], "Polis hieß die Gemeinschaft der Bürger."),
-		],
-	},
+	practice: [
+		choice("zeus", "Zu wessen Ehren fanden die ersten Olympischen Spiele statt?", "für den Gott Zeus", [["für den Pharao", "Der herrschte in Ägypten."], ["für Kaiser Trajan", "Er lebte viel später in Rom."]], "Zeus war der höchste Gott der Griechen.", "Es war ein griechischer Gott."),
+		type("jahr", "Seit welchem Jahr v. Chr. gab es die Olympischen Spiele?", ["776", "776 v. Chr.", "seit 776"], "Seit 776 v. Chr.", "Es war mehr als 700 Jahre vor Christus."),
+	],
+	bonus: [
+		bonusTap(
+			"programm",
+			"Die Klasse plant eine Woche zum politischen Erbe Athens. Welche zwei Aktionen passen dazu und nicht zum Theater oder Sport?",
+			["Eine Komödie aufführen", "Ein Amt auslosen", "Mit Mehrheit abstimmen", "Einen Wettkampf veranstalten"],
+			[1, 2],
+			"Ein Amt auslosen und mit Mehrheit abstimmen sind politische Verfahren. So verteilten Athener Ämter und entschieden gemeinsam über ihre Stadt.",
+			"Welche Aktionen regeln, wer etwas übernimmt oder wie eine Gruppe entscheidet?",
+		),
+		bonusType(
+			"buchstaben",
+			"Auf dem Umschlag eines Sprachhefts stehen Alpha und Beta. Welches Wort kann die Klasse aus diesen beiden Namen herleiten?",
+			["Alphabet", "das Alphabet"],
+			"Alphabet kommt von Alpha und Beta, den ersten beiden Buchstaben des griechischen Alphabets.",
+			"Sprich die beiden Namen ohne Pause hintereinander.",
+		),
+	],
 	jobs: ["Nenne drei Dinge, die von den Griechen stammen.", "Suche griechische Spuren in deinem Alltag."],
 	starts: ["Von den Griechen stammt …", "Das Wort … kommt von …", "Heute …"],
 	topic: "griechische Spuren in unserer Stadt",
