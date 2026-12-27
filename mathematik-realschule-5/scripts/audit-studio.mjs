@@ -104,9 +104,24 @@ function look(width) {
 				d.top < box.bottom - 1 &&
 				d.bottom > box.top + 1,
 		);
-	for (const e of step.querySelectorAll(".row-note, .tip"))
-		if (visible(e) && cover(e.getBoundingClientRect()))
-			result.covered.push(e.textContent.trim().slice(0, 30));
+	// Every box with a colour or a border of its own, and every picture.
+	const painted = (e) => {
+		const style = getComputedStyle(e);
+		return (
+			e.matches("svg") ||
+			parse(style.backgroundColor).alpha > 0 ||
+			["Top", "Right", "Bottom", "Left"].some(
+				(side) => Number.parseFloat(style[`border${side}Width`]) > 0,
+			)
+		);
+	};
+	for (const e of step.querySelectorAll(
+		":not(svg *, .dots, .dots *, .build-site, .build-site *, :has(.dots, .build-site))",
+	))
+		if (visible(e) && painted(e) && cover(e.getBoundingClientRect()))
+			result.covered.push(
+				`box ${e.className?.baseVal ?? (e.className || e.localName)}`,
+			);
 	for (let node = walker.nextNode(); node; node = walker.nextNode()) {
 		const text = node.textContent.trim();
 		const parent = node.parentElement;
@@ -196,6 +211,13 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 			deviceScaleFactor: 1,
 			mobile: width === 320,
 		});
+		// The app keeps an opened solution until it is loaded again. Without the
+		// stored attempts every view gets the same tasks.
+		await evaluate("localStorage.clear()");
+		await send("Page.navigate", { url: base });
+		await evaluate(
+			"new Promise(r=>document.readyState==='complete'?r():addEventListener('load',()=>r()))",
+		);
 		await evaluate(
 			`document.documentElement.dataset.theme=${JSON.stringify(theme)};document.documentElement.dataset.motion='calm'`,
 		);
@@ -211,22 +233,33 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 						await evaluate(
 							`document.querySelectorAll('#step [data-page]')[${page}].click()`,
 						);
-					const seen = await evaluate(`(${look})(${width})`);
-					rows.push({ theme, width, id, step, page, ...seen });
-					// Pictures for the reviewer: desktop light and phone dark.
-					if ((width === 1280) === (theme === "light"))
-						await shot(`studio-${theme}-${width}-${id}-${step}-${page}`);
+					// The five tasks are looked at twice: open and with the solution.
+					const task = step === "practice" && page > 0;
+					for (const state of task ? ["", "-solution"] : [""]) {
+						if (state)
+							await evaluate("document.querySelector('#show-way').click()");
+						const seen = await evaluate(`(${look})(${width})`);
+						rows.push({ theme, width, id, step, page, state, ...seen });
+						// Pictures for the reviewer: desktop light and phone dark.
+						if ((width === 1280) === (theme === "light"))
+							await shot(
+								`studio-${theme}-${width}-${id}-${step}-${page}${state}`,
+							);
+					}
 				}
 			}
 		}
 	}
 	await evaluate("delete document.documentElement.dataset.motion");
 	const where = (r) =>
-		`${r.theme} ${r.width}px ${r.id} ${r.step} ${r.page + 1}`;
+		`${r.theme} ${r.width}px ${r.id} ${r.step} ${r.page + 1}${r.state}`;
 	const problems = rows.flatMap((r) => [
 		...(r.overflow ? [`${where(r)}: scrolls sideways`] : []),
 		...(r.broken ? [`${where(r)}: broken text`] : []),
-		...(r.words > LIMITS.wordsAtOnce ? [`${where(r)}: ${r.words} words`] : []),
+		// A solution comes only when asked for, so it may be longer.
+		...(r.words > LIMITS.wordsAtOnce && !r.state
+			? [`${where(r)}: ${r.words} words`]
+			: []),
 		...(r.step === "discover" && r.before > LIMITS.wordsBeforeAction
 			? [`${where(r)}: ${r.before} words before the first action`]
 			: []),
@@ -241,7 +274,7 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 		mean: Math.round(list.reduce((s, r) => s + pick(r), 0) / list.length),
 		max: Math.max(...list.map(pick)),
 	});
-	const desk = rows.filter((r) => r.width === rows[0].width);
+	const desk = rows.filter((r) => r.width === rows[0].width && !r.state);
 	return {
 		problems: [...new Set(problems)],
 		summary: {

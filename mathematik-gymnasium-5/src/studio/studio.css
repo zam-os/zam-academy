@@ -1103,7 +1103,9 @@ main:has(.studio) {
 	min-height: 3rem;
 	font-size: 1rem;
 }
+/* Below the picture of the building: a long solution needs the full width. */
 .worked {
+	clear: both;
 	margin-top: 1rem;
 	padding: 0.8rem 1.1rem;
 	border-left: 5px solid var(--gold);
