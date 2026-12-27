@@ -120,6 +120,14 @@ async function stageColours() {
 	);
 }
 
+/** Text 1 opens with the last step, the voluntary text 2 on its second page. */
+async function openText(base, lesson, text) {
+	await go(`${base}#lesson=${lesson.id}&step=show`, lesson.title);
+	await evaluate(
+		`document.querySelector('#step [data-page="${text - 1}"]').click()`,
+	);
+}
+
 // "lessons" and "studio" can run at the same time in two browsers.
 const part = process.env.BROWSER_QA_PART ?? "all";
 const report = [];
@@ -173,18 +181,14 @@ if (part !== "studio") {
 		}
 		themeColours[theme] = colours.map((c) => c.icon);
 		await shot(`${theme}-path`);
-		for (const level of [1, 2]) {
+		for (const text of [1, 2]) {
 			for (const lesson of lessons) {
-				await go(
-					`${base}#lesson=${lesson.id}&level=${level}&step=show`,
-					lesson.title,
-				);
+				await openText(base, lesson, text);
 				const content = await evaluate(
-					`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,level:document.querySelector('#level').value,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
+					`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
 				);
 				assert.equal(content.title, lesson.title);
-				assert.equal(content.task, lesson.tasks[level].prompt);
-				assert.equal(content.level, String(level));
+				assert.equal(content.task, lesson.tasks[text].prompt);
 				assert.equal(content.theme, theme);
 				assert.ok(!/NaN|undefined/.test(content.text));
 				assert.equal(content.overflow, false);
@@ -192,13 +196,13 @@ if (part !== "studio") {
 				// Inspect the actual rendered model too: script text alone would also
 				// be present in a broken single-file build.
 				await evaluate(
-					`{const draft=document.querySelector('#draft');draft.value=${JSON.stringify(lesson.tasks[level].model)};draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();}`,
+					`{const draft=document.querySelector('#draft');draft.value=${JSON.stringify(lesson.tasks[text].model)};draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();}`,
 				);
 				assert.equal(
 					await evaluate(
 						"document.querySelector('.model-answer .material')?.textContent",
 					),
-					lesson.tasks[level].model,
+					lesson.tasks[text].model,
 				);
 				assert.equal(
 					await evaluate("document.querySelectorAll('.criterion').length"),
@@ -208,11 +212,11 @@ if (part !== "studio") {
 					await evaluate("document.documentElement.scrollWidth>innerWidth"),
 					false,
 				);
-				await shot(`${theme}-l${level}-${lesson.id}`);
+				await shot(`${theme}-text${text}-${lesson.id}`);
 				states++;
 			}
 			console.log(
-				`${theme}, Level ${level}, ${lessons.length} rendered lessons checked`,
+				`${theme}, text ${text}, ${lessons.length} rendered lessons checked`,
 			);
 		}
 		await go(`${base}#view=reference`, "Quellen & Praxis");
@@ -243,10 +247,10 @@ if (part !== "studio") {
 		themeColours.light,
 	);
 	await send("Emulation.setEmulatedMedia", { features: [] });
-	// Exercise actual UI completion and reload persistence on both levels.
+	// Confirm both texts in the page and reload it.
 	const lesson = lessons[0],
 		atom = cell.atoms.find((a) => a.slug === lesson.id);
-	await go(`${base}#lesson=${lesson.id}&level=1&step=practice`, lesson.title);
+	await go(`${base}#lesson=${lesson.id}&step=practice`, lesson.title);
 	const answer = (text) =>
 		evaluate(
 			`{const b=[...document.querySelectorAll('.answer')].find(b=>b.textContent===${JSON.stringify(text)});b.click();document.querySelector('#say p').textContent}`,
@@ -262,21 +266,21 @@ if (part !== "studio") {
 	assert.ok(praise.includes(lesson.check.explanation));
 	await pause(20);
 	assert.equal(await quizDone(), true);
-	for (const level of [1, 2]) {
-		await go(`${base}#lesson=${lesson.id}&level=${level}&step=show`, lesson.title);
+	for (const text of [1, 2]) {
+		await openText(base, lesson, text);
 		assert.equal(
 			await evaluate(
-				`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${level}')`,
+				`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${text}')`,
 			),
 			false,
 		);
 		await evaluate(
-			`{const d=document.querySelector('#draft');d.value=${JSON.stringify(lesson.tasks[level].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
+			`{const d=document.querySelector('#draft');d.value=${JSON.stringify(lesson.tasks[text].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
 		);
 		await pause(20);
 		assert.equal(
 			await evaluate(
-				`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${level}')`,
+				`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${text}')`,
 			),
 			true,
 		);
@@ -292,7 +296,7 @@ if (part !== "studio") {
 	// Verify locally bundled audio is decodable in the offline file, not just
 	// a nonempty file on disk. No navigation to external links occurs.
 	await go(
-		`${base}#lesson=${LISTENING}&level=1&step=understand`,
+		`${base}#lesson=${LISTENING}&step=understand`,
 		lessons.find((l) => l.id === LISTENING).title,
 	);
 	const audio = await evaluate(
@@ -327,7 +331,7 @@ if (part !== "studio") {
 		lessons: lessons.length,
 		states,
 		audio,
-		levelCompletionAndReload: true,
+		bothTextsAndReload: true,
 		mobileOverflow: false,
 		themeAccentsVerified: true,
 		helpAfterWrongAnswer: true,

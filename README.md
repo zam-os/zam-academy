@@ -608,7 +608,8 @@ The [French 8 package](franzoesisch-realschule-8/) adds 40 core lessons, two opt
 
 [Grade 5 German for Bavarian Realschule](deutsch-realschule-5/) is published
 with 37 lessons and 77 ZAM cards. Every lesson runs in five steps, with a picture
-that reacts and three workshop rounds. Run
+that reacts, three workshop rounds and one row of tasks with two voluntary bonus
+tasks. Run
 `npm ci && npm run dev` from the package folder (port 5222), or use
 `npm run package:zip` for a self-contained offline build.
 [Curriculum coverage and legacy card inventory](docs/deutsch-5-coverage.md)
@@ -629,8 +630,10 @@ The [Deutsch 7 Mittelschule](deutsch-mittelschule-7/) and [Deutsch 8 Mittelschul
 
 [Grade 5 geography for Bavarian Realschule](geographie-realschule-5/) is available
 with 31 lessons in five steps, each starting from a picture that reacts, seven
-learning areas and 62 linked ZAM cards. Teacher review and videos remain open;
-the app shows version 0. The [curriculum and legacy inventory](docs/geographie-5-coverage.md)
+learning areas and 62 linked ZAM cards. Three workshop goals, a quick check and
+two guided tasks earn a passport stamp. Two optional bonus tasks follow in
+the same row. Teacher review and videos remain open.
+The [curriculum and legacy inventory](docs/geographie-5-coverage.md)
 records all 30 verbatim expectations and the mapping Thomas approved on
 2026-11-14. Run locally on port 5240 or create the offline ZIP with
 `npm run package:zip`.

@@ -26,11 +26,13 @@ forms such as precise reports of processes and events. The writing lessons here
 stay with the Grade 5 tasks. [Grade 6 Fachlehrplan](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/deutsch)
 
 Since version 0.1 every lesson runs in five steps: a picture that reacts, short
-explanations, a workshop with three rounds, checked tasks on two levels and an
-own text with a model comparison. Lesson ids, links, cards and curriculum
-bindings are unchanged. A lesson counts as complete after the three workshop
-rounds and all tasks of the chosen level; the own text is required in the
-writing lessons and stays an offer in the others.
+explanations, a workshop with three rounds, checked tasks and an own text with a
+model comparison. Since version 0.2 there are no levels: every lesson has one
+row with the quick check, three tasks with a tip and two voluntary bonus tasks.
+Lesson ids, links, cards and curriculum bindings are unchanged. A lesson counts
+as complete after the three workshop rounds and the required tasks; the own text
+is required in the writing lessons and stays an offer in the others. The bonus
+and the second text are never required.
 
 A full children's or young adult book, real conversations and feedback,
 library or dictionary research, handwriting and a real film scene are part

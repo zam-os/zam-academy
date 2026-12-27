@@ -14,17 +14,21 @@ A ZAM Academy package for Grade 5 geography at the Bavarian Realschule, aligned 
 
 ## How a lesson runs
 
-The start page is „Vom Weltall bis vor deine Schule!“: one path with 31 stops from a space station down to the learner's own town. Malin and Kian introduce themselves and guide through the lessons. Every finished lesson puts a stamp into „Dein Reisepass“. All lessons are open from the start and run in the same five steps:
+Malin and Kian guide learners from a space station to their own town. All 31 stops on the path are open from the start. Each lesson has five steps.
 
-1. **Entdecken:** set or touch a picture that answers at once, for example put the Pacific into the middle of the world map, send the Earth through the year or move the clock over a square with benches.
-2. **Verstehen:** three or four short pieces with one idea each, and the key rule. „Alles noch einmal lesen“ opens the full text.
-3. **Werkstatt:** three rounds, for example sort, put in order, find on a map, set a picture, build a sentence or lead a dialogue.
-4. **Üben:** at least three tasks per level, with a tip on Level 1 and in new situations on Level 2.
-5. **Zeigen:** write freely, then compare with a possible solution. The app does not grade free writing.
+1. In **Entdecken**, move the Earth through the seasons or change the time of day to see where a bench will be in the shade.
+2. **Verstehen** introduces one idea at a time and ends with a key rule. „Alles noch einmal lesen“ opens the full text.
+3. **Werkstatt** has three goals. Learners can sort cards, find places on a map or try out a model.
+4. **Üben** shows one row. The quick check and two tasks have tips. Two optional bonus tasks follow, with help after a wrong answer.
+5. In **Zeigen**, learners can write a text and compare it with a model using a checklist. A second text is optional. Each text has its own draft and checklist. The app does not grade writing.
 
-The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. A later wrong click takes nothing away, and lessons finished before version 0.1 still count. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
+The three stars represent the workshop, the required tasks and the bonus. The first two stars earn a passport stamp. Learners can go straight to „Zeigen“ and return to the bonus later. Stamps record practice and never change FSRS mastery in ZAM.
 
-The package has 93 workshop rounds, 93 tasks on Level 1 (the quick check of each lesson as before, plus two new tasks), 94 new tasks on Level 2 and 62 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off.
+The package has 93 workshop rounds, 93 required tasks, 62 bonus tasks and 62 writing prompts with models. Every drag also works by tapping and with the keyboard. The calm view switches off motion.
+
+### Returning learners
+
+Earlier links still open the lesson. A completed lesson keeps its stamp and shows all three required tasks as solved. Each earlier answer in the former second set counts towards the bonus star, including answers to retired questions. A specific bonus task appears solved only if the question matches. New bonus answers use separate storage keys, so they cannot complete a partly solved earlier set. Both drafts and the research notebook keep their original keys.
 
 | Folder | Content |
 | --- | --- |
@@ -57,7 +61,7 @@ npm run test:browser
 
 `npm run package:zip` creates `release/ZAM-Academy-Geographie-5-offline.zip` with the self-contained HTML and starters for Windows, macOS and Linux and compares the ZIP with the build.
 
-`npm run test:browser` starts the installed Chrome without a window and with an empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks `dist/index.html`. It opens every step of every lesson in the light and the dark theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40 before the first action, no text below 14 px (pictures included), contrast 4.5:1, no sideways scrolling. In windows of 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a lesson opens and that card and tip stay visible after a wrong card. It also checks the quick check, the comparison with a model, reloading and the dialogs, and rejects page errors and external requests. `BROWSER_QA_PART` (`positions`, `studio` or `lessons`), `BROWSER_QA_VIEWS` (for example `light-1280,dark-320`) and `BROWSER_QA_SLICE` (for example `1/2`) select a part, so parts can run at the same time. `BROWSER_QA_DIR` sets the folder for pictures and the report.
+`npm run test:browser` starts the installed Chrome without a window and with an empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks `dist/index.html`. It opens every step of every lesson in the light and the dark theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40 before the first action, no text below 14 px (pictures included), contrast 4.5:1, no sideways scrolling. In windows of 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a lesson opens and that card and tip stay visible after a wrong card. It also checks the quick check, all five positions in the row, both writing prompts and model answers, reloading and the dialogs. Page errors and external requests fail the check. `BROWSER_QA_PART` (`positions`, `studio` or `lessons`), `BROWSER_QA_VIEWS` (for example `light-1280,dark-320`) and `BROWSER_QA_SLICE` (for example `1/2`) select a part, so parts can run at the same time. `BROWSER_QA_DIR` sets the folder for pictures and the report.
 
 ## Cell and older cards
 
