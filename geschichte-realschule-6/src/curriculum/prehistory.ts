@@ -1,5 +1,5 @@
 import type { Lesson } from "../model/types";
-import { check, classify, writing } from "./helpers";
+import { check, writing } from "./helpers";
 
 /** Lernbereich 2: Der Mensch und seine Geschichte. */
 export const prehistory: Lesson[] = [
@@ -28,51 +28,6 @@ export const prehistory: Lesson[] = [
         "Eine Chronik schreibt man bewusst für die Nachwelt: Überlieferung.",
       ],
       "Niemand wollte mit der kaputten Schüssel etwas überliefern. Gerade solche Überreste zeigen den Alltag oft unverfälscht.",
-    ),
-    diagram: {
-      kind: "compare",
-      title: "Überreste und Überlieferung",
-      columns: ["Überrest", "Überlieferung"],
-      rows: [
-        { aspect: "Entstehung", values: ["blieb zufällig erhalten", "für die Nachwelt gemacht"] },
-        { aspect: "Beispiele", values: ["Werkzeug, Abfall, Rechnung", "Denkmal, Inschrift, Chronik"] },
-        { aspect: "Stärke", values: ["zeigt den Alltag ungeschönt", "zeigt, wie man erinnert werden wollte"] },
-        { aspect: "Vorsicht", values: ["sagt wenig über Gedanken", "stellt Ereignisse oft geschönt dar"] },
-      ],
-      caption:
-        "Beide Arten von Quellen sind wertvoll. Wer sie unterscheidet, fragt richtig nach ihrer Aussagekraft.",
-    },
-    workshop: classify(
-      "Welche Art von Quelle ist das?",
-      ["Schriftlich", "Mündlich", "Bildlich", "Gegenständlich"],
-      [
-        [
-          "Deine Geburtsurkunde vom Standesamt",
-          0,
-          "Eine Urkunde ist ein geschriebenes Dokument.",
-        ],
-        [
-          "Deine Oma erzählt, wie sie als Kind zur Schule ging.",
-          1,
-          "Eine Erzählung einer Zeitzeugin ist eine mündliche Quelle.",
-        ],
-        [
-          "Ein Foto von deiner Einschulung",
-          2,
-          "Fotos sind Bildquellen.",
-        ],
-        [
-          "Ein römischer Ziegel mit dem Abdruck einer Hundepfote",
-          3,
-          "Ein Gegenstand ist eine Sachquelle, hier zugleich ein zufälliger Überrest.",
-        ],
-        [
-          "Ein Brief, den dein Uropa aus dem Urlaub schrieb",
-          0,
-          "Ein Brief ist eine schriftliche Quelle.",
-        ],
-      ],
-      "Jede Art von Quelle verrät etwas anderes. Für deine eigene Geschichte kannst du alle vier nutzen.",
     ),
     tasks: {
       1: writing(
@@ -115,43 +70,6 @@ export const prehistory: Lesson[] = [
       ],
       "Jäger und Sammler lebten von dem, was die Natur bot. Wenn Herden wanderten oder Pflanzen abgeerntet waren, zogen sie weiter.",
     ),
-    workshop: classify(
-      "Was verraten die Funde?",
-      ["Ernährung", "Werkzeug und Technik", "Kunst und Glaube"],
-      [
-        [
-          "Rentierknochen mit Schnittspuren an einem Lagerplatz",
-          0,
-          "Die Schnittspuren zeigen: Die Tiere wurden zerlegt und gegessen.",
-        ],
-        [
-          "Ein Faustkeil aus Feuerstein mit scharfer Kante",
-          1,
-          "Mit ihm konnte man schneiden, schaben und hacken.",
-        ],
-        [
-          "Eine kleine Tierfigur aus Mammutelfenbein",
-          2,
-          "Sie hatte keinen erkennbaren praktischen Zweck: ein Hinweis auf Kunst oder Glauben.",
-        ],
-        [
-          "Eine Knochennadel mit Öhr",
-          1,
-          "Mit ihr nähten Menschen Kleidung aus Fellen zusammen.",
-        ],
-        [
-          "Verkohlte Haselnussschalen an einer Feuerstelle",
-          0,
-          "Gesammelte Nüsse gehörten zur Nahrung.",
-        ],
-        [
-          "Mit Farbe gemalte Pferde an einer Höhlenwand",
-          2,
-          "Die Bilder zeigen, dass Menschen gestalteten und vielleicht Bedeutungen ausdrückten.",
-        ],
-      ],
-      "Schon wenige Funde erzählen viel: wovon Menschen lebten, wie geschickt sie waren und dass sie Kunst schufen.",
-    ),
     tasks: {
       1: writing(
         "Beschreibe den Alltag einer Gruppe von Jägern und Sammlern in der Altsteinzeit. Gehe auf Nahrung, Wohnen und Werkzeuge ein.",
@@ -193,52 +111,6 @@ export const prehistory: Lesson[] = [
       ],
       "„Neolithisch“ heißt jungsteinzeitlich. Die Revolution war eine tiefgreifende Veränderung, die über Jahrtausende verlief.",
     ),
-    diagram: {
-      kind: "compare",
-      title: "Zwei Lebensweisen im Vergleich",
-      columns: ["Altsteinzeit", "Jungsteinzeit"],
-      rows: [
-        { aspect: "Nahrung", values: ["jagen, sammeln, fischen", "Ackerbau und Viehzucht"] },
-        { aspect: "Wohnen", values: ["umherziehen, Zelte und Höhleneingänge", "sesshaft in Dörfern mit Langhäusern"] },
-        { aspect: "Werkzeuge", values: ["geschlagene Steine, Knochen, Holz", "geschliffene Steinbeile, Sicheln, Mahlsteine"] },
-        { aspect: "Neue Techniken", values: ["Feuer, Nähen mit Knochennadeln", "Töpfern, Spinnen und Weben"] },
-        { aspect: "Besitz", values: ["wenig, was man tragen konnte", "Häuser, Felder, Vieh, Vorräte"] },
-      ],
-      caption:
-        "Die Jungsteinzeit brachte mehr Sicherheit durch Vorräte, aber auch neue Abhängigkeit von Ernte und Wetter.",
-    },
-    workshop: classify(
-      "Altsteinzeit oder Jungsteinzeit?",
-      ["Altsteinzeit", "Jungsteinzeit"],
-      [
-        [
-          "Eine Gruppe zieht im Herbst den Rentierherden nach.",
-          0,
-          "Umherziehen mit den Herden ist typisch für Jäger und Sammler.",
-        ],
-        [
-          "In einem Tongefäß wird Getreide für den Winter aufbewahrt.",
-          1,
-          "Gebrannte Gefäße und Vorräte gehören zur sesshaften Lebensweise.",
-        ],
-        [
-          "Ein Mann schlägt einen Faustkeil aus einer Feuersteinknolle.",
-          0,
-          "Geschlagene Steinwerkzeuge prägen die Altsteinzeit.",
-        ],
-        [
-          "Eine Frau webt am Webstuhl einen Stoff aus Flachs.",
-          1,
-          "Spinnen und Weben kamen mit der Jungsteinzeit auf.",
-        ],
-        [
-          "Kinder hüten Ziegen auf einer Weide neben dem Dorf.",
-          1,
-          "Haustiere und Dörfer gab es erst mit der Sesshaftigkeit.",
-        ],
-      ],
-      "Die Frage „umherziehen oder bleiben?“ hilft fast immer bei der Zuordnung.",
-    ),
     tasks: {
       1: writing(
         "Erkläre, warum Ackerbau die Menschen sesshaft machte.",
@@ -279,38 +151,6 @@ export const prehistory: Lesson[] = [
         "Manche Orte wurden aufgegeben, doch das erklärt nicht, warum es kaum keltische Texte gibt.",
       ],
       "Ohne eigene Schriftquellen sind Funde der wichtigste Zugang. Berichte von Griechen und Römern zeigen die Kelten nur von außen.",
-    ),
-    workshop: classify(
-      "Spuren der Kelten",
-      ["Archäologischer Fund", "Spur in Sprache und Namen", "Bericht von außen"],
-      [
-        [
-          "Goldmünzen aus dem Oppidum Manching",
-          0,
-          "Münzen wurden ausgegraben: eine Sachquelle.",
-        ],
-        [
-          "Der Flussname Isar geht vermutlich auf ein keltisches Wort zurück.",
-          1,
-          "Namen können Jahrtausende überdauern.",
-        ],
-        [
-          "Ein römischer Feldherr beschreibt die Gallier als tapfer, aber unbeständig.",
-          2,
-          "Das ist die Sicht eines Fremden, der gegen sie Krieg führte.",
-        ],
-        [
-          "In Wales wird bis heute eine keltische Sprache gesprochen.",
-          1,
-          "Walisisch gehört zu den keltischen Sprachen.",
-        ],
-        [
-          "Reste einer Mauer aus Holz, Erde und Stein um eine Siedlung",
-          0,
-          "Die Mauer wurde ausgegraben und vermessen.",
-        ],
-      ],
-      "Erst Funde, Namen und fremde Berichte zusammen ergeben ein Bild der Kelten. Jede Spur hat ihre eigene Aussagekraft.",
     ),
     tasks: {
       1: writing(

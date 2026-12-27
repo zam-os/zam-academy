@@ -1,5 +1,5 @@
 import type { Lesson } from "../model/types";
-import { check, classify, timeline, writing } from "./helpers";
+import { check, writing } from "./helpers";
 
 /** Lernbereich 5: Das Imperium Romanum. */
 export const rome: Lesson[] = [
@@ -28,39 +28,6 @@ export const rome: Lesson[] = [
         "Die Sage ist eine Erzählung mit Botschaft, kein Bericht über Wölfe.",
       ],
       "Die Römer sahen sich als Nachkommen des Kriegsgottes Mars. Für die Frühzeit sind Funde verlässlicher als die Sage.",
-    ),
-    workshop: timeline(
-      [
-        [
-          "753 v. Chr.: Romulus gründet nach der Sage die Stadt Rom.",
-          "Das Datum wurde später errechnet; die Sage erzählt vom Selbstbild der Römer.",
-        ],
-        [
-          "509 v. Chr.: Die Römer vertreiben ihren letzten König.",
-          "Damit beginnt der Überlieferung nach die Republik.",
-        ],
-        [
-          "270 v. Chr.: Rom beherrscht fast ganz Italien.",
-          "Mit Siegen und Bündnissen wächst Rom über die Stadt hinaus.",
-        ],
-        [
-          "218 v. Chr.: Hannibal zieht mit Elefanten über die Alpen.",
-          "Der Krieg gegen Karthago wird zur größten Gefahr für Rom.",
-        ],
-        [
-          "146 v. Chr.: Die Römer zerstören Karthago.",
-          "Rom beherrscht nun das westliche Mittelmeer.",
-        ],
-        [
-          "15 v. Chr.: Römische Truppen erobern das Alpenvorland.",
-          "Das heutige Südbayern wird Teil des Reiches.",
-        ],
-        [
-          "117 n. Chr.: Das Reich hat seine größte Ausdehnung.",
-          "Unter Kaiser Trajan reicht es von Britannien bis Mesopotamien.",
-        ],
-      ],
-      "Rom wuchs über Jahrhunderte: erst Italien, dann das Mittelmeer, schließlich Gebiete bis Britannien und Mesopotamien.",
     ),
     tasks: {
       1: writing(
@@ -103,50 +70,6 @@ export const rome: Lesson[] = [
       ],
       "Kollegialität und kurze Amtszeit sollten verhindern, dass wieder ein König herrschte.",
     ),
-    diagram: {
-      kind: "pyramid",
-      title: "Die Ämterlaufbahn in der Republik",
-      layers: [
-        { label: "Konsuln", note: "zwei: führen Heer und Regierung" },
-        { label: "Prätoren", note: "sprechen Recht, vertreten die Konsuln" },
-        { label: "Ädilen", note: "Märkte, Straßen, Spiele" },
-        { label: "Quästoren", note: "Staatskasse; Einstieg in die Laufbahn" },
-      ],
-      caption:
-        "Jedes Amt galt für ein Jahr und wurde von mehreren zugleich ausgeübt. Nach den Ämtern zog man in den Senat ein.",
-    },
-    workshop: classify(
-      "Wer macht was in der Republik?",
-      ["Senat", "Konsuln", "Volksversammlung", "Volkstribunen"],
-      [
-        [
-          "Berät über Krieg und Frieden und verwaltet die Staatsfinanzen.",
-          0,
-          "Der Senat lenkte die Außenpolitik und das Geld.",
-        ],
-        [
-          "Führen das Heer und leiten die Regierung für ein Jahr.",
-          1,
-          "Die beiden Konsuln waren die höchsten Beamten.",
-        ],
-        [
-          "Wählt die Beamten und stimmt über Gesetze ab.",
-          2,
-          "In der Volksversammlung entschieden die Bürger.",
-        ],
-        [
-          "Können mit einem Veto eine Entscheidung gegen die Plebejer stoppen.",
-          3,
-          "Die Tribunen waren die Schutzherren der Plebejer.",
-        ],
-        [
-          "Besteht aus ehemaligen Beamten, die lebenslang Mitglied bleiben.",
-          0,
-          "Erfahrung und Herkunft gaben dem Senat großes Ansehen.",
-        ],
-      ],
-      "Die Macht war verteilt, aber nicht gleich verteilt: Senat und reiche Familien hatten das größte Gewicht.",
-    ),
     tasks: {
       1: writing(
         "Erkläre, wie die Römer in der Republik verhindern wollten, dass wieder ein König herrschte. Nenne zwei Regeln.",
@@ -188,49 +111,15 @@ export const rome: Lesson[] = [
       ],
       "Nach Caesars Ermordung wusste Augustus: Ein König wäre unerträglich. Er herrschte, ohne es so zu nennen.",
     ),
-    workshop: {
-      ...classify(
-        "Was sagt Augustus, und was wissen wir?",
-        ["Steht in der Quelle", "Wissen wir aus anderen Belegen", "Folgt daraus nicht"],
-        [
-          [
-            "Augustus schreibt, er habe alle an Ansehen übertroffen.",
-            0,
-            "So steht es in seinem Tatenbericht.",
-          ],
-          [
-            "Augustus schreibt, er habe nicht mehr Amtsgewalt gehabt als seine Kollegen.",
-            0,
-            "Das behauptet er ausdrücklich.",
-          ],
-          [
-            "Augustus befehligte die meisten Legionen des Reiches.",
-            1,
-            "Das zeigen andere Quellen über die Verteilung der Provinzen und Heere.",
-          ],
-          [
-            "Alle Römer hielten Augustus für einen bescheidenen Mann.",
-            2,
-            "Die Selbstdarstellung belegt nicht, was andere dachten.",
-          ],
-          [
-            "Senat und Konsuln bestanden unter Augustus weiter.",
-            1,
-            "Das ist durch viele Quellen belegt; die Einrichtungen blieben, ihre Macht schrumpfte.",
-          ],
-        ],
-        "Augustus stellt sich als Bürger unter Bürgern dar. Andere Belege zeigen, wie groß seine Macht wirklich war.",
-      ),
-      sourceExcerpt: {
-        title: "Tatenbericht des Augustus (Res Gestae), Kapitel 34, Auszug",
-        author: "Augustus",
-        date: "verfasst bis 14 n. Chr., nach seinem Tod öffentlich aufgestellt",
-        audience: "Bürger Roms und der Provinzen; in Erz und Stein öffentlich ausgestellt",
-        text: "Seit dieser Zeit übertraf ich alle an Ansehen, an Amtsgewalt aber besaß ich nicht mehr als die anderen, die auch mit mir zusammen ein Amt innehatten.",
-        sourceId: "res-gestae",
-        context:
-          "Übersetzung für diese App aus dem Lateinischen. Augustus ließ seinen Tatenbericht vor seinem Grab aufstellen; Abschriften fand man in Kleinasien. Er zeigt, wie Augustus gesehen werden wollte.",
-      },
+    excerpt: {
+      title: "Tatenbericht des Augustus (Res Gestae), Kapitel 34, Auszug",
+      author: "Augustus",
+      date: "verfasst bis 14 n. Chr., nach seinem Tod öffentlich aufgestellt",
+      audience: "Bürger Roms und der Provinzen; in Erz und Stein öffentlich ausgestellt",
+      text: "Seit dieser Zeit übertraf ich alle an Ansehen, an Amtsgewalt aber besaß ich nicht mehr als die anderen, die auch mit mir zusammen ein Amt innehatten.",
+      sourceId: "res-gestae",
+      context:
+        "Übersetzung für diese App aus dem Lateinischen. Augustus ließ seinen Tatenbericht vor seinem Grab aufstellen; Abschriften fand man in Kleinasien. Er zeigt, wie Augustus gesehen werden wollte.",
     },
     tasks: {
       1: writing(
@@ -273,56 +162,6 @@ export const rome: Lesson[] = [
       ],
       "Das Fahrverbot am Tag sollte die Gassen entlasten. Dafür rumpelten die Wagen nachts über das Pflaster.",
     ),
-    diagram: {
-      kind: "compare",
-      title: "Großstadt damals und heute",
-      columns: ["Rom um Christi Geburt", "Großstadt heute"],
-      rows: [
-        { aspect: "Wohnen", values: ["enge Insulae, Brandgefahr", "hohe Mieten, knapper Wohnraum"] },
-        { aspect: "Verkehr", values: ["Gedränge, Karrenverbot am Tag", "Staus, Bahnen, Fahrradwege"] },
-        { aspect: "Wasser", values: ["Aquädukte und öffentliche Brunnen", "Wasserwerke und Leitungen bis in jede Wohnung"] },
-        { aspect: "Abwasser und Müll", values: ["Cloaca Maxima, Abfall auf der Straße", "Kanalisation, Kläranlagen, Müllabfuhr"] },
-        { aspect: "Luft", values: ["Rauch von Herden und Werkstätten", "Abgase von Verkehr und Heizungen"] },
-      ],
-      caption: "Die Herausforderungen ähneln sich, die Mittel und Rechte sind heute andere.",
-    },
-    workshop: classify(
-      "Herausforderungen der Großstadt Rom",
-      ["Wohnen", "Verkehr", "Wasser und Hygiene", "Versorgung und Ruhe"],
-      [
-        [
-          "In den oberen Stockwerken der Insulae brechen oft Brände aus.",
-          0,
-          "Holz, offene Feuer und Enge machten die Mietshäuser gefährlich.",
-        ],
-        [
-          "Lastkarren dürfen tagsüber nicht in die Stadt.",
-          1,
-          "Ein Fahrverbot sollte das Gedränge mindern.",
-        ],
-        [
-          "Aquädukte bringen frisches Wasser zu Brunnen und Thermen.",
-          2,
-          "Wasserleitungen über viele Kilometer versorgten die Stadt.",
-        ],
-        [
-          "Arme Bürger erhalten kostenloses Getreide.",
-          3,
-          "Die Versorgung sollte Hunger und Unruhen verhindern.",
-        ],
-        [
-          "Augustus begrenzt die Höhe der Häuser.",
-          0,
-          "Eine Bauvorschrift gegen Einstürze.",
-        ],
-        [
-          "Die Cloaca Maxima leitet Abwasser in den Tiber.",
-          2,
-          "Ein früher Abwasserkanal.",
-        ],
-      ],
-      "Rom löste viele Probleme mit Technik und Vorschriften. Manche, wie Lärm und Schmutz, blieben ungelöst.",
-    ),
     tasks: {
       1: writing(
         "Beschreibe das Wohnen in einer Insula. Nenne zwei Gefahren und eine Maßnahme dagegen.",
@@ -363,51 +202,6 @@ export const rome: Lesson[] = [
         "Der Senat kümmerte sich um den Staat, nicht um Familienangelegenheiten.",
       ],
       "Die väterliche Gewalt umfasste auch die Heirat der Kinder. Ehen verbanden Familien und Vermögen.",
-    ),
-    diagram: {
-      kind: "compare",
-      title: "Familie im alten Rom und heute",
-      columns: ["Römische familia", "Familie heute in Deutschland"],
-      rows: [
-        { aspect: "Wer gehört dazu?", values: ["Eltern, Kinder, Großeltern, Sklaven", "vielfältig: ein oder zwei Elternteile, Patchwork"] },
-        { aspect: "Wer entscheidet?", values: ["der pater familias", "beide Eltern gemeinsam, Kinder reden mit"] },
-        { aspect: "Rechte der Frau", values: ["unter Aufsicht, keine politischen Rechte", "gleichberechtigt"] },
-        { aspect: "Heirat", values: ["von den Vätern vereinbart, oft sehr jung", "freie Wahl, ab 18 Jahren"] },
-        { aspect: "Erziehung", values: ["Strafen durch den Vater erlaubt", "Gewalt in der Erziehung verboten"] },
-      ],
-      caption: "Werte wie Verlässlichkeit und Zusammenhalt sind geblieben, die Machtverteilung hat sich grundlegend verändert.",
-    },
-    workshop: classify(
-      "Welcher römische Wert zeigt sich hier?",
-      ["Pietas: Pflichtgefühl", "Fides: Treue", "Virtus: Tüchtigkeit und Tapferkeit"],
-      [
-        [
-          "Ein Sohn opfert an den Hausaltar für die Götter und die Ahnen.",
-          0,
-          "Pflicht gegenüber Göttern und Vorfahren ist pietas.",
-        ],
-        [
-          "Ein Kaufmann hält ein Versprechen, obwohl es ihm schadet.",
-          1,
-          "Wer zu seinem Wort steht, zeigt fides.",
-        ],
-        [
-          "Ein Soldat kämpft mutig für Rom.",
-          2,
-          "Tapferkeit im Dienst für den Staat ist virtus.",
-        ],
-        [
-          "Eine Tochter pflegt ihren alten Vater.",
-          0,
-          "Fürsorge für die Familie gehört zur pietas.",
-        ],
-        [
-          "Ein Patron hilft seinem Schützling vor Gericht, wie er es ihm zugesagt hat.",
-          1,
-          "Die Treue zwischen Patron und Klient beruhte auf fides.",
-        ],
-      ],
-      "Römische Werte verbanden Familie, Religion und Staat. Viele davon, wie Verlässlichkeit, schätzen wir bis heute.",
     ),
     tasks: {
       1: writing(
@@ -450,56 +244,6 @@ export const rome: Lesson[] = [
       ],
       "Augusta Vindelicum trägt den Namen des Augustus. Dort saß der Statthalter der Provinz Raetien.",
     ),
-    diagram: {
-      kind: "steps",
-      title: "Wie aus Eroberung Romanisierung wurde",
-      steps: [
-        { label: "Eroberung", note: "15 v. Chr. Alpenvorland" },
-        { label: "Militär", note: "Lager, Kastelle, später der Limes" },
-        { label: "Straßen und Handel", note: "Via Claudia Augusta, Münzen, Märkte" },
-        { label: "Städte und Gutshöfe", note: "Augsburg, Kempten, Villen mit Bädern" },
-        { label: "Sprache und Recht", note: "Latein, römische Götter, Bürgerrecht 212" },
-      ],
-      repeats: false,
-      caption: "Romanisierung war kein Befehl, sondern ein Prozess über Generationen, in dem sich römische und einheimische Lebensweise mischten.",
-    },
-    workshop: classify(
-      "Spuren der Römer in Bayern",
-      ["Militär und Grenze", "Wirtschaft und Verkehr", "Alltag und Kultur"],
-      [
-        [
-          "Reste von Wachtürmen und einer Steinmauer nördlich der Donau",
-          0,
-          "Das sind Reste des Limes.",
-        ],
-        [
-          "Eine gepflasterte Straße über die Alpen nach Augsburg",
-          1,
-          "Die Via Claudia Augusta verband Italien mit der Provinz.",
-        ],
-        [
-          "Ein Bad mit Fußbodenheizung in einem Gutshof",
-          2,
-          "Römischer Komfort zog in die Provinz ein.",
-        ],
-        [
-          "Das Nordtor des Legionslagers in Regensburg",
-          0,
-          "Die Porta Praetoria gehörte zum Lager Castra Regina.",
-        ],
-        [
-          "Römische Münzen in einem Händlerhaus",
-          1,
-          "Mit dem Geld kam der Handel.",
-        ],
-        [
-          "Deutsche Wörter wie Fenster und Keller",
-          2,
-          "Sie gehen auf lateinische Wörter zurück.",
-        ],
-      ],
-      "Militär, Wirtschaft und Alltag griffen ineinander. Zusammen veränderten sie das Leben in der Provinz.",
-    ),
     tasks: {
       1: writing(
         "Erkläre den Begriff Romanisierung an zwei Beispielen aus Bayern.",
@@ -540,35 +284,6 @@ export const rome: Lesson[] = [
         "Mit dem Bürgerrecht hat das Jahr 70 nichts zu tun; es war das Ende eines Aufstands.",
       ],
       "Nach dem Aufstand ab 66 n. Chr. eroberte Titus Jerusalem. Mit dem Tempel verloren die Juden ihr religiöses Zentrum.",
-    ),
-    workshop: timeline(
-      [
-        [
-          "63 v. Chr.: Pompeius erobert Jerusalem.",
-          "Judäa gerät unter römischen Einfluss.",
-        ],
-        [
-          "37 v. Chr.: Herodes wird mit römischer Hilfe König von Judäa.",
-          "Er baut den Tempel in Jerusalem prächtig aus.",
-        ],
-        [
-          "66 n. Chr.: In Judäa beginnt ein Aufstand gegen Rom.",
-          "Steuern und Missachtung des Glaubens hatten die Spannungen verschärft.",
-        ],
-        [
-          "70 n. Chr.: Die Römer zerstören den Tempel in Jerusalem.",
-          "Der Titusbogen in Rom erinnert an den Sieg.",
-        ],
-        [
-          "135 n. Chr.: Nach einem weiteren Aufstand wird Juden der Zutritt zu Jerusalem verboten.",
-          "Die Diaspora wird für die meisten Juden zur Lebenswirklichkeit.",
-        ],
-        [
-          "321 n. Chr.: Ein Erlass Konstantins nennt Juden in Köln.",
-          "Ältestes schriftliches Zeugnis jüdischen Lebens im heutigen Deutschland.",
-        ],
-      ],
-      "In rund 400 Jahren veränderte sich jüdisches Leben grundlegend: vom Tempel in Jerusalem zu Gemeinden im ganzen Reich.",
     ),
     tasks: {
       1: writing(
@@ -611,62 +326,15 @@ export const rome: Lesson[] = [
       ],
       "Das Opfer galt als Zeichen der Treue zum Staat. Wer es verweigerte, geriet in Verdacht.",
     ),
-    diagram: {
-      kind: "steps",
-      title: "Der Weg des Christentums im Römischen Reich",
-      steps: [
-        { label: "um 30 n. Chr.", note: "Kreuzigung Jesu in Jerusalem" },
-        { label: "64 n. Chr.", note: "Verfolgung unter Nero" },
-        { label: "250 und ab 303 n. Chr.", note: "reichsweite Verfolgungen" },
-        { label: "313 n. Chr.", note: "Religionsfreiheit unter Konstantin" },
-        { label: "380 n. Chr.", note: "Staatsreligion unter Theodosius" },
-      ],
-      repeats: false,
-      caption: "Aus einer kleinen verfolgten Gemeinschaft wurde in knapp 350 Jahren die Religion des Staates.",
-    },
-    workshop: {
-      ...classify(
-        "Was berichtet der Statthalter Plinius?",
-        ["Steht im Brief", "Deutung aus dem Brief", "Steht nicht im Brief"],
-        [
-          [
-            "Plinius fragte Beschuldigte mehrmals, ob sie Christen seien.",
-            0,
-            "So beschreibt er sein Verfahren.",
-          ],
-          [
-            "Wer bei seinem Bekenntnis blieb, wurde abgeführt.",
-            0,
-            "Auch das steht ausdrücklich im Brief.",
-          ],
-          [
-            "Plinius bestrafte schon das Christsein selbst, nicht ein Verbrechen.",
-            1,
-            "Das schließt man daraus, dass er die Hartnäckigkeit bestrafte.",
-          ],
-          [
-            "Alle Bewohner der Provinz verlangten die Bestrafung der Christen.",
-            2,
-            "Darüber sagt der Auszug nichts.",
-          ],
-          [
-            "Plinius war sich unsicher, wie er rechtlich vorgehen sollte.",
-            1,
-            "Er fragt den Kaiser um Rat; das spricht für Unsicherheit.",
-          ],
-        ],
-        "Ein Brief zeigt die Sicht des Schreibers. Was er nicht berichtet, müssen andere Quellen klären.",
-      ),
-      sourceExcerpt: {
-        title: "Brief des Plinius an Kaiser Trajan (Briefe 10, 96), Auszug",
-        author: "Plinius der Jüngere, Statthalter einer Provinz in Kleinasien",
-        date: "um 112 n. Chr.",
-        audience: "Kaiser Trajan",
-        text: "Ich habe sie selbst gefragt, ob sie Christen seien. Wer es zugab, den habe ich ein zweites und drittes Mal gefragt und ihm die Todesstrafe angedroht. Wer dabei blieb, den ließ ich abführen. Denn ich zweifelte nicht: Was auch immer sie gestehen, ihre Hartnäckigkeit und ihr unbeugsamer Starrsinn müssen bestraft werden.",
-        sourceId: "plinius",
-        context:
-          "Übersetzung für diese App aus dem Lateinischen. Plinius schreibt, er sei nie bei Prozessen gegen Christen dabei gewesen, und bittet den Kaiser um Rat. Trajan antwortet, man solle Christen nicht aufspüren, Angezeigte aber bestrafen, wenn sie nicht opfern.",
-      },
+    excerpt: {
+      title: "Brief des Plinius an Kaiser Trajan (Briefe 10, 96), Auszug",
+      author: "Plinius der Jüngere, Statthalter einer Provinz in Kleinasien",
+      date: "um 112 n. Chr.",
+      audience: "Kaiser Trajan",
+      text: "Ich habe sie selbst gefragt, ob sie Christen seien. Wer es zugab, den habe ich ein zweites und drittes Mal gefragt und ihm die Todesstrafe angedroht. Wer dabei blieb, den ließ ich abführen. Denn ich zweifelte nicht: Was auch immer sie gestehen, ihre Hartnäckigkeit und ihr unbeugsamer Starrsinn müssen bestraft werden.",
+      sourceId: "plinius",
+      context:
+        "Übersetzung für diese App aus dem Lateinischen. Plinius schreibt, er sei nie bei Prozessen gegen Christen dabei gewesen, und bittet den Kaiser um Rat. Trajan antwortet, man solle Christen nicht aufspüren, Angezeigte aber bestrafen, wenn sie nicht opfern.",
     },
     tasks: {
       1: writing(
@@ -708,43 +376,6 @@ export const rome: Lesson[] = [
         "Polnisch ist eine slawische Sprache.",
       ],
       "Spanisch, Italienisch, Französisch, Portugiesisch und Rumänisch gehören zu den romanischen Sprachen.",
-    ),
-    workshop: classify(
-      "Was hat Rom Europa hinterlassen?",
-      ["Sprache und Schrift", "Recht und Politik", "Bauen und Alltag"],
-      [
-        [
-          "Das Wort „Fenster“ kommt vom lateinischen fenestra.",
-          0,
-          "Ein lateinisches Lehnwort im Deutschen.",
-        ],
-        [
-          "Viele Regeln über Verträge und Eigentum gehen auf römisches Recht zurück.",
-          1,
-          "Justinians Sammlung beeinflusste Gesetzbücher in ganz Europa.",
-        ],
-        [
-          "Brücken und Tore mit Rundbögen",
-          2,
-          "Der Rundbogen war ein Kennzeichen römischer Baukunst.",
-        ],
-        [
-          "Der Monat August trägt den Namen des ersten Kaisers.",
-          2,
-          "Der Kalender ordnet bis heute unseren Alltag.",
-        ],
-        [
-          "Der Begriff „Republik“ für einen Staat ohne König",
-          1,
-          "Res publica bedeutete „öffentliche Sache“.",
-        ],
-        [
-          "Die Buchstaben, mit denen du schreibst",
-          0,
-          "Das lateinische Alphabet ist in Europa am weitesten verbreitet.",
-        ],
-      ],
-      "Rom verbindet viele Länder Europas über Sprache, Recht und Alltag. Diese Gemeinsamkeiten kannst du in deiner Umgebung finden.",
     ),
     tasks: {
       1: writing(

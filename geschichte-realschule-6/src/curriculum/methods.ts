@@ -1,5 +1,5 @@
 import type { Lesson } from "../model/types";
-import { check, classify, timeline, writing } from "./helpers";
+import { check, writing } from "./helpers";
 
 /** Lernbereich 1: Methoden und Arbeitstechniken, applied in every later Lernbereich. */
 export const methods: Lesson[] = [
@@ -31,38 +31,6 @@ export const methods: Lesson[] = [
         "Auch ein heutiger Film ist eine Darstellung, keine Quelle aus der Zeit des Augustus.",
       ],
       "Die Münze stammt aus der Zeit selbst. Sie ist eine Sachquelle, die auch zeigt, wie Augustus gesehen werden wollte.",
-    ),
-    workshop: classify(
-      "Quelle oder Darstellung?",
-      ["Quelle aus der Zeit", "Spätere Darstellung"],
-      [
-        [
-          "Eine Steinaxt, die in einem jungsteinzeitlichen Dorf ausgegraben wurde.",
-          0,
-          "Die Axt wurde damals hergestellt und benutzt: eine Sachquelle.",
-        ],
-        [
-          "Ein Bericht, den Caesar selbst über seinen Krieg in Gallien schrieb.",
-          0,
-          "Der Text stammt aus der Zeit und vom Handelnden selbst: eine Textquelle mit seiner Sicht.",
-        ],
-        [
-          "Ein Rekonstruktionsbild eines Römerkastells im Museum.",
-          1,
-          "Das Bild wurde heute nach Funden gezeichnet. Es stellt das Kastell dar.",
-        ],
-        [
-          "Eine Wandmalerei aus einem Haus in Pompeji.",
-          0,
-          "Sie wurde in der Römerzeit gemalt: eine Bildquelle.",
-        ],
-        [
-          "Der Text deines Geschichtsbuchs über Ägypten.",
-          1,
-          "Heutige Fachleute haben ihn aus vielen Quellen erarbeitet: eine Darstellung.",
-        ],
-      ],
-      "Entscheidend ist die Entstehungszeit: Was aus der Zeit stammt, ist eine Quelle. Was später darüber erzählt, ist eine Darstellung.",
     ),
     tasks: {
       1: writing(
@@ -105,35 +73,6 @@ export const methods: Lesson[] = [
       ],
       "Das 8. Jahrhundert v. Chr. reicht von 800 bis 701 v. Chr. 753 geteilt durch 100 ergibt 7,53; aufgerundet ist das das 8. Jahrhundert.",
     ),
-    workshop: timeline(
-      [
-        [
-          "um 3300 v. Chr.: Ötzi stirbt in den Alpen.",
-          "Ötzi lebte in der späten Jungsteinzeit, der Kupferzeit.",
-        ],
-        [
-          "um 3000 v. Chr.: In Ägypten entsteht eine Hochkultur.",
-          "Kurz nach Ötzis Tod wird Ägypten unter einem König vereinigt.",
-        ],
-        [
-          "753 v. Chr.: Nach der Sage wird Rom gegründet.",
-          "Das Datum stammt aus späteren römischen Berechnungen.",
-        ],
-        [
-          "um 450 v. Chr.: Athen erlebt seine Blütezeit.",
-          "Das 5. Jahrhundert v. Chr. reicht von 500 bis 401 v. Chr.",
-        ],
-        [
-          "27 v. Chr.: Augustus wird erster römischer Kaiser.",
-          "Seine Herrschaft reicht über Christi Geburt hinaus bis 14 n. Chr.",
-        ],
-        [
-          "800 n. Chr.: Karl der Große wird Kaiser.",
-          "Damit liegt die Kaiserkrönung schon im Frühmittelalter.",
-        ],
-      ],
-      "Je größer die Zahl vor „v. Chr.“, desto weiter liegt das Ereignis zurück. Nach Christi Geburt wachsen die Zahlen wieder.",
-    ),
     tasks: {
       1: writing(
         "Ordne 3000 v. Chr., 800 n. Chr. und 753 v. Chr. zeitlich und erkläre, wie du vorgegangen bist.",
@@ -174,40 +113,6 @@ export const methods: Lesson[] = [
         "Der Titel nennt Thema und Zeit, aber nicht jedes Zeichen.",
       ],
       "Die Legende erklärt alle Farben, Linien und Symbole. Ohne sie bleibt eine Karte stumm.",
-    ),
-    workshop: classify(
-      "Eine Karte Schritt für Schritt lesen",
-      ["Thema und Zeit", "Legende", "Maßstab", "Aussage"],
-      [
-        [
-          "Überschrift: „Der Zug Alexanders des Großen 334 bis 323 v. Chr.“",
-          0,
-          "Der Titel nennt Thema und Zeitraum der Karte.",
-        ],
-        [
-          "Ein roter Pfeil bedeutet: Weg des Heeres.",
-          1,
-          "Die Legende erklärt, was ein Zeichen bedeutet.",
-        ],
-        [
-          "Eine Leiste zeigt: ein Zentimeter entspricht 300 Kilometern.",
-          2,
-          "Mit dem Maßstab schätzt du Entfernungen.",
-        ],
-        [
-          "Das Reich Alexanders reichte von Griechenland bis an den Indus.",
-          3,
-          "Das ist eine Aussage, die du aus Pfeilen, Farben und Raum gewinnst.",
-        ],
-        [
-          "Kleine Punkte stehen für von Alexander gegründete Städte.",
-          1,
-          "Auch Punkte und Symbole erklärt die Legende.",
-        ],
-      ],
-      "Wer zuerst Thema, Legende und Maßstab klärt, kann die Aussage einer Karte sicher formulieren.",
-      "Beschriebene Geschichtskarte: Ein roter Pfeil führt von Makedonien nach Kleinasien, nach Ägypten, weiter nach Babylon und bis an den Indus und zurück nach Babylon. Unten rechts steht eine Maßstabsleiste, oben die Überschrift.",
-      "Für diese Übung beschriebene Karte · keine historische Originalquelle",
     ),
     tasks: {
       1: writing(
@@ -250,57 +155,6 @@ export const methods: Lesson[] = [
       ],
       "Der Befund belegt den Treffer. Alles Weitere, wer schoss und warum, ist Deutung und bleibt offen.",
     ),
-    diagram: {
-      kind: "steps",
-      title: "Vom Fund zur Aussage",
-      steps: [
-        { label: "Finden und sichern", note: "vorsichtig freilegen, nichts verschieben" },
-        { label: "Dokumentieren", note: "messen, fotografieren, Fundlage aufschreiben" },
-        { label: "Untersuchen", note: "Labor: Alter, Material, Röntgen" },
-        { label: "Deuten", note: "begründete Vermutungen über das Leben damals" },
-        { label: "Darstellen", note: "Museum, Rekonstruktion, Bericht" },
-      ],
-      repeats: false,
-      caption:
-        "Jeder Schritt baut auf dem vorigen auf. Wer einen Fund verschiebt, bevor er dokumentiert ist, zerstört Wissen.",
-    },
-    workshop: classify(
-      "Befund, Deutung oder offene Frage?",
-      ["Befund", "Begründete Deutung", "Offene Frage"],
-      [
-        [
-          "In der linken Schulter steckt eine Feuerstein-Pfeilspitze.",
-          0,
-          "Das ist auf dem Röntgenbild sichtbar: ein Befund.",
-        ],
-        [
-          "Ötzi trug ein Beil mit einer Klinge aus Kupfer.",
-          0,
-          "Das Beil wurde gefunden und untersucht: ein Befund.",
-        ],
-        [
-          "Das seltene Kupferbeil spricht für eine angesehene Stellung.",
-          1,
-          "Das ist eine Schlussfolgerung aus dem Fund, gut begründet, aber nicht sicher.",
-        ],
-        [
-          "Wer hat den tödlichen Pfeil abgeschossen?",
-          2,
-          "Dafür gibt es bisher keinen Beleg.",
-        ],
-        [
-          "Reste von Steinbockfleisch und Getreide lagen in seinem Magen.",
-          0,
-          "Die Laboruntersuchung hat sie nachgewiesen: ein Befund.",
-        ],
-        [
-          "Er kannte Getreide, also kam er aus einer Gegend mit Ackerbau.",
-          1,
-          "Eine Deutung, die zum Befund passt.",
-        ],
-      ],
-      "Erst kommt der Befund, dann die begründete Deutung. Was kein Fund belegt, bleibt eine offene Frage.",
-    ),
     tasks: {
       1: writing(
         "Erkläre an Ötzis Kupferbeil den Unterschied zwischen Befund und Deutung.",
@@ -342,35 +196,6 @@ export const methods: Lesson[] = [
       ],
       "Das Register listet Stichwörter mit Seitenzahlen auf. So findest du alle Stellen schnell.",
     ),
-    workshop: classify(
-      "Was zeigt der Film, und was ist erfunden?",
-      ["Durch Funde belegt", "Für den Film erfunden"],
-      [
-        [
-          "Die Arbeiter ziehen Steinblöcke auf Holzschlitten.",
-          0,
-          "Darstellungen und Funde zeigen solche Schlitten für schwere Lasten.",
-        ],
-        [
-          "Der Vorarbeiter heißt Amun-Hotep und hat Streit mit seinem Bruder.",
-          1,
-          "Name und Familienstreit sind für die Spannung erfunden.",
-        ],
-        [
-          "Neben der Baustelle gibt es ein Dorf mit Bäckereien für die Arbeiter.",
-          0,
-          "Ausgrabungen bei Gizeh fanden eine Arbeitersiedlung mit Bäckereien.",
-        ],
-        [
-          "Der Pharao besucht jeden Abend die Baustelle und lobt einzelne Arbeiter.",
-          1,
-          "Dafür gibt es keinen Beleg; die Szene dient der Handlung.",
-        ],
-      ],
-      "Ein Spielfilm kann Wissen veranschaulichen. Was belegt ist, musst du aber in einer Darstellung mit Quellenangaben prüfen.",
-      "Beschriebener Spielfilm: Eine Szene zeigt den Bau der Cheops-Pyramide. Ein Vorarbeiter treibt seine Leute an, Ochsen und Männer ziehen Blöcke, abends kommt der Pharao vorbei.",
-      "Für diese Übung beschriebene Filmszene · keine historische Originalquelle",
-    ),
     tasks: {
       1: writing(
         "Beschreibe, wie du in deinem Schulbuch Informationen zur Frage „Wie wurden die Pyramiden gebaut?“ findest.",
@@ -411,40 +236,6 @@ export const methods: Lesson[] = [
         "Hunde lebten schon in der Steinzeit bei den Menschen.",
       ],
       "Eisen wurde erst lange nach der Jungsteinzeit verarbeitet. Ein Eisenpflug versetzt also etwas in die falsche Zeit.",
-    ),
-    workshop: classify(
-      "Ein Rekonstruktionsbild prüfen",
-      ["Durch Funde belegt", "Erfunden, aber passend", "Passt nicht in die Zeit"],
-      [
-        [
-          "Langhäuser aus Holz, Lehm und Schilf",
-          0,
-          "Pfostenlöcher im Boden zeigen Größe und Form der Häuser.",
-        ],
-        [
-          "Eine Frau mahlt Getreide auf einem Mahlstein.",
-          0,
-          "Mahlsteine und Getreidereste wurden in Siedlungen gefunden.",
-        ],
-        [
-          "Zwei Kinder spielen Fangen zwischen den Häusern.",
-          1,
-          "Dafür gibt es keinen Fund, aber es ist gut vorstellbar.",
-        ],
-        [
-          "Ein Mann trägt einen Helm aus Eisen.",
-          2,
-          "Eisen wurde in der Jungsteinzeit noch nicht verarbeitet: ein Anachronismus.",
-        ],
-        [
-          "Ein Junge liest vor dem Haus in einem Buch.",
-          2,
-          "In Mitteleuropa gab es in der Jungsteinzeit noch keine Schrift und keine Bücher.",
-        ],
-      ],
-      "Ein gutes Rekonstruktionsbild füllt Lücken mit passenden Ideen und vermeidet Dinge aus späteren Zeiten.",
-      "Beschriebenes Rekonstruktionsbild eines Dorfes um 5000 v. Chr.: drei Langhäuser, Felder mit Getreide, Rinder auf einer Weide, Menschen bei der Arbeit.",
-      "Für diese Übung beschriebenes Bild · keine historische Originalquelle",
     ),
     tasks: {
       1: writing(

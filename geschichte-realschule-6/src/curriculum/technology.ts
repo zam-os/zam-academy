@@ -1,5 +1,5 @@
 import type { Lesson } from "../model/types";
-import { check, classify, writing } from "./helpers";
+import { check, writing } from "./helpers";
 
 /** Lernbereich 7: Technik verändert das Leben der Menschen (Längsschnitt). */
 export const technology: Lesson[] = [
@@ -28,43 +28,6 @@ export const technology: Lesson[] = [
         "Auch mit Pfeil und Bogen jagten Menschen oft gemeinsam.",
       ],
       "Fernwaffen machten die Jagd sicherer und erfolgreicher, weil man dem Tier nicht mehr nahe kommen musste.",
-    ),
-    workshop: classify(
-      "Welche Überlebenstechnik ist das?",
-      ["Feuer", "Kleidung", "Behausung", "Jagd und Werkzeug"],
-      [
-        [
-          "Ein Baumpilz wird als Zunder mitgetragen.",
-          0,
-          "Zunder fängt Funken und hilft beim Feuermachen.",
-        ],
-        [
-          "Eine Knochennadel mit Öhr",
-          1,
-          "Mit ihr wurden Felle zu Kleidung vernäht.",
-        ],
-        [
-          "Ein Langhaus aus Holzpfosten, Lehmwänden und Schilfdach",
-          2,
-          "Typisch für die sesshaften Bauern der Jungsteinzeit.",
-        ],
-        [
-          "Eine Speerschleuder aus Rentiergeweih",
-          3,
-          "Sie verlängerte den Arm und warf Speere weiter.",
-        ],
-        [
-          "Ein Zelt aus Fellen über einem Gerüst aus Stangen",
-          2,
-          "Eine Behausung, die man bei der Wanderung mitnehmen konnte.",
-        ],
-        [
-          "Schuhe aus Leder, mit Heu gefüttert",
-          1,
-          "So trug sie Ötzi in den Bergen.",
-        ],
-      ],
-      "Jede Technik löste ein Problem des Überlebens. Zusammen machten sie es möglich, auch in kalten Gegenden zu leben.",
     ),
     tasks: {
       1: writing(
@@ -107,50 +70,6 @@ export const technology: Lesson[] = [
       ],
       "Aus der Flut ließ sich die Ernte schätzen. Danach legten die Beamten die Abgaben fest.",
     ),
-    diagram: {
-      kind: "steps",
-      title: "So arbeitet der Schaduf",
-      steps: [
-        { label: "Senken", note: "den Eimer am langen Ende ins Wasser ziehen" },
-        { label: "Füllen", note: "der Eimer läuft voll" },
-        { label: "Heben", note: "das Gegengewicht am kurzen Ende hebt den Eimer" },
-        { label: "Schwenken und ausgießen", note: "Wasser in den Kanal zum Feld leeren" },
-      ],
-      repeats: true,
-      caption: "Ein Hebel mit Gegengewicht spart Kraft. Ein Arbeiter konnte so den ganzen Tag Wasser heben.",
-    },
-    workshop: classify(
-      "Technik im Dienst von Alltag und Herrschaft",
-      ["Wasser nutzen", "Messen und Planen", "Bauen und Bewegen"],
-      [
-        [
-          "Erdwälle teilen die Felder in Becken, die sich bei der Flut füllen.",
-          0,
-          "Beckenbewässerung hielt Wasser und Schlamm auf den Feldern.",
-        ],
-        [
-          "Eine Treppe mit Markierungen zeigt den Wasserstand an.",
-          1,
-          "Das Nilometer diente der Planung von Ernte und Abgaben.",
-        ],
-        [
-          "Schwere Steinblöcke gleiten auf Holzschlitten über eine Rampe.",
-          2,
-          "So bewegten die Ägypter Lasten für Pyramiden und Tempel.",
-        ],
-        [
-          "Ein Schöpfbalken hebt Eimer um Eimer auf das Feld.",
-          0,
-          "Der Schaduf nutzt die Hebelwirkung.",
-        ],
-        [
-          "Feldmesser spannen Seile, um Grenzen nach der Flut neu festzulegen.",
-          1,
-          "Vermessung verlangte Rechnen und Geometrie.",
-        ],
-      ],
-      "Technik und Verwaltung gehörten zusammen: Erst Messen, Planen und Aufschreiben machten die Bewässerung wirksam.",
-    ),
     tasks: {
       1: writing(
         "Beschreibe, wie die Ägypter das Nilwasser auf ihre Felder brachten. Nenne zwei Techniken.",
@@ -192,54 +111,6 @@ export const technology: Lesson[] = [
       ],
       "Wer schnell Truppen und Nachrichten bewegen kann, kann ein großes Reich zusammenhalten.",
     ),
-    diagram: {
-      kind: "layers",
-      title: "Querschnitt einer Römerstraße",
-      layers: [
-        { label: "Pflaster", note: "große, glatte Steinplatten, leicht gewölbt, damit Regen abläuft" },
-        { label: "Feiner Kies mit Mörtel", note: "ebene, feste Schicht unter dem Pflaster" },
-        { label: "Schotter und Kies", note: "lässt Wasser versickern" },
-        { label: "Große Steine", note: "tragfähiges Fundament in einer ausgehobenen Grube" },
-      ],
-      caption: "So beschreiben es Fachbücher als Idealform. Viele Straßen in den Provinzen hatten statt Pflaster eine Kiesdecke.",
-    },
-    workshop: classify(
-      "Wozu diente die Technik, und was kostete sie?",
-      ["Nutzen für die Herrschaft", "Nutzen für den Alltag", "Folge für die Umwelt"],
-      [
-        [
-          "Legionen marschieren auf gepflasterten Straßen schnell an die Grenze.",
-          0,
-          "Straßen sicherten die Kontrolle über die Provinzen.",
-        ],
-        [
-          "Aquädukte bringen frisches Wasser zu Brunnen und Thermen.",
-          1,
-          "Sauberes Wasser verbesserte das Leben in den Städten.",
-        ],
-        [
-          "Für die Heizung der Thermen werden große Mengen Holz verbrannt.",
-          2,
-          "Der Holzbedarf trug zur Abholzung bei.",
-        ],
-        [
-          "Kastelle am Limes sind über Straßen mit dem Hinterland verbunden.",
-          0,
-          "So konnten Truppen schnell verlegt werden.",
-        ],
-        [
-          "Beim Schmelzen von Silbererz gelangt Blei in die Luft.",
-          2,
-          "Spuren davon finden sich bis heute im Eis Grönlands.",
-        ],
-        [
-          "Händler bringen Wein und Öl aus Italien in die Provinzen.",
-          1,
-          "Straßen förderten den Handel und veränderten den Speiseplan.",
-        ],
-      ],
-      "Technik wirkt doppelt: Sie erleichtert Leben und Herrschen und verändert zugleich die Umwelt.",
-    ),
     tasks: {
       1: writing(
         "Erkläre an den Römerstraßen, warum Technik eine Weichenstellung für die Geschichte sein kann.",
@@ -280,43 +151,6 @@ export const technology: Lesson[] = [
         "Die Farbe ist für Macht und Herrschaft unwichtig.",
       ],
       "Wie bei den Schreibern im alten Ägypten gilt: Wer Aufzeichnungen und Daten kontrolliert, hat Macht.",
-    ),
-    workshop: classify(
-      "Drei Fragen an die Technik von heute",
-      ["Verändert den Alltag", "Verändert Macht und Herrschaft", "Folge für die Umwelt"],
-      [
-        [
-          "Eine App zeigt dir, wann dein Bus kommt.",
-          0,
-          "Die Technik erleichtert die Planung im Alltag.",
-        ],
-        [
-          "Ein Unternehmen speichert, wo sich Millionen Nutzer aufhalten.",
-          1,
-          "Wer viele Daten besitzt, gewinnt Einfluss.",
-        ],
-        [
-          "Für Akkus werden Metalle in Bergwerken abgebaut.",
-          2,
-          "Rohstoffabbau verändert Landschaften.",
-        ],
-        [
-          "Ein Staat nutzt Kameras mit Gesichtserkennung auf Plätzen.",
-          1,
-          "Überwachung kann Macht über Menschen verstärken.",
-        ],
-        [
-          "Rechenzentren brauchen große Mengen Strom und Kühlwasser.",
-          2,
-          "Auch digitale Technik verbraucht Ressourcen.",
-        ],
-        [
-          "Familien telefonieren per Video mit Verwandten in anderen Ländern.",
-          0,
-          "Technik verbindet Menschen über große Entfernungen.",
-        ],
-      ],
-      "Dieselben Fragen passen auf Feuer, Bewässerung, Römerstraßen und Smartphones: So vergleichst du Technik über die Zeiten.",
     ),
     tasks: {
       1: writing(

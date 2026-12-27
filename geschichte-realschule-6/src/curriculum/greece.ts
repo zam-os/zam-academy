@@ -1,5 +1,5 @@
 import type { Lesson } from "../model/types";
-import { check, classify, timeline, writing } from "./helpers";
+import { check, writing } from "./helpers";
 
 /** Lernbereich 4: Die griechische Antike. */
 export const greece: Lesson[] = [
@@ -28,40 +28,6 @@ export const greece: Lesson[] = [
         "Griechenland wurde nicht von Ägypten aufgeteilt.",
       ],
       "Die Landschaft begünstigte selbstständige Gemeinschaften. Jede Ebene und jede Insel entwickelte ihre eigene Polis.",
-    ),
-    workshop: classify(
-      "Eine Karte Griechenlands auswerten",
-      ["Beobachtung auf der Karte", "Folgerung für die Poleis"],
-      [
-        [
-          "Braune Flächen für Gebirge bedecken den größten Teil des Festlands.",
-          0,
-          "Das ist direkt aus Farbe und Legende ablesbar.",
-        ],
-        [
-          "Grüne Ebenen liegen vereinzelt zwischen den Bergen und an den Küsten.",
-          0,
-          "Auch das zeigt die Karte unmittelbar.",
-        ],
-        [
-          "Jede Ebene konnte eine eigene Gemeinschaft ernähren und verteidigen.",
-          1,
-          "Das schließt du aus der Lage der Ebenen.",
-        ],
-        [
-          "In der Ägäis liegen sehr viele Inseln dicht beieinander.",
-          0,
-          "Die vielen Inseln sind auf der Karte zu sehen.",
-        ],
-        [
-          "Kontakte liefen eher über das Meer als über die Gebirge.",
-          1,
-          "Eine Folgerung aus der Verteilung von Land und Meer.",
-        ],
-      ],
-      "Erst ablesen, dann folgern: Die Landschaft erklärt, warum Griechenland in viele Poleis zerfiel und trotzdem über das Meer verbunden war.",
-      "Beschriebene Geschichtskarte „Griechenland um 500 v. Chr.“: Gebirge in Braun, Ebenen in Grün, das Meer in Blau, die wichtigsten Poleis als rote Punkte, zum Beispiel Athen, Sparta, Korinth und Theben.",
-      "Für diese Übung beschriebene Karte · keine historische Originalquelle",
     ),
     tasks: {
       1: writing(
@@ -104,51 +70,6 @@ export const greece: Lesson[] = [
       ],
       "Bevölkerungswachstum bei wenig Ackerland zwang viele, neues Land zu suchen. Handel und Streit kamen hinzu.",
     ),
-    diagram: {
-      kind: "compare",
-      title: "Damals und heute",
-      columns: ["Griechische Kolonisation", "Migration heute"],
-      rows: [
-        { aspect: "Gründe", values: ["Landmangel, Handel, Streit", "Arbeit, Krieg, Armut, Familie"] },
-        { aspect: "Wer zieht?", values: ["Gruppen mit einem Anführer", "meist Einzelne oder Familien"] },
-        { aspect: "Ziel", values: ["eigene neue Stadt gründen", "in einem bestehenden Staat leben"] },
-        { aspect: "Regeln", values: ["kaum Regeln, oft Gewalt gegen Einheimische", "Gesetze, Grenzen und Rechte wie Asyl"] },
-      ],
-      caption:
-        "Vergleichen heißt: Gemeinsamkeiten und Unterschiede benennen, ohne Damals und Heute gleichzusetzen.",
-    },
-    workshop: classify(
-      "Damals, heute oder beides?",
-      ["Nur bei der griechischen Kolonisation", "Nur bei Migration heute", "Damals und heute"],
-      [
-        [
-          "Menschen hoffen in einer neuen Heimat auf ein besseres Leben.",
-          2,
-          "Diese Hoffnung verbindet Auswanderer aller Zeiten.",
-        ],
-        [
-          "Vor der Abfahrt wird das Orakel von Delphi befragt.",
-          0,
-          "Das Orakel gehört zur griechischen Religion der Antike.",
-        ],
-        [
-          "Wer ankommt, kann in einem Asylverfahren Schutz beantragen.",
-          1,
-          "Asylrecht gibt es erst in modernen Staaten.",
-        ],
-        [
-          "Die Ausgewanderten nehmen Sprache, Bräuche und Rezepte mit.",
-          2,
-          "Kultur reist damals wie heute mit.",
-        ],
-        [
-          "Eine Gruppe gründet an einer fremden Küste eine eigene Stadt.",
-          0,
-          "So entstanden griechische Tochterstädte wie Massalia.",
-        ],
-      ],
-      "Gleiche Gründe, andere Bedingungen: Das ist das Ergebnis des Vergleichs.",
-    ),
     tasks: {
       1: writing(
         "Nenne zwei Gründe für die griechische Kolonisation und eine Stadt, die damals gegründet wurde.",
@@ -189,43 +110,6 @@ export const greece: Lesson[] = [
         "Poseidon hatte eigene Heiligtümer, Olympia gehörte Zeus.",
       ],
       "In Olympia stand ein großer Tempel des Zeus. Die Spiele waren Sport und Gottesdienst zugleich.",
-    ),
-    workshop: classify(
-      "Griechische Spuren in deinem Leben",
-      ["Wort", "Bauwerk", "Fest und Brauch"],
-      [
-        [
-          "„Demokratie“ heißt übersetzt „Herrschaft des Volkes“.",
-          0,
-          "Ein griechisches Wort für eine griechische Idee.",
-        ],
-        [
-          "Die Glyptothek in München hat eine Säulenhalle wie ein griechischer Tempel.",
-          1,
-          "Ludwig I. ließ im 19. Jahrhundert nach griechischem Vorbild bauen.",
-        ],
-        [
-          "Alle vier Jahre finden die Olympischen Sommerspiele statt.",
-          2,
-          "Der Vier-Jahres-Rhythmus stammt aus Olympia.",
-        ],
-        [
-          "„Alphabet“ setzt sich aus Alpha und Beta zusammen.",
-          0,
-          "So heißen die ersten beiden griechischen Buchstaben.",
-        ],
-        [
-          "Vor den Spielen wird in Olympia eine Fackel entzündet.",
-          2,
-          "Ein moderner Brauch, der an den antiken Ort erinnert.",
-        ],
-        [
-          "Viele Theaterbauten haben ihre Sitzreihen halbrund angeordnet.",
-          1,
-          "Die Form geht auf die griechischen Freilichttheater zurück.",
-        ],
-      ],
-      "Griechische Spuren stecken in Sprache, Bauten und Bräuchen. Wer sie erkennt, kann sie in ihre Zeit einordnen.",
     ),
     tasks: {
       1: writing(
@@ -268,43 +152,6 @@ export const greece: Lesson[] = [
       ],
       "Das ionische Kapitell trägt seitlich eingerollte Schnecken, die Voluten.",
     ),
-    workshop: classify(
-      "Säulenordnungen erkennen",
-      ["Dorisch", "Ionisch", "Korinthisch"],
-      [
-        [
-          "Kapitell wie ein flaches Kissen, die Säule steht ohne Fuß auf dem Boden.",
-          0,
-          "Die dorische Säule ist die schlichteste.",
-        ],
-        [
-          "Seitlich eingerollte Schnecken am Kapitell.",
-          1,
-          "Die Schnecken heißen Voluten.",
-        ],
-        [
-          "Kapitell aus mehreren Reihen gezackter Blätter.",
-          2,
-          "Das sind Blätter der Akanthuspflanze.",
-        ],
-        [
-          "Schlank, mit einem eigenen Fuß und schneckenförmigem Kapitell.",
-          1,
-          "Fuß und Schnecken sprechen für ionisch.",
-        ],
-        [
-          "Die Säulen des Parthenon, kräftig und ohne Fuß.",
-          0,
-          "Der Parthenon ist ein dorischer Tempel.",
-        ],
-        [
-          "Die prächtigste Form, die besonders die Römer gern verwendeten.",
-          2,
-          "Korinthische Säulen sind die reichsten an Schmuck.",
-        ],
-      ],
-      "Die drei Säulenordnungen helfen, Bauten zu beschreiben und einzuordnen, auch Gebäude in deiner Stadt.",
-    ),
     tasks: {
       1: writing(
         "Untersuche den Parthenon mit drei Kriterien: Was, wann und wozu? Ziehe einen Schluss über Athen.",
@@ -345,52 +192,6 @@ export const greece: Lesson[] = [
         "Herrscht ein Einzelner, ist das eine Monarchie.",
       ],
       "„Aristos“ heißt der Beste. Die Adligen hielten sich für die Besten und beanspruchten die Herrschaft.",
-    ),
-    diagram: {
-      kind: "steps",
-      title: "Athens Weg zur Demokratie",
-      steps: [
-        { label: "Königtum", note: "in der Frühzeit herrscht ein König" },
-        { label: "Adelsherrschaft", note: "wenige Familien regieren, Bauern verschulden sich" },
-        { label: "Solon 594 v. Chr.", note: "keine Schuldsklaverei, Rechte nach Vermögen" },
-        { label: "Tyrannis", note: "Peisistratos und seine Söhne herrschen allein" },
-        { label: "Kleisthenes 508/507 v. Chr.", note: "Rat der 500, Scherbengericht" },
-      ],
-      repeats: false,
-      caption:
-        "Die Demokratie entstand nicht auf einmal. Jeder Schritt gab mehr Bürgern mehr Mitsprache.",
-    },
-    workshop: classify(
-      "Welche Herrschaftsform ist das?",
-      ["Monarchie", "Aristokratie", "Tyrannis", "Demokratie"],
-      [
-        [
-          "Ein König herrscht und vererbt die Krone an seinen Sohn.",
-          0,
-          "Herrschaft eines Einzelnen mit Erbrecht.",
-        ],
-        [
-          "Die Häupter der reichsten Familien besetzen alle Ämter.",
-          1,
-          "Wenige Adlige herrschen.",
-        ],
-        [
-          "Ein Adliger reißt mit seinen Anhängern die Macht an sich.",
-          2,
-          "Einzelherrschaft ohne rechtmäßigen Anspruch.",
-        ],
-        [
-          "Alle Bürger stimmen in der Volksversammlung über ein Gesetz ab.",
-          3,
-          "Das Volk der Bürger entscheidet.",
-        ],
-        [
-          "Ein ausgeloster Rat bereitet die Abstimmungen der Bürger vor.",
-          3,
-          "Das Los gab jedem Bürger die gleiche Chance.",
-        ],
-      ],
-      "Die Fragen „Wer herrscht?“ und „Wie kam er an die Macht?“ ordnen jede Verfassung.",
     ),
     tasks: {
       1: writing(
@@ -433,35 +234,6 @@ export const greece: Lesson[] = [
       ],
       "Wer im Krieg sein Leben für die Polis einsetzt, fordert auch Mitsprache. Die Ruderer waren für Athens Seemacht unverzichtbar.",
     ),
-    workshop: timeline(
-      [
-        [
-          "um 500 v. Chr.: Griechische Städte in Kleinasien erheben sich gegen Persien.",
-          "Athen unterstützt den Aufstand und zieht den Zorn des Perserkönigs auf sich.",
-        ],
-        [
-          "490 v. Chr.: Die Hopliten Athens siegen bei Marathon.",
-          "Der erste persische Angriff scheitert an Land.",
-        ],
-        [
-          "483 v. Chr.: Athen baut mit dem Silber von Laurion eine Flotte.",
-          "Themistokles setzt den Flottenbau durch.",
-        ],
-        [
-          "480 v. Chr.: Die griechische Flotte siegt bei Salamis.",
-          "Die Ruderer, meist arme Bürger, entscheiden die Schlacht.",
-        ],
-        [
-          "478/477 v. Chr.: Athen gründet mit vielen Poleis einen Seebund.",
-          "Athen wird zur führenden Seemacht.",
-        ],
-        [
-          "462 v. Chr.: Der alte Adelsrat verliert seine Macht.",
-          "Volksversammlung und Gerichte der Bürger werden gestärkt.",
-        ],
-      ],
-      "Krieg, Flotte und Mitsprache hängen zusammen: Je wichtiger die armen Ruderer wurden, desto mehr Rechte bekamen sie.",
-    ),
     tasks: {
       1: writing(
         "Erkläre den Zusammenhang zwischen der Seeschlacht bei Salamis und dem Ausbau der Demokratie in Athen.",
@@ -502,52 +274,6 @@ export const greece: Lesson[] = [
         "Abstimmen durften alle Bürger, nicht nur die Amtsträger.",
       ],
       "Nur ein Teil der Bewohner hatte das Bürgerrecht. Diese Männer entschieden aber direkt und gemeinsam.",
-    ),
-    diagram: {
-      kind: "compare",
-      title: "Demokratie in Athen und heute",
-      columns: ["Athen unter Perikles", "Deutschland heute"],
-      rows: [
-        { aspect: "Wer stimmt ab?", values: ["erwachsene männliche Bürger", "alle Staatsbürgerinnen und Staatsbürger ab 18"] },
-        { aspect: "Wie?", values: ["direkt in der Volksversammlung", "meist über gewählte Abgeordnete"] },
-        { aspect: "Ämter", values: ["meist ausgelost, mit Tagegeld", "gewählt oder ernannt, mit Gehalt"] },
-        { aspect: "Ausgeschlossen", values: ["Frauen, Metöken, Sklaven", "Kinder und Jugendliche bis zum Wahlalter"] },
-        { aspect: "Rechte aller Menschen", values: ["keine Grundrechte für Fremde und Sklaven", "Grundrechte gelten für alle"] },
-      ],
-      caption:
-        "Beurteilen heißt: mit Maßstäben von heute vergleichen und zugleich die damalige Zeit berücksichtigen.",
-    },
-    workshop: classify(
-      "Athen, heute oder beides?",
-      ["Nur im antiken Athen", "Nur heute", "In Athen und heute"],
-      [
-        [
-          "Ämter werden unter den Bürgern ausgelost.",
-          0,
-          "Das Los sollte jedem Bürger die gleiche Chance geben.",
-        ],
-        [
-          "Frauen dürfen wählen und gewählt werden.",
-          1,
-          "In Deutschland seit 1918, in Athen nie.",
-        ],
-        [
-          "Die Mehrheit der Abstimmenden entscheidet.",
-          2,
-          "Das Mehrheitsprinzip gilt damals wie heute.",
-        ],
-        [
-          "Sklaven gehören zur Bevölkerung, haben aber keine Rechte.",
-          0,
-          "Sklaverei ist heute verboten.",
-        ],
-        [
-          "Gewählte Abgeordnete beschließen die Gesetze im Parlament.",
-          1,
-          "Das ist die repräsentative Demokratie.",
-        ],
-      ],
-      "Athen erfand die Idee der Volksherrschaft. Wer genau zum Volk gehört, wurde seitdem immer weiter gefasst.",
     ),
     tasks: {
       1: writing(
