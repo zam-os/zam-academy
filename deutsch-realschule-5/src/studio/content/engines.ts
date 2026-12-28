@@ -544,6 +544,7 @@ export const sentenceParts: StudioLesson = {
 					c("accusative", "den Hund."),
 				],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -563,6 +564,7 @@ export const sentenceParts: StudioLesson = {
 					c("accusative", "ihn."),
 				],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -622,6 +624,7 @@ export const sentenceParts: StudioLesson = {
 					c("accusative", "den Hund."),
 				],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",

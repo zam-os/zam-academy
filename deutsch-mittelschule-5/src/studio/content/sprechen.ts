@@ -57,6 +57,7 @@ const zuhoeren: StudioLesson = {
 				],
 				[c("time", "Treffen neu: Donnerstag", "notiert")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -66,6 +67,7 @@ const zuhoeren: StudioLesson = {
 				[c("time", "Am Donnerstag ist das Treffen.", "wiederholt")],
 				[c("place", "In welchem Raum?", "nachgefragt")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -373,6 +375,7 @@ const vorlesen: StudioLesson = {
 				[c("place", "Der Regen klopft ans Fensterbrett"), c("plain", "ohne Pause")],
 				[c("place", "und weckt den kleinen Spatz im Bett.")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -702,6 +705,7 @@ const interview: StudioLesson = {
 				[c("plain", "Beim Fundregal.", "ungenau")],
 				[c("subject", "Und wo steht es?", "nachgehakt")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",

@@ -696,7 +696,7 @@ class LessonApp {
 		}
 		const rows = piece.chips ?? [];
 		const board = rows.length
-			? `<div class="board">${rows.map((row) => `<div class="chip-row">${row.map(chipHtml).join("")}</div>`).join('<span class="board-arrow" aria-hidden="true">↓</span>')}</div>`
+			? `<div class="board">${rows.map((row) => `<div class="chip-row">${row.map(chipHtml).join("")}</div>`).join(piece.leads ? '<span class="board-arrow" aria-hidden="true">↓</span>' : "")}</div>`
 			: "";
 		const shown = piece.look ? this.picture(piece.look) : "";
 		this.root.innerHTML = `${dots}<h2>${esc(piece.title)}</h2><div class="${shown ? "split" : "plain-piece"}">${shown ? `<div class="frame">${shown}</div>` : ""}<div class="do"><p class="lead">${esc(piece.text)}</p>${board}</div></div>`;

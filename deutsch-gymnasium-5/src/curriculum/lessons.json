@@ -321,13 +321,15 @@
 		"lehrplan": "D5 · 1.3, 3.2, 1.2",
 		"cases": [
 			{
-				"prompt": "Welche Begründung stützt die Leseecke?",
+				"prompt": "Jo sagt: „Wir brauchen den Spieltisch, weil wir in Regenpausen nichts zu tun haben.“ Welches Beispiel passt zu diesem Grund?",
 				"options": [
-					"Dort können wir in Ruhe lesen.",
-					"Die Leseecke muss her, weil ich recht habe."
+					"„Am Montag hat es geregnet, und wir saßen nur herum.“",
+					"„Zu Hause spiele ich am liebsten Schach.“",
+					"„Einen Spieltisch gibt es in vielen Farben.“"
 				],
-				"answer": "Dort können wir in Ruhe lesen.",
-				"feedback": "Ruhe beim Lesen ist ein sachlicher Nutzen."
+				"answer": "„Am Montag hat es geregnet, und wir saßen nur herum.“",
+				"former": "Dort können wir in Ruhe lesen.",
+				"feedback": "Der Regentag am Montag zeigt genau das, was Jo meint. Schach zu Hause und die Farbe des Tisches sagen nichts über Regenpausen."
 			},
 			{
 				"prompt": "Wie reagierst du auf Jos Wunsch?",
@@ -621,13 +623,15 @@
 		"lehrplan": "D5 · 2.2, 3.2",
 		"cases": [
 			{
-				"prompt": "Welche Eigenschaft zeigt der Fuchs hier?",
+				"prompt": "Neue Fabel: Ein Fuchs lauert unter einem Baum, auf dem ein Hahn sitzt. „Da kommen Hunde!“, ruft der Hahn. Kein Hund ist da, aber der Fuchs rennt weg. Wer ist hier listig?",
 				"options": [
-					"Er handelt listig, um an den Käse zu kommen.",
-					"Er teilt sein Futter großzügig."
+					"der Fuchs, denn Füchse sind in jeder Fabel listig",
+					"der Hahn, denn er rettet sich mit einem Trick",
+					"beide, denn in Fabeln sind alle Tiere listig"
 				],
-				"answer": "Er handelt listig, um an den Käse zu kommen.",
-				"feedback": "Lob und Bitte dienen seinem eigenen Ziel."
+				"answer": "der Hahn, denn er rettet sich mit einem Trick",
+				"former": "Er handelt listig, um an den Käse zu kommen.",
+				"feedback": "Es zählt, was ein Tier in dieser Fabel tut. Der Hahn erfindet die Hunde, und der Fuchs fällt darauf herein."
 			},
 			{
 				"prompt": "Welche Lehre passt zur Handlung?",
@@ -1110,13 +1114,15 @@
 				"feedback": "Der Suchbegriff benennt Ort, gesuchte Angabe und Wochentag."
 			},
 			{
-				"prompt": "Die Bücherei hat an einem Feiertag vielleicht andere Zeiten. Wie prüfst du das?",
+				"prompt": "Im Katalog der Bücherei steht bei deinem Igelbuch die Signatur „Nat 4 Ige“. Was machst du damit?",
 				"options": [
-					"Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
-					"Ich übernehme immer die Zeiten des Blogs."
+					"Ich schlage im Buch die Seite 4 auf.",
+					"Ich suche das Regal, an dem „Nat 4“ steht.",
+					"Ich tippe „Nat 4 Ige“ in eine Suchmaschine."
 				],
-				"answer": "Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
-				"feedback": "Eine Ausnahme lässt sich mit einer aktuellen Auskunft der zuständigen Stelle klären."
+				"answer": "Ich suche das Regal, an dem „Nat 4“ steht.",
+				"former": "Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
+				"feedback": "Die Signatur sagt dir, wo das Buch in der Bücherei steht. Mit den Seiten im Buch hat sie nichts zu tun."
 			}
 		],
 		"tasks": {
@@ -1398,10 +1404,15 @@
 		"lehrplan": "D5 · 3.2, 1.2",
 		"cases": [
 			{
-				"prompt": "Welcher Schritt muss vor dem Einfädeln liegen?",
-				"options": ["Oben ein Loch stanzen.", "Das Lesezeichen verschenken."],
-				"answer": "Oben ein Loch stanzen.",
-				"feedback": "Ohne Loch lässt sich das Band nicht wie beschrieben befestigen."
+				"prompt": "Ben schreibt: „Stanze oben ein Loch. Zieh das Band hindurch. Fertig!“ Beim Nachbasteln rutscht das Band wieder heraus. Welcher Satz fehlt bei Ben?",
+				"options": [
+					"„Such dir eine schöne Farbe aus.“",
+					"„Stanze das Loch ganz unten.“",
+					"„Verknote das Band.“"
+				],
+				"answer": "„Verknote das Band.“",
+				"former": "Oben ein Loch stanzen.",
+				"feedback": "Erst der Knoten hält das Band fest. Aus einem Loch weiter unten würde es genauso herausrutschen."
 			},
 			{
 				"prompt": "Welche Formulierung ist genauer?",
@@ -1453,13 +1464,11 @@
 		"lehrplan": "D5 · 3.2, 3.1",
 		"cases": [
 			{
-				"prompt": "Welche Angabe ist sachlich belegt?",
-				"options": [
-					"30 Bücher wechselten die Besitzer.",
-					"Alle fanden den Tag großartig."
-				],
-				"answer": "30 Bücher wechselten die Besitzer.",
-				"feedback": "Nur die Zahl 30 steht in den Notizen."
+				"prompt": "„Am Donnerstag tauschte die Klasse 5a in der zweiten Pause Bücher.“ Welche W-Frage bleibt offen?",
+				"options": ["Wer?", "Wo?", "Wann?"],
+				"answer": "Wo?",
+				"former": "30 Bücher wechselten die Besitzer.",
+				"feedback": "Klasse, Tausch, Tag und Pause stehen da. Dass alles in der Aula stattfand, erfährt man aus dem Satz nicht."
 			},
 			{
 				"prompt": "Was kommt nach der Abgabe?",
@@ -2095,13 +2104,15 @@
 		"lehrplan": "D5 · 4.2, 4.1, 3.1",
 		"cases": [
 			{
-				"prompt": "Welche Beziehung haben „hell“ und „dunkel“?",
+				"prompt": "„Kopf“ und „Haupt“ sind Synonyme, aber „Haupt“ klingt feierlich. In welchem Satz passt es am besten?",
 				"options": [
-					"Sie sind Antonyme.",
-					"Sie sind gleichbedeutende Synonyme."
+					"Aua, ich habe mir das Haupt gestoßen!",
+					"Der König neigte sein gekröntes Haupt.",
+					"Zieh dir die Mütze über das Haupt!"
 				],
-				"answer": "Sie sind Antonyme.",
-				"feedback": "Die Wörter benennen einen Gegensatz."
+				"answer": "Der König neigte sein gekröntes Haupt.",
+				"former": "Sie sind Antonyme.",
+				"feedback": "Der Satz über den König klingt so feierlich wie „Haupt“. Beim Stoßen und bei der Mütze geht es um den Alltag, da sagst du „Kopf“."
 			},
 			{
 				"prompt": "Was klärt die Bedeutung von „Bank“?",
@@ -2269,10 +2280,11 @@
 		"lehrplan": "D5 · 4.2",
 		"cases": [
 			{
-				"prompt": "Welche Frage passt zu „aus Rücksicht“?",
-				"options": ["Warum liest Nuri leise?", "Wem liest Nuri vor?"],
-				"answer": "Warum liest Nuri leise?",
-				"feedback": "Die Wortgruppe nennt den Grund."
+				"prompt": "„Nuri hilft heute dem Gärtner im Garten.“ Welches Satzglied ist keine adverbiale Bestimmung?",
+				"options": ["heute", "im Garten", "dem Gärtner"],
+				"answer": "dem Gärtner",
+				"former": "Warum liest Nuri leise?",
+				"feedback": "Wem hilft Nuri? Dem Gärtner. Das ist ein Dativobjekt. „Heute“ sagt, wann Nuri hilft, und „im Garten“ sagt, wo."
 			},
 			{
 				"prompt": "Was ist „leise“ in diesem Satz?",
@@ -2842,10 +2854,11 @@
 		"lehrplan": "D5 · 4.3, 4.2",
 		"cases": [
 			{
-				"prompt": "Welche Trennung stimmt?",
-				"options": ["ba-cken", "bak-ken"],
-				"answer": "ba-cken",
-				"feedback": "Die Gruppe ck wird nicht in kk verwandelt."
+				"prompt": "Wie trennst du „Spielecke“ am Zeilenende?",
+				"options": ["Spie-lecke", "Spielec-ke", "Spiel-ecke"],
+				"answer": "Spiel-ecke",
+				"former": "ba-cken",
+				"feedback": "In „Spielecke“ stecken „Spiel“ und „Ecke“. Du trennst an der Grenze zwischen den beiden Wörtern, und ck bleibt zusammen."
 			},
 			{
 				"prompt": "Welche Form lässt keinen einzelnen Vokalbuchstaben allein?",

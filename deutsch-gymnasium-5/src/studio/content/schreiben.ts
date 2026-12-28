@@ -380,6 +380,7 @@ const brief: StudioLesson = {
 				[c("start", "Liebe Mina,", "Komma")],
 				[c("middle", "vielen Dank für deine Karte.", "klein")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -389,6 +390,7 @@ const brief: StudioLesson = {
 				[c("subject", "Schade, dass du nicht kommen kannst.", "Antwort")],
 				[c("verb", "Ich erzähle dir, wie es war.", "dein Anliegen")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -791,7 +793,7 @@ const ereignis: StudioLesson = {
 	],
 	tips: [
 		"Welchen Satz könnte jemand nachzählen?",
-		"Such die Angabe in den Notizen.",
+		"Geh die Fragen der Reihe nach durch und such zu jeder die Antwort im Satz.",
 		"Lies nach, was in den Notizen auf „erst Abgabe“ folgt.",
 	],
 	slips: [
@@ -880,6 +882,7 @@ const textverarbeitung: StudioLesson = {
 				[c("guess", "Seit bitte leise.", "kein Alarm")],
 				[c("dative", "Seid bitte leise.", "richtig")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -1096,7 +1099,7 @@ const vorgang: StudioLesson = {
 	],
 	tips: [
 		"Stell dir vor, du hältst das Band in der Hand. Wo soll es hin?",
-		"Was muss schon da sein, bevor das Band hindurchpasst?",
+		"Das Band steckt schon im Loch. Was hält es dort fest?",
 		"Bei welchem Satz wissen deine Hände sofort, was sie tun?",
 	],
 	slips: [

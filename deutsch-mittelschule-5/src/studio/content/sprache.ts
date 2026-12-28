@@ -409,6 +409,7 @@ const faelle: StudioLesson = {
 				[c("plain", "Sie gibt"), c("dative", "der Katze"), c("plain", "den Napf.")],
 				[c("plain", "Sie gibt"), c("dative", "dem Hund"), c("plain", "den Napf.")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -559,6 +560,7 @@ const pronomen: StudioLesson = {
 			title: "Unklar? Dann nimm den Namen",
 			text: "„Mira gibt Lea ihr Heft.“ Wessen Heft ist das? Man weiß es nicht. Mit dem Namen wird es klar.",
 			chips: [[c("plain", "ihr Heft", "Mira? Lea?")], [c("dative", "Leas Heft", "eindeutig")]],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -615,7 +617,7 @@ const pronomen: StudioLesson = {
 	],
 	tips: [
 		"Setz „Heft“ dahinter: … Heft.",
-		"Es geht um Miras eigenes Heft.",
+		"Mira zeigt beim Sprechen mit dem Finger auf ein Heft. Bei welchem Wort?",
 		"Wem hilft Jo? Wen sieht Jo? Hier brauchst du „Wem?“.",
 	],
 	own: tap(

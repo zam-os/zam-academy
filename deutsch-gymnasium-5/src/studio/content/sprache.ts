@@ -284,6 +284,7 @@ const wortarten: StudioLesson = {
 				[c("subject", "Die zwei kleinen Hunde"), c("verb", "laufen.")],
 				[c("subject", "Sie", "Pronomen"), c("verb", "laufen.")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -460,6 +461,7 @@ const faelle: StudioLesson = {
 				[c("plain", "Sie gibt"), c("dative", "der Katze"), c("plain", "den Napf.")],
 				[c("plain", "Sie gibt"), c("dative", "dem Hund"), c("plain", "den Napf.")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -620,6 +622,7 @@ const pronomen: StudioLesson = {
 			title: "Unklar? Dann nimm den Namen",
 			text: "„Mira winkt Lina, weil sie das Heft gefunden hat.“ Wer hat es gefunden? Mit dem Namen wird es klar.",
 			chips: [[c("plain", "weil sie …", "Mira? Lina?")], [c("dative", "weil Lina …", "eindeutig")]],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -1520,7 +1523,7 @@ const wortbedeutung: StudioLesson = {
 	],
 	tips: [
 		"„Anti“ heißt „gegen“. Welches Fachwort klingt so ähnlich?",
-		"Kannst du „hell“ durch „dunkel“ ersetzen, ohne den Sinn zu ändern?",
+		"Lies die drei Sätze laut. Welcher klingt nicht nach Alltag?",
 		"Woran hast du erkannt, wo Lea landet?",
 	],
 	slips: [
@@ -1848,7 +1851,7 @@ const adverbiale: StudioLesson = {
 	],
 	tips: [
 		"„Kausal“ hat mit Ursache und Grund zu tun.",
-		"Was erfährst du aus „aus Rücksicht“: eine Person oder einen Grund?",
+		"Stell zu jedem Satzglied eine Frage: Wann? Wo? Wem?",
 		"Welche Frage beantwortet das Wort „leise“?",
 	],
 	slips: [

@@ -275,6 +275,7 @@ const wortarten: StudioLesson = {
 				[c("subject", "Die zwei kleinen Hunde"), c("verb", "laufen.")],
 				[c("subject", "Sie", "Pronomen"), c("verb", "laufen.")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -431,6 +432,7 @@ const faelle: StudioLesson = {
 				[c("plain", "Sie gibt"), c("dative", "der Katze"), c("plain", "den Napf.")],
 				[c("plain", "Sie gibt"), c("dative", "dem Hund"), c("plain", "den Napf.")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -591,6 +593,7 @@ const pronomen: StudioLesson = {
 			title: "Unklar? Dann nimm den Namen",
 			text: "„Mira winkt Lina, weil sie das Heft gefunden hat.“ Wer hat es gefunden? Mit dem Namen wird es klar.",
 			chips: [[c("plain", "weil sie …", "Mira? Lina?")], [c("dative", "weil Lina …", "eindeutig")]],
+			leads: true,
 		},
 	],
 	rounds: [
