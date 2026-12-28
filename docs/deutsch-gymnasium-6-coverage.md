@@ -11,7 +11,20 @@ The package covers the shared Bavarian Grade 6 Gymnasium syllabus in four learni
 
 The matrix marks live communication, performing, reading a complete book with peers, independent research, real film analysis, using an external word processor and peer editing as supported activities. The workshops supply practice, models or prompts for carrying these out. Draft comparison uses a learner checklist.
 
+Since version 0.1 every lesson has five steps: a picture that reacts, short explanations, three workshop rounds, one row of tasks and an own text compared with a model. The evidence column of the matrix names these rounds and tasks. The expectations, their lessons and their status are unchanged; the wording of the matrix still equals the source saved on 2026-11-19.
+
 Grade 5 teaches word classes, cases, common adverbials, basic clauses and spelling. The Grade 6 models deepen those foundations with clause functions, the use of the passive, and spelling strategies in context. The Grade 7 curriculum adds the subjunctive in reported speech and additional clause relations. Those are outside this package’s learning goals. [LehrplanPLUS German 5](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/deutsch), [LehrplanPLUS German 7](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/deutsch)
+
+17 of the 49 topics are also part of [German 5 Gymnasium](../deutsch-gymnasium-5/). Their pictures, openings, rounds, cases and tasks are new, and `tests/progression.test.ts` compares both packages. These parts still equal Grade 5:
+
+| Lesson | Same as in Grade 5 |
+| --- | --- |
+| `d6-textverarbeitung` | reference text, both writing tasks, two cards |
+| `d6-dehnung` | both writing tasks, two cards |
+| `d6-schaerfung` | both writing tasks, two cards |
+| `d6-aehnliche-woerter` | reference text |
+
+The six cards are published and keep their wording under the rules for published cells. A learner who takes both packages meets them twice.
 
 ## Legacy inventory
 
