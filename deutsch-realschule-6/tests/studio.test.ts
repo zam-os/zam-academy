@@ -692,6 +692,26 @@ describe("pictures", () => {
 	});
 });
 
+describe("sliders", () => {
+	/** Where each slider shows what the child found, written down a second time. */
+	const FOUND_AT: Record<string, string> = {
+		"d6-wege-hoeren": "Nein! Gleich dahinter liegt rechts die Tür zum Jugendzentrum.",
+		"d6-kernaussagen": "Perfekt! Drei Notizen, und nichts Wichtiges fehlt.",
+		"d6-leserolle": "Rolle 1 ist voll. Rolle 2 ist noch leer. Was fehlt?",
+		"d6-diskontinuierlich": "14:35 Uhr: Nur C fährt noch. Ankunft: 15:08 Uhr. Das ist zu spät!",
+		"d6-zeitformen": "Da ist die Stelle: Später wird das Lesen schon fertig sein.",
+	};
+	it("confirm the stop that answers the question, and keep its picture", () => {
+		const found: Record<string, string> = {};
+		for (const { id } of LESSONS) {
+			const { explore, finalLook } = studioLesson(id);
+			if (explore.kind !== "slide") continue;
+			found[id] = explore.stops[explore.goal];
+			expect(finalLook, id).toBe(`${explore.goal}`);
+		}
+		expect(found).toEqual(FOUND_AT);
+	});
+});
 describe("tasks beside each other", () => {
 	it("no required task repeats the quick check", () => {
 		const words = (text: string) =>

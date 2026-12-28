@@ -186,13 +186,13 @@ const kernaussagen: StudioLesson = {
 			"Perfekt! Drei Notizen, und nichts Wichtiges fehlt.",
 			"Zu fest! Jetzt darf jeder Bücher nehmen, sogar gegen ein zerrissenes.",
 		],
-		goal: 3,
+		goal: 2,
 	},
 	finalLook: "2",
 	again: "Den Text über die Tauschregel noch einmal lesen",
 	headline: "Presse quetscht Regel zu Brei",
 	hook: "Elif hat eine Wortpresse gebaut. Dreh sie langsam zu. Wann ist der Text kurz genug, und wann zu kurz?",
-	found: "Eine gute Notiz liegt dazwischen: Alles Überflüssige ist weg, aber jede Bedingung steht noch da.",
+	found: "Drei Notizen genügen: Alles Überflüssige ist weg, aber jede Bedingung steht noch da. Presst du fester, spritzt sogar „gut erhalten“ heraus.",
 	pieces: [
 		{
 			kind: "text",

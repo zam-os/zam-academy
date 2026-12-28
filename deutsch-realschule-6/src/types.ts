@@ -18,7 +18,7 @@ export interface Case {
 	prompt: string;
 	options: string[];
 	answer: string;
-	/** The right answer of the case that stood here before version 0.1. */
+	/** The right answer of the case that stood here before version 0.2. */
 	former?: string;
 	feedback: string;
 }
