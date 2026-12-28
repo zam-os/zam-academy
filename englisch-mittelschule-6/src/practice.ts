@@ -1,4 +1,4 @@
-import type { Lesson, Practice } from "./types";
+import type { Short } from "./studio/types";
 
 export const esc = (value: string): string =>
 	value.replace(
@@ -21,50 +21,33 @@ export const normalise = (value: string): string =>
 		.toLocaleLowerCase("en")
 		.replace(/\s+/g, " ")
 		.replace(/(\d),(\d)/g, "$1.$2")
-		.replace(/[.!?]+$/, "");
+		.replace(/^£\s+/, "£")
+		.replace(/(\d)\s*([ap])\.?m\.?$/, "$1 $2m")
+		.replace(/[.!?]+$/, "")
+		.replace(/[‑‐]/g, "-")
+		.replace(/\bcannot\b|\bcan not\b/g, "can't")
+		.replace(/\bdoes not\b/g, "doesn't")
+		.replace(/\bmust not\b/g, "mustn't")
+		.replace(/\bfavourite/g, "favorite")
+		.replace(/\bcolour/g, "color")
+		.replace(/\bcentre\b/g, "center")
+		.replace(/\bpractise\b/g, "practice")
+		.replace(/\btravelling\b/g, "traveling")
+		.replace(/\borganise/g, "organize")
+		.replace(/\bdo not\b/g, "don't")
+		.replace(/\bwill not\b/g, "won't")
+		.replace(/\b(did|were|was|have|has|is|are) not\b/g, "$1n't");
 
-export const isReferenceLanguageLesson = (lesson: Lesson): boolean =>
-	lesson.stage === "words-structures" ||
-	lesson.stage === "tenses-syntax" ||
-	lesson.bindings.some((binding) => /\bE6\s+(1\.2|4)\b/.test(binding)) ||
-	Boolean(lesson.optional);
-
-export function checkPractice(
-	practice: Practice[],
-	answers: string[],
-): boolean[] {
+export function checkPractice(practice: Short[], answers: string[]): boolean[] {
 	if (answers.length !== practice.length) return practice.map(() => false);
 	return practice.map(
 		(item, index) =>
 			typeof answers[index] === "string" &&
 			item.answers.some(
-				(answer) => normalise(answer) === normalise(answers[index]),
+				(answer) =>
+					normalise(answer.replace(/^~/, "")) === normalise(answers[index]),
 			),
 	);
-}
-
-/** Stable answer order with different correct positions across lessons. */
-export function quizOptions(lesson: Lesson): string[] {
-	const options = [lesson.quiz.answer, ...lesson.quiz.wrong];
-	let seed = 2166136261;
-	for (const character of lesson.id)
-		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
-	const offset = seed % options.length;
-	return [...options.slice(offset), ...options.slice(0, offset)];
-}
-
-/** Keep a wrong attempt useful without exposing the prepared solution. */
-export function quizFeedback(lesson: Lesson, selected: string): string {
-	return selected === lesson.quiz.answer
-		? `Richtig. ${lesson.quiz.explanation}`
-		: "Noch einmal überlegen. Prüfe die Frage und die passende Stelle im Material oder in der Regel.";
-}
-
-/** A solved field may show its explanation; unfinished fields retain the task. */
-export function practiceFeedback(item: Practice, correct: boolean): string {
-	return correct
-		? item.feedback
-		: "Noch prüfen. Vergleiche deine Ergänzung mit dem Satzbau und den Angaben im Material.";
 }
 
 export const canReview = (text: string): boolean => text.trim().length >= 20;

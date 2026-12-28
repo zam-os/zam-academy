@@ -1,26 +1,47 @@
-# ZAM Academy — Englisch 6. Klasse Mittelschule
+# English 6 for Bavarian Mittelschule
 
-Eigenständige Offline-Web-App für Englisch in der **6. Klasse Mittelschule** nach dem bayerischen **LehrplanPLUS**.
+Ella from Liverpool and Jay from Chicago guide learners through six stages on a harbour map. The 36 lessons work offline in a single HTML file. The characters, conversations and practice data are fictional. The [coverage notes](../docs/englisch-mittelschule-6-coverage.md) describe the curriculum, sources, limitations and the 109 linked ZAM cards.
 
-## Aufbau des Pakets
+| Stage | What learners do |
+| --- | --- |
+| UK and USA | Locate cities, check into a hostel, shop, follow directions and listen for sound differences. |
+| Everyday life | Give a routine, describe a room, discuss clothes and health, read a notice and take a phone message. |
+| School | Compare clubs, write home from camp, take notes, read dictionary entries and plan revision. |
+| Leisure | Follow a sports timetable, arrange a call, compare holidays, explain a programme and write a rhyme. |
+| Words and structures | Build numbers up to 1,000 and dates up to the 31st, practise plurals, quantities, pronouns and word combinations. |
+| Tenses and syntax | Compare heights, interpret rules, distinguish routines from current actions, make predictions and order a sentence. |
 
-- **6 Lernstufen, 36 Lektionen** (je 6 Lektionen pro Lernbereich/Stufe):
-  1. `uk-usa` — UK, USA und Begegnungen (UK-Länder & wichtige Städte, 50 US-Staaten & Hauptstadt Washington, D.C., Jugendherberge, Souvenirladen & Zeitungskiosk, Wegerklärungen im Stadtplan, verbundene Aussprache & IPA)
-  2. `everyday` — Alltagsleben, Zimmer und Heimatort (Alltagsroutinen & Alltagsprobleme, Wohnung & Zimmer mit gezeichneter Raum-Szene, Kleidung & Befinden, Heimatort & Wetter/Klima, Verlustanzeigen & Schilder, amerikanischer Anrufbeantworter)
-  3. `school` — Schulleben, Klassenfahrt und Methoden (Arbeitsgemeinschaften mit Grafik, Klassenfahrt & Schullandheim, Schulfest mit *note-making*, Wörterbuch & Grammatikhilfen *tense/present progressive/will-future*, Cluster & Internationalismen, Lernstrategien & Analogien)
-  4. `leisure` — Freizeit, Reisen, Medien und Texte (Sportveranstaltungen mit Grafik & Hörtext, Lesen/Fernsehen/digitale Kommunikation, Ferien & Reisen, Feiertage in UK & USA, Sprachmittlung Freizeitprogramm, kreative Gedichte & Steckbriefe)
-  5. `words-structures` — Sprachwerkstatt I: Zahlen, Pronomen und Wortschatz (Grundzahlen bis 1000 mit interaktivem Zerleger, Ordnungszahlen bis 31 & Daten mit Explorer, *feet/teeth/clothes*, Mengenbezeichnungen *cup/box of* & *of*-Genitiv, Objektpronomen, Indefinitpronomen & *these/those*, *phrasal verbs*/Kollokationen/*Gerund*, Präpositionen & Konjunktionen)
-  6. `tenses-syntax` — Sprachwerkstatt II: Steigerung, Modalverben, Zeiten und Satzbau (germanische Steigerung mit *-er*/*the ...-est* plus *good/bad* im Balken-Explorer, Modalverben *can/can't/must/have (got) to*, *present tense progressive*, *simple present* vs. *present progressive*, *will-future*, Adverbien & *SVO* mit Ort vor Zeit)
-- **108 Werkstatt-Ziele** (3 pro Lektion), **72 Schreib-/Sprechaufgaben** (Level 1 + Level 2) mit Selbstkontrolle und **109 ZAM-Lernkarten** (`cell.json`, 3–4 pro Atom).
-- **Lehrplan-Abgrenzung:** Baut auf Klasse 5 auf (UK, 0–100, `` `s ``-Genitiv, *simple present*, *simple past*) und grenzt Inhalte der **7. Klasse Mittelschule** (*present perfect simple*, *going-to-future*, *past progressive*, romanische Steigerung mit *more/most*, *should/shouldn't*, Reflexiv-/Possessiv-/Relativpronomen, *much/many*-Kontrast) ausdrücklich aus.
+## Playing a lesson
 
-## Entwicklung und Prüfung
+1. **Entdecken** invites the learner to explore three objects using the picture or its labelled buttons.
+2. **Verstehen** gives three short explanations and a takeaway. The full reading is under *Alles noch einmal lesen*. Five lessons include listening with a local voice or a reader.
+3. **Werkstatt** asks the learner to match pairs, mark clues and respond in a conversation. Each round accepts a keyboard or taps. Matching also supports dragging.
+4. **Üben** starts with a quick check and three guided tasks. The last two tasks are voluntary. Bonus help appears after an unsuccessful attempt.
+5. **Zeigen** keeps two separate drafts with models and self-assessment. *Extra* holds the former second writing prompt.
 
-```bash
+The three workshop rounds and the first four practice tasks complete the lesson. Listening lessons also require a completed reading by a local voice or a confirmed reading by another person. Writing and bonus work are optional. The album collects postcards.
+
+The browser keeps progress in `englisch_ms6_academy_progress_v1`. Both old `&level=` links still open the lesson. Version 0.0 stored a single practice mark per group. The whole group, whether it contained two or three inputs, covers the first two guided tasks. Each lesson has a new third prompt. An assessed first draft in a legacy save supplies credit for that prompt once. New drafts and bonus marks cannot supply that credit. The app does not upload writing or progress.
+
+## Building and checking
+
+Run these commands in this directory. `npm run dev` uses port 5262. The release ZIP contains the offline build.
+
+```sh
 npm ci
 npx tsc --noEmit
 npm test
-npm run check:curriculum
 npm run build
 npm run package:zip
 ```
+
+Each browser run starts a new headless Chrome profile. Set `CHROME_BIN` if Chrome is outside the default macOS location. Set `BROWSER_QA_DIR` to keep the reports and screenshots together.
+
+```sh
+for part in measure studio positions lessons
+do
+  BROWSER_QA_DIR="$TMPDIR/ms6-$part" BROWSER_QA_PART="$part" node scripts/verify-browser.mjs
+done
+```
+
+Use `BROWSER_QA_FILE=/absolute/path/to/old/dist/index.html` with `measure` to repeat the baseline. The [coverage notes](../docs/englisch-mittelschule-6-coverage.md) explain the two counting methods. Headless checks cannot assess the sound of a voice or a learner’s pronunciation.

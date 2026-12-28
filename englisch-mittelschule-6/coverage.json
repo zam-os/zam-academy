@@ -1,11 +1,11 @@
 {
 	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/englisch",
-	"curriculum_sha256": "7035724bed5101631795092ec348a197e8b95d2c6565a8fd378934444985c09a",
-	"checked": "2026-11-19",
+	"curriculum_sha256": "aec0902294a6ac76def3b52420f751153dd8f7e8bd425fde421a388f033184bb",
+	"checked": "2026-12-28",
 	"prior_curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/englisch",
-	"prior_curriculum_sha256": "41e6691545b91a1e4bd9b3216b2089cd1b3024f1ebeb6ece054f445fc81c7c18",
+	"prior_curriculum_sha256": "9c624afb093ccfdd383aa09b3365e7d20254be55bbd2456aa3d29229bc742773",
 	"boundary_curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/englisch/regelklasse",
-	"boundary_curriculum_sha256": "1d4c7dbcd50fe2389536c4ca558bab6618755d02427c086c8d5ff622291beab1",
+	"boundary_curriculum_sha256": "81e37671fe57224107492212bedce0a4c41d8927cf57e73e0f2616212c81857c",
 	"rows": [
 		{
 			"lb": "E6 1.1 Hör- und Hörsehverstehen (1)",
@@ -15,7 +15,7 @@
 				"e6m-sports-events"
 			],
 			"status": "supported",
-			"evidence": "Hörskripte (lokale Computerstimme/Vorleseskript) und Dialogübungen bereiten vor; natürliche Wiederholung auf Nachfrage und reale Hörseh-Mimik bleiben im Unterricht."
+			"evidence": "Partner reading or a local voice plays the hostel and sports scripts. Natural conversation, gesture and repetitions on request need a partner."
 		},
 		{
 			"lb": "E6 1.1 Hör- und Hörsehverstehen (2)",
@@ -25,7 +25,7 @@
 				"e6m-sounds-connected-ipa"
 			],
 			"status": "supported",
-			"evidence": "Nachricht auf dem Anrufbeantworter (e6m-answering-machine) mit lokaler Sprachausgabe/Partner-Check und Globalverständnisfragen; echte Video-Hörsehtexte bleiben im Unterricht."
+			"evidence": "The voicemail and pronunciation scripts support listening for the main idea. Real audiovisual stories need classroom material."
 		},
 		{
 			"lb": "E6 1.1 Hör- und Hörsehverstehen (3)",
@@ -36,7 +36,7 @@
 				"e6m-sports-events"
 			],
 			"status": "supported",
-			"evidence": "Britische und amerikanische Hörskripte (e6m-directions-listening en-GB, e6m-answering-machine und e6m-sports-events en-US) mit markierten Störgeräuschen im Text und gezielten Detailfragen; echte Tonaufnahmen mit Hintergrundgeräuschen ergänzen im Unterricht."
+			"evidence": "Three scripts train listening for route, meeting and sports details. Local voice preferences are British or American. Actual background sounds and video require recordings."
 		},
 		{
 			"lb": "E6 1.1 Leseverstehen (1)",
@@ -46,8 +46,8 @@
 				"e6m-holidays-travel",
 				"e6m-reading-tv-digital"
 			],
-			"status": "implemented",
-			"evidence": "Persönliche E-Mails, Briefe und Chats zu Schullandheim, Ferien und Medien mit Verständnis-, Kurz- und Schreibaufgaben."
+			"status": "supported",
+			"evidence": "Camp mail, holiday correspondence and the chat give models for finding facts and replying. Learners need additional practice following written instructions in English."
 		},
 		{
 			"lb": "E6 1.1 Leseverstehen (2)",
@@ -58,7 +58,7 @@
 				"e6m-creative-poems-profiles"
 			],
 			"status": "implemented",
-			"evidence": "Lineare Alltagsgeschichte (e6m-routines-problems), AG-Flyer (e6m-school-clubs) und Gedicht/Steckbrief-Vorlage (e6m-creative-poems-profiles) mit Globalverständnis-Checks."
+			"evidence": "Read the morning story and the club flyer for the sequence of events or the purpose of the text. The poem adds a short creative model."
 		},
 		{
 			"lb": "E6 1.1 Leseverstehen (3)",
@@ -69,7 +69,7 @@
 				"e6m-learning-strategies"
 			],
 			"status": "implemented",
-			"evidence": "Verlustanzeige und Schultor-Schild (e6m-lost-notices-signs), Schulfest-Plakat (e6m-school-festival-notes) und Schloss-Broschüre (e6m-learning-strategies) mit gezielter Detailentnahme."
+			"evidence": "Read the notice, gate sign, festival poster and brochure to find a colour, a rule, a price and a time."
 		},
 		{
 			"lb": "E6 1.1 Leseverstehen (4)",
@@ -79,7 +79,7 @@
 				"e6m-lost-notices-signs"
 			],
 			"status": "implemented",
-			"evidence": "Verknüpfungsaufgaben zum ausgeschlossenen Schlüsselproblem (e6m-routines-problems) und zu Hinweisen in der Verlustanzeige (e6m-lost-notices-signs)."
+			"evidence": "Connect the keys on the table with the empty hands. Infer the likely school year from the bus pass."
 		},
 		{
 			"lb": "E6 1.1 Sprechen (1)",
@@ -90,7 +90,7 @@
 				"e6m-room-flat-prepositions"
 			],
 			"status": "supported",
-			"evidence": "Dialog-Werkstätten zu Jugendherberge ('Could you say that again, please?'), Souvenirladen/Kiosk und Zimmergespräch mit Notizfeld; freie mündliche Gespräche mit Partnern bleiben im Unterricht."
+			"evidence": "Reception, shopping and room exchanges include requests for clarification. Spontaneous turns and feedback require a partner."
 		},
 		{
 			"lb": "E6 1.1 Sprechen (2)",
@@ -100,7 +100,7 @@
 				"e6m-sports-events"
 			],
 			"status": "supported",
-			"evidence": "Erzählaufgaben und Zeitverbindungs-Gerüste zu Schulfest und Sporttag; das laute freie Berichten erfolgt selbst bzw. in der Klasse."
+			"evidence": "Festival notes and a sports schedule prepare a short report. Learners deliver the report in class."
 		},
 		{
 			"lb": "E6 1.1 Sprechen (3)",
@@ -110,7 +110,7 @@
 				"e6m-school-festival-notes"
 			],
 			"status": "supported",
-			"evidence": "Stichpunkt-Muster und Plakatgliederung zum Heimatort (e6m-hometown-weather) und zum Schulfest (e6m-school-festival-notes); der freie Vortrag vor der Gruppe bleibt im Unterricht."
+			"evidence": "Town profiles and poster notes prepare a talk. Presenting to an audience and receiving feedback take place in class."
 		},
 		{
 			"lb": "E6 1.1 Schreiben (1)",
@@ -120,7 +120,7 @@
 				"e6m-hometown-weather"
 			],
 			"status": "implemented",
-			"evidence": "Ausfüllen des Jugendherbergs-Anmeldebogens (e6m-youth-hostel-check-in) und des Heimatort-Steckbriefs (e6m-hometown-weather)."
+			"evidence": "Fill in a hostel profile and a town profile using supplied field names, invented details and models."
 		},
 		{
 			"lb": "E6 1.1 Schreiben (2)",
@@ -130,7 +130,7 @@
 				"e6m-sports-events"
 			],
 			"status": "implemented",
-			"evidence": "Gezielte note-making-Aufgaben mit Zeitpunkt, Dauer und Aktivitäten für Schulfest (e6m-school-festival-notes) und Sporttag (e6m-sports-events)."
+			"evidence": "Prepare event notes with times, durations, activities and venues."
 		},
 		{
 			"lb": "E6 1.1 Schreiben (3)",
@@ -141,7 +141,7 @@
 				"e6m-routines-problems"
 			],
 			"status": "implemented",
-			"evidence": "Angeleitete E-Mail- und Briefaufgaben mit Vorlagenbausteinen (e6m-class-trip-camp, e6m-holidays-travel) und Geschichtenfortsetzung (e6m-routines-problems)."
+			"evidence": "Write camp mail, holiday correspondence and a continuation of the morning story with prompts, models and checklists."
 		},
 		{
 			"lb": "E6 1.1 Schreiben (4)",
@@ -151,8 +151,8 @@
 				"e6m-numbers-to-1000",
 				"e6m-ordinals-dates"
 			],
-			"status": "implemented",
-			"evidence": "Rechtschreibtraining mit direkter Tipp-Prüfung (forty, salad, fifth, twelfth, twenty-first) und Wörterbuchnutzung."
+			"status": "supported",
+			"evidence": "Spelling exercises include chocolate, salad, eighth and twenty-first. Extended writing and independent dictionary work still need feedback."
 		},
 		{
 			"lb": "E6 1.1 Sprachmittlung (1)",
@@ -162,7 +162,7 @@
 				"e6m-youth-hostel-check-in"
 			],
 			"status": "implemented",
-			"evidence": "Adressatenbezogene deutsche Sprachmittlung für eine Freizeit-Anmeldung (e6m-mediation-leisure) mit Du- und Sie-Aufgabe."
+			"evidence": "Explain registration details to a friend or parent in German. Include prices, deadlines and consent where relevant."
 		},
 		{
 			"lb": "E6 1.1 Sprachmittlung (2)",
@@ -172,7 +172,7 @@
 				"e6m-school-clubs"
 			],
 			"status": "implemented",
-			"evidence": "Sinngemäße deutsche Zusammenfassungen des Jugend-Freizeitprogramms (e6m-mediation-leisure) und des Schul-AG-Flyers (e6m-school-clubs)."
+			"evidence": "Summarise the club flyer and activity programme in German for different readers."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Umfang)",
@@ -182,7 +182,7 @@
 				"e6m-learning-strategies"
 			],
 			"status": "supported",
-			"evidence": "Die 36 Lektionen bauen auf Klasse 5 auf und üben einen Kernwortschatz aus den Themen- und Strukturfeldern der Jahrgangsstufe 6; der vollständige Jahresaufbau von ca. 400 Wörtern erfolgt im Lehrwerk und eigenen Vokabelheft."
+			"evidence": "Word networks and revision strategies support the annual vocabulary goal. The package does not certify a vocabulary of 400 new words and phrases."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Kontext)",
@@ -193,7 +193,7 @@
 				"e6m-phrasal-collocations-gerund"
 			],
 			"status": "implemented",
-			"evidence": "Verbindung des E5-Grundwortschatzes mit neuen E6-Themen- und Kollokationsfeldern."
+			"evidence": "Use familiar words with new collocations in routine, travel and strengths descriptions."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (unregelmäßige Plurale)",
@@ -202,7 +202,7 @@
 				"e6m-plurals-quantities-genitive"
 			],
 			"status": "implemented",
-			"evidence": "Explizite Werkstatt, Schnellcheck und Schreibübung zu feet, teeth und dem Pluralwort clothes (e6m-plurals-quantities-genitive)."
+			"evidence": "Form feet and teeth and choose a plural verb with clothes."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Grundzahlen bis 1000)",
@@ -211,7 +211,7 @@
 				"e6m-numbers-to-1000"
 			],
 			"status": "implemented",
-			"evidence": "Interaktiver Zahlenzerleger 0–1000 mit britischer and-Schreibung und orthographischen Übungen (e6m-numbers-to-1000)."
+			"evidence": "Decompose every integer from 0 to 1000 and practise reading and writing number words."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Ordnungszahlen bis 31)",
@@ -220,7 +220,7 @@
 				"e6m-ordinals-dates"
 			],
 			"status": "implemented",
-			"evidence": "Interaktiver Ordnungszahlen- und Datums-Explorer 1st–31st mit allen Schreibbesonderheiten (e6m-ordinals-dates)."
+			"evidence": "Explore ordinal words and suffixes up to 31 and read a date aloud."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Mengenbezeichnungen)",
@@ -229,7 +229,7 @@
 				"e6m-plurals-quantities-genitive"
 			],
 			"status": "implemented",
-			"evidence": "Übungen und Schreibaufgabe zu cup of, box of, bottle of und packet of (e6m-plurals-quantities-genitive)."
+			"evidence": "Combine a container, of and its contents, then change the quantity in a shopping list."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (indefinite Pronomen)",
@@ -238,7 +238,7 @@
 				"e6m-object-indefinite-demo"
 			],
 			"status": "implemented",
-			"evidence": "Gegenüberstellung und Lücken-/Schreibtraining zu somebody, nobody, something und nothing (e6m-object-indefinite-demo)."
+			"evidence": "Choose pronouns for an unspecified person or thing and use them in a lost property conversation."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Demonstrativpronomen)",
@@ -247,7 +247,7 @@
 				"e6m-object-indefinite-demo"
 			],
 			"status": "implemented",
-			"evidence": "Abgrenzung this/that (E5) zu these/those im Plural (e6m-object-indefinite-demo)."
+			"evidence": "Contrast near and distant plural objects in a glove exchange."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Adverbien)",
@@ -256,7 +256,7 @@
 				"e6m-adverbs-svo-place-time"
 			],
 			"status": "implemented",
-			"evidence": "Einordnung und Satzstellungs-Training für Zeit-, Orts- und Häufigkeitsadverbien (e6m-adverbs-svo-place-time)."
+			"evidence": "Position time, place and frequency expressions in a sentence and a weekly plan."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (phrasal verbs)",
@@ -265,7 +265,7 @@
 				"e6m-phrasal-collocations-gerund"
 			],
 			"status": "implemented",
-			"evidence": "Phrasal verbs (look for, look after, put on, take off) in Werkstatt, Kurzaufgaben und Schreibübung."
+			"evidence": "Distinguish looking for something from looking after someone. Sequence finding and putting on a jacket."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Kollokationen)",
@@ -274,7 +274,7 @@
 				"e6m-phrasal-collocations-gerund"
 			],
 			"status": "implemented",
-			"evidence": "Gezielte Kollokationen (take a photo, make a mistake, catch a bus, have a shower) in e6m-phrasal-collocations-gerund."
+			"evidence": "Practise taking photos, catching a bus and making a mistake in context."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Gerund)",
@@ -283,7 +283,7 @@
 				"e6m-phrasal-collocations-gerund"
 			],
 			"status": "implemented",
-			"evidence": "Gerund nach be good at / bad at / enjoy in Werkstatt und Produktionsaufgaben (e6m-phrasal-collocations-gerund)."
+			"evidence": "Complete an activity after good at or enjoy and write about strengths."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Präpositionen)",
@@ -294,7 +294,7 @@
 				"e6m-room-flat-prepositions"
 			],
 			"status": "implemented",
-			"evidence": "Raum-, Zeit- und Themenpräpositionen im Stadtplan, im Zimmerbild und in e6m-prepositions-conjunctions."
+			"evidence": "Use prepositions in a room, a town route and a book description. The reading gives additional examples."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Konjunktionen)",
@@ -303,7 +303,7 @@
 				"e6m-prepositions-conjunctions"
 			],
 			"status": "implemented",
-			"evidence": "Kontextaufgaben zu or und then in e6m-prepositions-conjunctions."
+			"evidence": "Connect a choice with or and sequence actions with then."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Modalverben)",
@@ -312,7 +312,7 @@
 				"e6m-modals-can-must-have-to"
 			],
 			"status": "implemented",
-			"evidence": "Eigenständige Grammatik- und Übungslektion zu can/can't, must und have (got) to inkl. don't have to."
+			"evidence": "Distinguish ability, permission, obligation and lack of obligation in school and hostel rules."
 		},
 		{
 			"lb": "E6 1.2 Wortschatz (Fachbegriffe)",
@@ -323,7 +323,7 @@
 				"e6m-will-future"
 			],
 			"status": "implemented",
-			"evidence": "Einführung und Abruf der Fachbegriffe tense, present progressive und will-future in e6m-dictionary-grammar-help und beiden Zeitenlektionen."
+			"evidence": "Identify tense, present progressive and will-future in dictionary examples and use the two forms."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (1: Vergleiche & Zugehörigkeit)",
@@ -334,7 +334,7 @@
 				"e6m-object-indefinite-demo"
 			],
 			"status": "implemented",
-			"evidence": "Abgedeckt über Mengen/of-Genitiv, germanische Steigerung und Objekt-/Demonstrativpronomen."
+			"evidence": "Describe containers and ownership, compare heights and replace names with pronouns."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (of-Genitiv)",
@@ -343,7 +343,7 @@
 				"e6m-plurals-quantities-genitive"
 			],
 			"status": "implemented",
-			"evidence": "Abgrenzung of-Genitiv (Sachen/Orte) vs. 's-Genitiv aus Klasse 5 in e6m-plurals-quantities-genitive."
+			"evidence": "Complete the name of a village and practise ownership of people’s belongings and objects."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (germanische Steigerung; good, bad)",
@@ -352,7 +352,7 @@
 				"e6m-adjectives-comparison"
 			],
 			"status": "implemented",
-			"evidence": "Interaktiver Balkenvergleich, Rechtschreibregeln und Übungen zu -er/-est sowie good/better/best und bad/worse/worst (ohne romanisches more/most aus E7)."
+			"evidence": "Compare two towers, practise spelling changes and recall the exceptional good and bad forms."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (Personalpronomen als Objekt)",
@@ -361,7 +361,7 @@
 				"e6m-object-indefinite-demo"
 			],
 			"status": "implemented",
-			"evidence": "Übersicht und Satzübungen zu me, you, him, her, it, us, them in e6m-object-indefinite-demo."
+			"evidence": "Replace people or groups with the object forms of personal pronouns."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (2: gegenwärtige & zukünftige Vorgänge)",
@@ -372,7 +372,7 @@
 				"e6m-will-future"
 			],
 			"status": "implemented",
-			"evidence": "Bildung, Gebrauch und Signalwörter für present progressive und will-future."
+			"evidence": "Distinguish action now from routine and make a forecast, promise or offer."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (present tense progressive)",
@@ -382,7 +382,7 @@
 				"e6m-simple-vs-progressive"
 			],
 			"status": "implemented",
-			"evidence": "Formbildung (am/is/are + -ing, Schreibung) und Kontrast zum simple present."
+			"evidence": "Construct affirmative and negative progressive forms and questions with be."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (will-future)",
@@ -391,7 +391,7 @@
 				"e6m-will-future"
 			],
 			"status": "implemented",
-			"evidence": "Aussage, Verneinung (won't) und Frage im will-future (ohne E7 going-to-future)."
+			"evidence": "Use will and won’t for predictions, offers, questions and short answers."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (3: Wo und Wann)",
@@ -399,8 +399,8 @@
 			"lessons": [
 				"e6m-adverbs-svo-place-time"
 			],
-			"status": "implemented",
-			"evidence": "Bejahte und verneinte Aussagen sowie Fragen mit Orts- und Zeitangaben in e6m-adverbs-svo-place-time."
+			"status": "supported",
+			"evidence": "Build statements, questions and negatives with place and time. Open answers to these questions still need a partner."
 		},
 		{
 			"lb": "E6 1.2 Grammatik (Wortstellungsregeln SVO mit Ort und Zeit)",
@@ -409,7 +409,7 @@
 				"e6m-adverbs-svo-place-time"
 			],
 			"status": "implemented",
-			"evidence": "Trainingswerkstatt und Schreibaufgaben zu SVO + Place before Time."
+			"evidence": "Put the object after the verb and practise the neutral place-before-time order."
 		},
 		{
 			"lb": "E6 1.2 Aussprache und Intonation (1)",
@@ -419,7 +419,7 @@
 				"e6m-directions-listening"
 			],
 			"status": "supported",
-			"evidence": "Linking-Vorbild 'There's ̮an ̮old ̮castle' mit Hörskript; echtes lautes Verbinden und Rückmeldung zu Intonation erfolgen mündlich im Unterricht."
+			"evidence": "Listen for linked words and practise reading aloud. A partner assesses actual pronunciation and intonation."
 		},
 		{
 			"lb": "E6 1.2 Aussprache und Intonation (2)",
@@ -428,7 +428,7 @@
 				"e6m-sounds-connected-ipa"
 			],
 			"status": "implemented",
-			"evidence": "Gezielte Zuordnung von IPA-Symbolen (/ʃ/, /tʃ/, /θ/, /s/, /iː/, /ɪ/, /æ/, /e/) zu Minimalpaaren."
+			"evidence": "Distinguish vowel and consonant pairs from IPA symbols and choose or type a matching word."
 		},
 		{
 			"lb": "E6 2 Interkulturelle Kompetenzen (1)",
@@ -440,7 +440,7 @@
 				"e6m-festivals-uk-usa"
 			],
 			"status": "implemented",
-			"evidence": "Interaktive UK- und USA-Karten plus Sachlektionen zu Sportveranstaltungen, Schulleben und Feiertagen."
+			"evidence": "Use schematic maps for the UK and USA and compare fictional school events with calendar examples."
 		},
 		{
 			"lb": "E6 2 Interkulturelle Kompetenzen (2)",
@@ -451,7 +451,7 @@
 				"e6m-festivals-uk-usa"
 			],
 			"status": "implemented",
-			"evidence": "Kulturvergleiche zu Alltagsroutinen (Schuluniform, Essenszeiten), AGs und Feiertagen mit wertschätzenden Vergleichsaufgaben."
+			"evidence": "Compare the individual routines of Ben and Pia, clubs and celebrations with personal experience."
 		},
 		{
 			"lb": "E6 2 Interkulturelle Kompetenzen (3)",
@@ -462,7 +462,7 @@
 				"e6m-clothes-wellbeing"
 			],
 			"status": "supported",
-			"evidence": "Dialogbausteine und Höflichkeitsformeln für Jugendherberge, Einkaufen und Befinden bereiten vor; echte Begegnungen finden außerhalb der App statt."
+			"evidence": "Practise a polite request at reception, a purchase and an expression of concern. Real encounters need another person."
 		},
 		{
 			"lb": "E6 3 Text- und Medienkompetenzen (1)",
@@ -472,8 +472,8 @@
 				"e6m-room-flat-prepositions",
 				"e6m-learning-strategies"
 			],
-			"status": "implemented",
-			"evidence": "Erschließung über gezeichnete Zimmer-Szene, Layout von Verlustanzeige/Schildern und Schlüsselwort-Scan."
+			"status": "supported",
+			"evidence": "Use the room illustration, lost notice heading, key words and context to identify details. Additional texts with pictures of characters belong in class."
 		},
 		{
 			"lb": "E6 3 Text- und Medienkompetenzen (2)",
@@ -483,8 +483,8 @@
 				"e6m-lost-notices-signs",
 				"e6m-mediation-leisure"
 			],
-			"status": "implemented",
-			"evidence": "Aufbauanalyse und eigenes Gestalten von Veranstaltungsplakat, Verlustanzeige und Freizeitprogramm."
+			"status": "supported",
+			"evidence": "Use the purpose and structure of posters and notices to create event notes and a lost notice. An original oral presentation needs an audience."
 		},
 		{
 			"lb": "E6 3 Text- und Medienkompetenzen (3)",
@@ -494,7 +494,7 @@
 				"e6m-hometown-weather"
 			],
 			"status": "implemented",
-			"evidence": "Gezielte Baustein-Variation eines Gedichts und eines Figuren-Steckbriefs (e6m-creative-poems-profiles) sowie Übertragung des Orts-Steckbriefs (e6m-hometown-weather)."
+			"evidence": "Replace words and characters in a poem or profile using a word bank. Adapt the town profile to another place."
 		},
 		{
 			"lb": "E6 4 Methodische Kompetenzen (1)",
@@ -502,8 +502,8 @@
 			"lessons": [
 				"e6m-dictionary-grammar-help"
 			],
-			"status": "implemented",
-			"evidence": "Wörterbuch-Auszug mit Wortarten (n., v., adj.) und Grammatikhilfen in e6m-dictionary-grammar-help."
+			"status": "supported",
+			"evidence": "Use a short bilingual dictionary extract and grammar notes. Independent searches in a full dictionary need an additional resource."
 		},
 		{
 			"lb": "E6 4 Methodische Kompetenzen (2)",
@@ -512,7 +512,7 @@
 				"e6m-clusters-internationalisms"
 			],
 			"status": "implemented",
-			"evidence": "Wortnetz-Aufbau (School → Subjects → Clubs) und Internationalismen-Training in e6m-clusters-internationalisms."
+			"evidence": "Organise school words by rooms, subjects and clubs. Add travel terms and compare related words across languages."
 		},
 		{
 			"lb": "E6 4 Methodische Kompetenzen (3)",
@@ -520,8 +520,8 @@
 			"lessons": [
 				"e6m-learning-strategies"
 			],
-			"status": "implemented",
-			"evidence": "Auswahl und Anwendung von Lernmitteln (Karteikarten, Farbmarkierungen) in e6m-learning-strategies."
+			"status": "supported",
+			"evidence": "Choose a study aid and plan a revision strategy. Using the method over time remains independent work."
 		},
 		{
 			"lb": "E6 4 Methodische Kompetenzen (4)",
@@ -531,7 +531,7 @@
 				"e6m-adjectives-comparison"
 			],
 			"status": "implemented",
-			"evidence": "Analogiebildung Deutsch–Englisch bei der germanischen Adjektivsteigerung in e6m-learning-strategies und e6m-adjectives-comparison."
+			"evidence": "Apply a familiar German comparative pattern and observe English spelling changes."
 		},
 		{
 			"lb": "E6 4 Methodische Kompetenzen (5)",
@@ -542,8 +542,8 @@
 				"e6m-answering-machine",
 				"e6m-learning-strategies"
 			],
-			"status": "implemented",
-			"evidence": "Gezielte Anwendung von Schlüsselwort-Strategien bei Wegerklärung, Verlustanzeige, Anrufbeantworter und Broschüre."
+			"status": "supported",
+			"evidence": "Focus on key details in the route, message, notice and brochure. Genuine audiovisual practice needs classroom material."
 		},
 		{
 			"lb": "E6 5 Themengebiete (Kompetenzerwartung 1)",
@@ -555,7 +555,7 @@
 				"e6m-clothes-wellbeing"
 			],
 			"status": "supported",
-			"evidence": "Situative Aufgaben zu Jugendherberge, Kiosk, Wegerklärung und Befinden bereiten vor; spontanes reales Sprachhandeln bleibt im Unterricht."
+			"evidence": "Model exchanges in service situations support everyday communication. Spontaneous problem solving still requires a partner."
 		},
 		{
 			"lb": "E6 5 Themengebiete (Kompetenzerwartung 2)",
@@ -567,7 +567,7 @@
 				"e6m-mediation-leisure"
 			],
 			"status": "implemented",
-			"evidence": "Reflexion zu UK, den 50 US-Staaten, interkulturellen Festen und adressatenbezogener Sprachmittlung."
+			"evidence": "Use city and country facts, celebrations and a leisure leaflet to compare and explain situations."
 		},
 		{
 			"lb": "E6 5 Themengebiete: UK und USA (Einblick)",
@@ -577,7 +577,7 @@
 				"e6m-usa-states-capital"
 			],
 			"status": "implemented",
-			"evidence": "Kartengestützte Einordnung von Lage und politischer Gliederung des UK und der USA."
+			"evidence": "Use both maps to locate the four UK countries and discuss the 48 contiguous US states plus Alaska and Hawaii."
 		},
 		{
 			"lb": "E6 5 Themengebiete: UK (Länder, wichtige Städte)",
@@ -586,7 +586,7 @@
 				"e6m-uk-countries-cities"
 			],
 			"status": "implemented",
-			"evidence": "UK-Städtekarte mit allen vier Ländern, Hauptstädten sowie Glasgow, Manchester, Liverpool und Birmingham."
+			"evidence": "Select cities and locate them in the appropriate country, including the distinction between Belfast and Dublin."
 		},
 		{
 			"lb": "E6 5 Themengebiete: USA (50 Staaten, Hauptstadt)",
@@ -595,7 +595,7 @@
 				"e6m-usa-states-capital"
 			],
 			"status": "implemented",
-			"evidence": "USA-Karte mit 48 zusammenhängenden Staaten + Alaska + Hawaii (= 50 Staaten) und Washington, D.C."
+			"evidence": "Identify the 50 states as a group and distinguish Washington, D.C. from Washington State."
 		},
 		{
 			"lb": "E6 5 Themengebiete: Aspekte des Alltagslebens",
@@ -607,7 +607,7 @@
 				"e6m-answering-machine"
 			],
 			"status": "implemented",
-			"evidence": "Vollständig abgedeckt in Stufe 2 (Alltagsroutinen, Alltagsprobleme, Wohnung/Zimmerbild, Kleidung/Befinden)."
+			"evidence": "Read a morning story, describe a room, ask about health and clothing and interpret a voicemail."
 		},
 		{
 			"lb": "E6 5 Themengebiete: Heimatort",
@@ -616,7 +616,7 @@
 				"e6m-hometown-weather"
 			],
 			"status": "implemented",
-			"evidence": "Steckbrief und Präsentationsgerüst zu Lage, Landschaft, Wetter/Klima und Sehenswertem (e6m-hometown-weather)."
+			"evidence": "Prepare a town profile with landscape, weather, climate and sights."
 		},
 		{
 			"lb": "E6 5 Themengebiete: Dienstleistungen",
@@ -626,7 +626,7 @@
 				"e6m-souvenir-newsagent"
 			],
 			"status": "implemented",
-			"evidence": "Begegnungen und Formulare in Jugendherberge, Souvenirladen und Zeitungskiosk (newsagent)."
+			"evidence": "Complete a hostel form and use a souvenir shop or newsagent dialogue to ask for a price."
 		},
 		{
 			"lb": "E6 5 Themengebiete: Aspekte des Schullebens",
@@ -637,7 +637,7 @@
 				"e6m-school-festival-notes"
 			],
 			"status": "implemented",
-			"evidence": "Arbeitsgemeinschaften mit Grafik, E-Mail von Klassenfahrt/Schullandheim und Schulfest-Planung."
+			"evidence": "Use club charts, camp mail and festival plans to read, take notes and write."
 		},
 		{
 			"lb": "E6 5 Themengebiete: Aspekte der Freizeitgestaltung",
@@ -649,7 +649,7 @@
 				"e6m-festivals-uk-usa"
 			],
 			"status": "implemented",
-			"evidence": "Sportveranstaltungen, Lesen/Fernsehen/digitale Kommunikation, Ferien/Reisen und britisch-amerikanische Feiertage."
+			"evidence": "Compare sports schedules, leisure media, a holiday letter and celebrations."
 		},
 		{
 			"lb": "E6 5 Themengebiete: aktuelle Themen & Interessen",
@@ -660,8 +660,11 @@
 				"e6m-creative-poems-profiles"
 			],
 			"status": "supported",
-			"evidence": "Themen wie Sporttage, digitale Medien und kreative Steckbriefe eröffnen Anlässe; tagesaktuelle Themen bringt die Klasse selbst ein."
+			"evidence": "Sample topics and open writing prompts support personal interests. Current events and their sources must be selected afresh in class."
 		}
 	],
-	"optional_lessons": []
+	"optional_lessons": [],
+	"curriculum_fixture_sha256": "7035724bed5101631795092ec348a197e8b95d2c6565a8fd378934444985c09a",
+	"prior_curriculum_fixture_sha256": "41e6691545b91a1e4bd9b3216b2089cd1b3024f1ebeb6ece054f445fc81c7c18",
+	"boundary_curriculum_fixture_sha256": "1d4c7dbcd50fe2389536c4ca558bab6618755d02427c086c8d5ff622291beab1"
 }

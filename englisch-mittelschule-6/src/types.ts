@@ -1,3 +1,4 @@
+import type { Choice, Short, StudioLesson } from "./studio/types";
 export type Level = 1 | 2;
 export interface Source {
 	id: string;
@@ -12,39 +13,11 @@ export interface Stage {
 	hue: number;
 	optional?: boolean;
 }
-export interface Practice {
-	prompt: string;
-	answers: string[];
-	feedback: string;
-}
 export interface Task {
 	language?: "de" | "en";
 	prompt: string;
 	model: string;
 	criteria: [string, string, string];
-}
-export interface WorkshopGoal {
-	label: string;
-	before: string;
-	after: string;
-	options: [string, string, string];
-	answer: string;
-	explanation: string;
-}
-export interface Workshop {
-	kind:
-		| "map"
-		| "dialogue"
-		| "sentence"
-		| "sound"
-		| "number"
-		| "ordinal"
-		| "compare"
-		| "scene"
-		| "graphic"
-		| "text";
-	mode?: "select" | "chips" | "order" | "hotspot";
-	goals: [WorkshopGoal, WorkshopGoal, WorkshopGoal];
 }
 /** One labelled shape of a drawn scene, in a 620 × 340 picture. */
 export interface SceneItem {
@@ -68,16 +41,11 @@ export interface Lesson {
 	materialLabel: string;
 	materialLanguage: "de" | "en";
 	sourceIds: string[];
-	quiz: {
-		optionLanguage: "de" | "en";
-		question: string;
-		answer: string;
-		wrong: [string, string];
-		explanation: string;
-	};
-	practice: Practice[];
+	quiz: Choice & { explanation: string };
+	practice: [Short, Short, Short];
+	bonus: [Choice | Short, Choice | Short];
+	studio: StudioLesson;
 	tasks: Record<Level, Task>;
-	workshop: Workshop;
 	listening?: boolean;
 	listeningAccent?: "en-GB" | "en-US";
 	speaking?: boolean;
