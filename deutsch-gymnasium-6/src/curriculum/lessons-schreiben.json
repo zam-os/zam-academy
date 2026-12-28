@@ -96,13 +96,14 @@
 				"feedback": "Der Bericht hält die Handlung sachlich fest."
 			},
 			{
-				"prompt": "Welche Formulierung gestaltet einen erzählten Moment als Personifikation?",
+				"prompt": "Welcher Satz will den Klassenrat überzeugen?",
 				"options": [
-					"Ein Windstoß bewegte das Schild.",
-					"Der Wind zerrte ungeduldig am Schild."
+					"Drei Schilder lagen nach der Pause hinter dem Zaun.",
+					"Nehmen wir Holzschilder, denn sie halten auch bei Sturm."
 				],
-				"answer": "Der Wind zerrte ungeduldig am Schild.",
-				"feedback": "„Ungeduldig zerren“ gibt dem Wind menschliche Züge."
+				"answer": "Nehmen wir Holzschilder, denn sie halten auch bei Sturm.",
+				"feedback": "Hier stehen ein Vorschlag und ein Grund. Der Satz über die drei Schilder hält nur fest, was zu sehen war.",
+				"former": "Der Wind zerrte ungeduldig am Schild."
 			}
 		],
 		"tasks": {
@@ -224,7 +225,7 @@
 					"Zum Glück war es der allertollste Tag der Welt!"
 				],
 				"answer": "Die Klasse erklärte anschließend die Tauschregeln.",
-				"feedback": "Der erste Satz informiert über einen belegten Handlungsschritt statt ihn zu bewerten."
+				"feedback": "Dieser Handlungsschritt steht in den Notizen. „Zum Glück“ und „allertollster Tag“ sind Wertungen."
 			},
 			{
 				"prompt": "Was ist eine passende Vorzeitigkeit?",
@@ -421,13 +422,14 @@
 				"feedback": "Präzises Verb und genauer Ort ersetzen unklare Verweise."
 			},
 			{
-				"prompt": "Was hilft bei einem wiederkehrenden Fehler?",
+				"prompt": "In der Schreibkonferenz achtet Tom nur auf den Aufbau. Welche Rückmeldung passt?",
 				"options": [
-					"Nur die rote Markierung löschen.",
-					"Regel klären und ein eigenes Beispiel prüfen."
+					"„In Zeile 2 fehlt ein Komma.“",
+					"„Den Ort erfährt man erst am Ende. Hol ihn nach vorn.“"
 				],
-				"answer": "Regel klären und ein eigenes Beispiel prüfen.",
-				"feedback": "Ohne verstandene Strategie ist derselbe Fehler beim nächsten Text wahrscheinlich."
+				"answer": "„Den Ort erfährt man erst am Ende. Hol ihn nach vorn.“",
+				"feedback": "Beim Aufbau geht es um die Reihenfolge der Angaben. Das Komma kommt später mit einer anderen Lupe dran.",
+				"former": "Regel klären und ein eigenes Beispiel prüfen."
 			}
 		],
 		"tasks": {
@@ -487,13 +489,14 @@
 				"feedback": "Absätze gliedern unterschiedliche Informationen."
 			},
 			{
-				"prompt": "Welche Korrektur passt zur Aufforderung?",
+				"prompt": "Du verschiebst „Dort tauschen wir Bücher.“ ganz an den Anfang der Einladung. Was prüfst du?",
 				"options": [
-					"Seit bitte leise.",
-					"Seid bitte leise."
+					"Ob die Schriftfarbe noch gut aussieht.",
+					"Ob man noch weiß, welcher Ort mit „dort“ gemeint ist."
 				],
-				"answer": "Seid bitte leise.",
-				"feedback": "„Seid“ ist eine Form von „sein“; „seit“ bezeichnet einen zeitlichen Anfang."
+				"answer": "Ob man noch weiß, welcher Ort mit „dort“ gemeint ist.",
+				"feedback": "„Dort“ braucht einen Ort, der schon genannt wurde. Am Anfang der Einladung fehlt er noch.",
+				"former": "Seid bitte leise."
 			}
 		],
 		"tasks": {
@@ -516,6 +519,6 @@
 				]
 			}
 		},
-		"extension": "Übernimm deinen Level-2-Entwurf in ein Textverarbeitungsprogramm. Setze Überschrift und Absätze, ersetze die Passage mit einem ungenauen Ausdruck und speichere beide Fassungen zum Vergleichen."
+		"extension": "Übernimm deinen zweiten Text in ein Textverarbeitungsprogramm. Setze Überschrift und Absätze, ersetze die Passage mit einem ungenauen Ausdruck und speichere beide Fassungen zum Vergleichen."
 	}
 ]
