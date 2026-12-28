@@ -50,7 +50,7 @@ node scripts/check-curriculum.mjs
 npm run package:zip
 ```
 
-The Grade 5 suite passes 988 tests (version 0.2); Grade 6 passes 1066 (version 0.1). Curriculum verification reports 71 and 76 rows respectively, with no missing text and matching source hashes. `package:zip` builds the self-contained HTML, creates Windows/macOS/Linux starters and compares the ZIP's exact HTML bytes. Its buffer is sized from the actual HTML so bundled audio above Node's default output-buffer size does not break verification.
+The Grade 5 suite passes 988 tests (version 0.2); Grade 6 passes 1069 (version 0.1). Curriculum verification reports 71 and 76 rows respectively, with no missing text and matching source hashes. `package:zip` builds the self-contained HTML, creates Windows/macOS/Linux starters and compares the ZIP's exact HTML bytes. Its buffer is sized from the actual HTML so bundled audio above Node's default output-buffer size does not break verification.
 
 At the repository root:
 
