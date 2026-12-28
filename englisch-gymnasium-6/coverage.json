@@ -1,22 +1,25 @@
 {
 	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/englisch/1-fremdsprache",
-	"checked": "2026-11-18",
-	"curriculum_sha256": "35684fbe52bba27222d0f8de828afa6ec3078356d6284e0b8914c6bcd985e0ca",
+	"checked": "2026-12-28",
+	"curriculum_sha256": "8a5a8b8c5a19bf6838f1aa16778a2b14b392c2d84a6dbf5fb713fdf976589c0c",
 	"neighbours": {
 		"grade5": {
 			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/englisch",
-			"sha256": "84765a9f386addc392d6910d9426d58e50fed80f7e0b7248b70c3a0e9f9ba6e6",
-			"note": "Grade 5 introduces to be, have got, simple present, present progressive, simple past, can/must/needn't/mustn't, articles, pronouns, some/any, much/many and UK/London/North America foundations."
+			"sha256": "a38d498db864b94f208299789ed0c448cca94be33cbe1b512752cdc7d3d1d4eb",
+			"note": "Grade 5 introduces to be, have got, simple present, present progressive, simple past, can/must/needn't/mustn't, articles, pronouns, some/any, much/many and UK/London/North America foundations.",
+			"fixture_sha256": "84765a9f386addc392d6910d9426d58e50fed80f7e0b7248b70c3a0e9f9ba6e6"
 		},
 		"grade6_second_language": {
 			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/englisch/2-fremdsprache",
-			"sha256": "e89029c6804747de18c4198122bba40149902bfdd80346c253c189b4f5e56024",
-			"note": "English 6 as 2nd foreign language starts in Grade 6 with Grade 5 foundations plus going-to-future and question tags and is outside this first-foreign-language package."
+			"sha256": "36c36106aa4771c76765449748a7666fba60ea9981d2b7ae13960f4c0ae4ef91",
+			"note": "English 6 as 2nd foreign language starts in Grade 6 with Grade 5 foundations plus going-to-future and question tags and is outside this first-foreign-language package.",
+			"fixture_sha256": "e89029c6804747de18c4198122bba40149902bfdd80346c253c189b4f5e56024"
 		},
 		"grade7": {
 			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/englisch/1-fremdsprache",
-			"sha256": "a11d68521059288f18a2edb3059aa78de16d18e26c26bee06505615c619d3ca3",
-			"boundary": "Grade 7 first foreign language introduces adverbs (formation, comparison, position, adjective vs adverb), reflexive and reciprocal pronouns, possessive pronouns, one(s), present perfect progressive, past perfect simple, tense sequence in temporal clauses, conditional II/III, 1066, Henry VIII, Elizabeth I, Mayflower, Wales and Desert South-West. Those targets are outside this package."
+			"sha256": "219ccaa4fb04a65126fcf11f567897bff176cd67ce39102a4057e256ef79e366",
+			"boundary": "Grade 7 first foreign language introduces adverbs (formation, comparison, position, adjective vs adverb), reflexive and reciprocal pronouns, possessive pronouns, one(s), present perfect progressive, past perfect simple, tense sequence in temporal clauses, conditional II/III, 1066, Henry VIII, Elizabeth I, Mayflower, Wales and Desert South-West. Those targets are outside this package.",
+			"fixture_sha256": "a11d68521059288f18a2edb3059aa78de16d18e26c26bee06505615c619d3ca3"
 		}
 	},
 	"scope": "Bavaria, Gymnasium, English (1st foreign language, 2. Lernjahr); one common Fachlehrplan for Jahrgangsstufe 6 across Ausbildungsrichtungen.",
@@ -33,7 +36,7 @@
 				"e6-listening"
 			],
 			"status": "supported",
-			"evidence": "The lesson prepares global and detail listening with a local script and partner reading fallback. Natural recordings, regional accents and video clips stay outside the app."
+			"evidence": "Two short spoken scripts can be read by a partner or an installed English voice. They do not provide authentic recordings, moving images or a set of contrasting accents."
 		},
 		{
 			"id": "E6-02",
@@ -43,7 +46,7 @@
 				"e6-listening"
 			],
 			"status": "supported",
-			"evidence": "The lesson trains gist, detail and speaker feelings (worried then relieved) on a local voice-message script. Natural recordings and visual media remain extra practice."
+			"evidence": "Maya's call contrasts her initial worry and relief with details of the delay and collection time. Voice, gesture and visual inference need further practice."
 		},
 		{
 			"id": "E6-03",
@@ -56,7 +59,7 @@
 				"e6-bath-names"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, a three-goal visual workshop, a quick check, constrained practice and distinct guided and transfer tasks. Longer texts include websites, recipes and historical guides."
+			"evidence": "Learners scan the museum page, recipe and travel passages for key points, times and prices. They connect the ideas to a new headline and a sequence of instructions."
 		},
 		{
 			"id": "E6-04",
@@ -67,7 +70,7 @@
 				"e6-intonation"
 			],
 			"status": "supported",
-			"evidence": "The lessons prepare rhythm, -ed endings and question melody for reading aloud. Actual pronunciation and intonation when reading aloud require a partner or teacher."
+			"evidence": "The Wordsworth stanza, marked rhymes and sound examples support rehearsed reading. A partner can assess pace and expression."
 		},
 		{
 			"id": "E6-05",
@@ -81,7 +84,7 @@
 				"e6-daily-comparison"
 			],
 			"status": "supported",
-			"evidence": "Past, future, requests, advice and opinions are prepared and noted in writing. Free spoken expression requires real conversation with partners."
+			"evidence": "Personal descriptions and polite requests can be rehearsed with the examples and original prompts. Fluency in free speech needs a listener."
 		},
 		{
 			"id": "E6-06",
@@ -94,7 +97,7 @@
 				"e6-short-talk"
 			],
 			"status": "supported",
-			"evidence": "Directions, ticket desks, pharmacy dialogues and clarification phrases are rehearsed in writing and aloud. Live spontaneous interaction requires a partner."
+			"evidence": "The town map, ticket counter and doctor's surgery prompt short exchanges and clarification. The app supplies scripted turns only."
 		},
 		{
 			"id": "E6-07",
@@ -104,7 +107,7 @@
 				"e6-short-talk"
 			],
 			"status": "supported",
-			"evidence": "The short-talk lesson teaches cue-card planning, signposting and opening/closing phrases. Delivering a two-minute talk aloud stays with a class or partner."
+			"evidence": "The wall cue card, transitions and optional speech opening prepare a short talk. A live presentation and listener feedback take place outside the app."
 		},
 		{
 			"id": "E6-08",
@@ -115,7 +118,7 @@
 				"e6-daily-comparison"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, a three-goal visual workshop, a quick check, constrained practice and distinct guided and transfer tasks for emails and picture continuations."
+			"evidence": "The excursion email and reply to a pen pal elicit a connected account and personal response with models and three self-checks each."
 		},
 		{
 			"id": "E6-09",
@@ -126,7 +129,7 @@
 				"e6-connectors"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, a three-goal visual workshop, a quick check, constrained practice and distinct guided and transfer tasks covering text structure, linking, genre features and feelings."
+			"evidence": "The excursion sequence links setting, incident, feelings and closing. The connector tasks distinguish purpose, contrast and concurrent actions."
 		},
 		{
 			"id": "E6-10",
@@ -136,7 +139,7 @@
 				"e6-mediation-oral"
 			],
 			"status": "supported",
-			"evidence": "Oral mediation situations and paraphrasing strategies are prepared in writing and spoken aloud. Spontaneous live interpreting requires another person."
+			"evidence": "At the hotel learners select a guest's relevant facts and rehearse paraphrase. A live partner is needed for spontaneous oral mediation."
 		},
 		{
 			"id": "E6-11",
@@ -146,8 +149,8 @@
 				"e6-mediation-written",
 				"e6-mediation-oral"
 			],
-			"status": "implemented",
-			"evidence": "Worked explanations, a three-goal visual workshop, a quick check, constrained practice and distinct guided and transfer tasks covering addressee-oriented written mediation and compensation strategies."
+			"status": "supported",
+			"evidence": "Hotel rules, the film programme and a camp notice provide information in both directions. The writing prompts and paraphrases support only part of the oral and written expectation."
 		},
 		{
 			"id": "E6-12",
@@ -164,7 +167,7 @@
 				"e6-bath-names"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, workshops, quick checks, practice and two-level tasks across travel, directions, weather, health, sport, music, city/country, regions and false friends. Textbook work expands total vocabulary."
+			"evidence": "The travel, health, school and regional examples exercise topic vocabulary, fixed phrases, phrasal verbs and false friends in short exchanges and writing."
 		},
 		{
 			"id": "E6-13",
@@ -175,7 +178,7 @@
 				"e6-short-talk"
 			],
 			"status": "supported",
-			"evidence": "Learners collect five personal hobby words outside the app and build a topic cue card; sustained individual vocabulary notebooks stay outside the app."
+			"evidence": "Hobby words and model cue cards suggest how to expand a personal word bank. Keeping and using it over time is independent work."
 		},
 		{
 			"id": "E6-14",
@@ -187,7 +190,7 @@
 				"e6-word-building"
 			],
 			"status": "supported",
-			"evidence": "Implemented parts: e6-picture-talk trains picture-description functional vocabulary and e6-word-building plus grammar lessons teach key grammatical terminology. Spoken classroom phrases during live lessons stay in classroom interaction."
+			"evidence": "The park and talk provide positional vocabulary, opening and closing phrases. Grammar terms are named in context. Classroom use needs interaction."
 		},
 		{
 			"id": "E6-15",
@@ -197,7 +200,7 @@
 				"e6-connectors"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, a three-goal visual workshop, a quick check, constrained practice and distinct guided and transfer tasks for so that, while and although."
+			"evidence": "Learners mark the purpose clause, repair a double connector and distinguish contrasting choices using although, so that and while."
 		},
 		{
 			"id": "E6-16",
@@ -211,7 +214,7 @@
 				"e6-connectors"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, interactive comparison explorer, workshops, quick checks, practice and two-level tasks covering every grammar point in this sublist."
+			"evidence": "The bike and train scores, relative clause edits and museum quantifiers exercise comparison, reference, omission and number."
 		},
 		{
 			"id": "E6-17",
@@ -228,7 +231,7 @@
 				"e6-conditional-1"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, interactive timeline explorer, workshops, quick checks, practice and two-level tasks covering present perfect (resultative, with experiential ever/never in e6-past-or-perfect marked as a small Grade 7 outlook beyond E6), past progressive, all three futures, modals/substitutes and conditional I."
+			"evidence": "Timelines distinguish a background action, a past event and a result now. Timetables, intentions, modal substitutes and conditions have their own tasks. Experience with ever and never is a Grade 7 outlook."
 		},
 		{
 			"id": "E6-18",
@@ -239,7 +242,7 @@
 				"e6-prep-questions"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, workshops, quick checks, practice and two-level tasks covering question tags and questions with prepositions at the end."
+			"evidence": "The question tags switch person, number and polarity. Preposition questions retain the verb's partner at the end in everyday conversation."
 		},
 		{
 			"id": "E6-19",
@@ -250,7 +253,7 @@
 				"e6-question-tags"
 			],
 			"status": "supported",
-			"evidence": "Rising and falling intonation on questions and tags plus -ed endings are explained and read by local computer speech if available. The app does not evaluate the learner's own voice."
+			"evidence": "Learners hear or rehearse sentence melody and distinguish three past endings. Pronunciation, stress and fluency need human feedback."
 		},
 		{
 			"id": "E6-20",
@@ -260,7 +263,7 @@
 				"e6-intonation"
 			],
 			"status": "supported",
-			"evidence": "Key IPA symbols and phonetic examples are practised with local speech fallback; full audio dictionaries remain external study tools."
+			"evidence": "IPA examples connect sounds with familiar words. Local playback depends on installed voices and a dictionary is still needed for new words."
 		},
 		{
 			"id": "E6-21",
@@ -276,7 +279,7 @@
 				"e6-us-regions"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, interactive UK and US maps, quick checks, practice and two-level tasks grounded in verified Wikipedia reference pages."
+			"evidence": "Selectable maps and geographical tasks locate British sites, Florida, the Rockies, New England and the Midwest relative to other regions."
 		},
 		{
 			"id": "E6-22",
@@ -287,7 +290,7 @@
 				"e6-daily-comparison"
 			],
 			"status": "supported",
-			"evidence": "Everyday city, country and school comparisons use cautious language without stereotypes. Genuine intercultural curiosity grows through real exchange and class reflection."
+			"evidence": "Contrasting voices and school examples practise avoiding generalisations. Real cultural encounters go beyond the simulation."
 		},
 		{
 			"id": "E6-23",
@@ -299,7 +302,7 @@
 				"e6-daily-comparison"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, workshops, quick checks, practice and two-level tasks for polite requests, open penpal questions and courteous everyday dialogues."
+			"evidence": "Ticket and permission requests practise polite turns. The letter exercise asks for a respectful personal response and an open question."
 		},
 		{
 			"id": "E6-24",
@@ -311,7 +314,7 @@
 				"e6-romans-wall"
 			],
 			"status": "supported",
-			"evidence": "Menus, recipes, ads, info flyers, attraction websites and short factual/historical texts are practised directly. Full adapted readers (Lektüren) remain class and home reading."
+			"evidence": "The museum and recipe examples support identifying purpose and gist. Wider genres, listening and viewing need other material."
 		},
 		{
 			"id": "E6-25",
@@ -322,7 +325,7 @@
 				"e6-menu-recipe"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, workshops, quick checks, practice and two-level tasks comparing website layout, imperatives, headings and info boxes."
+			"evidence": "Website and recipe excerpts support selective reading for times, prices, quantities, verb order and intended audience."
 		},
 		{
 			"id": "E6-26",
@@ -333,7 +336,7 @@
 				"e6-poem"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, workshops, quick checks, practice and two-level tasks asking learners to state and justify personal reactions to recipes and poetry."
+			"evidence": "Learners explain their reaction to a recipe or a poetic image in their own words, with criteria and possible responses."
 		},
 		{
 			"id": "E6-27",
@@ -345,7 +348,7 @@
 				"e6-daily-comparison"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, interactive picture scene, workshops, quick checks, practice and two-level tasks for stories, picture-based continuation and personal letters."
+			"evidence": "Prompts link a fictional excursion, park scene and letters with narrative organisation, descriptive detail and a personal report."
 		},
 		{
 			"id": "E6-28",
@@ -356,7 +359,7 @@
 				"e6-story-writing"
 			],
 			"status": "supported",
-			"evidence": "Wordsworth's public-domain Lake District stanza and creative writing prompts are covered directly. Role play, freeze frames and extended children's books remain classroom practice."
+			"evidence": "The stanza and a story opening invite creative continuation and verse writing. Extended literary reading and performance need more material."
 		},
 		{
 			"id": "E6-29",
@@ -367,7 +370,7 @@
 				"e6-flyer-website"
 			],
 			"status": "supported",
-			"evidence": "The app ships no video or film clips. Listening and media lessons state explicitly that film sequences with subtitles stay in classroom work."
+			"evidence": "Listening strategies mention facial expressions and subtitles. The illustrated scenes and written material cannot provide film comprehension practice."
 		},
 		{
 			"id": "E6-30",
@@ -377,7 +380,7 @@
 				"e6-word-building"
 			],
 			"status": "supported",
-			"evidence": "Mind maps, grammar reference navigation and error checks are taught; sustained personal error logs and study habits stay outside the app."
+			"evidence": "The word-building notes suggest thematic collections and error lists. Long-term vocabulary practice remains with the learner."
 		},
 		{
 			"id": "E6-31",
@@ -388,7 +391,7 @@
 				"e6-language-links"
 			],
 			"status": "supported",
-			"evidence": "Word-building patterns (un-, re-, -er) and cognates from German/Latin/French are practised directly; broad independent reading with context guessing stays ongoing."
+			"evidence": "Prefixes, suffixes and language comparisons provide specific strategies to try. Independent use across new texts needs further guidance."
 		},
 		{
 			"id": "E6-32",
@@ -399,7 +402,7 @@
 				"e6-current-events"
 			],
 			"status": "supported",
-			"evidence": "Dictionary fields, reference views and source checking are taught; the school textbook, external bilingual/online dictionaries and word processors remain outside the app."
+			"evidence": "A dictionary entry illustrates parts of speech and past forms. Actual reference work with a textbook or dictionary is outside the package."
 		},
 		{
 			"id": "E6-33",
@@ -411,8 +414,8 @@
 				"e6-doctor",
 				"e6-mediation-oral"
 			],
-			"status": "implemented",
-			"evidence": "Worked explanations, workshops, quick checks, practice and two-level tasks integrating skills from LB 1–4 in everyday scenarios."
+			"status": "supported",
+			"evidence": "Simulated travel exchanges and hotel mediation combine several skills. Independent communication with an unfamiliar person needs live practice."
 		},
 		{
 			"id": "E6-34",
@@ -424,7 +427,7 @@
 				"e6-us-regions"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, workshops, quick checks, practice and two-level tasks reflecting deliberately on language patterns and cultural regions."
+			"evidence": "Word families, language comparisons and the two fictional accounts prompt reflection on shared roots and on differences within countries."
 		},
 		{
 			"id": "E6-35",
@@ -439,7 +442,7 @@
 				"e6-city-country"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, town-map workshop, quick checks, practice and two-level tasks covering sport, music, station/tickets, doctor/pharmacy, cinema/museum, weather, directions and customs."
+			"evidence": "Tourist exchanges, sports, music, directions, a health dialogue and weather plans connect familiar activities with useful vocabulary."
 		},
 		{
 			"id": "E6-36",
@@ -450,7 +453,7 @@
 				"e6-daily-comparison"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, workshops, quick checks, practice and two-level tasks comparing city/country and multicultural life including Notting Hill Carnival."
+			"evidence": "Rural and urban accounts, a school letter from Bavaria and comparison prompts connect British and American examples with the learner's own setting."
 		},
 		{
 			"id": "E6-37",
@@ -464,7 +467,7 @@
 				"e6-us-regions"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, interactive UK and US maps, quick checks, practice and two-level tasks covering Cornwall, Lake District, Florida, Rocky Mountains, New England, Midwest and US diversity."
+			"evidence": "Maps, place names and reading tasks distinguish British regions and US states and regions. The diagrams are schematic and explicitly oriented."
 		},
 		{
 			"id": "E6-38",
@@ -475,7 +478,7 @@
 				"e6-bath-names"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, interactive UK map, quick checks, practice and two-level tasks covering Celts and Romans in Britain: Hadrian's Wall, Bath, -chester/-caster place names and Roman roads."
+			"evidence": "The wall, roads, Bath, Avon and place name endings connect geography and history. The origin of the Thames name is flagged as uncertain."
 		},
 		{
 			"id": "E6-39",
@@ -485,7 +488,7 @@
 				"e6-current-events"
 			],
 			"status": "supported",
-			"evidence": "The current-events lesson provides a structured checklist and source rule; learners look up a real recent event externally and invent no live statistics."
+			"evidence": "The checklist and a fictional bulletin separate event and check dates. The learner needs a current external source to report a real event."
 		},
 		{
 			"id": "E6-40",
@@ -497,7 +500,8 @@
 				"e6-past-progressive"
 			],
 			"status": "implemented",
-			"evidence": "Worked explanations, timeline explorer, quick checks, practice and two-level tasks comparing English, German and 2nd foreign language, avoiding interference and deepening aspect."
+			"evidence": "Language links contrast literal transfer, collocations and vocabulary roots. Past-tense examples and explanations compare completed and ongoing actions."
 		}
-	]
+	],
+	"curriculum_fixture_sha256": "35684fbe52bba27222d0f8de828afa6ec3078356d6284e0b8914c6bcd985e0ca"
 }

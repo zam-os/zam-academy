@@ -1,3 +1,6 @@
+import { esc } from "./practice";
+import { at, motif } from "./studio/art";
+import { figure } from "./studio/people";
 /** Schematic learning maps and visual explorers. North is up. Distances are not to scale. */
 export type MapPoint = readonly [number, number];
 
@@ -5,8 +8,8 @@ export const SCOTLAND = [
 	[245, 24],
 	[338, 22],
 	[385, 68],
-	[342, 126],
-	[245, 126],
+	[344, 134],
+	[244, 134],
 	[232, 76],
 ] as const satisfies readonly MapPoint[];
 
@@ -26,8 +29,8 @@ export const ENGLAND = [
 
 export const WALES = [
 	[194, 202],
-	[246, 202],
-	[246, 276],
+	[252, 202],
+	[254, 276],
 	[194, 278],
 	[186, 238],
 ] as const satisfies readonly MapPoint[];
@@ -41,10 +44,10 @@ export const CORNWALL = [
 ] as const satisfies readonly MapPoint[];
 
 export const LAKE_DISTRICT = [
-	[248, 166],
+	[252, 166],
 	[282, 166],
 	[282, 196],
-	[248, 196],
+	[252, 196],
 ] as const satisfies readonly MapPoint[];
 
 export const HADRIANS_WALL = [
@@ -124,11 +127,16 @@ export const UK_PLACES = {
 } as const;
 
 export const WEST = [
-	[46, 48],
+	[46, 36],
+	[76, 48],
 	[252, 48],
 	[252, 256],
-	[62, 246],
-	[46, 140],
+	[188, 256],
+	[139, 238],
+	[102, 232],
+	[80, 195],
+	[46, 143],
+	[36, 99],
 ] as const satisfies readonly MapPoint[];
 
 export const ROCKY_MOUNTAINS = [
@@ -140,7 +148,13 @@ export const ROCKY_MOUNTAINS = [
 
 export const MIDWEST = [
 	[252, 48],
-	[446, 48],
+	[327, 48],
+	[351, 58],
+	[399, 62],
+	[382, 79],
+	[405, 89],
+	[420, 70],
+	[446, 86],
 	[446, 166],
 	[252, 166],
 ] as const satisfies readonly MapPoint[];
@@ -148,9 +162,14 @@ export const MIDWEST = [
 export const SOUTH = [
 	[252, 166],
 	[524, 166],
-	[496, 264],
-	[440, 264],
-	[340, 286],
+	[491, 219],
+	[484, 258],
+	[448, 258],
+	[414, 241],
+	[384, 254],
+	[338, 253],
+	[302, 309],
+	[266, 278],
 	[252, 256],
 ] as const satisfies readonly MapPoint[];
 
@@ -165,14 +184,18 @@ export const FLORIDA = [
 export const NORTHEAST = [
 	[446, 86],
 	[536, 86],
-	[536, 166],
+	[548, 134],
+	[524, 166],
 	[446, 166],
 ] as const satisfies readonly MapPoint[];
 
 export const NEW_ENGLAND = [
-	[536, 42],
-	[602, 42],
-	[596, 118],
+	[536, 86],
+	[566, 31],
+	[586, 38],
+	[602, 62],
+	[574, 80],
+	[583, 113],
 	[536, 118],
 ] as const satisfies readonly MapPoint[];
 
@@ -242,172 +265,166 @@ export const TOWN_ROUTES = {
 const path = (points: readonly MapPoint[]) =>
 	points.map(([x, y], index) => `${index ? "L" : "M"}${x} ${y}`).join(" ");
 
-function ukPins(ids: (keyof typeof UK_PLACES)[]): string {
-	return ids
-		.map((id) => {
-			const place = UK_PLACES[id];
-			return `<circle data-city="${id}" cx="${place.pin[0]}" cy="${place.pin[1]}" r="4.5"/><text data-city-label="${id}" x="${place.labelAt[0]}" y="${place.labelAt[1]}" text-anchor="${place.anchor}">${place.name}</text>`;
-		})
+// Keep all labels in reflowable HTML. Only the active route is drawn over the map.
+export interface Pin {
+	name: string;
+	pin: MapPoint;
+	note: string;
+	trace?: string;
+}
+export function diagram(view: string, alt: string, art: string, pins: Pin[]) {
+	const first = pins[0];
+	return `<div class="geo"><div><svg viewBox="${view}" role="img" lang="en" aria-label="${esc(alt)}">
+ ${art}
+ <path id="trace" fill="none" stroke="#81226a" stroke-linecap="round" stroke-width="8" d="${first.trace ?? ""}"/>
+ <g id="pin" transform="translate(${first.pin.join(" ")})"><circle r="13" stroke="#162b47" fill="#ffdb6a" stroke-width="4"/><circle r="5" fill="#162b47"/></g></svg>
+ <p id="location" lang="en" role="status"><span id="pin-label">${esc(first.name)}</span><span id="area"> · ${esc(first.note)}</span></p></div>
+ <div class="pin-list" lang="en">${pins.map((p, i) => `<button type="button" class="button secondary" aria-pressed="${i === 0}" data-pin="${p.pin}" data-area="${esc(p.note)}" data-trace="${p.trace ?? ""}">${esc(p.name)}</button>`).join("")}</div></div>`;
+}
+const land = (pts: readonly MapPoint[], fill: string) =>
+	`<path fill="${fill}" stroke="#315568" stroke-width="3" d="${path(pts)}Z"/>`;
+const dots = (pts: readonly { pin: MapPoint }[]) =>
+	pts
+		.map(
+			({ pin: [x, y] }) => `<circle cx="${x}" cy="${y}" r="5" fill="#293451"/>`,
+		)
 		.join("");
+export function renderUkRegionsMap() {
+	const pins = Object.values(UK_PLACES).map((p) => ({
+		...p,
+		note:
+			p === UK_PLACES.penzance
+				? "South-west England"
+				: p === UK_PLACES.edinburgh
+					? "Scotland"
+					: "England",
+	}));
+	return diagram(
+		"115 0 320 390",
+		"Great Britain. North is up. Hadrian's Wall is south of Scotland.",
+		`<rect width="640" height="390" rx="20" fill="#c6edf5"/>${land(ENGLAND, "#a4d981")}${land(WALES, "#f7bc83")}${land(SCOTLAND, "#b7b1ee")}${land(CORNWALL, "#ffd569")}${land(LAKE_DISTRICT, "#64bbdc")}<path d="${path(HADRIANS_WALL)}" stroke="#82352f" stroke-width="6"/><path d="${path(FOSSE_WAY)}${path(WATLING_STREET)}" fill="none" stroke="#685142" stroke-width="4" stroke-dasharray="7 3"/>${dots(pins)}`,
+		[
+			pins[7],
+			{ name: "Lake District", pin: [266, 180], note: "North-west England" },
+			{
+				name: "Hadrian's Wall",
+				pin: [296, 152],
+				note: "Northern England",
+				trace: path(HADRIANS_WALL),
+			},
+			...pins.slice(0, 7),
+			{
+				name: "Fosse Way",
+				pin: FOSSE_WAY[1],
+				note: "Roman road through Bath",
+				trace: path(FOSSE_WAY),
+			},
+			{
+				name: "Watling Street",
+				pin: WATLING_STREET[1],
+				note: "Roman road from London towards the north-west",
+				trace: path(WATLING_STREET),
+			},
+		],
+	);
 }
-
-function usPins(ids: (keyof typeof US_PLACES)[]): string {
-	return ids
-		.map((id) => {
-			const place = US_PLACES[id];
-			return `<circle data-city="${id}" cx="${place.pin[0]}" cy="${place.pin[1]}" r="4.5"/><text data-city-label="${id}" x="${place.labelAt[0]}" y="${place.labelAt[1]}" text-anchor="${place.anchor}">${place.name}</text>`;
-		})
-		.join("");
+export function renderUsRegionsMap() {
+	const pins = Object.values(US_PLACES).map((p) => ({
+		...p,
+		note: {
+			"new-england": "New England",
+			northeast: "Northeast",
+			south: "South",
+			rockies: "Rocky Mountains",
+			midwest: "Midwest",
+			florida: "Florida",
+		}[p.land],
+	}));
+	return diagram(
+		"0 0 640 370",
+		"Regions of the contiguous USA. North is up. The Rockies are in the West.",
+		`<rect width="640" height="370" rx="20" fill="#c6edf5"/>${land(WEST, "#edcc9e")}${land(ROCKY_MOUNTAINS, "#bdab9e")}${land(SOUTH, "#f2a58c")}${land(MIDWEST, "#a4d981")}${land(FLORIDA, "#ffdb6a")}${land(NORTHEAST, "#baafe1")}${land(NEW_ENGLAND, "#d1b3dd")}${dots(pins)}`,
+		[
+			{
+				name: "Florida",
+				pin: [469, 285],
+				note: "Between the Gulf of Mexico and the Atlantic",
+			},
+			{
+				name: "Rocky Mountains",
+				pin: [195, 90],
+				note: "Western North America",
+			},
+			{
+				name: "New England",
+				pin: [568, 61],
+				note: "Six states in the Northeast",
+			},
+			{ name: "Midwest", pin: [328, 107], note: "Twelve states" },
+			...pins,
+		],
+	);
 }
-
-export function renderUkRegionsMap(): string {
-	return `<figure class="places-map"><svg viewBox="0 0 460 400" role="img" aria-label="Lernskizze zu Regionen und Römerzeit in Großbritannien. Norden ist oben. Nicht maßstäblich. Hadrian's Wall liegt in Nordengland südlich von Schottland.">
-	<rect width="460" height="400" rx="16" class="sea"/>
-	<g data-map-layer="regions">
-		<path class="land region" data-land="scotland" d="${path(SCOTLAND)} Z"/>
-		<path class="land region" data-land="england" d="${path(ENGLAND)} Z"/>
-		<path class="land region" data-land="wales" d="${path(WALES)} Z"/>
-		<path class="region-highlight" data-land="lake-district" d="${path(LAKE_DISTRICT)} Z"/>
-		<path class="region-highlight" data-land="cornwall" d="${path(CORNWALL)} Z"/>
-		<text class="region-name" text-anchor="middle" x="305" y="54">Scotland</text>
-		<text class="region-name" text-anchor="middle" x="348" y="256">England</text>
-		<text class="region-name" text-anchor="middle" x="218" y="242">Wales</text>
-		<text class="region-name" text-anchor="start" x="288" y="184">Lake District</text>
-	</g>
-	<g data-map-layer="romans">
-		<path class="roman-road" d="${path(WATLING_STREET)}"/>
-		<path class="roman-road" d="${path(FOSSE_WAY)}"/>
-		<path class="hadrian-wall" d="${path(HADRIANS_WALL)}"/>
-		<text class="roman-label" text-anchor="middle" x="296" y="145">Hadrian's Wall</text>
-		<text class="roman-label" text-anchor="start" x="308" y="242">Watling Street</text>
-		<text class="roman-label" text-anchor="start" x="252" y="314">Fosse Way</text>
-	</g>
-	<g data-map-layer="cities" class="map-cities">${ukPins(["edinburgh", "bowness", "wallsend", "manchester", "chester", "bath", "london", "penzance"])}</g>
-	<g class="water-labels"><text x="414" y="26">N ↑</text><text x="382" y="114">North Sea</text><text x="32" y="346">Atlantic</text><text x="278" y="376">English Channel</text></g>
-	</svg><figcaption>Lernskizze · Norden oben · nicht maßstäblich. Cornwall liegt ganz im Südwesten, der Lake District im Nordwesten Englands. Hadrian's Wall verläuft quer durch Nordengland südlich der schottischen Grenze; Bath und Orte auf -chester/-caster erinnern an die Römerzeit.</figcaption></figure>
-	<div class="map-controls" aria-label="Kartenebenen">${[
-		["regions", "Regionen"],
-		["romans", "Römerzeit"],
-		["cities", "Orte"],
-	]
-		.map(
-			([key, label]) =>
-				`<button type="button" class="button secondary" data-map-focus="${key}" aria-pressed="false">${label} hervorheben</button>`,
-		)
-		.join("")}</div>`;
+export function renderTownMap() {
+	return diagram(
+		"0 0 500 280",
+		"Fictional town. Go up King's Road, crossing High Street before Park Lane. The cinema is on the left after the right turn into Park Lane.",
+		`<rect width="500" height="280" rx="20" fill="#aed783"/><path d="M240 0V280M25 85H495M10 165H495M319 116V251" stroke="#fff9df" stroke-width="33"/>
+ ${at(395, 41, motif("film"), 0.69)}${at(115, 119, motif("cross"), 0.65)}${at(390, 124, motif("capitol"), 0.59)}${at(116, 224, motif("tree"), 0.86)}
+ <rect x="202" y="185" width="21" height="45" rx="5" fill="#284059"/><circle cx="212" cy="195" r="6" fill="#ff6745"/><circle cx="212" cy="208" r="6" fill="#fed85a"/><circle cx="212" cy="220" r="6" fill="#77d483"/>
+ <path d="M225 264L240 239L255 264Z" fill="#112d4b"/>`,
+		[
+			{ name: "You are here", pin: [240, 245], note: "Start on King's Road." },
+			{
+				name: "Cinema",
+				pin: [395, 85],
+				note: TOWN_ROUTES.cinema.note,
+				trace: TOWN_ROUTES.cinema.path,
+			},
+			{
+				name: "Pharmacy",
+				pin: [115, 165],
+				note: TOWN_ROUTES.pharmacy.note,
+				trace: TOWN_ROUTES.pharmacy.path,
+			},
+			{
+				name: "Museum",
+				pin: [390, 165],
+				note: TOWN_ROUTES.museum.note,
+				trace: TOWN_ROUTES.museum.path,
+			},
+		],
+	);
 }
-
-export function renderUsRegionsMap(): string {
-	return `<figure class="places-map"><svg viewBox="0 0 640 360" role="img" aria-label="Lernskizze zu Regionen der USA: New England im Nordosten, Midwest im Norden der Mitte, Florida im Südosten und Rocky Mountains im Westen. Nicht maßstäblich.">
-	<rect width="640" height="360" rx="16" class="sea"/>
-	<g data-map-layer="regions">
-		<path class="land region" data-land="west" d="${path(WEST)} Z"/>
-		<path class="land region" data-land="midwest" d="${path(MIDWEST)} Z"/>
-		<path class="land region" data-land="south" d="${path(SOUTH)} Z"/>
-		<path class="land region" data-land="northeast" d="${path(NORTHEAST)} Z"/>
-		<path class="region-highlight" data-land="new-england" d="${path(NEW_ENGLAND)} Z"/>
-		<path class="region-highlight" data-land="florida" d="${path(FLORIDA)} Z"/>
-		<text class="region-name" text-anchor="middle" x="108" y="128">West</text>
-		<text class="region-name" text-anchor="middle" x="312" y="82">Midwest</text>
-		<text class="region-name" text-anchor="middle" x="358" y="218">South</text>
-		<text class="region-name" text-anchor="middle" x="490" y="106">Northeast</text>
-		<text class="region-name" text-anchor="middle" x="568" y="62">New England</text>
-		<text class="region-name" text-anchor="end" x="440" y="294">Florida</text>
-	</g>
-	<g data-map-layer="landforms">
-		<path class="region-highlight" data-land="rockies" d="${path(ROCKY_MOUNTAINS)} Z"/>
-		<path class="mountain-peaks" d="M180 94 L194 70 L208 94 M184 134 L198 110 L212 134 M188 184 L202 160 L216 184"/>
-		<text class="roman-label" text-anchor="middle" x="200" y="206"><tspan x="200">Rocky</tspan><tspan x="200" dy="13">Mountains</tspan></text>
-		<ellipse cx="412" cy="88" rx="22" ry="12" class="sea"/>
-		<text class="water-labels" text-anchor="middle" x="412" y="68">Great Lakes</text>
-	</g>
-	<g data-map-layer="cities" class="map-cities">${usPins(["boston", "newYork", "washington", "chicago", "denver", "miami"])}</g>
-	<g class="water-labels"><text x="602" y="28">N ↑</text><text x="12" y="216">Pacific</text><text x="536" y="248">Atlantic</text><text x="352" y="328">Gulf of Mexico</text></g>
-	</svg><figcaption>Lernskizze · Norden oben · nicht maßstäblich. New England liegt im äußersten Nordosten, der Midwest zwischen Appalachen und Rocky Mountains, und Florida bildet eine Halbinsel zwischen Atlantik und Golf von Mexiko.</figcaption></figure>
-	<div class="map-controls" aria-label="Kartenebenen">${[
-		["regions", "Regionen"],
-		["landforms", "Landschaften"],
-		["cities", "Städte"],
-	]
-		.map(
-			([key, label]) =>
-				`<button type="button" class="button secondary" data-map-focus="${key}" aria-pressed="false">${label} hervorheben</button>`,
-		)
-		.join("")}</div>`;
-}
-
-export function renderTownMap(): string {
-	return `<figure class="places-map"><svg viewBox="0 0 480 290" role="img" aria-label="Stadtplan für Wegbeschreibungen mit Station, King's Road, Park Lane, High Street, Pharmacy, Museum, Park und Cinema.">
-	<rect width="480" height="290" rx="16" class="town-bg"/>
-	<g class="town-streets">
-		<rect x="40" y="75" width="400" height="20" rx="4"/>
-		<rect x="40" y="155" width="400" height="20" rx="4"/>
-		<rect x="40" y="235" width="400" height="20" rx="4"/>
-		<rect x="110" y="30" width="20" height="240" rx="4"/>
-		<rect x="230" y="30" width="20" height="240" rx="4"/>
-		<rect x="350" y="30" width="20" height="240" rx="4"/>
-	</g>
-	<g class="town-buildings">
-		<rect x="140" y="30" width="80" height="40" rx="6" class="park-box"/><text x="180" y="54" text-anchor="middle">Park</text>
-		<rect x="380" y="30" width="76" height="40" rx="6"/><text x="418" y="54" text-anchor="middle">Cinema</text>
-		<rect x="52" y="112" width="84" height="36" rx="6"/><text x="94" y="135" text-anchor="middle">Pharmacy</text>
-		<rect x="380" y="112" width="76" height="36" rx="6"/><text x="418" y="135" text-anchor="middle">Museum</text>
-		<rect x="52" y="192" width="84" height="36" rx="6"/><text x="94" y="215" text-anchor="middle">Station</text>
-		<circle cx="240" cy="165" r="7" class="traffic-light"/>
-		<circle cx="240" cy="245" r="8" class="you-pin"/>
-		<text x="260" y="250" class="you-label">You are here</text>
-	</g>
-	<g class="street-names">
-		<text x="295" y="89" text-anchor="middle">Park Lane</text>
-		<text x="175" y="169" text-anchor="middle">High Street</text>
-		<text x="175" y="249" text-anchor="middle">Station Road</text>
-		<text x="224" y="212" text-anchor="end">King's Road</text>
-	</g>
-	<path id="town-route" class="town-route" d="" hidden/>
-	</svg><figcaption>Wähle ein Ziel, um den Weg auf der Karte anzuzeigen.</figcaption></figure>
-	<div class="map-controls" aria-label="Wegziele">${(
-		Object.entries(TOWN_ROUTES) as [keyof typeof TOWN_ROUTES, (typeof TOWN_ROUTES)[keyof typeof TOWN_ROUTES]][]
-	)
-		.map(
-			([key, route]) =>
-				`<button type="button" class="button secondary" data-route="${key}" aria-pressed="false">${route.label}</button>`,
-		)
-		.join("")}</div><p class="small" id="route-readout" lang="en" aria-live="polite">Wähle oben einen Ort für den englischen Weg.</p>`;
-}
-
-export function renderPictureScene(): string {
-	return `<figure class="places-map"><svg viewBox="0 0 480 280" role="img" aria-label="Bildszene im Park mit Hügeln und Turm im Hintergrund, See und Brücke im Mittelgrund, Bank links, Mädchen mit Hund in der Mitte und zwei Musikern rechts im Vordergrund.">
-	<rect width="480" height="280" rx="16" class="sea"/>
-	<g data-scene-zone="background">
-		<path class="hill" d="M0 115 Q110 60 240 105 T480 95 V140 H0 Z"/>
-		<rect x="356" y="42" width="18" height="58" class="land"/>
-		<polygon points="354,42 365,24 376,42" class="land"/>
-		<text class="scene-tag" x="24" y="28">in the background: hills &amp; tower</text>
-	</g>
-	<g data-scene-zone="middle">
-		<rect y="128" width="480" height="72" class="meadow"/>
-		<ellipse cx="272" cy="172" rx="84" ry="18" class="sea"/>
-		<path class="bridge" d="M232 162 Q272 142 312 162"/>
-		<circle cx="395" cy="158" r="9" class="land"/><circle cx="418" cy="158" r="9" class="land"/><path class="roman-road" d="M395 158 L406 143 L418 158"/>
-		<text class="scene-tag" x="24" y="144">in the middle: pond, bridge &amp; bike</text>
-	</g>
-	<g data-scene-zone="foreground">
-		<rect y="198" width="480" height="82" class="foreground-strip"/>
-		<rect x="44" y="218" width="74" height="16" rx="4" class="land"/><text x="81" y="252" text-anchor="middle" class="scene-label">bench (on the left)</text>
-		<circle cx="235" cy="216" r="10" class="land"/><rect x="228" y="226" width="14" height="22" rx="4" class="land"/><circle cx="262" cy="240" r="7" class="land"/>
-		<text x="245" y="266" text-anchor="middle" class="scene-label">girl &amp; dog (in the middle)</text>
-		<circle cx="382" cy="216" r="9" class="land"/><circle cx="412" cy="216" r="9" class="land"/>
-		<text x="397" y="252" text-anchor="middle" class="scene-label">musicians (on the right)</text>
-	</g>
-	</svg><figcaption>Klicke auf einen Bildbereich, um Vordergrund, Mittelgrund und Hintergrund hervorzuheben.</figcaption></figure>
-	<div class="map-controls" aria-label="Bildbereiche">${[
-		["foreground", "Vordergrund"],
-		["middle", "Mittelgrund"],
-		["background", "Hintergrund"],
-	]
-		.map(
-			([key, label]) =>
-				`<button type="button" class="button secondary" data-scene-focus="${key}" aria-pressed="false">${label}</button>`,
-		)
-		.join("")}</div><p class="small" id="scene-readout" lang="en" aria-live="polite">In the foreground, a girl is walking her dog.</p>`;
+export function renderPictureScene() {
+	return diagram(
+		"0 0 680 390",
+		"In the foreground a bench, a girl walking her dog and two musicians. A pond and bridge in the middle ground, a tower and hills in the background.",
+		`<rect width="680" height="390" rx="30" fill="#addff1"/><circle cx="82" cy="59" r="36" fill="#ffdf72"/>
+ <path d="M0 129Q124-3 332 99T680 80V366H0Z" fill="#5a9875"/>
+ <path d="M0 158Q285 50 680 161V390H0Z" fill="#b5d878"/>
+ <path d="M512 110V35H554V110Z" fill="#f3bd83" stroke="#324665" stroke-width="4"/><path d="M504 38L533 5L562 38ZM527 56H538V78H527Z" fill="#634663"/>
+ <ellipse cx="355" cy="191" rx="173" ry="40" fill="#59b6d2"/>
+ ${at(363, 151, motif("bridge"), 1.43)}${at(109, 186, motif("bike"), 1)}
+ ${at(101, 301, motif("bench"), 1.52)}${at(269, 352, figure("ivy", { right: [46, -66, 54, -58] }), 0.79)}
+ <path d="M311 306L361 321" stroke="#3b2c58" stroke-width="5"/><g stroke="#483749" stroke-width="4" fill="#bd8053"><path d="M352 317H411L425 304L420 320L409 326V353H398V339H369V353H358Z"/><circle cx="353" cy="310" r="17"/><circle cx="360" cy="310" r="9" fill="#815339"/><circle cx="343" cy="307" r="2"/></g>
+ ${at(521, 355, figure("max", { glance: 1 }), 0.75)}${at(611, 355, figure("leo", { glance: -1 }), 0.76)}${at(522, 302, motif("guitar"), 0.91)}${at(607, 305, motif("drum"), 0.75)}${at(561, 172, motif("notes"), 0.5)}`,
+		[
+			{
+				name: "Foreground",
+				pin: [188, 321],
+				note: "The bench is on the left. The musicians are on the right.",
+			},
+			{
+				name: "Middle ground",
+				pin: [350, 204],
+				note: "There is a bridge over the pond.",
+			},
+			{
+				name: "Background",
+				pin: [490, 59],
+				note: "There is a tower on the hill.",
+			},
+		],
+	);
 }

@@ -1,11 +1,10 @@
+import type { Choice, Short, StudioLesson } from "./studio/types";
 export type Level = 1 | 2;
-
 export interface Source {
 	id: string;
 	label: string;
 	url: string;
 }
-
 export interface Stage {
 	id: string;
 	title: string;
@@ -14,44 +13,12 @@ export interface Stage {
 	hue: number;
 	optional?: boolean;
 }
-
-export interface Practice {
-	prompt: string;
-	answers: string[];
-	feedback: string;
-}
-
 export interface Task {
 	language?: "de" | "en";
 	prompt: string;
 	model: string;
 	criteria: [string, string, string];
 }
-
-export interface WorkshopGoal {
-	label: string;
-	before: string;
-	after: string;
-	options: [string, string, string];
-	answer: string;
-	explanation: string;
-}
-
-export interface Workshop {
-	kind:
-		| "sentence"
-		| "dialogue"
-		| "sequence"
-		| "sound"
-		| "map-uk"
-		| "map-us"
-		| "directions"
-		| "timeline"
-		| "picture"
-		| "comparison";
-	goals: [WorkshopGoal, WorkshopGoal, WorkshopGoal];
-}
-
 export interface Lesson {
 	id: string;
 	stage: string;
@@ -60,21 +27,28 @@ export interface Lesson {
 	bindings: string[];
 	optional?: boolean;
 	paragraphs: string[];
+	takeaway: string;
 	material: string;
 	materialLabel: string;
 	materialLanguage: "de" | "en";
 	sourceIds: string[];
-	quiz: {
-		optionLanguage: "de" | "en";
-		question: string;
-		answer: string;
-		wrong: [string, string];
-		explanation: string;
-	};
-	takeaway: string;
-	practice: Practice[];
+	quiz: Choice & { explanation: string };
+	practice: [Short, Short, Short];
+	bonus: [Choice | Short, Choice | Short];
+	studio: StudioLesson;
 	tasks: Record<Level, Task>;
-	workshop: Workshop;
 	listening?: boolean;
+	listeningAccent?: "en-GB" | "en-US";
 	speaking?: boolean;
+	kind:
+		| "comparison"
+		| "dialogue"
+		| "directions"
+		| "map-uk"
+		| "map-us"
+		| "picture"
+		| "sentence"
+		| "sequence"
+		| "sound"
+		| "timeline";
 }
