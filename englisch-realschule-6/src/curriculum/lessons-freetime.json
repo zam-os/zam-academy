@@ -10,8 +10,8 @@
 			"5"
 		],
 		"paragraphs": [
-			"Im Gespräch über Musik, Filme oder Konzerte möchtest du sagen, was dir gefällt und warum. In Klasse 6 verwendest du dazu feste Wendungen für deine Meinung (simple structures for expressing opinions): „I think …“, „In my opinion, …“ oder „I prefer rock music because …“. Auf Aussagen anderer reagierst du höflich mit Zustimmung („I agree!“, „That's true.“) oder Widerspruch („I see what you mean, but …“, „I'm not sure about that.“).",
-			"Beispiel für ein kurzes Gespräch: „I think live concerts are exciting because the band plays right in front of you. — Yes, I agree, though tickets are sometimes expensive. I prefer listening to playlists at home.“ Beachte: Nach „I don't think …“ folgt im Englischen meistens das normale Verb ohne zweites not: „I don't think it is boring.“"
+			"Im Gespräch über Musik, Filme oder Konzerte möchtest du sagen, was dir gefällt und warum. In Klasse 6 verwendest du dazu feste Wendungen für deine Meinung (simple structures for expressing opinions): „*I think …*“, „In my opinion, …“ oder „*I prefer rock music because …*“. Auf Aussagen anderer reagierst du höflich mit Zustimmung („*I agree!*“, „That's true.“) oder Widerspruch („*I see what you mean, but …*“, „*I'm not sure about that.*“).",
+			"Beispiel für ein kurzes Gespräch: „*I think live concerts are exciting because the band plays right in front of you. — Yes, I agree, though tickets are sometimes expensive. I prefer listening to playlists at home.*“ Beachte: Nach „*I don't think …*“ folgt im Englischen meistens das normale Verb ohne zweites not: „*I don't think it is boring.*“"
 		],
 		"material": "After-school music club chat:\nMia: “What kind of music do you like, Sam?”\nSam: “In my opinion, acoustic guitar songs are great. I really enjoy folk music from Scotland! What about you?”\nMia: “I see what you mean, Sam, but I think pop music is more fun to dance to. How about playing one pop song and one folk song at our school concert?”\nSam: “That's a great idea! I agree.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Gespräch über Musik und Konzertplanung",
@@ -20,33 +20,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "You want to disagree politely with a friend's music idea before making your own suggestion. Which sentence fits best?",
-			"answer": "I see what you mean, but I think another song fits better.",
-			"wrong": [
-				"You are completely wrong, stop talking now.",
-				"I think yes, so I hate your idea."
-			],
-			"explanation": "I see what you mean, but I think … zeigt Wertschätzung und leitet höflich eine eigene Meinung ein."
-		},
-		"takeaway": "Meinung äußern mit I think … / In my opinion, …; höflich zustimmen (I agree / That's a great idea) oder widersprechen (I see what you mean, but … / I'm not sure).",
-		"practice": [
-			{
-				"prompt": "In my ___, live music is better than recorded music. (Wort für Meinung)",
-				"answers": [
-					"opinion"
-				],
-				"feedback": "In my opinion, … heißt Meiner Meinung nach …"
-			},
-			{
-				"prompt": "You share your partner's view: Yes, I ___ with you! (Verb: zustimmen)",
-				"answers": [
-					"agree"
-				],
-				"feedback": "I agree with you bedeutet Ich stimme dir zu."
-			}
-		],
+		"takeaway": "Meinung äußern mit *I think …* / *In my opinion, …*; höflich zustimmen (*I agree* / *That's a great idea*) oder widersprechen (*I see what you mean, but …* / *I'm not sure*).",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -69,49 +43,112 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Meinung einleiten",
-					"before": "In my",
-					"after": ", folk music sounds warm and lively.",
-					"options": [
-						"opinion",
-						"question",
-						"problem"
-					],
-					"answer": "opinion",
-					"explanation": "In my opinion, … leitet eine persönliche Meinung ein."
-				},
-				{
-					"label": "Höflich widersprechen",
-					"before": "I see what you mean,",
-					"after": "I prefer songs we can sing together.",
-					"options": [
-						"but",
-						"so",
-						"agree"
-					],
-					"answer": "but",
-					"explanation": "Nach I see what you mean leitet but den eigenen Gegenstandpunkt ein."
-				},
-				{
-					"label": "Kompromiss annehmen",
-					"before": "That's a great idea — I",
-					"after": "!",
-					"options": [
-						"agree",
-						"refuse",
-						"disagree"
-					],
-					"answer": "agree",
-					"explanation": "I agree drückt Zustimmung zum gemeinsamen Plan aus."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": true
+		"speaking": true,
+		"studio": {
+			"topic": "Musik im Schulklub",
+			"frames": [
+				{
+					"icon": "guitar",
+					"term": "I think …",
+					"label": "Ich denke …",
+					"text": "*I think folk music is great.* Mit *In my opinion* leitest du ebenfalls deine Meinung ein."
+				},
+				{
+					"icon": "notes",
+					"term": "I agree.",
+					"label": "Ich stimme zu.",
+					"text": "*That's a great idea! I agree with you.* So zeigst du, dass du den Vorschlag magst."
+				},
+				{
+					"icon": "chat",
+					"term": "I see what you mean, but …",
+					"label": "höflicher Einwand",
+					"text": "Zeig zuerst Verständnis. Nach *but* erklärst du deine andere Idee, etwa *I prefer pop.*"
+				}
+			],
+			"mark": {
+				"prompt": "Markiere beide Wendungen, die eine Meinung einleiten.",
+				"segments": [
+					"In my opinion,",
+					"we need a guitar.",
+					"I think",
+					"we can sing together."
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Wo kündigt jemand seine eigene Sicht an?"
+			},
+			"talk": {
+				"question": "*Shall we play both songs?* Stimme zu.",
+				"answer": "That's a great idea!",
+				"wrong": [
+					"I'd rather play neither.",
+					"I'm against that plan."
+				],
+				"tip": "Du willst den Vorschlag unterstützen."
+			},
+			"find": {
+				"prompt": "Wie widersprichst du freundlich?",
+				"icon": "chat"
+			}
+		},
+		"quiz": {
+			"question": "Wie widersprichst du freundlich?",
+			"answer": "I see your point, but I prefer pop.",
+			"wrong": [
+				"You're wrong and your idea is silly.",
+				"I agree with you about everything."
+			],
+			"tip": "Zeig Verständnis vor dem Einwand.",
+			"explanation": "Mit *I see your point* zeigst du Verständnis. Nach *but* folgt deine eigene Meinung."
+		},
+		"practice": [
+			{
+				"question": "*In my __, live music is great.* (Meinung)",
+				"answers": [
+					"opinion"
+				],
+				"tip": "Das Wort beginnt mit *o*."
+			},
+			{
+				"question": "*Yes, I __ with you.* (zustimmen)",
+				"answers": [
+					"agree"
+				],
+				"tip": "Suche ein Verb mit *a*."
+			},
+			{
+				"question": "*Sam likes __ music from Scotland.* (Stil im Gespräch)",
+				"answers": [
+					"folk"
+				],
+				"tip": "Achte auf Sams Gitarre.",
+				"excerpt": "Sam loves folk music from Scotland."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Sam liebt Folk, Mia tanzt gern zu Pop. Welcher Plan berücksichtigt beide?",
+				"answer": "One pop song and one folk song.",
+				"wrong": [
+					"A set of three pop songs.",
+					"Only Scottish folk music."
+				],
+				"tip": "Suche den Kompromiss."
+			},
+			{
+				"question": "Zeige Zustimmung und begründe sie.",
+				"answer": "I agree because we can all sing it.",
+				"wrong": [
+					"I like music. When does practice start?",
+					"I disagree because it's hard to sing."
+				],
+				"tip": "Achte auf Zustimmung und ein Wort für „weil“."
+			}
+		]
 	},
 	{
 		"id": "e6-us-sports",
@@ -132,35 +169,11 @@
 		"materialLanguage": "en",
 		"sourceIds": [
 			"lp",
-			"wiki-us"
+			"wiki-us",
+			"homecoming",
+			"sports"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Worauf musst du achten, wenn ein Jugendlicher aus den USA vom Spiel 'football' spricht?",
-			"answer": "Damit ist American Football mit Helm gemeint; der bei uns bekannte Fußball heißt in den USA soccer.",
-			"wrong": [
-				"In den USA heißt sowohl Fußball als auch Basketball einfach football.",
-				"In den USA ist Fußball unter dem Namen baseball bekannt."
-			],
-			"explanation": "In den USA bezeichnet football den American Football, während der europäische Fußball soccer genannt wird."
-		},
-		"takeaway": "Typische US-Sportarten: baseball, basketball, American football (unser Fußball heißt dort soccer). Viele Sportevents finden direkt im Schulleben (z. B. homecoming game) statt.",
-		"practice": [
-			{
-				"prompt": "In the USA, European football is called ___. (amerikanisches Wort für Fußball)",
-				"answers": [
-					"soccer"
-				],
-				"feedback": "Im amerikanischen Englisch heißt Fußball soccer."
-			},
-			{
-				"prompt": "In baseball, players hit the ball with a ___ and run around the bases. (Schläger)",
-				"answers": [
-					"bat"
-				],
-				"feedback": "Der Baseballschläger heißt auf Englisch bat."
-			}
-		],
+		"takeaway": "Typische US-Sportarten: *baseball, basketball, American football* (unser Fußball heißt dort *soccer*). Viele Sportevents finden direkt im Schulleben (z. B. *homecoming game*) statt.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -183,49 +196,115 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Wortbedeutung USA",
-					"before": "To play with your feet and kick the ball into a goal in the USA is",
-					"after": ".",
-					"options": [
-						"soccer",
-						"baseball",
-						"rugby"
-					],
-					"answer": "soccer",
-					"explanation": "Fußball heißt in den USA soccer."
-				},
-				{
-					"label": "Schulsportevent",
-					"before": "Parents, teachers and 400 students cheered at the",
-					"after": "last Friday.",
-					"options": [
-						"homecoming game",
-						"science quiz",
-						"weather report"
-					],
-					"answer": "homecoming game",
-					"explanation": "Das homecoming game verbindet Sport mit Schulgemeinschaft."
-				},
-				{
-					"label": "Ausrüstung",
-					"before": "American football players wear",
-					"after": "to stay safe.",
-					"options": [
-						"helmets and pads",
-						"ice skates",
-						"swimming goggles"
-					],
-					"answer": "helmets and pads",
-					"explanation": "Helm und Schutzpolster gehören zum American Football."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Sport an US-Schulen",
+			"frames": [
+				{
+					"icon": "ball",
+					"term": "soccer",
+					"label": "Fußball",
+					"text": "Unser Fußball heißt in den USA *soccer*. Der Ball ist rund."
+				},
+				{
+					"icon": "oval",
+					"term": "football",
+					"label": "ovaler Ball",
+					"text": "Beim *American football* tragen die Spieler Helme und Schutzpolster."
+				},
+				{
+					"icon": "notes",
+					"term": "homecoming game",
+					"label": "Schulspiel",
+					"text": "Beim *homecoming game* feuern Schüler und Eltern das Schulteam an. Die Schulband kann mitspielen. Auch *baseball* und *basketball* sind beliebt."
+				}
+			],
+			"mark": {
+				"prompt": "Was schützt dich beim American Football?",
+				"segments": [
+					"helmet",
+					"bat",
+					"pads",
+					"basket"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Markiere die beiden Teile der Schutzausrüstung."
+			},
+			"talk": {
+				"question": "*What do you hit a baseball with?*",
+				"answer": "A baseball bat.",
+				"wrong": [
+					"A helmet.",
+					"A leather glove."
+				],
+				"tip": "Du brauchst einen Schläger."
+			},
+			"find": {
+				"prompt": "Welcher Ball ist nicht rund?",
+				"icon": "oval"
+			}
+		},
+		"quiz": {
+			"question": "Wie heißt unser Fußball in den USA?",
+			"answer": "soccer",
+			"wrong": [
+				"baseball",
+				"football"
+			],
+			"tip": "Denk an den runden Ball am Fuß.",
+			"explanation": "In den USA meint *soccer* das Spiel mit dem runden Ball am Fuß."
+		},
+		"practice": [
+			{
+				"question": "*Players wear helmets and __.* (Polster)",
+				"answers": [
+					"pads"
+				],
+				"tip": "Die Schützer stehen im Sportbericht.",
+				"excerpt": "Players wear helmets and pads."
+			},
+			{
+				"question": "*The school __ will perform.* (Musikgruppe)",
+				"answers": [
+					"band"
+				],
+				"tip": "Wer spielt vor dem Finale Musik?",
+				"excerpt": "Our school band will perform."
+			},
+			{
+				"question": "*They play __ in the gym.* (Sport im Bericht)",
+				"answers": [
+					"basketball"
+				],
+				"tip": "Du wirfst auf einen Korb.",
+				"excerpt": "We offer basketball in the gym."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*We wear pads and carry an oval ball.* Welche Einladung passt?",
+				"answer": "Come to our football game!",
+				"wrong": [
+					"Join the baseball team today!",
+					"Watch our soccer match tonight!"
+				],
+				"tip": "Verbinde Ausrüstung und Ballform."
+			},
+			{
+				"question": "Was zeigt die Verbindung zwischen Schule und Sport im Bericht?",
+				"answer": "Families cheer for the school team.",
+				"wrong": [
+					"Only professional clubs play here.",
+					"The band performs in a private studio."
+				],
+				"tip": "Wer unterstützt wen am Spieltag?",
+				"excerpt": "Students, parents and teachers watched our homecoming game."
+			}
+		]
 	},
 	{
 		"id": "e6-charity",
@@ -239,7 +318,7 @@
 		],
 		"paragraphs": [
 			"In Großbritannien und den USA gehört charity (Wohltätigkeit / gemeinnützige Hilfe) fest zum Schulleben. Schülerinnen und Schüler organisieren zum Beispiel einen bake sale (Kuchenverkauf), einen sponsored walk (Spendenlauf) oder sammeln gebrauchte Bücher und Kleidung, um Geld (raise money) für Kinderkrankenhäuser, Tierheime oder Umweltschutz zu sammeln.",
-			"Beispiel für eine Verabredung (making arrangements): „How about organising a cake stall on Friday? — Great idea! Shall we meet at 2:30 p.m. to set up the tables? — Sure, I'll bring the posters.“ Achte bei der Einladung auf klare Angaben zu Anlass, Datum, Uhrzeit, Ort und wie man helfen kann."
+			"Beispiel für eine Verabredung (making arrangements): „*How about organising a cake stall on Friday? — Great idea! Shall we meet at 2:30 p.m. to set up the tables? — Sure, I'll bring the posters.*“ Achte bei der Einladung auf klare Angaben zu Anlass, Datum, Uhrzeit, Ort und wie man helfen kann."
 		],
 		"material": "INVITATION · CLASS 6C CHARITY FUN RUN & BAKE SALE\nWhen: Saturday, 14 June, 10:00 a.m. – 1:00 p.m.\nWhere: School sports ground\nWhy: We want to raise money for the local animal shelter.\nWhat can you do? Run laps with a sponsor, bring homemade muffins or help at the drinks stall!\nNote from Maya: “Hey Tom, are you free on Saturday morning? How about running three laps together and then helping at the muffin stall?”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Einladung und Verabredung zu einem Charity-Projekt",
@@ -248,33 +327,7 @@
 			"lp",
 			"gov-charity"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Which phrase means 'Geld für einen guten Zweck sammeln' in English?",
-			"answer": "raise money for a charity",
-			"wrong": [
-				"spend all money on sweets",
-				"lose money on the bus"
-			],
-			"explanation": "to raise money (for ...) bedeutet Spenden oder Geld für einen guten Zweck sammeln."
-		},
-		"takeaway": "Charity-Aktionen wie bake sale oder sponsored walk helfen anderen (raise money for ...). Verabredungen planst du mit How about ...-ing? / Shall we ...? / Let's meet at ...",
-		"practice": [
-			{
-				"prompt": "We want to ___ money for the animal shelter. (Verb: Geld sammeln / einnehmen)",
-				"answers": [
-					"raise"
-				],
-				"feedback": "to raise money bedeutet Geld für einen guten Zweck sammeln."
-			},
-			{
-				"prompt": "How about ___ at 10:00 a.m. outside the gate? (Verb: sich treffen in der -ing-Form)",
-				"answers": [
-					"meeting"
-				],
-				"feedback": "Nach How about steht ein Verb in der -ing-Form: How about meeting ...?"
-			}
-		],
+		"takeaway": "Charity-Aktionen wie *bake sale* oder *sponsored walk* helfen anderen (*raise money for ...*). Verabredungen planst du mit *How about ...-ing?* / *Shall we ...?* / *Let's meet at ...*",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -297,49 +350,112 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Vorschlag machen",
-					"before": "How about",
-					"after": "a bake sale after school?",
-					"options": [
-						"organising",
-						"organise",
-						"to organise"
-					],
-					"answer": "organising",
-					"explanation": "Nach How about steht die -ing-Form: How about organising …?"
-				},
-				{
-					"label": "Treffpunkt vorschlagen",
-					"before": "",
-					"after": "meet at 9:45 outside the gate?",
-					"options": [
-						"Shall we",
-						"Do we are",
-						"How about to"
-					],
-					"answer": "Shall we",
-					"explanation": "Mit Shall we + Grundform schlägst du eine gemeinsame Aktivität vor (nach How about stünde direkt die -ing-Form ohne to)."
-				},
-				{
-					"label": "Spendenziel nennen",
-					"before": "We want to",
-					"after": "for the local animal shelter.",
-					"options": [
-						"raise money",
-						"make homework",
-						"go on foot"
-					],
-					"answer": "raise money",
-					"explanation": "raise money for … bedeutet Geld sammeln für …"
-				}
-			]
-		},
 		"listening": false,
-		"speaking": true
+		"speaking": true,
+		"studio": {
+			"topic": "Spendenlauf",
+			"frames": [
+				{
+					"icon": "cake",
+					"term": "bake sale",
+					"label": "Kuchenverkauf",
+					"text": "Mit einem *bake sale* kannst du Geld für einen guten Zweck sammeln, *raise money for a charity*."
+				},
+				{
+					"icon": "shoes",
+					"term": "sponsored walk",
+					"label": "Spendenwanderung",
+					"text": "Bei einem *sponsored walk* oder einem *fun run* können Sponsoren den guten Zweck unterstützen. *How about running three laps?*"
+				},
+				{
+					"icon": "clock",
+					"term": "Let's meet …",
+					"label": "Verabredung",
+					"text": "*Shall we meet at ten?* Nach *shall we* steht die Grundform. *How about* verlangt hier die *-ing*-Form."
+				}
+			],
+			"mark": {
+				"prompt": "Welche Aktionen sammeln Geld durch Bewegung?",
+				"segments": [
+					"fun run",
+					"bake sale",
+					"sponsored walk",
+					"book sale"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Denk ans Laufen und Wandern."
+			},
+			"talk": {
+				"question": "*Shall we meet at ten?* Sag zu.",
+				"answer": "Yes, see you at ten.",
+				"wrong": [
+					"No, I'm busy then.",
+					"Sorry, not at ten."
+				],
+				"tip": "Bestätige die Uhrzeit."
+			},
+			"find": {
+				"prompt": "Wie sammelst du mit Muffins Spenden?",
+				"icon": "cake"
+			}
+		},
+		"quiz": {
+			"question": "Was bedeutet *raise money for a charity*?",
+			"answer": "~Für einen guten Zweck sammeln",
+			"wrong": [
+				"~Rechnungen begleichen",
+				"~Geschenke für sich kaufen"
+			],
+			"tip": "Wer bekommt das Geld am Ende?",
+			"explanation": "Mit *raise money* sammelst du Geld. *For a charity* nennt den guten Zweck."
+		},
+		"practice": [
+			{
+				"question": "*How about __ at ten?* (Form von *meet*)",
+				"answers": [
+					"meeting"
+				],
+				"tip": "Hänge die Endung für die Tätigkeit an."
+			},
+			{
+				"question": "*Shall we __ three laps?* (Form von *run*)",
+				"answers": [
+					"run"
+				],
+				"tip": "Nach dem Subjekt folgt die Grundform."
+			},
+			{
+				"question": "*Bring homemade __.* (Gebäck im Flyer)",
+				"answers": [
+					"muffins"
+				],
+				"tip": "Suche die Aufgabe am Kuchenstand.",
+				"excerpt": "Run laps or bring homemade muffins!"
+			}
+		],
+		"bonus": [
+			{
+				"question": "*The run starts at 10:00.* Ihr trefft euch eine Viertelstunde früher. Was passt?",
+				"answer": "Let's meet at 9:45.",
+				"wrong": [
+					"Let's meet at 10:15.",
+					"Let's meet at 9:15."
+				],
+				"tip": "Rechne vom Start rückwärts."
+			},
+			{
+				"question": "Formuliere *Shall we sell cakes?* mit *How about* um.",
+				"answer": "How about selling cakes?",
+				"wrong": [
+					"How about to sell cakes?",
+					"How about we sold drinks?"
+				],
+				"tip": "Behalte die Aktion und ändere die Verbform."
+			}
+		]
 	},
 	{
 		"id": "e6-mediation-everyday",
@@ -355,7 +471,7 @@
 		],
 		"paragraphs": [
 			"Wenn du im Urlaub oder beim Besuch einer Austauschgruppe zwischen Deutsch und Englisch vermittelst (Sprachmittlung), zählt das Wesentliche für die andere Person — nicht jedes einzelne Wort. Im Restaurant, beim Verkaufspersonal oder beim Organisieren von Freizeitaktivitäten fasst du Fragen und Wünsche freundlich zusammen.",
-			"Beispiel für Kompensationsstrategien: Fehlt dir genau das Wort vegetarian oder receipt (Kassenbon), umschreibst du es mit bekannten Wörtern (basic paraphrases), Synonymen oder Gegenteilen (opposites): „It's another word for a dish without meat“ oder „It's the opposite of expensive — it's cheap!“ Höflichkeitsformeln wie „Could we have …?“, „Excuse me“ und „Thank you“ machen das Gespräch angenehm."
+			"Beispiel für Kompensationsstrategien: Fehlt dir genau das Wort vegetarian oder receipt (Kassenbon), umschreibst du es mit bekannten Wörtern (basic paraphrases), Synonymen oder Gegenteilen (opposites): „It's another word for a dish without meat“ oder „It's the opposite of expensive — it's cheap!“ Höflichkeitsformeln wie „*Could we have …?*“, „*Excuse me*“ und „Thank you“ machen das Gespräch angenehm."
 		],
 		"material": "At a London café · Mediation Scene:\nGerman Grandma: „Frag doch bitte den Kellner, ob es eine Gemüsesuppe ohne Fleisch gibt und ob wir mit Karte zahlen können.“\nWaiter: “Hi there! Our tomato and herb soup is completely vegetarian today, and yes, you can pay by card or cash. Would you also like some tap water? It's free!”\nShop hint on the wall: “All backpacks on the top shelf are half-price today — please ask staff for the receipt at the till.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Alltagssituation im Café und Laden",
@@ -364,33 +480,7 @@
 			"lp",
 			"wiki-london"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "You forget the English word 'cheap' in a shop. Which paraphrase or opposite helps the shop assistant understand you?",
-			"answer": "It is the opposite of expensive.",
-			"wrong": [
-				"It is another word for heavy.",
-				"I think the receipt is vegetarian."
-			],
-			"explanation": "Mit einem Gegenteil (opposite of expensive) umschreibst du cheap klar und verständlich."
-		},
-		"takeaway": "Beim mündlichen Vermitteln gibst du Kernwünsche adressatengerecht weiter. Fehlt eine Vokabel, helfen Umschreibungen: It's another word for … oder It's the opposite of …",
-		"practice": [
-			{
-				"prompt": "You explain a word by its opposite: 'Cheap' is the ___ of 'expensive'. (Gegenteil auf Englisch)",
-				"answers": [
-					"opposite"
-				],
-				"feedback": "opposite bedeutet Gegenteil."
-			},
-			{
-				"prompt": "Tell Grandma about the water: The waiter says tap water is ___. (kostenlos auf Englisch)",
-				"answers": [
-					"free"
-				],
-				"feedback": "free bedeutet hier kostenlos / gratis."
-			}
-		],
+		"takeaway": "Beim mündlichen Vermitteln gibst du Kernwünsche adressatengerecht weiter. Fehlt eine Vokabel, helfen Umschreibungen: *It's another word for …* oder *It's the opposite of …*",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -404,7 +494,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Mittle der Großmutter auf Deutsch die Antwort des Kellners UND erkläre auf Deutsch einem Mitschüler, wie man das Wort 'backpack' auf Englisch umschreibt, falls es einem nicht einfällt.",
+				"prompt": "Mittle der Großmutter auf Deutsch die Antwort des Kellners UND erkläre auf Deutsch einem Mitschüler, wie man das Wort ‘*backpack*’ auf Englisch umschreibt, falls es einem nicht einfällt.",
 				"model": "Oma, der Kellner sagt, die Tomaten-Kräuter-Suppe heute ist komplett vegetarisch, und wir können mit Karte oder bar bezahlen. Außerdem gibt es kostenloses Leitungswasser. — Wenn mir im Laden das Wort backpack fehlt, kann ich sagen: It's a bag that you carry on your back.",
 				"criteria": [
 					"Ich gebe die Antwort des Kellners vollständig und höflich auf Deutsch weiter.",
@@ -413,48 +503,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Wort umschreiben",
-					"before": "'Huge'",
-					"after": "'very big'.",
-					"options": [
-						"is another word for",
-						"is the opposite of",
-						"is the price of"
-					],
-					"answer": "is another word for",
-					"explanation": "huge und very big sind Synonyme: is another word for."
-				},
-				{
-					"label": "Gegenteil nutzen",
-					"before": "'Quiet'",
-					"after": "'noisy'.",
-					"options": [
-						"is the opposite of",
-						"is the same as",
-						"is another word for"
-					],
-					"answer": "is the opposite of",
-					"explanation": "quiet (leise) und noisy (laut) sind Gegenteile: the opposite of."
-				},
-				{
-					"label": "Höfliche Nachfrage im Café",
-					"before": "",
-					"after": "pay by card, please?",
-					"options": [
-						"Can we",
-						"Must we not",
-						"Do we are"
-					],
-					"answer": "Can we",
-					"explanation": "Can we pay by card, please? ist eine einfache, höfliche Frage."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": true
+		"speaking": true,
+		"studio": {
+			"topic": "Im Café vermitteln",
+			"frames": [
+				{
+					"icon": "bowl",
+					"term": "without meat",
+					"label": "ohne Fleisch",
+					"text": "Frag für Oma nach. *Excuse me, does the vegetable soup have any meat in it? Can we pay by card?*"
+				},
+				{
+					"icon": "ticket",
+					"term": "another word for",
+					"label": "anderes Wort für",
+					"text": "Mit ähnlicher Bedeutung hilfst du weiter. *Huge is another word for very big.*"
+				},
+				{
+					"icon": "coins",
+					"term": "the opposite of",
+					"label": "Gegenteil von",
+					"text": "Dir fehlt *cheap*? Umschreibe es mit *It is the opposite of expensive.*"
+				}
+			],
+			"mark": {
+				"prompt": "Oma fragt nach Suppe und Bezahlung. Markiere beide Antworten.",
+				"segments": [
+					"Vegetarian soup.",
+					"Free water.",
+					"Cards accepted.",
+					"Bags on sale."
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Suche das Gericht und die Zahlungsart."
+			},
+			"talk": {
+				"question": "*Can we pay by card?* Sage, dass beides geht, Karte und Bargeld.",
+				"answer": "Yes, or in cash.",
+				"wrong": [
+					"Cash only.",
+					"Only by phone."
+				],
+				"tip": "Der Kellner nennt zwei Möglichkeiten."
+			},
+			"find": {
+				"prompt": "Welcher Hinweis hilft Vegetariern?",
+				"icon": "bowl"
+			}
+		},
+		"quiz": {
+			"question": "Wie erklärst du *cheap* mit einem Gegensatz?",
+			"answer": "the opposite of expensive",
+			"wrong": [
+				"another word for expensive",
+				"the opposite of heavy"
+			],
+			"tip": "Es geht um den Preis.",
+			"explanation": "*Expensive* bedeutet teuer. Das Gegenteil heißt *cheap*."
+		},
+		"practice": [
+			{
+				"question": "*Tap water is __.* (kostenlos, Wort im Dialog)",
+				"answers": [
+					"free"
+				],
+				"tip": "Achte auf den Preis des Leitungswassers.",
+				"excerpt": "Would you like some tap water? It's free!"
+			},
+			{
+				"question": "*Huge means very __.* (groß, mit *b*)",
+				"answers": [
+					"big"
+				],
+				"tip": "Hier geht es um Größe."
+			},
+			{
+				"question": "*Can we pay by __?* (Karte)",
+				"answers": [
+					"card"
+				],
+				"tip": "Übermittle Omas zweite Frage."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*All backpacks on the top shelf are half-price.* Was gilt für einen Rucksack unten?",
+				"answer": "~Dazu steht dort nichts.",
+				"wrong": [
+					"~Er kostet die Hälfte.",
+					"~Er ist heute kostenlos."
+				],
+				"tip": "Achte auf die Einschränkung zum Regal."
+			},
+			{
+				"question": "Vermittle *vegetarian soup, free tap water*.",
+				"answer": "~Fleischlose Suppe, Leitungswasser gratis.",
+				"wrong": [
+					"~Kostenlose Suppe und günstiges Wasser.",
+					"~Fleischbrühe und kostenloser Apfelsaft."
+				],
+				"tip": "Worauf bezieht sich *free*?"
+			}
+		]
 	}
 ]

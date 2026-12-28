@@ -53,10 +53,10 @@ export const US_NORTHEAST = [
 ] as const satisfies readonly MapPoint[];
 
 export const US_ALASKA = [
-	[28, 36],
-	[114, 32],
-	[118, 92],
-	[34, 96],
+	[12, 36],
+	[76, 32],
+	[77, 92],
+	[14, 96],
 ] as const satisfies readonly MapPoint[];
 
 export const US_HAWAII = [
@@ -67,14 +67,62 @@ export const US_HAWAII = [
 ] as const satisfies readonly MapPoint[];
 
 export const US_CITIES = {
-	seattle: { name: "Seattle", pin: [118, 88] as MapPoint, labelAt: [128, 86] as MapPoint, anchor: "start", region: "west" },
-	losAngeles: { name: "Los Angeles", pin: [118, 212] as MapPoint, labelAt: [128, 210] as MapPoint, anchor: "start", region: "west" },
-	denver: { name: "Denver", pin: [252, 166] as MapPoint, labelAt: [252, 152] as MapPoint, anchor: "middle", region: "rockies" },
-	chicago: { name: "Chicago", pin: [404, 128] as MapPoint, labelAt: [404, 114] as MapPoint, anchor: "middle", region: "midwest" },
-	houston: { name: "Houston", pin: [358, 250] as MapPoint, labelAt: [358, 237] as MapPoint, anchor: "middle", region: "south" },
-	miami: { name: "Miami", pin: [498, 270] as MapPoint, labelAt: [494, 258] as MapPoint, anchor: "middle", region: "south" },
-	newYork: { name: "New York", pin: [538, 116] as MapPoint, labelAt: [534, 102] as MapPoint, anchor: "middle", region: "northeast" },
-	washington: { name: "Washington, D.C.", pin: [510, 182] as MapPoint, labelAt: [508, 170] as MapPoint, anchor: "middle", region: "midAtlantic" },
+	seattle: {
+		name: "Seattle",
+		pin: [118, 88] as MapPoint,
+		labelAt: [128, 86] as MapPoint,
+		anchor: "start",
+		region: "west",
+	},
+	losAngeles: {
+		name: "Los Angeles",
+		pin: [118, 212] as MapPoint,
+		labelAt: [128, 210] as MapPoint,
+		anchor: "start",
+		region: "west",
+	},
+	denver: {
+		name: "Denver",
+		pin: [252, 166] as MapPoint,
+		labelAt: [252, 152] as MapPoint,
+		anchor: "middle",
+		region: "rockies",
+	},
+	chicago: {
+		name: "Chicago",
+		pin: [404, 128] as MapPoint,
+		labelAt: [404, 114] as MapPoint,
+		anchor: "middle",
+		region: "midwest",
+	},
+	houston: {
+		name: "Houston",
+		pin: [358, 250] as MapPoint,
+		labelAt: [358, 237] as MapPoint,
+		anchor: "middle",
+		region: "south",
+	},
+	miami: {
+		name: "Miami",
+		pin: [498, 270] as MapPoint,
+		labelAt: [494, 258] as MapPoint,
+		anchor: "middle",
+		region: "south",
+	},
+	newYork: {
+		name: "New York",
+		pin: [538, 116] as MapPoint,
+		labelAt: [534, 102] as MapPoint,
+		anchor: "middle",
+		region: "northeast",
+	},
+	washington: {
+		name: "Washington, D.C.",
+		pin: [510, 182] as MapPoint,
+		labelAt: [508, 170] as MapPoint,
+		anchor: "middle",
+		region: "midAtlantic",
+	},
 } as const;
 
 /* ---------- London Metropolis Zones ---------- */
@@ -115,13 +163,55 @@ export const LDN_SOUTH = [
 ] as const satisfies readonly MapPoint[];
 
 export const LDN_PLACES = {
-	camden: { name: "Camden Market", pin: [204, 82] as MapPoint, labelAt: [212, 72] as MapPoint, anchor: "start", zone: "north" },
-	buckingham: { name: "Buckingham Palace", pin: [122, 164] as MapPoint, labelAt: [124, 150] as MapPoint, anchor: "middle", zone: "west" },
-	bigBen: { name: "Big Ben", pin: [204, 178] as MapPoint, labelAt: [204, 164] as MapPoint, anchor: "middle", zone: "west" },
-	tower: { name: "Tower of London", pin: [296, 178] as MapPoint, labelAt: [296, 165] as MapPoint, anchor: "middle", zone: "city" },
-	brickLane: { name: "Brick Lane", pin: [382, 150] as MapPoint, labelAt: [390, 140] as MapPoint, anchor: "start", zone: "east" },
-	canaryWharf: { name: "Canary Wharf", pin: [436, 184] as MapPoint, labelAt: [432, 170] as MapPoint, anchor: "middle", zone: "east" },
-	greenwich: { name: "Greenwich", pin: [426, 246] as MapPoint, labelAt: [426, 232] as MapPoint, anchor: "middle", zone: "south" },
+	camden: {
+		name: "Camden Market",
+		pin: [204, 82] as MapPoint,
+		labelAt: [212, 72] as MapPoint,
+		anchor: "start",
+		zone: "north",
+	},
+	buckingham: {
+		name: "Buckingham Palace",
+		pin: [122, 164] as MapPoint,
+		labelAt: [124, 150] as MapPoint,
+		anchor: "middle",
+		zone: "west",
+	},
+	bigBen: {
+		name: "Big Ben",
+		pin: [204, 178] as MapPoint,
+		labelAt: [204, 164] as MapPoint,
+		anchor: "middle",
+		zone: "west",
+	},
+	tower: {
+		name: "Tower of London",
+		pin: [296, 178] as MapPoint,
+		labelAt: [296, 165] as MapPoint,
+		anchor: "middle",
+		zone: "city",
+	},
+	brickLane: {
+		name: "Brick Lane",
+		pin: [382, 150] as MapPoint,
+		labelAt: [390, 140] as MapPoint,
+		anchor: "start",
+		zone: "east",
+	},
+	canaryWharf: {
+		name: "Canary Wharf",
+		pin: [436, 184] as MapPoint,
+		labelAt: [432, 170] as MapPoint,
+		anchor: "middle",
+		zone: "east",
+	},
+	greenwich: {
+		name: "Greenwich",
+		pin: [426, 246] as MapPoint,
+		labelAt: [426, 232] as MapPoint,
+		anchor: "middle",
+		zone: "south",
+	},
 } as const;
 
 /* ---------- Great Britain Regions (Scotland, North, Wales, Midlands, South-West) ---------- */
@@ -174,151 +264,157 @@ export const IRELAND_ISLAND = [
 ] as const satisfies readonly MapPoint[];
 
 export const GB_CITIES = {
-	inverness: { name: "Inverness", pin: [298, 66] as MapPoint, labelAt: [298, 54] as MapPoint, anchor: "middle", region: "highlands" },
-	edinburgh: { name: "Edinburgh", pin: [334, 134] as MapPoint, labelAt: [334, 122] as MapPoint, anchor: "middle", region: "lowlands" },
-	glasgow: { name: "Glasgow", pin: [256, 136] as MapPoint, labelAt: [256, 124] as MapPoint, anchor: "middle", region: "lowlands" },
-	york: { name: "York", pin: [338, 196] as MapPoint, labelAt: [338, 184] as MapPoint, anchor: "middle", region: "north" },
-	cardiff: { name: "Cardiff", pin: [242, 272] as MapPoint, labelAt: [242, 258] as MapPoint, anchor: "middle", region: "wales" },
-	london: { name: "London", pin: [358, 292] as MapPoint, labelAt: [358, 278] as MapPoint, anchor: "middle", region: "south" },
-	plymouth: { name: "Plymouth", pin: [244, 336] as MapPoint, labelAt: [248, 324] as MapPoint, anchor: "middle", region: "south" },
+	inverness: {
+		name: "Inverness",
+		pin: [298, 66] as MapPoint,
+		labelAt: [298, 54] as MapPoint,
+		anchor: "middle",
+		region: "highlands",
+	},
+	edinburgh: {
+		name: "Edinburgh",
+		pin: [334, 134] as MapPoint,
+		labelAt: [334, 122] as MapPoint,
+		anchor: "middle",
+		region: "lowlands",
+	},
+	glasgow: {
+		name: "Glasgow",
+		pin: [256, 136] as MapPoint,
+		labelAt: [256, 124] as MapPoint,
+		anchor: "middle",
+		region: "lowlands",
+	},
+	york: {
+		name: "York",
+		pin: [338, 196] as MapPoint,
+		labelAt: [338, 184] as MapPoint,
+		anchor: "middle",
+		region: "north",
+	},
+	cardiff: {
+		name: "Cardiff",
+		pin: [242, 272] as MapPoint,
+		labelAt: [242, 258] as MapPoint,
+		anchor: "middle",
+		region: "wales",
+	},
+	london: {
+		name: "London",
+		pin: [358, 292] as MapPoint,
+		labelAt: [358, 278] as MapPoint,
+		anchor: "middle",
+		region: "south",
+	},
+	plymouth: {
+		name: "Plymouth",
+		pin: [244, 336] as MapPoint,
+		labelAt: [248, 324] as MapPoint,
+		anchor: "middle",
+		region: "south",
+	},
 } as const;
 
-const path = (points: readonly MapPoint[]) =>
-	points.map(([x, y], index) => `${index ? "L" : "M"}${x} ${y}`).join(" ");
-
-function pins<T extends Record<string, { name: string; pin: MapPoint; labelAt: MapPoint; anchor: string }>>(
-	places: T,
-	ids: (keyof T)[],
-): string {
-	return ids
-		.map((id) => {
-			const place = places[id];
-			return `<circle data-city="${String(id)}" cx="${place.pin[0]}" cy="${place.pin[1]}" r="5"/><text data-city-label="${String(id)}" x="${place.labelAt[0]}" y="${place.labelAt[1]}" text-anchor="${place.anchor}">${place.name}</text>`;
-		})
-		.join("");
-}
-
-function controls(layers: [string, string][]): string {
-	return `<div class="map-controls" aria-label="Kartenebenen">${layers
+// A single pin and an HTML legend keep labels away from borders at any scale.
+function map(
+	regions: readonly (readonly MapPoint[])[],
+	places: Record<string, { name: string; pin: MapPoint }>,
+	name: string,
+	extra = "",
+) {
+	const first = Object.values(places)[0];
+	return `<div class="geo"><svg class="scene" viewBox="0 0 640 370" role="img" aria-label="${name}, schematisch"><rect width="640" height="370" rx="22" fill="#bce2ef"/>
+	${regions.map((points, i) => `<polygon points="${points.map((p) => p.join(",")).join(" ")}" fill="${["#72bd98", "#a3cf82", "#ffd89f", "#e99782", "#d8b7db", "#96b5dc", "#d5cd96", "#70b6a4"][i]}" stroke="#fff" stroke-width="4"/>`).join("")}
+	${extra}<circle id="pin" cx="${first.pin[0]}" cy="${first.pin[1]}" r="15" stroke="#fff" stroke-width="7" fill="#962634"/></svg>
+	<div><b>${name}</b> · Skizze, Norden oben<p role="status" id="location" lang="en">${first.name}</p><div class="choices">${Object.values(
+		places,
+	)
 		.map(
-			([key, label]) =>
-				`<button type="button" class="button secondary" data-map-focus="${key}" aria-pressed="false">${label} hervorheben</button>`,
+			(v, i) =>
+				`<button type="button" lang="en" class="word" data-pin="${v.pin.join(",")}" aria-pressed="${!i}">${v.name}</button>`,
 		)
-		.join("")}</div>`;
+		.join("")}</div></div></div>`;
 }
-
-export function renderUsaMap(): string {
-	return `<figure class="places-map"><svg viewBox="0 0 640 330" role="img" aria-label="Lernskizze der USA mit ihren Regionen, Alaska und Hawaii. Norden ist oben. Nicht maßstäblich.">
-	<rect width="640" height="330" rx="16" class="sea"/>
-	<g data-map-layer="regions">
-		<path class="land region" data-region="west" d="${path(US_WEST)} Z"/>
-		<path class="land region" data-region="rockies" d="${path(US_ROCKIES)} Z"/>
-		<path class="land region" data-region="midwest" d="${path(US_MIDWEST)} Z"/>
-		<path class="land region" data-region="south" d="${path(US_SOUTH)} Z"/>
-		<path class="land region" data-region="midAtlantic" d="${path(US_MID_ATLANTIC)} Z"/>
-		<path class="land region" data-region="northeast" d="${path(US_NORTHEAST)} Z"/>
-		<path class="land region" data-region="alaska" d="${path(US_ALASKA)} Z"/>
-		<path class="land region" data-region="hawaii" d="${path(US_HAWAII)} Z"/>
-		<text class="region-name" text-anchor="middle" x="142" y="150">West</text>
-		<text class="region-name" text-anchor="middle" x="252" y="114">Mountain</text>
-		<text class="region-name" text-anchor="middle" x="414" y="88">Midwest</text>
-		<text class="region-name" text-anchor="middle" x="412" y="216">South</text>
-		<text class="region-name" text-anchor="middle" x="514" y="151">Mid-Atlantic</text>
-		<text class="region-name" text-anchor="middle" x="526" y="76">Northeast</text>
-		<text class="region-name" text-anchor="middle" x="72" y="68">Alaska</text>
-		<text class="region-name" text-anchor="middle" x="60" y="288">Hawaii</text>
-	</g>
-	<g data-map-layer="waters" class="water-labels">
-		<path class="river-line" d="M352 80 C358 132, 370 188, 380 262"/>
-		<text x="36" y="168">Pacific</text>
-		<text x="588" y="214" text-anchor="end">Atlantic</text>
-		<text x="418" y="302">Gulf of Mexico</text>
-		<text x="372" y="176">Mississippi</text>
-		<text x="604" y="26">N ↑</text>
-	</g>
-	<g data-map-layer="cities" class="map-cities">${pins(US_CITIES, ["seattle", "losAngeles", "denver", "chicago", "houston", "miami", "newYork", "washington"])}</g>
-	</svg><figcaption>Lernskizze · Norden oben · nicht maßstäblich. Die USA haben 50 Bundesstaaten: 48 zusammenhängende Staaten plus Alaska im Nordwesten und Hawaii im Pazifik. Hauptstadt ist Washington, D.C.</figcaption></figure>${controls([
-		["regions", "Regionen"],
-		["cities", "Städte"],
-		["waters", "Gewässer"],
-	])}`;
-}
-
-export function renderLondonMap(): string {
-	return `<figure class="places-map"><svg viewBox="0 0 560 310" role="img" aria-label="Lernskizze von London mit Stadtteilen entlang der Themse. Norden ist oben. Nicht maßstäblich.">
-	<rect width="560" height="310" rx="16" class="sea"/>
-	<g data-map-layer="zones">
-		<path class="land region" data-zone="north" d="${path(LDN_NORTH)} Z"/>
-		<path class="land region" data-zone="west" d="${path(LDN_WEST_END)} Z"/>
-		<path class="land region" data-zone="city" d="${path(LDN_CITY)} Z"/>
-		<path class="land region" data-zone="east" d="${path(LDN_EAST)} Z"/>
-		<path class="land region" data-zone="south" d="${path(LDN_SOUTH)} Z"/>
-		<text class="region-name" text-anchor="middle" x="148" y="64">North London</text>
-		<text class="region-name" text-anchor="middle" x="150" y="196">West End</text>
-		<text class="region-name" text-anchor="middle" x="294" y="138">City</text>
-		<text class="region-name" text-anchor="middle" x="418" y="120">East End &amp; Docklands</text>
-		<text class="region-name" text-anchor="middle" x="210" y="256">South London</text>
-	</g>
-	<g data-map-layer="thames" class="water-labels">
-		<path class="river-line" d="M56 218 C156 196, 232 214, 336 202 C408 194, 466 226, 518 214"/>
-		<text x="140" y="226">River Thames</text>
-		<text x="524" y="24">N ↑</text>
-	</g>
-	<g data-map-layer="places" class="map-cities">${pins(LDN_PLACES, ["camden", "buckingham", "bigBen", "tower", "brickLane", "canaryWharf", "greenwich"])}</g>
-	</svg><figcaption>Lernskizze von London · Norden oben · nicht maßstäblich. Die Themse fließt von Westen nach Osten durch die Metropole. Vielfalt zeigt sich u. a. in Camden, Brick Lane und den Docklands.</figcaption></figure>${controls([
-		["zones", "Stadtteile"],
-		["places", "Orte"],
-		["thames", "Themse"],
-	])}`;
-}
-
-export function renderBritainRegionsMap(): string {
-	return `<figure class="places-map"><svg viewBox="0 0 460 385" role="img" aria-label="Lernskizze der Regionen Großbritanniens mit Schottland, Nordengland, Wales und Südwestengland. Norden ist oben. Nicht maßstäblich.">
-	<rect width="460" height="385" rx="16" class="sea"/>
-	<g data-map-layer="regions">
-		<path class="land region" data-region="highlands" d="${path(GB_HIGHLANDS)} Z"/>
-		<path class="land region" data-region="lowlands" d="${path(GB_LOWLANDS)} Z"/>
-		<path class="land region" data-region="north" d="${path(GB_NORTH_ENGLAND)} Z"/>
-		<path class="land region" data-region="wales" d="${path(GB_WALES)} Z"/>
-		<path class="land region" data-region="south" d="${path(GB_SOUTH_ENGLAND)} Z"/>
-		<path class="land region" data-region="ireland" d="${path(IRELAND_ISLAND)} Z"/>
-		<text class="region-name" text-anchor="middle" x="298" y="92">Highlands</text>
-		<text class="region-name" text-anchor="middle" x="304" y="150">Lowlands</text>
-		<text class="region-name" text-anchor="middle" x="322" y="216">North England</text>
-		<text class="region-name" text-anchor="middle" x="242" y="242">Wales</text>
-		<text class="region-name" text-anchor="middle" x="348" y="256">South &amp; East</text>
-		<text class="region-name" text-anchor="middle" x="86" y="252">Ireland</text>
-	</g>
-	<g data-map-layer="waters" class="water-labels">
-		<text x="382" y="108">North Sea</text>
-		<text x="16" y="34">Atlantic</text>
-		<text text-anchor="middle" x="184" y="190">Irish Sea</text>
-		<text x="292" y="370">English Channel</text>
-		<text x="424" y="24">N ↑</text>
-	</g>
-	<g data-map-layer="cities" class="map-cities">${pins(GB_CITIES, ["inverness", "edinburgh", "glasgow", "york", "cardiff", "london", "plymouth"])}</g>
-	</svg><figcaption>Lernskizze · Norden oben · nicht maßstäblich. Schottland gliedert sich u. a. in die dünn besiedelten Highlands im Norden und den Zentralgürtel (Lowlands) um Glasgow und Edinburgh.</figcaption></figure>${controls([
-		["regions", "Regionen"],
-		["cities", "Städte"],
-		["waters", "Meere"],
-	])}`;
-}
-
-export function renderStreetMap(): string {
-	return `<figure class="places-map"><svg viewBox="0 0 520 260" role="img" aria-label="Wegeskizze durch ein Stadtviertel mit Station, Park, Brücke und Museum">
-	<rect width="520" height="260" rx="16" class="sea"/>
-	<rect x="44" y="34" width="140" height="62" rx="10" class="land"/>
-	<text x="114" y="68" text-anchor="middle">Tube Station</text>
-	<rect x="210" y="34" width="136" height="90" rx="10" class="land region"/>
-	<text x="278" y="82" text-anchor="middle">Green Park</text>
-	<rect x="372" y="34" width="108" height="62" rx="10" class="land"/>
-	<text x="426" y="68" text-anchor="middle">Bookshop</text>
-	<path class="river-line" d="M24 156 H496"/>
-	<text x="80" y="176" class="region-name">River Thames</text>
-	<rect x="248" y="138" width="60" height="36" rx="4" class="land"/>
-	<text x="278" y="160" text-anchor="middle">Bridge</text>
-	<rect x="348" y="186" width="132" height="52" rx="10" class="land"/>
-	<text x="414" y="216" text-anchor="middle">Museum</text>
-	<path class="route-line" d="M184 78 H210 M278 124 V138 M278 174 V212 H348" stroke-dasharray="6 4"/>
-	</svg><figcaption>Orientierungsskizze: through Green Park · across the bridge · along the river · past the bookshop.</figcaption></figure>`;
-}
+export const renderUsaMap = () =>
+	map(
+		[
+			US_WEST,
+			US_ROCKIES,
+			US_MIDWEST,
+			US_SOUTH,
+			US_MID_ATLANTIC,
+			US_NORTHEAST,
+			US_ALASKA,
+			US_HAWAII,
+		],
+		{
+			...US_CITIES,
+			alaska: { name: "Alaska (inset)", pin: [42, 53] },
+			hawaii: { name: "Hawaii (inset)", pin: [60, 285] },
+		},
+		"USA · Alaska und Hawaii versetzt",
+	);
+export const renderLondonMap = () =>
+	map(
+		[LDN_NORTH, LDN_WEST_END, LDN_CITY, LDN_EAST, LDN_SOUTH],
+		{ ...LDN_PLACES, thames: { name: "River Thames", pin: [300, 211] } },
+		"London",
+		'<path d="M56 202Q170 181 300 211T575 205" stroke="#4382b9" stroke-width="12" fill="none"/>',
+	);
+export const renderBritainRegionsMap = () =>
+	map(
+		[
+			GB_HIGHLANDS,
+			GB_LOWLANDS,
+			GB_NORTH_ENGLAND,
+			GB_WALES,
+			GB_SOUTH_ENGLAND,
+			IRELAND_ISLAND,
+		],
+		{
+			...GB_CITIES,
+			high: { name: "Highlands", pin: [256, 60] },
+			low: { name: "Lowlands", pin: [297, 132] },
+			wales: { name: "Wales", pin: [232, 246] },
+			cornwall: { name: "Cornwall", pin: [215, 342] },
+		},
+		"Großbritannien und Irland",
+	);
+export const renderStreetMap = () =>
+	map(
+		[
+			[
+				[36, 54],
+				[174, 54],
+				[174, 155],
+				[36, 155],
+			],
+			[
+				[202, 28],
+				[394, 28],
+				[394, 167],
+				[202, 167],
+			],
+			[
+				[455, 42],
+				[590, 42],
+				[590, 155],
+				[455, 155],
+			],
+			[
+				[455, 272],
+				[601, 272],
+				[601, 353],
+				[455, 353],
+			],
+		],
+		{
+			bookshop: { name: "Bookshop", pin: [516, 100] },
+			station: { name: "Tube Station", pin: [86, 102] },
+			park: { name: "Green Park", pin: [300, 102] },
+			bridge: { name: "Bridge", pin: [300, 218] },
+			museum: { name: "Museum", pin: [522, 312] },
+		},
+		"Erfundener Stadtweg",
+		'<path d="M0 217H640" stroke="#3570a8" stroke-width="62"/><path d="M300 177V256" stroke="#ae714e" stroke-width="63"/><path d="M86 102H516M300 102V312H522" stroke="#293b52" stroke-width="10" stroke-dasharray="14 8" fill="none"/>',
+	);

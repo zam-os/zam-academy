@@ -80,8 +80,10 @@ The teaching language is German, with French practice materials.
 Progress and drafts stay in this browser. Some file:// browsers restrict
 local storage; the app explains when saving is unavailable.
 
-Level 1 counts towards core progress; Level 2 adds transfer practice.
-The visual workshop and Level 1 tasks count towards core progress.
+Each lesson walks through five short steps: Entdecken, Verstehen, Werkstatt,
+Üben and Zeigen. Workshop goals and the four tasks with tips complete a
+lesson and unlock its postcard; two harder bonus tasks without upfront tips
+and the second writing prompt (Extra) are voluntary.
 Listening uses only an already installed French voice. If none is available,
 a partner can read the accessible transcript. Source links need internet.
 

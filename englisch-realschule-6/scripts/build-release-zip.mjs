@@ -78,8 +78,8 @@ The teaching language is German with original English practice materials.
 Progress and drafts stay in this browser. Some file:// browsers restrict
 local storage; the app explains when saving is unavailable.
 
-Level 1 counts towards core progress; Level 2 adds transfer practice.
-The visual workshop and Level 1 tasks count towards core progress.
+Complete three workshop rounds, the quick check and three guided tasks.
+Listening lessons also require listening. Both bonus tasks and writing are optional.
 Listening uses only an already installed English voice. If none is available,
 a partner can read the accessible transcript. Source links need internet.
 
