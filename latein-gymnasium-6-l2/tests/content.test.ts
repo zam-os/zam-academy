@@ -23,22 +23,23 @@ import {
 	freshProgress,
 	isComplete,
 	parseProgress,
+	recordGoal,
+	recordTask,
+	setAloud,
 	STORAGE_KEY,
-	updateDraft,
-	writingKey,
 } from "../src/storage/progress";
+import { studioLesson } from "../src/studio/content";
 import {
 	lessonLink,
 	parseTrainingDeepLink,
 	trainingBaseUrl,
 	ZAM_CELL_ID,
 } from "../src/zam/zam-link";
-import { workshopGoals } from "../src/workshop";
 
 const items = cell.atoms.flatMap((a) => a.practice_items);
 
 describe("Grade 6 second-foreign-language Latin teaching contract", () => {
-	it("has eight stages of five lessons, three goals and three cards per lesson", () => {
+	it("has eight stages of five lessons, three studio rounds and three cards per lesson", () => {
 		expect(LESSONS).toHaveLength(40);
 		expect(CORE_LESSONS).toHaveLength(40);
 		expect(
@@ -53,7 +54,7 @@ describe("Grade 6 second-foreign-language Latin teaching contract", () => {
 	});
 
 	it.each(LESSONS)(
-		"has substantial teaching, feedback, SVG visual and distinct tasks: $id",
+		"has substantial teaching, feedback, studio rounds and distinct tasks: $id",
 		(l) => {
 			expect(l.id).toMatch(/^l6-[a-z0-9-]+$/);
 			expect(l.paragraphs).toHaveLength(2);
@@ -90,43 +91,12 @@ describe("Grade 6 second-foreign-language Latin teaching contract", () => {
 				expect(t.model.length).toBeGreaterThan(35);
 				expect(t.prompt.length).toBeGreaterThan(35);
 			}
-			if (l.workshop.kind === "concept") {
-				expect(l.workshop.nodes).toHaveLength(3);
-			}
+			expect(studioLesson(l.id).rounds).toHaveLength(3);
 			for (const id of l.sourceIds)
 				expect(SOURCES.some((s) => s.id === id)).toBe(true);
 			const prose = `${l.paragraphs.join(" ")} ${l.takeaway} ${l.quiz.question} ${l.quiz.explanation}`;
 			expect(prose).not.toMatch(/\d\.\d/);
 			expect(JSON.stringify(l)).not.toMatch(/<script|<p>|<div>|teacherVideo/);
-		},
-	);
-
-	it.each(LESSONS)(
-		"proves every workshop goal reachable and none true initially: $id",
-		(l) => {
-			expect(l.workshop.goals).toHaveLength(3);
-			expect(workshopGoals(l.workshop, [])).toEqual([false, false, false]);
-			expect(
-				workshopGoals(
-					l.workshop,
-					l.workshop.goals.map((g) => g.answer),
-				),
-			).toEqual([true, true, true]);
-			l.workshop.goals.forEach((g, i) => {
-				expect(new Set(g.options).size).toBe(3);
-				expect(g.options).toContain(g.answer);
-				const answers = Array(3).fill("");
-				answers[i] = g.answer;
-				expect(workshopGoals(l.workshop, answers).filter(Boolean)).toHaveLength(
-					1,
-				);
-				for (const wrong of g.options.filter((v) => v !== g.answer)) {
-					answers[i] = wrong;
-					expect(
-						workshopGoals(l.workshop, answers).filter(Boolean),
-					).toHaveLength(0);
-				}
-			});
 		},
 	);
 
@@ -155,31 +125,42 @@ describe("Grade 6 second-foreign-language Latin teaching contract", () => {
 });
 
 describe("answer handling, progress and routes", () => {
-	it("normalises macrons and punctuation without losing letter precision", () => {
+	it("normalises macrons, breves and punctuation without losing letter precision", () => {
 		expect(normalise("  Lībertās! ")).toBe("libertas");
 		expect(normalise("dūxisse.")).toBe("duxisse");
+		expect(normalise("rŏsa")).toBe("rosa");
 		const l = findLesson("l6-dritte-deklination")!;
 		expect(checkPractice(l.practice, ["rēge", "maria"])).toEqual([true, true]);
 		expect(checkPractice(l.practice, ["rege", "maria"])).toEqual([true, true]);
 		expect(checkPractice(l.practice, ["regis", "mare"])).toEqual([false, false]);
 	});
 
-	it("requires workshop, checks, draft and aloud confirmation where marked", () => {
+	it("requires workshop, required tasks and aloud confirmation where marked (never bonus)", () => {
 		const p = freshProgress();
 		const id = p.activeLessonId; // l6-aussprache (aloud: true)
-		p.workshopDone.push(id);
-		p.quizDone.push(id);
-		p.practiceDone.push(id);
-		updateDraft(p, id, 1, "amīce: vorletzte Silbe lang; dominus: drittletzte Silbe.");
-		p.writingDone.push(writingKey(id, 1));
+		for (const g of [1, 2, 3]) recordGoal(p, id, g);
+		recordTask(p, id, "1", "quiz");
+		recordTask(p, id, "1", "short-0");
+		recordTask(p, id, "1", "short-1");
+		recordTask(p, id, "1", "p3");
 		expect(isComplete(p, id)).toBe(false);
-		p.aloudDone.push(id);
+		setAloud(p, id, true);
 		expect(isComplete(p, id)).toBe(true);
-		updateDraft(p, id, 1, "Geänderter Entwurf mit mehr als zwanzig Zeichen.");
-		expect(isComplete(p, id)).toBe(false);
 		expect(canReview(" ".repeat(80))).toBe(false);
-		expect(canAccept("Eine vollständige Erklärung zu den drei Wörtern.", [true, true, false])).toBe(false);
-		expect(canAccept("Eine vollständige Erklärung zu den drei Wörtern.", [true, true, true])).toBe(true);
+		expect(
+			canAccept("Eine vollständige Erklärung zu den drei Wörtern.", [
+				true,
+				true,
+				false,
+			]),
+		).toBe(false);
+		expect(
+			canAccept("Eine vollständige Erklärung zu den drei Wörtern.", [
+				true,
+				true,
+				true,
+			]),
+		).toBe(true);
 	});
 
 	it("recovers corrupted state and isolates its storage key", () => {
@@ -192,7 +173,7 @@ describe("answer handling, progress and routes", () => {
 		expect(p.workshopDone).toEqual(["l6-aussprache"]);
 	});
 
-	it("keeps both task levels and all lesson deep links valid", () => {
+	it("keeps legacy &level= links opening the right lesson cleanly", () => {
 		for (const l of LESSONS)
 			for (const level of [1, 2])
 				expect(parseTrainingDeepLink(`#lesson=${l.id}&level=${level}`)).toEqual(
