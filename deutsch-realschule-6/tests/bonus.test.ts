@@ -57,7 +57,7 @@ describe("one row of tasks", () => {
 	// The page mixes the answers, so "der dritte Satz" would name another one.
 	it.each(LESSONS.map((l) => l.id))("%s names answers by their words", (id) => {
 		const place =
-			/\b(erste|zweite|dritte|vierte|letzte|obere|untere|mittlere)[nrsm]?\b(?! (Kapitel|Schritt|Buchstabe|Sicht|Silbe|Person|Position|Klasse))/iu;
+			/\b(erste|zweite|dritte|vierte|letzte|obere|untere|mittlere)[nrsm]?\b(?! (Kapitel|Schritt|Stelle|Satzgliedstelle|Buchstabe|Sicht|Silbe|Person|Position|Klasse))/iu;
 		for (const task of taskRow(lessonOf(id)))
 			if (task.kind === "choice" && !NOT_AN_ANSWER.includes(`${id}/${task.id}`))
 				expect(task.explain.replace(/„[^“]*“/g, "")).not.toMatch(place);
@@ -194,16 +194,6 @@ describe("the answers, worked out again from the words", () => {
 		expect(intime).toEqual(["A"]);
 		expect(bus.answer).toContain("Fahrt A");
 	});
-	it("d6-medientagebuch: reads more on both days that began with reading", () => {
-		const t = task<ChoiceTask>("d6-medientagebuch/pages", "choice");
-		const days = t.question.split("\n").filter((line) => /Seiten/.test(line));
-		const pages = (start: string) =>
-			days.filter((d) => d.includes(start)).map((d) => numbers(d)[0]);
-		expect(pages("erst lesen")).toHaveLength(2);
-		expect(Math.min(...pages("erst lesen"))).toBeGreaterThan(
-			Math.max(...pages("erst Clips")),
-		);
-	});
 	it("d6-zeichensetzung: adds the commas and nothing else", () => {
 		for (const [t, commas] of [
 			[task<WriteTask>("d6-zeichensetzung/goat", "write"), 4],
@@ -227,9 +217,6 @@ describe("the answers, worked out again from the words", () => {
 	});
 	// Only the words named here may change, all others stay as they are.
 	it.each([
-		["d6-dehnung/train", ["Sohn", "fährt", "Bahn", "Meer"]],
-		["d6-schaerfung/scout", ["rennt", "Mütze", "Hütte"]],
-		["d6-aehnliche-woerter/since", ["Seit", "fiel"]],
 		["d6-schreibstrategien/bone", ["Hund", "träumt", "Berg"]],
 		["d6-nominalisierung/swim", ["Nach", "Schwimmen", "Warmes"]],
 	])("%s: changes these words and no other", (key, mended) => {
@@ -280,18 +267,6 @@ describe("the answers, worked out again from the words", () => {
 		// The verb asks with "auf" and the accusative; the dative names the place.
 		expect(t.answer).toContain("Ortsangabe");
 	});
-	it("d6-oberbegriffe: every word of the row is a kind of the next one", () => {
-		const t = task<ChoiceTask>("d6-oberbegriffe/tulip", "choice");
-		const kinds: Record<string, string> = {
-			Tulpe: "Blume", Blume: "Pflanze", Pflanze: "Lebewesen",
-		};
-		const rises = (row: string) => {
-			const list = row.split(", ");
-			return list.slice(1).every((word, i) => kinds[list[i]] === word);
-		};
-		expect(rises(t.answer)).toBe(true);
-		for (const wrong of t.wrong) expect(rises(wrong), wrong).toBe(false);
-	});
 	it("quotes the lesson where a task leans on its text", () => {
 		expect(STUDIO).toHaveLength(LESSONS.length);
 		// The subjunctive is not part of Grade 6.
@@ -301,6 +276,16 @@ describe("the answers, worked out again from the words", () => {
 
 // Every typed answer, written down a second time from the words of the task.
 const TYPED: Record<string, string> = {
+	"d6-wege-hoeren/third": "in die dritte",
+	"d6-interview/neutral": "Wie findest du unseren Schulhof?",
+	"d6-kernaussagen/push": "schieben",
+	"d6-gegenstand/smooth": "spiegelglatt",
+	"d6-verbformen/pull": "zogen",
+	"d6-praepositionen/hat": "den",
+	"d6-wortschatz/twin": "Feder",
+	"d6-umstellen/today": "Heute kommt die Fähre später.",
+	"d6-s-laute/know": "weiß",
+	"d6-woerterbuch/entry": "laden",
 	"d6-vorlesen/contrast": "Wer",
 	"d6-erzaehlung/shout": "brüllte",
 	"d6-ereignisbericht/crates": "Nachdem Leila die Kisten ausgepackt hatte, kam der Regen.",
@@ -311,12 +296,7 @@ const TYPED: Record<string, string> = {
 	"d6-zeitformen/letter": "Sami wird den Brief bis Montag geschrieben haben.",
 	"d6-aktiv-passiv/storm": "Das Segel wurde vom Sturm zerrissen.",
 	"d6-satzverknuepfung/cold": "Obwohl das Wasser eiskalt ist, springt Mila hinein.",
-	"d6-adverbialsaetze/horn": "Weil es neblig ist, hupt die Fähre.",
-	"d6-subjekt-objektsatz/ferry": "Opa bemerkt, dass die Fähre abfährt.",
 	"d6-relativsaetze/captain": "Der Kapitän, dem Mila winkt, lacht.",
-	"d6-dehnung/train": "Der Sohn fährt mit der Bahn zum Meer.",
-	"d6-schaerfung/scout": "Bei Regen rennt der Junge mit der Mütze in die Hütte.",
-	"d6-aehnliche-woerter/since": "Seit gestern fiel mir nichts mehr ein.",
 	"d6-das-dass/song": "Das Lied, das du summst, zeigt, dass du froh bist.",
 	"d6-nominalisierung/wait": "Warten",
 	"d6-nominalisierung/swim": "Nach dem Schwimmen gibt es etwas Warmes zu trinken.",
@@ -339,25 +319,27 @@ it("takes every typed answer as it is written down here", () => {
 // Solved a second time from the words of the task, without looking at the
 // marked answers: a word of every segment that has to be tapped.
 const TAPPED: Record<string, string[]> = {
+	"d6-wege-hoeren/extra": ["hat heute zu", "Pommes"],
+	"d6-interview/effect": ["zu spät zurück", "Gedränge"],
+	"d6-sagen/trace": ["Moorbach", "noch heute"],
+	"d6-leserolle/reasons": ["weil", "dank"],
+	"d6-medienfunktionen/exchange": ["Brief", "Telefonat"],
+	"d6-medienfunktionen/blog": ["17 Uhr", "zahlen nichts"],
+	"d6-medienkritik/groundless": ["Hammer", "ganz okay"],
+	"d6-gegenstand/notice": ["cool", "Bestimmt"],
+	"d6-verbformen/withoutge": ["verlieren", "telefonieren", "entdecken"],
+	"d6-satzkern/free": ["nach dem Essen", "trotz des Regens"],
+	"d6-s-laute/switch": ["schießen", "messen"],
 	"d6-hoerbericht/summary": ["alt und riss", "dickere"],
 	"d6-feedback/effect": ["weiß deshalb nicht"],
-	"d6-frei-sprechen/gaps": ["wo die Kiste", "bis wann"],
 	"d6-kurzvortrag/cut": ["Holzfasern", "Buchladen"],
 	"d6-gespraech/pickup": ["Du möchtest dich"],
-	"d6-diskutieren/reason": ["denn"],
-	"d6-diskutieren/weak": ["Jahren", "Armbanduhr"],
 	"d6-szenisch/toofar": ["verloren", "früher"],
-	"d6-textsorten/mixed": ["MIRA", "BEN ("],
-	"d6-ariadne/wonder": ["Himmel", "Schlangen"],
 	"d6-figuren/toomuch": ["trauriges", "nie wieder"],
 	"d6-perspektive/slip": ["überlegte", "heimlich"],
 	"d6-gedicht/busride": ["zwinkert", "gähnt"],
 	"d6-recherche/reference": ["Titel", "wer es", "Fundstelle"],
-	"d6-medientagebuch/testable": ["im Flur", "schneller ein"],
-	"d6-film/effectfilm": ["spüren", "kommt einem"],
 	"d6-schreibplan/beach": ["Öffnungszeiten", "Material"],
-	"d6-schreibziele/lantern": ["blinzelte", "verschlafen"],
-	"d6-schreibziele/slip": ["Gierig", "seufzte"],
 	"d6-erzaehlung/grandma": ["Lavendel", "Geburtstagskarten"],
 	"d6-vorgang/bean": ["etwas davon", "bis es passt"],
 	"d6-anliegen/fair": ["Hey", "Sag mal"],
@@ -367,15 +349,7 @@ const TAPPED: Record<string, string[]> = {
 	"d6-aktiv-passiv/kettle": ["wurde", "wird"],
 	"d6-objekte/photo": ["Tante", "Foto"],
 	"d6-adverbiale/tinka": ["Aus der", "Morgen", "lautlos"],
-	"d6-praedikativ/fast": ["Bach", "Boot"],
-	"d6-praedikativ/cook": ["wird"],
-	"d6-subjekt-objektsatz/crane": ["ärgert", "bleibt"],
 	"d6-relativsaetze/gull": ["dem ich", "Fischkopf"],
-	"d6-oberbegriffe/tools": ["=Hammer", "Zange"],
-	"d6-oberbegriffe/strings": ["Trompete"],
-	"d6-dehnung/missing": ["Stul", "Lon"],
-	"d6-schaerfung/gap": ["Pla", "Spi"],
-	"d6-aehnliche-woerter/against": ["sacher", "stand"],
 	"d6-das-dass/rain": ["regnet", "gehst"],
 	"d6-nominalisierung/good": ["daran", "alles"],
 	"d6-schreibstrategien/pea": ["Er_se", "a_ und"],

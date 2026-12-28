@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import earlierLessons from "../../deutsch-gymnasium-5/src/curriculum/lessons.json";
-import { STUDIO as EARLIER } from "../../deutsch-gymnasium-5/src/studio/content";
+import earlierLessons from "../../deutsch-realschule-5/src/curriculum/lessons.json";
+import { STUDIO as EARLIER } from "../../deutsch-realschule-5/src/studio/content";
 import { LESSONS } from "../src/curriculum";
 import { STUDIO } from "../src/studio/content";
 
@@ -10,7 +10,7 @@ describe("Grade 6 progression", () => {
 		earlierLessons.some((old) => old.id.slice(3) === l.id.slice(3)),
 	);
 	it("asks new cases in every topic shared with Grade 5", () => {
-		expect(shared).toHaveLength(17);
+		expect(shared).toHaveLength(10);
 		const asked = new Set(
 			earlierLessons.flatMap((l) => l.cases.map((c) => c.prompt)),
 		);

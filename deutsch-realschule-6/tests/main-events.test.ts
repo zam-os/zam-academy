@@ -37,7 +37,7 @@ async function openApp(route = "", initial = freshProgress()) {
 	const body = new PageNode("body");
 	root.append(body);
 	body.innerHTML = /<body>([\s\S]*)<\/body>/.exec(shell)?.[1] ?? "";
-	const url = new URL(`http://localhost/deutsch-gymnasium-6/${route}`);
+	const url = new URL(`http://localhost/deutsch-realschule-6/${route}`);
 	vi.stubGlobal("document", {
 		documentElement: root,
 		body,
@@ -178,7 +178,7 @@ describe("Actual page event handlers", () => {
 		expect(start.url.hash).toContain(`lesson=${lesson.id}`);
 		expect(start.url.href).not.toContain("level");
 	});
-	it.each(["d6-zeichensetzung", "d6-das-dass", "d6-ariadne"])(
+	it.each(["d6-zeichensetzung", "d6-das-dass", "d6-sagen"])(
 		"helps with %s after a wrong answer without marking it correct",
 		async (id) => {
 			const lesson = lessonOf(id);
@@ -591,7 +591,7 @@ describe("the bonus", () => {
 		const kinds = LESSONS.flatMap(bonusTasks);
 		const typed = kinds.filter((t): t is WriteTask => t.kind === "write");
 		const tapped = kinds.filter((t): t is TapTask => t.kind === "tap");
-		expect([kinds.length, typed.length, tapped.length]).toEqual([98, 18, 25]);
+		expect([kinds.length, typed.length, tapped.length]).toEqual([100, 17, 21]);
 	});
 });
 

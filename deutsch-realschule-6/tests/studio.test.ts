@@ -151,32 +151,21 @@ const GRAMMAR: [string, number, Record<string, string[]>][] = [
 	["d6-hoerbericht",2,{"gesagt":["Vor dem Weiterspielen gab es eine Kontrolle.","Niemand wurde verletzt."],"offen":["Welche Klasse hat gewonnen?","Warum riss das Seil?"],"erfunden":["Das Seil war uralt und morsch.","Zwei Klassen haben sich gestritten."]}],
 	["d6-feedback",0,{"Beobachtung":["Du hast die Fotos schnell weitergeklickt.","Die Ortsnamen hast du sehr leise gesagt."],"Wirkung":["So konnte ich kein Bild zu Ende ansehen.","Darum fehlt mir jetzt der dritte Ort."],"Vorschlag":["Sprich die Namen etwas lauter.","Lass jedes Foto kurz stehen."]}],
 	["d6-vorlesen",1,{"leise":["„Pst, das Baby schläft“, hauchte Mia."],"schnell":["„Lauf, der Bus fährt ab!“"],"langsam":["Müde schleppte sich Opa die Treppe hinauf."],"laut":["„Tooor!“, brüllte das ganze Stadion."]}],
-	["d6-frei-sprechen",0,{"erzählen":["Keiner fand den Ball, bis Lio unter die Bank kroch.","Da lag er ja, ganz staubig!"],"informieren":["Die Kiste steht auf dem Pausenhof.","Das Spiel muss vor dem Klingeln zurück sein."],"argumentieren":["Lasst es uns eine Woche lang ausprobieren!","Mit zwei Kisten müsste niemand warten."]}],
 	["d6-kurzvortrag",0,{"Einstieg":["Wie kommst du ohne Geld an neuen Lesestoff?"],"Schritt 1":["Du bringst ein gut erhaltenes Buch mit."],"Schritt 2":["Am Tisch bekommst du dafür eine Marke."],"Schritt 3":["Mit der Marke suchst du dir ein anderes Buch aus."],"Schluss":["Denk daran: Freitag, und nichts Beschädigtes!"]}],
 	["d6-gespraech",0,{"Ich-Botschaft":["Mir ist es hier zu laut zum Rechnen.","Ich möchte auch einmal werfen.","Ich erschrecke, wenn der Ball neben mir aufprallt."],"Vorwurf":["Ihr denkt immer nur an euch.","Ich finde, du bist ein Angeber.","Nie lässt du mich mitspielen!"]}],
-	["d6-diskutieren",0,{"Behauptung":["Unsere Hofbank braucht eine Plane."],"Grund":["Nach einem Schauer bleibt sie sonst lange nass."],"Beispiel":["Gestern standen wir alle, obwohl die Sonne schien."],"Appell":["Legt sie bitte nach der Pause auf die Bank."]}],
 	["d6-szenisch",0,{"Stimme":["spricht stockend","wird plötzlich laut"],"Mimik":["zieht die Augenbrauen hoch"],"Gestik":["winkt ab","zeigt auf das Heft"],"Haltung":["steht kerzengerade da"]}],
 	["d6-szenisch",1,{"Mittel":["leise Stimme","Blick zur Tür"],"Stelle":["nach Jos „Gib es mir!“","bei „Ich bringe es lieber …“"],"Wirkung":["möchte gern weg","unsicher"]}],
 	["d6-lesestrategien",0,{"überfliegen":["Welche Abschnitte hat der Artikel?","Lohnt sich dieses Buch für mein Thema?"],"suchen":["Wann fährt der erste Bus am Samstag?","Auf welcher Seite geht es um Dachse?"],"genau lesen":["In welcher Reihenfolge baue ich das Regal auf?","Warum darf Lea das Buch nicht verlängern?"]}],
-	["d6-textsorten",0,{"Erzählung":["Als Lea den Deckel hob, roch es nach Meer.","Ben schlich die Treppe hinauf. Oben brannte noch Licht."],"Szene":["BEN (flüstert): Ist da wer?","LEA (hält den Deckel zu): Noch nicht gucken!"],"Gedicht":["Die Treppe seufzt, / wenn keiner geht.","Kiste voll Wind, / wohin willst du?"],"Sachtext":["Das Treppenlicht geht nach zwei Minuten aus.","Kisten bis zehn Kilo dürfen in den Aufzug."]}],
-	["d6-ariadne",0,{"wirklicher Ort":["die Stadt Athen","die Insel Kreta"],"Sagenwesen":["ein Wesen, halb Mensch, halb Stier","ein Pferd mit Flügeln"],"gewöhnlicher Gegenstand":["ein Ruder aus Holz","ein Knäuel Wolle"]}],
-	["d6-ariadne",1,{"Ariadne gibt Theseus das Knäuel.":["Er geht nicht mit leeren Händen los."],"Theseus bindet das Ende fest.":["Die Spur beginnt genau am Eingang."],"Beim Gehen wickelt er ab.":["Hinter ihm wird der Faden immer länger."],"Er besiegt den Minotauros.":["Niemand versperrt ihm mehr den Weg."]}],
 	["d6-figuren",0,{"Beobachtung":["Sami dreht einen Stein um.","Der Stein landet in Samis Tasche."],"Zitat":["„Den kenne ich“","„Schnell steckte er ihn ein“"],"Deutung":["Den Fund will Sami wohl für sich behalten.","Der Stein scheint eine Erinnerung zu wecken."]}],
 	["d6-perspektive",0,{"gesehen":["Mina hält ein Blatt fest.","Mina steht im Flur."],"vermutet":["Sie wartet wohl auf ein Zeichen.","Vielleicht ist Mina nervös."],"bleibt verborgen":["Mina denkt gerade an ihren Bruder.","Auf dem Blatt stehen zwölf Zeilen."]}],
 	["d6-gedicht",0,{"Reim":["Dach – wach","Haus – raus"],"Lautmalerei":["Klipp, klapp!","Huiii!"],"Personifikation":["Die Tonne schimpft.","Ein Blatt tanzt Walzer."],"Vergleich":["Der Mond hängt da wie ein Teller.","Der Ast knackt wie trockenes Brot."]}],
 	["d6-gedicht",2,{"Der Regen klopft ans Fenster.":["Es ist, als wollte jemand herein."],"Der Hof liegt still.":["Draußen rührt sich nichts."],"Plitsch, platsch!":["Man hört die Tropfen aufschlagen."],"Wer hört das Gedicht?":["Die Lesenden fühlen sich angesprochen."]}],
-	["d6-ganzschrift",0,{"Ereignis":["Mina findet einen versiegelten Brief.","Mina fragt ihren Bruder um Rat."],"Beleg":["Kap. 3: „Sie steckte den Brief wieder ein“","Kap. 3: „stieg sie zur Luke hinauf“"],"Lesefrage":["Was sieht Mina durch die Luke?","Wer hat den Brief geschrieben?"]}],
 	["d6-sachtexte",0,{"Bericht":["Am Freitag pflanzte die 6a zwölf Erdbeeren.","Gegen elf Uhr fiel die Gießkanne um."],"Beschreibung":["Die Kanne ist grün und aus Blech.","Das Beet ist zwei Meter lang und liegt am Zaun."],"Anleitung":["Drück die Erde rund um die Pflanze fest.","Gieß morgens statt in der Mittagssonne."]}],
 	["d6-diskontinuierlich",2,{"lässt sich ablesen":["Tiere liegt zwei Stimmen vor Fantasie.","Abenteuer hat doppelt so viele Stimmen wie Fantasie.","Am seltensten wurde Sachbuch gewählt."],"steht nicht darin":["Alle zwanzig lesen jeden Tag.","Nächstes Jahr gewinnt wieder Abenteuer.","Mädchen wählten häufiger Tiere."]}],
 	["d6-recherche",0,{"Was bedeutet „Siegel“?":["Wörterbuch"],"Wo steht das Buch über Kreta?":["Katalog der Bücherei"],"Wie lebte man im alten Griechenland?":["Sachbuch"],"Fällt morgen Sport aus?":["Vertretungsplan"]}],
 	["d6-recherche",2,{"passt":["Internetseite des Freibads, heute geändert","Aushang an der Kasse: „Diese Woche“"],"veraltet":["Zeitungsartikel von vor vier Jahren","Handzettel vom letzten Sommer"],"nicht zuständig":["Eisdiele in der Nachbarstadt","Fanseite für Schwimmbrillen"]}],
-	["d6-medientagebuch",0,{"Ziel":["Ich wollte Vokabeln üben.","Ich wollte Oma Fotos zeigen."],"Dauer":["eine Viertelstunde","von 17:10 bis 17:30 Uhr"],"Wirkung":["Am Ende konnte ich alle zwölf Wörter.","Danach war ich hellwach."]}],
-	["d6-film",0,{"Einstellung":["Ein einziges Auge ist zu sehen, riesengroß.","Man überblickt das ganze Dorf im Tal."],"Perspektive":["Wir schauen vom Turm auf die Straße hinunter.","Die Kamera liegt am Boden und blickt hinauf."],"Ton":["Hinter der Wand klirrt ein Schlüssel.","Die Musik bricht plötzlich ab."]}],
-	["d6-film",2,{"1":["Totale: Nuri betritt den leeren Flur."],"2":["Nuri bleibt vor der Tür stehen."],"3":["Detail: Eine Hand legt sich auf die Klinke."],"4":["Schwenk: von der Hand hinauf zum Gesicht."]}],
 	["d6-schreibplan",0,{"Anleitung":["gegen den Wind loslaufen","Schnur am Drachen festknoten"],"Erzählung":["Plötzlich reißt die Schnur!","Mir rutscht das Herz in die Hose."],"Einladung":["Samstag, 15 Uhr, große Wiese","Sag uns bis Freitag Bescheid."]}],
 	["d6-schreibplan",2,{"1":["Ich komme mit meinem Lieblingsbuch zum Tauschtisch."],"2":["Als ich an der Reihe bin, ist die Marke weg."],"3":["Ich durchsuche Ranzen, Jacke und Schuhe."],"4":["Die Marke steckt als Lesezeichen im Buch!"]}],
-	["d6-schreibziele",0,{"erzählen":["Beleidigt rollte sich der Igel ein.","Im Laub wisperte es, und Lea hielt den Atem an."],"informieren":["Am Dienstag fanden zwei Kinder einen Igel am Kompost.","Igel fressen gern Käfer und Raupen."],"überzeugen":["Wir sollten nachts nicht mähen, weil Igel dann unterwegs sind.","Lasst das Laub liegen, denn Igel brauchen ein Versteck."]}],
-	["d6-schreibziele",2,{"Wir malen nur drei Schilder,":["denn mehr liest im Vorbeigehen niemand."],"Wir nehmen Holz,":["weil der Wind Pappe wegträgt."],"Wir hängen sie morgens auf,":["damit alle vor der ersten Pause Bescheid wissen."],"Wir schreiben groß,":["damit man es vom Tor aus lesen kann."]}],
 	["d6-erzaehlung",0,{"1":["Sami soll im Keller Kartoffeln holen."],"2":["Hinter dem Regal kratzt etwas."],"3":["Mit zitternder Hand leuchtet er in die Ecke."],"4":["Zwei grüne Augen blitzen im Lichtkegel auf."],"5":["Die Nachbarskatze flitzt an ihm vorbei nach draußen."]}],
 	["d6-erzaehlung",2,{"Am Brief klebt Vogelfutter.":["Er lag jahrelang im Taubenschlag."],"Das Papier riecht nach Zitrone.":["Unter der warmen Lampe erscheint Geheimschrift."],"Eine Ecke ist abgerissen.":["Das fehlende Stück klemmt hinter der Uhr."],"Unter dem Gruß ist ein Anker.":["Geschrieben hat ihn ein Matrose."]}],
 	["d6-ereignisbericht",0,{"1":["Am Mittwoch fand Ali in der Turnhalle eine Armbanduhr."],"2":["Er brachte sie sofort zum Hausmeister."],"3":["Dieser hängte einen Zettel an die Hallentür."],"4":["Noch am selben Tag meldete sich die Besitzerin."]}],
@@ -184,7 +173,6 @@ const GRAMMAR: [string, number, Record<string, string[]>][] = [
 	["d6-anliegen",0,{"Ort und Datum":["Neustadt, 12. Mai"],"Anrede":["Sehr geehrte Frau Aydin,"],"Wunsch":["Wir bitten um einen Fahrradständer am Hintereingang."],"Grund":["Dort versperren jeden Morgen zwanzig Räder den Weg."],"Schlussformel":["Mit freundlichen Grüßen"]}],
 	["d6-anliegen",2,{"Brief an die Schulleitung":["Für ein Gespräch stehen wir gern bereit.","Wir schlagen vor, den Bereich am Zaun zu markieren.","Vielen Dank, dass Sie unseren Vorschlag prüfen."],"Nachricht an Jo":["Bring dein Maßband mit!","Bis gleich am Zaun!","Hilfst du mir morgen beim Ausmessen?"]}],
 	["d6-ueberarbeiten",0,{"Inhalt":["Der Tag fehlt.","Diese Zahl kommt in keiner Notiz vor."],"Ausdruck":["„Machen“ steht in fünf Sätzen.","„Das Ding“: Was ist gemeint?"],"Rechtschreibung und Zeichen":["„Fahrad“ braucht noch ein r.","Vor „weil“ fehlt das Komma."]}],
-	["d6-textverarbeitung",0,{"Überschrift":["Spielenachmittag"],"Zeit und Ort":["Wir treffen uns in Raum 12.","Los geht es am Freitag um 14 Uhr."],"Mitbringen":["Pack dein liebstes Spiel ein.","Etwas zu trinken brauchst du auch."],"Schluss":["Wir freuen uns auf dich!"]}],
 	["d6-sprachebenen",1,{"Nachricht an Kim":["Hab deinen Stift, sorry!","Hey, kommst du noch vorbei?"],"Rede vor allen Eltern":["Wir freuen uns, dass Sie da sind.","Bitte nehmen Sie Platz."],"Bei Opa am Steg":["Do hock di her!","Mogst a Brezn?"]}],
 	["d6-redensarten",0,{"den Nagel auf den Kopf treffen":["genau das Richtige sagen"],"die Ohren spitzen":["aufmerksam zuhören"],"auf dem Schlauch stehen":["etwas gerade nicht verstehen"],"im selben Boot sitzen":["in derselben Lage sein"]}],
 	["d6-wortarten",0,{"Nomen":["Tür","Sagen"],"Verben":["regnet","lesen"],"Pronomen":["wir"],"ändern sich nie":["dort","neben","weil"]}],
@@ -192,26 +180,33 @@ const GRAMMAR: [string, number, Record<string, string[]>][] = [
 	["d6-aktiv-passiv",1,{"Nuri angelt einen Schuh.":["Ein Schuh wird geangelt."],"Nuri angelte einen Schuh.":["Ein Schuh wurde geangelt."],"Alle bestaunen die Schuhe.":["Die Schuhe werden bestaunt."],"Alle bestaunten die Schuhe.":["Die Schuhe wurden bestaunt."]}],
 	["d6-objekte",0,{"wen oder was?":["Nuri sucht den Anker.","Ben angelt einen Stiefel."],"wem?":["Leila hilft dem Koch.","Das Segel gehört Opa."],"wessen?":["Das Boot bedarf der Pflege."],"woran? worüber?":["Mila denkt an Eis.","Jo lacht über den Witz."]}],
 	["d6-adverbiale",1,{"Wann?":["nach dem Essen","seit drei Tagen"],"Wo?":["neben dem Anker","hinter der Tür"],"Wie?":["ganz leise","mit zitternden Händen"],"Warum?":["wegen der Kälte","aus Neugier"]}],
-	["d6-praedikativ",0,{"Prädikativ":["Mila wird Tischlerin.","Opa bleibt ein Träumer.","Der Tee ist heiß."],"Modaladverbiale":["Aylin schreibt sauber.","Ben lacht laut."],"Akkusativobjekt":["Sami ruft den Hund.","Elif baut einen Drachen."]}],
 	["d6-satzverknuepfung",0,{"Satzreihe":["Ben taucht, aber er findet nichts.","Die Möwe schreit, denn sie hat Hunger.","Opa schnarcht, und Tinka hört zu."],"Satzgefüge":["Lea lacht, weil Jo niest.","Ich weiß, dass du kommst.","Als die Glocke schlug, erschrak Nuri."]}],
-	["d6-adverbialsaetze",0,{"Wann?":["während Opa schläft","bevor die Sonne untergeht"],"Warum?":["da der Motor streikt","weil Tinka miaut"],"Wozu?":["damit niemand stolpert","damit der Leim hält"],"Wie?":["indem du am Seil ziehst","indem wir Eimer schleppen"]}],
-	["d6-subjekt-objektsatz",0,{"Subjektsatz":["Dass es taut, freut alle.","Wer gewinnt, bekommt den Pokal.","Ob sie kommt, ist unklar."],"Objektsatz":["Lio fragt, ob sie kommt.","Kim sieht, dass es taut.","Mila weiß, wer gewinnt."]}],
-	["d6-relativsaetze",0,{"Adjektiv":["ein lauter Knall","der rostige Anker"],"Genitiv":["der Hut des Kapitäns","die Kiste der Köchin"],"mit Präposition":["die Suppe ohne Salz","der Schlüssel unter der Matte"],"Relativsatz":["die Tür, die klemmt","ein Lied, das im Kopf bleibt"]}],
-	["d6-oberbegriffe",0,{"1":["Dackel"],"2":["Hund"],"3":["Säugetier"],"4":["Tier"],"5":["Lebewesen"]}],
-	["d6-oberbegriffe",1,{"eine Art Fahrrad":["Rennrad","Lastenrad","Klapprad"],"ein Teil vom Fahrrad":["Sattel","Kette","Klingel"]}],
-	["d6-dehnung",0,{"ohne Zeichen":["Hose","Faden"],"ie":["Spiegel","Ziege"],"Dehnungs-h":["Fahne","Kohle"],"Doppelvokal":["Waage","Schnee"]}],
-	["d6-schaerfung",0,{"langer Vokal":["Schal","Höhle","Miete"],"kurzer Vokal":["Mitte","Schall","Hölle"]}],
 	["d6-das-dass",0,{"dieses, welches: ein s":["Kennst du … Lied?","Ein Eis, … schmilzt, tropft.","Es ist … schönste Schiff."],"kein Ersatz: zwei s":["Schön, … du da bist!","Es stimmt, … sie singt.","Sag mir, … alles gut ist."]}],
 	["d6-nominalisierung",0,{"groß":["alles LIEBE","etwas WARMES","das SCHWIMMEN","vom KLETTERN"],"klein":["wir SCHWIMMEN weit","sie KLETTERN hoch","ein WARMES Bad","der LIEBE Hund"]}],
 	["d6-fremdwoerter",0,{"Biologie":["die Wissenschaft vom Leben"],"Thermometer":["ein Gerät, das zeigt, wie warm es ist"],"Autogramm":["eine selbst geschriebene Unterschrift"],"Telegramm":["eine Nachricht aus der Ferne"]}],
 	["d6-zeichensetzung",2,{"Aufzählung":["Wir laden Fässer, Taue und Kisten.","Rote, gelbe und blaue Segel leuchten."],"Nebensatz":["Ich friere, weil es zieht.","Tinka, die alles hört, gähnt."],"wörtliche Rede":["„Halt“, rief Opa.","„Wer war das?“, fragte Kim."],"zwei Hauptsätze":["Es donnert, denn ein Gewitter zieht auf.","Mila rudert, aber Ben schläft."]}],
 	["d6-schreibstrategien",0,{"verlängern":["g oder k: der Kru_","b oder p: der Sta_","d oder t: der Hun_"],"ableiten":["ä oder e: die Z_hne","äu oder eu: die Tr_me"],"nachschlagen":["ai oder ei: der K_ser","v oder f: der _ogel"]}],
+	["d6-interview",0,{"offen":["Was ärgert dich im Schulbus?","Wie verbringst du den Nachmittag?"],"geschlossen":["Hast du ein Fahrrad?","Wann beginnt die Probe?"],"suggestiv":["Findest du nicht auch, dass es hier zieht?","Du magst doch bestimmt auch Hunde?"]}],
+	["d6-kernaussagen",1,{"dann":["Anmelden → Platz suchen → hinsetzen","Kapitel 1 → Kapitel 2","Teig rühren → Kuchen backen"],"deshalb":["Akku leer → Handy geht aus","Wochenlang kein Wasser → Pflanze welkt","Seil morsch → Seil reißt"]}],
+	["d6-sagen",0,{"Heimatsage":["Neben der Kirche liegt ein Stein. Ein Riese soll ihn dorthin geworfen haben.","Im Nixenloch soll eine Nixe wohnen. Daher hat der Teich seinen Namen."],"Heldensage":["Eine Kriegerin hält allein eine Brücke gegen ein ganzes Heer.","Ein Königssohn besiegt ein Ungeheuer, vor dem alle fliehen."],"Göttersage":["Thor schleudert seinen Hammer, und es donnert.","Poseidon ist zornig und lässt das Meer toben."]}],
+	["d6-schwank",0,{"Ausgangslage":["Till hilft in einer Bäckerei und fragt, was er backen soll."],"Spott":["„Eulen und Meerkatzen!“, spottet der Bäcker."],"Wendung":["Am Morgen liegt der Laden voller Eulen und Meerkatzen aus Teig."],"Schluss":["Der Bäcker tobt. Till verkauft die Tiere und verdient gut daran."]}],
+	["d6-leserolle",0,{"Lio löst gern Rätsel.":["In jedem Kapitel ist ein Hinweis versteckt."],"Alex will wissen, wie Vulkane entstehen.":["Ein Sachbuch mit Zeichnungen und Register"],"Mila will lachen.":["Der Hund der Schulleiterin frisst alle Einladungen."],"Nuri hat jeden Tag nur zehn Minuten.":["40 Kapitel, und keines ist länger als vier Seiten"]}],
+	["d6-medienfunktionen",1,{"wissen, ob das Freibad heute offen ist":["Internetseite des Freibads"],"auf der Zugfahrt lachen":["Comic über einen tollpatschigen Ritter"],"der Cousine in Ankara vom Turnier erzählen":["Sprachnachricht"],"für das Referat nachlesen, was Wölfe fressen":["Sachbuch über Wildtiere"]}],
+	["d6-medienkritik",0,{"Inhalt":["Zwei Geschwister bauen ein Floß für ein Rennen."],"Urteil":["Der Film ist lustig, aber etwas zu lang."],"Beispiel dazu":["Allein der Start des Rennens dauert zwölf Minuten."],"Empfehlung":["Trotzdem lohnt er sich für alle, die gern basteln."]}],
+	["d6-textgestaltung",1,{"erzählen":["Da ging mitten im Lied das Licht aus.","Ich tastete mich an der Wand entlang."],"informieren":["Das Fest beginnt um 15 Uhr in der Aula.","Karten kosten zwei Euro."],"Anliegen":["Wir bitten um einen zweiten Ausgang, weil es eng war.","Könnten wir das Licht vorher prüfen lassen?"]}],
+	["d6-gegenstand",1,{"das Ganze":["Es ist ein langer Stockschirm für Erwachsene."],"das Dach":["Der Stoff ist gelb mit weißen Punkten."],"der Griff":["Unten endet er in einem gebogenen Holzgriff."],"das Besondere":["In das Holz ist ein kleiner Anker geritzt."]}],
+	["d6-verbformen",0,{"schwach":["kochen – kochte – gekocht","spielen – spielte – gespielt"],"stark":["helfen – half – geholfen","finden – fand – gefunden"],"gemischt":["rennen – rannte – gerannt","kennen – kannte – gekannt"]}],
+	["d6-praepositionen",0,{"Dativ":["bei dem Leuchtturm","mit dem Ruder"],"Akkusativ":["ohne den Anker","für den Koch"],"Genitiv":["wegen des Nebels","trotz des Regens"]}],
+	["d6-wortschatz",1,{"Wortfamilie":["übersehen","sichtbar","Fernseher"],"Wortfeld":["starren","spähen","blinzeln"]}],
+	["d6-satzkern",0,{"nur: Wer?":["blühen","niesen"],"Wer? Was?":["verlieren","reparieren"],"Wer? Wem? Was?":["schenken","überreichen"]}],
+	["d6-relativsaetze",0,{"der Schlüssel":["der im Schloss steckt"],"die Suppe":["die viel zu salzig ist"],"das Seil":["das den Mast hält"],"die Möwen":["die auf dem Dach sitzen"]}],
+	["d6-umstellen",1,{"Am Ufer steht ein alter Turm.":["Auf seinem Dach nisten Störche."],"Der Bus hatte eine Panne.":["Deshalb kam Jonas zu spät."],"Um acht Uhr begann es zu regnen.":["Kurz danach stand das Zelt unter Wasser."],"Im Keller lag eine Truhe.":["In ihr raschelte etwas."]}],
+	["d6-s-laute",0,{"s":["das Ei…, ei…ig","das Glei…, die Glei…e"],"ss":["das Fa…, die Fä…er","der Bi…, die Bi…e"],"ß":["hei…, hei…er","der Spie…, die Spie…e"]}],
+	["d6-woerterbuch",0,{"chs":["se… Eier","der Da… im Wald"],"x":["der Mi…er in der Küche","der Te…t"],"ks":["der Ko…, ein Brennstoff","lin… abbiegen"]}],
 ];
 /** Gaps in running text, read as the whole sentence they make. */
 const SENTENCES: [string, number, string][] = [
-	["d6-textverarbeitung",1,"Das Plakat hängt seit gestern am Tor. Kinder, seid ihr dabei? Letztes Jahr war es voll, denn es gab Kuchen."],
 	["d6-wortarten",2,"Gestern schenkte Juna ihrem Bruder zwei spannende Bücher."],
-	["d6-aehnliche-woerter",0,"Ihr seid schon seit sechs Uhr wach. In der Nacht fiel sehr viel Schnee."],
 ];
 describe("workshop rounds", () => {
 	it("gives every lesson of the package exactly one step-by-step form", () => {
@@ -366,7 +361,7 @@ describe("workshop rounds", () => {
 	});
 	it("stays inside the grammar of Grade 6", () => {
 		expect(JSON.stringify(STUDIO)).not.toMatch(/Konjunktiv/);
-		// The Gymnasium learns Futur II this year, in the lesson on the tenses.
+		// Futur II is new this year and has its place in the lesson on the tenses.
 		for (const s of STUDIO)
 			if (s.id !== "d6-zeitformen")
 				expect(JSON.stringify(s), s.id).not.toMatch(/Futur II/);
@@ -375,8 +370,8 @@ describe("workshop rounds", () => {
 		const pieces = STUDIO.flatMap((s) =>
 			s.pieces.flatMap((p) => (p.kind === "listen" ? [{ id: s.id, ...p }] : [])),
 		);
-		// The recordings last 21.90 and 10.68 seconds.
-		const seconds = { "d6-hoerbericht": 21.5, "d6-gedicht": 10.3 };
+		// The recordings last 13.04, 21.90 and 10.68 seconds.
+		const seconds = { "d6-wege-hoeren": 12.6, "d6-hoerbericht": 21.5, "d6-gedicht": 10.3 };
 		expect([...new Set(pieces.map((p) => p.id))].sort()).toEqual(
 			Object.keys(seconds).sort(),
 		);
@@ -410,7 +405,7 @@ describe("workshop rounds", () => {
 describe("the people", () => {
 	it("speak under the name the round gives them", () => {
 		const talks = rounds.flatMap(({ round }) => (round.kind === "talk" ? [round] : []));
-		expect(talks).toHaveLength(10);
+		expect(talks).toHaveLength(9);
 		for (const round of talks) {
 			const told = `${round.title} ${round.prompt}`;
 			expect(told).toContain(`Du bist ${NAMES[round.you]}.`);
@@ -786,7 +781,7 @@ const reachGoals = (progress: Progress, id: string): void => {
 	for (const goal of [1, 2, 3]) recordGoal(progress, id, goal);
 };
 describe("stars and stored progress", () => {
-	const story = lessonOf("d6-ariadne");
+	const story = lessonOf("d6-sagen");
 	const writing = lessonOf("d6-erzaehlung");
 
 	it("gives stars only for solved tasks", () => {
@@ -847,7 +842,7 @@ describe("stars and stored progress", () => {
 	});
 	it("keeps a case solved whose question has changed since", () => {
 		const changed = LESSONS.filter((l) => l.cases.some((c) => c.former));
-		expect(changed).toHaveLength(18);
+		expect(changed).toHaveLength(6);
 		for (const lesson of changed) {
 			const stored = (answers: string[]) =>
 				parseProgress(JSON.stringify({ cases: { [lesson.id]: answers } }))
@@ -863,8 +858,8 @@ describe("stars and stored progress", () => {
 			expect(stored(["Nein", "Nein"])).toEqual(["", ""]);
 		}
 	});
-	it("keeps every lesson finished that version 0.0 had finished", () => {
-		// The right answers of version 0.0, copied from its lessons.json.
+	it("keeps every lesson finished that version 0.1 had finished", () => {
+		// The right answers of version 0.1, copied from its lessons.json.
 		expect(Object.keys(former)).toEqual(LESSONS.map((l) => l.id));
 		for (const [id, cases] of Object.entries(former))
 			for (const level of [1, 2] as const) {
@@ -900,12 +895,12 @@ describe("stars and stored progress", () => {
 	it("drops unknown goals and tasks from a damaged state", () => {
 		const progress = parseProgress(
 			JSON.stringify({
-				goals: ["d6-ariadne:1", "d6-ariadne:1", "d6-ariadne:4", "x:1", 7],
-				solved: ["d6-ariadne:2:proof", "d6-ariadne:bonus:proof", "d6-ariadne:3:proof", "nope:1:a"],
+				goals: ["d6-sagen:1", "d6-sagen:1", "d6-sagen:4", "x:1", 7],
+				solved: ["d6-sagen:2:herakles", "d6-sagen:bonus:herakles", "d6-sagen:3:herakles", "nope:1:a"],
 			}),
 		);
-		expect(progress.goals).toEqual(["d6-ariadne:1"]);
-		expect(progress.solved).toEqual(["d6-ariadne:bonus:proof"]);
+		expect(progress.goals).toEqual(["d6-sagen:1"]);
+		expect(progress.solved).toEqual(["d6-sagen:bonus:herakles"]);
 	});
 	it("merges goals and tasks from two open tabs", async () => {
 		const stored = new Map<string, string>();
@@ -919,14 +914,14 @@ describe("stars and stored progress", () => {
 		recordGoal(one, story.id, 1);
 		await saveProgress(one);
 		recordGoal(two, story.id, 2);
-		recordSolved(two, story.id, "bonus", "against");
+		recordSolved(two, story.id, "bonus", "trace");
 		await saveProgress(two);
 		const merged = parseProgress(stored.get(STORAGE_KEY) ?? null);
 		expect([...merged.goals].sort()).toEqual([
 			`${story.id}:1`,
 			`${story.id}:2`,
 		]);
-		expect(merged.solved).toEqual([`${story.id}:bonus:against`]);
+		expect(merged.solved).toEqual([`${story.id}:bonus:trace`]);
 		vi.unstubAllGlobals();
 	});
 });

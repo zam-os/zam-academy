@@ -188,9 +188,9 @@ const wegeHoeren: StudioLesson = {
 		),
 		write(
 			"third",
-			"„Vom Bahnhof bis zur Kirche, dort nach rechts. Dann nimmst du die zweite Straße links. Nein, Moment, die zweite ist gesperrt: also die dritte!“\nIn die wievielte Straße biegst du links ein? Schreib nur dieses eine Wort.",
+			"„Vom Bahnhof bis zur Kirche, dort nach rechts. Dann nimmst du die zweite Straße links. Nein, Moment, die ist gesperrt: also die gleich danach!“\nIn die wievielte Straße biegst du links ein? Schreib nur dieses eine Wort.",
 			["dritte", "die dritte", "in die dritte", "die 3.", "3."],
-			"Beim Sprechen verbessern sich Leute oft. Dann gilt die letzte Angabe: die dritte Straße. Wer zu früh aufhört zu lauschen, steht vor der Sperre.",
+			"Beim Sprechen verbessern sich Leute oft. Dann gilt, was am Schluss gesagt wird. Nach der zweiten Straße kommt die dritte. Wer zu früh weghört, steht vor der Sperre.",
 			"Achte auf „Nein, Moment“. Was gilt danach?",
 		),
 	],

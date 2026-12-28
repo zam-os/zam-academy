@@ -323,9 +323,9 @@ const kernaussagen: StudioLesson = {
 		),
 		write(
 			"push",
-			"„Fahrräder dürfen über den Hof geschoben werden. Fahren ist überall auf dem Gelände verboten, auch nach dem Unterricht.“\nErgänze die Notiz mit einem Wort: „Rad auf dem Hof: nur …“",
+			"„Wer mit dem Rad kommt, steigt am Tor ab. Fahren ist überall auf dem Gelände verboten, auch nach dem Unterricht.“\nErgänze die Notiz mit einem Wort: „Rad auf dem Hof: nur …“",
 			["schieben", "geschoben"],
-			"„Nur schieben“ fasst beide Sätze zusammen: Schieben ist erlaubt, Fahren nicht. „Auch nach dem Unterricht“ steckt schon in „überall verboten“ und „nur“.",
+			"„Nur schieben“ fasst beide Sätze zusammen: Absteigen muss jeder, aber das Rad darf mit. „Auch nach dem Unterricht“ steckt schon in „überall verboten“ und „nur“.",
 			"Was ist als Einziges erlaubt?",
 		),
 	],
@@ -1867,8 +1867,8 @@ const medienfunktionen: StudioLesson = {
 				"Es informiert neutral darüber, welche Skateboards es gibt.",
 				"Es will, dass Skater miteinander ins Gespräch kommen.",
 			],
-			"Das Video unterhält wirklich, aber dafür wurde es nicht gemacht. Der letzte Satz verrät die Absicht: Es ist Werbung.",
-			"Achte auf den letzten Satz im Video. Wem nützt er?",
+			"Das Video unterhält wirklich, aber dafür wurde es nicht gemacht. „Jetzt bestellen!“ verrät die Absicht: Es ist Werbung.",
+			"Achte auf den Schluss des Videos. Wem nützt er?",
 		),
 		tap(
 			"blog",
