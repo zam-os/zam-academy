@@ -28,27 +28,23 @@ export const STAGES: Stage[] = [
 		lb: 1,
 		title: "Prozessbezogene Kompetenzen",
 		shortTitle: "Fragen stellen und Belege prüfen",
-		icon: "⌕",
 	},
 	{
 		lb: 2,
 		title: "Fortpflanzung und Sexualität",
 		shortTitle: "Wie neues Leben entsteht",
-		icon: "✿",
 		hours: 18,
 	},
 	{
 		lb: 3,
 		title: "Vielfalt von Wirbeltieren",
 		shortTitle: "Verwandt und verschieden",
-		icon: "↝",
 		hours: 20,
 	},
 	{
 		lb: 4,
 		title: "Ein heimatnahes Ökosystem",
 		shortTitle: "Leben in deiner Umgebung",
-		icon: "🌿",
 		hours: 18,
 	},
 ];

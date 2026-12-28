@@ -8,6 +8,7 @@ export default defineConfig({
 	plugins: [viteSingleFile()],
 	server: {
 		port: 5239,
+		strictPort: true,
 		open: false,
 	},
 	build: {

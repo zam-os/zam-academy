@@ -6,16 +6,11 @@ import mapping from "../replaces-de-by.json";
 import extract from "./fixtures/curriculum-extract.json";
 import contract from "./fixtures/public-contract.json";
 import { CURRICULUM_URL, LESSONS, SOURCES, STAGES } from "../src/curriculum";
-import {
-	checkWorkshop,
-	initialOrder,
-	moveEntry,
-	esc,
-	canAcceptSelfAssessment,
-} from "../src/workshop";
+import { esc } from "../src/practice";
 import {
 	lessonLink,
 	parseTrainingDeepLink,
+	trainingBaseUrl,
 	ZAM_CELL_ID,
 } from "../src/zam/zam-link";
 const items = cell.atoms.flatMap((atom) => atom.practice_items);
@@ -65,7 +60,7 @@ describe("Grade 6 curriculum and content", () => {
 		).toEqual(["question", "evidence", "judgment"]);
 	});
 	it.each(LESSONS)(
-		"offers explanations, an interactive workshop and distinct work on both levels: $id",
+		"keeps the whole explanation, the quick check and two different texts: $id",
 		(lesson) => {
 			expect(lesson.paragraphs).toHaveLength(2);
 			expect(lesson.paragraphs.join(" ").length).toBeGreaterThan(600);
@@ -84,44 +79,13 @@ describe("Grade 6 curriculum and content", () => {
 				expect(SOURCES.some((s) => s.id === id)).toBe(true);
 			const text = JSON.stringify(lesson);
 			expect(text).not.toMatch(/\d\.\d|<\/?[a-z]|teacherVideo|youtube\.com/);
-			const work = lesson.workshop;
-			expect(work.entries.length).toBeGreaterThanOrEqual(3);
-			const start =
-				work.kind === "timeline"
-					? initialOrder(work, lesson.id)
-					: work.entries.map(() => -1);
-			expect(checkWorkshop(work, start).every(Boolean)).toBe(false);
-			const solution =
-				work.kind === "timeline"
-					? work.entries.map((_, i) => i)
-					: work.entries.map((entry) => entry.target);
-			expect(checkWorkshop(work, solution).every(Boolean)).toBe(true);
-			expect(checkWorkshop(work, []).every(Boolean)).toBe(false);
-			expect(
-				checkWorkshop(
-					work,
-					work.entries.map(() => 99),
-				).every(Boolean),
-			).toBe(false);
 		},
 	);
-	it("does not turn self-assessment into an automatic content score", () => {
-		expect(
-			canAcceptSelfAssessment(
-				"Eine begründete Antwort mit mehr als zwanzig Zeichen.",
-				[true, true, false],
-			),
-		).toBe(false);
-		expect(canAcceptSelfAssessment("kurz", [true, true, true])).toBe(false);
-		expect(
-			canAcceptSelfAssessment(
-				"Eine begründete Antwort mit mehr als zwanzig Zeichen.",
-				[true, true, true],
-			),
-		).toBe(true);
-		expect(moveEntry([0, 1, 2], 0, -1)).toEqual([0, 1, 2]);
-		expect(moveEntry([0, 1, 2], 0, 1)).toEqual([1, 0, 2]);
+	it("escapes what it shows", () => {
 		expect(esc('<img src="x">&')).toBe("&lt;img src=&quot;x&quot;&gt;&amp;");
+	});
+	it("names no level any more in what the coverage claims", () => {
+		expect(JSON.stringify(coverage)).not.toMatch(/Level [12]/);
 	});
 });
 describe("cell and proposal identities", () => {
@@ -220,15 +184,16 @@ describe("cell and proposal identities", () => {
 			} else expect(row.action).toBe("keep-active");
 		}
 	});
-	it("parses published lesson links without accepting arbitrary fragments", () => {
+	it("opens every published link and drops the level of old ones", () => {
 		expect(parseTrainingDeepLink("#lesson=b6-keimung&level=2")).toEqual({
 			lessonId: "b6-keimung",
-			level: 2,
 		});
 		expect(parseTrainingDeepLink("#lesson=<script>&level=99")).toEqual({});
 		expect(parseTrainingDeepLink("", "?lesson=b6-organe&level=1")).toEqual({
 			lessonId: "b6-organe",
-			level: 1,
 		});
+		expect(trainingBaseUrl("/biologie-realschule-6/", "?lesson=b6-organe&level=1&from=zam")).toBe(
+			"/biologie-realschule-6/?from=zam",
+		);
 	});
 });
