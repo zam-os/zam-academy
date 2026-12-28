@@ -11,6 +11,15 @@ describe("reviewed Grade 6 learner-facing accuracy", () => {
 		expect(wall.quiz.answer).toContain("komplett in Nordengland");
 	});
 
+	it("quotes the cinema programme and includes the words needed for each gap", () => {
+		const cinema = findLesson("e6-mediation-written")!;
+		for (const { excerpt, answers } of cinema.practice) {
+			expect(excerpt).toBeTruthy();
+			expect(cinema.material).toContain(excerpt);
+			expect(excerpt).toContain(answers[0]);
+		}
+	});
+
 	it("keeps the museum route directions consistent with the town map", () => {
 		expect(TOWN_ROUTES.museum.note).toContain("on your left");
 		expect(TOWN_ROUTES.museum.note).not.toContain(
