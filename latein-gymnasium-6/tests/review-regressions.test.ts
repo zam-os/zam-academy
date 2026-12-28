@@ -1,26 +1,24 @@
 import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import { findLesson, LESSONS } from "../src/curriculum";
-import { FIGURES, renderFigure } from "../src/figures";
-import { renderItalyMap } from "../src/maps";
 import { checkPractice } from "../src/practice";
-import {
-	drawKonjunktivSvg,
-	drawPassivSvg,
-	INSPECTORS,
-} from "../src/workshop";
+import { STUDIO, studioLesson } from "../src/studio/content";
+import { italienKarteScene } from "../src/studio/scenes/pompeii";
+import { SITES } from "../src/studio/sites";
+import { TABLES } from "../src/studio/tables";
 
-const text = (id: string) => JSON.stringify(findLesson(id));
+const text = (id: string) =>
+	JSON.stringify([findLesson(id), studioLesson(id)]);
 
 describe("Latein 6 regression guards", () => {
 	it("enforces Grade-6 curriculum boundaries without Grade 7+ grammar or authors", () => {
-		const all = JSON.stringify([LESSONS, INSPECTORS, cell, Object.values(FIGURES)]);
+		const all = JSON.stringify([LESSONS, STUDIO, TABLES, SITES, cell]);
 		expect(all).not.toMatch(
 			/Deponens|Deponentien|Ablativus absolutus|Abl\. abs\.|Gerundiv|Gerundium|\bPFA\b|Partizip Futur|tūtissimus|\baliquis\b|cursus honorum|\bHoraz\b|\bAugustus\b|Ödipus|Antigone|Diogenes|\bDelphi\b|\bOlympia\b|\bCaesar\b|\bCicero\b|Alexander der Große|Nein, kein/,
 		);
 	});
 
-	it("forbids dot decimals inside learner-visible lesson text and card prompts", () => {
+	it("forbids dot decimals inside learner-visible lesson text, studio content and cards", () => {
 		for (const lesson of LESSONS) {
 			const visible = JSON.stringify({
 				title: lesson.title,
@@ -36,7 +34,23 @@ describe("Latein 6 regression guards", () => {
 			});
 			expect(visible, lesson.id).not.toMatch(/\d\.\d/);
 		}
-		expect(JSON.stringify(INSPECTORS)).not.toMatch(/\d\.\d/);
+		for (const studio of STUDIO) {
+			const studioText = JSON.stringify({
+				hook: studio.hook,
+				found: studio.found,
+				pieces: studio.pieces,
+				rounds: studio.rounds,
+				tips: studio.tips,
+				slips: studio.slips,
+				extra: studio.extra,
+				bonus: studio.bonus,
+				jobs: studio.jobs,
+				starts: studio.starts,
+				topic: studio.topic,
+				card: studio.card,
+			});
+			expect(studioText, studio.id).not.toMatch(/\d\.\d/);
+		}
 	});
 
 	it("pins key Grade-6 morphology, quotes, numerals, and cultural details", () => {
@@ -66,30 +80,13 @@ describe("Latein 6 regression guards", () => {
 		expect(eur).toContain("Ägäisches Meer");
 	});
 
-	it("preserves morphological hyphens instead of mathematical minus signs in explorer SVGs", () => {
-		const svgPass = drawPassivSvg("pres", "pass");
-		expect(svgPass).toContain("dēfenduntur");
-		expect(svgPass).not.toContain("−ntur");
-		const svgKonj = drawKonjunktivSvg("capere", "act");
-		expect(svgKonj).toContain("caperent");
-		expect(svgKonj).not.toContain("−rent");
-	});
-
-	it("keeps INSPECTORS notes compact to prevent SVG viewBox edge overflow", () => {
-		for (const [kind, spec] of Object.entries(INSPECTORS)) {
-			for (const item of spec.items) {
-				expect(item.note.length, `${kind}: ${item.btn}`).toBeLessThanOrEqual(76);
-				expect(item.box1.length, `${kind}: ${item.btn}`).toBeLessThanOrEqual(36);
-				expect(item.box2.length, `${kind}: ${item.btn}`).toBeLessThanOrEqual(36);
-				expect(item.box3.length, `${kind}: ${item.btn}`).toBeLessThanOrEqual(36);
-			}
-		}
-	});
-
-	it("renders Stage 5–8 figures cleanly and deduplicates lesson bindings", () => {
-		expect(renderFigure("l6-hannibal-punische-kriege", 2)).toContain("Zama");
-		expect(renderFigure("l6-daedalus-ikarus", 1)).toContain("Inter utrumque");
-		expect(findLesson("l6-konjunktiv-irrealis")!.bindings).toEqual(["L6 2.3"]);
+	it("preserves morphological hyphens instead of mathematical minus signs in studio content", () => {
+		const passText = text("l6-genus-verbi-passiv-praesens");
+		expect(passText).toContain("dēfenduntur");
+		expect(passText).not.toContain("−ntur");
+		const konjText = text("l6-konjunktiv-imperfekt");
+		expect(konjText).toContain("caperent");
+		expect(konjText).not.toContain("−rent");
 	});
 
 	it("validates practice matching with or without macrons and rejects case errors", () => {
@@ -111,8 +108,12 @@ describe("Latein 6 regression guards", () => {
 		expect(inschriften).not.toContain("fīliōs dīxit");
 		expect(inschriften).not.toContain("treffen dir");
 
-		expect(text("l6-final-konsekutiv-ut")).not.toContain("legō, ut multa discerem");
-		expect(text("l6-final-konsekutiv-ut")).toContain("Librum lēgī, ut multa discerem");
+		expect(text("l6-final-konsekutiv-ut")).not.toContain(
+			"legō, ut multa discerem",
+		);
+		expect(text("l6-final-konsekutiv-ut")).toContain(
+			"Librum lēgī, ut multa discerem",
+		);
 
 		const orpheus = text("l6-orpheus-eurydike-unterwelt");
 		expect(orpheus).toContain("ne flectat retro sua lumina");
@@ -124,20 +125,30 @@ describe("Latein 6 regression guards", () => {
 		expect(text("l6-plinius-vesuvbriefe")).not.toContain("geprägt");
 
 		const hannibal = text("l6-hannibal-punische-kriege");
-		expect(hannibal).toContain("211 'Hannibal ante portās!'");
-		expect(hannibal).not.toContain("218 Hannibal zieht über die Alpen ('Hannibal ante portās!')");
+		expect(hannibal).toContain("211");
+		expect(hannibal).toContain("Hannibal ante portās!");
+		expect(hannibal).not.toContain(
+			"218 Hannibal zieht über die Alpen ('Hannibal ante portās!')",
+		);
 
 		const cellText = JSON.stringify(cell);
-		expect(cellText).not.toContain("Division' und 'dividieren' geht direkt auf den PPP-Stamm");
+		expect(cellText).not.toContain(
+			"Division' und 'dividieren' geht direkt auf den PPP-Stamm",
+		);
 		expect(cellText).not.toContain("Nōlī respicere");
 		expect(cellText).toContain("ne flectat retro sua lumina");
 
-		expect(FIGURES["l6-demonstrativa-hic-ille-iste"].caption).toContain("huius/huic");
-		expect(FIGURES["l6-demonstrativa-hic-ille-iste"].caption).not.toContain("Alle drei zeigen -īus");
-		expect(FIGURES["l6-trojanischer-krieg"].parts[1].note).toContain("spätere Epen");
+		const demo = text("l6-demonstrativa-hic-ille-iste");
+		expect(demo).toContain("huius");
+		expect(demo).toContain("huic");
+		expect(demo).not.toContain("Alle drei zeigen -īus");
 
-		const mapHtml = renderItalyMap("italy", "syrakus");
-		expect(mapHtml).toContain("Magna</tspan>");
-		expect(mapHtml).not.toContain('x="328" y="220"');
+		const troja = text("l6-trojanischer-krieg");
+		expect(troja).toContain("spätere Epen");
+
+		expect(italienKarteScene.art).toContain("Vesuv");
+		expect(italienKarteScene.art).toContain("Syrakus");
+		expect(italienKarteScene.art).toContain("Karthago");
+		expect(italienKarteScene.art).toContain("Athen");
 	});
 });

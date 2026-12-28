@@ -1,17 +1,24 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
+	confirmWriting,
 	freshProgress,
 	isComplete,
 	loadProgress,
 	markSyntheticRecitation,
 	mergeProgress,
 	parseProgress,
+	recordGoal,
+	recordTask,
 	resetProgress,
+	STORAGE_KEY,
 	saveProgress,
 	setPartnerRecitation,
 	updateDraft,
 	writingKey,
+	written,
 } from "../src/storage/progress";
+import { bonusTasks, starsOf } from "../src/studio/stars";
+import { findLesson } from "../src/curriculum";
 
 beforeEach(() => {
 	const values = new Map<string, string>();
@@ -45,14 +52,65 @@ const firstText =
 const changedText =
 	"Ich habe meinen Entwurf zur Übersetzung des ersten Vesuvbriefes überarbeitet.";
 
+describe("v0.0 migration and storage isolation", () => {
+	it("keeps the exact v0.0 storage key", () => {
+		expect(STORAGE_KEY).toBe("zam-academy:latein-gymnasium-6:v1");
+	});
+
+	it("keeps finished v0.0 lessons finished, preserves both drafts, and never completes half-finished saves via bonus", () => {
+		const v0Save = {
+			activeLessonId: plainId,
+			level: 2,
+			includeFoundations: false,
+			quizDone: [plainId, otherId],
+			practiceDone: [plainId, otherId],
+			workshopDone: [plainId, otherId],
+			writingDone: [writingKey(plainId, 1), writingKey(otherId, 2)],
+			drafts: {
+				[writingKey(plainId, 1)]: firstText,
+				[writingKey(plainId, 2)]: "Freiwilliger zweiter Text aus v0.0.",
+				[writingKey(otherId, 2)]: "Nur Level-2-Text ohne Level 1.",
+			},
+			recitation: { [otherId]: { synthetic: true, partner: false } },
+			resetAt: 0,
+		};
+		const loaded = parseProgress(JSON.stringify(v0Save));
+		// plainId was finished in v0.0 (Text 1 confirmed) -> stays finished!
+		expect(loaded.earlier).toContain(plainId);
+		expect(isComplete(loaded, plainId)).toBe(true);
+		expect(starsOf(loaded, findLesson(plainId)!)).toEqual([true, true, false]);
+		expect(loaded.drafts[writingKey(plainId, 1)]).toBe(firstText);
+		expect(loaded.drafts[writingKey(plainId, 2)]).toBe(
+			"Freiwilliger zweiter Text aus v0.0.",
+		);
+
+		// otherId had only Text 2 (not Text 1) -> NOT finished in v0.0, stays unfinished!
+		expect(loaded.earlier).not.toContain(otherId);
+		expect(isComplete(loaded, otherId)).toBe(false);
+		expect(loaded.drafts[writingKey(otherId, 2)]).toBe(
+			"Nur Level-2-Text ohne Level 1.",
+		);
+
+		// Solving both bonus tasks must NEVER finish otherId while required task p3 is open!
+		for (const bonus of bonusTasks(findLesson(otherId)!))
+			recordTask(loaded, otherId, "bonus", bonus.id);
+		expect(isComplete(loaded, otherId)).toBe(false);
+		expect(starsOf(loaded, findLesson(otherId)!)).toEqual([true, false, true]);
+
+		// Completing the missing required task p3 finishes otherId cleanly.
+		recordTask(loaded, otherId, "1", "p3");
+		expect(isComplete(loaded, otherId)).toBe(true);
+	});
+});
+
 describe("independent recitation evidence", () => {
 	it("does not count an empty evidence object as a completed recitation activity", () => {
 		const p = freshProgress();
-		p.quizDone.push(id);
-		p.practiceDone.push(id);
-		p.workshopDone.push(id);
-		updateDraft(p, id, 1, firstText);
-		p.writingDone.push(key);
+		for (const g of [1, 2, 3]) recordGoal(p, id, g);
+		recordTask(p, id, "1", "quiz");
+		recordTask(p, id, "1", "short-0");
+		recordTask(p, id, "1", "short-1");
+		recordTask(p, id, "1", "p3");
 		p.recitation[id] = { synthetic: false, partner: false };
 		expect(isComplete(p, id)).toBe(false);
 		markSyntheticRecitation(p, id);
@@ -111,19 +169,20 @@ describe("two open tabs", () => {
 		const first = openTab();
 		const stale = openTab();
 		updateDraft(first.progress, id, 1, firstText);
-		first.progress.writingDone.push(key);
-		first.progress.quizDone.push(id);
-		first.progress.practiceDone.push(id);
-		first.progress.workshopDone.push(id);
+		confirmWriting(first.progress, id, 1, firstText);
+		for (const g of [1, 2, 3]) recordGoal(first.progress, id, g);
+		recordTask(first.progress, id, "1", "quiz");
+		recordTask(first.progress, id, "1", "short-0");
+		recordTask(first.progress, id, "1", "short-1");
+		recordTask(first.progress, id, "1", "p3");
 		markSyntheticRecitation(first.progress, id);
 		first.save();
 		stale.progress.activeLessonId = plainId;
-		stale.progress.level = 2;
 		stale.save();
 		expect(loadProgress().drafts[key]).toBe(firstText);
+		expect(written(loadProgress(), id, 1)).toBe(true);
 		expect(isComplete(loadProgress(), id)).toBe(true);
 		expect(stale.progress.activeLessonId).toBe(plainId);
-		expect(stale.progress.level).toBe(2);
 	});
 
 	it("joins work on different drafts without treating stale drafts as edits", () => {
@@ -144,7 +203,7 @@ describe("two open tabs", () => {
 	it("does not restore an assessment belonging to the old text", () => {
 		const seed = openTab();
 		updateDraft(seed.progress, id, 1, firstText);
-		seed.progress.writingDone.push(key);
+		confirmWriting(seed.progress, id, 1, firstText);
 		seed.save();
 		const editor = openTab();
 		const stale = openTab();
@@ -187,19 +246,17 @@ describe("two open tabs", () => {
 		});
 	});
 
-	it("adopts a storage event without changing this tab's lesson or level", () => {
+	it("adopts a storage event without changing this tab's lesson", () => {
 		const baseline = freshProgress();
 		const own = structuredClone(baseline);
 		const stored = freshProgress();
 		own.activeLessonId = plainId;
-		own.level = 2;
 		updateDraft(stored, id, 1, firstText);
-		stored.writingDone.push(key);
+		confirmWriting(stored, id, 1, firstText);
 		const merged = mergeProgress(stored, own, baseline);
 		expect(merged.drafts[key]).toBe(firstText);
 		expect(merged.writingDone).toContain(key);
 		expect(merged.activeLessonId).toBe(plainId);
-		expect(merged.level).toBe(2);
 	});
 
 	it("keeps an unsaved local edit while receiving unrelated storage changes", () => {
