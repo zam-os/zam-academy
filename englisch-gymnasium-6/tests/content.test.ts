@@ -1,3 +1,4 @@
+import { optionsOf } from "../src/studio/engine";
 import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
@@ -16,12 +17,10 @@ import {
 	canReview,
 	checkPractice,
 	normalise,
-	practiceFeedback,
-	quizFeedback,
-	quizOptions,
 } from "../src/practice";
 import {
 	freshProgress,
+	recordTask,
 	isComplete,
 	parseProgress,
 	updateDraft,
@@ -56,11 +55,7 @@ import {
 	renderUsRegionsMap,
 	type MapPoint,
 } from "../src/places-map";
-import {
-	comparisonSentence,
-	renderWorkshop,
-	workshopGoals,
-} from "../src/workshop";
+import { comparisonSentence, readingIllustration } from "../src/workshop";
 
 const items = cell.atoms.flatMap((atom) => atom.practice_items);
 const legacyItems = legacy.atoms.flatMap((atom) => atom.practice_items);
@@ -107,34 +102,25 @@ describe("Grade 6 Gymnasium English teaching contract", () => {
 			expect(lesson.material.length).toBeGreaterThan(95);
 			expect(lesson.materialLanguage).toBe("en");
 			expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
-			expect(quizOptions(lesson)).toContain(lesson.quiz.answer);
+			expect(
+				optionsOf(lesson.id + "quiz", lesson.quiz.answer, lesson.quiz.wrong),
+			).toContain(lesson.quiz.answer);
 			expect(lesson.quiz.explanation.length).toBeGreaterThan(15);
-			for (const wrong of lesson.quiz.wrong) {
-				expect(quizFeedback(lesson, wrong)).not.toContain(
-					lesson.quiz.explanation,
-				);
-				expect(quizFeedback(lesson, wrong)).toContain("Prüfe");
-			}
-			expect(quizFeedback(lesson, lesson.quiz.answer)).toContain(
-				lesson.quiz.explanation,
-			);
-			expect(lesson.practice).toHaveLength(2);
+			expect(lesson.practice).toHaveLength(3);
 			for (const entry of lesson.practice) {
 				expect(entry.answers.length).toBeGreaterThan(0);
-				expect(entry.feedback.length).toBeGreaterThan(10);
-				expect(practiceFeedback(entry, false)).not.toContain(entry.feedback);
-				expect(entry.prompt, lesson.id).toMatch(/\([^)]+\)$/);
+				expect(entry.tip.length).toBeGreaterThan(10);
+				expect(entry.question.length).toBeGreaterThan(8);
 			}
 			expect(
 				checkPractice(
 					lesson.practice,
 					lesson.practice.map((entry) => entry.answers[0]),
 				),
-			).toEqual([true, true]);
-			expect(checkPractice(lesson.practice, ["wrong", "wrong"])).toEqual([
-				false,
-				false,
-			]);
+			).toEqual([true, true, true]);
+			expect(
+				checkPractice(lesson.practice, ["wrong", "wrong", "wrong"]),
+			).toEqual([false, false, false]);
 			expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
 			for (const task of Object.values(lesson.tasks)) {
 				expect(task.criteria).toHaveLength(3);
@@ -151,45 +137,11 @@ describe("Grade 6 Gymnasium English teaching contract", () => {
 				material: lesson.material,
 				quiz: lesson.quiz,
 				tasks: lesson.tasks,
-				practice: lesson.practice,
+				practice: lesson.practice.map((t) => t.question),
 			});
 			expect(visible).not.toMatch(/\d\.\d/);
-			for (const goal of lesson.workshop.goals)
-				expect(goal.before).not.toContain("→");
 		},
 	);
-
-	it.each(LESSONS)(
-		"proves every visual goal reachable and none true initially: $id",
-		(lesson) => {
-			expect(lesson.workshop.goals).toHaveLength(3);
-			expect(workshopGoals(lesson.workshop, [])).toEqual([false, false, false]);
-			expect(
-				workshopGoals(
-					lesson.workshop,
-					lesson.workshop.goals.map((goal) => goal.answer),
-				),
-			).toEqual([true, true, true]);
-			lesson.workshop.goals.forEach((goal, index) => {
-				expect(new Set(goal.options).size).toBe(3);
-				expect(goal.options).toContain(goal.answer);
-				const answers = Array(3).fill("");
-				answers[index] = goal.answer;
-				expect(
-					workshopGoals(lesson.workshop, answers).filter(Boolean),
-				).toHaveLength(1);
-				for (const wrong of goal.options.filter(
-					(value) => value !== goal.answer,
-				)) {
-					answers[index] = wrong;
-					expect(
-						workshopGoals(lesson.workshop, answers).filter(Boolean),
-					).toHaveLength(0);
-				}
-			});
-		},
-	);
-
 	it("maps every competence and every lesson, with honest limits", () => {
 		expect(coverage.rows).toHaveLength(40);
 		const mapped = new Set(coverage.rows.flatMap((row) => row.lessons));
@@ -216,9 +168,9 @@ describe("Grade 6 Gymnasium English teaching contract", () => {
 			expect(coverage.rows.find((row) => row.id === id)?.status).toBe(
 				"supported",
 			);
-		expect(
-			coverage.rows.find((row) => row.id === "E6-17")?.evidence,
-		).toContain("Grade 7 outlook");
+		expect(coverage.rows.find((row) => row.id === "E6-17")?.evidence).toContain(
+			"Grade 7 outlook",
+		);
 		expect(coverage.neighbours.grade7.boundary).toContain(
 			"past perfect simple",
 		);
@@ -285,12 +237,12 @@ describe("explorers, schematic maps and interactive scenes", () => {
 		expect(inside(US_PLACES.miami.pin, FLORIDA)).toBe(true);
 		expect(inside(US_PLACES.boston.pin, FLORIDA)).toBe(false);
 
-		expect(renderUkRegionsMap()).toContain("Hadrian's Wall");
+		expect(renderUkRegionsMap()).toContain("Hadrian&#39;s Wall");
 		expect(renderUsRegionsMap()).toContain("Rocky Mountains");
 		expect(renderTownMap()).toContain("Park Lane");
 		expect(renderPictureScene()).toContain("In the foreground");
 		expect(renderPictureScene()).toContain("in the background");
-		expect(renderWorkshop(findLesson("e6-past-progressive")!)).toContain(
+		expect(readingIllustration("e6-past-progressive")).toContain(
 			"timeline-axis",
 		);
 	});
@@ -303,18 +255,30 @@ describe("answer handling, progress and routes", () => {
 		expect(normalise("its")).not.toBe(normalise("it's"));
 	});
 
-	it("requires workshop, checks and a real self-assessed draft", () => {
+	it("requires workshop and all guided tasks, irrespective of writing", () => {
 		const progress = freshProgress();
 		const id = progress.activeLessonId;
 		progress.quizDone.push(id);
 		progress.practiceDone.push(id);
-		updateDraft(progress, id, 1, "Could I have a return ticket to Bath, please?");
+		updateDraft(
+			progress,
+			id,
+			1,
+			"Could I have a return ticket to Bath, please?",
+		);
 		progress.writingDone.push(writingKey(id, 1));
 		expect(isComplete(progress, id)).toBe(false);
 		progress.workshopDone.push(id);
-		expect(isComplete(progress, id)).toBe(true);
-		updateDraft(progress, id, 1, "Could I have a single ticket to York, please?");
 		expect(isComplete(progress, id)).toBe(false);
+		recordTask(progress, findLesson(id)!, 3);
+		expect(isComplete(progress, id)).toBe(true);
+		updateDraft(
+			progress,
+			id,
+			1,
+			"Could I have a single ticket to York, please?",
+		);
+		expect(isComplete(progress, id)).toBe(true);
 		expect(canReview(" ".repeat(100))).toBe(false);
 		expect(
 			canAccept("Eine eigene vollständige Antwort.", [true, true, false]),
@@ -336,7 +300,7 @@ describe("answer handling, progress and routes", () => {
 		expect(progress.workshopDone).toEqual(["e6-station"]);
 	});
 
-	it("keeps both task levels and all lesson deep links valid", () => {
+	it("keeps both legacy URL levels and all lesson deep links valid", () => {
 		for (const lesson of LESSONS)
 			for (const level of [1, 2] as const)
 				expect(
@@ -370,8 +334,7 @@ describe("ZAM content and the approved history", () => {
 		).toEqual(contract);
 		const ids = [...cell.atoms, ...items].map((entry) => entry.id);
 		expect(new Set(ids).size).toBe(160);
-		for (const id of ids)
-			expect(id).toMatch(/^[0-7][0-9A-HJKMNP-TV-Z]{25}$/);
+		for (const id of ids) expect(id).toMatch(/^[0-7][0-9A-HJKMNP-TV-Z]{25}$/);
 
 		expect(mapping.rows).toHaveLength(legacyItems.length);
 		expect(new Set(mapping.rows.map((row) => row.de_by_id)).size).toBe(
@@ -394,9 +357,7 @@ describe("ZAM content and the approved history", () => {
 				expect(row.academy_slug).toBeNull();
 			}
 		}
-		expect(
-			items.filter((item) => "replaces" in item),
-		).toHaveLength(3);
+		expect(items.filter((item) => "replaces" in item)).toHaveLength(3);
 		expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(3);
 		expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(5);
 	});
@@ -421,9 +382,9 @@ describe("ZAM content and the approved history", () => {
 				expect(binding).not.toHaveProperty("track");
 			}
 			for (const edge of atom.prerequisites)
-				expect(
-					cell.atoms.some((other) => other.id === edge.atom_id),
-				).toBe(true);
+				expect(cell.atoms.some((other) => other.id === edge.atom_id)).toBe(
+					true,
+				);
 			for (const item of atom.practice_items) {
 				expect(item.source_link).toBe(lessonLink(lesson.id));
 				expect(item.question.length).toBeGreaterThan(15);

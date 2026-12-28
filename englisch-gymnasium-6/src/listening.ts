@@ -1,12 +1,16 @@
-/** Only an already installed voice is used. Remote browser voices are excluded. */
+/** Only an already installed English voice is used (preferring the lesson's target variety). Remote browser voices are excluded. */
 export function localEnglishVoices(
 	voices: SpeechSynthesisVoice[],
+	preferred: "en-GB" | "en-US" = "en-GB",
 ): SpeechSynthesisVoice[] {
-	const rank = (lang: string) =>
-		lang.toLowerCase() === "en-gb" ? 2 : lang.toLowerCase() === "en-us" ? 1 : 0;
+	const target = preferred.toLowerCase();
 	return voices
 		.filter((voice) => voice.localService && /^en(?:-|$)/i.test(voice.lang))
-		.sort((left, right) => rank(right.lang) - rank(left.lang));
+		.sort(
+			(left, right) =>
+				Number(right.lang.toLowerCase() === target) -
+				Number(left.lang.toLowerCase() === target),
+		);
 }
 
 /** Keep each utterance short: some browsers stall on long single utterances. */
@@ -110,6 +114,7 @@ export function waitForLocalEnglishVoice(
 	>,
 	signal: AbortSignal,
 	timeoutMs = 1500,
+	preferred: "en-GB" | "en-US" = "en-GB",
 ): Promise<SpeechSynthesisVoice | undefined> {
 	return new Promise((resolve) => {
 		let timer: ReturnType<typeof setTimeout> | undefined;
@@ -122,7 +127,7 @@ export function waitForLocalEnglishVoice(
 		const aborted = () => finish();
 		const changed = () => {
 			try {
-				const voice = localEnglishVoices(synthesis.getVoices())[0];
+				const voice = localEnglishVoices(synthesis.getVoices(), preferred)[0];
 				if (voice) finish(voice);
 			} catch {
 				finish();

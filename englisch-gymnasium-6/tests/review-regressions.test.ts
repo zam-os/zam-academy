@@ -13,40 +13,40 @@ describe("reviewed Grade 6 learner-facing accuracy", () => {
 
 	it("keeps the museum route directions consistent with the town map", () => {
 		expect(TOWN_ROUTES.museum.note).toContain("on your left");
-		expect(TOWN_ROUTES.museum.note).not.toContain("right into High Street. Walk past the crossroads; the museum is on the right");
+		expect(TOWN_ROUTES.museum.note).not.toContain(
+			"right into High Street. Walk past the crossroads; the museum is on the right",
+		);
 		const dir = findLesson("e6-directions")!;
 		expect(dir.tasks[2].model).toContain("The museum is on your left.");
 	});
 
 	it("keeps mustn't distinct from don't have to", () => {
 		const sub = findLesson("e6-substitutes")!;
-		expect(sub.paragraphs.join(" ")).toContain("don't / doesn't / didn't have to");
+		expect(sub.paragraphs.join(" ")).toContain(
+			"don't / doesn't / didn't have to",
+		);
 		expect(sub.paragraphs.join(" ")).toContain("mustn't");
-		expect(checkPractice(sub.practice, ["had to", "don't have to"])).toEqual([
-			true,
-			true,
-		]);
-		expect(checkPractice(sub.practice, ["had to", "mustn't"])).toEqual([
-			true,
-			false,
-		]);
+		expect(
+			checkPractice(sub.practice.slice(0, 2), ["had to", "don't have to"]),
+		).toEqual([true, true]);
+		expect(
+			checkPractice(sub.practice.slice(0, 2), ["had to", "mustn't"]),
+		).toEqual([true, false]);
 	});
 
 	it("keeps no will inside type I if-clauses and checks the requested modal verb", () => {
 		const cond = findLesson("e6-conditional-1")!;
-		expect(cond.takeaway).toContain("niemals will");
-		expect(checkPractice(cond.practice, ["rains", "can"])).toEqual([
+		expect(cond.takeaway.replaceAll("*", "")).toContain("niemals will");
+		expect(checkPractice(cond.practice.slice(0, 2), ["rains", "can"])).toEqual([
 			true,
 			true,
 		]);
-		expect(checkPractice(cond.practice, ["will rain", "can"])).toEqual([
-			false,
-			true,
-		]);
-		expect(checkPractice(cond.practice, ["rains", "will"])).toEqual([
-			true,
-			false,
-		]);
+		expect(
+			checkPractice(cond.practice.slice(0, 2), ["will rain", "can"]),
+		).toEqual([false, true]);
+		expect(checkPractice(cond.practice.slice(0, 2), ["rains", "will"])).toEqual(
+			[true, false],
+		);
 	});
 
 	it("marks experiential ever/never as an outlook beyond Grade 6 core and keeps Rockies wording accurate", () => {
@@ -57,7 +57,9 @@ describe("reviewed Grade 6 learner-facing accuracy", () => {
 		expect(rockies.paragraphs.join(" ")).toContain("national parks");
 		expect(rockies.material).toContain("National parks");
 		const prog = findLesson("e6-past-progressive")!;
-		expect(prog.tasks[2].prompt).toContain("Unterschied im aspect zwischen");
+		expect(prog.tasks[2].prompt.replaceAll("*", "")).toContain(
+			"Unterschied im aspect zwischen",
+		);
 	});
 
 	it("evaluates comparison scores across equal and unequal pairs", () => {
