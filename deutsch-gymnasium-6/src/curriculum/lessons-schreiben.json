@@ -22,27 +22,6 @@
 			"wrong": "Der Schreibplan besteht nur aus einem hübschen Titel.",
 			"explanation": "Ein Plan ist auf Ziel und Reihenfolge ausgerichtet, nicht auf möglichst viele Einfälle."
 		},
-		"visual": {
-			"kind": "flow",
-			"title": "Ideen sammeln, auswählen und ordnen · im Modell",
-			"steps": [
-				{
-					"label": "Sammeln",
-					"text": "Büchertausch als Mittelpunkt",
-					"detail": "Notiere zunächst Einfälle und mögliche Beziehungen ohne vorschnelles Streichen."
-				},
-				{
-					"label": "Auswählen",
-					"text": "Bedingung, Zeitpunkt, Schritte",
-					"detail": "Prüfe, was dein Publikum für den geplanten Text wirklich wissen muss."
-				},
-				{
-					"label": "Ordnen",
-					"text": "Buch → Marke → Auswahl",
-					"detail": "Die Reihenfolge soll der späteren Textfunktion entsprechen."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Welche Idee ist für eine Tausch-Anleitung zentral?",
@@ -105,62 +84,6 @@
 		"check": {
 			"wrong": "Ein sachlicher Oberbegriff.",
 			"explanation": "Eine Personifikation beschreibt einen Gegenstand oder eine Naturkraft als handelnde Person."
-		},
-		"visual": {
-			"kind": "sequence",
-			"title": "Drei Schreibziele am Schulhof",
-			"initial": {
-				"blocks": [
-					{
-						"label": "Anlass",
-						"text": "Wind am Schulfest",
-						"tone": "subject"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Erzählen",
-					"text": "Die Schilder huschten davon",
-					"detail": "Die Personifikation macht den Moment lebendig.",
-					"blocks": [
-						{
-							"label": "Sprachbild",
-							"text": "Die Schilder huschten über den Hof.",
-							"tone": "image"
-						}
-					]
-				},
-				{
-					"label": "Informieren",
-					"text": "Der Pausendienst räumte auf",
-					"detail": "Das Verb und genaue Nomen nennen den Vorgang verständlich.",
-					"blocks": [
-						{
-							"label": "Sachangabe",
-							"text": "Der Pausendienst trug die Pappschilder in die Aula.",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Argumentieren",
-					"text": "Feste Schilder nutzen",
-					"detail": "Die Begründung erklärt den Nutzen des Vorschlags.",
-					"blocks": [
-						{
-							"label": "Meinung",
-							"text": "Das nächste Mal nutzen wir feste Schilder.",
-							"tone": "subject"
-						},
-						{
-							"label": "Grund",
-							"text": "Dann wehen sie weniger leicht weg.",
-							"tone": "reason"
-						}
-					]
-				}
-			]
 		},
 		"cases": [
 			{
@@ -228,27 +151,6 @@
 			"wrong": "Bücher bestehen aus Seiten und einem Einband.",
 			"explanation": "Das treffende Verb und die direkte Rede machen eine konkrete Handlung erlebbar."
 		},
-		"visual": {
-			"kind": "story",
-			"title": "Eine eigene Geschichte anschaulich erzählen · im Modell",
-			"steps": [
-				{
-					"label": "Situation",
-					"text": "geliehenes Buch zurückbringen",
-					"detail": "Ort, Figur und Anlass geben Orientierung, ohne den Hauptteil vorwegzunehmen."
-				},
-				{
-					"label": "Ereignis",
-					"text": "ein rätselhafter Brief",
-					"detail": "Die Entdeckung wird zum Kern; wichtige Wahrnehmungen kannst du ausführlicher gestalten."
-				},
-				{
-					"label": "Ausgang",
-					"text": "eine nachvollziehbare Auflösung",
-					"detail": "Der Schluss knüpft an Hinweise an. Eine überraschende Lösung darf nicht völlig unbegründet erscheinen."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Was passt zur Ich-Perspektive?",
@@ -313,27 +215,6 @@
 		"check": {
 			"wrong": "Beliebiger Wechsel zwischen allen Zeitformen.",
 			"explanation": "Das Präteritum stellt das vergangene Ereignis dar; ein früheres Ereignis kann im Plusquamperfekt stehen."
-		},
-		"visual": {
-			"kind": "timeline",
-			"title": "Sachlich und folgerichtig berichten · im Modell",
-			"steps": [
-				{
-					"label": "Einstieg",
-					"text": "Wer? Was? Wann? Wo?",
-					"detail": "Diese Angaben ordnen das Ereignis ein, ohne schon jedes Detail zu nennen."
-				},
-				{
-					"label": "Ablauf",
-					"text": "sortiert → erklärt → getauscht",
-					"detail": "Die Reihenfolge muss aus den Notizen hervorgehen; du ergänzt keine vermuteten Ursachen."
-				},
-				{
-					"label": "Ergebnis",
-					"text": "dreißig Bücher laut Klassenleitung",
-					"detail": "Eine Quellenangabe kennzeichnet, woher eine konkrete Information stammt."
-				}
-			]
 		},
 		"cases": [
 			{
@@ -400,27 +281,6 @@
 			"wrong": "Nur im Futur II.",
 			"explanation": "Das Präsens stellt den wiederholbaren Ablauf als allgemeine Anleitung dar."
 		},
-		"visual": {
-			"kind": "flow",
-			"title": "Einen Vorgang nachvollziehbar erklären · im Modell",
-			"steps": [
-				{
-					"label": "Vorbereiten",
-					"text": "Blatt quer hinlegen",
-					"detail": "Material und Ausgangslage verhindern, dass wichtige Voraussetzungen fehlen."
-				},
-				{
-					"label": "Durchführen",
-					"text": "linke kurze Kante auf rechte",
-					"detail": "Die genaue Bezeichnung der Kanten macht den Faltschritt eindeutig."
-				},
-				{
-					"label": "Prüfen",
-					"text": "aufklappen; innen beschriften",
-					"detail": "Das Ergebnis und der letzte Schritt zeigen, ob die Anleitung vollständig ist."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Was macht „Falte das Papier“ genauer?",
@@ -484,27 +344,6 @@
 		"check": {
 			"wrong": "Niemand darf andere Pausenwünsche haben.",
 			"explanation": "Die Begründung erklärt einen Nutzen und berücksichtigt andere Bedürfnisse."
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Einen Wunsch im passenden Format begründen · im Modell",
-			"steps": [
-				{
-					"label": "Adressat",
-					"text": "Schulleitung entscheidet",
-					"detail": "Die Entscheidungskompetenz hilft dir, den Text an die richtige Stelle zu richten."
-				},
-				{
-					"label": "Argument",
-					"text": "Ruhe zum Lesen",
-					"detail": "Ein nachvollziehbarer Grund erklärt, warum der Wunsch sinnvoll ist."
-				},
-				{
-					"label": "Format",
-					"text": "Brief oder E-Mail",
-					"detail": "Anrede, Betreff oder Schlussformel unterstützen die passende Kommunikationssituation."
-				}
-			]
 		},
 		"cases": [
 			{
@@ -570,27 +409,6 @@
 		"check": {
 			"wrong": "Nur die Zahl aller Buchstaben im Text.",
 			"explanation": "Das Fehlerprofil verbindet Beobachtung und Strategie für künftige eigene Texte."
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Mit Textlupe und Fehlerprofil überarbeiten · im Modell",
-			"steps": [
-				{
-					"label": "Inhalt",
-					"text": "Was ist belegt; was fehlt?",
-					"detail": "Ergänze sichere Angaben und streiche unbelegte Aussagen wie „alle finden es toll“."
-				},
-				{
-					"label": "Ausdruck",
-					"text": "legen statt „tun“",
-					"detail": "Ein präzises Verb und genaue Ortsangaben machen den Ablauf verständlich."
-				},
-				{
-					"label": "Sprachrichtigkeit",
-					"text": "Montag; Klasse; Präteritum",
-					"detail": "Prüfe Nomen, Zeitform und Satzzeichen gezielt und begründe typische Korrekturen."
-				}
-			]
 		},
 		"cases": [
 			{
@@ -697,27 +515,6 @@
 					"Ich begründe eine konkrete Überarbeitung."
 				]
 			}
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Eine Bildschirmseite verständlich gliedern",
-			"steps": [
-				{
-					"label": "Titel",
-					"text": "Büchertausch",
-					"detail": "Die Überschrift nennt das Thema."
-				},
-				{
-					"label": "Absatz",
-					"text": "Tag und Ort zusammen",
-					"detail": "Zusammengehörige Angaben stehen beieinander."
-				},
-				{
-					"label": "Prüfung",
-					"text": "Seid bitte leise.",
-					"detail": "Ein korrekt geschriebenes Wort kann am falschen Platz stehen."
-				}
-			]
 		},
 		"extension": "Übernimm deinen Level-2-Entwurf in ein Textverarbeitungsprogramm. Setze Überschrift und Absätze, ersetze die Passage mit einem ungenauen Ausdruck und speichere beide Fassungen zum Vergleichen."
 	}

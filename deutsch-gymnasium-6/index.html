@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Deutsch 6 Gymnasium Bayern: Sprechen, lesen, schreiben und Sprache untersuchen. 49 interaktive Lektionen der ZAM Academy." />
     <title>Deutsch 6 Gymnasium · ZAM Academy</title>
-    <script>try { const theme = localStorage.getItem('deutsch_gym6_theme'); if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme; } catch {}</script>
+    <script>try { const theme = localStorage.getItem('deutsch_gym6_theme'); if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme; if (localStorage.getItem('deutsch_gym6_motion') === 'calm') document.documentElement.dataset.motion = 'calm'; } catch {}</script>
   </head>
   <body>
     <a class="skip-link" href="#main">Zum Inhalt</a>
     <header class="header">
-      <a class="brand" href="#" id="home"><span class="brand-mark" aria-hidden="true">D.</span><span>Deutsch 6<small>Gymnasium · ZAM Academy</small></span></a>
-      <nav aria-label="Hauptnavigation"><button type="button" data-view="path">Lernpfad</button><button type="button" data-view="reference">Quellen & Praxis</button></nav>
-      <div class="header-actions"><button type="button" class="button secondary" id="zam">Mit ZAM behalten</button><button type="button" class="icon-button" id="theme" aria-label="Farbschema wechseln">◐</button></div>
+      <a class="brand" href="#" id="home"><span class="brand-mark" aria-hidden="true">D.</span><span>Deutsch 6<small>Gymnasium Bayern · ZAM Academy</small></span></a>
+      <nav aria-label="Hauptnavigation"><button type="button" data-view="path">Redaktion</button><button type="button" data-view="reference">Quellen & Praxis</button></nav>
+      <div class="header-actions"><button type="button" class="button secondary" id="zam">Mit ZAM behalten</button><button type="button" class="icon-button" id="motion" aria-label="Ruhige Ansicht ohne Bewegung" title="Ruhige Ansicht ohne Bewegung">❚❚</button><button type="button" class="icon-button" id="theme" aria-label="Farbschema wechseln">◐</button></div>
     </header>
     <div class="progress-strip" id="progress-strip"></div>
     <main id="main" tabindex="-1"></main>

@@ -19,7 +19,6 @@ export const LESSONS: Lesson[] = [...sprechen, ...lesen, ...schreiben, ...sprach
 		throw new Error(`Missing valid quick check for ${lesson.id}`);
 	return {
 		...lesson,
-		visual: lesson.visual as Lesson["visual"],
 		tasks: lesson.tasks as Lesson["tasks"],
 		quiz: {
 			question: item.question,

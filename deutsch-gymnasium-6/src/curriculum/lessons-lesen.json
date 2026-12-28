@@ -22,27 +22,6 @@
 			"wrong": "Ich markiere jedes Wort im Text.",
 			"explanation": "Die Bedingung „wenn niemand das Buch vorgemerkt hat“ ist für die Antwort entscheidend."
 		},
-		"visual": {
-			"kind": "flow",
-			"title": "Für ein Leseziel die passende Strategie wählen · im Modell",
-			"steps": [
-				{
-					"label": "Orientieren",
-					"text": "Worum geht es?",
-					"detail": "Überfliege Überschrift und Aufbau, bevor du eine passende Strategie wählst."
-				},
-				{
-					"label": "Erarbeiten",
-					"text": "Angabe oder Zusammenhang?",
-					"detail": "Suchendes Lesen reicht für eine Uhrzeit; eine Bedingung verlangt genaues Lesen."
-				},
-				{
-					"label": "Prüfen",
-					"text": "Kann ich es erklären?",
-					"detail": "Formuliere die Antwort mit eigenen Worten und kontrolliere sie am Text."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Du suchst die Öffnungstage. Welche Strategie passt?",
@@ -106,67 +85,6 @@
 		"check": {
 			"wrong": "Ein Titel mit dem Namen einer Figur.",
 			"explanation": "Rollenrede zeigt, wer spricht. Spielanweisungen können etwa die Bewegung nennen."
-		},
-		"visual": {
-			"kind": "sequence",
-			"title": "Vier Texte über dieselbe Tür",
-			"initial": {
-				"blocks": [
-					{
-						"label": "Gemeinsamer Gegenstand",
-						"text": "Eine verschlossene Tür",
-						"tone": "subject"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Erzählung und Szene",
-					"text": "Erzählstimme oder Rollenrede",
-					"detail": "A erzählt ein Ereignis. B verteilt Rede und Spielhinweis an eine Figur.",
-					"blocks": [
-						{
-							"label": "A · Erzählung",
-							"text": "Mira drückte die Klinke.",
-							"tone": "subject"
-						},
-						{
-							"label": "B · Szene",
-							"text": "MIRA (leise): Hast du den Schlüssel?",
-							"tone": "speech"
-						}
-					]
-				},
-				{
-					"label": "Gedicht",
-					"text": "Vers und Bild",
-					"detail": "Die Zeilenumbrüche und die träumende Tür lenken die Aufmerksamkeit auf Form und Sprachbild.",
-					"blocks": [
-						{
-							"label": "C · Vers",
-							"text": "Die Tür träumt im Flur",
-							"tone": "image"
-						}
-					]
-				},
-				{
-					"label": "Sachtext",
-					"text": "Eine überprüfbare Angabe",
-					"detail": "Der Hinweis nennt den Aufbewahrungsort und hat einen praktischen Zweck.",
-					"blocks": [
-						{
-							"label": "D · Information",
-							"text": "während der Pause",
-							"tone": "time"
-						},
-						{
-							"label": "Aufbewahrungsort",
-							"text": "im Sekretariat",
-							"tone": "place"
-						}
-					]
-				}
-			]
 		},
 		"cases": [
 			{
@@ -232,72 +150,6 @@
 		"check": {
 			"wrong": "Der Wind führt ihn nach draußen.",
 			"explanation": "Der Text verbindet den Rückweg mit dem am Eingang befestigten Faden."
-		},
-		"visual": {
-			"kind": "maze",
-			"title": "Ariadnes Wegskizze",
-			"initial": {
-				"blocks": [
-					{
-						"label": "Ort",
-						"text": "Kreta",
-						"tone": "place"
-					},
-					{
-						"label": "Problem",
-						"text": "Kein Wegweiser im Labyrinth",
-						"tone": "reason"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Eingang",
-					"text": "Den Faden festbinden",
-					"detail": "Ein fester Startpunkt ermöglicht die Rückkehr zum Eingang.",
-					"blocks": [
-						{
-							"label": "Ariadnes Plan",
-							"text": "Faden am Eingang befestigen",
-							"tone": "place"
-						}
-					]
-				},
-				{
-					"label": "Im Labyrinth",
-					"text": "Abwickeln und Spuren legen",
-					"detail": "Die Spur entsteht auf dem Hinweg. Das wunderbare Wesen bleibt ein Element der Sage.",
-					"blocks": [
-						{
-							"label": "Theseus",
-							"text": "wickelt ab",
-							"tone": "predicate"
-						},
-						{
-							"label": "Minotauros",
-							"text": "halb Mensch, halb Stier",
-							"tone": "image"
-						}
-					]
-				},
-				{
-					"label": "Rückweg",
-					"text": "Der Spur folgen",
-					"detail": "Die Lösung hängt an Ariadnes Entscheidung vor dem Aufbruch.",
-					"blocks": [
-						{
-							"label": "Theseus",
-							"text": "folgt dem Faden",
-							"tone": "predicate"
-						},
-						{
-							"label": "Ariadne",
-							"text": "wartet am Eingang",
-							"tone": "place"
-						}
-					]
-				}
-			]
 		},
 		"cases": [
 			{
@@ -365,27 +217,6 @@
 			"wrong": "Mina ist sicher wütend, weil der Flur dunkel ist.",
 			"explanation": "Der Gedanke belegt eine mögliche Unsicherheit; die Deutung bleibt auf die Szene bezogen."
 		},
-		"visual": {
-			"kind": "scene",
-			"title": "Figuren und Orte mit Belegen beschreiben · im Modell",
-			"steps": [
-				{
-					"label": "Beobachtung",
-					"text": "hält das Blatt fest",
-					"detail": "Eine beobachtbare Handlung ist die Grundlage; ein Eigenschaftswort ist schon eine Deutung."
-				},
-				{
-					"label": "Beleg",
-					"text": "„Vielleicht lachen sie“",
-					"detail": "Ein genaues kurzes Zitat stützt die Aussage und muss im Text wirklich vorkommen."
-				},
-				{
-					"label": "Entwicklung",
-					"text": "richtet sich auf und tritt ein",
-					"detail": "Die spätere Handlung zeigt eine Veränderung. Der Kontrast der Orte unterstützt die Szene."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Was ist ein genaues Zitat?",
@@ -450,27 +281,6 @@
 		"check": {
 			"wrong": "Ich hatte das Blatt gelesen, obwohl ich es nie gesehen hatte.",
 			"explanation": "Der Satz macht eine Vermutung sichtbar und behauptet keinen Zugang zu fremden Gedanken."
-		},
-		"visual": {
-			"kind": "story",
-			"title": "Eine Szene aus anderer Sicht erzählen · im Modell",
-			"steps": [
-				{
-					"label": "Bewahren",
-					"text": "Tür offen; Mina hält ein Blatt",
-					"detail": "Gesicherte Angaben bleiben auch beim Perspektivwechsel erhalten."
-				},
-				{
-					"label": "Verändern",
-					"text": "Ich sehe Mina im Flur.",
-					"detail": "Wahrnehmung und Wortwahl werden aus der neuen Sicht erzählt."
-				},
-				{
-					"label": "Begrenzen",
-					"text": "Was steht auf dem Blatt?",
-					"detail": "Jos Wissenslücke darf nicht ohne neues Ereignis verschwinden."
-				}
-			]
 		},
 		"cases": [
 			{
@@ -537,27 +347,6 @@
 			"wrong": "Ein Beweis für ein festes Reimschema jedes Gedichts.",
 			"explanation": "Der Klang der Wörter erinnert an auftreffende Tropfen."
 		},
-		"visual": {
-			"kind": "poem",
-			"title": "Klang und Bilder eines Gedichts erkunden · im Modell",
-			"steps": [
-				{
-					"label": "Reim",
-					"text": "sacht – Nacht; Licht – Gedicht",
-					"detail": "Je zwei benachbarte Versenden reimen sich: Hier entsteht ein Paarreim."
-				},
-				{
-					"label": "Geräusch",
-					"text": "Plitsch, platsch!",
-					"detail": "Die Lautmalerei macht die Tropfen beim Lesen oder Hören vorstellbar."
-				},
-				{
-					"label": "Bild",
-					"text": "Der Regen klopft.",
-					"detail": "Die menschliche Handlung lässt den Regen wie einen Besucher am Fenster erscheinen."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Welcher Ausdruck ist ein Vergleich?",
@@ -621,57 +410,6 @@
 		"check": {
 			"wrong": "Ein Urteil ohne Beispiel.",
 			"explanation": "Die Fundstelle macht die Beobachtung am Text nachvollziehbar."
-		},
-		"visual": {
-			"kind": "sequence",
-			"title": "So entsteht eine Lesespur",
-			"initial": {
-				"blocks": [
-					{
-						"label": "Leseabschnitt",
-						"text": "Kapitel 3",
-						"tone": "subject"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Notiz",
-					"text": "Was verändert sich?",
-					"detail": "Ein Kerngedanke hält den Fortschritt der Handlung fest.",
-					"blocks": [
-						{
-							"label": "Ereignis",
-							"text": "Mina steigt schließlich zur Luke.",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Fundstelle",
-					"text": "Welches Detail zeigt das Zögern?",
-					"detail": "Die Kapitelangabe macht den Wortlaut wieder auffindbar.",
-					"blocks": [
-						{
-							"label": "Kapitel 3",
-							"text": "„Sie steckte den Brief wieder ein.“",
-							"tone": "speech"
-						}
-					]
-				},
-				{
-					"label": "Reaktion",
-					"text": "Welche Frage bleibt?",
-					"detail": "Eigene Fragen helfen, nachfolgende Entscheidungen der Figur zu verfolgen.",
-					"blocks": [
-						{
-							"label": "Lesefrage",
-							"text": "Warum wartet Mina, bis es still ist?",
-							"tone": "reason"
-						}
-					]
-				}
-			]
 		},
 		"cases": [
 			{
@@ -740,27 +478,6 @@
 			"wrong": "Die Farbe eines Gegenstands beschreiben.",
 			"explanation": "Die Aufforderungen erklären, was die lesende Person tun soll."
 		},
-		"visual": {
-			"kind": "flow",
-			"title": "Bericht, Beschreibung und Anleitung erkennen · im Modell",
-			"steps": [
-				{
-					"label": "Berichten",
-					"text": "Was geschah am Montag?",
-					"detail": "Der Einstieg ordnet ein Ereignis ein; weitere Angaben entfalten den Ablauf."
-				},
-				{
-					"label": "Beschreiben",
-					"text": "Wie sieht der Tisch aus?",
-					"detail": "Merkmale werden sachlich geordnet, ohne eine Handlungskette zu erzählen."
-				},
-				{
-					"label": "Instruieren",
-					"text": "Buch ablegen → Marke nehmen",
-					"detail": "Die Schritte sollen von Lesenden ausgeführt werden können."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Welche Angabe ist der Klassenleitung zugeschrieben?",
@@ -825,27 +542,6 @@
 		"check": {
 			"wrong": "Fahrt C ist die einzige Fahrt am Tag.",
 			"explanation": "Fahrt A ist schon abgefahren; B ist die nächste angegebene Möglichkeit."
-		},
-		"visual": {
-			"kind": "chart",
-			"title": "Fahrplan und Schaubild sicher auswerten · im Modell",
-			"steps": [
-				{
-					"label": "Ablesen",
-					"text": "Abenteuer: acht Stimmen",
-					"detail": "Der Wert gehört zur beschrifteten Kategorie und zur erfundenen Gruppe von zwanzig Kindern."
-				},
-				{
-					"label": "Vergleichen",
-					"text": "Tiere sechs, Fantasie vier",
-					"detail": "Die beiden Kategorien unterscheiden sich um zwei Stimmen. Das ist eine absolute Differenz."
-				},
-				{
-					"label": "Einordnen",
-					"text": "zwanzig Stimmen insgesamt",
-					"detail": "Acht plus sechs plus vier plus zwei ergeben zwanzig. Die Aussage gilt für diese erfundene Gruppe, nicht für alle Kinder."
-				}
-			]
 		},
 		"cases": [
 			{
@@ -914,27 +610,6 @@
 			"wrong": "Eine Seite ohne jede Angabe zur Bücherei.",
 			"explanation": "Zuständigkeit, Aktualität und Inhalt passen hier zur Frage."
 		},
-		"visual": {
-			"kind": "flow",
-			"title": "Informationen finden und prüfen · im Modell",
-			"steps": [
-				{
-					"label": "Fragen",
-					"text": "Wann öffnet unsere Bücherei?",
-					"detail": "Eine genaue Frage hilft bei der Wahl von Suchbegriffen und Medium."
-				},
-				{
-					"label": "Prüfen",
-					"text": "Wer sagt das; wie aktuell?",
-					"detail": "Die zuständige Stelle ist bei Öffnungszeiten besonders wichtig."
-				},
-				{
-					"label": "Sichern",
-					"text": "Quelle und offene Widersprüche",
-					"detail": "Bei widersprüchlichen Angaben fragst du nach und dokumentierst, welche Information bestätigt wurde."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Zwei Seiten übernehmen dieselbe Meldung. Was gilt?",
@@ -999,72 +674,6 @@
 			"wrong": "Nur die Meinung anderer über die App.",
 			"explanation": "Diese Angaben helfen dir, deine Absicht mit dem tatsächlichen Verlauf zu vergleichen."
 		},
-		"visual": {
-			"kind": "sequence",
-			"title": "Zwei Medienmomente vergleichen",
-			"initial": {
-				"blocks": [
-					{
-						"label": "Tageseinträge",
-						"text": "Anleitung und Kurzclips",
-						"tone": "subject"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Ziel",
-					"text": "Wozu geöffnet?",
-					"detail": "Ein konkretes Ziel lässt sich nachher auf Erfolg prüfen.",
-					"blocks": [
-						{
-							"label": "Anleitung",
-							"text": "Bastelschritt lernen",
-							"tone": "subject"
-						},
-						{
-							"label": "Clips",
-							"text": "kurz abschalten",
-							"tone": "image"
-						}
-					]
-				},
-				{
-					"label": "Dauer",
-					"text": "12 und 35 Minuten",
-					"detail": "Zeige Nutzungsdauer und Uhrzeit getrennt.",
-					"blocks": [
-						{
-							"label": "Anleitung",
-							"text": "12 Minuten",
-							"tone": "time"
-						},
-						{
-							"label": "Clips",
-							"text": "35 Minuten",
-							"tone": "reason"
-						}
-					]
-				},
-				{
-					"label": "Wirkung",
-					"text": "Startklar oder müde?",
-					"detail": "Ein Eintrag gibt einen Hinweis; wiederholte Beobachtungen prüfen ihn.",
-					"blocks": [
-						{
-							"label": "Anleitung",
-							"text": "Karte begonnen",
-							"tone": "predicate"
-						},
-						{
-							"label": "Clips",
-							"text": "Lesen verschoben",
-							"tone": "subordinate"
-						}
-					]
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Welche Chance zeigt der erste Eintrag?",
@@ -1128,72 +737,6 @@
 		"check": {
 			"wrong": "Ausschließlich die Zahl der abgebildeten Figuren.",
 			"explanation": "Die Perspektive verändert, von wo aus du auf den Gegenstand blickst."
-		},
-		"visual": {
-			"kind": "camera",
-			"title": "Kamerawerkstatt am selben Ort",
-			"initial": {
-				"blocks": [
-					{
-						"label": "Ausgangsszene",
-						"text": "Flur mit geschlossener Tür",
-						"tone": "subject"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Totale",
-					"text": "Flur und Figur",
-					"detail": "Du siehst die Umgebung und kannst Abstand und Lage der Dinge einschätzen.",
-					"blocks": [
-						{
-							"label": "Bildausschnitt",
-							"text": "Der ganze Flur",
-							"tone": "place"
-						},
-						{
-							"label": "Wirkung",
-							"text": "Orientierung",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Detail",
-					"text": "Die Klinke füllt das Bild",
-					"detail": "Der enge Ausschnitt zeigt, worauf es im Moment ankommt.",
-					"blocks": [
-						{
-							"label": "Bildausschnitt",
-							"text": "Hand an der Klinke",
-							"tone": "place"
-						},
-						{
-							"label": "Wirkung",
-							"text": "Blick auf die Handlung",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Untersicht",
-					"text": "Vom Boden nach oben",
-					"detail": "Der niedrige Blickpunkt lässt die Tür hoch und möglicherweise bedrohlich wirken.",
-					"blocks": [
-						{
-							"label": "Perspektive",
-							"text": "Blick von unten",
-							"tone": "place"
-						},
-						{
-							"label": "Wirkung",
-							"text": "Tür wirkt hoch",
-							"tone": "predicate"
-						}
-					]
-				}
-			]
 		},
 		"cases": [
 			{
