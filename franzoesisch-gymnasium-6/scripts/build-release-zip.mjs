@@ -76,12 +76,17 @@ const readmeTxt = `ZAM ACADEMY · FRENCH 6 GYMNASIUM (FIRST FOREIGN LANGUAGE) ·
 No installation, server or internet connection is needed for the lessons.
 The 28 lessons follow the Grade 6 curriculum for French as the first
 foreign language. French as the second foreign language has its own package.
+Each lesson has five short steps: Entdecken, Verstehen, Werkstatt, Üben
+(four required tasks with tips plus two voluntary bonus tasks without tips)
+and Zeigen (free text with model comparison plus a voluntary Extra).
+
 The teaching language is German, with French practice materials.
 Progress and drafts stay in this browser. Some file:// browsers restrict
 local storage; the app explains when saving is unavailable.
 
-Level 1 counts towards core progress; Level 2 adds transfer practice.
-The visual workshop and Level 1 tasks count towards core progress.
+Complete the three workshop rounds and the four required tasks (plus
+listening confirmation in the three listening lessons) to earn a lesson's
+travel ticket; bonus tasks earn the third star and remain voluntary.
 Listening uses only an already installed French voice. If none is available,
 a partner can read the accessible transcript. Source links need internet.
 
