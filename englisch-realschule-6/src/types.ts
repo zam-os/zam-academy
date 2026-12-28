@@ -1,3 +1,4 @@
+import type { Choice, Short, StudioLesson } from "./studio/types";
 export type Level = 1 | 2;
 export interface Source {
 	id: string;
@@ -12,41 +13,11 @@ export interface Stage {
 	hue: number;
 	optional?: boolean;
 }
-export interface Practice {
-	prompt: string;
-	answers: string[];
-	feedback: string;
-}
 export interface Task {
 	language?: "de" | "en";
 	prompt: string;
 	model: string;
 	criteria: [string, string, string];
-}
-export interface WorkshopGoal {
-	label: string;
-	before: string;
-	after: string;
-	options: [string, string, string];
-	answer: string;
-	explanation: string;
-}
-export interface Workshop {
-	kind:
-		| "sentence"
-		| "dialogue"
-		| "sequence"
-		| "sound"
-		| "usa-map"
-		| "london-map"
-		| "britain-regions"
-		| "street-map"
-		| "weather"
-		| "compare-scale"
-		| "timeline"
-		| "media-chart"
-		| "comic-frame";
-	goals: [WorkshopGoal, WorkshopGoal, WorkshopGoal];
 }
 export interface Lesson {
 	id: string;
@@ -60,17 +31,12 @@ export interface Lesson {
 	materialLabel: string;
 	materialLanguage: "de" | "en";
 	sourceIds: string[];
-	quiz: {
-		optionLanguage: "de" | "en";
-		question: string;
-		answer: string;
-		wrong: [string, string];
-		explanation: string;
-	};
+	quiz: Choice & { explanation: string };
+	practice: [Short, Short, Short];
+	bonus: [Choice | Short, Choice | Short];
+	studio: StudioLesson;
 	takeaway: string;
-	practice: Practice[];
 	tasks: Record<Level, Task>;
-	workshop: Workshop;
 	listening?: boolean;
 	speaking?: boolean;
 }

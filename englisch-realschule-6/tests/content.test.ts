@@ -17,14 +17,12 @@ import {
 	canReview,
 	checkPractice,
 	normalise,
-	practiceFeedback,
-	quizFeedback,
-	quizOptions,
 } from "../src/practice";
 import {
 	freshProgress,
 	isComplete,
 	parseProgress,
+	recordTask,
 	updateDraft,
 	writingKey,
 	STORAGE_KEY,
@@ -67,9 +65,8 @@ import {
 	comparisonSentence,
 	fahrenheitToCelsius,
 	fmtDe,
-	renderWorkshop,
+	explorer,
 	timelineLabel,
-	workshopGoals,
 } from "../src/workshop";
 
 const items = cell.atoms.flatMap((atom) => atom.practice_items);
@@ -116,95 +113,54 @@ describe("Grade 6 Realschule English teaching contract", () => {
 		]);
 	});
 
-	it.each(LESSONS)("has substantial teaching and distinct tasks: $id", (lesson) => {
-		expect(lesson.id).toMatch(/^e6-[a-z0-9-]+$/);
-		expect(lesson.paragraphs).toHaveLength(2);
-		expect(lesson.paragraphs.join(" ").length).toBeGreaterThan(400);
-		expect(lesson.material.length).toBeGreaterThan(100);
-		expect(lesson.materialLanguage).toBe("en");
-		expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
-		expect(quizOptions(lesson)).toContain(lesson.quiz.answer);
-		expect(lesson.quiz.explanation.length).toBeGreaterThan(15);
-		for (const wrong of lesson.quiz.wrong) {
-			expect(quizFeedback(lesson, wrong)).not.toContain(lesson.quiz.explanation);
-			expect(quizFeedback(lesson, wrong)).toContain("Prüfe");
-		}
-		expect(quizFeedback(lesson, lesson.quiz.answer)).toContain(
-			lesson.quiz.explanation,
-		);
-		expect(lesson.practice).toHaveLength(2);
-		for (const entry of lesson.practice) {
-			expect(entry.answers.length).toBeGreaterThan(0);
-			expect(entry.feedback.length).toBeGreaterThan(10);
-			expect(practiceFeedback(entry, false)).not.toContain(entry.feedback);
-			expect(entry.prompt, lesson.id).toMatch(/\([^)]+\)/);
-		}
-		expect(
-			checkPractice(
-				lesson.practice,
-				lesson.practice.map((entry) => entry.answers[0]),
-			),
-		).toEqual([true, true]);
-		expect(checkPractice(lesson.practice, ["wrong", "wrong"])).toEqual([
-			false,
-			false,
-		]);
-		expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
-		expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);
-		for (const task of Object.values(lesson.tasks)) {
-			expect(task.criteria).toHaveLength(3);
-			expect(task.model.length).toBeGreaterThan(35);
-			expect(task.prompt.length).toBeGreaterThan(35);
-		}
-		for (const id of lesson.sourceIds)
-			expect(SOURCES.some((source) => source.id === id)).toBe(true);
-		expect(JSON.stringify(lesson)).not.toMatch(
-			/<script|<p>|<div>|\\\\\(|teacherVideo/,
-		);
-		const visible = JSON.stringify({
-			paragraphs: lesson.paragraphs,
-			material: lesson.material,
-			quiz: lesson.quiz,
-			tasks: lesson.tasks,
-			practice: lesson.practice,
-			takeaway: lesson.takeaway,
-		});
-		expect(visible).not.toMatch(/\d\.\d/);
-		for (const goal of lesson.workshop.goals)
-			expect(goal.before).not.toContain("→");
-	});
-
 	it.each(LESSONS)(
-		"proves every visual goal reachable and none true initially: $id",
+		"has substantial teaching and distinct tasks: $id",
 		(lesson) => {
-			expect(lesson.workshop.goals).toHaveLength(3);
-			expect(workshopGoals(lesson.workshop, [])).toEqual([false, false, false]);
+			expect(lesson.id).toMatch(/^e6-[a-z0-9-]+$/);
+			expect(lesson.paragraphs).toHaveLength(2);
+			expect(lesson.paragraphs.join(" ").length).toBeGreaterThan(400);
+			expect(lesson.material.length).toBeGreaterThan(100);
+			expect(lesson.materialLanguage).toBe("en");
+			expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
+			expect(lesson.quiz.tip.length).toBeGreaterThan(10);
+			expect(lesson.practice).toHaveLength(3);
+			for (const entry of lesson.practice) {
+				expect(entry.answers.length).toBeGreaterThan(0);
+				expect(entry.tip.length).toBeGreaterThan(10);
+				expect(entry.question, lesson.id).toMatch(/\([^)]+\)/);
+			}
 			expect(
-				workshopGoals(
-					lesson.workshop,
-					lesson.workshop.goals.map((goal) => goal.answer),
+				checkPractice(
+					lesson.practice,
+					lesson.practice.map((entry) => entry.answers[0]),
 				),
 			).toEqual([true, true, true]);
-			lesson.workshop.goals.forEach((goal, index) => {
-				expect(new Set(goal.options).size).toBe(3);
-				expect(goal.options).toContain(goal.answer);
-				const answers = Array(3).fill("");
-				answers[index] = goal.answer;
-				expect(workshopGoals(lesson.workshop, answers).filter(Boolean)).toHaveLength(
-					1,
-				);
-				for (const wrong of goal.options.filter(
-					(value) => value !== goal.answer,
-				)) {
-					answers[index] = wrong;
-					expect(
-						workshopGoals(lesson.workshop, answers).filter(Boolean),
-					).toHaveLength(0);
-				}
+			expect(
+				checkPractice(lesson.practice, ["wrong", "wrong", "wrong"]),
+			).toEqual([false, false, false]);
+			expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
+			expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);
+			for (const task of Object.values(lesson.tasks)) {
+				expect(task.criteria).toHaveLength(3);
+				expect(task.model.length).toBeGreaterThan(35);
+				expect(task.prompt.length).toBeGreaterThan(35);
+			}
+			for (const id of lesson.sourceIds)
+				expect(SOURCES.some((source) => source.id === id)).toBe(true);
+			expect(JSON.stringify(lesson)).not.toMatch(
+				/<script|<p>|<div>|\\\\\(|teacherVideo/,
+			);
+			const visible = JSON.stringify({
+				paragraphs: lesson.paragraphs,
+				material: lesson.material,
+				quiz: lesson.quiz,
+				tasks: lesson.tasks,
+				practice: lesson.practice,
+				takeaway: lesson.takeaway,
 			});
+			expect(visible).not.toMatch(/\d\.\d/);
 		},
 	);
-
 	it("maps every competence and every lesson, with honest limits", () => {
 		expect(coverage.rows).toHaveLength(42);
 		const mapped = new Set(coverage.rows.flatMap((row) => row.lessons));
@@ -226,9 +182,9 @@ describe("Grade 6 Realschule English teaching contract", () => {
 		expect(JSON.stringify(LESSONS)).not.toMatch(
 			/question tag|if-clause|if clause|adverbs? of manner|past perfect|present perfect progressive|contact clause|defining relative clause/i,
 		);
-		expect(findLesson("e6-present-perfect-use")!.paragraphs.join(" ")).toContain(
-			"Klasse 7",
-		);
+		expect(
+			findLesson("e6-present-perfect-use")!.paragraphs.join(" "),
+		).toContain("Klasse 7");
 		expect(findLesson("e6-will-future")!.paragraphs.join(" ")).toContain(
 			"Vorhersagen",
 		);
@@ -252,7 +208,10 @@ describe("explorers, geometry and schematic maps", () => {
 			expect(inside(city.pin, usRegions[city.region])).toBe(true);
 			expect(inside(city.labelAt, usRegions[city.region])).toBe(true);
 			expect(
-				Math.hypot(city.pin[0] - city.labelAt[0], city.pin[1] - city.labelAt[1]),
+				Math.hypot(
+					city.pin[0] - city.labelAt[0],
+					city.pin[1] - city.labelAt[1],
+				),
 			).toBeLessThanOrEqual(15);
 		}
 		expect(inside([70, 60], US_ALASKA)).toBe(true);
@@ -299,17 +258,19 @@ describe("explorers, geometry and schematic maps", () => {
 			"e6-media-habits",
 			"e6-comparatives",
 			"e6-past-progressive",
-			"e6-writing-linking",
+			"e6-uk-regions",
 		]) {
-			const html = renderWorkshop(findLesson(id)!);
+			const html = explorer(id);
 			expect(html).not.toMatch(/NaN|undefined/);
-			expect(html).toContain("0 von 3 Zielen erreicht.");
+			expect(html).toContain("summary");
 		}
 		expect(fahrenheitToCelsius(32)).toBe(0);
 		expect(fahrenheitToCelsius(68)).toBe(20);
 		expect(fahrenheitToCelsius(86)).toBe(30);
 		expect(fmtDe(fahrenheitToCelsius(14), 0)).toBe("\u221210");
-		expect(comparisonSentence(90, 90).en).toBe("Tower A is as tall as Tower B.");
+		expect(comparisonSentence(90, 90).en).toBe(
+			"Tower A is as tall as Tower B.",
+		);
 		expect(timelineLabel(35).en).toContain("phone rang");
 	});
 });
@@ -320,31 +281,39 @@ describe("answer handling, progress and routes", () => {
 		expect(normalise("I’m")).toBe("i'm");
 		expect(normalise("its")).not.toBe(normalise("it's"));
 		const lesson = findLesson("e6-possessives")!;
-		expect(checkPractice(lesson.practice, ["mine", "hers"])).toEqual([
+		expect(checkPractice(lesson.practice, ["mine", "hers", "theirs"])).toEqual([
+			true,
 			true,
 			true,
 		]);
 	});
 
-	it("requires workshop, checks and a real self-assessed draft", () => {
+	it("requires workshop and checks, independently of draft edits", () => {
 		const progress = freshProgress();
 		const id = progress.activeLessonId;
 		progress.quizDone.push(id);
 		progress.practiceDone.push(id);
+		recordTask(progress, LESSONS[0], 3);
 		updateDraft(progress, id, 1, "Washington, D.C. is the capital of the USA.");
 		progress.writingDone.push(writingKey(id, 1));
 		expect(isComplete(progress, id)).toBe(false);
 		progress.workshopDone.push(id);
 		expect(isComplete(progress, id)).toBe(true);
-		updateDraft(progress, id, 1, "Alaska and Hawaii lie outside the 48 states.");
-		expect(isComplete(progress, id)).toBe(false);
+		updateDraft(
+			progress,
+			id,
+			1,
+			"Alaska and Hawaii lie outside the 48 states.",
+		);
+		expect(isComplete(progress, id)).toBe(true);
+		expect(progress.writingDone).toEqual([]);
 		expect(canReview(" ".repeat(100))).toBe(false);
-		expect(canAccept("A complete answer with enough text.", [true, true, false])).toBe(
-			false,
-		);
-		expect(canAccept("A complete answer with enough text.", [true, true, true])).toBe(
-			true,
-		);
+		expect(
+			canAccept("A complete answer with enough text.", [true, true, false]),
+		).toBe(false);
+		expect(
+			canAccept("A complete answer with enough text.", [true, true, true]),
+		).toBe(true);
 	});
 
 	it("recovers corrupted state and isolates its storage key", () => {
@@ -360,12 +329,17 @@ describe("answer handling, progress and routes", () => {
 	it("keeps both task levels and all lesson deep links valid", () => {
 		for (const lesson of LESSONS)
 			for (const level of [1, 2] as const)
-				expect(parseTrainingDeepLink(`#lesson=${lesson.id}&level=${level}`)).toEqual({
+				expect(
+					parseTrainingDeepLink(`#lesson=${lesson.id}&level=${level}`),
+				).toEqual({
 					lessonId: lesson.id,
 					level,
 				});
 		expect(
-			trainingBaseUrl("/englisch-realschule-6/", "?lesson=e6-usa-map&level=1&keep=yes"),
+			trainingBaseUrl(
+				"/englisch-realschule-6/",
+				"?lesson=e6-usa-map&level=1&keep=yes",
+			),
 		).toBe("/englisch-realschule-6/?keep=yes");
 	});
 });
@@ -381,7 +355,10 @@ describe("ZAM content and approved legacy mapping", () => {
 				id: atom.id,
 				slug: atom.slug,
 				lesson: atom.source_link,
-				items: atom.practice_items.map((item) => ({ id: item.id, slug: item.slug })),
+				items: atom.practice_items.map((item) => ({
+					id: item.id,
+					slug: item.slug,
+				})),
 			})),
 		).toEqual(contract);
 		const ids = [...cell.atoms, ...items].map((entry) => entry.id);
@@ -395,7 +372,9 @@ describe("ZAM content and approved legacy mapping", () => {
 			expect(legacyItems.some((item) => item.id === row.de_by_id)).toBe(true);
 			if (row.action === "replace") {
 				expect(row.category).toBe("A");
-				expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
+				expect(
+					items.filter((item) => item.slug === row.academy_slug),
+				).toHaveLength(1);
 			} else {
 				expect(row.action).toBe("keep-active");
 				expect(row.academy_slug).toBeNull();
@@ -411,9 +390,9 @@ describe("ZAM content and approved legacy mapping", () => {
 			const lesson = findLesson(atom.slug)!;
 			expect(atom.source_link).toBe(lessonLink(lesson.id));
 			expect(atom.practice_items).toHaveLength(3);
-			expect(new Set(atom.practice_items.map((item) => item.question)).size).toBe(
-				3,
-			);
+			expect(
+				new Set(atom.practice_items.map((item) => item.question)).size,
+			).toBe(3);
 			for (const binding of atom.curricula.filter(
 				(entry) => entry.provider === "lehrplanplus-bayern",
 			)) {
@@ -425,7 +404,9 @@ describe("ZAM content and approved legacy mapping", () => {
 				expect(binding).not.toHaveProperty("track");
 			}
 			for (const edge of atom.prerequisites)
-				expect(cell.atoms.some((other) => other.id === edge.atom_id)).toBe(true);
+				expect(cell.atoms.some((other) => other.id === edge.atom_id)).toBe(
+					true,
+				);
 			for (const item of atom.practice_items) {
 				expect(item.source_link).toBe(lessonLink(lesson.id));
 				expect(item.question.length).toBeGreaterThan(15);

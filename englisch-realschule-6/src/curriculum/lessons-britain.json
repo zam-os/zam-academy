@@ -20,35 +20,10 @@
 			"lp",
 			"wiki-scotland",
 			"wiki-edinburgh",
-			"visitscotland"
+			"visitscotland",
+			"burns"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Wie unterscheiden sich die Lowlands und die Highlands in Schottland hauptsächlich?",
-			"answer": "In den Lowlands liegen die großen Städte Glasgow und Edinburgh; die Highlands im Norden sind bergig, dünner besiedelt und geprägt von Seen und Inseln.",
-			"wrong": [
-				"Edinburgh liegt auf den nördlichen Inseln, während die Highlands im Süden an London grenzen.",
-				"In den Highlands wohnen fast alle Schottinnen und Schotten, während Glasgow ein Dorf ist."
-			],
-			"explanation": "Die meisten Menschen wohnen im Zentralgürtel (Lowlands) um Glasgow und Edinburgh; die Highlands im Norden sind bergig und dünn besiedelt."
-		},
-		"takeaway": "Schottland verbindet städtisches Leben in den Lowlands (Glasgow, Edinburgh) mit den dünn besiedelten Highlands und Inseln im Norden. Typische Begriffe: loch, tartan, Gaelic, ferry.",
-		"practice": [
-			{
-				"prompt": "What is the Scottish word for a lake? A ___ (schottisches Wort für See)",
-				"answers": [
-					"loch"
-				],
-				"feedback": "In Schottland heißt ein See loch, zum Beispiel Loch Ness oder Loch Lomond."
-			},
-			{
-				"prompt": "Which Scottish city is the largest city (not the capital)? ___ (größte Stadt Schottlands)",
-				"answers": [
-					"Glasgow"
-				],
-				"feedback": "Edinburgh ist die Hauptstadt, Glasgow ist die einwohnerstärkste Stadt Schottlands."
-			}
-		],
+		"takeaway": "Schottland verbindet städtisches Leben in den *Lowlands* (Glasgow, Edinburgh) mit den dünn besiedelten *Highlands* und Inseln im Norden. Typische Begriffe: *loch, tartan, Gaelic, ferry*.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -71,49 +46,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "britain-regions",
-			"goals": [
-				{
-					"label": "Norden Schottlands",
-					"before": "Mountains, deep lochs and quiet villages lie in the",
-					"after": ".",
-					"options": [
-						"Highlands",
-						"South-West",
-						"Midlands"
-					],
-					"answer": "Highlands",
-					"explanation": "Die bergigen Highlands liegen im Norden Schottlands."
-				},
-				{
-					"label": "Zentraler Ballungsraum",
-					"before": "Edinburgh and Glasgow are both in the Scottish",
-					"after": ".",
-					"options": [
-						"Lowlands",
-						"Highlands",
-						"Cornwall"
-					],
-					"answer": "Lowlands",
-					"explanation": "Edinburgh und Glasgow liegen im dichter besiedelten Zentralgürtel (Lowlands)."
-				},
-				{
-					"label": "Verkehr auf den Inseln",
-					"before": "Between small western islands, people often travel by",
-					"after": ".",
-					"options": [
-						"ferry",
-						"Tube",
-						"tramway"
-					],
-					"answer": "ferry",
-					"explanation": "Fähren (ferries) verbinden die westlichen Inseln Schottlands mit dem Festland."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Stadt und Hochland",
+			"frames": [
+				{
+					"icon": "castle",
+					"term": "Edinburgh",
+					"label": "Hauptstadt",
+					"text": "Edinburgh ist die Hauptstadt, Glasgow die größte Stadt Schottlands. Beide liegen in den *Lowlands*."
+				},
+				{
+					"icon": "mountain",
+					"term": "Highlands",
+					"label": "Hochland",
+					"text": "Im dünner besiedelten Hochland zeigen manche Schilder Englisch und Schottisch-Gälisch, *Scottish Gaelic*."
+				},
+				{
+					"icon": "boat",
+					"term": "loch",
+					"label": "See",
+					"text": "*Loch Ness* ist ein See. Zu vielen Inseln fahren Fähren. *Tartan* heißt das Karomuster. Am 25. Januar erinnert die *Burns Night* an den Dichter Robert Burns."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die Städte in den schottischen Lowlands.",
+				"segments": [
+					"Glasgow",
+					"Cardiff",
+					"York",
+					"Edinburgh"
+				],
+				"targets": [
+					0,
+					3
+				],
+				"hint": "Denk an Hauptstadt und größte Stadt Schottlands."
+			},
+			"talk": {
+				"question": "*How can we get to Mull by sea?*",
+				"answer": "Take the ferry.",
+				"wrong": [
+					"Walk to the island.",
+					"Take the Underground."
+				],
+				"tip": "Du brauchst ein Verkehrsmittel für Wasser."
+			},
+			"find": {
+				"prompt": "Welche Stadt ist die Hauptstadt Schottlands?",
+				"icon": "castle"
+			}
+		},
+		"quiz": {
+			"question": "Was beschreibt das schottische Hochland?",
+			"answer": "~Berge und wenige Siedlungen",
+			"wrong": [
+				"~Hochhäuser im Zentrum",
+				"~Ein dicht bebautes Industriegebiet"
+			],
+			"tip": "Denk an die Landschaft im Norden.",
+			"explanation": "In den *Highlands* liegen zwischen den Bergen nur wenige Siedlungen."
+		},
+		"practice": [
+			{
+				"question": "*Scottish __* (zweite Sprache auf manchen Schildern)",
+				"answers": [
+					"Gaelic"
+				],
+				"tip": "Die Sprache heißt auf Deutsch Gälisch."
+			},
+			{
+				"question": "*Scotland's largest city is __.* (Name)",
+				"answers": [
+					"Glasgow"
+				],
+				"tip": "Verwechsle Größe und Regierungssitz nicht."
+			},
+			{
+				"question": "*We cross by __.* (Fähre)",
+				"answers": [
+					"ferry"
+				],
+				"tip": "Das Schiff transportiert auch Fahrzeuge."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Du planst eine Tour von der Hauptstadt zum See. Welche Reihenfolge passt?",
+				"answer": "Edinburgh, Loch Ness",
+				"wrong": [
+					"Glasgow, Edinburgh",
+					"Loch Ness, Glasgow"
+				],
+				"tip": "Beginne in der Hauptstadt und achte auf den Gewässernamen."
+			},
+			{
+				"question": "*We saw two names on one sign in the Highlands.* Welches Sprachenpaar erklärt das?",
+				"answer": "English and Scottish Gaelic",
+				"wrong": [
+					"English and Welsh",
+					"Welsh and Scottish Gaelic"
+				],
+				"tip": "Unterscheide Schottland und Wales."
+			}
+		]
 	},
 	{
 		"id": "e6-uk-regions",
@@ -129,43 +166,17 @@
 			"Großbritannien besteht nicht nur aus London und Schottland. Jede Region auf der Insel Great Britain hat eigene Landschaften, Geschichte und Arbeitswelten. In Wales im Westen sprechen viele Menschen neben Englisch auch Walisisch (Welsh / Cymraeg), und Orts- sowie Straßenschilder sind zweisprachig. Im Norden Englands prägen berühmte Nationalparks wie der Lake District und die Yorkshire Dales, historische Städte wie York sowie ehemalige Industriestädte wie Manchester oder Leeds das Bild.",
 			"Beispiel aus dem Südwesten: In Cornwall an der südwestlichen Küste sind Fischerei, kleine Landwirtschaft und Sommer-Tourismus wichtige Einkommensquellen. Weil dort im Sommer viele Gäste die Strände besuchen, steigen zeitweise die Mietpreise, während im Winter ruhige Monate folgen. Im Vergleich zur Metropole London liegen Schulen und Arbeitsplätze oft weiter auseinander, und Züge oder Regionalbusse sind für Jugendliche besonders wichtig."
 		],
-		"material": "Voices from three British regions:\n• Dylan (Wales): “At my school near Cardiff, we learn Welsh and English. Every road sign has both languages!”\n• Freya (Yorkshire, Northern England): “Our town sits between old stone mill buildings and green hills in a National Park. Tourists come to hike, and my mum works in a hospital in York.”\n• Owen (Cornwall, South-West England): “In July our coastal village is full of surfers and holiday families. In January it is quiet, and I take a 30-minute bus to school.”",
+		"material": "Voices from three British regions:\n• Dylan (Wales): “At my school near Cardiff, we learn Welsh and English. Our town sign has both languages!”\n• Freya (Yorkshire, Northern England): “Our town sits between old stone mill buildings and green hills in a National Park. Tourists come to hike, and my mum works in a hospital in York.”\n• Owen (Cornwall, South-West England): “In July our coastal village is full of surfers and holiday families. In January it is quiet, and I take a 30-minute bus to school.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Berichte zu Regionen Großbritanniens",
 		"materialLanguage": "en",
 		"sourceIds": [
 			"lp",
 			"wiki-wales",
-			"wiki-cornwall"
+			"wiki-cornwall",
+			"signs",
+			"yorkshire"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Was haben Wales und Cornwall (Südwestengland) im Vergleich zur Metropole London gemeinsam?",
-			"answer": "Tourismus, ländlichere Regionen und regionale Besonderheiten spielen eine größere Rolle, und öffentliche Verkehrsmittel außerhalb von Großstädten sind seltener als die Londoner Tube.",
-			"wrong": [
-				"In Cornwall fährt alle zwei Minuten eine U-Bahn unter dem Meer.",
-				"In Wales wird Englisch auf allen Straßenschildern verboten."
-			],
-			"explanation": "Im Vergleich zur dichten U-Bahn-Metropole London haben Regionen wie Wales und Cornwall stärker ländliche oder touristische Strukturen und zweisprachige bzw. küstennahe Besonderheiten."
-		},
 		"takeaway": "Regionen Großbritanniens unterscheiden sich deutlich von London: Zweisprachigkeit in Wales, Nationalparks und historische sowie alte Industriestädte im Norden, Küstenleben und Saisontourismus in Cornwall.",
-		"practice": [
-			{
-				"prompt": "In Wales, road signs are written in English and ___. (zweite Sprache in Wales)",
-				"answers": [
-					"Welsh",
-					"Cymraeg"
-				],
-				"feedback": "In Wales sind Straßenschilder zweisprachig auf Englisch und Walisisch (Welsh)."
-			},
-			{
-				"prompt": "In Yorkshire, hikers visit the green hills of a National ___. (Schutzgebiet)",
-				"answers": [
-					"Park",
-					"park"
-				],
-				"feedback": "National Parks schützen Landschaften in Großbritannien und bieten Erholung."
-			}
-		],
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -188,49 +199,118 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Zweisprachigkeit",
-					"before": "Road signs in Wales appear in",
-					"after": ".",
-					"options": [
-						"Welsh and English",
-						"French and German",
-						"Spanish and English"
-					],
-					"answer": "Welsh and English",
-					"explanation": "In Wales stehen Orts- und Straßennamen auf Walisisch und Englisch."
-				},
-				{
-					"label": "Nordengland",
-					"before": "Old mill towns in Yorkshire stand near",
-					"after": ".",
-					"options": [
-						"green National Parks",
-						"Pacific beaches",
-						"desert canyons"
-					],
-					"answer": "green National Parks",
-					"explanation": "Nordengland verbindet historische Industriestädte mit Nationalparks."
-				},
-				{
-					"label": "Südwestküste",
-					"before": "Cornwall is quiet in winter, while summer brings",
-					"after": "to the coast.",
-					"options": [
-						"holiday visitors",
-						"subway trains",
-						"snowstorms"
-					],
-					"answer": "holiday visitors",
-					"explanation": "Im Sommer besuchen viele Urlaubsgäste die Küstenorte in Cornwall."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Drei Regionen",
+			"frames": [
+				{
+					"icon": "sign",
+					"term": "Wales",
+					"label": "zwei Sprachen",
+					"text": "In Wales, auf Walisisch *Cymru*, siehst du Schilder auf Walisisch und Englisch."
+				},
+				{
+					"icon": "mountain",
+					"term": "Yorkshire",
+					"label": "Hügel und Mühlen",
+					"text": "In Nordengland findest du alte Industriestädte, grüne Nationalparks und historische Städte wie York."
+				},
+				{
+					"icon": "wave",
+					"term": "Cornwall",
+					"label": "Küstenurlaub",
+					"text": "Im Sommer kommen viele Gäste an die Küste. In Owens Dorf ist es im Winter ruhig. Im Januar dauert seine Busfahrt zur Schule eine halbe Stunde."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Namen für Wales.",
+				"segments": [
+					"York",
+					"Cymru",
+					"Wales",
+					"Cornwall"
+				],
+				"targets": [
+					1,
+					2
+				],
+				"hint": "Gesucht sind ein walisischer und ein englischer Name."
+			},
+			"talk": {
+				"question": "*Where can I see old mills and hike in the hills in Freya's story?*",
+				"answer": "In Yorkshire.",
+				"wrong": [
+					"In London.",
+					"In Cornwall."
+				],
+				"tip": "Freya beschreibt Nordengland.",
+				"excerpt": "Freya lives in Yorkshire, near green hills and old mills."
+			},
+			"find": {
+				"prompt": "Wohin fährst du zum Surfen?",
+				"icon": "wave"
+			}
+		},
+		"quiz": {
+			"question": "Wo berichtet Owen von Feriengästen im Juli?",
+			"answer": "Cornwall",
+			"wrong": [
+				"Yorkshire",
+				"Cardiff"
+			],
+			"tip": "Er lebt an der Südwestküste Englands.",
+			"excerpt": "Owen, Cornwall. In July our village is full of surfers.",
+			"explanation": "Owen beschreibt den Sommer an der Küste von Cornwall."
+		},
+		"practice": [
+			{
+				"question": "*We learn English and __.* (Sprache bei Dylan)",
+				"answers": [
+					"Welsh",
+					"Cymraeg"
+				],
+				"tip": "Denk an die zweisprachigen Schilder.",
+				"excerpt": "Dylan learns Welsh and English."
+			},
+			{
+				"question": "*Freya's mum works in __.* (Stadt)",
+				"answers": [
+					"York"
+				],
+				"tip": "Suche im Bericht nach dem Krankenhaus.",
+				"excerpt": "My mum works in a hospital in York."
+			},
+			{
+				"question": "*The hills are in a National __.* (Schutzgebiet ergänzen)",
+				"answers": [
+					"Park"
+				],
+				"tip": "Dort gehen Menschen wandern."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*I see Cymru on a sign. Which city is nearby in the story?*",
+				"answer": "Cardiff",
+				"wrong": [
+					"York",
+					"Edinburgh"
+				],
+				"tip": "Ordne die Sprache zuerst einem Land zu.",
+				"excerpt": "Dylan lives near Cardiff in Wales."
+			},
+			{
+				"question": "Du besuchst Owen zweimal. Welche Notiz passt zu seinem Bericht?",
+				"answer": "Busy in July, quiet in January.",
+				"wrong": [
+					"Quiet in July, busy in January.",
+					"Crowded with surfers all winter."
+				],
+				"tip": "Vergleiche die Jahreszeiten seines Dorfes.",
+				"excerpt": "In July our village is full of surfers. In January it is quiet."
+			}
+		]
 	},
 	{
 		"id": "e6-travel-leaflet",
@@ -254,41 +334,12 @@
 			"visitscotland",
 			"wiki-edinburgh"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Deine Tante möchte um 16:15 Uhr noch schnell in Edinburgh Castle hinein. Was sagst du ihr auf Deutsch?",
-			"answer": "Das klappt leider nicht mehr, denn der letzte Einlass ist schon um 16:00 Uhr, auch wenn die Burg bis 17:00 Uhr geöffnet hat.",
-			"wrong": [
-				"Kein Problem, sie darf bis 17:00 Uhr jederzeit hineingehen.",
-				"Die Burg öffnet nachmittags erst um 16:00 Uhr."
-			],
-			"explanation": "last entry 4:00 p.m. bedeutet letzter Einlass um 16:00 Uhr; um 16:15 Uhr kommt man nicht mehr hinein."
-		},
-		"takeaway": "Bei der schriftlichen Sprachmittlung überträgst du nur relevante Kernaussagen und genaue Details (Zeiten, Preise, Hinweise) sinngemäß in gutes Deutsch; Wortfamilien (help → helpful) helfen beim Verstehen.",
-		"practice": [
-			{
-				"prompt": "Look at the word 'waterproof' (water + proof): Was bedeutet 'waterproof jacket' sinngemäß auf Deutsch? ___ Jacke (ein deutsches Adjektiv)",
-				"answers": [
-					"wasserdichte",
-					"regenfest",
-					"regenfeste",
-					"wasserdicht"
-				],
-				"feedback": "Aus water + proof erschließt man leicht wasserdicht."
-			},
-			{
-				"prompt": "When does the Highland Scenic Train leave Edinburgh Waverley? At ___ (Uhrzeit aus dem Text)",
-				"answers": [
-					"10:25"
-				],
-				"feedback": "Der Zug fährt um 10:25 Uhr ab."
-			}
-		],
+		"takeaway": "Bei der schriftlichen Sprachmittlung überträgst du nur relevante Kernaussagen und genaue Details (Zeiten, Preise, Hinweise) sinngemäß in gutes Deutsch; Wortfamilien (*help → helpful*) helfen beim Verstehen.",
 		"tasks": {
 			"1": {
 				"language": "de",
 				"prompt": "Mittle die wichtigsten Informationen zu Edinburgh Castle (Öffnungszeiten, letzter Einlass, Preise für Kinder und Audioguide) in vier klaren deutschen Sätzen für deine Eltern.",
-				"model": "Edinburgh Castle hat täglich von 9:30 bis 17:00 Uhr geöffnet, allerdings ist der letzte Einlass bereits um 16:00 Uhr. Kinder unter 7 Jahren haben freien Eintritt, und Kinder zwischen 7 und 15 Jahren bekommen ein ermäßigtes Ticket. Vor Ort gibt es auch Audioguides auf Deutsch. Wegen des Windes oben auf dem Felsen empfiehlt sich eine wasserdichte Jacke.",
+				"model": "Im Übungsbeispiel hat Edinburgh Castle täglich von 9:30 bis 17:00 Uhr geöffnet, allerdings ist der letzte Einlass bereits um 16:00 Uhr. Kinder unter 7 Jahren haben freien Eintritt, und Kinder zwischen 7 und 15 Jahren bekommen ein ermäßigtes Ticket. Vor Ort gibt es auch Audioguides auf Deutsch. Wegen des Windes oben auf dem Felsen empfiehlt sich eine wasserdichte Jacke.",
 				"criteria": [
 					"Ich gebe Öffnungszeiten und letzten Einlass richtig wieder.",
 					"Ich nenne beide Altersregeln und das deutsche Audioguide-Angebot.",
@@ -297,57 +348,125 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Dein Onkel möchte mit seinem Fahrrad im Highland Scenic Train mitfahren und um 10:20 Uhr spontan am Bahnhof ein Ticket kaufen. Schreibe eine deutsche Nachricht mit den passenden Hinweisen und erkläre kurz, wie dir die Wortfamilie bei 'reduced' oder 'available' hilft.",
-				"model": "Lieber Onkel, der Zug fährt um 10:25 Uhr ab Edinburgh Waverley, aber Fahrradstellplätze müssen laut Webseite im Voraus reserviert werden — spontan um 10:20 Uhr reicht das also wahrscheinlich nicht. Beim Verstehen helfen Wortfamilien: reduced erinnert an reduzieren/ermäßigt, available passt zu verfügbar (z. B. Audioguides).",
+				"prompt": "Dein Onkel möchte mit seinem Fahrrad im Highland Scenic Train mitfahren und um 10:20 Uhr spontan am Bahnhof ein Ticket kaufen. Schreibe eine deutsche Nachricht mit den passenden Hinweisen und erkläre kurz, wie dir die Wortfamilie bei ‘*reduced*’ oder ‘*available*’ hilft.",
+				"model": "Lieber Onkel, der Zug fährt um 10:25 Uhr ab Edinburgh Waverley, aber Fahrradstellplätze müssen laut Webseite im Voraus reserviert werden — spontan um 10:20 Uhr reicht das also wahrscheinlich nicht. Beim Verstehen helfen Wortfamilien: reduced erinnert an reduzieren/ermäßigt, available passt zu verfügbar (z. B. Audioguides).",
 				"criteria": [
 					"Ich warne vor dem spontanen Fahrradtransport ohne Vorabbuchung.",
-					"Ich nenne die genaue Abfahrtszeit 10:25 Uhr.",
+					"Ich nenne die genaue Abfahrtszeit 10:25 Uhr.",
 					"Ich zeige an einem Beispiel, wie Wortfamilien beim Erschließen helfen."
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Letzter Einlass",
-					"before": "last entry 4:00 p.m. bedeutet auf Deutsch:",
-					"after": "",
-					"options": [
-						"Letzter Einlass um 16:00 Uhr",
-						"Erster Einlass um 16:00 Uhr",
-						"Eintritt ab 16:00 Uhr kostenlos"
-					],
-					"answer": "Letzter Einlass um 16:00 Uhr",
-					"explanation": "p.m. steht für Nachmittag; last entry ist der späteste Zeitpunkt für den Eintritt."
-				},
-				{
-					"label": "Wortfamilie nutzen",
-					"before": "Aus 'reduce' erschließt du 'reduced ticket' als:",
-					"after": "",
-					"options": [
-						"ermäßigte Eintrittskarte",
-						"doppelt so teure Karte",
-						"abgelaufene Fahrkarte"
-					],
-					"answer": "ermäßigte Eintrittskarte",
-					"explanation": "reduce / reduzieren führt direkt zu ermäßigt."
-				},
-				{
-					"label": "Wichtige Einschränkung",
-					"before": "bike racks must be booked in advance heißt:",
-					"after": "",
-					"options": [
-						"Fahrradplätze vorab reservieren",
-						"Fahrräder sind im Zug verboten",
-						"Fahrräder fahren immer gratis mit"
-					],
-					"answer": "Fahrradplätze vorab reservieren",
-					"explanation": "in advance bedeutet im Voraus."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Reisetipps vermitteln",
+			"frames": [
+				{
+					"icon": "castle",
+					"term": "last entry",
+					"label": "letzter Einlass",
+					"text": "*Last entry 4:00 p.m.* heißt im erfundenen Reiseführer letzter Einlass um 16:00 Uhr. Die Burg schließt erst um 17:00 Uhr."
+				},
+				{
+					"icon": "ticket",
+					"term": "reduced ticket",
+					"label": "ermäßigte Karte",
+					"text": "*Reduce* heißt verringern. *Reduced* gehört zur gleichen Wortfamilie. Die ermäßigte Karte gilt im Beispiel für 7- bis 15-Jährige."
+				},
+				{
+					"icon": "bike",
+					"term": "book in advance",
+					"label": "vorab reservieren",
+					"text": "*Bike racks must be booked in advance.* Sag auf Deutsch, dass man Fahrradplätze vorher reservieren muss."
+				}
+			],
+			"mark": {
+				"prompt": "Was musst du laut Hinweis reservieren? *Book wheelchair spaces and bike racks in advance.*",
+				"segments": [
+					"wheelchair spaces",
+					"audio guides",
+					"bike racks",
+					"jackets"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Welche Stellplätze nennt der Hinweis?"
+			},
+			"talk": {
+				"question": "*My bike is coming too. What should I do?*",
+				"answer": "Book a space before the trip.",
+				"wrong": [
+					"Just arrive with your bike.",
+					"Book a German audio guide."
+				],
+				"tip": "*In advance* heißt im Voraus."
+			},
+			"find": {
+				"prompt": "Was braucht im Zug einen eigenen Stellplatz?",
+				"icon": "bike"
+			}
+		},
+		"quiz": {
+			"question": "Wann schließt die Burg laut Übungsflyer?",
+			"answer": "~17:00 Uhr",
+			"wrong": [
+				"~16:00 Uhr",
+				"~09:30 Uhr"
+			],
+			"tip": "Trenne Öffnungszeit und Einlass.",
+			"excerpt": "Open daily 9:30 a.m. – 5:00 p.m. Last entry 4:00 p.m.",
+			"explanation": "Die Burg schließt um 17:00 Uhr. Letzter Einlass ist schon um 16:00 Uhr."
+		},
+		"practice": [
+			{
+				"question": "*Bring a __ jacket.* (wasserdicht, Wort im Flyer)",
+				"answers": [
+					"waterproof"
+				],
+				"tip": "Das Wort beginnt mit Wasser.",
+				"excerpt": "Bring a waterproof jacket."
+			},
+			{
+				"question": "*Highland Scenic Train* (Abfahrt als Ziffern mit Doppelpunkt)",
+				"answers": [
+					"10:25"
+				],
+				"tip": "Lies den Eintrag bei *Edinburgh Waverley*.",
+				"excerpt": "Departs Edinburgh Waverley at 10:25."
+			},
+			{
+				"question": "*Audio guides are available in __.* (Sprache)",
+				"answers": [
+					"German"
+				],
+				"tip": "Die Sprache der Reisegruppe ist Deutsch.",
+				"excerpt": "Audio guides are available in German."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Wie erklärst du einem Kind von sechs und einem von zwölf den Preis im Beispiel?",
+				"answer": "~Frei mit sechs, ermäßigt mit zwölf.",
+				"wrong": [
+					"~Beide bekommen ermäßigte Karten.",
+					"~Frei mit zwölf, voller Preis mit sechs."
+				],
+				"tip": "Prüfe die Altersgrenze für freien Eintritt.",
+				"excerpt": "Children aged 7–15 get a reduced ticket. Under 7s enter free."
+			},
+			{
+				"question": "Die Familie kommt um 16:10 Uhr. Was sagst du?",
+				"answer": "~Noch geöffnet, Einlass vorbei.",
+				"wrong": [
+					"~Schon geschlossen, morgen wieder.",
+					"~Einlass möglich bis zum Schließen."
+				],
+				"tip": "Unterscheide die beiden Zeiten am Nachmittag.",
+				"excerpt": "Open until 5:00 p.m. Last entry 4:00 p.m."
+			}
+		]
 	}
 ]

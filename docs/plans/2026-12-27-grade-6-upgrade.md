@@ -1,7 +1,7 @@
 # Klasse 6: ein Level und neues Niveau
 
 **Stand:** 2026-12-27 · Grundlage: `main` bei `5374c741`
-**Status:** Rang 1 hat Thomas am 2026-12-27 gestartet („Ja, Geschichte“). Jedes weitere Paket beginnt erst auf sein Wort.
+**Status:** Rang 1 hat Thomas am 2026-12-27 gestartet („Ja, Geschichte“), Rang 2 danach („mit dem nächsten Lernpaket weitermachen“). Jedes weitere Paket beginnt erst auf sein Wort.
 **Auftrag (Thomas, 2026-12-27):** „Dann können wir weiter mit 6. Klasse machen. Level 2 entfernen und aufwerten.“
 
 ## 1. Ergebnis in Kürze
