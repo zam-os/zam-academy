@@ -171,22 +171,14 @@ function drawPlace(host: RoundHost, round: PlaceRound, state: PlaceState): void 
 }
 
 /* ---------- mark: find places in a text or on a note ---------- */
-/** A letter and the gap behind it; a space behind the letter ends the word. */
-function cutHtml(letter: string, index: number, marked: boolean): string {
-	const last = letter.endsWith(" ");
-	return `<b class="letter">${esc(letter.trim())}</b>${last ? '<span class="word-end"></span>' : `<button type="button" class="cut-gap ${marked ? "marked" : ""}" data-segment="${index}" aria-label="Nach ${esc(letter)} trennen">${marked ? "-" : ""}</button>`}`;
-}
 function drawMark(host: RoundHost, round: MarkRound, state: MarkState): void {
 	const { body } = host;
 	const done = roundDone(round, state);
-	const cut = round.layout === "cut";
 	body.innerHTML = `<div class="sheet ${round.layout}">${round.segments
 		.map((segment, i) =>
-			cut
-				? cutHtml(segment.text, i, state.marked.includes(i))
-				: `<button type="button" class="segment ${state.marked.includes(i) ? "marked" : ""}" data-segment="${i}" ${state.marked.includes(i) ? 'aria-label="Gefunden: ' + esc(segment.text) + '"' : ""}>${esc(segment.text)}</button>`,
+			`<button type="button" class="segment ${state.marked.includes(i) ? "marked" : ""}" data-segment="${i}" ${state.marked.includes(i) ? 'aria-label="Gefunden: ' + esc(segment.text) + '"' : ""}>${esc(segment.text)}</button>`,
 		)
-		.join(cut ? "" : " ")}</div><p class="tally" aria-hidden="true">${Array.from({ length: round.need }, (_, i) => `<i class="${i < state.marked.length ? "on" : ""}"></i>`).join("")}</p>`;
+		.join(" ")}</div><p class="tally" aria-hidden="true">${Array.from({ length: round.need }, (_, i) => `<i class="${i < state.marked.length ? "on" : ""}"></i>`).join("")}</p>`;
 	for (const button of all(body, "[data-segment]"))
 		button.addEventListener("click", () => {
 			const index = Number(button.dataset.segment);

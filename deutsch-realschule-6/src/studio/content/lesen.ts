@@ -258,11 +258,11 @@ const kernaussagen: StudioLesson = {
 		),
 		mixer(
 			"Kurz und trotzdem richtig",
-			"Welche Notiz ist knapp und lässt nichts Wichtiges aus?",
+			"Welche Notiz ist kurz und vollständig?",
 			null,
 			[
 				[
-					"„Kinder unter zehn Jahren dürfen nur mit einem Erwachsenen klettern.“",
+					"„Kinder unter zehn klettern nur mit einem Erwachsenen.“",
 					[
 						["Kinder: nur mit Erwachsenen", "Gilt das auch für eine Zwölfjährige? Das Alter fehlt."],
 						["unter 10: nur mit Erwachsenen", "Alter und Bedingung stehen noch da.", true],
@@ -314,9 +314,9 @@ const kernaussagen: StudioLesson = {
 			"„Seit September sind Handys im Unterricht verboten. Die Noten sind besser geworden. Warum, weiß noch niemand.“\nJemand notiert: „Handyverbot → bessere Noten“. Was stört daran?",
 			"Der Pfeil sieht nach einer Ursache aus, aber der Text lässt den Grund offen.",
 			[
-				"Die Notiz ist zu kurz, denn es fehlen die ganzen Sätze.",
-				"Der Pfeil müsste andersherum zeigen, von den Noten zum Verbot.",
-				"Der Monat September fehlt, ohne ihn versteht man nichts.",
+				"Die Notiz ist zu kurz, es fehlen ganze Sätze.",
+				"Der Pfeil müsste andersherum zeigen, zum Verbot.",
+				"Der September fehlt, ohne ihn versteht man nichts.",
 			],
 			"Zwei Dinge geschehen nacheinander. Ob das eine das andere verursacht, weiß laut Text niemand. Ein Pfeil ohne Beschriftung behauptet hier zu viel.",
 			"Lies den Pfeil einmal als „dann“ und einmal als „deshalb“. Was davon steht im Text?",
@@ -414,13 +414,13 @@ const sagen: StudioLesson = {
 		),
 		mixer(
 			"Erfinde eine Heimatsage",
-			"Im Bild liegt ein seltsamer See. Wähle die Sätze, die eine Heimatsage daraus machen.",
+			"Mach aus dem seltsamen See eine Heimatsage.",
 			["m0", "m1", "m2", "m3"],
 			[
 				[
 					"Der Anfang:",
 					[
-						["Es war einmal ein See in einem fernen Land.", "So fängt ein Märchen an. Eine Heimatsage nennt den Ort."],
+						["Es war einmal ein See in fernem Land.", "So fängt ein Märchen an. Eine Heimatsage nennt den Ort."],
 						["Bei Moorbach liegt ein See, der wie ein Fuß aussieht.", "Ein bestimmter Ort mit einer Besonderheit.", true],
 						["Irgendwo gab es irgendwann Wasser.", "Welcher Ort soll das sein?"],
 					],
@@ -577,14 +577,14 @@ const schwank: StudioLesson = {
 		),
 		mixer(
 			"Beim Wort genommen",
-			"Schreib drei Pointen: Wähle, was jemand tut, der alles wörtlich nimmt.",
+			"Was tut jemand, der alles wörtlich nimmt?",
 			null,
 			[
 				[
 					"„Nehmen Sie bitte Platz!“, sagt Frau Kaya. Der Besucher …",
 					[
 						["setzt sich auf den Stuhl.", "So war es gemeint. Dann lacht aber niemand."],
-						["klemmt sich den Stuhl unter den Arm und geht.", "Er „nimmt“ den Platz wirklich mit.", true],
+						["trägt den Stuhl hinaus.", "Er „nimmt“ den Platz wirklich mit.", true],
 						["fragt nach der Uhrzeit.", "Das hat mit dem Satz nichts zu tun."],
 					],
 				],
@@ -717,7 +717,7 @@ const figuren: StudioLesson = {
 				["Sami dreht einen Stein um.", "seen", "Das tut Sami. Es steht so da, nur nicht wörtlich."],
 				["Der Stein landet in Samis Tasche.", "seen", "Das wird erzählt, hier in deinen Worten."],
 				["„Den kenne ich“", "quote", "Vergleiche die Wörter und die Anführungszeichen."],
-				["„Schnell steckte er ihn ein“", "quote", "Wort für Wort aus dem Text."],
+				["„Schnell steckte er ihn ein“", "quote", "Vergleiche Wort für Wort: Genau so steht es im Text. Auch Erzähltes kannst du zitieren."],
 				["Den Fund will Sami wohl für sich behalten.", "sense", "„Wohl“ verrät: Hier schließt jemand etwas."],
 				["Der Stein scheint eine Erinnerung zu wecken.", "sense", "Davon steht nichts da. Es ist ein Gedanke zum Text."],
 			],
@@ -1796,7 +1796,7 @@ const medienfunktionen: StudioLesson = {
 			[0, 0, 0],
 			(s) => {
 				const on = ["unterhält", "informiert", "verbindet Leute"].filter((_, i) => s[i] > 0);
-				return on.length ? `Dieses Angebot ${on.join(" und ")}.` : "Alle Geräte stehen auf null.";
+				return on.length ? `Dieses Angebot ${on.join(" und ")}.` : "Noch schlägt kein Gerät aus.";
 			},
 			[
 				["Der Wetterbericht im Radio", (s) => s[1] === 2 && s[0] < 2 && s[2] === 0, "Der Sprecher will dir etwas mitteilen. Antworten kannst du ihm nicht."],
@@ -1811,10 +1811,10 @@ const medienfunktionen: StudioLesson = {
 			"Samis Nachmittag",
 			"Sami hat vier Ziele. Welches Medium hilft ihm jeweils?",
 			[
-				["pool", "wissen, ob das Freibad heute offen ist", "fact"],
-				["train", "auf der Zugfahrt lachen", "time"],
-				["cousin", "der Cousine in Ankara vom Turnier erzählen", "place"],
-				["wolf", "für das Referat nachlesen, was Wölfe fressen", "middle"],
+				["pool", "Ist das Freibad offen?", "fact"],
+				["train", "im Zug lachen", "time"],
+				["cousin", "der Cousine vom Turnier erzählen", "place"],
+				["wolf", "Was fressen Wölfe? (Referat)", "middle"],
 			],
 			[
 				["Internetseite des Freibads", "pool", "Wer weiß am sichersten, was heute gilt?"],
@@ -1957,14 +1957,14 @@ const medienkritik: StudioLesson = {
 		),
 		mixer(
 			"Vom Geschmack zum Urteil",
-			"Drei Kinder waren im Kino. Such zu jedem Ausruf die begründete Fassung.",
+			"Such zu jedem Ausruf die begründete Fassung.",
 			null,
 			[
 				[
 					"„Voll langweilig!“",
 					[
-						["Der Film ist wirklich sehr, sehr langweilig.", "Das ist derselbe Ausruf, nur länger."],
-						["Zwanzig Minuten lang reparieren die beiden stumm ihr Floß.", "Jetzt weiß man, woran es liegt.", true],
+						["Der Film ist wirklich sehr langweilig.", "Das ist derselbe Ausruf, nur länger."],
+						["Zwanzig Minuten lang reparieren beide stumm ihr Floß.", "Jetzt weiß man, woran es liegt.", true],
 						["Im Kino war es warm.", "Das sagt etwas über den Saal, nicht über den Film."],
 					],
 				],

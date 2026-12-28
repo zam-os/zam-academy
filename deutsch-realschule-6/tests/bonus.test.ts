@@ -231,9 +231,15 @@ describe("the answers, worked out again from the words", () => {
 		const before = words(quoted(t.question)[0]);
 		for (const right of t.accept) {
 			const after = words(right);
+			// "räumt … ein" and "stellt … zurück" bring their second part along.
+			if (after.length > before.length) expect(["ein", "zurück"]).toContain(after.pop());
 			expect(after).toHaveLength(before.length);
 			expect(before.filter((word, i) => word !== after[i])).toEqual(["tut"]);
 		}
+		for (const verb of ["stellt", "legt", "schiebt", "steckt", "räumt", "bringt", "packt", "setzt"])
+			expect(solves(t, `Nuri ${verb} das Buch ins Regal.`), verb).toBe(true);
+		for (const verb of ["tut", "macht", "stellte"])
+			expect(solves(t, `Nuri ${verb} das Buch ins Regal.`), verb).toBe(false);
 	});
 	it("d6-satzverknuepfung: puts the verb to the end and in front of the comma", () => {
 		const t = task<WriteTask>("d6-satzverknuepfung/cold", "write");
@@ -349,7 +355,7 @@ const TAPPED: Record<string, string[]> = {
 	"d6-aktiv-passiv/kettle": ["wurde", "wird"],
 	"d6-objekte/photo": ["Tante", "Foto"],
 	"d6-adverbiale/tinka": ["Aus der", "Morgen", "lautlos"],
-	"d6-relativsaetze/gull": ["dem ich", "Fischkopf"],
+	"d6-relativsaetze/gull": ["dem ich", "Schnabel"],
 	"d6-das-dass/rain": ["regnet", "gehst"],
 	"d6-nominalisierung/good": ["daran", "alles"],
 	"d6-schreibstrategien/pea": ["Er_se", "a_ und"],

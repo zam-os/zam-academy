@@ -94,19 +94,6 @@ export const mark = (
 	done,
 });
 
-/** "Kat-ze": each letter becomes a segment, the hyphen marks the right gap. */
-export function cuts(words: [word: string, right: string, wrong: string][]): SegmentRow[] {
-	return words.flatMap(([word, right, wrong]) => {
-		const parts = [...word];
-		return parts.flatMap((letter, i): SegmentRow[] => {
-			if (letter === "-") return [];
-			if (i === parts.length - 1)
-				return [[`${letter} `, "Hier ist das Wort zu Ende."]];
-			return parts[i + 1] === "-" ? [[letter, right, true]] : [[letter, wrong]];
-		});
-	});
-}
-
 type OptionRow = [text: string, hint: string, strong?: true];
 type LineRow = [before: string, options: OptionRow[], after?: string];
 export const mixer = (
