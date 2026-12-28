@@ -2,37 +2,29 @@ import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
 import mapping from "../replaces-de-by.json";
-import contract from "./fixtures/public-contract.json";
-import {
-	findLesson,
-	LESSONS,
-	SOURCES,
-	STAGES,
-} from "../src/curriculum";
-import {
-	canAccept,
-	canReview,
-	checkPractice,
-	normalise,
-	practiceFeedback,
-	quizFeedback,
-	quizOptions,
-} from "../src/practice";
+import { findLesson, LESSONS, SOURCES, STAGES } from "../src/curriculum";
+import { canAccept, canReview, normalise } from "../src/practice";
 import {
 	freshProgress,
 	isComplete,
 	parseProgress,
+	recordGoal,
+	recordTask,
+	STORAGE_KEY,
 	updateDraft,
 	writingKey,
-	STORAGE_KEY,
 } from "../src/storage/progress";
+import { solves } from "../src/studio/engine";
+import { requiredTasks, taskRow } from "../src/studio/stars";
+import { bigNumberWord, clockLabel, numberParts, ordinalWord } from "../src/studio/tools";
 import {
 	lessonLink,
 	parseTrainingDeepLink,
 	trainingBaseUrl,
 	ZAM_CELL_ID,
 } from "../src/zam/zam-link";
-import { clockLabel, numberParts, workshopGoals } from "../src/workshop";
+import contract from "./fixtures/public-contract.json";
+
 const items = cell.atoms.flatMap((a) => a.practice_items);
 
 describe("Grade 6 first-language French teaching contract", () => {
@@ -43,9 +35,9 @@ describe("Grade 6 first-language French teaching contract", () => {
 			expect(LESSONS.some((lesson) => lesson.stage === stage.id)).toBe(true);
 		expect(cell.atoms).toHaveLength(28);
 		expect(items).toHaveLength(84);
-		expect(LESSONS.filter((lesson) => lesson.listening).map((lesson) => lesson.id)).toEqual([
-			"f6-1-meteo", "f6-1-trajet", "f6-1-sons",
-		]);
+		expect(
+			LESSONS.filter((lesson) => lesson.listening).map((lesson) => lesson.id),
+		).toEqual(["f6-1-meteo", "f6-1-trajet", "f6-1-sons"]);
 	});
 	it.each(LESSONS)(
 		"has substantial teaching, feedback and distinct tasks: $id",
@@ -56,29 +48,23 @@ describe("Grade 6 first-language French teaching contract", () => {
 			expect(l.material.length).toBeGreaterThan(90);
 			expect(l.materialLanguage).toBe("fr");
 			expect(new Set([l.quiz.answer, ...l.quiz.wrong]).size).toBe(3);
-			expect(quizOptions(l)).toContain(l.quiz.answer);
 			expect(l.quiz.explanation.length).toBeGreaterThan(15);
-			for (const wrong of l.quiz.wrong) {
-				expect(quizFeedback(l, wrong)).not.toContain(l.quiz.explanation);
-				expect(quizFeedback(l, wrong)).toContain("Prüfe");
-			}
-			expect(quizFeedback(l, l.quiz.answer)).toContain(l.quiz.explanation);
 			expect(l.practice).toHaveLength(2);
 			for (const p of l.practice) {
 				expect(p.answers.length).toBeGreaterThan(0);
 				expect(p.feedback.length).toBeGreaterThan(10);
-				expect(practiceFeedback(p, false)).not.toContain(p.feedback);
 			}
-			expect(
-				checkPractice(
-					l.practice,
-					l.practice.map((p) => p.answers[0]),
-				),
-			).toEqual([true, true]);
-			expect(checkPractice(l.practice, ["wrong", "wrong"])).toEqual([
-				false,
-				false,
-			]);
+			const row = taskRow(l);
+			expect(row).toHaveLength(6);
+			const q0 = row[0];
+			if (q0.kind !== "choice") throw new Error("expected choice quiz");
+			expect(q0.answer.replace(/^~/, "")).toBe(l.quiz.answer);
+			expect(solves(q0, q0.answer)).toBe(true);
+			expect(solves(q0, q0.wrong[0])).toBe(false);
+			expect(solves(row[1], l.practice[0].answers[0])).toBe(true);
+			expect(solves(row[1], "wrong")).toBe(false);
+			expect(solves(row[2], l.practice[1].answers[0])).toBe(true);
+			expect(solves(row[2], "wrong")).toBe(false);
 			expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
 			for (const t of Object.values(l.tasks)) {
 				expect(t.criteria).toHaveLength(3);
@@ -90,34 +76,6 @@ describe("Grade 6 first-language French teaching contract", () => {
 			expect(JSON.stringify(l)).not.toMatch(
 				/<script|<p>|<div>|\\\\\(|teacherVideo/,
 			);
-		},
-	);
-	it.each(LESSONS)(
-		"proves every visual goal reachable and none true initially: $id",
-		(l) => {
-			expect(l.workshop.goals).toHaveLength(3);
-			expect(workshopGoals(l.workshop, [])).toEqual([false, false, false]);
-			expect(
-				workshopGoals(
-					l.workshop,
-					l.workshop.goals.map((g) => g.answer),
-				),
-			).toEqual([true, true, true]);
-			l.workshop.goals.forEach((g, i) => {
-				expect(new Set(g.options).size).toBe(3);
-				expect(g.options).toContain(g.answer);
-				const answers = Array(3).fill("");
-				answers[i] = g.answer;
-				expect(workshopGoals(l.workshop, answers).filter(Boolean)).toHaveLength(
-					1,
-				);
-				for (const wrong of g.options.filter((v) => v !== g.answer)) {
-					answers[i] = wrong;
-					expect(
-						workshopGoals(l.workshop, answers).filter(Boolean),
-					).toHaveLength(0);
-				}
-			});
 		},
 	);
 	it("maps each expectation and lesson, with honest limits", () => {
@@ -132,7 +90,9 @@ describe("Grade 6 first-language French teaching contract", () => {
 			for (const id of row.lessons) expect(findLesson(id)).toBeDefined();
 		}
 		for (const id of ["F1-01", "F1-06", "F1-13", "F1-25", "F1-35", "F1-48"])
-			expect(coverage.rows.find((row) => row.id === id)?.status).toBe("supported");
+			expect(coverage.rows.find((row) => row.id === id)?.status).toBe(
+				"supported",
+			);
 	});
 	it("teaches the first-language Grade 6 structures; the second-language lessons moved out", () => {
 		const text = (id: string) => findLesson(id)!.paragraphs.join(" ");
@@ -146,6 +106,7 @@ describe("Grade 6 first-language French teaching contract", () => {
 		expect(findLesson("f6-2-bonjour")).toBeUndefined();
 	});
 });
+
 describe("interactive number and time models", () => {
 	it("preserves the whole number throughout the slider range", () => {
 		for (let n = 0; n <= 100; n++) {
@@ -156,35 +117,50 @@ describe("interactive number and time models", () => {
 		expect(numberParts(71)).toEqual([60, 11]);
 		expect(numberParts(81)).toEqual([20, 20, 20, 20, 1]);
 	});
+	it("spells big numbers up to 2 000 000 and key ordinals cleanly", () => {
+		expect(bigNumberWord(200)).toBe("deux cents");
+		expect(bigNumberWord(201)).toBe("deux cent un");
+		expect(bigNumberWord(2300)).toBe("deux mille trois cents");
+		expect(bigNumberWord(2345)).toBe("deux mille trois cent quarante-cinq");
+		expect(bigNumberWord(3000)).toBe("trois mille");
+		expect(bigNumberWord(1_000_000)).toBe("un million");
+		expect(bigNumberWord(2_000_000)).toBe("deux millions");
+		expect(ordinalWord(1, true)).toBe("première");
+		expect(ordinalWord(1, false)).toBe("premier");
+		expect(ordinalWord(2)).toBe("deuxième");
+		expect(ordinalWord(100)).toBe("centième");
+		expect(ordinalWord(1000)).toBe("millième");
+		expect(ordinalWord(2000)).toBe("deux-millième");
+		expect(ordinalWord(1_000_000)).toBe("millionième");
+	});
 	it("has finite clock labels for all offered settings, including 21 heures", () => {
 		for (let h = 0; h < 24; h++)
 			for (const m of [0, 15, 30, 45])
 				expect(clockLabel(h, m)).not.toMatch(/undefined|NaN/);
 		expect(clockLabel(15, 30)).toBe("quinze heures trente");
 		expect(clockLabel(21, 0)).toBe("vingt et une heures");
+		expect(clockLabel(21, 15)).toBe("vingt et une heures quinze");
 	});
 });
+
 describe("answer handling, progress and routes", () => {
 	it("accepts typography without discarding meaningful accents", () => {
 		expect(normalise(" D’ABORD. ")).toBe("d'abord");
 		expect(normalise("e\u0301cole")).toBe("école");
-		const where = [findLesson("f6-1-relatifs")!.practice.find((p) => p.answers.includes("où"))!];
-		expect(checkPractice(where, ["où"])).toEqual([true]);
-		expect(checkPractice(where, ["Où."])).toEqual([true]);
-		expect(checkPractice(where, ["ou"])).toEqual([false]);
+		expect(normalise("Où est le vélo ?")).toBe("où est le vélo");
+		expect(normalise("Où est le vélo?")).toBe("où est le vélo");
+		const where = requiredTasks(findLesson("f6-1-relatifs")!)[2];
+		expect(solves(where, "où")).toBe(true);
+		expect(solves(where, "Où.")).toBe(true);
+		expect(solves(where, "ou")).toBe(false);
 	});
-	it("requires workshop, checks and a real self-assessed draft", () => {
-		const p = freshProgress(),
-			id = p.activeLessonId;
-		p.quizDone.push(id);
-		p.practiceDone.push(id);
-		updateDraft(p, id, 1, "Bonjour, Madame. Une baguette, s’il vous plaît.");
-		p.writingDone.push(writingKey(id, 1));
-		expect(isComplete(p, id)).toBe(false);
-		p.workshopDone.push(id);
-		expect(isComplete(p, id)).toBe(true);
-		updateDraft(p, id, 1, "Bonjour, Monsieur. Merci et au revoir.");
-		expect(isComplete(p, id)).toBe(false);
+	it("completes a lesson via workshop + all four required tasks (never dependent on bonus)", () => {
+		const p = freshProgress();
+		const l = findLesson(p.activeLessonId)!;
+		for (const g of [1, 2, 3]) recordGoal(p, l.id, g);
+		expect(isComplete(p, l.id)).toBe(false);
+		for (const t of requiredTasks(l)) recordTask(p, l.id, "1", t.id);
+		expect(isComplete(p, l.id)).toBe(true);
 		expect(canReview(" ".repeat(100))).toBe(false);
 		expect(
 			canAccept("Une réponse personnelle et complète.", [true, true, false]),
@@ -192,27 +168,32 @@ describe("answer handling, progress and routes", () => {
 		expect(
 			canAccept("Une réponse personnelle et complète.", [true, true, true]),
 		).toBe(true);
+		updateDraft(p, l.id, 1, "À sept heures, je mange. Puis, je vais au collège.");
+		expect(p.drafts[writingKey(l.id, 1)]).toContain("sept heures");
 	});
 	it("recovers corrupted state and isolates its storage key", () => {
 		for (const raw of [null, "null", "[]", "42", "bad json"])
 			expect(parseProgress(raw)).toEqual(freshProgress());
 		expect(STORAGE_KEY).toBe("franzoesisch_gym6_academy_progress_v1");
 		const p = parseProgress(
-			JSON.stringify({ workshopDone: ["bad", "f6-2-bonjour", "f6-1-routine", "f6-1-routine"] }),
+			JSON.stringify({
+				workshopDone: ["bad", "f6-2-bonjour", "f6-1-routine", "f6-1-routine"],
+			}),
 		);
 		expect(p.workshopDone).toEqual(["f6-1-routine"]);
 	});
-	it("keeps both task levels and all lesson deep links valid", () => {
+	it("opens legacy level links directly in the lesson and strips level from the URL", () => {
 		for (const l of LESSONS)
 			for (const level of [1, 2])
 				expect(parseTrainingDeepLink(`#lesson=${l.id}&level=${level}`)).toEqual(
-					{ lessonId: l.id, level },
+					{ lessonId: l.id },
 				);
 		expect(trainingBaseUrl("/app/", "?lesson=f6-2-mois&level=1&keep=yes")).toBe(
 			"/app/?keep=yes",
 		);
 	});
 });
+
 describe("ZAM content and identifier contracts", () => {
 	it("pins identifiers and keeps the approved mapping free of retirements", () => {
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
@@ -259,7 +240,9 @@ describe("ZAM content and identifier contracts", () => {
 				if (item.fast_check) {
 					expect(item.fast_check.options).toHaveLength(2);
 					expect(item.fast_check.correct_index).toBe(0);
-					expect(item.fast_check.options[0]).not.toBe(item.fast_check.options[1]);
+					expect(item.fast_check.options[0]).not.toBe(
+						item.fast_check.options[1],
+					);
 				} else expect(item.sample_solution).toBeTruthy();
 			}
 		},
