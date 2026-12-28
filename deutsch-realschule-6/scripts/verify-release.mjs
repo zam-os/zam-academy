@@ -10,13 +10,14 @@ const zip = join(root, "release", `${name}-offline.zip`);
 const html = readFileSync(join(root, "dist/index.html"));
 assert.deepEqual(
 	execFileSync("unzip", ["-p", zip, `${name}/${name}.html`], {
-		maxBuffer: html.length + 1024,
+		// Bundled audio can exceed Node's default 1 MiB stdout buffer.
+		maxBuffer: html.length + 64 * 1024,
 	}),
 	html,
 );
 assert.doesNotMatch(
 	html.toString(),
-	/<script[^>]+src\s*=|<link[^>]+rel=["']stylesheet["']|@import\s|<img[^>]+src=["']https?:/i,
+	/<script[^>]+src\s*=|<link[^>]+rel=["']stylesheet["']|@import\s|<(?:img|audio|video|source)[^>]+src=["']https?:/i,
 );
 const entries = execFileSync("unzip", ["-Z1", zip], { encoding: "utf8" })
 	.trim()

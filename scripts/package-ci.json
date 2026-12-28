@@ -56,7 +56,7 @@
   "deutsch-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "deutsch-realschule-10": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "deutsch-realschule-5": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
-  "deutsch-realschule-6": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
+  "deutsch-realschule-6": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"], "dependsOn": ["deutsch-realschule-5"]},
   "deutsch-realschule-7": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "deutsch-realschule-9": {"cellChecks": ["validate-migration"]},
