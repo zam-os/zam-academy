@@ -532,8 +532,8 @@ describe("stars and stored progress", () => {
 			expect(stored(["Nein", "Nein"])).toEqual(["", ""]);
 		}
 	});
-	it("keeps every lesson finished that version 0.2 had finished", () => {
-		// The right answers of version 0.2, copied from its lessons.json.
+	it("keeps every lesson finished that version 0.3 had finished", () => {
+		// The right answers of version 0.3, copied from its lessons.json.
 		expect(Object.keys(former)).toEqual(LESSONS.map((l) => l.id));
 		for (const [id, cases] of Object.entries(former)) {
 			const lesson = lessonOf(id);

@@ -2122,11 +2122,11 @@
 		"lehrplan": "D5 LB 4.2",
 		"cases": [
 			{
-				"prompt": "„Dieses Heft gehört unserer Klasse.“ Welches Wort zeigt auf ein bestimmtes Heft?",
+				"prompt": "Zwei Hefte liegen da. Mira sagt: „Dieses gehört unserer Klasse.“ Welches Wort zeigt auf ein bestimmtes Heft?",
 				"options": ["Dieses", "unserer", "gehört"],
 				"answer": "Dieses",
 				"former": "Zugehörigkeit",
-				"feedback": "„Dieses“ ist ein Demonstrativpronomen. Es zeigt auf genau ein Heft. „Unserer“ sagt, wem es gehört."
+				"feedback": "„Dieses“ ist ein Demonstrativpronomen. Es zeigt auf genau eins der beiden Hefte. „Unserer“ zeigt Zugehörigkeit."
 			},
 			{
 				"prompt": "Welche Form passt: „Jo hilft …“ (Mira)?",

@@ -43,10 +43,10 @@ Level 2 for this; a bonus answer never completes a Level 2 that was only half
 done.
 
 In eight lessons one of the two cases only repeated the quick check, so version
-0.4 asks something new there. `former` in `src/curriculum/lessons.json` keeps
+0.5 asks something new there. `former` in `src/curriculum/lessons.json` keeps
 the earlier right answer: whoever had solved the old case does not solve the new
 one again. `tests/fixtures/former-answers.json` holds all right answers of
-version 0.3 for the test of this.
+version 0.4 for the test of this.
 
 | Folder | Content |
 | --- | --- |

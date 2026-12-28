@@ -1523,7 +1523,7 @@ const wortbedeutung: StudioLesson = {
 	],
 	tips: [
 		"„Anti“ heißt „gegen“. Welches Fachwort klingt so ähnlich?",
-		"„Haupt“ ist ein feierliches Wort. Welcher Satz klingt auch so?",
+		"Lies die drei Sätze laut. Welcher klingt nicht nach Alltag?",
 		"Woran hast du erkannt, wo Lea landet?",
 	],
 	slips: [
@@ -1611,7 +1611,6 @@ const satzklammer: StudioLesson = {
 				[c("time", "Heute", "Vorfeld"), c("verb", "hat"), c("subject", "Jonas"), c("verb", "abgeschrieben.")],
 				[c("subject", "Jonas", "Vorfeld"), c("verb", "hat"), c("time", "heute"), c("verb", "abgeschrieben.")],
 			],
-			leads: true,
 		},
 	],
 	rounds: [

@@ -677,7 +677,7 @@ describe("text rules", () => {
 		const leading = STUDIO.flatMap((s) =>
 			s.pieces.filter((p) => p.kind === "text" && p.leads),
 		);
-		expect(leading).toHaveLength(22);
+		expect(leading).toHaveLength(21);
 		for (const piece of leading)
 			expect(
 				piece.kind === "text" && (piece.chips?.length ?? 0),
@@ -791,8 +791,8 @@ describe("stars and stored progress", () => {
 			expect(stored(["Nein", "Nein"])).toEqual(["", ""]);
 		}
 	});
-	it("keeps every lesson finished that version 0.3 had finished", () => {
-		// The right answers of version 0.3, copied from its lessons.json.
+	it("keeps every lesson finished that version 0.4 had finished", () => {
+		// The right answers of version 0.4, copied from its lessons.json.
 		expect(Object.keys(former)).toEqual(LESSONS.map((l) => l.id));
 		for (const [id, cases] of Object.entries(former)) {
 			const lesson = lessonOf(id);

@@ -617,7 +617,7 @@ const pronomen: StudioLesson = {
 	],
 	tips: [
 		"Setz „Heft“ dahinter: … Heft.",
-		"Du zeigst beim Sprechen mit dem Finger auf das Heft. Bei welchem Wort?",
+		"Mira zeigt beim Sprechen mit dem Finger auf ein Heft. Bei welchem Wort?",
 		"Wem hilft Jo? Wen sieht Jo? Hier brauchst du „Wem?“.",
 	],
 	own: tap(

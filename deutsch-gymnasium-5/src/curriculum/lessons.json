@@ -1404,7 +1404,7 @@
 		"lehrplan": "D5 · 3.2, 1.2",
 		"cases": [
 			{
-				"prompt": "Zwei Kinder basteln nach deiner Anleitung. Bei beiden rutscht das Band wieder aus dem Loch. Welcher Satz fehlt?",
+				"prompt": "Ben schreibt: „Stanze oben ein Loch. Zieh das Band hindurch. Fertig!“ Beim Nachbasteln rutscht das Band wieder heraus. Welcher Satz fehlt bei Ben?",
 				"options": [
 					"„Such dir eine schöne Farbe aus.“",
 					"„Stanze das Loch ganz unten.“",
@@ -2104,7 +2104,7 @@
 		"lehrplan": "D5 · 4.2, 4.1, 3.1",
 		"cases": [
 			{
-				"prompt": "„Kopf“ und „Haupt“ sind Synonyme. Trotzdem passt „Haupt“ nur in einen dieser Sätze. In welchen?",
+				"prompt": "„Kopf“ und „Haupt“ sind Synonyme, aber „Haupt“ klingt feierlich. In welchem Satz passt es am besten?",
 				"options": [
 					"Aua, ich habe mir das Haupt gestoßen!",
 					"Der König neigte sein gekröntes Haupt.",
@@ -2112,7 +2112,7 @@
 				],
 				"answer": "Der König neigte sein gekröntes Haupt.",
 				"former": "Sie sind Antonyme.",
-				"feedback": "„Haupt“ klingt feierlich, so wie der Satz über den König. Im Alltag sagst du „Kopf“."
+				"feedback": "Der Satz über den König klingt so feierlich wie „Haupt“. Beim Stoßen und bei der Mütze geht es um den Alltag, da sagst du „Kopf“."
 			},
 			{
 				"prompt": "Was klärt die Bedeutung von „Bank“?",
