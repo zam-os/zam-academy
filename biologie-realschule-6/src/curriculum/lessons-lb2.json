@@ -10,7 +10,9 @@
 			"Beispiel: Zwei genetisch gleiche Stecklinge wachsen verschieden hoch, wenn einer zu wenig Wasser bekommt. Gleiche Anlagen garantieren also kein gleiches Ergebnis. Beim Menschen beeinflussen etwa Erbanlagen und Lebensbedingungen die Körpergröße. Aus einem Foto kannst du diese Anteile nicht ablesen. In dieser Jahrgangsstufe brauchst du dafür weder einen genetischen Code noch Kreuzungsschemata."
 		],
 		"takeaway": "Gene tragen Erbinformation; Umwelt und Erbanlagen können gemeinsam Merkmale prägen.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was ist ein Gen?",
 			"answer": "Ein Abschnitt der Erbsubstanz, der Erbinformation trägt.",
@@ -19,30 +21,6 @@
 				"Ein Organ, das nur Pflanzen besitzen."
 			],
 			"explanation": "Gene sind eine stoffliche Grundlage der Vererbung, keine erlernten Fertigkeiten."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Erbanlagen und Umwelt wirken zusammen",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Erworben", "Anlagen und Umwelt wirken zusammen"],
-			"entries": [
-				{
-					"text": "Eine Narbe nach einem Sturz.",
-					"target": 0,
-					"feedback": "Die Verletzung verändert nicht die Erbanlagen so, dass die Narbe vererbt wird."
-				},
-				{
-					"text": "Die endgültige Körpergröße eines Menschen.",
-					"target": 1,
-					"feedback": "Anlagen und Lebensbedingungen beeinflussen sie."
-				},
-				{
-					"text": "Unterschiedliches Wachstum genetisch gleicher Stecklinge.",
-					"target": 1,
-					"feedback": "Die Anlagen sind gleich; unterschiedliche Bedingungen können das Ergebnis ändern."
-				}
-			],
-			"conclusion": "Gene tragen Erbinformation; Umwelt und Erbanlagen können gemeinsam Merkmale prägen."
 		},
 		"tasks": {
 			"1": {
@@ -84,7 +62,9 @@
 			"Beispiel Samenpflanze: Auch Samenpflanzen besitzen Eizellen und männliche Keimzellen. Ein Pollenkorn ist nicht einfach eine einzelne männliche Keimzelle: Es bildet einen Pollenschlauch, durch den männliche Keimzellen zur Samenanlage gelangen. Die Bestäubung bringt Pollen zunächst nur auf eine passende Narbe. Erst die anschließende Verschmelzung der Keimzellen ist Befruchtung. Das Grundprinzip ist vergleichbar, die beteiligten Organe unterscheiden sich."
 		],
 		"takeaway": "Bei der Befruchtung werden die Erbinformationen zweier Keimzellen neu kombiniert.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was kennzeichnet Befruchtung?",
 			"answer": "Die Verschmelzung einer männlichen und einer weiblichen Keimzelle.",
@@ -93,30 +73,6 @@
 				"Das Wachstum eines bereits vorhandenen Blattes."
 			],
 			"explanation": "Transport und Wachstum sind andere Vorgänge; Befruchtung verbindet Keimzellen."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Befruchtung verbindet Erbinformation",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Vor der Befruchtung", "Befruchtung"],
-			"entries": [
-				{
-					"text": "Ein Pollenkorn landet auf der Narbe.",
-					"target": 0,
-					"feedback": "Die Bestäubung ermöglicht den weiteren Weg."
-				},
-				{
-					"text": "Männliche und weibliche Keimzelle verschmelzen.",
-					"target": 1,
-					"feedback": "Dabei wird die Erbinformation zusammengeführt."
-				},
-				{
-					"text": "Ein Pollenschlauch wächst zur Samenanlage.",
-					"target": 0,
-					"feedback": "Die Keimzellen erreichen ihr Ziel erst noch."
-				}
-			],
-			"conclusion": "Bei der Befruchtung werden die Erbinformationen zweier Keimzellen neu kombiniert."
 		},
 		"tasks": {
 			"1": {
@@ -158,7 +114,10 @@
 			"Beispiel: Zwei gleichaltrige Jugendliche verändern sich zu verschiedenen Zeiten. Daraus lässt sich keine Rangfolge von Reife oder Wert ableiten. Stimmungsschwankungen, Unsicherheit und ein stärkerer Wunsch nach Selbstständigkeit können dazugehören. Niemand muss persönliche Körpererfahrungen in der Klasse erzählen. Bei Sorgen kannst du mit einer vertrauten erwachsenen Person oder einer fachlichen Beratungsstelle sprechen."
 		],
 		"takeaway": "Pubertät verläuft individuell; körperliche Entwicklung verlangt Respekt und Privatsphäre.",
-		"sourceIds": ["lp", "puberty"],
+		"sourceIds": [
+			"lp",
+			"puberty"
+		],
 		"quiz": {
 			"question": "Welches Beispiel ist ein sekundäres Geschlechtsmerkmal?",
 			"answer": "Ein in der Pubertät wachsender Bart.",
@@ -167,34 +126,6 @@
 				"Eine durch einen Unfall entstandene Narbe."
 			],
 			"explanation": "Bartwuchs entwickelt sich in der Pubertät; die Geschlechtsorgane sind primäre Merkmale."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Pubertät: Veränderungen verstehen",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Primäres Geschlechtsmerkmal",
-				"Sekundäres Geschlechtsmerkmal",
-				"Gefühl oder soziale Veränderung"
-			],
-			"entries": [
-				{
-					"text": "Die Eierstöcke sind bereits angelegt.",
-					"target": 0,
-					"feedback": "Sie gehören zu den Geschlechtsorganen."
-				},
-				{
-					"text": "Die Stimme wird während der Pubertät tiefer.",
-					"target": 1,
-					"feedback": "Diese Veränderung gehört zu den sekundären Merkmalen."
-				},
-				{
-					"text": "Der Wunsch nach mehr Selbstständigkeit nimmt zu.",
-					"target": 2,
-					"feedback": "Das ist eine mögliche geistig-seelische Veränderung."
-				}
-			],
-			"conclusion": "Pubertät verläuft individuell; körperliche Entwicklung verlangt Respekt und Privatsphäre."
 		},
 		"tasks": {
 			"1": {
@@ -236,40 +167,18 @@
 			"Beispiel: Für den Weg einer Eizelle ordnest du Eierstock, Eileiter und Gebärmutter. Wenn keine Schwangerschaft entsteht, wird die aufgebaute Gebärmutterschleimhaut bei der Menstruation teilweise abgestoßen. Zur Hygiene gehören behutsames Waschen der äußeren Geschlechtsorgane und saubere Wäsche; die Vagina wird nicht innen ausgespült. Persönliche Beschwerden gehören in ein vertrauliches Gespräch mit einer medizinischen Fachperson."
 		],
 		"takeaway": "Ordne Bildung und Weg der Keimzellen, Befruchtungsort und Entwicklungsort auseinander.",
-		"sourceIds": ["lp", "puberty"],
+		"sourceIds": [
+			"lp",
+			"puberty"
+		],
 		"quiz": {
 			"question": "Wo entwickelt sich eine Schwangerschaft nach der Einnistung normalerweise weiter?",
 			"answer": "In der Gebärmutter.",
-			"wrong": ["Im Eierstock.", "In der Harnblase."],
+			"wrong": [
+				"Im Eierstock.",
+				"In der Harnblase."
+			],
 			"explanation": "Die Eizelle reift im Eierstock; die Gebärmutter trägt die weitere Entwicklung."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Fortpflanzungsorgane arbeiten zusammen",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Keimzellen bilden oder heranreifen lassen",
-				"Transportweg oder Befruchtungsort",
-				"Entwicklung nach Einnistung"
-			],
-			"entries": [
-				{
-					"text": "Hoden und Eierstöcke.",
-					"target": 0,
-					"feedback": "Hier entstehen Spermien beziehungsweise reifen Eizellen heran."
-				},
-				{
-					"text": "Eileiter.",
-					"target": 1,
-					"feedback": "Er nimmt die Eizelle auf und ist der übliche Befruchtungsort."
-				},
-				{
-					"text": "Gebärmutter.",
-					"target": 2,
-					"feedback": "Ihre Schleimhaut ermöglicht die Einnistung und Entwicklung."
-				}
-			],
-			"conclusion": "Ordne Bildung und Weg der Keimzellen, Befruchtungsort und Entwicklungsort auseinander."
 		},
 		"tasks": {
 			"1": {
@@ -311,7 +220,10 @@
 			"Hormonelle Verhütung beeinflusst je nach Methode etwa Eisprung und Schleim am Gebärmutterhals; sie schützt nicht vor sexuell übertragbaren Infektionen. Die Wahl einer Methode braucht verlässliche Information und bei medizinischen Fragen fachliche Beratung. Beispiel: „Es war das erste Mal“ verhindert keine Befruchtung. Verantwortung heißt auch: Einverständnis muss freiwillig sein, Grenzen gelten und niemand schuldet einer anderen Person sexuelle Handlungen."
 		],
 		"takeaway": "Verhütung, Schutz vor Infektionen und freiwilliges Einverständnis sind verschiedene Aufgaben.",
-		"sourceIds": ["lp", "condom"],
+		"sourceIds": [
+			"lp",
+			"condom"
+		],
 		"quiz": {
 			"question": "Welche Aussage zum Kondom ist richtig?",
 			"answer": "Es hält Spermien zurück und senkt bei richtiger Verwendung auch viele Infektionsrisiken.",
@@ -320,30 +232,6 @@
 				"Es bewirkt, dass keine Eizelle mehr heranreift."
 			],
 			"explanation": "Das Kondom wirkt als Barriere; ein vollständiger Schutz vor jedem Risiko ist damit nicht zugesagt."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Befruchtung, Verhütung und Verantwortung",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Sachlich begründet", "Irrtum"],
-			"entries": [
-				{
-					"text": "Auch beim ersten vaginalen Geschlechtsverkehr ist eine Schwangerschaft möglich.",
-					"target": 0,
-					"feedback": "Die biologische Möglichkeit hängt nicht von der Zahl früherer Kontakte ab."
-				},
-				{
-					"text": "Hormonelle Verhütung schützt automatisch vor Infektionen.",
-					"target": 1,
-					"feedback": "Sie bietet keinen Schutz vor sexuell übertragbaren Infektionen."
-				},
-				{
-					"text": "Ein Einverständnis darf jederzeit zurückgenommen werden.",
-					"target": 0,
-					"feedback": "Eine frühere Zustimmung verpflichtet niemanden zu weiteren Handlungen."
-				}
-			],
-			"conclusion": "Verhütung, Schutz vor Infektionen und freiwilliges Einverständnis sind verschiedene Aufgaben."
 		},
 		"tasks": {
 			"1": {
@@ -385,7 +273,9 @@
 			"Beispiel: Eine Erdbeerpflanze kann aus Samen wachsen oder über Ausläufer neue Pflanzen bilden. Samen entstehen nach geschlechtlicher Fortpflanzung, die Ausläufer ungeschlechtlich. Gleiche Anlagen bedeuten nicht, dass alle Pflanzen bei Trockenheit oder Schatten gleich wachsen. Ein Modell aus verbundenen Papierpflanzen zeigt die Ausläuferbeziehung, aber keine Versorgungsvorgänge oder vollständigen Entwicklungsprozesse."
 		],
 		"takeaway": "Ungeschlechtliche Fortpflanzung braucht keine Keimzellverschmelzung; geschlechtliche kombiniert Erbinformation neu.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welches Beispiel ist ungeschlechtliche Fortpflanzung?",
 			"answer": "Eine Erdbeerpflanze bildet eine neue Pflanze am Ausläufer.",
@@ -394,30 +284,6 @@
 				"Aus einer befruchteten Eizelle entsteht ein Keimling."
 			],
 			"explanation": "Am Ausläufer entsteht ein neues Individuum ohne Befruchtung."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Geschlechtlich oder ungeschlechtlich?",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Geschlechtlich", "Ungeschlechtlich"],
-			"entries": [
-				{
-					"text": "Eine neue Erdbeerpflanze wächst am Ausläufer.",
-					"target": 1,
-					"feedback": "Hier verschmelzen keine Keimzellen."
-				},
-				{
-					"text": "Nach einer Befruchtung entwickelt sich ein Samen.",
-					"target": 0,
-					"feedback": "Die Entwicklung beginnt mit neu kombinierter Erbinformation."
-				},
-				{
-					"text": "Ein Steckling bewurzelt sich und wächst weiter.",
-					"target": 1,
-					"feedback": "Der neue Organismus entsteht aus einem Pflanzenteil."
-				}
-			],
-			"conclusion": "Ungeschlechtliche Fortpflanzung braucht keine Keimzellverschmelzung; geschlechtliche kombiniert Erbinformation neu."
 		},
 		"tasks": {
 			"1": {
@@ -459,40 +325,17 @@
 			"Beispiel: An einem Kirschblütenmodell verfolgst du von außen nach innen Schutz, Anlockung, Pollenbildung und Samenanlagen. Eine echte Blüte untersuchst du nach Anleitung und zeichnest erkennbare Teile. Das Schema im Modell ist ein Längsschnitt, nicht die maßstabsgetreue Ansicht jeder Pflanzenart. Pollen ist kein fertiger Samen und eine Narbe ist kein Fruchtknoten."
 		],
 		"takeaway": "Staubbeutel bilden Pollen; Samenanlagen mit Eizellen liegen im Fruchtknoten.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Wo liegen die Samenanlagen einer Blüte?",
 			"answer": "Im Fruchtknoten.",
-			"wrong": ["Im Staubbeutel.", "Auf den Kronblättern."],
+			"wrong": [
+				"Im Staubbeutel.",
+				"Auf den Kronblättern."
+			],
 			"explanation": "Staubbeutel bilden Pollen; die Samenanlagen sind im Fruchtknoten geschützt."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Die Blüte als Fortpflanzungsorgan",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Schutz oder Anlockung",
-				"Pollenbildung",
-				"Teil des Stempels"
-			],
-			"entries": [
-				{
-					"text": "Kelch- und Kronblätter.",
-					"target": 0,
-					"feedback": "Sie schützen häufig die Knospe oder locken Bestäuber an."
-				},
-				{
-					"text": "Staubbeutel.",
-					"target": 1,
-					"feedback": "Hier werden Pollenkörner gebildet."
-				},
-				{
-					"text": "Narbe, Griffel und Fruchtknoten.",
-					"target": 2,
-					"feedback": "Diese Teile bilden den Stempel."
-				}
-			],
-			"conclusion": "Staubbeutel bilden Pollen; Samenanlagen mit Eizellen liegen im Fruchtknoten."
 		},
 		"tasks": {
 			"1": {
@@ -521,8 +364,7 @@
 					"Ich nenne die Grenze der einzelnen Beobachtung."
 				]
 			}
-		},
-		"model": "flower"
+		}
 	},
 	{
 		"id": "b6-bestaeubung",
@@ -535,41 +377,17 @@
 			"Beispiel: Eine Biene trägt Kirschpollen auf eine Kirschblütennarbe. Danach kann ein Pollenschlauch wachsen. Über ihn gelangen männliche Keimzellen zur Eizelle in der Samenanlage. Erst ihre Verschmelzung ist Befruchtung. Erfolgreiche Bestäubung ist dafür bei Samenpflanzen eine Voraussetzung, garantiert aber nicht bei jedem Pollenkorn einen Samen. Ein Modell zeigt die Reihenfolge und lässt viele Einzelheiten weg."
 		],
 		"takeaway": "Bestäubung transportiert Pollen; Befruchtung verbindet Keimzellen.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welcher Vorgang ist Bestäubung?",
 			"answer": "Pollen gelangt auf eine passende Narbe.",
-			"wrong": ["Eine Frucht fällt zu Boden.", "Zwei Keimzellen verschmelzen."],
-			"explanation": "Die Verschmelzung ist Befruchtung, die Übertragung auf die Narbe ist Bestäubung."
-		},
-		"workshop": {
-			"kind": "timeline",
-			"title": "Deine Werkstatt: Von Bestäubung zu Befruchtung",
-			"instruction": "Bringe die Schritte in die richtige Reihenfolge.",
-			"categories": [],
-			"entries": [
-				{
-					"text": "Pollen wird auf eine passende Narbe übertragen.",
-					"target": 0,
-					"feedback": "Dies ist die Bestäubung."
-				},
-				{
-					"text": "Ein Pollenschlauch wächst zur Samenanlage.",
-					"target": 1,
-					"feedback": "Er ermöglicht den Weg der männlichen Keimzellen."
-				},
-				{
-					"text": "Männliche Keimzelle und Eizelle verschmelzen.",
-					"target": 2,
-					"feedback": "Dies ist die Befruchtung."
-				},
-				{
-					"text": "Samen und Frucht entwickeln sich.",
-					"target": 3,
-					"feedback": "Die weitere Entwicklung folgt auf die Befruchtung."
-				}
+			"wrong": [
+				"Eine Frucht fällt zu Boden.",
+				"Zwei Keimzellen verschmelzen."
 			],
-			"conclusion": "Bestäubung transportiert Pollen; Befruchtung verbindet Keimzellen."
+			"explanation": "Die Verschmelzung ist Befruchtung, die Übertragung auf die Narbe ist Bestäubung."
 		},
 		"tasks": {
 			"1": {
@@ -598,8 +416,7 @@
 					"Ich begrenze den Schluss auf eine prüfbare Vermutung."
 				]
 			}
-		},
-		"model": "flower"
+		}
 	},
 	{
 		"id": "b6-fruechte",
@@ -612,40 +429,17 @@
 			"Beispiel: Löwenzahnfrüchte besitzen einen Haarkranz für den Windtransport, Klettfrüchte Haken zum Anhaften am Fell. Saftige Früchte können von Tieren gefressen und Samen an anderer Stelle ausgeschieden werden. Bionik überträgt untersuchte biologische Prinzipien auf Technik: Klettverschluss nutzt ein Hakenprinzip. Vergleiche selbst gebaute Papierflugfrüchte mit gleicher Masse aus gleicher Höhe; das Modell zeigt einen Effekt, nicht die gesamte Natur."
 		],
 		"takeaway": "Samen entstehen aus Samenanlagen; Fruchtmerkmale können die Ausbreitung unterstützen.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Woraus entwickelt sich der Samen?",
 			"answer": "Aus der Samenanlage.",
-			"wrong": ["Aus dem Staubbeutel.", "Aus dem Kronblatt."],
+			"wrong": [
+				"Aus dem Staubbeutel.",
+				"Aus dem Kronblatt."
+			],
 			"explanation": "Die Samenanlage entwickelt sich zum Samen, der Fruchtknoten zur Frucht."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Samen ausbreiten: Natur als Vorbild",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Windtransport",
-				"Anhaften an Tieren",
-				"Fraß und Ausscheidung"
-			],
-			"entries": [
-				{
-					"text": "Ahornfrucht mit Flügel.",
-					"target": 0,
-					"feedback": "Die Form kann die Sinkbewegung verändern und Windtransport ermöglichen."
-				},
-				{
-					"text": "Klettfrucht mit Haken.",
-					"target": 1,
-					"feedback": "Haken können am Fell hängen bleiben."
-				},
-				{
-					"text": "Saftige Kirsche mit geschütztem Samen.",
-					"target": 2,
-					"feedback": "Tiere können den Samen nach dem Fressen weitertragen oder ausscheiden."
-				}
-			],
-			"conclusion": "Samen entstehen aus Samenanlagen; Fruchtmerkmale können die Ausbreitung unterstützen."
 		},
 		"tasks": {
 			"1": {
@@ -687,7 +481,9 @@
 			"Beispiel: Feuchtes Papier mit Luftzugang unterstützt die Bohnenkeimung. Ein ganz unter Wasser liegender Samen kann unter Sauerstoffmangel leiden. Ein dunkler, sonst geeigneter Ansatz kann keimen, bildet auf Dauer aber keine kräftige grüne Pflanze. Aus Samen, Keimling, erwachsener Pflanze und ihren neuen Samen entsteht ein Entwicklungszyklus. Ein Modell gibt nur die gewählten Regeln wieder; echte Messungen kommen im Unterricht hinzu."
 		],
 		"takeaway": "Bohnenkeimung braucht Wasser, Sauerstoff und geeignete Wärme; spätere grüne Entwicklung braucht Licht.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was braucht ein lebensfähiger Bohnensamen zum Keimen?",
 			"answer": "Wasser, Sauerstoff und eine geeignete Temperatur.",
@@ -696,30 +492,6 @@
 				"Nur möglichst viel Dünger."
 			],
 			"explanation": "Die Anfangsentwicklung nutzt Reserven; Licht wird für das dauerhafte grüne Wachstum wichtig."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Vom Samen zur neuen Generation",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Keimung möglich", "Keimung stark behindert"],
-			"entries": [
-				{
-					"text": "Lebensfähige Bohne auf feuchtem Papier mit Luft bei geeigneter Wärme.",
-					"target": 0,
-					"feedback": "Die notwendigen Bedingungen sind erfüllt."
-				},
-				{
-					"text": "Bohne bleibt vollständig trocken.",
-					"target": 1,
-					"feedback": "Ohne Wasser beginnt die Quellung nicht."
-				},
-				{
-					"text": "Dunkler Ansatz, sonst geeignete Bedingungen.",
-					"target": 0,
-					"feedback": "Bohnen können auch ohne Licht keimen."
-				}
-			],
-			"conclusion": "Bohnenkeimung braucht Wasser, Sauerstoff und geeignete Wärme; spätere grüne Entwicklung braucht Licht."
 		},
 		"tasks": {
 			"1": {
@@ -748,7 +520,6 @@
 					"Ich plane einen vergleichbaren Kontrollansatz."
 				]
 			}
-		},
-		"model": "germination"
+		}
 	}
 ]

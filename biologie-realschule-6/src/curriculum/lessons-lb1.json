@@ -10,7 +10,9 @@
 			"Beispiel: Brauchen Bohnensamen Wasser zum Keimen? Du vergleichst gleich viele Samen derselben Art auf feuchtem und trockenem Papier bei gleicher Temperatur und Luftzufuhr. Protokolliere an gleichen Tagen, wie viele keimen. Ein Thermometer misst die Temperatur; lies es nach Anleitung ab. Unterschiedliche Temperaturen in den Ansätzen wären eine Fehlerquelle. Ein einzelner ungekeimter Same widerlegt die Hypothese noch nicht."
 		],
 		"takeaway": "Ändere eine Bedingung, halte andere gleich und vergleiche mit einem Kontrollansatz.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welche Planung prüft die Wirkung von Wasser?",
 			"answer": "Gleiche Samen und Bedingungen, nur die Wasserzugabe unterscheidet sich.",
@@ -19,35 +21,6 @@
 				"Nur ein feuchter Ansatz wird beobachtet."
 			],
 			"explanation": "Ohne Vergleich oder bei mehreren veränderten Größen bleibt die Ursache unklar."
-		},
-		"workshop": {
-			"kind": "timeline",
-			"title": "Deine Werkstatt: Eine Frage fair untersuchen",
-			"instruction": "Bringe die Schritte in die richtige Reihenfolge.",
-			"categories": [],
-			"entries": [
-				{
-					"text": "Frage und prüfbare Vermutung formulieren.",
-					"target": 0,
-					"feedback": "Erst legst du fest, welche Ursache du prüfen möchtest."
-				},
-				{
-					"text": "Versuch und Kontrolle mit gleichen übrigen Bedingungen planen.",
-					"target": 1,
-					"feedback": "Die Planung trennt Variable und Konstanten."
-				},
-				{
-					"text": "Durchführen und Beobachtungen protokollieren.",
-					"target": 2,
-					"feedback": "Notiere auch unerwartete Ergebnisse."
-				},
-				{
-					"text": "Ergebnisse vergleichen und die Vermutung prüfen.",
-					"target": 3,
-					"feedback": "Die Auswertung bezieht sich auf die Frage, nicht auf einen Wunsch."
-				}
-			],
-			"conclusion": "Ändere eine Bedingung, halte andere gleich und vergleiche mit einem Kontrollansatz."
 		},
 		"tasks": {
 			"1": {
@@ -89,7 +62,9 @@
 			"Beispiel: Ein Okular mit zehnfacher und ein Objektiv mit vierfacher Vergrößerung ergeben zusammen vierzigfache Vergrößerung. In einer Zeichnung einer dünnen Zwiebelhaut hältst du nur erkennbare Zellgrenzen und Strukturen fest, beschriftest sachlich und nennst die Vergrößerung. Du zeichnest keine Chloroplasten hinein, nur weil du sie erwartest. Ein zu dickes Präparat kann Strukturen verdecken."
 		],
 		"takeaway": "Beginne klein, stelle sorgfältig scharf und zeichne nur erkennbare Strukturen.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Womit beginnst du beim Mikroskopieren?",
 			"answer": "Mit dem kleinsten Objektiv.",
@@ -98,35 +73,6 @@
 				"Mit einem möglichst dicken Präparat."
 			],
 			"explanation": "Bei kleiner Vergrößerung findest du die Probe leichter und hältst mehr Abstand."
-		},
-		"workshop": {
-			"kind": "timeline",
-			"title": "Deine Werkstatt: Kleine Strukturen sichtbar machen",
-			"instruction": "Bringe die Schritte in die richtige Reihenfolge.",
-			"categories": [],
-			"entries": [
-				{
-					"text": "Präparat nach Anleitung vorbereiten und auflegen.",
-					"target": 0,
-					"feedback": "Ein dünnes, geeignetes Präparat lässt Licht hindurch."
-				},
-				{
-					"text": "Kleinstes Objektiv einstellen und das Bild scharf stellen.",
-					"target": 1,
-					"feedback": "Zunächst findest du den Ausschnitt."
-				},
-				{
-					"text": "Bei Bedarf vorsichtig vergrößern und erneut scharf stellen.",
-					"target": 2,
-					"feedback": "Beobachte den Abstand und beachte die Anleitung."
-				},
-				{
-					"text": "Beobachtung zeichnen und beschriften.",
-					"target": 3,
-					"feedback": "Beschriftungen und Vergrößerung machen die Zeichnung nachvollziehbar."
-				}
-			],
-			"conclusion": "Beginne klein, stelle sorgfältig scharf und zeichne nur erkennbare Strukturen."
 		},
 		"tasks": {
 			"1": {
@@ -168,7 +114,9 @@
 			"Beispiel: Für Amsel, Grasfrosch und Zauneidechse fragst du zuerst nach Federn: vorhanden bedeutet Amsel. Ohne Federn prüfst du die Haut: feucht und drüsenreich passt zum Grasfrosch, trocken mit Hornschuppen zur Zauneidechse. Ein unscharfes Bild erlaubt die Entscheidung vielleicht nicht. Dann hältst du die Bestimmung offen. Ein einfaches Modell oder Schema zeigt ausgewählte Merkmale und lässt andere weg."
 		],
 		"takeaway": "Vergleiche gleiche Merkmale; ein Bestimmungsschlüssel entscheidet schrittweise zwischen Alternativen.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was macht einen Vergleich aussagekräftig?",
 			"answer": "Du prüfst an allen Beispielen dieselben Merkmale.",
@@ -177,33 +125,6 @@
 				"Du entscheidest allein nach der Körpergröße."
 			],
 			"explanation": "Gleiche Kriterien machen Gemeinsamkeiten und Unterschiede erkennbar."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Vergleichen und mit einem Schlüssel bestimmen",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Beobachtbares Merkmal",
-				"Deutung oder unzureichender Beleg"
-			],
-			"entries": [
-				{
-					"text": "Auf der Nahaufnahme sind Federn sichtbar.",
-					"target": 0,
-					"feedback": "Die Körperbedeckung ist auf der Aufnahme erkennbar."
-				},
-				{
-					"text": "Das Tier sieht nett aus, also ist es ein Säugetier.",
-					"target": 1,
-					"feedback": "Ein Eindruck ersetzt kein Gruppenmerkmal."
-				},
-				{
-					"text": "Die Haut ist auf dem unscharfen Foto nicht erkennbar.",
-					"target": 1,
-					"feedback": "Hier fehlt der Beleg für die Bestimmung."
-				}
-			],
-			"conclusion": "Vergleiche gleiche Merkmale; ein Bestimmungsschlüssel entscheidet schrittweise zwischen Alternativen."
 		},
 		"tasks": {
 			"1": {
@@ -245,7 +166,9 @@
 			"Beispiel: In einer Übungsreihe ist ein Spross an Tag eins 2 cm, an Tag drei 4 cm und an Tag fünf 7 cm lang. Ein Liniendiagramm mit beschrifteten Achsen zeigt das Wachstum. Es erklärt dessen Ursache noch nicht. Für weitere Informationen prüfst du Autor, Belege, Absicht und Aktualität einer Quelle. Eine sachliche, fachlich verantwortete Darstellung ist für eine Biologiefrage geeigneter als anonyme Werbung."
 		],
 		"takeaway": "Nenne Herkunft und Einheiten deiner Daten und trenne Beobachtung von Erklärung.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welche Angabe gehört zu einer Messwerttabelle?",
 			"answer": "Die gemessene Größe mit ihrer Einheit.",
@@ -254,30 +177,6 @@
 				"Eine Bewertung statt der Messwerte."
 			],
 			"explanation": "Ohne Größe und Einheit sind Zahlen nicht eindeutig interpretierbar."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Daten festhalten und Quellen prüfen",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Geeignetes Vorgehen", "Unzureichendes Vorgehen"],
-			"entries": [
-				{
-					"text": "Eine Grafik nennt Zeit in Tagen und Sprosslänge in Zentimetern.",
-					"target": 0,
-					"feedback": "Beschriftete Größen machen die Daten verständlich."
-				},
-				{
-					"text": "Ein Werbetext gilt ohne Belege als Beweis.",
-					"target": 1,
-					"feedback": "Absicht und fehlende Belege müssen geprüft werden."
-				},
-				{
-					"text": "Ein Vortrag zeigt Frage, Beobachtung und begründete Antwort.",
-					"target": 0,
-					"feedback": "Die Struktur macht den Gedankengang nachvollziehbar."
-				}
-			],
-			"conclusion": "Nenne Herkunft und Einheiten deiner Daten und trenne Beobachtung von Erklärung."
 		},
 		"tasks": {
 			"1": {
@@ -319,7 +218,9 @@
 			"Beispiel: Ein Teichufer soll nachts beleuchtet werden. Mehr Licht erleichtert Menschen die Orientierung, kann aber nachtaktive Tiere stören. Die Gemeinde vergleicht Dauerlicht mit einer zeitlich begrenzten, abgeschirmten Beleuchtung. Sie kann einen Schwellenwert festlegen: Eine Option, die einen besonders empfindlichen Brutplatz stark stört, scheidet aus. Ein Vorteil an anderer Stelle gleicht dieses Kriterium dann nicht aus."
 		],
 		"takeaway": "Fakten liefern Belege; Werte und ein genanntes Entscheidungskriterium begründen das Urteil.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welche Aussage enthält eine Bewertung?",
 			"answer": "Der Schutz des Brutplatzes hat für mich Vorrang.",
@@ -328,30 +229,6 @@
 				"Das Licht ist bis Mitternacht eingeschaltet."
 			],
 			"explanation": "Ein Vorrang drückt einen Wert aus; Anzahl und Uhrzeit sind überprüfbare Angaben."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Fakten und Werte unterscheiden",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Beschreibung", "Bewertung"],
-			"entries": [
-				{
-					"text": "An der Straße wurden wandernde Kröten beobachtet.",
-					"target": 0,
-					"feedback": "Das lässt sich durch Beobachtung prüfen."
-				},
-				{
-					"text": "Eine starke Störung des Brutplatzes ist für uns nicht hinnehmbar.",
-					"target": 1,
-					"feedback": "Hier wird eine Grenze als Maßstab gesetzt."
-				},
-				{
-					"text": "Eine Nachtabschaltung sollte Vorrang haben.",
-					"target": 1,
-					"feedback": "Eine Empfehlung enthält eine Wertung."
-				}
-			],
-			"conclusion": "Fakten liefern Belege; Werte und ein genanntes Entscheidungskriterium begründen das Urteil."
 		},
 		"tasks": {
 			"1": {

@@ -10,7 +10,9 @@
 			"Beispiel: Ein Delfin lebt im Wasser, atmet aber mit Lungen und säugt seine Jungen. Er ist ein Säugetier. Eine Fledermaus fliegt, hat jedoch Haare statt Federn und säugt ebenfalls. Ein Pinguin besitzt Federn und gehört zu den Vögeln, obwohl er nicht fliegen kann. Eine Merkmalsübersicht ist ein Modell: Nicht jede Art entspricht jedem typischen Beispiel der Gruppe."
 		],
 		"takeaway": "Ordne Wirbeltiere mit mehreren Körper- und Entwicklungsmerkmalen, nicht allein nach ihrem Lebensraum.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Warum gehört ein Delfin zu den Säugetieren?",
 			"answer": "Er atmet mit Lungen und säugt seine Jungen.",
@@ -19,30 +21,6 @@
 				"Weil er eine fischähnliche Körperform besitzt."
 			],
 			"explanation": "Die Körperform passt zum Schwimmen; Säugen und weitere Merkmale bestimmen die Einordnung."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Wirbeltiere nach Merkmalen ordnen",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Vogel", "Säugetier", "Amphibium"],
-			"entries": [
-				{
-					"text": "Amsel: Federn, Schnabel und Lungen.",
-					"target": 0,
-					"feedback": "Federn sind ein kennzeichnendes Vogelmerkmal."
-				},
-				{
-					"text": "Fledermaus: Haare und Milch für die Jungen.",
-					"target": 1,
-					"feedback": "Fliegen macht sie nicht zum Vogel."
-				},
-				{
-					"text": "Grasfrosch: feuchte Haut und Entwicklung aus einer Kaulquappe.",
-					"target": 2,
-					"feedback": "Diese Merkmalskombination passt zu Amphibien."
-				}
-			],
-			"conclusion": "Ordne Wirbeltiere mit mehreren Körper- und Entwicklungsmerkmalen, nicht allein nach ihrem Lebensraum."
 		},
 		"tasks": {
 			"1": {
@@ -84,7 +62,9 @@
 			"Beispiel: Eine Forelle nutzt Körper- und Schwanzbewegungen gegen die Strömung. Ihr länglicher Körper verringert den Wasserwiderstand. Ein stromlinienförmiges technisches Fahrzeug nutzt ein ähnliches Prinzip der Widerstandsverminderung. Ein starrer Modellkörper zeigt jedoch weder Muskelarbeit noch Kiemenfunktion. Für eine Artbestimmung vergleichst du zusätzliche Merkmale mit einer geeigneten Bestimmungshilfe."
 		],
 		"takeaway": "Kiemen nehmen gelösten Sauerstoff auf; Körperform und Flossen unterstützen Bewegung im Wasser.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welchen Stoff nehmen Kiemen aus dem Wasser auf?",
 			"answer": "Gelösten Sauerstoff.",
@@ -93,34 +73,6 @@
 				"Sand als Energiequelle."
 			],
 			"explanation": "Atmung nutzt Sauerstoff, der im Wasser gelöst ist."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Fische: Atmung und Bewegung im Wasser",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Atmung",
-				"Bewegung oder Stabilisierung",
-				"Lage im Wasser bei vielen Knochenfischen"
-			],
-			"entries": [
-				{
-					"text": "Kiemen.",
-					"target": 0,
-					"feedback": "Sie bieten eine große Austauschfläche für gelöste Atemgase."
-				},
-				{
-					"text": "Schwanz- und andere Flossen.",
-					"target": 1,
-					"feedback": "Sie übernehmen unterschiedliche Bewegungs- und Steuerungsaufgaben."
-				},
-				{
-					"text": "Schwimmblase.",
-					"target": 2,
-					"feedback": "Sie hilft vielen, aber nicht allen Fischen bei der Lage im Wasser."
-				}
-			],
-			"conclusion": "Kiemen nehmen gelösten Sauerstoff auf; Körperform und Flossen unterstützen Bewegung im Wasser."
 		},
 		"tasks": {
 			"1": {
@@ -162,7 +114,9 @@
 			"Beispiel: Ein Grasfrosch braucht nicht nur ein Laichgewässer, sondern auch geeignete Landlebensräume und sichere Wanderwege. Eine Straße zwischen diesen Bereichen kann viele Tiere gefährden. Nicht jede Amphibienart entwickelt sich genau wie der Grasfrosch. Beobachte Laich und Tiere ohne sie zu entnehmen oder zu stören; eine Bestimmungshilfe klärt Merkmale der konkreten Art."
 		],
 		"takeaway": "Die Metamorphose verändert Körperbau und Lebensweise; Amphibienschutz braucht verbundene Lebensräume.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was verändert sich beim Grasfrosch während der Metamorphose?",
 			"answer": "Aus der Kaulquappe entwickelt sich ein Frosch mit Beinen und verändertem Atmungssystem.",
@@ -171,35 +125,6 @@
 				"Nur die Farbe wechselt, alle Organe bleiben gleich."
 			],
 			"explanation": "Die Verwandlung umfasst mehrere Körperstrukturen und Funktionen."
-		},
-		"workshop": {
-			"kind": "timeline",
-			"title": "Deine Werkstatt: Amphibien: Entwicklung zwischen Wasser und Land",
-			"instruction": "Bringe die Schritte in die richtige Reihenfolge.",
-			"categories": [],
-			"entries": [
-				{
-					"text": "Laich mit sich entwickelnden Embryonen.",
-					"target": 0,
-					"feedback": "Die Entwicklung beginnt im Ei."
-				},
-				{
-					"text": "Kaulquappe mit Kiemen und Schwanz.",
-					"target": 1,
-					"feedback": "Das frühe Larvenstadium lebt im Wasser."
-				},
-				{
-					"text": "Beine entstehen, der Schwanz wird zurückgebildet.",
-					"target": 2,
-					"feedback": "Dies gehört zur Metamorphose."
-				},
-				{
-					"text": "Jungfrosch nutzt Lungen und Hautatmung.",
-					"target": 3,
-					"feedback": "Der Bau ermöglicht eine andere Lebensweise."
-				}
-			],
-			"conclusion": "Die Metamorphose verändert Körperbau und Lebensweise; Amphibienschutz braucht verbundene Lebensräume."
 		},
 		"tasks": {
 			"1": {
@@ -241,7 +166,9 @@
 			"Beispiel: Eine Zauneidechse legt Eier an einem geeigneten warmen Ort ab. Die Jungtiere sehen den Erwachsenen im Grundbauplan ähnlich; eine frei lebende Kaulquappenphase fehlt. Eine Blindschleiche gehört trotz fehlender Beine zu den Echsen. Form und Lebensraum allein reichen daher wieder nicht für die Einordnung. Sonnenplätze, Verstecke und geeignete Eiablageorte bilden gemeinsam ihren Lebensraum."
 		],
 		"takeaway": "Hornschuppen, Lungen und innere Befruchtung ermöglichen Reptilien eine andere Lebensweise als Amphibien.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welche Merkmalskombination passt zur Zauneidechse?",
 			"answer": "Trockene Hornschuppen und Lungenatmung.",
@@ -250,30 +177,6 @@
 				"Feuchte Haut und eine Kaulquappenphase."
 			],
 			"explanation": "Die trockene, hornige Körperbedeckung unterscheidet sie vom typischen Amphibienbeispiel."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Reptilien: An Land leben",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Zauneidechse", "Grasfrosch"],
-			"entries": [
-				{
-					"text": "Trockene Haut mit Hornschuppen.",
-					"target": 0,
-					"feedback": "Sie begrenzt den Wasserverlust."
-				},
-				{
-					"text": "Frühe Larvenphase als Kaulquappe im Wasser.",
-					"target": 1,
-					"feedback": "Das passt zum Grasfrosch."
-				},
-				{
-					"text": "Junge ohne frei lebende Kaulquappenphase.",
-					"target": 0,
-					"feedback": "Der Grundbauplan ähnelt schon dem erwachsenen Tier."
-				}
-			],
-			"conclusion": "Hornschuppen, Lungen und innere Befruchtung ermöglichen Reptilien eine andere Lebensweise als Amphibien."
 		},
 		"tasks": {
 			"1": {
@@ -315,7 +218,9 @@
 			"Beispiel: Bei einem Hühnerei schützt die poröse Schale, Eiweiß und Dotter versorgen den Embryo. Geeignete Wärme ist für seine Entwicklung nötig. Beim Vergleich echter Federn mit Papiermodellen kannst du Masse, Luftwiderstand oder Isolation untersuchen. Ein Papierflügel bildet aber weder die lebendige Federstruktur noch den aktiven Flügelschlag vollständig ab. Pinguine zeigen, dass Federn nicht gleich Flugfähigkeit bedeuten."
 		],
 		"takeaway": "Federn erfüllen verschiedene Aufgaben; Vogeleier ermöglichen geschützte Entwicklung außerhalb des Mutterkörpers.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welches Merkmal kennzeichnet Vögel?",
 			"answer": "Federn.",
@@ -324,34 +229,6 @@
 				"Dass sie als einzige Wirbeltiere Eier legen."
 			],
 			"explanation": "Auch flugunfähige Vögel haben Federn, und andere Tiergruppen legen ebenfalls Eier."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Vögel: Federn, Flug und Entwicklung",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Flug oder Luftwiderstand",
-				"Wärmeisolation",
-				"Entwicklung im Ei"
-			],
-			"entries": [
-				{
-					"text": "Große Flügelfedern bilden eine tragende Fläche.",
-					"target": 0,
-					"feedback": "Ihre Anordnung beeinflusst die Wechselwirkung mit Luft."
-				},
-				{
-					"text": "Ein lockeres Federkleid hält Luft am Körper.",
-					"target": 1,
-					"feedback": "Luftpolster begrenzen den Wärmeverlust."
-				},
-				{
-					"text": "Schale, Dotter und Eiweiß umgeben den Embryo.",
-					"target": 2,
-					"feedback": "Sie bieten Schutz und Versorgung während der Entwicklung."
-				}
-			],
-			"conclusion": "Federn erfüllen verschiedene Aufgaben; Vogeleier ermöglichen geschützte Entwicklung außerhalb des Mutterkörpers."
 		},
 		"tasks": {
 			"1": {
@@ -393,36 +270,17 @@
 			"Beispiel: Ein Maulwurf besitzt kräftige Grabvordergliedmaßen, eine Fledermaus eine Flughaut zwischen verlängerten Fingern und dem Körper. Beide haben einen gemeinsamen Grundbauplan der Vordergliedmaßen, der für unterschiedliche Aufgaben abgewandelt ist. Eine Fledermaus benötigt trotz Flug keinen Vogelbauplan. Bei der Bestimmung heimischer Arten helfen mehrere Merkmale; Tiere in ihren Verstecken werden nicht gestört."
 		],
 		"takeaway": "Säugen, Haare und Lungenatmung verbinden Säugetiere mit sehr verschiedenen Lebensweisen.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welche gemeinsame Eigenschaft verbindet Fledermaus und Maulwurf?",
 			"answer": "Beide säugen ihre Jungen.",
-			"wrong": ["Beide besitzen Federn.", "Beide atmen mit Kiemen."],
-			"explanation": "Unterschiedliche Fortbewegung verändert ihre gemeinsamen Säugetiermerkmale nicht."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Säugetiere: vielfältig und verwandt",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Graben", "Fliegen", "Gemeinsames Säugetiermerkmal"],
-			"entries": [
-				{
-					"text": "Kräftige Vordergliedmaßen des Maulwurfs.",
-					"target": 0,
-					"feedback": "Der Bau unterstützt das Graben."
-				},
-				{
-					"text": "Flughaut der Fledermaus zwischen verlängerten Fingern und Körper.",
-					"target": 1,
-					"feedback": "Die Vordergliedmaßen bilden einen Teil der Flugfläche."
-				},
-				{
-					"text": "Milch versorgt die Jungen.",
-					"target": 2,
-					"feedback": "Säugen kennzeichnet die Gruppe."
-				}
+			"wrong": [
+				"Beide besitzen Federn.",
+				"Beide atmen mit Kiemen."
 			],
-			"conclusion": "Säugen, Haare und Lungenatmung verbinden Säugetiere mit sehr verschiedenen Lebensweisen."
+			"explanation": "Unterschiedliche Fortbewegung verändert ihre gemeinsamen Säugetiermerkmale nicht."
 		},
 		"tasks": {
 			"1": {
@@ -464,7 +322,9 @@
 			"Beispiel: Eine Amsel plustert Federn auf und hält dadurch mehr isolierende Luft fest. Eine Eidechse sucht morgens einen warmen Stein und bei Hitze Schatten. Im Winter können viele wechselwarme Tiere in Kältestarre fallen; manche Säugetiere halten Winterschlaf oder Winterruhe. Diese Strategien sind verschieden. Ein vereinfachtes Temperaturmodell zeigt nur Grundmuster und keine Messwerte einer konkreten Art."
 		],
 		"takeaway": "Gleichwarme Tiere erzeugen und halten Wärme; wechselwarme Tiere nutzen stärker die Umgebung.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Wie kann eine Eidechse ihre Körpertemperatur beeinflussen?",
 			"answer": "Sie wechselt zwischen Sonnenplatz und Schatten.",
@@ -473,33 +333,6 @@
 				"Sie kann ihre Umgebung grundsätzlich nicht nutzen."
 			],
 			"explanation": "Auch wechselwarme Tiere regulieren durch Verhalten."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Körpertemperatur regulieren",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Gleichwarm: Wärme halten oder abgeben",
-				"Wechselwarm: Umgebung gezielt nutzen"
-			],
-			"entries": [
-				{
-					"text": "Eine Amsel plustert ihr Gefieder auf.",
-					"target": 0,
-					"feedback": "Zusätzliche isolierende Luft verringert Wärmeverlust."
-				},
-				{
-					"text": "Eine Eidechse wechselt bei Hitze in den Schatten.",
-					"target": 1,
-					"feedback": "Sie nutzt einen kühleren Aufenthaltsort."
-				},
-				{
-					"text": "Eine Eidechse wärmt sich am Morgen auf einem Stein.",
-					"target": 1,
-					"feedback": "Die Umgebung liefert Wärme."
-				}
-			],
-			"conclusion": "Gleichwarme Tiere erzeugen und halten Wärme; wechselwarme Tiere nutzen stärker die Umgebung."
 		},
 		"tasks": {
 			"1": {
@@ -528,8 +361,7 @@
 					"Ich begrenze die Artbestimmung aus Kurven."
 				]
 			}
-		},
-		"model": "temperature"
+		}
 	},
 	{
 		"id": "b6-verhalten",
@@ -542,7 +374,9 @@
 			"Beispiel: Eine Amsel singt im Frühjahr; Gesang kann Revierbesetzung anzeigen und bei der Partnerfindung eine Rolle spielen. Ein Jungvogel bettelt um Futter. Eine Katze faucht einen Hund an: Ein Signal wirkt über die Artgrenze hinweg. Ein einzelner Laut beweist keinen menschlichen Gefühlszustand. Beobachte aus Abstand mit Zeit, Situation und Reaktion; störe keine Nester und spiele keine Lockrufe ab."
 		],
 		"takeaway": "Beobachte Signal, Situation und Reaktion, bevor du eine Verhaltensfunktion deutest.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welches Beispiel ist zwischenartliche Kommunikation?",
 			"answer": "Eine Katze faucht einen Hund an.",
@@ -551,30 +385,6 @@
 				"Zwei Jungvögel derselben Art betteln."
 			],
 			"explanation": "Katze und Hund gehören verschiedenen Arten an."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Verhalten und Kommunikation beobachten",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Innerartlich", "Zwischenartlich"],
-			"entries": [
-				{
-					"text": "Zwei Amseln reagieren aufeinander mit Gesang.",
-					"target": 0,
-					"feedback": "Beide gehören derselben Art an."
-				},
-				{
-					"text": "Ein Hund reagiert auf das Fauchen einer Katze.",
-					"target": 1,
-					"feedback": "Das Signal wirkt zwischen verschiedenen Arten."
-				},
-				{
-					"text": "Ein Jungvogel bettelt bei einem Elternvogel um Futter.",
-					"target": 0,
-					"feedback": "Die Kommunikation dient hier der Versorgung innerhalb der Art."
-				}
-			],
-			"conclusion": "Beobachte Signal, Situation und Reaktion, bevor du eine Verhaltensfunktion deutest."
 		},
 		"tasks": {
 			"1": {

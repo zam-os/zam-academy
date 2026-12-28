@@ -36,6 +36,15 @@ for (const starter of ["Start-Mac.command", "start-linux.sh"]) {
 	assert.match(source, /DIR=/);
 	execFileSync("sh", ["-n", path]);
 }
+const instructions = execFileSync(
+	"unzip",
+	["-p", zip, `${name}/README-START.txt`],
+	{ encoding: "utf8" },
+);
+assert.match(instructions, /BIOLOGIE 6 REALSCHULE/);
+assert.match(instructions, /Entdecken, Verstehen, Werkstatt, Üben und Zeigen/);
+assert.match(instructions, /Der Bonus ist freiwillig/);
+assert.doesNotMatch(instructions, /Level|GESCHICHTE|MITTELSCHULE|GYMNASIUM/);
 const windows = readFileSync(
 	join(root, "release", name, "Start-Windows.bat"),
 	"utf8",
