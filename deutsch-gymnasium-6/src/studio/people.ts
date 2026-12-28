@@ -1,7 +1,7 @@
 // The people of the newspaper and of the stories, drawn from a few shapes.
 // A figure stands on the origin (its feet) and is about 200 units tall.
 
-export type Mood = "happy" | "sing" | "worried" | "think";
+export type Mood = "happy" | "sing" | "worried" | "think" | "asleep";
 type Hair = "curls" | "ponytail" | "long" | "short" | "bun";
 interface Look {
 	skin: string;
@@ -440,6 +440,7 @@ const MOUTH: Record<Mood, string> = {
 	sing: '<ellipse cy="15" rx="5.5" ry="6.5" fill="#6b2430"/><path d="M-3 18Q0 15 3 18" fill="#e5808a"/>',
 	worried: '<path d="M-7 17Q0 11 7 17" class="face-line"/>',
 	think: '<path d="M-4 15Q3 12 8 14" class="face-line"/>',
+	asleep: '<ellipse cy="15" rx="3.500" ry="4" fill="#6b2430"/>',
 };
 
 /** Head and hair around the origin, about 60 units tall. */
@@ -447,7 +448,7 @@ export function head(who: Who, mood: Mood = "happy", glance = 0): string {
 	const look: Look = LOOKS[who];
 	const brow = mood === "worried" ? 3 : 0;
 	return `${hairBehind(look)}<circle cx="-25" cy="4" r="5.5" fill="${look.shade}"/><circle cx="25" cy="4" r="5.5" fill="${look.shade}"/><rect x="-24" y="-28" width="48" height="56" rx="24" fill="${look.skin}"/><circle cx="-14" cy="11" r="5" fill="#e8705f" opacity=".28"/><circle cx="14" cy="11" r="5" fill="#e8705f" opacity=".28"/>
-		<g class="eyes"><ellipse cx="${-9 + glance}" cy="2" rx="3.1" ry="4" fill="#2a2024"/><ellipse cx="${9 + glance}" cy="2" rx="3.1" ry="4" fill="#2a2024"/><circle cx="${-8 + glance}" cy=".6" r="1.1" fill="#fff"/><circle cx="${10 + glance}" cy=".6" r="1.1" fill="#fff"/></g>
+		${mood === "asleep" ? '<path d="M-14 2Q-9 7-4 2M4 2Q9 7 14 2" class="face-line"/>' : `<g class="eyes"><ellipse cx="${-9 + glance}" cy="2" rx="3.1" ry="4" fill="#2a2024"/><ellipse cx="${9 + glance}" cy="2" rx="3.1" ry="4" fill="#2a2024"/><circle cx="${-8 + glance}" cy=".6" r="1.1" fill="#fff"/><circle cx="${10 + glance}" cy=".6" r="1.1" fill="#fff"/></g>`}
 		<path d="M-14 ${-6 + brow}L-5 ${-7 - brow}M5 ${-7 - brow}L14 ${-6 + brow}" class="face-line" stroke-width="2"/>${MOUTH[mood]}${hairFront(look)}${
 			look.glasses
 				? '<g fill="none" stroke="#33415c" stroke-width="2"><circle cx="-9.5" cy="2.5" r="7.5"/><circle cx="9.5" cy="2.5" r="7.5"/><path d="M-2 2h4"/></g>'
