@@ -214,8 +214,8 @@ describe("one row of tasks", () => {
 	});
 });
 
-// Independent checks from the scenarios, in lesson order. Match the decisive
-// detail in exactly one option, including after a swap of answer and distractor.
+// These patterns catch swapped options and wording regressions. For
+// quantitative questions also work out the result from the prompts below.
 const transfer: Record<string, [RegExp, RegExp]> = {
 	"usa-map": [/^Hawaii$/, /largest US city/],
 	"usa-weather": [/^32\s°F/, /thunderstorm/],
@@ -303,4 +303,93 @@ it.each(LESSONS)("both transfer answers follow the scenario in $id", (l) => {
 it("has a distinct picture for each lesson", () => {
 	const keys = LESSONS.map((l) => l.studio.frames.map((f) => f.icon).join("-"));
 	expect(new Set(keys).size).toBe(LESSONS.length);
+});
+
+describe("recalculate bonus results from the displayed questions and excerpts", () => {
+	const numbers =
+		"zero one two three four five six seven eight nine ten eleven twelve".split(
+			" ",
+		);
+	const asNumber = (word: string) => {
+		const value = numbers.indexOf(word.toLowerCase());
+		expect(value).toBeGreaterThanOrEqual(0);
+		return value;
+	};
+	const bonus = (id: string, index = 0) =>
+		practiceTasks(findLesson("e6-" + id)!)[4 + index];
+
+	it("uses all the Thursdays in the stated November and picks the fourth", () => {
+		const task = bonus("us-traditions");
+		const [year, ...dates] = task.question.match(/\d+/g)!.map(Number);
+		expect(year).toBeGreaterThan(2000);
+		const thursdays = Array.from({ length: 30 }, (_, i) => i + 1).filter(
+			(day) => new Date(Date.UTC(year, 10, day)).getUTCDay() === 4,
+		);
+		expect(dates).toEqual(thursdays);
+		expect(solves(task, "November " + thursdays[3])).toBe(true);
+	});
+
+	it("splits the quoted total among the children", () => {
+		const task = bonus("london-tickets");
+		const [, count, price] = task.excerpt!.match(
+			/(\w+) child return tickets. (\w+) pounds altogether/i,
+		)!;
+		const children = asNumber(count),
+			total = asNumber(price);
+		expect(solves(task, "£" + total / children)).toBe(true);
+	});
+
+	it("subtracts the meeting interval from the start time", () => {
+		const task = bonus("charity");
+		const [hours, minutes] = task.question.match(/\d+/g)!.map(Number);
+		expect(task.question).toContain("eine Viertelstunde früher");
+		const meet = hours * 60 + minutes - 15;
+		expect(
+			solves(
+				task,
+				`Let's meet at ${Math.floor(meet / 60)}:${String(meet % 60).padStart(2, "0")}.`,
+			),
+		).toBe(true);
+	});
+
+	it("uses the supplied class size and percentage", () => {
+		const task = bonus("media-habits");
+		const [total, percent] = task.question.match(/\d+/g)!.map(Number);
+		const word = numbers[(total * percent) / 100];
+		expect(
+			solves(task, word[0].toUpperCase() + word.slice(1) + " children"),
+		).toBe(true);
+	});
+
+	it("compares the stated heights", () => {
+		const task = bonus("comparatives");
+		const [a, b, c] = task.question.match(/\d+/g)!.map(Number);
+		expect(b).toEqual(c);
+		expect(b).toBeGreaterThan(a);
+		expect(solves(task, "B is as tall as C and taller than A.")).toBe(true);
+	});
+
+	it("divides the tree count in Maya's script among the groups", () => {
+		const task = bonus("listening-stories");
+		const count = findLesson("e6-listening-stories")!.material.match(
+			/plant (\w+) young trees/,
+		)![1];
+		const [, groups, trees] = task.question.match(
+			/(\w+) Gruppen teilen die (\p{L}+) Bäume/u,
+		)!;
+		const german =
+			"null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf".split(
+				" ",
+			);
+		expect(german.indexOf(trees)).toBe(asNumber(count));
+		const teams = german.indexOf(groups.toLowerCase());
+		expect(teams).toBeGreaterThan(0);
+		expect(solves(task, String(asNumber(count) / teams))).toBe(true);
+	});
+
+	it("doubles the cooking time per side", () => {
+		const task = bonus("reading-techniques", 1);
+		const minutes = task.question.match(/Fry for (\w+) minutes each side/)![1];
+		expect(solves(task, String(asNumber(minutes) * 2))).toBe(true);
+	});
 });

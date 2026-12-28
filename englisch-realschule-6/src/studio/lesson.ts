@@ -2,7 +2,12 @@
 // One step is on screen at a time and each can be opened freely.
 import { SOURCES, STAGES } from "../curriculum";
 import { readLocalScript, waitForLocalEnglishVoice } from "../listening";
-import { explorer, bindExplorer, writingMaterial } from "../workshop";
+import {
+	explorer,
+	bindExplorer,
+	readingIllustration,
+	writingMaterial,
+} from "../workshop";
 import { calm, replay } from "../motion";
 import { canAccept, canReview, esc } from "../practice";
 import {
@@ -209,7 +214,7 @@ class LessonApp {
 		if (step === "understand") {
 			this.root.insertAdjacentHTML(
 				"beforeend",
-				`<details class="story"><summary>Alles noch einmal lesen</summary>${this.lesson.paragraphs.map((p) => `<p>${rich(p)}</p>`).join("")}<p>${rich(this.lesson.takeaway)}</p></details>${this.material()}`,
+				`<details class="story"><summary>Alles noch einmal lesen</summary>${this.lesson.paragraphs.map((p) => `<p>${rich(p)}</p>`).join("")}${readingIllustration(this.lesson.id)}<p>${rich(this.lesson.takeaway)}</p></details>${this.material()}`,
 			);
 		}
 		bindExplorer(this.root);

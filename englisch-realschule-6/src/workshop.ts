@@ -153,6 +153,12 @@ const pictures: Record<string, [string, () => string]> = {
 	"e6-past-progressive": ["Zeitstrahl einstellen", renderTimelineExplorer],
 	"e6-media-habits": ["Umfrage lesen", renderMediaChart],
 };
+export function readingIllustration(id: string): string {
+	const pic = pictures[id];
+	return pic
+		? `<div class="explorer"><h3>${esc(pic[0])}</h3>${pic[1]()}</div>`
+		: "";
+}
 export function explorer(id: string) {
 	const pic = pictures[id];
 	return pic

@@ -166,6 +166,36 @@ function exercise(l) {
 		),
 		"missing long text",
 	);
+	const readingControl = {
+		"e6-london-directions": "[data-pin]",
+		"e6-london-city": "[data-pin]",
+		"e6-comparatives": "#compare-a",
+		"e6-past-progressive": "#timeline-slider",
+	}[l.id];
+	if (readingControl) {
+		const el = one(".story " + readingControl);
+		check(
+			el?.checkVisibility() && el.getBoundingClientRect().width > 0,
+			"reading illustration missing",
+		);
+		if (el.matches("[data-pin]")) {
+			const last = all(".story [data-pin]").at(-1);
+			last.click();
+			check(
+				one(".story #location").textContent === last.textContent,
+				"reading map did not change",
+			);
+		} else {
+			const readout = one(".story #compare-en, .story #timeline-readout");
+			const before = readout.textContent;
+			el.value = el.min;
+			el.dispatchEvent(new Event("input"));
+			check(
+				readout.textContent !== before,
+				"reading slider did not change the sentence",
+			);
+		}
+	}
 	step("workshop");
 	page(0);
 	click('[data-card="1"]');
@@ -216,7 +246,15 @@ function exercise(l) {
 			};
 			type("zzz");
 			hint();
-			for (const a of t.answers) {
+			// Do not take the expected temperature from the answer key.
+			const weather = l.id === "e6-usa-weather" && i === 3;
+			if (weather) {
+				type("68,sixty-eight,sixty eight");
+				hint();
+			}
+			for (const a of weather
+				? ["68", "sixty-eight", "sixty eight", "sixty‑eight"]
+				: t.answers) {
 				type(a.replaceAll("'", "’"));
 				good();
 			}
@@ -432,6 +470,30 @@ async function checkLessons() {
 						);
 						await shot("range-" + l.id + "-" + a + "-" + (b ?? 0));
 					}
+			}
+			await evaluate(
+				`document.querySelector('button[data-step="understand"]').click(); document.querySelector(".story summary").click()`,
+			);
+			for (const width of [320, 1280]) {
+				await send("Emulation.setDeviceMetricsOverride", {
+					width,
+					height: 900,
+					deviceScaleFactor: 1,
+					mobile: width === 320,
+				});
+				assert.equal(
+					await evaluate(
+						'document.querySelector(".story .explorer")?.checkVisibility()',
+					),
+					true,
+					l.id + " reading illustration",
+				);
+				assert.equal(
+					await evaluate("document.documentElement.scrollWidth"),
+					width,
+					l.id + " reading width",
+				);
+				await shot("reading-" + width + "-" + l.id);
 			}
 		}
 		tasks += await evaluate("(" + exercise + ")(" + JSON.stringify(l) + ")");

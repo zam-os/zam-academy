@@ -282,7 +282,9 @@
 			{
 				"question": "*In New York it's __ degrees Fahrenheit.* (Zahl)",
 				"answers": [
-					"68,sixty-eight,sixty eight",
+					"68",
+					"sixty-eight",
+					"sixty eight",
 					"sixty‑eight"
 				],
 				"tip": "Achte auf die letzte Stadt.",
@@ -323,7 +325,7 @@
 		],
 		"paragraphs": [
 			"Der Alltag amerikanischer Jugendlicher hängt stark davon ab, ob sie in einer Großstadt oder auf dem Land wohnen. In Städten wie New York oder Chicago leben viele Familien in Wohnungen (apartments), gehen zu Fuß zur U-Bahn (subway) und haben Läden, Parks und Bibliotheken ganz in der Nähe. Auf dem Land, zum Beispiel auf einer Farm im Mittleren Westen oder in einer Kleinstadt in Montana, sind die Wege viel länger.",
-			"Beispiel im Vergleich: Noah aus Brooklyn fährt 15 Minuten mit der subway zur middle school und trifft Freunde auf dem Basketballplatz im Viertel. Hannah aus einer Kleinstadt in Iowa wohnt in einem Haus mit großem Garten, fährt 35 Minuten mit dem gelben school bus und braucht für das Training oft das Auto der Eltern. Beide gehen auf öffentliche Schulen und haben nachmittags Schulklubs."
+			"Noah aus Brooklyn geht fünf Minuten zu Fuß zur U-Bahn, der *subway*. Dann fährt er drei Stationen bis zur Schule. Nachmittags spielt er im Park Handball oder geht in die Bibliothek. Hannah wohnt in einer Kleinstadt in Iowa in einem Haus mit großem Garten. Um 7:15 Uhr holt sie der gelbe Schulbus ab. Nach der Schule besucht sie die Theatergruppe. Ihr Vater fährt sie zum Fußballtraining in den Nachbarort."
 		],
 		"material": "Two teens, two daily lives:\nNoah (12, Brooklyn, New York): “I live in a fourth-floor apartment. Every morning I walk five minutes to the subway and ride three stops to school. After school I play handball in the city park or visit the local library.”\nHannah (12, a small town in Iowa): “Our house has a big yard, and our nearest neighbour lives two miles away. A yellow school bus picks me up at 7:15 a.m. After school I take part in the drama club, and my dad drives me to soccer practice in the next town.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · erfundene Alltagsberichte",
@@ -364,19 +366,19 @@
 					"icon": "blocks",
 					"term": "apartment",
 					"label": "Wohnung",
-					"text": "Noah wohnt im erfundenen Beispiel in Brooklyn in einer Wohnung, nahe am Park. Er geht fünf Minuten zur U-Bahn, der *subway*."
+					"text": "Noah wohnt in Brooklyn in einer Wohnung. Er geht fünf Minuten zur U-Bahn, der *subway*, und fährt drei Stationen zur Schule."
 				},
 				{
 					"icon": "bus",
 					"term": "school bus",
 					"label": "Schulbus",
-					"text": "Hannah wohnt in einem Haus mit Garten in Iowa. Auf dem Land sind Wege oft länger. Der gelbe Schulbus holt sie ab."
+					"text": "Hannah wohnt in einem Haus mit Garten in Iowa. Um 7:15 Uhr holt der gelbe Schulbus sie ab. Das ist die Abholzeit. Wie lange sie fährt, erzählt sie nicht."
 				},
 				{
 					"icon": "ball",
 					"term": "after school",
 					"label": "nach Schulschluss",
-					"text": "Ob Stadt oder Land, viele Jugendliche besuchen nach der Schule Klubs. Noah spielt Handball, Hannah geht zum Theater und Fußball."
+					"text": "Noah spielt nach der Schule Handball oder besucht die Bibliothek. Hannah geht zur Theatergruppe und zum Fußballtraining."
 				}
 			],
 			"mark": {
@@ -760,7 +762,7 @@
 		],
 		"bonus": [
 			{
-				"question": "Die Donnerstage im November liegen auf dem 2., 9., 16., 23. und 30. Wann trifft sich Chloe zum Dankfest?",
+				"question": "Du liest Chloes Brief von 2023. Im November waren der 2., 9., 16., 23. und 30. jeweils ein Donnerstag. Wann feierte ihre Familie *Thanksgiving*?",
 				"answer": "November 23",
 				"wrong": [
 					"November 16",

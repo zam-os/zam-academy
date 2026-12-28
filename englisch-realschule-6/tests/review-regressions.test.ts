@@ -71,3 +71,56 @@ describe("Grade 6 Realschule pedagogical accuracy checks", () => {
 		expect(US_CITIES.washington.region).toBe("midAtlantic");
 	});
 });
+
+describe("lesson text agrees with the material learners see", () => {
+	it("accepts each New York temperature separately and rejects the joined list", () => {
+		const weather = findLesson("e6-usa-weather")!;
+		const fromReport = /New York City,.*?at (\d+) degrees/.exec(
+			weather.material,
+		)![1];
+		const forms = [fromReport, "sixty-eight", "sixty eight", "sixty‑eight"];
+		for (const form of forms) {
+			expect(
+				checkPractice(weather.practice, ["cool", "raincoat", form]),
+			).toEqual([true, true, true]);
+		}
+		expect(
+			checkPractice(weather.practice, [
+				"cool",
+				"raincoat",
+				forms.slice(0, 3).join(","),
+			])[2],
+		).toBe(false);
+	});
+
+	it("distinguishes walking time, stops, pickup time and after-school activities", () => {
+		const { material, paragraphs } = findLesson("e6-usa-teens")!;
+		expect(material).toContain(
+			"walk five minutes to the subway and ride three stops",
+		);
+		expect(material).toContain("play handball");
+		const pickup = /picks me up at (\d+:\d+)/.exec(material)![1];
+		const example = paragraphs.join(" ");
+		expect(example).toMatch(/Noah.*fünf Minuten.*drei Stationen.*Handball/);
+		expect(example).toContain(pickup);
+		expect(example).not.toMatch(/Basketball|(?:15|35) Minuten/);
+	});
+
+	it("quotes Maya's plan without guessing why Lucas called", () => {
+		const { material, quiz } = findLesson("e6-listening-stories")!;
+		expect(quiz.question).toMatch(/Maya/);
+		expect(quiz.excerpt).toContain("Our school eco-club");
+		expect(material).toContain(quiz.excerpt);
+		expect(quiz.excerpt).toMatch(/plant .*trees/);
+		expect(JSON.stringify(quiz)).not.toContain("Lucas");
+	});
+
+	it("turns left after the bridge in the reading, dialogue and model", () => {
+		const l = findLesson("e6-london-directions")!;
+		for (const text of [l.paragraphs.join(" "), l.material, l.tasks[1].model]) {
+			expect(text).toMatch(
+				/across the bridge[^.!?]*[.,] turn left.*along the river/i,
+			);
+		}
+	});
+});
