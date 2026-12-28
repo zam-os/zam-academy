@@ -1534,7 +1534,7 @@ const silbentrennung: StudioLesson = {
 	],
 	tips: [
 		"c und k stehen für einen Laut. Dürfen sie auseinander?",
-		"Beim Trennen kommen keine neuen Buchstaben dazu.",
+		"Aus welchen zwei Wörtern besteht „Spielecke“?",
 		"Darf ein A allein am Zeilenende stehen?",
 	],
 	slips: [

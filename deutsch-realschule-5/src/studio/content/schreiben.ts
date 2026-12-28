@@ -513,6 +513,7 @@ const brief: StudioLesson = {
 				[c("start", "Liebe Mina,", "Komma")],
 				[c("middle", "vielen Dank für deine Karte.", "klein")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -522,6 +523,7 @@ const brief: StudioLesson = {
 				[c("subject", "Schade, dass du nicht kommen kannst.", "Antwort")],
 				[c("verb", "Ich erzähle dir, wie es war.", "dein Anliegen")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",

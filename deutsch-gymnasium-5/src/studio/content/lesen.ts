@@ -55,6 +55,7 @@ const lesespuren: StudioLesson = {
 				[c("plain", "Der Eisvogel", "Überschrift")],
 				[c("genitive", "Was frisst der Eisvogel?", "deine Frage")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -75,6 +76,7 @@ const lesespuren: StudioLesson = {
 				[c("genitive", "übrige Bücher")],
 				[c("fact", "Bücher, die noch da sind", "aus dem Zusammenhang")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -421,6 +423,7 @@ const klang: StudioLesson = {
 				[c("genitive", "Der Bach flüstert.", "sprachliches Bild")],
 				[c("genitive", "Der Bach klingt wie leises Flüstern.", "Vergleich")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -573,6 +576,7 @@ const lesetagebuch: StudioLesson = {
 				[c("time", "Kapitel 2", "Fundstelle"), c("fact", "Ein Hund taucht auf.", "Ereignis")],
 				[c("guess", "Amira ist vorsichtig.", "Eindruck"), c("verb", "Wem gehört er?", "Frage")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -1065,6 +1069,7 @@ const recherche: StudioLesson = {
 				[c("genitive", "Wann ist die Stadtbücherei am Samstag offen?", "Frage")],
 				[c("subject", "Stadtbücherei"), c("accusative", "Öffnungszeiten"), c("time", "Samstag")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -1147,7 +1152,7 @@ const recherche: StudioLesson = {
 	tips: [
 		"Wer legt die Öffnungszeiten fest?",
 		"Gute Suchwörter stammen aus deiner Frage.",
-		"An Feiertagen gilt oft etwas Besonderes. Wer weiß das zuerst?",
+		"Dasselbe Kürzel klebt auch auf dem Buchrücken. Wozu wohl?",
 	],
 	slips: [
 		"Der Beitrag ist von 2019. Öffnungszeiten ändern sich.",
@@ -1584,6 +1589,7 @@ const fabel: StudioLesson = {
 				[c("middle", "Fuchs lobt, Krähe singt", "Handlung")],
 				[c("end", "Fuchs hat Käse", "Ergebnis")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -1667,7 +1673,7 @@ const fabel: StudioLesson = {
 	],
 	tips: [
 		"Wer hat am Ende den Käse? War das Zufall?",
-		"Wozu lobt der Fuchs die Krähe?",
+		"Wer denkt sich hier etwas aus? Schau auf die Handlung und nicht auf die Tierart.",
 		"Die Lehre soll auch Menschen helfen, die gar keinen Käse haben.",
 	],
 	slips: [
@@ -1930,6 +1936,7 @@ const diagramme: StudioLesson = {
 			title: "Werte vergleichen",
 			text: "Rechne den Unterschied aus: Sechs Kinder wählen Tiere, vier wählen Fantasie.",
 			chips: [[c("fact", "6 − 4 = 2", "rechnen")], [c("verb", "zwei Kinder mehr für Tiere", "Vergleich")]],
+			leads: true,
 		},
 		{
 			kind: "text",

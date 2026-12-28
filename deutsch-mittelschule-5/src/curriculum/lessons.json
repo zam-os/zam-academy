@@ -936,13 +936,15 @@
 				"feedback": "Der Suchbegriff benennt Ort, gesuchte Angabe und Wochentag."
 			},
 			{
-				"prompt": "Die Bücherei hat an einem Feiertag vielleicht andere Zeiten. Wie prüfst du das?",
+				"prompt": "Du suchst nach „Stadtbücherei Öffnungszeiten“. Es kommen Treffer aus vielen Städten. Was machst du?",
 				"options": [
-					"Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
-					"Ich übernehme immer die Zeiten des Blogs."
+					"Ich nehme einfach den obersten Treffer.",
+					"Ich lösche ein Wort und suche noch einmal.",
+					"Ich schreibe den Namen meiner Stadt dazu."
 				],
-				"answer": "Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
-				"feedback": "Eine Ausnahme lässt sich mit einer aktuellen Auskunft der zuständigen Stelle klären."
+				"answer": "Ich schreibe den Namen meiner Stadt dazu.",
+				"former": "Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
+				"feedback": "Mit dem Namen der Stadt wird deine Suche genauer. Der oberste Treffer kann zu einer ganz anderen Bücherei gehören, und mit weniger Wörtern findest du noch mehr Unpassendes."
 			}
 		],
 		"tasks": {
@@ -1046,13 +1048,15 @@
 		"lehrplan": "D5 LB 2.4, 4.1",
 		"cases": [
 			{
-				"prompt": "Welche Reaktion unterstützt Jo?",
+				"prompt": "Emre ist krank und braucht die Hausaufgaben. Welche Nachricht an Frau Aydin passt?",
 				"options": [
-					"Ich leite es nicht weiter. Wir hören damit auf.",
-					"Ich lache mit, damit ich dazugehöre."
+					"„Hi, bin krank, was haben wir auf?“",
+					"„Liebe Frau Aydin, ich bin krank. Was haben wir auf? Viele Grüße von Emre“",
+					"„Liebe Frau Aydin, heute geht es leider nicht. Viele Grüße von Emre“"
 				],
-				"answer": "Ich leite es nicht weiter. Wir hören damit auf.",
-				"feedback": "„Ich leite es nicht weiter“ stoppt die eigene Beteiligung und stärkt Jo."
+				"answer": "„Liebe Frau Aydin, ich bin krank. Was haben wir auf? Viele Grüße von Emre“",
+				"former": "Ich leite es nicht weiter. Wir hören damit auf.",
+				"feedback": "Anrede, Anliegen und Gruß sind da. Bei „heute geht es leider nicht“ weiß Frau Aydin gar nicht, was Emre braucht."
 			},
 			{
 				"prompt": "Wie klärst du eine mehrdeutige Nachricht?",
@@ -1226,13 +1230,15 @@
 		"lehrplan": "D5 LB 2.4, 1.4",
 		"cases": [
 			{
-				"prompt": "Welcher Tonplan wirkt eher unheimlich?",
+				"prompt": "In deinem Hörspiel soll es regnen, aber draußen scheint die Sonne. Womit machst du den Regen?",
 				"options": [
-					"A: langsame Schritte, Knarren, Pause.",
-					"B: Lachen und fröhliches Miauen."
+					"mit einem Foto von dunklen Wolken",
+					"mit einem Handtuch, das ich zusammenlege",
+					"mit Reis, der auf ein Backblech rieselt"
 				],
-				"answer": "A: langsame Schritte, Knarren, Pause.",
-				"feedback": "Die Verzögerung und das Knarren lassen offen, was hinter der Tür wartet."
+				"answer": "mit Reis, der auf ein Backblech rieselt",
+				"former": "A: langsame Schritte, Knarren, Pause.",
+				"feedback": "Die Reiskörner prasseln wie Tropfen. Ein Foto kann niemand hören, und das Handtuch ist fast lautlos."
 			},
 			{
 				"prompt": "Welche Rückmeldung ist konkret?",
@@ -2116,10 +2122,11 @@
 		"lehrplan": "D5 LB 4.2",
 		"cases": [
 			{
-				"prompt": "Was zeigt „ihr“ in „Mira sucht ihr Heft“?",
-				"options": ["Zugehörigkeit", "Eine Tätigkeit"],
-				"answer": "Zugehörigkeit",
-				"feedback": "Das Possessivpronomen zeigt, wem das Heft zugeordnet wird."
+				"prompt": "„Dieses Heft gehört unserer Klasse.“ Welches Wort zeigt auf ein bestimmtes Heft?",
+				"options": ["Dieses", "unserer", "gehört"],
+				"answer": "Dieses",
+				"former": "Zugehörigkeit",
+				"feedback": "„Dieses“ ist ein Demonstrativpronomen. Es zeigt auf genau ein Heft. „Unserer“ sagt, wem es gehört."
 			},
 			{
 				"prompt": "Welche Form passt: „Jo hilft …“ (Mira)?",

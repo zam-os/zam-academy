@@ -40,6 +40,7 @@ const lesespuren: StudioLesson = {
 				[c("plain", "Der Eisvogel", "Überschrift")],
 				[c("genitive", "Was frisst der Eisvogel?", "deine Frage")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -60,6 +61,7 @@ const lesespuren: StudioLesson = {
 				[c("genitive", "übrige Bücher")],
 				[c("fact", "Bücher, die noch da sind", "aus dem Zusammenhang")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -388,6 +390,7 @@ const klang: StudioLesson = {
 				[c("genitive", "Der Bach flüstert.", "sprachliches Bild")],
 				[c("genitive", "Der Bach klingt wie leises Flüstern.", "Vergleich")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -531,6 +534,7 @@ const lesetagebuch: StudioLesson = {
 				[c("time", "Kapitel 2", "Fundstelle"), c("fact", "Ein Hund taucht auf.", "Ereignis")],
 				[c("guess", "Amira ist vorsichtig.", "Eindruck"), c("verb", "Wem gehört er?", "Frage")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -990,6 +994,7 @@ const recherche: StudioLesson = {
 				[c("genitive", "Wann ist die Stadtbücherei am Samstag offen?", "Frage")],
 				[c("subject", "Stadtbücherei"), c("accusative", "Öffnungszeiten"), c("time", "Samstag")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -1066,7 +1071,7 @@ const recherche: StudioLesson = {
 	tips: [
 		"Wer legt die Öffnungszeiten fest?",
 		"Gute Suchwörter stammen aus deiner Frage.",
-		"An Feiertagen gilt oft etwas Besonderes. Wer weiß das zuerst?",
+		"Woher soll die Suchmaschine wissen, welche Bücherei du meinst?",
 	],
 	own: tap(
 		"date",

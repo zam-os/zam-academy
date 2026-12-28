@@ -12,6 +12,8 @@ The row holds the quick check and three tasks with a tip, then two bonus tasks. 
 
 Until version 0.1 the lessons had two levels. Every task solved on either level still counts, a finished lesson stays finished, and old links with `&level=` open the lesson. `src/studio/former-level.ts` keeps the ids of the former Level 2 for this; a bonus answer never completes a Level 2 that was only half done.
 
+In four lessons one of the two cases only repeated the quick check, so version 0.3 asks something new there. `former` in `src/curriculum/lessons.json` keeps the earlier right answer: whoever had solved the old case does not solve the new one again. `tests/fixtures/former-answers.json` holds all right answers of version 0.2 for the test of this.
+
 | Folder | Content |
 | --- | --- |
 | `src/studio/content/` | the texts, rounds and tasks of all lessons, one file per room |

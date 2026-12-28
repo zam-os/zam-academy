@@ -374,6 +374,10 @@ describe("the whole way through a lesson", () => {
 		app.step("understand");
 		for (const piece of studio.pieces) {
 			expect(app.get(".lead").textContent).toBe(piece.text);
+			const rows = piece.kind === "text" ? (piece.chips?.length ?? 0) : 0;
+			expect(app.all(".board-arrow")).toHaveLength(
+				piece.kind === "text" && piece.leads ? rows - 1 : 0,
+			);
 			await app.click("#step-next");
 		}
 		expect(app.get(".memo").textContent).toContain(lesson.takeaway);
