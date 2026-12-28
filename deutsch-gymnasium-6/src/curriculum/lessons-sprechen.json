@@ -22,27 +22,6 @@
 			"wrong": "Die Ursache ist für jeden Bericht unwichtig.",
 			"explanation": "Eine Zusammenfassung erfindet keine Erklärung für eine offene Frage."
 		},
-		"visual": {
-			"kind": "timeline",
-			"title": "Einen Hörbericht ordnen · im Modell",
-			"steps": [
-				{
-					"label": "Ereignis",
-					"text": "Tauziehen auf dem Schulhof",
-					"detail": "Wer, was, wann und wo bilden die knappe Orientierung zum Bericht."
-				},
-				{
-					"label": "Ablauf",
-					"text": "Seilriss → Unterbrechung → Kontrolle",
-					"detail": "Die Pfeile sichern die gehörte Reihenfolge. „Danach“ belegt noch keine Ursache."
-				},
-				{
-					"label": "Ergebnis",
-					"text": "Fortsetzung; niemand verletzt",
-					"detail": "Auch das Ergebnis gehört dazu. Der Grund des Seilrisses bleibt ausdrücklich ungeklärt."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Was passierte nach dem Seilriss?",
@@ -108,27 +87,6 @@
 		"check": {
 			"wrong": "War irgendwie komisch.",
 			"explanation": "Die Rückmeldung nennt eine überprüfbare Stelle und einen nächsten Schritt."
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Wertschätzend Rückmeldung geben · im Modell",
-			"steps": [
-				{
-					"label": "Beobachten",
-					"text": "drei Regeln sehr schnell",
-					"detail": "Beschreibe etwas Hör- oder Sichtbares statt einer pauschalen Eigenschaft der Person."
-				},
-				{
-					"label": "Wirkung",
-					"text": "nur eine Regel notiert",
-					"detail": "Die Wirkung erklärt, warum du eine Veränderung vorschlägst."
-				},
-				{
-					"label": "Erproben",
-					"text": "nach jeder Regel pausieren",
-					"detail": "Ein Vorschlag wird nützlich, wenn die vortragende Person ihn ausprobieren und prüfen kann."
-				}
-			]
 		},
 		"cases": [
 			{
@@ -196,27 +154,6 @@
 			"wrong": "Indem du jedes einzelne Wort gleich stark betonst.",
 			"explanation": "Eine bewusste Pause richtet die Aufmerksamkeit auf die folgende Information."
 		},
-		"visual": {
-			"kind": "scene",
-			"title": "Mit Stimme und Blick gestalten · im Modell",
-			"steps": [
-				{
-					"label": "Vorbereiten",
-					"text": "Sprechgruppen markieren",
-					"detail": "Trenne an Sinnstellen, damit zusammengehörige Wörter beim Hören erkennbar bleiben."
-				},
-				{
-					"label": "Gestalten",
-					"text": "Pause vor dem Fund",
-					"detail": "Vergleiche zwei Vortragsweisen derselben Stelle und begründe die unterschiedliche Wirkung."
-				},
-				{
-					"label": "Überprüfen",
-					"text": "Rückmeldung einholen",
-					"detail": "Frage andere nach Verständlichkeit, Leserichtigkeit und Wirkung; erprobe eine Veränderung."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Welche Stelle passt zu einer leisen Stimme?",
@@ -281,82 +218,6 @@
 			"wrong": "Meinung → Gegenmeinung → Appell",
 			"explanation": "Die Reihenfolge folgt dem Weg eines Kindes bei der Ausleihe."
 		},
-		"visual": {
-			"kind": "sequence",
-			"title": "Ein Ereignis, drei Sprechziele",
-			"initial": {
-				"blocks": [
-					{
-						"label": "Anlass",
-						"text": "Die neue Spielkiste",
-						"tone": "subject"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Erzählen",
-					"text": "Lios Suche",
-					"detail": "Der verlorene Ball liefert das Ereignis. Der Fund beendet die Geschichte.",
-					"blocks": [
-						{
-							"label": "Anfang",
-							"text": "Die Kiste öffnet",
-							"tone": "subject"
-						},
-						{
-							"label": "Ereignis",
-							"text": "Ein Ball fehlt",
-							"tone": "predicate"
-						},
-						{
-							"label": "Ausgang",
-							"text": "Lio findet ihn",
-							"tone": "time"
-						}
-					]
-				},
-				{
-					"label": "Informieren",
-					"text": "Eine Ausleihe erklären",
-					"detail": "Neue Kinder brauchen die Reihenfolge, damit sie selbst etwas ausleihen können.",
-					"blocks": [
-						{
-							"label": "Ort",
-							"text": "Pausenhof",
-							"tone": "subject"
-						},
-						{
-							"label": "Zuerst",
-							"text": "Name in die Liste",
-							"tone": "predicate"
-						},
-						{
-							"label": "Zuletzt",
-							"text": "Vor dem Klingeln zurück",
-							"tone": "time"
-						}
-					]
-				},
-				{
-					"label": "Argumentieren",
-					"text": "Für eine klare Regel werben",
-					"detail": "Die Rückgaberegel erhält einen Grund, den die Gruppe nachvollziehen kann.",
-					"blocks": [
-						{
-							"label": "Vorschlag",
-							"text": "Rückgabe vor dem Klingeln",
-							"tone": "subject"
-						},
-						{
-							"label": "Grund",
-							"text": "So geht weniger verloren",
-							"tone": "reason"
-						}
-					]
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Neue Kinder fragen, wie man ausleiht. Welchen Einstieg wählst du?",
@@ -368,13 +229,14 @@
 				"feedback": "Die Kinder brauchen zuerst die Ausleihregel."
 			},
 			{
-				"prompt": "Was gehört auf deinen Stichwortzettel?",
+				"prompt": "Im Klassenrat wirbst du für eine zweite Spielekiste. Womit endet dein Beitrag am besten?",
 				"options": [
-					"Der ganze Beitrag Wort für Wort",
-					"Pausenhof → Liste → Rückgabe"
+					"„Und dann klingelte es zum Unterricht.“",
+					"„Können wir es eine Woche lang ausprobieren?“"
 				],
-				"answer": "Pausenhof → Liste → Rückgabe",
-				"feedback": "Wenige Stichwörter helfen beim freien Sprechen."
+				"answer": "„Können wir es eine Woche lang ausprobieren?“",
+				"feedback": "Die Frage lädt zu einer Entscheidung ein. Das Klingeln wäre der Schluss einer Erzählung.",
+				"former": "Pausenhof → Liste → Rückgabe"
 			}
 		],
 		"tasks": {
@@ -421,27 +283,6 @@
 		"check": {
 			"wrong": "Viele dekorative Bilder ohne Bezug.",
 			"explanation": "Die Visualisierung macht den Ablauf sichtbar und ergänzt das gesprochene Wort."
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Einen Kurzvortrag sichtbar gliedern · im Modell",
-			"steps": [
-				{
-					"label": "Einstieg",
-					"text": "Wie funktioniert der Tausch?",
-					"detail": "Die Leitfrage zeigt dem Publikum, was es am Ende verstanden haben soll."
-				},
-				{
-					"label": "Hauptteil",
-					"text": "Buch → Marke → neues Buch",
-					"detail": "Die Reihenfolge erklärt den Ablauf; kurze Beschriftungen reichen als Orientierung."
-				},
-				{
-					"label": "Abschluss",
-					"text": "gut erhalten; Freitag",
-					"detail": "Die wichtigsten Bedingungen werden am Ende noch einmal knapp gesichert."
-				}
-			]
 		},
 		"cases": [
 			{
@@ -509,27 +350,6 @@
 			"wrong": "Du darfst ab jetzt gar nicht mehr spielen.",
 			"explanation": "Die Aussage beschreibt ein eigenes Bedürfnis und vermeidet eine Abwertung."
 		},
-		"visual": {
-			"kind": "flow",
-			"title": "Im Gespräch gemeinsam weiterkommen · im Modell",
-			"steps": [
-				{
-					"label": "Zuhören",
-					"text": "Du brauchst einen ruhigen Platz.",
-					"detail": "Das sinngemäße Wiederholen zeigt, welches Bedürfnis du verstanden hast."
-				},
-				{
-					"label": "Begründen",
-					"text": "Ich verliere sonst den Faden.",
-					"detail": "Der Grund macht den Standpunkt für die andere Person nachvollziehbar."
-				},
-				{
-					"label": "Aushandeln",
-					"text": "Spielzone und Ruhezone",
-					"detail": "Ein Lösungsvorschlag berücksichtigt beide Bedürfnisse und kann gemeinsam geprüft werden."
-				}
-			]
-		},
 		"cases": [
 			{
 				"prompt": "Du möchtest widersprechen. Was tust du zuerst?",
@@ -593,67 +413,6 @@
 		"check": {
 			"wrong": "Ein Beispiel zu einem anderen Thema.",
 			"explanation": "Der Grund zeigt, warum die gewünschte Handlung sinnvoll ist."
-		},
-		"visual": {
-			"kind": "sequence",
-			"title": "Ein Vorschlag für den Klassenrat",
-			"initial": {
-				"blocks": [
-					{
-						"label": "Streitfrage",
-						"text": "Wie können Spiele zuverlässig zurückkommen?",
-						"tone": "subject"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Behauptung",
-					"text": "Eine Liste einführen",
-					"detail": "Der Vorschlag sagt, was sich ändern soll.",
-					"blocks": [
-						{
-							"label": "Vorschlag",
-							"text": "Wir führen eine Ausleihliste.",
-							"tone": "subject"
-						}
-					]
-				},
-				{
-					"label": "Grund",
-					"text": "Schnell sehen, was fehlt",
-					"detail": "Der Grund zeigt den Nutzen der Liste und passt zum Vorschlag.",
-					"blocks": [
-						{
-							"label": "Grund",
-							"text": "So sehen wir, welches Spiel noch fehlt.",
-							"tone": "reason"
-						}
-					]
-				},
-				{
-					"label": "Appell mit Einwand",
-					"text": "Eine Woche testen",
-					"detail": "Name und Spiel genügen. Das antwortet auf Sams Einwand zur Dauer.",
-					"blocks": [
-						{
-							"label": "Einwand",
-							"text": "Die Liste kostet Zeit.",
-							"tone": "subordinate"
-						},
-						{
-							"label": "Antwort",
-							"text": "Zwei kurze Angaben reichen.",
-							"tone": "reason"
-						},
-						{
-							"label": "Appell",
-							"text": "Probiert die Liste eine Woche lang.",
-							"tone": "predicate"
-						}
-					]
-				}
-			]
 		},
 		"cases": [
 			{
@@ -721,27 +480,6 @@
 		"check": {
 			"wrong": "Die Person spielt grundsätzlich falsch.",
 			"explanation": "Die Aussage nennt sichtbare Mittel und eine daraus abgeleitete Wirkung."
-		},
-		"visual": {
-			"kind": "scene",
-			"title": "Figuren durch Spiel verstehen · im Modell",
-			"steps": [
-				{
-					"label": "Motiv",
-					"text": "Sam will das Heft sicher abgeben.",
-					"detail": "Der Wunsch erklärt das Zögern und lässt sich mit Sams Aussage begründen."
-				},
-				{
-					"label": "Ausdruck",
-					"text": "leise Stimme; Blick zur Tür",
-					"detail": "Vergleiche, wie Haltung und Stimme deine Deutung für andere erkennbar machen."
-				},
-				{
-					"label": "Alternative",
-					"text": "gemeinsam nachfragen",
-					"detail": "Eine neue Handlung kann den Konflikt lösen; sie muss zur Situation passen."
-				}
-			]
 		},
 		"cases": [
 			{

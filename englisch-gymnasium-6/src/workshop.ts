@@ -1,17 +1,14 @@
+import { diagram } from "./places-map";
+import { at, motif } from "./studio/art";
 import { esc } from "./practice";
 import {
 	renderPictureScene,
 	renderTownMap,
 	renderUkRegionsMap,
 	renderUsRegionsMap,
-	TOWN_ROUTES,
 } from "./places-map";
-import type { Lesson, Workshop } from "./types";
-
-export function workshopGoals(workshop: Workshop, answers: string[]): boolean[] {
-	return workshop.goals.map((goal, index) => answers[index] === goal.answer);
-}
-
+import { findLesson } from "./curriculum";
+import type { Lesson, Level } from "./types";
 export type ComparisonAdjective = "fast" | "exciting" | "good";
 
 export function comparisonSentence(
@@ -21,261 +18,175 @@ export function comparisonSentence(
 ): string {
 	const a = Math.max(1, Math.min(5, Math.round(bikeScore)));
 	const b = Math.max(1, Math.min(5, Math.round(trainScore)));
-	const forms: Record<
-		ComparisonAdjective,
-		{ base: string; comp: string; sup: string }
-	> = {
-		fast: { base: "fast", comp: "faster", sup: "the fastest" },
+	const forms: Record<ComparisonAdjective, { base: string; comp: string }> = {
+		fast: { base: "fast", comp: "faster" },
 		exciting: {
 			base: "exciting",
 			comp: "more exciting",
-			sup: "the most exciting",
 		},
-		good: { base: "good", comp: "better", sup: "the best" },
+		good: { base: "good", comp: "better" },
 	};
 	const f = forms[adjective];
-	if (a === b) return `The bike is as ${f.base} as the train. (${f.sup})`;
+	if (a === b) return `The bike is as ${f.base} as the train.`;
 	if (a > b)
-		return `The bike is ${f.comp} than the train. The bike has ${f.sup} score here.`;
-	return `The train is ${f.comp} than the bike. The train has ${f.sup} score here.`;
+		return `The bike is ${f.comp} than the train. The bike wins this round.`;
+	return `The train is ${f.comp} than the bike. The train wins this round.`;
 }
 
-function renderTimelineExplorer(lessonId: string): string {
-	const isProgressive = lessonId === "e6-past-progressive";
-	return `<div class="timeline-explorer">
-		<div class="map-controls" role="group" aria-label="Zeitform umschalten">
-			<button type="button" class="button secondary" data-timeline-mode="primary" aria-pressed="true">${isProgressive ? "Unterbrechung (while + when)" : "Ergebnis jetzt (present perfect)"}</button>
-			<button type="button" class="button secondary" data-timeline-mode="secondary" aria-pressed="false">${isProgressive ? "Zwei parallele Handlungen" : "Fester Zeitpunkt (simple past)"}</button>
-		</div>
-		<svg viewBox="0 0 460 120" role="img" aria-label="Zeitstrahl zum Vergleich der englischen Zeiten">
-			<line x1="28" y1="78" x2="432" y2="78" class="timeline-axis"/>
-			<polygon points="432,73 444,78 432,83" class="timeline-arrow"/>
-			<text x="415" y="102" class="timeline-label">NOW</text>
-			<rect id="timeline-span" x="62" y="42" width="180" height="22" rx="11" class="timeline-bar"/>
-			<circle id="timeline-point" cx="190" cy="53" r="9" class="timeline-dot"${isProgressive ? "" : " hidden"}/>
-			<path id="timeline-bridge" d="M242 53 H415" class="timeline-bridge"${isProgressive ? " hidden" : ""}/>
-			<text id="timeline-caption-a" x="152" y="30" text-anchor="middle" class="timeline-text">${isProgressive ? "was walking (länger)" : "have lost my key"}</text>
-			<text id="timeline-caption-b" x="285" y="102" text-anchor="middle" class="timeline-text">${isProgressive ? "started to rain (plötzlich)" : "Resultat jetzt sichtbar"}</text>
-		</svg>
-		<p class="small" id="timeline-readout" lang="en" aria-live="polite">${
-			isProgressive
-				? "While I was walking home, it started to rain."
-				: "I have lost my key, so I cannot open the door now."
-		}</p>
-	</div>`;
+function timeline(id: string) {
+	const past = {
+		name: "Simple past",
+		pin: [142, 86],
+		note: "I lost my key yesterday.",
+		trace: "M125 86H159",
+	} as const;
+	const now = {
+		name: "Present perfect",
+		pin: [506, 86],
+		note: "I have lost my key. I can't open the door.",
+		trace: "M142 86H506",
+	} as const;
+	const background = {
+		name: "Past progressive",
+		pin: [188, 86],
+		note: "I was reading when the phone rang.",
+		trace: "M58 86H324",
+	} as const;
+	const event = {
+		name: "Simple past",
+		pin: [188, 86],
+		note: "The phone rang while I was reading.",
+		trace: "M188 46V127",
+	} as const;
+	const options =
+		id === "e6-past-progressive"
+			? [background, event]
+			: id === "e6-present-perfect"
+				? [now, past]
+				: [past, now];
+	return (
+		diagram(
+			"0 0 560 160",
+			"Time runs from left to right. The clock marks now.",
+			`<rect width="560" height="160" fill="#d2eaf5" rx="18"/><path class="timeline-axis" d="M22 86H536L521 72M536 86L521 100M506 62V130" stroke="#1b3c58" stroke-width="5" fill="none"/>${at(506, 33, motif("clock"), 0.58)}`,
+			options,
+		) +
+		(id === "e6-past-progressive"
+			? "<p>Was lief schon? Was geschah plötzlich? Wechsle zwischen Zeitspanne und Ereignis.</p>"
+			: "<p>Links liegt die Vergangenheit. Die Uhr zeigt jetzt. Wechsle zwischen dem Zeitpunkt und der Folge für heute.</p>")
+	);
 }
-
-function renderComparisonExplorer(): string {
-	return `<div class="comparison-explorer">
-		<div class="comparison-controls">
-			<label for="comp-adj">Adjektivtyp
-				<select id="comp-adj">
-					<option value="fast">einsilbig: fast → faster → the fastest</option>
-					<option value="exciting">mehrsilbig: exciting → more exciting → the most exciting</option>
-					<option value="good">unregelmäßig: good → better → the best</option>
-				</select>
-			</label>
-			<label for="comp-bike">Bike (1–5)
-				<input id="comp-bike" type="range" min="1" max="5" value="2">
-			</label>
-			<label for="comp-train">Train (1–5)
-				<input id="comp-train" type="range" min="1" max="5" value="4">
-			</label>
-		</div>
-		<p id="comp-readout" lang="en" aria-live="polite"></p>
-	</div>`;
+function comparison() {
+	return `<p>Vergib erfundene Punkte von 1 bis 5. Mehr Punkte bedeuten eine höhere Bewertung.</p>
+ <label>Eigenschaft <select id="adjective" lang="en"><option>fast</option><option>exciting</option><option>good</option></select></label>
+ ${["Rad", "Zug"].map((label, i) => `<label class="bar">${label}<input type="range" id="compare-${i ? "b" : "a"}" min="1" max="5" value="${i ? 4 : 2}"><output id="score-${i}">${i ? 4 : 2}</output></label>`).join("")}
+ <p lang="en" id="compare-en" role="status"></p>`;
 }
-
-function renderIntonationGuide(): string {
-	return `<div class="sound-guide">
-		<div class="sound-card"><strong>Yes/No &amp; unsichere Tags ↗</strong><p lang="en">Are you coming? / It's warm, isn't it? ↗</p></div>
-		<div class="sound-card"><strong>Wh-Fragen &amp; sichere Tags ↘</strong><p lang="en">Where are you from? / It's warm, isn't it? ↘</p></div>
-		<div class="sound-card"><strong>-ed im Past / Participle</strong><p lang="en">walked /t/ · played /d/ · started /ɪd/</p></div>
-	</div>`;
+function illustration(l: Lesson) {
+	switch (l.kind) {
+		case "map-uk":
+			return renderUkRegionsMap();
+		case "map-us":
+			return renderUsRegionsMap();
+		case "picture":
+			return renderPictureScene();
+		case "directions":
+			return renderTownMap();
+		case "timeline":
+			return timeline(l.id);
+		case "comparison":
+			return comparison();
+		default:
+			return "";
+	}
 }
-
-function illustration(lesson: Lesson): string {
-	if (lesson.workshop.kind === "map-uk") return renderUkRegionsMap();
-	if (lesson.workshop.kind === "map-us") return renderUsRegionsMap();
-	if (lesson.workshop.kind === "directions") return renderTownMap();
-	if (lesson.workshop.kind === "picture") return renderPictureScene();
-	if (lesson.workshop.kind === "timeline")
-		return renderTimelineExplorer(lesson.id);
-	if (lesson.workshop.kind === "comparison") return renderComparisonExplorer();
-	if (lesson.workshop.kind === "sound") return renderIntonationGuide();
+function title(l: Lesson) {
+	switch (l.kind) {
+		case "timeline":
+			return "Zeitstrahl ausprobieren";
+		case "picture":
+			return "Den Park erkunden";
+		case "comparison":
+			return "Rad und Zug vergleichen";
+		case "directions":
+			return "Stadtplan · erfundene Wege";
+		default:
+			return "Kartenskizze · Norden oben";
+	}
+}
+export function explorer(id: string) {
+	const l = findLesson(id)!;
+	const art = illustration(l);
+	return art
+		? `<details class="explorer"><summary>${title(l)}</summary>${art}</details>`
+		: "";
+}
+export function readingIllustration(id: string) {
+	const l = findLesson(id)!;
+	const art = illustration(l);
+	return art ? `<div class="explorer"><h3>${title(l)}</h3>${art}</div>` : "";
+}
+export function writingMaterial(l: Lesson, slot: Level) {
+	if (["map-uk", "map-us", "picture", "directions"].includes(l.kind))
+		return `<div class="explorer">${illustration(l)}</div>`;
+	if (slot === 2 && l.id === "e6-story-writing")
+		return `<div class="comic">${["crate", "map", "key"].map((icon) => `<svg aria-hidden="true" viewBox="-52 -52 104 104">${motif(icon)}</svg>`).join("")}</div>`;
+	if (l.id === "e6-listening")
+		return `<p class="excerpt" lang="en">Bristol station · signal problem · twenty minutes late · worried, then relieved · ferry will wait · 6:30 outside the main gate</p>`;
+	if (
+		slot === 1 &&
+		[
+			"e6-current-events",
+			"e6-menu-recipe",
+			"e6-poem",
+			"e6-mediation-oral",
+			"e6-mediation-written",
+		].includes(l.id)
+	) {
+		const source: Record<string, string> = {
+			"e6-current-events":
+				"What happened? When? Where? Who took part? Which source did you check, and when?",
+			"e6-menu-recipe":
+				"Pancakes · Mix flour, eggs, milk and salt. Fry in butter. Serve with lemon and sugar or fresh berries.",
+			"e6-poem": l.material,
+			"e6-mediation-oral": l.material.split("\nMissing word")[0],
+			"e6-mediation-written":
+				"Saturday · Dolphins of Cornwall · Documentary at 17:15 with Q&A. Students £5 before Friday, £7 at the door. Bring your student card!",
+		};
+		return `<p class="excerpt material" lang="en">${esc(source[l.id])}</p>`;
+	}
 	return "";
 }
-
-export function renderWorkshop(lesson: Lesson): string {
-	return `<section class="panel workshop" aria-labelledby="workshop-title"><h2 id="workshop-title">Deine Entdeckerwerkstatt</h2><p>Verbinde die Bausteine. Beobachte, was sich ändert, und erreiche die drei Ziele. Du kannst jede Auswahl ändern.</p>${illustration(lesson)}<div class="construction">${lesson.workshop.goals
-		.map((goal, index) => {
-			const options = [
-				...goal.options.slice(index + 1),
-				...goal.options.slice(0, index + 1),
-			];
-			return `<div class="construction-row" data-goal="${index}"><span class="goal-number" aria-hidden="true">${index + 1}</span><div><label for="workshop-${index}">${esc(goal.label)}</label><div class="word-chain">${goal.before ? `<span class="word-piece" lang="en">${esc(goal.before)}</span><span aria-hidden="true">→</span>` : ""}<select id="workshop-${index}" data-workshop="${index}"><option value="">Baustein wählen…</option>${options.map((option) => `<option lang="en" value="${esc(option)}">${esc(option)}</option>`).join("")}</select>${goal.after ? `<span class="word-piece" lang="en">${esc(goal.after)}</span>` : ""}</div><p class="goal-feedback small" role="status">Ziel noch offen.</p></div></div>`;
-		})
-		.join("")}</div><p id="workshop-status" role="status">0 von 3 Zielen erreicht.</p></section>`;
-}
-
-export function bindWorkshop(
-	lesson: Lesson,
-	container: HTMLElement,
-	complete: () => void,
-): void {
-	const inputs = [
-		...container.querySelectorAll<HTMLSelectElement>("[data-workshop]"),
-	];
-	for (const input of inputs)
-		input.addEventListener("change", () => {
-			const reached = workshopGoals(
-				lesson.workshop,
-				inputs.map((entry) => entry.value),
-			);
+export function bindExplorer(container: HTMLElement) {
+	for (const b of container.querySelectorAll<HTMLButtonElement>("[data-pin]")) {
+		b.onclick = () => {
+			const [x, y] = b.dataset.pin!.split(",");
 			container
-				.querySelectorAll<HTMLElement>("[data-goal]")
-				.forEach((row, index) => {
-					row.dataset.reached = String(reached[index]);
-					row.querySelector(".goal-feedback")!.textContent = reached[index]
-						? `✓ ${lesson.workshop.goals[index].explanation}`
-						: inputs[index].value
-							? "Noch offen. Vergleiche den Baustein mit der Erklärung und dem Material."
-							: "Ziel noch offen.";
-				});
-			const count = reached.filter(Boolean).length;
-			container.querySelector("#workshop-status")!.textContent =
-				`${count} von 3 Zielen erreicht.${count === 3 ? " Werkstatt gespeichert." : ""}`;
-			if (count === 3) complete();
-		});
-
-	for (const button of container.querySelectorAll<HTMLButtonElement>(
-		"[data-map-focus]",
-	))
-		button.addEventListener("click", () => {
-			const selected = button.getAttribute("aria-pressed") !== "true";
-			for (const other of container.querySelectorAll("[data-map-focus]"))
-				other.setAttribute(
-					"aria-pressed",
-					String(other === button && selected),
-				);
-			for (const layer of container.querySelectorAll<SVGGElement>(
-				"[data-map-layer]",
-			))
-				layer.style.opacity =
-					selected && layer.dataset.mapLayer !== button.dataset.mapFocus
-						? "0.18"
-						: "1";
-		});
-
-	for (const button of container.querySelectorAll<HTMLButtonElement>(
-		"[data-route]",
-	))
-		button.addEventListener("click", () => {
-			const key = button.dataset.route as keyof typeof TOWN_ROUTES;
-			const route = TOWN_ROUTES[key];
-			if (!route) return;
-			for (const other of container.querySelectorAll("[data-route]"))
-				other.setAttribute("aria-pressed", String(other === button));
-			const routePath = container.querySelector<SVGPathElement>("#town-route");
-			if (routePath) {
-				routePath.setAttribute("d", route.path);
-				routePath.removeAttribute("hidden");
-			}
-			const readout = container.querySelector("#route-readout");
-			if (readout) readout.textContent = route.note;
-		});
-
-	for (const button of container.querySelectorAll<HTMLButtonElement>(
-		"[data-scene-focus]",
-	))
-		button.addEventListener("click", () => {
-			const selected = button.getAttribute("aria-pressed") !== "true";
-			const zone = button.dataset.sceneFocus;
-			for (const other of container.querySelectorAll("[data-scene-focus]"))
-				other.setAttribute(
-					"aria-pressed",
-					String(other === button && selected),
-				);
-			for (const group of container.querySelectorAll<SVGGElement>(
-				"[data-scene-zone]",
-			))
-				group.style.opacity =
-					selected && group.dataset.sceneZone !== zone ? "0.18" : "1";
-			const readout = container.querySelector("#scene-readout");
-			if (readout) {
-				const notes: Record<string, string> = {
-					foreground:
-						"In the foreground on the left there is a bench; in the middle a girl is walking her dog; on the right two musicians are playing.",
-					middle:
-						"In the middle ground there is a pond with a bridge, and someone is riding a bike.",
-					background:
-						"In the background you can see green hills and an old tower.",
-				};
-				readout.textContent = selected && zone ? notes[zone] : notes.foreground;
-			}
-		});
-
-	for (const button of container.querySelectorAll<HTMLButtonElement>(
-		"[data-timeline-mode]",
-	))
-		button.addEventListener("click", () => {
-			const mode = button.dataset.timelineMode;
-			for (const other of container.querySelectorAll("[data-timeline-mode]"))
-				other.setAttribute("aria-pressed", String(other === button));
-			const isProgressive = lesson.id === "e6-past-progressive";
-			const dot = container.querySelector("#timeline-point");
-			const bridge = container.querySelector("#timeline-bridge");
-			const capA = container.querySelector("#timeline-caption-a");
-			const capB = container.querySelector("#timeline-caption-b");
-			const readout = container.querySelector("#timeline-readout");
-			if (isProgressive) {
-				if (mode === "secondary") {
-					dot?.setAttribute("hidden", "");
-					bridge?.setAttribute("hidden", "");
-					if (capA) capA.textContent = "while Tom was cooking";
-					if (capB) capB.textContent = "Mia was reading (gleichzeitig)";
-					if (readout)
-						readout.textContent = "While Tom was cooking, Mia was reading a book.";
-				} else {
-					dot?.removeAttribute("hidden");
-					bridge?.setAttribute("hidden", "");
-					if (capA) capA.textContent = "was walking (länger)";
-					if (capB) capB.textContent = "started to rain (plötzlich)";
-					if (readout)
-						readout.textContent = "While I was walking home, it started to rain.";
-				}
-			} else if (mode === "secondary") {
-				dot?.removeAttribute("hidden");
-				bridge?.setAttribute("hidden", "");
-				if (capA) capA.textContent = "lost my key yesterday";
-				if (capB) capB.textContent = "abgeschlossen (yesterday)";
-				if (readout)
-					readout.textContent = "I lost my key yesterday after football training.";
-			} else {
-				dot?.setAttribute("hidden", "");
-				bridge?.removeAttribute("hidden");
-				if (capA) capA.textContent = "have lost my key";
-				if (capB) capB.textContent = "Resultat jetzt sichtbar";
-				if (readout)
-					readout.textContent = "I have lost my key, so I cannot open the door now.";
-			}
-		});
-
-	const compAdj = container.querySelector<HTMLSelectElement>("#comp-adj");
-	const compBike = container.querySelector<HTMLInputElement>("#comp-bike");
-	const compTrain = container.querySelector<HTMLInputElement>("#comp-train");
-	if (compAdj && compBike && compTrain) {
+				.querySelector("#pin")!
+				.setAttribute("transform", `translate(${x} ${y})`);
+			container
+				.querySelector("#trace")!
+				.setAttribute("d", b.dataset.trace ?? "");
+			container.querySelector("#pin-label")!.textContent = b.textContent;
+			container.querySelector("#area")!.textContent = " · " + b.dataset.area;
+			for (const other of container.querySelectorAll("[data-pin]"))
+				other.setAttribute("aria-pressed", String(other === b));
+		};
+	}
+	const a = container.querySelector<HTMLInputElement>("#compare-a");
+	const b = container.querySelector<HTMLInputElement>("#compare-b");
+	const attr = container.querySelector<HTMLSelectElement>("#adjective");
+	if (a && b && attr) {
 		const update = () => {
-			const adj = compAdj.value as ComparisonAdjective;
-			container.querySelector("#comp-readout")!.textContent = comparisonSentence(
-				Number(compBike.value),
-				Number(compTrain.value),
-				adj,
+			container.querySelector("#score-0")!.textContent = a.value;
+			container.querySelector("#score-1")!.textContent = b.value;
+			container.querySelector("#compare-en")!.textContent = comparisonSentence(
+				+a.value,
+				+b.value,
+				attr.value as ComparisonAdjective,
 			);
 		};
-		compAdj.addEventListener("change", update);
-		compBike.addEventListener("input", update);
-		compTrain.addEventListener("input", update);
+		for (const ctrl of [a, b, attr]) ctrl.addEventListener("input", update);
 		update();
 	}
 }
