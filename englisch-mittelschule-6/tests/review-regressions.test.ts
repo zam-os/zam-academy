@@ -19,7 +19,7 @@ import {
 	US_WEST,
 	WALES_LAND,
 } from "../src/places-map";
-import { checkPractice, isReferenceLanguageLesson } from "../src/practice";
+import { checkPractice } from "../src/practice";
 import {
 	britishDateSpoken,
 	comparisonOutput,
@@ -48,12 +48,12 @@ describe("reviewed learner-facing language and curriculum rules", () => {
 				...lesson.paragraphs,
 				lesson.takeaway,
 				lesson.quiz.explanation,
-				...lesson.practice.map((p) => p.feedback),
+				...lesson.practice.map((p) => p.tip),
 				lesson.tasks[1].prompt,
 				lesson.tasks[2].prompt,
 				...lesson.tasks[1].criteria,
 				...lesson.tasks[2].criteria,
-				...lesson.workshop.goals.map((g) => `${g.label} ${g.explanation}`),
+				...lesson.studio.frames.map((f) => f.text),
 			].join("\n");
 			expect(germanParts).not.toMatch(/\d\.\d/);
 			expect(germanParts).not.toMatch(/(?<![A-Za-z0-9])-\d/);
@@ -64,7 +64,9 @@ describe("reviewed learner-facing language and curriculum rules", () => {
 
 		for (const atom of cell.atoms) {
 			for (const item of atom.practice_items) {
-				expect(item.question).not.toMatch(/^Schreibe\s+(eine|zwei|drei|vier)\b/);
+				expect(item.question).not.toMatch(
+					/^Schreibe\s+(eine|zwei|drei|vier)\b/,
+				);
 				expect(item.question).not.toMatch(
 					/\b(present perfect|going-to-future|past progressive|should|myself|yourself|mine|yours)\b/i,
 				);
@@ -74,8 +76,8 @@ describe("reviewed learner-facing language and curriculum rules", () => {
 
 	it("keeps hometown temperature minus sign, Sam's room scene and club/sports charts clean", () => {
 		const hometown = findLesson("e6m-hometown-weather")!;
-		expect(hometown.paragraphs.join(" ")).toContain("−2 °C");
-		expect(hometown.material).toContain("−2 °C");
+		expect(hometown.paragraphs.join(" ")).toContain("−2 °C");
+		expect(hometown.material).toContain("−2 °C");
 
 		const room = findLesson("e6m-room-flat-prepositions")!;
 		const items = room.scene?.items ?? [];
@@ -102,67 +104,58 @@ describe("reviewed learner-facing language and curriculum rules", () => {
 
 	it("accepts contracted/uncontracted forms and rejects wrong answers in practice", () => {
 		const modals = findLesson("e6m-modals-can-must-have-to")!;
-		expect(checkPractice(modals.practice, ["has to", "don't have to"])).toEqual([
-			true,
-			true,
-		]);
 		expect(
-			checkPractice(modals.practice, ["has got to", "do not have to"]),
+			checkPractice(modals.practice.slice(0, 2), ["has to", "don't have to"]),
 		).toEqual([true, true]);
-		expect(checkPractice(modals.practice, ["have to", "must"])).toEqual([
-			false,
-			false,
-		]);
+		expect(
+			checkPractice(modals.practice.slice(0, 2), [
+				"has got to",
+				"do not have to",
+			]),
+		).toEqual([true, true]);
+		expect(
+			checkPractice(modals.practice.slice(0, 2), ["have to", "must"]),
+		).toEqual([false, false]);
 
 		const future = findLesson("e6m-will-future")!;
-		expect(checkPractice(future.practice, ["won't rain", "will"])).toEqual([
-			true,
-			true,
-		]);
-		expect(checkPractice(future.practice, ["will not rain", "will"])).toEqual([
-			true,
-			true,
-		]);
-		expect(checkPractice(future.practice, ["doesn't rain", "'ll"])).toEqual([
-			false,
-			false,
-		]);
+		expect(
+			checkPractice(future.practice.slice(0, 2), ["won't rain", "will"]),
+		).toEqual([true, true]);
+		expect(
+			checkPractice(future.practice.slice(0, 2), ["will not rain", "will"]),
+		).toEqual([true, true]);
+		expect(
+			checkPractice(future.practice.slice(0, 2), ["doesn't rain", "'ll"]),
+		).toEqual([false, false]);
 
 		const souvenir = findLesson("e6m-souvenir-newsagent")!;
-		expect(checkPractice(souvenir.practice, ["6.50", "£10"])).toEqual([true, true]);
-		expect(checkPractice(souvenir.practice, ["£6.50", "10 pounds"])).toEqual([
-			true,
-			true,
-		]);
-		expect(checkPractice(souvenir.practice, ["6,50", "10"])).toEqual([true, true]);
-		expect(checkPractice(souvenir.practice, ["£6,50", "ten pounds"])).toEqual([
-			true,
-			true,
-		]);
 		expect(
-			checkPractice(souvenir.practice, ["6 pounds 50", "ten pounds"]),
+			checkPractice(souvenir.practice.slice(0, 2), ["6.50", "£10"]),
 		).toEqual([true, true]);
 		expect(
-			checkPractice(souvenir.practice, ["six pounds fifty", "10"]),
+			checkPractice(souvenir.practice.slice(0, 2), ["£6.50", "10 pounds"]),
 		).toEqual([true, true]);
-		expect(checkPractice(souvenir.practice, ["5,50", "10"])).toEqual([false, true]);
-		expect(checkPractice(souvenir.practice, ["£7.50", "10"])).toEqual([
-			false,
-			true,
-		]);
-
-		expect(isReferenceLanguageLesson(findLesson("e6m-routines-problems")!)).toBe(
-			false,
-		);
 		expect(
-			isReferenceLanguageLesson(findLesson("e6m-learning-strategies")!),
-		).toBe(true);
-		expect(isReferenceLanguageLesson(findLesson("e6m-numbers-to-1000")!)).toBe(
-			true,
-		);
+			checkPractice(souvenir.practice.slice(0, 2), ["6,50", "10"]),
+		).toEqual([true, true]);
 		expect(
-			isReferenceLanguageLesson(findLesson("e6m-adjectives-comparison")!),
-		).toBe(true);
+			checkPractice(souvenir.practice.slice(0, 2), ["£6,50", "ten pounds"]),
+		).toEqual([true, true]);
+		expect(
+			checkPractice(souvenir.practice.slice(0, 2), [
+				"6 pounds 50",
+				"ten pounds",
+			]),
+		).toEqual([true, true]);
+		expect(
+			checkPractice(souvenir.practice.slice(0, 2), ["six pounds fifty", "10"]),
+		).toEqual([true, true]);
+		expect(
+			checkPractice(souvenir.practice.slice(0, 2), ["5,50", "10"]),
+		).toEqual([false, true]);
+		expect(
+			checkPractice(souvenir.practice.slice(0, 2), ["£7.50", "10"]),
+		).toEqual([false, true]);
 
 		const room = findLesson("e6m-room-flat-prepositions")!;
 		expect(room.material).not.toContain("blue shelf");
@@ -173,9 +166,9 @@ describe("reviewed learner-facing language and curriculum rules", () => {
 		expect(lost.quiz.explanation).not.toContain("Schülerausweis");
 
 		const pronouns = findLesson("e6m-object-indefinite-demo")!;
-		expect(
-			pronouns.workshop.goals.map((g) => g.explanation).join(" "),
-		).not.toContain("Tom and me = we");
+		expect(pronouns.studio.frames.map((g) => g.text).join(" ")).not.toContain(
+			"Tom and me = we",
+		);
 	});
 
 	it("produces finite readouts for numbers, ordinals and comparisons without Romance more/most", () => {
@@ -213,7 +206,10 @@ describe("UK, USA and Town schematic map geometry", () => {
 			expect(onLand(city.pin, land), `${city.name} pin`).toBe(true);
 			expect(onLand(city.labelAt, land), `${city.name} label`).toBe(true);
 			expect(
-				Math.hypot(city.labelAt[0] - city.pin[0], city.labelAt[1] - city.pin[1]),
+				Math.hypot(
+					city.labelAt[0] - city.pin[0],
+					city.labelAt[1] - city.pin[1],
+				),
 				`${city.name} label distance`,
 			).toBeLessThan(95);
 		}
@@ -234,9 +230,9 @@ describe("UK, USA and Town schematic map geometry", () => {
 			UK_MAJOR_CITIES.dublin.pin[1],
 		);
 		const scotlandYs = SCOTLAND_LAND.map((p: MapPoint) => p[1]);
-		expect(Math.max(...scotlandYs) - Math.min(...scotlandYs)).toBeGreaterThanOrEqual(
-			140,
-		);
+		expect(
+			Math.max(...scotlandYs) - Math.min(...scotlandYs),
+		).toBeGreaterThanOrEqual(140);
 	});
 
 	it("places every US city pin and label inside its own region polygon", () => {
@@ -255,7 +251,10 @@ describe("UK, USA and Town schematic map geometry", () => {
 			expect(onLand(city.pin, region), `${city.name} pin`).toBe(true);
 			expect(onLand(city.labelAt, region), `${city.name} label`).toBe(true);
 			expect(
-				Math.hypot(city.labelAt[0] - city.pin[0], city.labelAt[1] - city.pin[1]),
+				Math.hypot(
+					city.labelAt[0] - city.pin[0],
+					city.labelAt[1] - city.pin[1],
+				),
 				`${city.name} label distance`,
 			).toBeLessThan(95);
 		}
@@ -293,5 +292,44 @@ describe("no history transfer contract in Vitest", () => {
 		expect(mapping.sources).toEqual([]);
 		expect(mapping.source_commit).toMatch(/^[0-9a-f]{40}$/);
 		expect(JSON.stringify(cell)).not.toMatch(/"replaces"|"retired_items"/);
+	});
+});
+
+describe("lesson clues agree with the source material", () => {
+	it("addresses the recipients of the camp email", () => {
+		const l = findLesson("e6m-class-trip-camp")!;
+		const greeting = l.material.split("\n")[2];
+		expect(greeting).toBe("Hi Mum and Dad,");
+		expect(l.studio.frames[2].text).toContain(greeting);
+		expect(l.studio.mark.segments.join(" ")).toMatch(/^Hi Mum and Dad,/);
+	});
+	it("keeps the call in UK time and identifies both local clocks", () => {
+		const l = findLesson("e6m-reading-tv-digital")!;
+		const time = "7:30 pm UK time";
+		expect(l.material).toContain(time);
+		expect(l.studio.frames[2].text).toContain(time);
+		expect(l.studio.frames[2].text).toMatch(
+			/19:30\sUhr in York.*Regensburg.*20:30\sUhr/,
+		);
+		expect(l.bonus[0].question).toMatch(/York.*19:20.*19:30/);
+		expect(l.bonus[1].question).toContain(time);
+		expect(checkPractice([l.practice[1]], [time])).toEqual([true]);
+	});
+	it("quotes the caller's actual request and tests the missing word", () => {
+		const l = findLesson("e6m-answering-machine")!;
+		const t = l.practice[2];
+		expect(l.material).toContain(t.excerpt);
+		expect(t.excerpt).toContain("call me back tonight on");
+		expect(t.answers).toEqual(["tonight"]);
+	});
+	it("grounds the keys, bridge and beach in the stories", () => {
+		const routine = findLesson("e6m-routines-problems")!;
+		expect(routine.material).toContain(routine.studio.mark.segments.join(" "));
+		const l = findLesson("e6m-directions-listening")!;
+		expect(l.material.toLowerCase()).toContain(
+			l.studio.talk.answer.toLowerCase().replace(/\.$/, ""),
+		);
+		const trip = findLesson("e6m-holidays-travel")!;
+		expect(trip.material).toContain(trip.bonus[1].excerpt);
 	});
 });

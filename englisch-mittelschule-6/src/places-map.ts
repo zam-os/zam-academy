@@ -1,4 +1,6 @@
 /** Schematic learning maps (UK cities, USA 50 states & regions, Town directions). Distances are not to scale. */
+import { esc } from "./practice";
+import type { Lesson } from "./types";
 export type MapPoint = readonly [number, number];
 
 const polyPath = (points: readonly MapPoint[]) =>
@@ -134,50 +136,6 @@ export const UK_MAJOR_CITIES = {
 	},
 } as const;
 
-export function renderUkCitiesMap(): string {
-	return `<figure class="uk-map"><svg viewBox="0 0 600 470" role="img" aria-label="Lernskizze der Britischen Inseln: Großbritannien mit wichtigen Städten (London, Birmingham, Manchester, Liverpool, Edinburgh, Glasgow, Cardiff), Northern Ireland (Belfast) und Republic of Ireland (Dublin).">
-	<rect width="600" height="470" rx="18" class="sea"/>
-	<g data-map-layer="countries" class="map-islands">
-		<path class="land land-uk" d="${polyPath(SCOTLAND_LAND)} Z"/>
-		<path class="land land-uk" d="${polyPath(ENGLAND_LAND)} Z"/>
-		<path class="land land-uk" d="${polyPath(WALES_LAND)} Z"/>
-		<path class="land land-uk" d="${polyPath(NORTHERN_IRELAND_LAND)} Z"/>
-		<path class="land land-ie" d="${polyPath(REPUBLIC_OF_IRELAND_LAND)} Z"/>
-		<text class="country-label" x="286" y="76" text-anchor="middle">Scotland</text>
-		<text class="country-label" x="336" y="188" text-anchor="middle">England</text>
-		<text class="country-label" x="248" y="268" text-anchor="middle">Wales</text>
-		<text class="country-label" x="168" y="146" text-anchor="middle">N. Ireland</text>
-		<text class="country-label" x="124" y="294" text-anchor="middle">Republic of Ireland</text>
-	</g>
-	<g data-map-layer="seas" class="water-labels">
-		<text x="18" y="88">Atlantic</text>
-		<text x="18" y="108">Ocean</text>
-		<text x="438" y="140">North Sea</text>
-		<text x="218" y="204">Irish Sea</text>
-		<text x="330" y="438">English Channel</text>
-		<text x="524" y="40">N ↑</text>
-	</g>
-	<g data-map-layer="cities" class="map-cities">
-		${Object.entries(UK_MAJOR_CITIES)
-			.map(
-				([id, city]) =>
-					`<circle data-city="${id}" cx="${city.pin[0]}" cy="${city.pin[1]}" r="${city.capital ? 6 : 4.5}" class="${city.capital ? "city-capital" : "city-major"}"/><text data-city-label="${id}" x="${city.labelAt[0]}" y="${city.labelAt[1]}" text-anchor="${city.anchor}">${city.name}</text>`,
-			)
-			.join("")}
-	</g>
-	</svg><figcaption>Lernskizze · Großbritannien und Irland · nicht maßstäblich. Große Kreise markieren Hauptstädte (London, Edinburgh, Cardiff, Belfast, Dublin), kleinere Kreise weitere wichtige Städte (Manchester, Liverpool, Birmingham, Glasgow).</figcaption></figure>
-	<div class="map-controls" aria-label="Kartenebenen">${[
-		["cities", "Städte"],
-		["countries", "Länder"],
-		["seas", "Meere"],
-	]
-		.map(
-			([key, label]) =>
-				`<button type="button" class="button secondary" data-map-focus="${key}" aria-pressed="false">${label} hervorheben</button>`,
-		)
-		.join("")}</div>`;
-}
-
 /* ---------- 2. USA: 50 States (Regions + Alaska + Hawaii) & Capital ---------- */
 
 export const US_WEST = [
@@ -310,110 +268,176 @@ export const US_CITIES = {
 	},
 } as const;
 
-export function renderUsaMap(): string {
-	return `<figure class="uk-map usa-map"><svg viewBox="0 0 640 390" role="img" aria-label="Lernskizze der USA: 48 zusammenhängende Staaten plus Alaska (Nordwesten) und Hawaii (Pazifik), insgesamt 50 Staaten und die Hauptstadt Washington, D.C.">
-	<rect width="640" height="390" rx="18" class="sea"/>
-	<g data-map-layer="waters" class="water-labels">
-		<text x="20" y="190">Pacific</text>
-		<text x="20" y="210">Ocean</text>
-		<text x="588" y="346" text-anchor="end">Atlantic Ocean</text>
-		<text x="360" y="42" text-anchor="middle" class="neighbour-label">Canada (north)</text>
-		<text x="320" y="346" text-anchor="middle" class="neighbour-label">Mexico (south)</text>
-		<text x="596" y="36">N ↑</text>
-	</g>
-	<g data-map-layer="regions" class="map-islands">
-		<path class="land land-uk" d="${polyPath(US_WEST)} Z"/>
-		<path class="land land-uk" d="${polyPath(US_ROCKIES)} Z"/>
-		<path class="land land-uk" d="${polyPath(US_MIDWEST)} Z"/>
-		<path class="land land-uk" d="${polyPath(US_SOUTH)} Z"/>
-		<path class="land land-uk" d="${polyPath(US_MID_ATLANTIC)} Z"/>
-		<path class="land land-uk" d="${polyPath(US_NORTHEAST)} Z"/>
-		<path class="land land-ie" d="${polyPath(US_ALASKA)} Z"/>
-		<path class="land land-ie" d="${polyPath(US_HAWAII)} Z"/>
-		<text class="country-label" x="74" y="72" text-anchor="middle">Alaska</text>
-		<text class="country-label" x="64" y="314" text-anchor="middle">Hawaii</text>
-		<text class="country-label" x="174" y="162" text-anchor="middle">West</text>
-		<text class="country-label" x="278" y="114" text-anchor="middle">Rockies</text>
-		<text class="country-label" x="400" y="96" text-anchor="middle">Midwest</text>
-		<text class="country-label" x="442" y="232" text-anchor="middle">South</text>
-		<text class="country-label" x="550" y="80" text-anchor="middle">Northeast</text>
-	</g>
-	<g data-map-layer="cities" class="map-cities">
-		${Object.entries(US_CITIES)
-			.map(
-				([id, city]) =>
-					`<circle data-city="${id}" cx="${city.pin[0]}" cy="${city.pin[1]}" r="${city.capital ? 6.5 : 4.5}" class="${city.capital ? "city-capital" : "city-major"}"/><text data-city-label="${id}" x="${city.labelAt[0]}" y="${city.labelAt[1]}" text-anchor="${city.anchor}">${city.name}</text>`,
-			)
-			.join("")}
-	</g>
-	</svg><figcaption>Lernskizze · USA (United States of America) · nicht maßstäblich. 48 zusammenhängende Staaten zwischen Kanada und Mexiko plus Alaska und Hawaii = 50 Staaten. Hauptstadt: Washington, D.C. (Federal District).</figcaption></figure>
-	<div class="map-controls" aria-label="Kartenebenen">${[
-		["cities", "Städte & Hauptstadt"],
-		["regions", "Regionen & Staaten"],
-		["waters", "Ozeane & Nachbarn"],
-	]
-		.map(
-			([key, label]) =>
-				`<button type="button" class="button secondary" data-map-focus="${key}" aria-pressed="false">${label} hervorheben</button>`,
-		)
-		.join("")}</div>`;
-}
-
 /* ---------- 3. Town Map: Directions, Services & Prepositions ---------- */
 
 export const TOWN_PLACES = {
 	station: { label: "Station", x: 36, y: 42, w: 94, h: 48, kind: "landmark" },
-	newsagent: { label: "Newsagent", x: 174, y: 42, w: 102, h: 48, kind: "service" },
-	souvenir: { label: "Souvenir Shop", x: 296, y: 42, w: 120, h: 48, kind: "service" },
+	newsagent: {
+		label: "Newsagent",
+		x: 174,
+		y: 42,
+		w: 102,
+		h: 48,
+		kind: "service",
+	},
+	souvenir: {
+		label: "Souvenir Shop",
+		x: 296,
+		y: 42,
+		w: 120,
+		h: 48,
+		kind: "service",
+	},
 	museum: { label: "Museum", x: 296, y: 138, w: 120, h: 48, kind: "landmark" },
-	hostel: { label: "Youth Hostel", x: 174, y: 198, w: 112, h: 48, kind: "service" },
-	busStop: { label: "Bus Stop", x: 174, y: 294, w: 102, h: 44, kind: "landmark" },
+	hostel: {
+		label: "Youth Hostel",
+		x: 174,
+		y: 198,
+		w: 112,
+		h: 48,
+		kind: "service",
+	},
+	busStop: {
+		label: "Bus Stop",
+		x: 174,
+		y: 294,
+		w: 102,
+		h: 44,
+		kind: "landmark",
+	},
 	park: { label: "City Park", x: 514, y: 138, w: 92, h: 96, kind: "landmark" },
 	bridge: { label: "Bridge", x: 462, y: 248, w: 58, h: 34, kind: "landmark" },
 } as const;
 
-export function renderTownMap(): string {
-	return `<figure class="uk-map town-map"><svg viewBox="0 0 620 370" role="img" aria-label="Stadtplan-Skizze für Wegerklärungen: Station, Newsagent, Souvenir Shop gegenüber vom Museum, Youth Hostel gegenüber vom Bus Stop sowie Brücke über den Fluss zum Park.">
-	<rect width="620" height="370" rx="18" class="town-ground"/>
-	<g data-map-layer="streets" class="town-streets">
-		<path d="M 484 20 Q 492 140 492 220 T 502 360" class="town-river"/>
-		<rect x="20" y="100" width="580" height="28" rx="4" class="town-road"/>
-		<rect x="20" y="252" width="580" height="26" rx="4" class="town-road"/>
-		<rect x="136" y="24" width="26" height="330" rx="4" class="town-road"/>
-		<rect x="432" y="24" width="26" height="330" rx="4" class="town-road"/>
-		<circle cx="445" cy="114" r="18" class="town-roundabout"/>
-		<text x="236" y="119" text-anchor="middle" class="street-label">High Street</text>
-		<text x="292" y="269" text-anchor="middle" class="street-label">River Street</text>
-		<text x="149" y="206" text-anchor="middle" transform="rotate(-90 149 206)" class="street-label">Station Lane</text>
-		<text x="445" y="200" text-anchor="middle" transform="rotate(-90 445 200)" class="street-label">Park Road</text>
-	</g>
-	<g data-map-layer="landmarks" class="town-places">
-		${Object.entries(TOWN_PLACES)
-			.filter(([, p]) => p.kind === "landmark")
-			.map(
-				([id, p]) =>
-					`<g data-town-place="${id}"><rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="8" class="town-building town-landmark"/><text x="${p.x + p.w / 2}" y="${p.y + p.h / 2 + 5}" text-anchor="middle">${p.label}</text></g>`,
-			)
-			.join("")}
-	</g>
-	<g data-map-layer="services" class="town-places">
-		${Object.entries(TOWN_PLACES)
-			.filter(([, p]) => p.kind === "service")
-			.map(
-				([id, p]) =>
-					`<g data-town-place="${id}"><rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="8" class="town-building town-service"/><text x="${p.x + p.w / 2}" y="${p.y + p.h / 2 + 5}" text-anchor="middle">${p.label}</text></g>`,
-			)
-			.join("")}
-	</g>
-	</svg><figcaption>Stadtplan-Lernskizze · nicht maßstäblich. Beispiel: Der Souvenir Shop liegt opposite (gegenüber) dem Museum; das Youth Hostel liegt an der Ecke Station Lane / River Street gegenüber dem Bus Stop.</figcaption></figure>
-	<div class="map-controls" aria-label="Planebenen">${[
-		["services", "Jugendherberge & Läden"],
-		["streets", "Straßen & Fluss"],
-		["landmarks", "Bahnhof, Museum & Park"],
-	]
+type Pin = readonly [string, MapPoint, string?];
+/** Keep every label at reading size outside the scaled drawing. */
+function diagram(
+	label: string,
+	size: string,
+	drawing: string,
+	points: Pin[],
+	note: string,
+) {
+	const [first, [x, y], area] = points[0];
+	return `<div class="geo"><div><svg viewBox="0 0 ${size}" role="img" aria-label="${esc(label)}">
+ ${drawing}
+ ${points.map(([, [a, b]]) => `<circle cx="${a}" cy="${b}" r="8" fill="#263859" stroke="white" stroke-width="3"/>`).join("")}
+ <g id="pin" transform="translate(${x} ${y})" fill="none" stroke="#812341" stroke-width="6"><circle r="18" stroke="white" stroke-width="12"/><circle r="18"/><circle r="7" fill="#812341"/></g>
+ </svg><p id="location" aria-live="polite" lang="en"><span id="pin-label">${esc(first)}</span><span id="area">${area ? " · " + esc(area) : ""}</span></p></div>
+ <div><p class="small">${note}</p><div class="pin-list">${points.map(([name, p, group], i) => `<button type="button" class="button secondary" lang="en" data-pin="${p.join(",")}" data-area="${esc(group ?? "")}" aria-pressed="${!i}">${esc(name)}</button>`).join("")}</div></div></div>`;
+}
+const regions = (polygons: readonly (readonly MapPoint[])[]) =>
+	polygons
 		.map(
-			([key, label]) =>
-				`<button type="button" class="button secondary" data-map-focus="${key}" aria-pressed="false">${label} hervorheben</button>`,
+			(p, i) =>
+				`<path fill="${["#98c883", "#ffd381", "#f5a782", "#b7afe6", "#f7eee2", "#94dcce", "#f3bb91", "#c4d48d"][i]}" stroke="#385368" stroke-width="3" d="${polyPath(p)}Z"/>`,
 		)
-		.join("")}</div>`;
+		.join("");
+const sea = '<rect width="100%" height="100%" rx="24" fill="#bce6f6"/>';
+export function renderUkCitiesMap() {
+	return diagram(
+		"Städte im Vereinigten Königreich und in Irland",
+		"600 440",
+		sea +
+			regions([
+				SCOTLAND_LAND,
+				ENGLAND_LAND,
+				WALES_LAND,
+				NORTHERN_IRELAND_LAND,
+				REPUBLIC_OF_IRELAND_LAND,
+			]),
+		Object.values(UK_MAJOR_CITIES).map((c) => [c.name, c.pin, c.country]),
+		"Norden oben. Dublin liegt außerhalb des UK.",
+	);
+}
+export function renderUsaMap() {
+	return diagram(
+		"USA mit ausgewählten Städten. Canada im Norden, Mexico im Süden.",
+		"640 375",
+		sea +
+			regions([
+				US_WEST,
+				US_ROCKIES,
+				US_MIDWEST,
+				US_SOUTH,
+				US_MID_ATLANTIC,
+				US_NORTHEAST,
+				US_ALASKA,
+				US_HAWAII,
+			]),
+		[
+			...Object.values(US_CITIES).map((c): Pin => [c.name, c.pin]),
+			["Alaska", [75, 65]],
+			["Hawaii", [66, 309]],
+		],
+		"Norden oben. Links zwei Kartenausschnitte. Kanada im Norden, Mexiko im Süden.",
+	);
+}
+const middle = (p: {
+	x: number;
+	y: number;
+	w: number;
+	h: number;
+}): MapPoint => [p.x + p.w / 2, p.y + p.h / 2];
+export function renderTownMap() {
+	const places = Object.values(TOWN_PLACES);
+	return diagram(
+		"Station Lane von Norden nach Süden, High Street und River Street von Westen nach Osten, rechts Park Road und der Fluss.",
+		"620 370",
+		`<rect width="620" height="370" fill="#bde3bc" rx="18"/>
+ <path stroke="#439bbc" stroke-width="28" fill="none" d="M491 0V370"/>
+ <path d="M20 114H460 M20 265H600 M149 24V354 M445 24V354" stroke="#fff9dc" stroke-width="28"/>
+ <circle cx="445" cy="114" r="13" fill="#6ba978"/>
+ ${places.map((p) => `<rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" fill="${p.label === "City Park" ? "#4ba674" : p.label === "Bridge" ? "#da9f64" : p.kind === "service" ? "#ffbb6d" : "#a6bfe6"}" rx="7" stroke="#324564" stroke-width="3"/>`).join("")}
+ <path d="M83 66V114H149V265H230V222" stroke="#91284d" stroke-width="6" stroke-dasharray="11 6" fill="none"/>`,
+		[
+			...places.map((p): Pin => [p.label, middle(p)]),
+			["Station Lane", [149, 153]],
+			["High Street", [295, 114]],
+			["River Street", [300, 265]],
+			["Park Road", [445, 192]],
+		],
+		"Gestrichelt zum Hostel. Norden oben.",
+	);
+}
+export function renderRoom(scene: NonNullable<Lesson["scene"]>) {
+	const shapes: Record<string, string> = {
+		window: '<path d="M81 30V114M34 72H128" stroke="#fff" stroke-width="7"/>',
+		poster:
+			'<circle cx="254" cy="51" r="13" fill="#ffe89b"/><path d="M214 86L231 64 252 78 272 59 298 86" fill="#597fab"/>',
+		shelf:
+			'<path d="M431 97H560V106H431Z" fill="#804215"/>' +
+			[441, 458, 475, 525, 542]
+				.map(
+					(x) =>
+						`<rect x="${x}" y="66" width="13" height="31" fill="#9d4463"/>`,
+				)
+				.join(""),
+		desk: '<path d="M200 256V170H368V256" fill="none" stroke="#815438" stroke-width="12"/>',
+		lamp: '<path d="M330 164V130" stroke="#343c53" stroke-width="6"/><path fill="#ec6e45" d="M312 144L321 119H340L350 144Z"/>',
+		chair:
+			'<path d="M136 176V257M136 222H187V257" fill="none" stroke="#3b719f" stroke-width="10"/>',
+		bed: '<rect x="423" y="179" width="41" height="48" rx="10" fill="#fffdf3"/><path d="M470 178V259" stroke="#fff" stroke-width="6"/>',
+		box: '<path d="M355 288H410" stroke="#884026" stroke-width="4"/>',
+	};
+	const colours: Record<string, string> = {
+		bed: "#6699cf",
+		window: "#9edcf5",
+		poster: "#ec9770",
+		rug: "#da4945",
+		box: "#d29a5a",
+	};
+	return diagram(
+		"Sams Zimmer mit Schreibtisch in der Mitte und Bett rechts",
+		"620 340",
+		`<rect width="620" height="340" rx="14" fill="#fff1d2"/><path fill="#edd4ae" d="M0 245H620V340H0Z"/>` +
+			scene.items
+				.map(
+					(p) =>
+						`<rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="${p.shape === "round" ? 17 : 6}" fill="${colours[p.label] ?? "none"}"/>${shapes[p.label] ?? ""}`,
+				)
+				.join(""),
+		scene.items.map((p) => [p.label, middle(p)]),
+		"Wähle einen Gegenstand. Wo steht, hängt oder liegt er?",
+	);
 }

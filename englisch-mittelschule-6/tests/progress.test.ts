@@ -1,3 +1,4 @@
+import { findLesson } from "../src/curriculum";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
 	completion,
@@ -7,6 +8,7 @@ import {
 	markSyntheticListening,
 	mergeProgress,
 	parseProgress,
+	recordTask,
 	resetProgress,
 	saveProgress,
 	setPartnerListening,
@@ -53,7 +55,7 @@ describe("localStorage progress model", () => {
 		expect(STORAGE_KEY).toBe("englisch_ms6_academy_progress_v1");
 	});
 
-	it("marks a lesson complete only after workshop, quiz, practice and L1 writing", () => {
+	it("preserves the original completion through a reload", () => {
 		const progress = loadProgress();
 		const target = "e6m-uk-countries-cities";
 		expect(isComplete(progress, target)).toBe(false);
@@ -68,8 +70,10 @@ describe("localStorage progress model", () => {
 			"London is the capital of England and Glasgow is in Scotland.",
 		);
 		progress.writingDone.push(writingKey(target, 1));
-		expect(isComplete(progress, target)).toBe(true);
-		expect(completion(progress).completed).toBe(1);
+		const { goals, solved, ...original } = progress;
+		const restored = parseProgress(JSON.stringify(original));
+		expect(isComplete(restored, target)).toBe(true);
+		expect(completion(restored).completed).toBe(1);
 		expect(completion(progress).total).toBe(36);
 	});
 });
@@ -79,6 +83,7 @@ describe("independent listening evidence", () => {
 		const p = freshProgress();
 		p.quizDone.push(id);
 		p.practiceDone.push(id);
+		recordTask(p, findLesson(id)!, 3);
 		p.workshopDone.push(id);
 		updateDraft(p, id, 1, firstText);
 		p.writingDone.push(key);
@@ -143,6 +148,7 @@ describe("two open tabs", () => {
 		first.progress.writingDone.push(key);
 		first.progress.quizDone.push(id);
 		first.progress.practiceDone.push(id);
+		recordTask(first.progress, findLesson(id)!, 3);
 		first.progress.workshopDone.push(id);
 		markSyntheticListening(first.progress, id);
 		first.save();
