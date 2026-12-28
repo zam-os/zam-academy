@@ -21,37 +21,7 @@
 			"wiki-us",
 			"wiki-us-state"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Welche Aussage über Washington, D.C., Alaska und Hawaii stimmt?",
-			"answer": "Die USA haben 50 Bundesstaaten; Alaska und Hawaii liegen außerhalb der 48 zusammenhängenden Staaten, und Washington, D.C. ist kein Bundesstaat.",
-			"wrong": [
-				"Die USA haben 48 Bundesstaaten; Alaska und Hawaii gehören zu Kanada.",
-				"New York City ist die politische Hauptstadt, Washington, D.C. ist der größte Bundesstaat."
-			],
-			"explanation": "48 zusammenhängende Staaten plus Alaska und Hawaii ergeben 50 Bundesstaaten. Washington, D.C. ist ein eigener Bundesdistrikt."
-		},
 		"takeaway": "Die USA umfassen 50 Bundesstaaten (48 zusammenhängend plus Alaska und Hawaii). Die Hauptstadt Washington, D.C. liegt in keinem Bundesstaat.",
-		"practice": [
-			{
-				"prompt": "How many states are there in the USA altogether? There are ___ states. (Zahl in Ziffern oder als englisches Wort)",
-				"answers": [
-					"50",
-					"fifty"
-				],
-				"feedback": "Die USA bestehen aus insgesamt 50 Bundesstaaten."
-			},
-			{
-				"prompt": "Which city is the capital of the United States? ___ (Hauptstadt der USA)",
-				"answers": [
-					"Washington, D.C.",
-					"Washington D.C.",
-					"Washington DC",
-					"Washington"
-				],
-				"feedback": "Washington, D.C. ist die Hauptstadt der Vereinigten Staaten."
-			}
-		],
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -74,49 +44,114 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "usa-map",
-			"goals": [
-				{
-					"label": "Hauptstadt",
-					"before": "The capital of the USA is",
-					"after": "on the east coast.",
-					"options": [
-						"Washington, D.C.",
-						"Chicago",
-						"Seattle"
-					],
-					"answer": "Washington, D.C.",
-					"explanation": "Washington, D.C. liegt an der mittleren Ostküste (Mid-Atlantic) zwischen Maryland und Virginia und ist die Hauptstadt."
-				},
-				{
-					"label": "Inselstaat im Pazifik",
-					"before": "Far out in the Pacific Ocean lies",
-					"after": "as the 50th state.",
-					"options": [
-						"Hawaii",
-						"Florida",
-						"Texas"
-					],
-					"answer": "Hawaii",
-					"explanation": "Hawaii liegt als Inselgruppe im Pazifik außerhalb der 48 zusammenhängenden Staaten."
-				},
-				{
-					"label": "Größter Bundesstaat",
-					"before": "In the far north-west of North America is",
-					"after": ", the biggest US state.",
-					"options": [
-						"Alaska",
-						"New York",
-						"California"
-					],
-					"answer": "Alaska",
-					"explanation": "Alaska liegt im Nordwesten des Kontinents und ist flächenmäßig der größte Bundesstaat."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Küste und Hauptstadt",
+			"frames": [
+				{
+					"icon": "capitol",
+					"term": "Washington, D.C.",
+					"label": "Bundesdistrikt",
+					"text": "Die Hauptstadt an der Ostküste bildet einen eigenen Bundesdistrikt, den *District of Columbia*."
+				},
+				{
+					"icon": "island",
+					"term": "Hawaii",
+					"label": "Inselgruppe",
+					"text": "48 Staaten hängen zusammen. Alaska im Nordwesten und die Inselgruppe Hawaii im Pazifik liegen außerhalb. Insgesamt sind es 50 Bundesstaaten."
+				},
+				{
+					"icon": "wave",
+					"term": "Pacific Ocean",
+					"label": "Westküste",
+					"text": "Seattle und Los Angeles liegen im Westen der USA am Pazifik."
+				}
+			],
+			"mark": {
+				"prompt": "Welche Städte liegen am Pazifik?",
+				"segments": [
+					"Chicago",
+					"Seattle",
+					"Miami",
+					"Los Angeles"
+				],
+				"targets": [
+					1,
+					3
+				],
+				"hint": "Such die beiden Städte im Westen."
+			},
+			"talk": {
+				"question": "*Is New York City the capital?*",
+				"answer": "No, Washington, D.C. is.",
+				"wrong": [
+					"Yes, it is the capital.",
+					"No, Chicago is the capital."
+				],
+				"tip": "Die größte Stadt ist nicht die Hauptstadt."
+			},
+			"find": {
+				"prompt": "Wo sitzt die US-Regierung?",
+				"icon": "capitol"
+			}
+		},
+		"quiz": {
+			"question": "Wie viele Bundesstaaten haben die USA?",
+			"answer": "~50",
+			"wrong": [
+				"~48",
+				"~52"
+			],
+			"tip": "Zähle Alaska und Hawaii mit.",
+			"explanation": "Zu den 48 zusammenhängenden Staaten kommen Alaska und Hawaii."
+		},
+		"practice": [
+			{
+				"question": "*Chicago sits on Lake __.* (Name des Sees)",
+				"answers": [
+					"Michigan"
+				],
+				"tip": "Lies den Eintrag zum Mittleren Westen.",
+				"excerpt": "Chicago sits on Lake Michigan in the Midwest."
+			},
+			{
+				"question": "*Seattle is in the north-__.* (Himmelsrichtung)",
+				"answers": [
+					"west"
+				],
+				"tip": "Denk an die Pazifikküste.",
+				"excerpt": "Seattle is in the north-west, on the Pacific coast."
+			},
+			{
+				"question": "*Which is the largest US state by area?* (Name)",
+				"answers": [
+					"Alaska"
+				],
+				"tip": "Suche im Nordwesten des Kontinents.",
+				"excerpt": "Alaska is the largest state."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*We are on a tropical island in a US state outside the 48, far out in the Pacific.* Wo sind wir?",
+				"answer": "Hawaii",
+				"wrong": [
+					"Alaska",
+					"Florida"
+				],
+				"tip": "Denke an das Klima und den Ozean."
+			},
+			{
+				"question": "Du vergleichst die Einwohnerzahlen. Ersetze *the US capital* in *New York City is the US capital.*",
+				"answer": "the largest US city",
+				"wrong": [
+					"a federal district",
+					"the largest US state"
+				],
+				"tip": "Vergleiche Einwohnerzahl, Regierungsort und Fläche."
+			}
+		]
 	},
 	{
 		"id": "e6-usa-weather",
@@ -130,8 +165,8 @@
 			"5"
 		],
 		"paragraphs": [
-			"Weil die USA riesig sind, herrschen am selben Tag ganz unterschiedliche Wetterbedingungen und Klimazonen. In einem amerikanischen Wetterbericht hörst du Temperaturen in Grad Fahrenheit (°F) statt in Grad Celsius (°C). Hilfreiche Ankerwerte zum Rechnen im Kopf sind: 32 °F entsprechen 0,0 °C (Gefrierpunkt), 68 °F entsprechen angenehmen 20,0 °C und 86 °F entsprechen heißen 30,0 °C.",
-			"Beispiel aus dem Wetterbericht: „In Seattle it is cool and rainy at 50 degrees Fahrenheit.“ 50 °F liegen bei genau 10,0 °C — eine Regenjacke passt also gut. In Miami im feuchtwarmen Süden stehen 86 °F (30,0 °C) auf dem Plan, während Phoenix im trockenen Südwesten im Sommer oft noch heißer ist und in Chicago im Winter Schnee fällt. Höre zuerst auf die Ortsnamen und Wetterwörter, bevor du einzelne Temperaturen notierst."
+			"Weil die USA riesig sind, herrschen am selben Tag ganz unterschiedliche Wetterbedingungen und Klimazonen. In einem amerikanischen Wetterbericht hörst du Temperaturen in Grad Fahrenheit (°F) statt in Grad Celsius (°C). Hilfreiche Ankerwerte zum Rechnen im Kopf sind: 32 °F entsprechen 0,0 °C (Gefrierpunkt), 68 °F entsprechen angenehmen 20,0 °C und 86 °F entsprechen heißen 30,0 °C.",
+			"Beispiel aus dem Wetterbericht: „In Seattle it is cool and rainy at 50 degrees Fahrenheit.“ 50 °F liegen bei genau 10,0 °C — eine Regenjacke passt also gut. In Miami im feuchtwarmen Süden stehen 86 °F (30,0 °C) auf dem Plan, während Phoenix im trockenen Südwesten im Sommer oft noch heißer ist und in Chicago im Winter Schnee fällt. Höre zuerst auf die Ortsnamen und Wetterwörter, bevor du einzelne Temperaturen notierst."
 		],
 		"material": "Good morning! Here is today's US weather report for Saturday.\nIn the Pacific Northwest, Seattle starts the day cloudy and rainy at 50 degrees Fahrenheit, so take a raincoat.\nAcross the Midwest, Chicago is windy and cool at 41 degrees Fahrenheit with a chance of snow tomorrow morning.\nDown in the South, Miami is sunny and warm at 86 degrees Fahrenheit — great weather for swimming, though a short afternoon thunderstorm is possible.\nFinally, in New York City, the sky is clear and mild at 68 degrees Fahrenheit.",
 		"materialLabel": "Eigenes englisches Hörskript · erfundener Wetterbericht passend zur Klimavielfalt der USA",
@@ -140,38 +175,12 @@
 			"lp",
 			"wiki-us-climate"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Listen to or read the weather report: What is the weather like in Miami today?",
-			"answer": "It is sunny and warm at 86 °F, with a possible afternoon thunderstorm.",
-			"wrong": [
-				"It is windy and cool at 41 °F with snow.",
-				"It is cloudy and rainy at 50 °F all day."
-			],
-			"explanation": "Im Bericht heißt es für Miami: sunny and warm at 86 °F, mit einem möglichen Nachmittagsgewitter."
-		},
-		"takeaway": "Die USA umfassen sehr verschiedene Klimazonen. Temperaturen stehen dort in °F: 32 °F = 0,0 °C, 68 °F = 20,0 °C, 86 °F = 30,0 °C.",
-		"practice": [
-			{
-				"prompt": "In Chicago it is windy and ___ at 41 °F. (Wetteradjektiv aus dem Text)",
-				"answers": [
-					"cool"
-				],
-				"feedback": "Im Wetterbericht ist Chicago windy and cool."
-			},
-			{
-				"prompt": "In Seattle you should take a ___ because it is rainy. (Kleidungsstück aus dem Bericht)",
-				"answers": [
-					"raincoat"
-				],
-				"feedback": "Für das regnerische Wetter in Seattle empfiehlt der Bericht einen raincoat."
-			}
-		],
+		"takeaway": "Die USA umfassen sehr verschiedene Klimazonen. Temperaturen stehen dort in °F: 32 °F = 0,0 °C, 68 °F = 20,0 °C, 86 °F = 30,0 °C.",
 		"tasks": {
 			"1": {
 				"language": "en",
 				"prompt": "Choose two cities from the weather report (for example Seattle and New York). Write three sentences about the weather and what clothes you need there.",
-				"model": "In Seattle it is cloudy and rainy at 50 °F, so I need a raincoat. In New York City the weather is clear and mild at 68 °F. There I only need a light sweater or a T-shirt.",
+				"model": "In Seattle it is cloudy and rainy at 50 °F, so I need a raincoat. In New York City the weather is clear and mild at 68 °F. There I only need a light sweater or a T-shirt.",
 				"criteria": [
 					"Ich nenne zwei US-Städte und ihr Wetter.",
 					"Ich gebe passende Temperaturen aus dem Material an.",
@@ -180,8 +189,8 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Deine Familie reist im Herbst nach Seattle und danach nach Miami. Erkläre auf Deutsch mithilfe des Wetter-Explorers, welche Temperaturen dort jeweils vorkommen können und wie sich die Klimazonen unterscheiden.",
-				"model": "Im Nordwesten rund um Seattle liegt die Temperatur im Bericht bei 50 °F, das sind 10,0 °C, und es ist oft feucht und kühl. Im subtropischen Süden um Miami sind 86 °F schon 30,0 °C, also sehr warm und sonnig, mit kurzen Gewittern. Deshalb packt man für beide Stationen ganz unterschiedliche Kleidung ein.",
+				"prompt": "Herbstreise nach Seattle und Miami. Vergleiche auf Deutsch die Klimazonen und mögliche Temperaturen mithilfe des Reglers.",
+				"model": "Im Nordwesten rund um Seattle liegt die Temperatur im Bericht bei 50 °F, das sind 10,0 °C, und es ist oft feucht und kühl. Im subtropischen Süden um Miami sind 86 °F schon 30,0 °C, also sehr warm und sonnig, mit kurzen Gewittern. Deshalb packt man für beide Stationen ganz unterschiedliche Kleidung ein.",
 				"criteria": [
 					"Ich rechne zwei Fahrenheit-Werte richtig in Celsius ein.",
 					"Ich beschreibe den Unterschied zwischen Nordwesten und Süden.",
@@ -189,49 +198,120 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "weather",
-			"goals": [
-				{
-					"label": "Gefrierpunkt",
-					"before": "Water freezes at",
-					"after": "(0,0 °C).",
-					"options": [
-						"32 °F",
-						"68 °F",
-						"86 °F"
-					],
-					"answer": "32 °F",
-					"explanation": "Prüfe am Regler: 32 °F entsprechen genau 0,0 °C."
-				},
-				{
-					"label": "Seattle",
-					"before": "In Seattle it is cloudy and rainy, so it is",
-					"after": "today.",
-					"options": [
-						"cool",
-						"boiling hot",
-						"snowy"
-					],
-					"answer": "cool",
-					"explanation": "Bei 50 °F (10,0 °C) und Regen passt cool."
-				},
-				{
-					"label": "Wetterbericht zuordnen",
-					"before": "Chicago is windy and",
-					"after": "tomorrow morning.",
-					"options": [
-						"might have snow",
-						"has a heatwave",
-						"is tropical"
-					],
-					"answer": "might have snow",
-					"explanation": "Bei 41 °F (5,0 °C) erwähnt der Bericht a chance of snow."
-				}
-			]
-		},
 		"listening": true,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Wetterbericht",
+			"frames": [
+				{
+					"icon": "rain",
+					"term": "raincoat",
+					"label": "Regenmantel",
+					"text": "Hör auf die Ortsnamen. Im erfundenen Bericht ist es in Seattle regnerisch und kühl bei 50 °F, also 10 °C."
+				},
+				{
+					"icon": "snow",
+					"term": "freezing",
+					"label": "Gefrierpunkt",
+					"text": "Wasser gefriert bei 32 °F oder 0 °C. Bei 68 °F sind es schon milde 20 °C."
+				},
+				{
+					"icon": "sun",
+					"term": "sunny",
+					"label": "sonnig",
+					"text": "Miami im Süden hat ein wärmeres Klima als Seattle im Nordwesten. Im Beispiel sind 86 °F in Miami heiße 30 °C. Klima beschreibt viele Jahre, Wetter den Tag."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Wörter für Niederschlag.",
+				"segments": [
+					"rain",
+					"wind",
+					"snow",
+					"sunshine"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Was fällt als Tropfen oder Flocken?"
+			},
+			"talk": {
+				"question": "*Can we leave the raincoat at home in Seattle today?*",
+				"answer": "No, it's rainy.",
+				"wrong": [
+					"Yes, the sky is clear.",
+					"Yes, it's dry all day."
+				],
+				"tip": "In Seattle fällt heute Regen.",
+				"excerpt": "Seattle starts the day cloudy and rainy."
+			},
+			"find": {
+				"prompt": "Was brauchst du im Regen?",
+				"icon": "rain"
+			}
+		},
+		"quiz": {
+			"question": "Wie ist das Wetter in Miami zu Beginn des Berichts?",
+			"answer": "Sunny and warm",
+			"wrong": [
+				"Cool with rain",
+				"Windy and icy"
+			],
+			"tip": "Achte auf den Süden.",
+			"excerpt": "Miami is sunny and warm at 86 °F.",
+			"explanation": "Im Bericht ist es morgens in Miami warm und sonnig. Das Gewitter ist erst nachmittags möglich."
+		},
+		"practice": [
+			{
+				"question": "*Chicago is windy and __.* (Adjektiv aus dem Bericht)",
+				"answers": [
+					"cool"
+				],
+				"tip": "Achte auf die Meldung zu 41 °F.",
+				"excerpt": "Chicago is windy and cool at 41 °F."
+			},
+			{
+				"question": "*Take a __ in Seattle.* (Kleidungsstück aus dem Bericht)",
+				"answers": [
+					"raincoat"
+				],
+				"tip": "Ein Mantel hält dich trocken.",
+				"excerpt": "Seattle starts the day cloudy and rainy, so take a raincoat."
+			},
+			{
+				"question": "*In New York it's __ degrees Fahrenheit.* (Zahl)",
+				"answers": [
+					"68",
+					"sixty-eight",
+					"sixty eight",
+					"sixty‑eight"
+				],
+				"tip": "Achte auf die letzte Stadt.",
+				"excerpt": "New York City is clear and mild at 68 °F."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*The water is starting to freeze.* Was zeigt das US-Thermometer bei Süßwasser am Gefrierpunkt?",
+				"answer": "32 °F",
+				"wrong": [
+					"0 °F",
+					"68 °F"
+				],
+				"tip": "Vergleiche die Nullpunkte beider Skalen."
+			},
+			{
+				"question": "Du planst den Nachmittag in Miami. Was könnte das Schwimmen unterbrechen?",
+				"answer": "A brief thunderstorm",
+				"wrong": [
+					"Morning snow",
+					"A winter storm"
+				],
+				"tip": "Hör auf die Einschränkung nach dem Badewetter.",
+				"excerpt": "Warm at first. A short afternoon thunderstorm is possible."
+			}
+		]
 	},
 	{
 		"id": "e6-usa-teens",
@@ -245,7 +325,7 @@
 		],
 		"paragraphs": [
 			"Der Alltag amerikanischer Jugendlicher hängt stark davon ab, ob sie in einer Großstadt oder auf dem Land wohnen. In Städten wie New York oder Chicago leben viele Familien in Wohnungen (apartments), gehen zu Fuß zur U-Bahn (subway) und haben Läden, Parks und Bibliotheken ganz in der Nähe. Auf dem Land, zum Beispiel auf einer Farm im Mittleren Westen oder in einer Kleinstadt in Montana, sind die Wege viel länger.",
-			"Beispiel im Vergleich: Noah aus Brooklyn fährt 15 Minuten mit der subway zur middle school und trifft Freunde auf dem Basketballplatz im Viertel. Hannah aus einer Kleinstadt in Iowa wohnt in einem Haus mit großem Garten, fährt 35 Minuten mit dem gelben school bus und braucht für das Training oft das Auto der Eltern. Beide gehen auf öffentliche Schulen und haben nachmittags Schulklubs."
+			"Noah aus Brooklyn geht fünf Minuten zu Fuß zur U-Bahn, der *subway*. Dann fährt er drei Stationen bis zur Schule. Nachmittags spielt er im Park Handball oder geht in die Bibliothek. Hannah wohnt in einer Kleinstadt in Iowa in einem Haus mit großem Garten. Um 7:15 Uhr holt sie der gelbe Schulbus ab. Nach der Schule besucht sie die Theatergruppe. Ihr Vater fährt sie zum Fußballtraining in den Nachbarort."
 		],
 		"material": "Two teens, two daily lives:\nNoah (12, Brooklyn, New York): “I live in a fourth-floor apartment. Every morning I walk five minutes to the subway and ride three stops to school. After school I play handball in the city park or visit the local library.”\nHannah (12, a small town in Iowa): “Our house has a big yard, and our nearest neighbour lives two miles away. A yellow school bus picks me up at 7:15 a.m. After school I take part in the drama club, and my dad drives me to soccer practice in the next town.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · erfundene Alltagsberichte",
@@ -254,33 +334,7 @@
 			"lp",
 			"wiki-us"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Was unterscheidet Hannahs Schulweg in Iowa am deutlichsten von Noahs Weg in Brooklyn?",
-			"answer": "Hannah fährt lange mit dem gelben Schulbus über Land, während Noah kurz zur U-Bahn geht.",
-			"wrong": [
-				"Hannah geht fünf Minuten zu Fuß, während Noah eine Stunde Zug fährt.",
-				"In New York fahren alle Schülerinnen und Schüler mit dem eigenen Auto."
-			],
-			"explanation": "Auf dem Land sind die Entfernungen groß (school bus, Auto der Eltern), in der Großstadt liegen Haltestellen und Ziele nahe beieinander."
-		},
-		"takeaway": "In US-Großstädten prägen kurze Wege, Wohnungen und der öffentliche Nahverkehr den Alltag; auf dem Land spielen große Entfernungen, Schulbus und Auto eine größere Rolle.",
-		"practice": [
-			{
-				"prompt": "Noah takes the ___ to get to his school in Brooklyn. (Verkehrsmittel)",
-				"answers": [
-					"subway"
-				],
-				"feedback": "In New York nutzt Noah die subway (U-Bahn)."
-			},
-			{
-				"prompt": "A yellow school ___ picks Hannah up at 7:15 a.m. (Verkehrsmittel auf dem Land)",
-				"answers": [
-					"bus"
-				],
-				"feedback": "Hannah fährt morgens mit dem yellow school bus zur Schule."
-			}
-		],
+		"takeaway": "In den Beispielen sind die Wege zur U-Bahn in der Stadt kurz. Auf dem Land fahren Jugendliche oft längere Strecken mit Schulbus oder Auto.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -293,7 +347,7 @@
 				]
 			},
 			"2": {
-				"language": "de",
+				"language": "en",
 				"prompt": "Vergleiche deinen eigenen Schulweg und Alltag in Bayern mit Noahs oder Hannahs Alltag in drei bis vier englischen Sätzen und nenne eine Gemeinsamkeit.",
 				"model": "I live in a Bavarian town, so my daily life is a bit like Hannah's, but I can ride my bike to school in ten minutes. Like Noah, I often walk to a park to meet my friends. After school I also have homework and a sports club, just like teens in the USA.",
 				"criteria": [
@@ -303,49 +357,119 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Wohnen in der Großstadt",
-					"before": "Many city families live in",
-					"after": "near the subway.",
-					"options": [
-						"an apartment",
-						"a huge farm",
-						"a mountain cabin"
-					],
-					"answer": "an apartment",
-					"explanation": "In dicht bebauten Städten wie New York wohnen viele Familien in einem apartment."
-				},
-				{
-					"label": "Schulweg auf dem Land",
-					"before": "Because distances are long, country pupils ride",
-					"after": "every morning.",
-					"options": [
-						"the school bus",
-						"the Underground",
-						"a ferry boat"
-					],
-					"answer": "the school bus",
-					"explanation": "Auf dem Land holt der yellow school bus die Schülerinnen und Schüler ab."
-				},
-				{
-					"label": "Gemeinsamkeit",
-					"before": "Both teens",
-					"after": "in the afternoon.",
-					"options": [
-						"join school or sports clubs",
-						"fly to another state",
-						"live in a skyscraper"
-					],
-					"answer": "join school or sports clubs",
-					"explanation": "Schul- und Sportklubs prägen sowohl in der Stadt als auch auf dem Land den Nachmittag."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Zwei Schulwege",
+			"frames": [
+				{
+					"icon": "blocks",
+					"term": "apartment",
+					"label": "Wohnung",
+					"text": "Noah wohnt in Brooklyn in einer Wohnung. Er geht fünf Minuten zur U-Bahn, der *subway*, und fährt drei Stationen zur Schule."
+				},
+				{
+					"icon": "bus",
+					"term": "school bus",
+					"label": "Schulbus",
+					"text": "Hannah wohnt in einem Haus mit Garten in Iowa. Um 7:15 Uhr holt der gelbe Schulbus sie ab. Das ist die Abholzeit. Wie lange sie fährt, erzählt sie nicht."
+				},
+				{
+					"icon": "ball",
+					"term": "after school",
+					"label": "nach Schulschluss",
+					"text": "Noah spielt nach der Schule Handball oder besucht die Bibliothek. Hannah geht zur Theatergruppe und zum Fußballtraining."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Freizeitaktivitäten.",
+				"segments": [
+					"play handball",
+					"ride to school",
+					"join the drama club",
+					"catch the school bus"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Was passiert nach dem Unterricht?"
+			},
+			"talk": {
+				"question": "*Does Hannah live in a city apartment?*",
+				"answer": "No, she has a house with a yard.",
+				"wrong": [
+					"Yes, on the fourth floor in Brooklyn.",
+					"Yes, above the library in New York."
+				],
+				"tip": "Hannah erzählt vom Garten in Iowa.",
+				"excerpt": "Hannah: Our house has a big yard."
+			},
+			"find": {
+				"prompt": "Wie fährt Hannah zur Schule?",
+				"icon": "bus"
+			}
+		},
+		"quiz": {
+			"question": "Wer geht in der Geschichte zur U-Bahn?",
+			"answer": "Noah",
+			"wrong": [
+				"Hannah",
+				"Hannah's dad"
+			],
+			"tip": "Such im Stadtbericht nach dem Schulweg.",
+			"excerpt": "Noah walks to the subway. A school bus picks Hannah up.",
+			"explanation": "Noah läuft zur U-Bahn. Hannah nimmt den Schulbus."
+		},
+		"practice": [
+			{
+				"question": "*Hannah lives in __.* (US-Bundesstaat)",
+				"answers": [
+					"Iowa"
+				],
+				"tip": "Lies die Ortsangabe nach Hannahs Namen.",
+				"excerpt": "Hannah lives in a small town in Iowa."
+			},
+			{
+				"question": "*Noah rides __ stops.* (Zahl)",
+				"answers": [
+					"3",
+					"three"
+				],
+				"tip": "Zähle Stationen und keine Gehminuten.",
+				"excerpt": "Noah rides three stops to school."
+			},
+			{
+				"question": "*Hannah joins the __ club.* (Wort aus dem Text)",
+				"answers": [
+					"drama"
+				],
+				"tip": "Sie spielt Theater.",
+				"excerpt": "Hannah takes part in the drama club."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Noah und Hannah tauschen Schulwege. Was macht Noah jetzt morgens?",
+				"answer": "He takes a yellow school bus.",
+				"wrong": [
+					"He rides the subway.",
+					"He goes to school on foot."
+				],
+				"tip": "Versetze dich in Hannahs Morgen.",
+				"excerpt": "A yellow school bus picks Hannah up. Noah walks to the subway."
+			},
+			{
+				"question": "*I want to borrow a book after school.* Wessen Nachmittag passt dazu und warum?",
+				"answer": "Noah's. He visits the library.",
+				"wrong": [
+					"Hannah's. Her club lends books.",
+					"Hannah's. She visits the city library."
+				],
+				"tip": "Suche eine Einrichtung, die Bücher verleiht.",
+				"excerpt": "Noah visits the local library. Hannah takes part in the drama club."
+			}
+		]
 	},
 	{
 		"id": "e6-usa-green",
@@ -360,7 +484,7 @@
 		],
 		"paragraphs": [
 			"Umweltbewusstsein spielt auch an Schulen in den USA und in Deutschland eine große Rolle. In englischen Flyern zu „Go Green“-Aktionen begegnen dir Wörter wie recycle (wiederverwerten), reusable bottle (Mehrwegflasche), save energy (Energie sparen) und litter (Abfall). Oft stehen dabei klare Handlungsaufforderungen und Vorsätze für den Alltag.",
-			"Beispiel aus einem amerikanischen Schulprojekt: „Our eco-club has decided to bring reusable water bottles and avoid using plastic bags.“ Achte auf die praktischen Wortverbindungen (chunks): Nach decide steht meist to + Grundform (decide to save water), nach avoid steht meist die -ing-Form (avoid wasting paper). So kannst du selbst ausdrücken, was du im Alltag tust und vermeidest."
+			"Beispiel aus einem amerikanischen Schulprojekt: „*Our eco-club has decided to bring reusable water bottles and avoid using plastic bags.*“ Achte auf die praktischen Wortverbindungen (chunks): Nach decide steht meist to + Grundform (decide to save water), nach avoid steht meist die -ing-Form (avoid wasting paper). So kannst du selbst ausdrücken, was du im Alltag tust und vermeidest."
 		],
 		"material": "FLYER · OAKWOOD MIDDLE SCHOOL ECO-CLUB\nJoin our Green Week from Monday to Friday!\n1. Bring a reusable bottle instead of buying single-use plastic.\n2. Turn off classroom lights and screens when nobody is in the room.\n3. Put paper, glass and cans in the right recycling bins.\n4. Walk, cycle or share a carpool to avoid extra traffic.\nMeeting: Wednesday, 3:15 p.m. in Room 14. Everyone is welcome!",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Schulflyer zum Thema Umweltbewusstsein",
@@ -369,33 +493,7 @@
 			"lp",
 			"nps"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "According to the flyer, what should students do before they leave an empty classroom?",
-			"answer": "They should turn off lights and screens.",
-			"wrong": [
-				"They should throw cans into the paper bin.",
-				"They should buy single-use plastic bottles."
-			],
-			"explanation": "Punkt 2 des Flyers verlangt: Turn off classroom lights and screens when nobody is in the room."
-		},
-		"takeaway": "Umweltflyer arbeiten mit knappen Handlungsregeln (recycle, reusable, save energy). Mit decide to … und avoid …-ing formulierst du eigene Vorsätze.",
-		"practice": [
-			{
-				"prompt": "Bring a ___ bottle instead of single-use plastic. (Adjektiv: wiederverwendbar)",
-				"answers": [
-					"reusable"
-				],
-				"feedback": "reusable bedeutet wiederverwendbar (von use + re- + -able)."
-			},
-			{
-				"prompt": "We try to ___ wasting electricity at school. (Verb: vermeiden)",
-				"answers": [
-					"avoid"
-				],
-				"feedback": "avoid + -ing drückt aus, was man bewusst vermeidet."
-			}
-		],
+		"takeaway": "Umweltflyer arbeiten mit knappen Handlungsregeln (*recycle, reusable, save energy*). Mit *decide to …* und *avoid …-ing* formulierst du eigene Vorsätze.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -418,49 +516,115 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Müll vermeiden",
-					"before": "Bring a reusable bottle to",
-					"after": "single-use plastic.",
-					"options": [
-						"avoid buying",
-						"decide buying",
-						"avoid to buy"
-					],
-					"answer": "avoid buying",
-					"explanation": "Nach avoid steht die -ing-Form: avoid buying."
-				},
-				{
-					"label": "Vorsatz fassen",
-					"before": "Our eco-club has",
-					"after": "two more recycling bins.",
-					"options": [
-						"decided to place",
-						"decided placing",
-						"avoided to place"
-					],
-					"answer": "decided to place",
-					"explanation": "Nach decide steht to + Grundform: decided to place."
-				},
-				{
-					"label": "Energie sparen",
-					"before": "When nobody is in the room, please",
-					"after": "the lights.",
-					"options": [
-						"turn off",
-						"throw away",
-						"look after"
-					],
-					"answer": "turn off",
-					"explanation": "turn off the lights bedeutet das Licht ausschalten."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Grüne Woche",
+			"frames": [
+				{
+					"icon": "bottle",
+					"term": "reusable",
+					"label": "wiederverwendbar",
+					"text": "*Bring a reusable bottle.* Bring eine Flasche mit, die du immer wieder füllen kannst."
+				},
+				{
+					"icon": "bulb",
+					"term": "turn off",
+					"label": "ausschalten",
+					"text": "Nach *decide* folgt *to* mit Grundform. *We have decided to turn off the classroom lights.*"
+				},
+				{
+					"icon": "bin",
+					"term": "recycle",
+					"label": "wiederverwerten",
+					"text": "*Avoid* braucht die *-ing*-Form. *Avoid buying single-use plastic.* Sortiere Papier, Glas und Dosen getrennt."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere zwei Aufforderungen zum Energiesparen.",
+				"segments": [
+					"Turn off lights.",
+					"Buy a new bottle.",
+					"Switch off screens.",
+					"Collect cans."
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Welche Geräte verbrauchen Strom?"
+			},
+			"talk": {
+				"question": "*Can I bring the same bottle tomorrow?*",
+				"answer": "Yes, just refill it.",
+				"wrong": [
+					"No, buy a new one.",
+					"No, throw it away now."
+				],
+				"tip": "Eine wiederverwendbare Flasche lässt sich neu füllen.",
+				"excerpt": "Bring a reusable bottle instead of buying single-use plastic."
+			},
+			"find": {
+				"prompt": "Was kannst du morgen wieder befüllen?",
+				"icon": "bottle"
+			}
+		},
+		"quiz": {
+			"question": "Was rät der Flyer beim Verlassen des leeren Raums?",
+			"answer": "Turn off screens and lights.",
+			"wrong": [
+				"Leave the lights on all day.",
+				"Switch on every computer."
+			],
+			"tip": "Was verbraucht unnötig Strom?",
+			"excerpt": "Turn off classroom lights and screens when nobody is in the room.",
+			"explanation": "In einem leeren Raum sparst du Strom, wenn du Licht und Bildschirme ausschaltest."
+		},
+		"practice": [
+			{
+				"question": "*Bring a __ bottle.* (wiederverwendbar, Wort im Flyer)",
+				"answers": [
+					"reusable"
+				],
+				"tip": "Suche nach der Vorsilbe für „erneut“.",
+				"excerpt": "Bring a reusable bottle instead of buying single-use plastic."
+			},
+			{
+				"question": "*We avoid __ plastic.* (Form von *buy*)",
+				"answers": [
+					"buying"
+				],
+				"tip": "Nach *avoid* brauchst du eine Endung."
+			},
+			{
+				"question": "*We decided __ walk.* (ein Wort)",
+				"answers": [
+					"to"
+				],
+				"tip": "Nutze die Verbindung mit dem Infinitiv."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Du möchtest Autofahrten einsparen und kannst weder laufen noch Rad fahren. Welche Bitte passt?",
+				"answer": "Could we share a ride to school?",
+				"wrong": [
+					"Can we take two cars?",
+					"Should we both cycle there?"
+				],
+				"tip": "Suche eine Alternative, die Fahrten einspart.",
+				"excerpt": "Walk, cycle or share a carpool to avoid extra traffic."
+			},
+			{
+				"question": "Verbinde beide Vorsätze korrekt.",
+				"answer": "We decided to avoid wasting paper.",
+				"wrong": [
+					"We decided avoiding to waste paper.",
+					"We decided to avoid to waste paper."
+				],
+				"tip": "Prüfe nacheinander den Anschluss an *decide* und an *avoid*."
+			}
+		]
 	},
 	{
 		"id": "e6-us-traditions",
@@ -474,7 +638,7 @@
 		],
 		"paragraphs": [
 			"Wer Englisch lernt, entdeckt schnell Unterschiede zwischen Großbritannien, den USA und Deutschland — auch bei Festen und im Alltag. In den USA feiern Familien am vierten Donnerstag im November Thanksgiving mit einem gemeinsamen Essen und Dankbarkeit. Am 4. Juli (Fourth of July) feiert das Land den Unabhängigkeitstag. In Großbritannien erinnern am 5. November Feuer und Feuerwerk an die Bonfire Night (Guy Fawkes Night).",
-			"Beispiel aus dem Alltag: Ein amerikanischer Freund sagt oft „Excuse me!“ oder „Have a great day!“, bestellt im Diner Pancakes mit Sirup und unterscheidet bei manchen Wörtern vom britischen Englisch (AE soccer / elevator / fall vs. BE football / lift / autumn). Wichtig ist eine offene Haltung: Ungewohnte Sitten sind weder besser noch schlechter, sondern erzählen etwas über Geschichte und Alltag der Menschen."
+			"Beispiel aus dem Alltag: Ein amerikanischer Freund sagt oft „*Excuse me!*“ oder „*Have a great day!*“, bestellt im Diner Pancakes mit Sirup und unterscheidet bei manchen Wörtern vom britischen Englisch (AE soccer / elevator / fall vs. BE football / lift / autumn). Wichtig ist eine offene Haltung: Ungewohnte Sitten sind weder besser noch schlechter, sondern erzählen etwas über Geschichte und Alltag der Menschen."
 		],
 		"material": "Cultural postcard exchange:\n“Dear Leon, tomorrow is the fourth Thursday in November, so our whole family is meeting for Thanksgiving! We always bake pumpkin pie and say what we are thankful for. Last month my British cousin visited us and laughed when I said 'elevator' instead of 'lift' and 'fall' instead of 'autumn'. Do you have a harvest festival in Bavaria too? Best, Chloe (Ohio)”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Kulturvergleich USA–UK–Deutschland",
@@ -482,35 +646,11 @@
 		"sourceIds": [
 			"lp",
 			"wiki-thanksgiving",
-			"wiki-us"
+			"wiki-us",
+			"bonfire",
+			"july"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Wann und wie wird Thanksgiving in den USA traditionell gefeiert?",
-			"answer": "Am vierten Donnerstag im November mit einem großen Familienessen, bei dem man Dankbarkeit zeigt.",
-			"wrong": [
-				"Am 5. November mit einem großen Feuer in London.",
-				"Am 4. Juli als Erntedankfest in Großbritannien."
-			],
-			"explanation": "In den USA fällt Thanksgiving auf den vierten Donnerstag im November; Bonfire Night (5. November) ist britisch und der 4. Juli der US-Nationalfeiertag."
-		},
-		"takeaway": "Thanksgiving (4. Donnerstag im November) und Fourth of July prägen die USA, Bonfire Night (5. November) Großbritannien. Britisches und amerikanisches Englisch unterscheiden sich auch in Alltagswörtern wie lift / elevator.",
-		"practice": [
-			{
-				"prompt": "In British English it is 'autumn'; in American English it is '___'. (Jahreszeit im AE)",
-				"answers": [
-					"fall"
-				],
-				"feedback": "Im amerikanischen Englisch heißt der Herbst meist fall."
-			},
-			{
-				"prompt": "In British English you take the 'lift'; in American English you take the '___'. (Aufzug im AE)",
-				"answers": [
-					"elevator"
-				],
-				"feedback": "Im amerikanischen Englisch sagt man elevator für den Aufzug."
-			}
-		],
+		"takeaway": "*Thanksgiving* (4. Donnerstag im November) und *Fourth of July* prägen die USA, *Bonfire Night* (5. November) Großbritannien. Britisches und amerikanisches Englisch unterscheiden sich auch in Alltagswörtern wie *lift / elevator*.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -533,48 +673,113 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "US-Familienfest",
-					"before": "On the fourth Thursday in November, Americans celebrate",
-					"after": "together.",
-					"options": [
-						"Thanksgiving",
-						"Bonfire Night",
-						"Boxing Day"
-					],
-					"answer": "Thanksgiving",
-					"explanation": "Thanksgiving wird in den USA am vierten Donnerstag im November gefeiert."
-				},
-				{
-					"label": "Britisches vs. amerikanisches Wort",
-					"before": "In the UK you say 'lift', and in the USA you say",
-					"after": ".",
-					"options": [
-						"elevator",
-						"subway",
-						"autumn"
-					],
-					"answer": "elevator",
-					"explanation": "Das amerikanische Gegenstück zu lift ist elevator."
-				},
-				{
-					"label": "Unterschiedliche Herbstwörter",
-					"before": "Chloe says 'fall' when her British cousin says",
-					"after": ".",
-					"options": [
-						"autumn",
-						"spring",
-						"holiday"
-					],
-					"answer": "autumn",
-					"explanation": "Herbst heißt im britischen Englisch autumn und im amerikanischen Englisch fall."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Festtage",
+			"frames": [
+				{
+					"icon": "pie",
+					"term": "Thanksgiving",
+					"label": "Dankfest",
+					"text": "Viele Familien in den USA feiern am vierten Donnerstag im November mit einem gemeinsamen Essen."
+				},
+				{
+					"icon": "leaf",
+					"term": "fall",
+					"label": "Herbst",
+					"text": "In Chloes erfundenem Brief stehen *fall* und *elevator* für Herbst und Aufzug. Ihre britische Cousine sagt *autumn* und *lift*."
+				},
+				{
+					"icon": "fire",
+					"term": "Bonfire Night",
+					"label": "Feuernacht",
+					"text": "In Großbritannien gibt es am 5. November Feuer und Feuerwerk. Der 4. Juli ist der Unabhängigkeitstag der USA. Welche Feste feierst du selbst?"
+				}
+			],
+			"mark": {
+				"prompt": "Welche zwei Wörter nennen dieselbe Jahreszeit?",
+				"segments": [
+					"autumn",
+					"elevator",
+					"lift",
+					"fall"
+				],
+				"targets": [
+					0,
+					3
+				],
+				"hint": "Denk an die bunten Blätter."
+			},
+			"talk": {
+				"question": "*I'm in Ohio. What do you call a lift here?*",
+				"answer": "An elevator.",
+				"wrong": [
+					"A staircase.",
+					"A harvest."
+				],
+				"tip": "Gesucht ist ein Aufzug."
+			},
+			"find": {
+				"prompt": "Welches Fest passt zu einem Lagerfeuer?",
+				"icon": "fire"
+			}
+		},
+		"quiz": {
+			"question": "Wann ist in den USA *Thanksgiving*?",
+			"answer": "~Vierter Donnerstag im November",
+			"wrong": [
+				"~Erster Donnerstag im November",
+				"~Vierter Donnerstag im Oktober"
+			],
+			"tip": "Das Datum wechselt, der Wochentag bleibt.",
+			"explanation": "Das US-Dankfest fällt auf den vierten Donnerstag im November. Das Datum kann wechseln."
+		},
+		"practice": [
+			{
+				"question": "*Chloe calls autumn __.* (Wort aus dem Brief)",
+				"answers": [
+					"fall"
+				],
+				"tip": "Wie fallen die Blätter auf Englisch?",
+				"excerpt": "Chloe says fall. Her British cousin says autumn."
+			},
+			{
+				"question": "*Take the __.* (britisches Wort für Aufzug)",
+				"answers": [
+					"lift"
+				],
+				"tip": "Nutze das kurze Wort der Cousine."
+			},
+			{
+				"question": "*We bake __ pie.* (Zutat aus dem Brief)",
+				"answers": [
+					"pumpkin"
+				],
+				"tip": "Gesucht ist ein orangefarbenes Gemüse.",
+				"excerpt": "We always bake pumpkin pie."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Du liest Chloes Brief von 2023. Im November waren der 2., 9., 16., 23. und 30. jeweils ein Donnerstag. Wann feierte ihre Familie *Thanksgiving*?",
+				"answer": "November 23",
+				"wrong": [
+					"November 16",
+					"November 30"
+				],
+				"tip": "Zähle die Donnerstage vom Monatsanfang."
+			},
+			{
+				"question": "Ein britischer Brief verwendet *lift* und *autumn*. Welche Wortpaare aus Chloes Brief erhalten den Sinn in dieser Reihenfolge?",
+				"answer": "elevator, fall",
+				"wrong": [
+					"stairs, autumn",
+					"fall, elevator"
+				],
+				"tip": "Ordne zuerst das Wort für den Aufzug zu.",
+				"excerpt": "Chloe says elevator and fall. Her cousin says lift and autumn."
+			}
+		]
 	}
 ]

@@ -11,7 +11,7 @@
 		],
 		"paragraphs": [
 			"Wiederholung aus Klasse 5: Für abgeschlossene Ereignisse und Handlungen in der Vergangenheit (z. B. yesterday, last week, two years ago, in 2023) verwendest du das Simple Past. Bei regelmäßigen Verben hängst du -ed an die Grundform: Achte auf Verdopplung nach kurzem betontem Vokal (stop → stopped), -y nach Konsonant wird zu -ied (cry → cried, aber play → played nach Vokal), und nach stummem -e kommt nur -d (live → lived).",
-			"Bei unregelmäßigen Verben lernst du die 2. Stammform (go → went, see → saw, buy → bought, have → had, take → took, be → was / were). Entscheidend für Fragen und Verneinungen außer bei be: Sobald das Hilfsverb did oder didn't im Satz steht, kehrt das Vollverb wieder in die Grundform zurück! Beispiel: „Did you visit the museum?“ — „Yes, I visited it, but we didn't buy souvenirs.“"
+			"Bei unregelmäßigen Verben lernst du die 2. Stammform (go → went, see → saw, buy → bought, have → had, take → took, be → was / were). Entscheidend für Fragen und Verneinungen außer bei be: Sobald das Hilfsverb did oder didn't im Satz steht, kehrt das Vollverb wieder in die Grundform zurück! Beispiel: „*Did you visit the museum?*“ — „*Yes, I visited it, but we didn't buy souvenirs.*“"
 		],
 		"material": "Holiday Journal · Two Days in Edinburgh\nLast Saturday we arrived in Edinburgh by train and walked up the Royal Mile. It stopped raining at noon, so we took great photos of the castle! My brother bought a tartan scarf, and we saw street musicians near the park. We didn't visit the zoo because we didn't have enough time — did you enjoy your weekend too?",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Urlaubsbericht im Simple Past",
@@ -21,33 +21,7 @@
 			"lp5",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "How do you form a negative sentence or question in the Simple Past with 'did'?",
-			"answer": "did / didn't + base form (infinitive), e. g. Did you go? / We didn't see it.",
-			"wrong": [
-				"did + past form (-ed / 2nd form), e. g. Did you went?",
-				"did / didn't + -ing form, e. g. We didn't going."
-			],
-			"explanation": "did trägt bereits die Vergangenheit; das Hauptverb steht deshalb immer in der Grundform (Infinitiv)."
-		},
-		"takeaway": "Simple Past für abgeschlossene Vergangenheit: regelmäßig mit -ed (stop → stopped, cry → cried), unregelmäßig 2. Form (go → went). Fragen/Verneinungen: did / didn't + Grundform!",
-		"practice": [
-			{
-				"prompt": "We didn't ___ the museum yesterday. (visit im verneinten Simple Past)",
-				"answers": [
-					"visit"
-				],
-				"feedback": "Nach didn't steht immer die Grundform: didn't visit."
-			},
-			{
-				"prompt": "At noon the rain finally ___. (Simple Past von stop: Rechtschreibung beachten!)",
-				"answers": [
-					"stopped"
-				],
-				"feedback": "Bei kurzem betontem Vokal verdoppelt sich das p: stopped."
-			}
-		],
+		"takeaway": "*Simple Past* für abgeschlossene Vergangenheit: regelmäßig mit -ed (*stop → stopped, cry → cried*), unregelmäßig 2. Form (*go → went*). Fragen/Verneinungen: *did / didn't* + Grundform!",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -61,7 +35,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Verbessere die drei Fehler in diesem Schülertext und erkläre jeden kurz auf Deutsch: 'Yesterday we goed to London. It stoped raining at two, and we didn't saw Big Ben.'",
+				"prompt": "Verbessere die drei Fehler in diesem Schülertext und erkläre jeden kurz auf Deutsch: ‘*Yesterday we goed to London. It stoped raining at two, and we didn't saw Big Ben.*’",
 				"model": "1. 'goed' ist falsch, weil go unregelmäßig ist: 'Yesterday we went to London.' 2. Bei stop folgt nach kurzem Vokal p-Verdopplung: 'It stopped raining'. 3. Nach didn't muss immer die Grundform stehen statt saw: 'we didn't see Big Ben'.",
 				"criteria": [
 					"Ich korrigiere goed → went als unregelmäßiges Verb.",
@@ -70,49 +44,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Frage mit did",
-					"before": "Did you",
-					"after": "the castle yesterday?",
-					"options": [
-						"visit",
-						"visited",
-						"visiting"
-					],
-					"answer": "visit",
-					"explanation": "Nach Did steht die Grundform visit."
-				},
-				{
-					"label": "Schreibung mit -ed",
-					"before": "The bus",
-					"after": "right outside the museum.",
-					"options": [
-						"stopped",
-						"stoped",
-						"stopping"
-					],
-					"answer": "stopped",
-					"explanation": "Kurzer betonter Vokal vor einfachem Konsonant → p verdoppeln: stopped."
-				},
-				{
-					"label": "Verneinung mit didn't",
-					"before": "Emma",
-					"after": "any souvenirs in the shop.",
-					"options": [
-						"didn't buy",
-						"didn't bought",
-						"not bought"
-					],
-					"answer": "didn't buy",
-					"explanation": "didn't + Grundform buy."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Gestern im Museum",
+			"frames": [
+				{
+					"icon": "bus",
+					"term": "stopped",
+					"label": "hielt an",
+					"text": "Wiederholung aus Klasse 5. Für Abgeschlossenes nimmst du das *Simple Past*. *Stop* wird nach kurzem betontem Vokal zu *stopped*."
+				},
+				{
+					"icon": "rain",
+					"term": "cried",
+					"label": "weinte",
+					"text": "Nach Konsonant wird *-y* zu *-ied*. *Cry* wird *cried*. Unregelmäßige Formen wie *go, went* lernst du einzeln."
+				},
+				{
+					"icon": "ticket",
+					"term": "didn't buy",
+					"label": "kaufte nicht",
+					"text": "*Did you visit? We didn’t buy any souvenirs yesterday.* Nach *did* oder *didn’t* folgt die Grundform."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Vergangenheitsformen.",
+				"segments": [
+					"went",
+					"stop",
+					"visited",
+					"buy"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Suche eine regelmäßige und eine unregelmäßige Form."
+			},
+			"talk": {
+				"question": "*Did you go to the museum?* Verneine kurz.",
+				"answer": "No, I didn't.",
+				"wrong": [
+					"No, I don't.",
+					"No, I wasn't."
+				],
+				"tip": "Greife das Hilfsverb der Frage auf."
+			},
+			"find": {
+				"prompt": "Welches Verb verdoppelt den letzten Mitlaut?",
+				"icon": "bus"
+			}
+		},
+		"quiz": {
+			"question": "Welche Frage steht richtig in der Vergangenheit?",
+			"answer": "Did you visit Rome?",
+			"wrong": [
+				"Did you visited Rome?",
+				"Did you visiting Rome?"
+			],
+			"tip": "Das Hilfsverb trägt die Vergangenheit.",
+			"explanation": "Nach *did* steht die Grundform *visit*."
+		},
+		"practice": [
+			{
+				"question": "*We __ home.* (Vergangenheit von *go*)",
+				"answers": [
+					"went"
+				],
+				"tip": "Nutze die unregelmäßige Form."
+			},
+			{
+				"question": "*The rain __ at noon.* (Vergangenheit von *stop*)",
+				"answers": [
+					"stopped"
+				],
+				"tip": "Verdopple den letzten Konsonanten."
+			},
+			{
+				"question": "*The baby __.* (Vergangenheit von *cry*)",
+				"answers": [
+					"cried"
+				],
+				"tip": "Achte auf den Buchstaben vor *y*."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Verneine nur das Verb in *We bought souvenirs yesterday.*",
+				"answer": "We didn't buy souvenirs yesterday.",
+				"wrong": [
+					"We didn't bought souvenirs yesterday.",
+					"We don't buy souvenirs yesterday."
+				],
+				"tip": "Die Verneinung trägt bereits die Zeit."
+			},
+			{
+				"question": "*The bus stops and we get off.* Erzähle beides von gestern.",
+				"answer": "The bus stopped and we got off.",
+				"wrong": [
+					"The bus stoped and we got off.",
+					"The bus stopped and we get off."
+				],
+				"tip": "Prüfe die Verdopplung und die unregelmäßige Form."
+			}
+		]
 	},
 	{
 		"id": "e6-past-progressive",
@@ -125,7 +161,7 @@
 		],
 		"paragraphs": [
 			"Neu in Klasse 6 ist die Verlaufsform der Vergangenheit: das Past Progressive (auch Past Continuous). Du bildest es aus der Vergangenheitsform von be (was für I / he / she / it; were für you / we / they) plus dem Verb mit -ing. Für Verneinungen nimmst du wasn't / weren't + Verb-ing, und bei Fragen rückt Was oder Were nach vorn: „Were they watching the match at 5 p.m.?“",
-			"Verwendet wird das Past Progressive, wenn eine Handlung zu einem bestimmten Zeitpunkt in der Vergangenheit gerade im Ablauf war („At 4:20 p.m., Maya was reading in the park“) oder als Hintergrundszene einer Geschichte diente („The sun was shining and children were playing“). Beachte dieselben -ing-Schreibregeln wie beim Present Progressive: stummes -e fällt weg (make → making), kurzer Konsonant verdoppelt sich (sit → sitting). Teste den Zeitstrahl direkt darunter!"
+			"Verwendet wird das Past Progressive, wenn eine Handlung zu einem bestimmten Zeitpunkt in der Vergangenheit gerade im Ablauf war („*At 4:20 p.m., Maya was reading in the park*“) oder als Hintergrundszene einer Geschichte diente („*The sun was shining and children were playing*“). Beachte dieselben -ing-Schreibregeln wie beim Present Progressive: stummes -e fällt weg (make → making), nach einem kurzen betonten Vokal verdoppelst du bei *sit* den letzten Konsonanten (*sitting*). Stelle den Zeitstrahl auf 16:35 Uhr. Was passiert, während Maya liest?"
 		],
 		"material": "Witness Notes · Park Mystery at 4:20 p.m.\nDetective: “What was everyone doing at 4:20 yesterday afternoon?”\nMaya: “I was reading a book on the wooden bench while the birds were singing.”\nSam: “Liam and I weren't playing football yet; we were sitting by the lake and eating apples.”\nDetective: “Was anybody riding a bike near the gate?”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Zeugenbefragung im Past Progressive",
@@ -134,33 +170,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "How do you form the Past Progressive in English?",
-			"answer": "was / were + base verb with -ing (e. g. Maya was reading)",
-			"wrong": [
-				"have / has + past participle (e. g. Maya has read)",
-				"did / didn't + verb with -ing (e. g. Maya did reading)"
-			],
-			"explanation": "Das Past Progressive besteht immer aus was (Singular I/he/she/it) oder were (Plural/you) plus Verb mit -ing."
-		},
-		"takeaway": "Past Progressive = was / were + Verb-ing (Verneinung: wasn't / weren't + Verb-ing). Es beschreibt Handlungen, die zu einem Zeitpunkt in der Vergangenheit gerade abliefen.",
-		"practice": [
-			{
-				"prompt": "At 4:20 p.m., Maya ___ reading on the bench. (Past-Form von be für Maya)",
-				"answers": [
-					"was"
-				],
-				"feedback": "Bei der 3. Person Singular (Maya / she) steht was + Verb-ing."
-			},
-			{
-				"prompt": "Sam and Liam ___ sitting by the lake. (Past-Form von be für they)",
-				"answers": [
-					"were"
-				],
-				"feedback": "Im Plural (Sam and Liam = they) steht were + Verb-ing."
-			}
-		],
+		"takeaway": "*Past Progressive* = *was / were* + Verb-ing (Verneinung: *wasn't / weren't* + Verb-ing). Es beschreibt Handlungen, die zu einem Zeitpunkt in der Vergangenheit gerade abliefen.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -174,58 +184,119 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Schiebe den Regler auf dem Zeitstrahl auf 16:15 Uhr und auf 16:35 Uhr und erkläre auf Deutsch, welchen Teil des Geschehens man mit dem Past Progressive ausdrückt.",
-				"model": "Um 16:15 Uhr befindet man sich mitten in Mayas länger dauernder Hintergrundhandlung, deshalb benutzt man das Past Progressive: 'Maya was reading in the park.' Um 16:35 Uhr läuft diese Hintergrundhandlung weiter, genau dann tritt das kurze Klingeln des Telefons neu ein.",
+				"prompt": "Schiebe den Regler auf dem Zeitstrahl auf 16:15 Uhr und auf 16:35 Uhr und erkläre auf Deutsch, welchen Teil des Geschehens man mit dem Past Progressive ausdrückt.",
+				"model": "Um 16:15 Uhr befindet man sich mitten in Mayas länger dauernder Hintergrundhandlung, deshalb benutzt man das Past Progressive: 'Maya was reading in the park.' Um 16:35 Uhr läuft diese Hintergrundhandlung weiter, genau dann tritt das kurze Klingeln des Telefons neu ein.",
 				"criteria": [
-					"Ich ordne 16:15 Uhr der laufenden Hintergrundhandlung zu.",
+					"Ich ordne 16:15 Uhr der laufenden Hintergrundhandlung zu.",
 					"Ich verwende die richtige Form was reading.",
-					"Ich erkläre den Unterschied zur kurzen Unterbrechung um 16:35 Uhr."
+					"Ich erkläre den Unterschied zur kurzen Unterbrechung um 16:35 Uhr."
 				]
 			}
 		},
-		"workshop": {
-			"kind": "timeline",
-			"goals": [
-				{
-					"label": "3. Person Singular",
-					"before": "At 4:15 p.m., Maya",
-					"after": "her book in the park.",
-					"options": [
-						"was reading",
-						"were reading",
-						"was read"
-					],
-					"answer": "was reading",
-					"explanation": "Singular (Maya) → was + reading."
-				},
-				{
-					"label": "Pluralform",
-					"before": "Meanwhile, two boys",
-					"after": "near the pond.",
-					"options": [
-						"were sitting",
-						"was sitting",
-						"were sit"
-					],
-					"answer": "were sitting",
-					"explanation": "Plural (two boys) → were + sitting (mit doppeltem t!)."
-				},
-				{
-					"label": "Verneinung im Past Progressive",
-					"before": "Sam and Liam",
-					"after": "football yet.",
-					"options": [
-						"weren't playing",
-						"didn't playing",
-						"wasn't playing"
-					],
-					"answer": "weren't playing",
-					"explanation": "Verneinung im Plural: weren't + Verb-ing."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Anruf im Park",
+			"frames": [
+				{
+					"icon": "book",
+					"term": "was reading",
+					"label": "las gerade",
+					"text": "Gestern um vier war Maya mitten im Lesen. *Maya was reading.* Bei *I, he, she, it* steht *was*."
+				},
+				{
+					"icon": "bench",
+					"term": "were sitting",
+					"label": "saßen gerade",
+					"text": "Bei *you, we, they* steht *were*. Die laufende Handlung erkennst du an *was* oder *were* plus *-ing*."
+				},
+				{
+					"icon": "phone",
+					"term": "weren't talking",
+					"label": "sprachen gerade nicht",
+					"text": "Verneine das Hilfsverb. *Yesterday at 4:20 p.m., we weren't sitting by the lake.* Beachte das doppelte *t* in *sitting*."
+				}
+			],
+			"mark": {
+				"prompt": "Was gehört zur laufenden Handlung? Markiere beide Teile.",
+				"segments": [
+					"Maya",
+					"was",
+					"reading",
+					"at four."
+				],
+				"targets": [
+					1,
+					2
+				],
+				"hint": "Suche Hilfsverb und Tätigkeitsform."
+			},
+			"talk": {
+				"question": "*What was Maya doing at four?* Sie las.",
+				"answer": "She was reading.",
+				"wrong": [
+					"She is reading.",
+					"She was running."
+				],
+				"tip": "Die Antwort soll Zeit und Handlung treffen."
+			},
+			"find": {
+				"prompt": "Was tat Maya mit dem Buch?",
+				"icon": "book"
+			}
+		},
+		"quiz": {
+			"question": "Wie bildest du das *Past Progressive*?",
+			"answer": "was / were + verb-ing",
+			"wrong": [
+				"have / has + past participle",
+				"did + infinitive"
+			],
+			"tip": "Du brauchst eine Form von *be*.",
+			"explanation": "Auf *was* oder *were* folgt die Form mit *-ing*."
+		},
+		"practice": [
+			{
+				"question": "*They were __ outside.* (Form von *sit*)",
+				"answers": [
+					"sitting"
+				],
+				"tip": "Verdopple den Endkonsonanten."
+			},
+			{
+				"question": "*At six Ben __ cooking.* (Vergangenheit von *be*)",
+				"answers": [
+					"was"
+				],
+				"tip": "Ben ist eine Person."
+			},
+			{
+				"question": "*You __ walking at noon.* (Vergangenheit von *be*)",
+				"answers": [
+					"were"
+				],
+				"tip": "Denk an die besondere Form für *you*."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Verneine *We were sitting by the lake.* Behalte die Wortfolge bei.",
+				"answers": [
+					"We weren't sitting by the lake.",
+					"We were not sitting by the lake."
+				],
+				"tip": "Verneine die Form von *be*."
+			},
+			{
+				"question": "Welche Frage passt zu *Yes, the boys were playing outside at six*?",
+				"answer": "Were the boys playing outside at six?",
+				"wrong": [
+					"Was the boys playing outside at six?",
+					"Are the boys playing outside at six?"
+				],
+				"tip": "Stelle das Hilfsverb für mehrere Personen voran."
+			}
+		]
 	},
 	{
 		"id": "e6-simple-vs-prog",
@@ -238,7 +309,7 @@
 		],
 		"paragraphs": [
 			"In der Gegenwart (Klasse 5 als Basis, Klasse 6 vertieft) unterscheidest du genau: Das Simple Present beschreibt Gewohnheiten, feste Fahrpläne und Tatsachen (always, usually, often, every day — und bei he/she/it gilt weiter: „He, she, it – das 's' muss mit!“). Das Present Progressive (am / is / are + Verb-ing) beschreibt Handlungen, die genau jetzt ablaufen (now, at the moment, Look!, Listen!).",
-			"In der Vergangenheit wirkt derselbe Unterschied beim Erzählen: Wenn eine längere Hintergrundhandlung im Past Progressive läuft („We were walking along the Thames …“) und plötzlich ein kurzes Ereignis eintritt („… when it started to rain“), steht die Hintergrundhandlung im Past Progressive (oft nach while) und die neue, unterbrechende oder nacheinander folgende Handlung im Simple Past (oft nach when)."
+			"In der Vergangenheit wirkt derselbe Unterschied beim Erzählen: Wenn eine längere Hintergrundhandlung im Past Progressive läuft („*We were walking along the Thames …*“) und plötzlich ein kurzes Ereignis eintritt („… when it started to rain“), steht die Hintergrundhandlung im Past Progressive (oft nach while) und die neue, unterbrechende oder nacheinander folgende Handlung im Simple Past (oft nach when)."
 		],
 		"material": "Compare Present & Past:\n1. Present: “Sam usually rides his bike to school, so he leaves at 7:40. Look! Today he is walking because his tyre is flat.”\n2. Past: “Yesterday afternoon, we were walking across Tower Bridge when a tour boat blew its horn. While I was taking a photo, my hat nearly flew into the river!”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Gegenüberstellung Simple vs. Progressive",
@@ -247,33 +318,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Wann nutzt du in der Gegenwart das Present Progressive (am/is/are + -ing) statt des Simple Present?",
-			"answer": "Für Handlungen, die genau jetzt im Augenblick des Sprechens ablaufen (z. B. Look!, at the moment).",
-			"wrong": [
-				"Für regelmäßige Gewohnheiten, feste Fahrpläne und allgemeine Tatsachen (z. B. usually, every Monday).",
-				"Für abgeschlossene Handlungen gestern mit festen Zeitangaben wie yesterday oder ago."
-			],
-			"explanation": "Gewohnheiten und feste Zeiten stehen im Simple Present (he/she/it + -s); das Present Progressive beschreibt Vorgänge, die gerade jetzt ablaufen."
-		},
-		"takeaway": "Gegenwart: Gewohnheit = Simple Present (he/she/it + -s); gerade jetzt = Present Progressive (am/is/are + -ing). Vergangenheit: Hintergrund/Dauer = Past Progressive (was/were + -ing); kurze Unterbrechung = Simple Past.",
-		"practice": [
-			{
-				"prompt": "Listen! The street musicians ___ playing a Scottish song right now. (Present Progressive)",
-				"answers": [
-					"are"
-				],
-				"feedback": "Listen! zeigt die Gegenwart im Moment an; bei musicians (Plural) steht are playing."
-			},
-			{
-				"prompt": "We were walking through the park when it suddenly ___ to rain. (Simple Past von start)",
-				"answers": [
-					"started"
-				],
-				"feedback": "Die plötzlich eintretende Unterbrechung steht im Simple Past: started."
-			}
-		],
+		"takeaway": "Gegenwart: Gewohnheit = *Simple Present* (*he/she/it* + -s); gerade jetzt = *Present Progressive* (*am/is/are* + -ing). Vergangenheit: Hintergrund/Dauer = *Past Progressive* (*was/were* + -ing); kurze Unterbrechung = *Simple Past*.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -296,49 +341,112 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Gewohnheit in der Gegenwart",
-					"before": "Every Monday Maya",
-					"after": "the bus to school.",
-					"options": [
-						"takes",
-						"is taking",
-						"was taking"
-					],
-					"answer": "takes",
-					"explanation": "Every Monday beschreibt eine Gewohnheit + 3. Person → Simple Present: takes."
-				},
-				{
-					"label": "Handlung im Moment",
-					"before": "Look! The tour boat",
-					"after": "under Tower Bridge now.",
-					"options": [
-						"is passing",
-						"passes",
-						"passed"
-					],
-					"answer": "is passing",
-					"explanation": "Look! und now zeigen die ablaufende Gegenwart an → is passing."
-				},
-				{
-					"label": "Unterbrochene Handlung",
-					"before": "We were crossing the street when we",
-					"after": "our teacher.",
-					"options": [
-						"met",
-						"were meeting",
-						"are meeting"
-					],
-					"answer": "met",
-					"explanation": "Das plötzliche Treffen unterbricht das Überqueren → Simple Past: met."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Gewohnheit und Augenblick",
+			"frames": [
+				{
+					"icon": "bus",
+					"term": "takes the bus",
+					"label": "fährt regelmäßig",
+					"text": "Für Gewohnheiten passt das *Simple Present*. *She takes the bus every day.* Denk bei *he, she, it* ans *-s*."
+				},
+				{
+					"icon": "shoes",
+					"term": "is walking",
+					"label": "geht gerade",
+					"text": "*Look! She is walking now.* Das *Present Progressive* zeigt mit *am, is, are* und *-ing*, was jetzt abläuft."
+				},
+				{
+					"icon": "rain",
+					"term": "started to rain",
+					"label": "begann zu regnen",
+					"text": "*While we were walking, it suddenly started to rain.* Der Hintergrund steht im *Past Progressive*, das kurze Ereignis im *Simple Past*."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere nur die Hintergrundhandlung.",
+				"segments": [
+					"We",
+					"were",
+					"walking",
+					"when",
+					"it rained."
+				],
+				"targets": [
+					1,
+					2
+				],
+				"hint": "Was war schon im Gange?"
+			},
+			"talk": {
+				"question": "*What does Ben do every Monday?* Er fährt Bus.",
+				"answer": "He takes the bus.",
+				"wrong": [
+					"He took the bus yesterday.",
+					"He's walking right now."
+				],
+				"tip": "Gefragt ist eine Gewohnheit."
+			},
+			"find": {
+				"prompt": "Was tut Ben genau jetzt?",
+				"icon": "shoes"
+			}
+		},
+		"quiz": {
+			"question": "Was zeigt *She is singing right now*?",
+			"answer": "~Eine laufende Handlung",
+			"wrong": [
+				"~Eine tägliche Übung",
+				"~Ein vergangenes Ereignis"
+			],
+			"tip": "Beachte das Zeitsignal am Ende.",
+			"explanation": "*Right now* lenkt deinen Blick auf das, was gerade passiert."
+		},
+		"practice": [
+			{
+				"question": "*Maya __ home every day.* (Form von *walk*)",
+				"answers": [
+					"walks"
+				],
+				"tip": "Achte auf die dritte Person."
+			},
+			{
+				"question": "*We were talking when the bell __.* (Vergangenheit von *ring*)",
+				"answers": [
+					"rang"
+				],
+				"tip": "Das Klingeln unterbricht das Gespräch."
+			},
+			{
+				"question": "*While they __ playing, I arrived.* (Vergangenheit von *be*)",
+				"answers": [
+					"were"
+				],
+				"tip": "Die Spieler sind mehrere Personen."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Üblich ist Radfahren, heute siehst du Ben zu Fuß. Was passt?",
+				"answer": "He usually cycles. Look, he's walking!",
+				"wrong": [
+					"He usually walks. Look, he's cycling!",
+					"He cycled yesterday and took a taxi today."
+				],
+				"tip": "Prüfe beide Verkehrsmittel und Zeiten."
+			},
+			{
+				"question": "Du bist mitten im Lesen, als das Telefon klingelt. Erzähle rückblickend.",
+				"answer": "I was reading when the phone rang.",
+				"wrong": [
+					"I rang when the phone was reading.",
+					"I am reading when the phone rings."
+				],
+				"tip": "Welche Tätigkeit ist der Hintergrund in der Vergangenheit?"
+			}
+		]
 	},
 	{
 		"id": "e6-present-perfect-form",
@@ -351,7 +459,7 @@
 		],
 		"paragraphs": [
 			"Neu in Klasse 6 lernst du das Present Perfect Simple. Gebildet wird es immer aus zwei Teilen: dem Hilfsverb have (bei he / she / it: has) und dem past participle (der 3. Verbform). Bei regelmäßigen Verben sieht die 3. Form genauso aus wie das Simple Past auf -ed (finish → finished, tidy → tidied, stop → stopped). Bei unregelmäßigen Verben brauchst du die 3. Spalte der Verbtabelle (go → gone, be → been, see → seen, do → done, write → written, lose → lost, buy → bought).",
-			"Beispiel für Kurzformen, Verneinung und Fragen: I have → I've, she has → she's (Achtung: nicht mit is verwechseln — dahinter folgt die 3. Verbform!). Verneinung mit haven't / hasn't: „He hasn't packed his bag.“ In Fragen rückt Have oder Has vor das Subjekt, und die Kurzantwort nimmt have/haven't bzw. has/hasn't wieder auf: „Have you seen my charger? — Yes, I have. / No, I haven't.“"
+			"Beispiel für Kurzformen, Verneinung und Fragen: I have → I've, she has → she's (Achtung: nicht mit is verwechseln — dahinter folgt die 3. Verbform!). Verneinung mit haven't / hasn't: „*He hasn't packed his bag.*“ In Fragen rückt Have oder Has vor das Subjekt, und die Kurzantwort nimmt have/haven't bzw. has/hasn't wieder auf: „*Have you seen my charger? — Yes, I have. / No, I haven't.*“"
 		],
 		"material": "Getting ready for the trip · Checklist Dialogue:\nMum: “Have you packed your trainers yet, Mia?”\nMia: “Yes, I have! I've also written our shopping list, and Dad has bought the train tickets.”\nMum: “Great. Has your brother cleaned his hiking boots?”\nMia: “No, he hasn't finished yet, and he has lost his red cap!”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Checklisten-Dialog im Present Perfect",
@@ -360,33 +468,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Which sentence forms the Present Perfect Simple correctly?",
-			"answer": "She has written an e-mail to our partner class.",
-			"wrong": [
-				"She has wrote an e-mail to our partner class.",
-				"She is written an e-mail to our partner class."
-			],
-			"explanation": "Das Present Perfect bildet man mit have/has + 3. Verbform (past participle): written (nicht 2. Form wrote, nicht is)."
-		},
-		"takeaway": "Present Perfect Simple = have / has + past participle (3. Verbform). Fragen mit Have/Has + Subjekt + 3. Form; Verneinung mit haven't / hasn't; Kurzantworten: Yes, I have. / No, he hasn't.",
-		"practice": [
-			{
-				"prompt": "Dad has ___ the train tickets. (3. Verbform / past participle von buy)",
-				"answers": [
-					"bought"
-				],
-				"feedback": "buy – bought – bought: die 3. Form lautet bought."
-			},
-			{
-				"prompt": "Has Mia packed her trainers? Yes, she ___. (Kurzantwort)",
-				"answers": [
-					"has"
-				],
-				"feedback": "Bei Has-Fragen antwortet man kurz mit Yes, she has."
-			}
-		],
+		"takeaway": "*Present Perfect Simple* = *have / has* + *past participle* (3. Verbform). Fragen mit *Have/Has* + Subjekt + 3. Form; Verneinung mit *haven't / hasn't*; Kurzantworten: *Yes, I have. / No, he hasn't.*",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -400,7 +482,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Warum ist in 'He's lost his cap' das 's eine Kurzform von has und nicht von is? Erkläre es auf Deutsch an diesem Beispiel und nenne noch zwei unregelmäßige 3. Verbformen.",
+				"prompt": "Warum ist in ‘*He's lost his cap*’ das 's eine Kurzform von has und nicht von is? Erkläre es auf Deutsch an diesem Beispiel und nenne noch zwei unregelmäßige 3. Verbformen.",
 				"model": "In 'He's lost his cap' steht nach 's das past participle 'lost' mit dem direkten Objekt 'his cap' („er hat seine Mütze verloren“). Deshalb steht 's für 'has' (Present Perfect: has lost), während 'He is lost' ohne Objekt bedeuten würde, dass er sich verirrt hat. Weitere unregelmäßige 3. Formen sind z. B. written (von write) und seen (von see).",
 				"criteria": [
 					"Ich erkläre 's = has über das past participle 'lost' mit dem direkten Objekt 'his cap' (Abgrenzung zu 'he is lost').",
@@ -409,49 +491,110 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Hilfsverb 3. Person Singular",
-					"before": "Maya",
-					"after": "tidied her desk.",
-					"options": [
-						"has",
-						"have",
-						"is"
-					],
-					"answer": "has",
-					"explanation": "Bei Maya (she) lautet das Hilfsverb has."
-				},
-				{
-					"label": "Unregelmäßiges past participle",
-					"before": "I have",
-					"after": "a poem for English class.",
-					"options": [
-						"written",
-						"wrote",
-						"write"
-					],
-					"answer": "written",
-					"explanation": "write – wrote – written: das past participle ist written."
-				},
-				{
-					"label": "Frage + Kurzantwort",
-					"before": "Have they arrived? No, they",
-					"after": ".",
-					"options": [
-						"haven't",
-						"didn't",
-						"aren't"
-					],
-					"answer": "haven't",
-					"explanation": "Auf Have they …? antwortet man mit No, they haven't."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Dritte Verbform",
+			"frames": [
+				{
+					"icon": "mail",
+					"term": "has written",
+					"label": "hat geschrieben",
+					"text": "*She has written an email.* Im *Present Perfect* stehen *have* oder *has* und die dritte Verbform, das *past participle*."
+				},
+				{
+					"icon": "chat",
+					"term": "Has she …?",
+					"label": "Frageanfang",
+					"text": "*Has she written an email? No, she hasn't.* Das Hilfsverb wandert nach vorn und trägt auch die Verneinung."
+				},
+				{
+					"icon": "hat",
+					"term": "He's lost his cap.",
+					"label": "Er hat seine Mütze verloren.",
+					"text": "Vor *lost his cap* bedeutet *'s* hier *has*. Ohne Objekt kann *He is lost* bedeuten, dass er sich verirrt hat."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere beide dritten Verbformen.",
+				"segments": [
+					"wrote",
+					"written",
+					"saw",
+					"seen"
+				],
+				"targets": [
+					1,
+					3
+				],
+				"hint": "Suche jeweils die Form nach *have*."
+			},
+			"talk": {
+				"question": "*Has Ben arrived?* Antworte kurz mit Ja.",
+				"answer": "Yes, he has.",
+				"wrong": [
+					"Yes, he is.",
+					"Yes, he did."
+				],
+				"tip": "Wiederhole das Hilfsverb."
+			},
+			"find": {
+				"prompt": "Was ist verschwunden?",
+				"icon": "hat"
+			}
+		},
+		"quiz": {
+			"question": "Welche Form passt in *She has __ an email*?",
+			"answer": "written",
+			"wrong": [
+				"wrote",
+				"writing"
+			],
+			"tip": "Du brauchst die dritte Verbform.",
+			"explanation": "*Written* ist die dritte Form von *write*. Sie folgt auf *has*."
+		},
+		"practice": [
+			{
+				"question": "*Dad has __ the tickets.* (Form von *buy*)",
+				"answers": [
+					"bought"
+				],
+				"tip": "Lerne die Formen von *buy* zusammen."
+			},
+			{
+				"question": "*__ they arrived?* (Hilfsverb für die Frage im Perfekt)",
+				"answers": [
+					"have"
+				],
+				"tip": "Das Subjekt ist Plural."
+			},
+			{
+				"question": "*Has Tom left? No, he __.* (verneinte Kurzantwort)",
+				"answers": [
+					"hasn't",
+					"has not"
+				],
+				"tip": "Verbinde das Hilfsverb mit der Verneinung."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Schreibe *He's lost his cap.* ohne Kurzform.",
+				"answers": [
+					"He has lost his cap."
+				],
+				"tip": "Das direkte Objekt hilft bei der Auflösung."
+			},
+			{
+				"question": "Forme *They have seen it* zur Frage mit verneinter Kurzantwort um.",
+				"answer": "Have they seen it? No, they haven't.",
+				"wrong": [
+					"Have they saw it? No, they haven't.",
+					"Has they seen it? No, they hasn't."
+				],
+				"tip": "Prüfe Subjekt und dritte Verbform."
+			}
+		]
 	},
 	{
 		"id": "e6-present-perfect-use",
@@ -464,7 +607,7 @@
 		],
 		"paragraphs": [
 			"Wofür benutzt man das Present Perfect Simple in Klasse 6? Immer dann, wenn eine Handlung aus der Vergangenheit bis in die Gegenwart hereinwirkt oder gerade erst passiert ist. Der Lehrplan betont genau zwei Kernfunktionen: (1) eine ganz frische Handlung (a recent action), oft mit just (gerade eben), already (schon) oder not … yet (noch nicht), und (2) ein heutiges Ergebnis einer Handlung (a present result of a past action).",
-			"Beispiel aus dem Alltag: „Look! Someone has cleaned the whiteboard — now it's completely empty!“ Oder: „I've lost my house key, so I can't open the door right now.“ Wichtig: Du schaust beim Present Perfect nicht auf das genaue Wann in der Vergangenheit, sondern auf das Ergebnis oder den aktuellen Stand im Hier und Jetzt. Den genauen Vergleich mit dem Simple Past bei festen Zeitangaben (yesterday, ago) lernst du erst in Klasse 7."
+			"Beispiel aus dem Alltag: „Look! Someone has cleaned the whiteboard — now it's completely empty!“ Oder: „*I've lost my house key, so I can't open the door right now.*“ Wichtig: Du schaust beim Present Perfect nicht auf das genaue Wann in der Vergangenheit, sondern auf das Ergebnis oder den aktuellen Stand im Hier und Jetzt. Den genauen Vergleich mit dem Simple Past bei festen Zeitangaben (yesterday, ago) lernst du erst in Klasse 7."
 		],
 		"material": "News from Room 14:\n• “Look! The rain has stopped, and the sun is shining — let's go outside!”\n• “We have just finished our poster about Scotland. The glue is still wet!”\n• “Oh no, Sam has broken his pencil, so he needs to borrow one.”\n• “Have you sent the message yet? — Yes, I have already clicked Send.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Situationen mit Gegenwartsbezug",
@@ -473,33 +616,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Wann passt das Present Perfect Simple im Satz 'I have lost my ticket, so I can't get in now'?",
-			"answer": "Wenn das vergangene Verlieren ein sichtbares Ergebnis in der Gegenwart hat (ich komme jetzt nicht hinein).",
-			"wrong": [
-				"Nur wenn man eine abgeschlossene Uhrzeit wie 'at 3 p.m. yesterday' betont.",
-				"Immer wenn eine zukünftige Absicht ausgedrückt wird."
-			],
-			"explanation": "Eine vergangene Handlung mit aktuellem Ergebnis (present result) oder eine gerade eben abgeschlossene Handlung (recent action) steht im Present Perfect Simple."
-		},
-		"takeaway": "Das Present Perfect Simple beschreibt eine gerade abgeschlossene Handlung (just, already, not … yet) oder ein jetzt sichtbares Ergebnis einer Handlung (a present result).",
-		"practice": [
-			{
-				"prompt": "Look! The rain has ___ (gerade eben) stopped — let's go out! (Signalwort für gerade eben)",
-				"answers": [
-					"just"
-				],
-				"feedback": "just steht zwischen have/has und der 3. Verbform für gerade eben."
-			},
-			{
-				"prompt": "He hasn't packed his sports bag ___. (Signalwort am Satzende bei Verneinung: noch nicht)",
-				"answers": [
-					"yet"
-				],
-				"feedback": "yet steht am Satzende in verneinten Sätzen und Fragen (noch nicht / schon)."
-			}
-		],
+		"takeaway": "Das *Present Perfect Simple* beschreibt eine gerade abgeschlossene Handlung (*just, already, not … yet*) oder ein jetzt sichtbares Ergebnis einer Handlung (*a present result*).",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -513,7 +630,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Ordne jedem der beiden englischen Sätze die passende Funktion auf Deutsch zu (frische Handlung oder sichtbares Gegenwartsergebnis) und erkläre deine Wahl:\na) 'We've already painted the charity sign — look at the bright colours!'\nb) 'Leo has just walked in through the door.'",
+				"prompt": "Ordne jedem der beiden englischen Sätze die passende Funktion auf Deutsch zu (frische Handlung oder sichtbares Gegenwartsergebnis) und erkläre deine Wahl:\na) ‘*We've already painted the charity sign — look at the bright colours!*’\nb) ‘*Leo has just walked in through the door.*’",
 				"model": "Satz a) zeigt vor allem ein sichtbares Ergebnis in der Gegenwart: Das Schild ist fertig bemalt und man sieht jetzt die leuchtenden Farben (zugleich mit already als bereits erledigt markiert). Satz b) drückt mit just eine ganz frische Handlung aus, die erst vor wenigen Sekunden passiert ist.",
 				"criteria": [
 					"Ich benenne beide Kernfunktionen (sichtbares Ergebnis und frische Handlung).",
@@ -522,49 +639,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Sichtbares Ergebnis jetzt",
-					"before": "Sam",
-					"after": "his keys, so he cannot open the locker.",
-					"options": [
-						"has lost",
-						"is losing",
-						"will lose"
-					],
-					"answer": "has lost",
-					"explanation": "Vergangenes Verlieren mit jetziger Folge → Present Perfect: has lost."
-				},
-				{
-					"label": "Gerade eben passiert",
-					"before": "The train has",
-					"after": "arrived at Platform 3.",
-					"options": [
-						"just",
-						"yet",
-						"ago"
-					],
-					"answer": "just",
-					"explanation": "just steht vor dem Partizip für gerade eben."
-				},
-				{
-					"label": "Noch nicht erledigt",
-					"before": "I haven't finished my homework",
-					"after": ".",
-					"options": [
-						"yet",
-						"just",
-						"yesterday"
-					],
-					"answer": "yet",
-					"explanation": "Am Ende eines verneinten Present-Perfect-Satzes steht yet."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Was ist jetzt anders?",
+			"frames": [
+				{
+					"icon": "train",
+					"term": "has just arrived",
+					"label": "gerade angekommen",
+					"text": "*The train has just arrived.* Eine gerade abgeschlossene Handlung erkennst du oft an *just* zwischen Hilfsverb und dritter Form."
+				},
+				{
+					"icon": "key",
+					"term": "have lost",
+					"label": "verloren mit Folge",
+					"text": "*I have lost my key, so I can't open the door now.* Das Ergebnis zählt jetzt."
+				},
+				{
+					"icon": "bag",
+					"term": "not yet",
+					"label": "noch nicht",
+					"text": "*I haven't packed yet. Have you packed yet?* Hier steht *yet* am Ende. *Already* bedeutet schon."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die Folge, die jetzt sichtbar ist.",
+				"segments": [
+					"I have lost",
+					"my key,",
+					"so",
+					"I can't",
+					"open the door."
+				],
+				"targets": [
+					3,
+					4
+				],
+				"hint": "Was geht jetzt nicht mehr?"
+			},
+			"talk": {
+				"question": "*Have you packed yet?* Du bist schon fertig.",
+				"answer": "Yes, I've already packed.",
+				"wrong": [
+					"No, not yet.",
+					"No, my bag is empty."
+				],
+				"tip": "Dein Koffer ist voll."
+			},
+			"find": {
+				"prompt": "Warum bleibst du vor der Tür stehen?",
+				"icon": "key"
+			}
+		},
+		"quiz": {
+			"question": "*I've lost my ticket, so I can't get in.* Was ist die jetzige Folge?",
+			"answer": "~Ich komme jetzt nicht hinein.",
+			"wrong": [
+				"~Ich reise morgen ab.",
+				"~Ich habe eine neue Karte."
+			],
+			"tip": "Was passiert am Eingang?",
+			"explanation": "Das Ticket fehlt immer noch. Deshalb bleibt der Eingang versperrt."
+		},
+		"practice": [
+			{
+				"question": "*The rain has __ stopped.* (gerade eben)",
+				"answers": [
+					"just"
+				],
+				"tip": "Das Signalwort steht zwischen den Verbteilen."
+			},
+			{
+				"question": "*He hasn't packed __.* (noch, am Ende)",
+				"answers": [
+					"yet"
+				],
+				"tip": "Achte auf die Verneinung."
+			},
+			{
+				"question": "*I've __ finished.* (schon)",
+				"answers": [
+					"already"
+				],
+				"tip": "Es ging schneller als erwartet."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Formuliere *They have arrived.* mit *just* an der üblichen Stelle.",
+				"answers": [
+					"They have just arrived.",
+					"They've just arrived."
+				],
+				"tip": "Das Signalwort trennt die Verbteile."
+			},
+			{
+				"question": "Welche Notiz erklärt *We can't play outside now* mit einem heutigen Ergebnis?",
+				"answer": "It has rained. The pitch is flooded.",
+				"wrong": [
+					"The sun has come out. The pitch is dry.",
+					"We have found our ball. Let's play!"
+				],
+				"tip": "Suche ein Hindernis, das noch besteht."
+			}
+		]
 	},
 	{
 		"id": "e6-will-future",
@@ -577,8 +756,8 @@
 			"5"
 		],
 		"paragraphs": [
-			"Um über die Zukunft zu sprechen, lernst du in Klasse 6 zwei wichtige Formen getrennt nach ihrer Funktion kennen: Zuerst das will-future. Du bildest es ganz einfach für alle Personen gleich mit will (Kurzform 'll) + Grundform des Verbs. Die Verneinung heißt will not oder kurz won't + Grundform („It won't snow in July“). Bei Fragen steht Will vor dem Subjekt („Will you help me?“).",
-			"Wann nutzt du das will-future? Für zwei typische Situationen: (1) allgemeine Vorhersagen und Vermutungen (predictions), oft mit Signalwörtern wie I think, I hope, maybe oder probably („I think London will be sunny tomorrow“), und (2) spontane Entschlüsse genau im Moment des Sprechens (instant decisions): Das Telefon klingelt — „Hold on, I'll answer it!“"
+			"Um über die Zukunft zu sprechen, lernst du in Klasse 6 zwei wichtige Formen getrennt nach ihrer Funktion kennen: Zuerst das will-future. Du bildest es ganz einfach für alle Personen gleich mit will (Kurzform 'll) + Grundform des Verbs. Die Verneinung heißt will not oder kurz won't + Grundform („*It won't snow in July*“). Bei Fragen steht Will vor dem Subjekt („*Will you help me?*“).",
+			"Wann nutzt du das will-future? Für zwei typische Situationen: (1) allgemeine Vorhersagen und Vermutungen (predictions), oft mit Signalwörtern wie I think, I hope, maybe oder probably („*I think London will be sunny tomorrow*“), und (2) spontane Entschlüsse genau im Moment des Sprechens (instant decisions): Das Telefon klingelt — „Hold on, I'll answer it!“"
 		],
 		"material": "Morning kitchen scene:\nDad: “Oh! Someone is knocking at the front door.”\nLeo: “I'll open it, Dad! Probably it's the postman with our new tickets.”\nMaya: “Look at the forecast: it says the wind will stop before lunch, and I hope our trip to the coast will be warm!”\nDad: “Don't worry, you won't need your winter boots.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Alltagsszenen im will-future",
@@ -587,34 +766,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Your friend drops her pencil case on the floor right next to you. Which instant decision uses the will-future correctly?",
-			"answer": "Wait, I'll help you pick it up!",
-			"wrong": [
-				"Wait, I'll helped you pick it up!",
-				"Wait, I won't to help you!"
-			],
-			"explanation": "Nach will / 'll / won't steht immer die reine Grundform ohne -ed und ohne to."
-		},
-		"takeaway": "will-future = will ('ll) / won't + Grundform für alle Personen gleich. Verwendung: Vorhersagen/Vermutungen (I think / hope / probably) und spontane Entschlüsse im Sprechmoment.",
-		"practice": [
-			{
-				"prompt": "The phone is ringing! Hold on, I ___ answer it. (Kurzform oder will)",
-				"answers": [
-					"'ll",
-					"will"
-				],
-				"feedback": "Für einen spontanen Entschluss im Sprechmoment steht will oder 'll."
-			},
-			{
-				"prompt": "Don't worry, it ___ rain all week. (verneinte Kurzform von will not)",
-				"answers": [
-					"won't"
-				],
-				"feedback": "Die Kurzform von will not lautet won't (nicht *willn't)."
-			}
-		],
+		"takeaway": "*will-future* = *will ('ll) / won't* + Grundform für alle Personen gleich. Verwendung: Vorhersagen/Vermutungen (*I think / hope / probably*) und spontane Entschlüsse im Sprechmoment.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -628,7 +780,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Erkläre auf Deutsch zwei häufige Fehler beim will-future anhand dieser falschen Sätze: 'She wills visit London.' und 'I think it willn't be cold.'",
+				"prompt": "Erkläre auf Deutsch zwei häufige Fehler beim will-future anhand dieser falschen Sätze: ‘*She wills visit London.*’ und ‘*I think it willn't be cold.*’",
 				"model": "1. Bei will bekommt die 3. Person Einzahl niemals ein -s — Modal- und Hilfsverben wie will bleiben für alle Personen gleich: 'She will visit London.' 2. Die verneinte Kurzform von will not heißt unregelmäßig 'won't', niemals 'willn't': 'I think it won't be cold.'",
 				"criteria": [
 					"Ich erkläre, dass will in der 3. Person kein -s erhält.",
@@ -637,49 +789,112 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Spontaner Entschluss",
-					"before": "Your bag looks heavy —",
-					"after": "carry it for you!",
-					"options": [
-						"I'll",
-						"I'll to",
-						"I won't to"
-					],
-					"answer": "I'll",
-					"explanation": "Spontanes Hilfsangebot im Moment → I'll + Grundform."
-				},
-				{
-					"label": "Vorhersage mit Vermutung",
-					"before": "I think the concert",
-					"after": "amazing tomorrow.",
-					"options": [
-						"will be",
-						"wills be",
-						"will was"
-					],
-					"answer": "will be",
-					"explanation": "Nach I think folgt will + Grundform be."
-				},
-				{
-					"label": "Verneinung",
-					"before": "Don't worry, the dog",
-					"after": "bite you.",
-					"options": [
-						"won't",
-						"willn't",
-						"doesn't will"
-					],
-					"answer": "won't",
-					"explanation": "Die verneinte Form von will not ist won't."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Spontan helfen",
+			"frames": [
+				{
+					"icon": "phone",
+					"term": "I'll answer.",
+					"label": "spontane Entscheidung",
+					"text": "Das Telefon klingelt. Du entscheidest dich jetzt. *I'll answer.* Bei der Türklingel sagst du *Hold on, I'll open the door!*"
+				},
+				{
+					"icon": "sun",
+					"term": "will shine",
+					"label": "Vorhersage",
+					"text": "*I think the sun will shine.* Nach *will* steht für alle Personen die Grundform. *Probably* zeigt eine Vermutung."
+				},
+				{
+					"icon": "rain",
+					"term": "won't rain",
+					"label": "kein Regen erwartet",
+					"text": "*It won't rain.* *Won't* ist die Kurzform von *will not*. Es gibt kein zusätzliches *-s*."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die zwei Zeichen für eine Vermutung.",
+				"segments": [
+					"I think",
+					"it will",
+					"probably",
+					"snow."
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Suche den Meinungsausdruck und „wahrscheinlich“."
+			},
+			"talk": {
+				"question": "*My bag is heavy!* Biete spontan Hilfe an.",
+				"answer": "I'll carry it for you.",
+				"wrong": [
+					"I carried it.",
+					"I can't help you."
+				],
+				"tip": "Reagiere jetzt auf die Bitte."
+			},
+			"find": {
+				"prompt": "Das Telefon klingelt. Was sagst du spontan?",
+				"icon": "phone"
+			}
+		},
+		"quiz": {
+			"question": "Ein Mäppchen fällt hin. Wie bietest du sofort Hilfe an?",
+			"answer": "I'll help you pick it up!",
+			"wrong": [
+				"I'll helped you pick it up!",
+				"I won't to help you pick it up!"
+			],
+			"tip": "Nach *will* bleibt das Verb unverändert.",
+			"explanation": "*I'll* steht für *I will*. Danach folgt die Grundform *help*."
+		},
+		"practice": [
+			{
+				"question": "*The phone is ringing. I__ answer it.* (Zukunft mit *will*, lang oder kurz)",
+				"answers": [
+					"will",
+					"'ll"
+				],
+				"tip": "Die Entscheidung fällt gerade."
+			},
+			{
+				"question": "*It __ rain.* (Verneinung von *will*)",
+				"answers": [
+					"won't",
+					"will not"
+				],
+				"tip": "Die Kurzform verändert den Vokal."
+			},
+			{
+				"question": "*She will __ soon.* (Form von *arrive*)",
+				"answers": [
+					"arrive"
+				],
+				"tip": "Auch für *she* steht die Grundform."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Verneine *He will come tomorrow.* Behalte die Wortfolge bei.",
+				"answers": [
+					"He won't come tomorrow.",
+					"He will not come tomorrow."
+				],
+				"tip": "Ändere nur das Hilfsverb."
+			},
+			{
+				"question": "Welches Paar zeigt erst eine Vermutung, dann einen spontanen Entschluss?",
+				"answer": "I think it'll rain. I'll get a coat!",
+				"wrong": [
+					"I'll get it! I think it'll snow later.",
+					"I love rain. I bought a coat last week."
+				],
+				"tip": "Achte auf die Reihenfolge der beiden Absichten."
+			}
+		]
 	},
 	{
 		"id": "e6-going-to-future",
@@ -693,7 +908,7 @@
 		],
 		"paragraphs": [
 			"Die zweite Zukunftsform in Klasse 6 ist das going-to-future. Du bildest es aus der Gegenwartsform von be (am / is / are) + going to + Grundform des Verbs. Vergiss dabei niemals das Hilfsverb am/is/are vor going to! Verneinungen lauten 'm not / isn't / aren't going to + Grundform, und in Fragen steht Am / Is / Are am Satzanfang („Are you going to watch the game?“).",
-			"Verwendet wird das going-to-future für: (1) bereits gefasste Pläne und Absichten (intentions), z. B. „Next Saturday we are going to clean up the park“, und (2) Vorhersagen, die auf deutlichen Anzeichen in der jetzigen Situation beruhen (predictions based on the present situation): „Look at those dark black clouds! It is going to rain.“ Im Alltags-Englisch hörst du es auch beim Planen von Ferien und Projekten."
+			"Verwendet wird das going-to-future für: (1) bereits gefasste Pläne und Absichten (intentions), z. B. „Next Saturday we are going to clean up the park“, und (2) Vorhersagen, die auf deutlichen Anzeichen in der jetzigen Situation beruhen (predictions based on the present situation): „*Look at those dark black clouds! It is going to rain.*“ Im Alltags-Englisch hörst du es auch beim Planen von Ferien und Projekten."
 		],
 		"material": "Weekend Plan Board · Class 6c\n• Mia: “I've bought flour and apples — tomorrow afternoon I'm going to bake an apple pie for our charity stall!”\n• Coach: “Look at the dark clouds over the field! Take your jackets because it's going to rain soon.”\n• Sam & Leo: “We aren't going to play video games this Sunday; we are going to visit our cousins in York.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Wochenendpläne im going-to-future",
@@ -702,34 +917,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Welche Zukunftsform nutzt man für bereits gefasste feste Pläne und Absichten (z. B. „Ich habe vor, morgen mein Zimmer aufzuräumen“)?",
-			"answer": "going-to-future (am / is / are + going to + Grundform)",
-			"wrong": [
-				"Simple Past (2. Verbform)",
-				"Past Progressive (was / were + Verb-ing)"
-			],
-			"explanation": "Für bereits beschlossene Pläne und Absichten (intentions) verwendet man am / is / are + going to + Grundform."
-		},
-		"takeaway": "going-to-future = am / is / are + going to + Grundform. Verwendung: feste Absichten/Pläne (intentions) und Vorhersagen aus sichtbaren Anzeichen in der Gegenwart.",
-		"practice": [
-			{
-				"prompt": "Look at those dark clouds! It ___ going to rain soon. (Hilfsverb bei It)",
-				"answers": [
-					"is",
-					"'s"
-				],
-				"feedback": "Bei it steht is (oder 's): It is going to rain."
-			},
-			{
-				"prompt": "We are ___ to visit Edinburgh next week. (fester Bestandteil nach are)",
-				"answers": [
-					"going"
-				],
-				"feedback": "We are going to visit … bildet das going-to-future."
-			}
-		],
+		"takeaway": "*going-to-future* = *am / is / are* + *going to* + Grundform. Verwendung: feste Absichten/Pläne (*intentions*) und Vorhersagen aus sichtbaren Anzeichen in der Gegenwart.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -743,7 +931,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Erkläre auf Deutsch anhand zweier englischer Beispielsätze die beiden Bedeutungen des going-to-future (Absicht/Plan und Anzeichen in der Gegenwart) und korrigiere den Fehler in 'Tom going to call me.'",
+				"prompt": "Erkläre auf Deutsch anhand zweier englischer Beispielsätze die beiden Bedeutungen des going-to-future (Absicht/Plan und Anzeichen in der Gegenwart) und korrigiere den Fehler in ‘*Tom going to call me.*’",
 				"model": "1. Absicht/Plan: 'I am going to tidy my room tomorrow.' — Ich habe mir das bereits vorgenommen. 2. Sichtbares Anzeichen jetzt: 'Look at that boy on the wet ice — he is going to fall!' — Man sieht schon in der Gegenwart, was gleich passiert. In 'Tom going to call me.' fehlt das Hilfsverb is: Richtig heißt es 'Tom is going to call me.'",
 				"criteria": [
 					"Ich zeige je ein passendes Beispiel für Plan/Absicht und sichtbares Anzeichen.",
@@ -752,48 +940,113 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Feste Absicht",
-					"before": "Next Saturday, Mia",
-					"after": "muffins for our school sale.",
-					"options": [
-						"is going to bake",
-						"going to bake",
-						"are going to bake"
-					],
-					"answer": "is going to bake",
-					"explanation": "Bei Mia (Singular) heißt es is going to + Grundform."
-				},
-				{
-					"label": "Sichtbares Anzeichen",
-					"before": "Look at the dark grey sky — it",
-					"after": "rain any minute!",
-					"options": [
-						"is going to",
-						"are going to",
-						"is going"
-					],
-					"answer": "is going to",
-					"explanation": "Vor dem Infinitiv rain gehört to zu is going to."
-				},
-				{
-					"label": "Verneinung im Plural",
-					"before": "We",
-					"after": "stay inside all weekend.",
-					"options": [
-						"aren't going to",
-						"isn't going to",
-						"don't going to"
-					],
-					"answer": "aren't going to",
-					"explanation": "Plural-Verneinung mit be: aren't going to."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Pläne und Anzeichen",
+			"frames": [
+				{
+					"icon": "cake",
+					"term": "is going to bake",
+					"label": "Backplan",
+					"text": "*Tomorrow Tom is going to bake an apple pie.* Für einen festen Plan brauchst du *am, is* oder *are* vor *going to*."
+				},
+				{
+					"icon": "bag",
+					"term": "are going to travel",
+					"label": "Reiseplan",
+					"text": "*We are going to travel.* Nach *going to* folgt die Grundform. Für dich allein sagst du *I am going to travel.*"
+				},
+				{
+					"icon": "rain",
+					"term": "is going to rain",
+					"label": "sichtbares Anzeichen",
+					"text": "Die Wolken sind dunkel. *It's going to rain.* Du sagst etwas vorher, weil du jetzt ein Anzeichen siehst."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere alle drei Wörter vor der Grundform.",
+				"segments": [
+					"We",
+					"are",
+					"going",
+					"to",
+					"visit York."
+				],
+				"targets": [
+					1,
+					2,
+					3
+				],
+				"hint": "Beginne beim Hilfsverb."
+			},
+			"talk": {
+				"question": "*Look at the dark clouds!* Was folgt daraus?",
+				"answer": "It's going to rain.",
+				"wrong": [
+					"It rained last week.",
+					"It is always sunny here."
+				],
+				"tip": "Die Wolken sind jetzt ein Anzeichen."
+			},
+			"find": {
+				"prompt": "Worauf deuten dunkle Wolken hin?",
+				"icon": "rain"
+			}
+		},
+		"quiz": {
+			"question": "Welche Zeit drückt eine feste Absicht für die nächsten Ferien aus?",
+			"answer": "going-to future",
+			"wrong": [
+				"past progressive",
+				"simple past"
+			],
+			"tip": "Du sprichst über die Zukunft.",
+			"explanation": "Mit *be going to* drückst du einen schon gefassten Plan aus."
+		},
+		"practice": [
+			{
+				"question": "*It__ going to snow.* (Hilfsverb, lang oder kurz)",
+				"answers": [
+					"is",
+					"'s"
+				],
+				"tip": "Wähle die Form von *be* für *it*."
+			},
+			{
+				"question": "*We are going to __.* (Form von *swim*)",
+				"answers": [
+					"swim"
+				],
+				"tip": "Das letzte Verb hat keine Endung."
+			},
+			{
+				"question": "*I__ going to visit York.* (Hilfsverb, lang oder kurz)",
+				"answers": [
+					"am",
+					"'m"
+				],
+				"tip": "Das Subjekt spricht über sich selbst."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Ergänze das fehlende Hilfsverb und schreibe den Satz *Tom going to bake a pie.*",
+				"answers": [
+					"Tom is going to bake a pie.",
+					"Tom's going to bake a pie."
+				],
+				"tip": "Vor *going* fehlt die Form für eine Person."
+			},
+			{
+				"question": "Eine Tasse kippt über die Tischkante. Welche Vorhersage passt zum Anzeichen?",
+				"answer": "It's going to fall.",
+				"wrong": [
+					"I'm going to buy a cup tomorrow.",
+					"The cup fell last week."
+				],
+				"tip": "Die Tasse bewegt sich schon."
+			}
+		]
 	}
 ]
