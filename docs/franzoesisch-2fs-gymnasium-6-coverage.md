@@ -75,6 +75,16 @@ Inhalt, Werkstätten und Aufgaben sind unverändert.
 
 - **Fachname in der Lehrplanbindung: `subject: franzoesisch-2fs`.** Thomas am 2026-11-24 in der Claude-Code-Sitzung zu diesem Paket (PR #196), auf die Frage, ob dieser Fachname passt: „Ja, franzoesisch-2fs“. ZAM kennt den Fachnamen in seinen Lernpositionen noch nicht; das ergänzt ZAM, wenn es die Zelle bündelt.
 
+## Ausbau auf Lernwelt und eine Aufgabenreihe (Version 0.1, 2026-12-27)
+
+Mit Version `0.1` erhält das Paket die gezeichnete Lernwelt nach dem Vorbild der 5. Klasse und ersetzt das bisherige Zwei-Level-Modell durch eine Aufgabenreihe mit freiwilligen Bonusaufgaben:
+
+- **Eigene Reisewelt:** acht neue Reiseziele in Frankreich (*Nice, Montpellier, Bayonne, La Rochelle, Saint-Malo, Rouen, Nancy, Annecy*), die Begleiter **Léa und Sam**, ein **Postkarten-Album** (eine Postkarte pro abgeschlossener Lektion) und 46 eigene reagierende SVG-Szenen (`800 × 400`, alle Beschriftungen ≥ 36 Einheiten).
+- **Fünf Schritte je Lektion:** *Entdecken* (reagierendes Bild), *Verstehen* (drei kurze Stücke mit Merksatz; der vollständige bisherige Text bleibt unter „Alles noch einmal lesen“), *Werkstatt* (drei abwechslungsreiche Runden mit Zuordnen, Satz-Zug, Suchbildern, Gesprächen, Uhren/Zahlen/Mischpult statt reiner Auswahlmenüs), *Üben* (eine Aufgabenreihe: Schnellcheck, zwei Kurzaufgaben und eine neue Pflichtaufgabe mit Tipps, danach zwei freiwillige Bonusaufgaben ohne Tipp vorab — Hilfe erscheint erst nach einem Fehlversuch) und *Zeigen* (freier Text mit Mustervergleich; der bisherige Level-2-Schreibauftrag bleibt als freiwilliges „Extra“).
+- **Abschluss und Kompatibilität:** Fertig ist eine Lektion nach den drei Werkstattrunden und den vier Pflichtaufgaben (bei den drei Hörlektionen weiterhin zusätzlich mit Hörnachweis); Bonusaufgaben bringen den dritten Stern, blockieren aber keinen Abschluss und vollenden niemals eine halb fertige Lektion. Der Speichername `franzoesisch_2fs_gym6_academy_progress_v1`, die einmalige Übernahme aus `franzoesisch_gym6_academy_progress_v1` (`LEGACY_STORAGE_KEY`) sowie das gezielte Zurücksetzen ohne Antasten der `f6-1-*`-Einträge bleiben erhalten. Fertige Lernstände aus Version `0.0` bleiben fertig, eigene Texte bleiben erhalten und alte Links mit `&level=` öffnen die Lektion.
+- **Unveränderte Verträge:** `cell.json` (46 Atome, 138 Karten), `src/curriculum/lessons.json` (Lektions-IDs und Texte), `source-checks.json` und alle Schnappschüsse in `tests/fixtures/` bleiben unverändert. `tests/studio.test.ts` prüft zusätzlich, dass der sichtbare Lektionstext weiterhin alle 138 ZAM-Karten trägt; `node scripts/check-curriculum.mjs` bestätigt weiterhin alle 47 wörtlichen Kompetenzerwartungen (`47 curriculum rows, 0 not found`), unverändert 19 `implemented` und 28 `supported`.
+
 ## Offen
 
-- **Gemeinsamer Merge** mit PR #197, der `franzoesisch-gymnasium-6` auf die 1. Fremdsprache reduziert.
+- **Lehrkraftprüfung:** Paketversion `0.1` wartet weiterhin auf die fachliche Prüfung durch eine Lehrkraft der Jahrgangsstufe.
+- **Sprachausgabe im echten Browser:** Headless Chrome kann Web Speech API nicht hörbar prüfen; die französische Vorlesestimme muss in einem echten Browser mit installierter französischer Stimme angehört werden.

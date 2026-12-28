@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { findLesson } from "../src/curriculum";
 import {
 	forgetLegacyEntries,
 	freshProgress,
@@ -8,6 +9,8 @@ import {
 	markSyntheticListening,
 	mergeProgress,
 	parseProgress,
+	recordGoal,
+	recordTask,
 	resetProgress,
 	saveProgress,
 	setPartnerListening,
@@ -16,6 +19,7 @@ import {
 	withoutTheseLessons,
 	writingKey,
 } from "../src/storage/progress";
+import { bonusTasks, requiredTasks, starsOf } from "../src/studio/stars";
 
 beforeEach(() => {
 	const values = new Map<string, string>();
@@ -39,19 +43,26 @@ function openTab() {
 		},
 	};
 }
-const id = "f6-2-ecouter-moi",
-	key = writingKey(id, 1);
-const firstText = "I confirm the new time and explain the next action.";
-const changedText = "I have revised my notes about the changed appointment.";
+
+const id = "f6-2-ecouter-moi";
+const key = writingKey(id, 1);
+const firstText = "Je m’appelle Lina. J’ai dix ans. J’habite à Lyon.";
+const changedText = "Je m’appelle Lina et j’ai un chat qui s’appelle Minou.";
+
+function finishRequired(
+	progress: ReturnType<typeof freshProgress>,
+	lessonId: string,
+): void {
+	const lesson = findLesson(lessonId)!;
+	for (const goal of [1, 2, 3]) recordGoal(progress, lessonId, goal);
+	for (const task of requiredTasks(lesson))
+		recordTask(progress, lessonId, "1", task.id);
+}
 
 describe("independent listening evidence", () => {
 	it("does not count an empty evidence object as a completed listening activity", () => {
 		const p = freshProgress();
-		p.quizDone.push(id);
-		p.practiceDone.push(id);
-		p.workshopDone.push(id);
-		updateDraft(p, id, 1, firstText);
-		p.writingDone.push(key);
+		finishRequired(p, id);
 		p.listening[id] = { synthetic: false, partner: false };
 		expect(isComplete(p, id)).toBe(false);
 		markSyntheticListening(p, id);
@@ -104,26 +115,22 @@ describe("independent listening evidence", () => {
 
 describe("two open tabs", () => {
 	it("preserves another tab's draft, assessment, completed checks and listening on navigation", () => {
-		const first = openTab(),
-			stale = openTab();
+		const first = openTab();
+		const stale = openTab();
 		updateDraft(first.progress, id, 1, firstText);
 		first.progress.writingDone.push(key);
-		first.progress.quizDone.push(id);
-		first.progress.practiceDone.push(id);
-		first.progress.workshopDone.push(id);
+		finishRequired(first.progress, id);
 		markSyntheticListening(first.progress, id);
 		first.save();
 		stale.progress.activeLessonId = "f6-2-bonjour";
-		stale.progress.level = 2;
 		stale.save();
 		expect(loadProgress().drafts[key]).toBe(firstText);
 		expect(isComplete(loadProgress(), id)).toBe(true);
 		expect(stale.progress.activeLessonId).toBe("f6-2-bonjour");
-		expect(stale.progress.level).toBe(2);
 	});
 	it("joins work on different drafts without treating stale drafts as edits", () => {
-		const first = openTab(),
-			second = openTab();
+		const first = openTab();
+		const second = openTab();
 		updateDraft(first.progress, id, 1, firstText);
 		first.save();
 		updateDraft(second.progress, "f6-2-bonjour", 2, changedText);
@@ -140,8 +147,8 @@ describe("two open tabs", () => {
 		updateDraft(seed.progress, id, 1, firstText);
 		seed.progress.writingDone.push(key);
 		seed.save();
-		const editor = openTab(),
-			stale = openTab();
+		const editor = openTab();
+		const stale = openTab();
 		updateDraft(editor.progress, id, 1, changedText);
 		editor.save();
 		stale.progress.quizDone.push("f6-2-bonjour");
@@ -150,8 +157,8 @@ describe("two open tabs", () => {
 		expect(loadProgress().writingDone).not.toContain(key);
 	});
 	it("saves an actual new edit, including clearing a draft, while keeping unrelated work", () => {
-		const first = openTab(),
-			second = openTab();
+		const first = openTab();
+		const second = openTab();
 		updateDraft(first.progress, id, 1, firstText);
 		first.progress.quizDone.push("f6-2-bonjour");
 		first.save();
@@ -163,8 +170,8 @@ describe("two open tabs", () => {
 		expect(loadProgress().quizDone).toContain("f6-2-bonjour");
 	});
 	it("joins completed speech and partner confirmation and does not revive a withdrawn check", () => {
-		const speech = openTab(),
-			partner = openTab();
+		const speech = openTab();
+		const partner = openTab();
 		markSyntheticListening(speech.progress, id);
 		speech.save();
 		setPartnerListening(partner.progress, id, true);
@@ -178,24 +185,22 @@ describe("two open tabs", () => {
 			partner: false,
 		});
 	});
-	it("adopts a storage event without changing this tab's lesson or level", () => {
-		const baseline = freshProgress(),
-			own = structuredClone(baseline),
-			stored = freshProgress();
+	it("adopts a storage event without changing this tab's active lesson", () => {
+		const baseline = freshProgress();
+		const own = structuredClone(baseline);
+		const stored = freshProgress();
 		own.activeLessonId = "f6-2-bonjour";
-		own.level = 2;
 		updateDraft(stored, id, 1, firstText);
 		stored.writingDone.push(key);
 		const merged = mergeProgress(stored, own, baseline);
 		expect(merged.drafts[key]).toBe(firstText);
 		expect(merged.writingDone).toContain(key);
 		expect(merged.activeLessonId).toBe("f6-2-bonjour");
-		expect(merged.level).toBe(2);
 	});
 	it("keeps an unsaved local edit while receiving unrelated storage changes", () => {
-		const baseline = freshProgress(),
-			own = structuredClone(baseline),
-			stored = freshProgress();
+		const baseline = freshProgress();
+		const own = structuredClone(baseline);
+		const stored = freshProgress();
 		updateDraft(own, id, 1, firstText);
 		stored.quizDone.push("f6-2-bonjour");
 		const merged = mergeProgress(stored, own, baseline);
@@ -217,6 +222,60 @@ describe("two open tabs", () => {
 	});
 });
 
+describe("v0.0 legacy saves and bonus isolation", () => {
+	it("keeps a finished v0.0 lesson finished with two stars and preserves drafts", () => {
+		const doneId = "f6-2-paris";
+		const draft = "Bonjour de Paris ! Nous prenons le métro pour aller au Louvre.";
+		const v0 = {
+			activeLessonId: doneId,
+			level: 2,
+			quizDone: [doneId],
+			practiceDone: [doneId],
+			workshopDone: [doneId],
+			writingDone: [`${doneId}:1`],
+			drafts: { [`${doneId}:1`]: draft },
+		};
+		const parsed = parseProgress(JSON.stringify(v0));
+		expect(parsed.earlier).toEqual([doneId]);
+		expect(parsed.drafts[`${doneId}:1`]).toBe(draft);
+		expect(isComplete(parsed, doneId)).toBe(true);
+		expect(starsOf(parsed, findLesson(doneId)!)).toEqual([true, true, false]);
+	});
+	it("never completes a half-finished v0.0 lesson via bonus tasks", () => {
+		const halfId = "f6-2-france";
+		const lesson = findLesson(halfId)!;
+		const v0Half = {
+			activeLessonId: halfId,
+			level: 2,
+			quizDone: [halfId],
+			practiceDone: [halfId],
+			workshopDone: [halfId],
+			writingDone: [],
+			drafts: {},
+		};
+		const parsed = parseProgress(JSON.stringify(v0Half));
+		expect(parsed.earlier).toEqual([]);
+		expect(isComplete(parsed, halfId)).toBe(false);
+		for (const bonus of bonusTasks(lesson))
+			recordTask(parsed, halfId, "bonus", bonus.id);
+		expect(isComplete(parsed, halfId)).toBe(false);
+		expect(starsOf(parsed, lesson)).toEqual([true, false, true]);
+	});
+	it("does not mark an unlistened v0.0 listening lesson as earlier-finished", () => {
+		const v0Unlistened = {
+			quizDone: [id],
+			practiceDone: [id],
+			workshopDone: [id],
+			writingDone: [key],
+			drafts: { [key]: firstText },
+			listening: {},
+		};
+		const parsed = parseProgress(JSON.stringify(v0Unlistened));
+		expect(parsed.earlier).toEqual([]);
+		expect(isComplete(parsed, id)).toBe(false);
+	});
+});
+
 describe("state from the former two-path package", () => {
 	const legacy = {
 		activeLessonId: "f6-2-paris",
@@ -229,19 +288,31 @@ describe("state from the former two-path package", () => {
 			"f6-2-bonjour:1": "Bonjour, Madame. Je m’appelle Lina.",
 			"f6-1-routine:1": "Le matin, je me lève à sept heures.",
 		},
-		listening: { "f6-2-sons": { synthetic: true, partner: false }, "f6-1-meteo": { synthetic: true, partner: false } },
+		listening: {
+			"f6-2-sons": { synthetic: true, partner: false },
+			"f6-1-meteo": { synthetic: true, partner: false },
+		},
 	};
 	it("is read once while this package has no state, keeping only these lessons", () => {
 		localStorage.setItem(LEGACY_STORAGE_KEY, JSON.stringify(legacy));
 		const tab = openTab();
 		expect(tab.progress.activeLessonId).toBe("f6-2-paris");
 		expect(tab.progress.quizDone).toEqual(["f6-2-bonjour"]);
+		expect(tab.progress.earlier).toEqual(["f6-2-bonjour"]);
+		expect(isComplete(tab.progress, "f6-2-bonjour")).toBe(true);
 		expect(tab.progress.writingDone).toEqual(["f6-2-bonjour:1"]);
 		expect(Object.keys(tab.progress.drafts)).toEqual(["f6-2-bonjour:1"]);
 		expect(Object.keys(tab.progress.listening)).toEqual(["f6-2-sons"]);
 		tab.save();
-		expect(JSON.parse(localStorage.getItem(STORAGE_KEY)!).quizDone).toEqual(["f6-2-bonjour"]);
-		expect(JSON.parse(localStorage.getItem(LEGACY_STORAGE_KEY)!)).toEqual(legacy);
+		expect(JSON.parse(localStorage.getItem(STORAGE_KEY)!).quizDone).toEqual([
+			"f6-2-bonjour",
+		]);
+		expect(JSON.parse(localStorage.getItem(STORAGE_KEY)!).earlier).toEqual([
+			"f6-2-bonjour",
+		]);
+		expect(JSON.parse(localStorage.getItem(LEGACY_STORAGE_KEY)!)).toEqual(
+			legacy,
+		);
 	});
 	it("is ignored once this package has saved its own state", () => {
 		localStorage.setItem(STORAGE_KEY, JSON.stringify(freshProgress()));
@@ -262,31 +333,37 @@ describe("state from the former two-path package", () => {
 			listening: { "f6-1-meteo": { synthetic: true, partner: false } },
 		});
 		expect(JSON.stringify(left)).not.toContain("f6-2-");
-		for (const raw of [null, "bad json", "[]"]) expect(withoutTheseLessons(raw)).toBe(raw);
+		for (const raw of [null, "bad json", "[]"])
+			expect(withoutTheseLessons(raw)).toBe(raw);
 	});
 });
 
 describe("review #196: opening the new app first", () => {
 	it("keeps a partner-only listening confirmation from the former package through the first save", () => {
-		const id = "f6-2-ecouter-courses";
+		const lid = "f6-2-ecouter-courses";
 		const draft = "Lina achète du pain, du lait et trois pommes au marché.";
 		localStorage.setItem(
 			LEGACY_STORAGE_KEY,
 			JSON.stringify({
-				activeLessonId: id,
-				quizDone: [id],
-				practiceDone: [id],
-				workshopDone: [id],
-				writingDone: [`${id}:1`],
-				drafts: { [`${id}:1`]: draft },
-				listening: { [id]: { synthetic: false, partner: true } },
+				activeLessonId: lid,
+				quizDone: [lid],
+				practiceDone: [lid],
+				workshopDone: [lid],
+				writingDone: [`${lid}:1`],
+				drafts: { [`${lid}:1`]: draft },
+				listening: { [lid]: { synthetic: false, partner: true } },
 			}),
 		);
 		const tab = openTab();
-		expect(isComplete(tab.progress, id)).toBe(true);
+		expect(isComplete(tab.progress, lid)).toBe(true);
 		tab.save();
-		expect(tab.progress.listening[id]).toEqual({ synthetic: false, partner: true });
-		expect(isComplete(loadProgress(), id)).toBe(true);
-		expect(JSON.parse(localStorage.getItem(STORAGE_KEY)!).listening[id]).toEqual({ synthetic: false, partner: true });
+		expect(tab.progress.listening[lid]).toEqual({
+			synthetic: false,
+			partner: true,
+		});
+		expect(isComplete(loadProgress(), lid)).toBe(true);
+		expect(
+			JSON.parse(localStorage.getItem(STORAGE_KEY)!).listening[lid],
+		).toEqual({ synthetic: false, partner: true });
 	});
 });
