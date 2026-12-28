@@ -1,4 +1,8 @@
-export type Level = 1 | 2;
+/**
+ * The writing tasks of a lesson. Text 1 belongs to the lesson, text 2 is a
+ * second, voluntary one. They were the texts of the former levels 1 and 2.
+ */
+export type TextNumber = 1 | 2;
 export interface Source {
 	id: string;
 	label: string;
@@ -14,17 +18,14 @@ export interface Case {
 	prompt: string;
 	options: string[];
 	answer: string;
+	/** The right answer of the case that stood here before version 0.2. */
+	former?: string;
 	feedback: string;
 }
 export interface Task {
 	prompt: string;
 	model: string;
 	criteria: [string, string, string];
-}
-export interface ModelBlock {
-	text: string;
-	label: string;
-	tone: string;
 }
 export interface Lesson {
 	id: string;
@@ -45,18 +46,6 @@ export interface Lesson {
 	takeaway: string;
 	lehrplan: string;
 	cases: Case[];
-	tasks: Record<Level, Task>;
-	visual: {
-		kind: string;
-		title: string;
-		steps: {
-			label: string;
-			text: string;
-			detail: string;
-			blocks?: ModelBlock[];
-			length?: "short" | "long";
-		}[];
-		initial?: { blocks: ModelBlock[]; length?: "short" | "long" };
-	};
+	tasks: Record<TextNumber, Task>;
 	extension?: string;
 }
