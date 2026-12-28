@@ -34,7 +34,7 @@ export const kasusScene: Picture = {
 	${when("0", `${at(400, 184, sign(["Neue Kasusfunktionen", "Genitiv · Dativ · Ablativ"], 38, "#fffdf6", BLUE))}`)}
 	${when("1", `${at(400, 62, banner("Gen. subiectīvus vs. obiectīvus", "gen", 36))}${at(215, 200, sign(["amor mātris", "Liebe der Mutter"], 36, "#fffdf6", GREEN))}${at(585, 200, sign(["amor patriae", "Liebe zur Heimat"], 36, "#fffdf6", RED))}`)}
 	${when("2", `${at(400, 62, banner("Gen. / Abl. quālitātis (+ Adj.!)", "abl", 36))}${at(400, 188, chain([["vir"], ["summī ingeniī", TEAL]], 44))}${label(400, 316, "von höchstem Verstand", "#fffdf6", TEAL, 38)}`)}
-	${when("3", `${at(400, 62, banner("Dat. commodī + Dat. fīnālis", "dat", 36))}${at(400, 188, chain([["sociīs", PURPLE], ["auxiliō", RED], ["mīsit"]], 44))}${label(400, 316, "für wen? · wozu (zur Hilfe)?", "#fffdf6", PURPLE, 36)}`)}`,
+	${when("3", `${at(400, 62, banner("Dat. commodī + Dat. fīnālis", "dat", 36))}${at(400, 188, chain([["legiōnem"], ["sociīs", PURPLE], ["auxiliō", RED], ["mīsit"]], 36))}${label(400, 316, "für wen? · wozu (zur Hilfe)?", "#fffdf6", PURPLE, 36)}`)}`,
 };
 
 /* ---------- 19. l6-konjunktiv-irrealis ---------- */

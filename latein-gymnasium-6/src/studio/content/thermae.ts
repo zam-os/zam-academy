@@ -122,7 +122,7 @@ export const THERMAE: StudioLesson[] = [
 					["geschickt werden (Inf. Präs. Pass., kons.)", "mitt", "-ī", infinitivePassivePres(mittere), "dat", "Konsonantische Verben bilden den Passivinfinitiv mit bloßem *-ī*."],
 					["gerufen werden (Inf. Präs. Pass., a-Konj.)", "vocā", "-rī", infinitivePassivePres(vocare), "nom", "Die a-Konjugation bildet den Passivinfinitiv auf *-ārī*."],
 				],
-				"Alle Passiv-Endungen perfekt platziert!",
+				"Alle Passiv-Endungen richtig platziert!",
 				[["-erī", "In der konsonantischen Konjugation fällt *-ere* ganz weg: *mittī*, nie *mitterī*!"]],
 			),
 			place(
@@ -141,7 +141,7 @@ export const THERMAE: StudioLesson[] = [
 					["ignī", "sache", "Feuer ist eine Sache → bloßer Ablativ."],
 					["ferrō", "sache", "Eisen / Waffe ist ein Mittel → bloßer Ablativ."],
 				],
-				"Urheber und Werkzeug trennst du jetzt blitzschnell!",
+				"Urheber und Werkzeug trennst du jetzt sicher!",
 			),
 		],
 		tips: [
@@ -599,7 +599,7 @@ export const THERMAE: StudioLesson[] = [
 					["3. Sg. Passiv (*oppidum captum …*)", "captum ", "esset", "captum esset", "verb", "Singular Passiv braucht *esset*."],
 					["3. Pl. Passiv (*templa servāta …*)", "servāta ", "essent", "servāta essent", "abl", "Plural Passiv braucht *essent*."],
 				],
-				"Alle vier Formen perfekt zusammengesetzt!",
+				"Alle vier Formen richtig zusammengesetzt!",
 				[["erant", "*erant* ist Indikativ Plusquamperfekt, kein Konjunktiv!"]],
 			),
 			place(
@@ -853,7 +853,7 @@ export const THERMAE: StudioLesson[] = [
 			read: ([g, n]) => {
 				const noun = [["mīles", "mīlitēs"], ["urbs", "urbēs"], ["oppidum", "oppida"]][g][n];
 				const form = declinePpp(capere, n, 0, g);
-				return `*${noun} ${form}* — „${[["der gefangene Soldat", "die gefangenen Soldaten"], ["die eroberte Stadt", "die eroberten Städte"], ["die eroberte Festung", "die eroberten Festungen"]][g][n]}“.`;
+				return `*${noun} ${form}* — „${[["der gefangene Soldat", "die gefangenen Soldaten"], ["die eroberte Stadt", "die eroberten Städte"], ["die eingenommene Stadt", "die eingenommenen Städte"]][g][n]}“.`;
 			},
 			goal: ([g, n]) => g === 1 && n === 1,
 		},
@@ -899,7 +899,7 @@ export const THERMAE: StudioLesson[] = [
 					`*${[["mīles", "mīlitēs"], ["urbs", "urbēs"], ["oppidum", "oppida"]][g][n]} ${declinePpp(capere, n, 0, g)}*`,
 				[
 					["die eroberte Stadt (*urbs*, Sg.).", ([g, n]) => g === 1 && n === 0, "*urbs* (f.) + Singular → *urbs capta*."],
-					["die eroberte Festung (*oppidum*, Sg.).", ([g, n]) => g === 2 && n === 0, "*oppidum* (n.) + Singular → *oppidum captum*."],
+					["die eingenommene Stadt (*oppidum*, Sg.).", ([g, n]) => g === 2 && n === 0, "*oppidum* (n.) + Singular → *oppidum captum*."],
 					["die gefangenen Soldaten (*mīlitēs*, Pl.).", ([g, n]) => g === 0 && n === 1, "*mīles* (m.) + Plural → *mīlitēs captī*."],
 				],
 				"KNG-Anpassung beim PPP klappt mühelos!",

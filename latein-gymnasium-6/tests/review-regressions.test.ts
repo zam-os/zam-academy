@@ -151,4 +151,31 @@ describe("Latein 6 regression guards", () => {
 		expect(italienKarteScene.art).toContain("Karthago");
 		expect(italienKarteScene.art).toContain("Athen");
 	});
+
+	it("pins all PR #475 review fixes for Latin accuracy, history and German wording", () => {
+		const num = text("l6-numeralia-1000");
+		expect(num).toContain("tria mīlia mīlitum");
+		expect(num).not.toContain("trīa");
+
+		const ppp = text("l6-partizip-perfekt-passiv");
+		expect(ppp).not.toContain("Festung");
+		expect(ppp).toContain("die eingenommene Stadt");
+
+		const kasus = studioLesson("l6-kasusfunktionen-gen-dat-abl");
+		expect(kasus.card[0]).toBe("Cōnsul legiōnem sociīs auxiliō mīsit.");
+		expect(kasus.picture.art).toContain("legiōnem");
+
+		const kontext = text("l6-kontext-wortschatz");
+		expect(kontext).not.toContain("bellum agere");
+
+		const geist = text("l6-griechisches-geistesleben");
+		expect(geist).not.toContain("ausgelost (*Isonomie*)");
+		expect(geist).toContain("Gleichheit (*Isonomie*)");
+		expect(geist).toContain("Gleichheit vor dem Gesetz");
+
+		const allStudioAndLessons = JSON.stringify([LESSONS, STUDIO]);
+		expect(allStudioAndLessons).not.toContain("spareten");
+		expect(allStudioAndLessons).not.toContain("Trauergesegel");
+		expect(allStudioAndLessons).not.toContain("Wer standen sich");
+	});
 });

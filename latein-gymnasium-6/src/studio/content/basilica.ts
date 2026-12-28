@@ -125,7 +125,7 @@ export const BASILICA: StudioLesson[] = [
 						],
 					],
 				],
-				"Aktiv ↔ Passiv bei doppeltem Kasus perfekt gemeistert!",
+				"Aktiv ↔ Passiv bei doppeltem Kasus sicher gelöst!",
 			),
 			mark(
 				"text",
@@ -384,7 +384,7 @@ export const BASILICA: StudioLesson[] = [
 			"~b) vir magnā cōnstantiā: …",
 		],
 		topic: "Neue Kasusfunktionen (Gen., Dat., Abl.)",
-		card: ["Cōnsul sociīs auxiliō mīsit.", "Der Konsul schickte den Bundesgenossen Hilfe."],
+		card: ["Cōnsul legiōnem sociīs auxiliō mīsit.", "Der Konsul schickte den Bundesgenossen eine Legion zu Hilfe."],
 	},
 
 	/* ---------- 19. l6-konjunktiv-irrealis ---------- */
@@ -507,7 +507,7 @@ export const BASILICA: StudioLesson[] = [
 						],
 					],
 				],
-				"Gegenwart und Vergangenheit im Irrealis sitzen perfekt!",
+				"Gegenwart und Vergangenheit im Irrealis sitzen sicher!",
 			),
 		],
 		tips: [
@@ -876,7 +876,7 @@ export const BASILICA: StudioLesson[] = [
 		],
 		extra: reqChoice(
 			"p3",
-			"Woran unterscheidest du blitzschnell die Präposition *cum* von der Subjunktion *cum*?",
+			"Woran unterscheidest du auf den ersten Blick die Präposition *cum* von der Subjunktion *cum*?",
 			"~Präposition: nur Ablativ ohne Verb; Subjunktion: mit finitem Verb",
 			[
 				["~Die Präposition cum steht immer am Satzende, die Subjunktion nur vor einem Dativ.", "Die Präposition *cum* steht vor ihrem Ablativ (*cum amīcō*), nie mit Dativ."],

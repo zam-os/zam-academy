@@ -668,7 +668,7 @@ export const ARCUS: StudioLesson[] = [
 				kind: "text",
 				title: "Weihe-Inschriften und Portale lesen",
 				look: "dd pp vslm year",
-				text: "Auf Altären und Gebäuden spareten Steinmetze Platz mit festen Kürzeln: *D. D.* (*dōnō dedit*), *P. P.* (*pecūniā pūblicā*) und *V. S. L. M.* (*vōtum solvit libēns meritō*). Auch Jahreszahlen wie *MDCCLXX* oder *MMXXVI* folgen den Ziffern bis *M*.",
+				text: "Auf Altären und Gebäuden sparten Steinmetze Platz mit festen Kürzeln: *D. D.* (*dōnō dedit*), *P. P.* (*pecūniā pūblicā*) und *V. S. L. M.* (*vōtum solvit libēns meritō*). Auch Jahreszahlen wie *MDCCLXX* oder *MMXXVI* folgen den Ziffern bis *M*.",
 				chips: [
 					[c("verb", "D. D.", "dōnō dedit"), c("abl", "P. P.", "pecūniā pūblicā")],
 					[c("dat", "V. S. L. M.", "vōtum solvit libēns meritō")],

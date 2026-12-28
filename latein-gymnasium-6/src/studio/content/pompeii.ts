@@ -336,7 +336,7 @@ export const POMPEII: StudioLesson[] = [
 						],
 					],
 				],
-				"~Genial! Jetzt sehen wir die Ruinen mit ganz neuen Augen.",
+				"~Jetzt erkennen wir in den Ruinen viel mehr Details.",
 				"Alle drei Fragen souverän beantwortet!",
 				{ look: "3" },
 			),
@@ -793,9 +793,9 @@ export const POMPEII: StudioLesson[] = [
 				kind: "text",
 				title: "Attische Demokratie: Chance und Grenzen",
 				look: "1",
-				text: "Im 5. Jh. v. Chr. entschieden männliche Vollbürger über 18 Jahren in der Athener *Ekklēsia* direkt über Gesetze und Krieg, und viele Ämter wurden ausgelost (*Isonomie*). Doch Frauen, Sklaven und Metöken (Zugezogene ohne Bürgerrecht) hatten kein Stimmrecht!",
+				text: "Im 5. Jh. v. Chr. entschieden männliche Vollbürger über 18 Jahren in der Athener *Ekklēsia* direkt über Gesetze und Krieg; viele Ämter wurden ausgelost, und vor dem Gesetz galt Gleichheit (*Isonomie*). Doch Frauen, Sklaven und Metöken (Zugezogene ohne Bürgerrecht) hatten kein Stimmrecht!",
 				chips: [
-					[c("nom", "~Ekklēsia", "Volksversammlung"), c("abl", "~Losverfahren", "Isonomie"), c("verb", "~ohne Frauen, Sklaven, Metöken", "Grenze")],
+					[c("nom", "~Ekklēsia", "Volksversammlung"), c("abl", "~Isonomie", "Gleichheit vor dem Gesetz"), c("verb", "~ohne Frauen, Sklaven, Metöken", "Grenze")],
 				],
 			},
 			{
@@ -871,7 +871,7 @@ export const POMPEII: StudioLesson[] = [
 					[
 						"~Und was bedeutet mein berühmter Satz „Nōlī turbāre circulōs meōs!“?",
 						[
-							["~„Störe meine Kreise nicht!“ (verneinter Imperativ *nōlī* + Infinitiv).", "Optimē! Grammatik und Geschichte perfekt verbunden!", true],
+							["~„Störe meine Kreise nicht!“ (verneinter Imperativ *nōlī* + Infinitiv).", "Optimē! Grammatik und Geschichte sicher verbunden!", true],
 							["~„Zeichne meine Kreise noch größer!“", "*nōlī* + Infinitiv ist ein Verbot („tu nicht …!“)."],
 						],
 					],

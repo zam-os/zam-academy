@@ -109,7 +109,7 @@ export const THEATRUM: StudioLesson[] = [
 					["~Insel Kreta", "insel", "Auf Kreta herrschte König Minos."],
 					["~schwarzes Segel (vēlum nigrum)", "segel", "Theseus vergaß, das weiße Segel zu hissen."],
 				],
-				"Alle vier Motive perfekt verknüpft!",
+				"Alle vier Motive richtig verknüpft!",
 			),
 			talk(
 				"Namen auf der Landkarte",
@@ -312,7 +312,7 @@ export const THEATRUM: StudioLesson[] = [
 					],
 				],
 				"~Bleib dicht hinter mir in der Mitte!",
-				"Gespräch perfekt gelöst!",
+				"Alle drei Fragen sicher gelöst!",
 				{ look: "2" },
 			),
 		],
@@ -616,7 +616,7 @@ export const THEATRUM: StudioLesson[] = [
 					["~Zweikampf zwischen Hektor und Achilles", "s3", "Höhepunkt der Kämpfe vor den Mauern Trojas."],
 					["~Einnahme Trojas durch Odysseus’ hölzernes Pferd", "s4", "Erst die Kriegslist bringt die Entscheidung."],
 				],
-				"Vom Apfel bis zum Holzpferd perfekt geordnet!",
+				"Vom Apfel bis zum Holzpferd richtig geordnet!",
 			),
 			place(
 				"rows",
@@ -677,7 +677,7 @@ export const THEATRUM: StudioLesson[] = [
 		],
 		extra: reqChoice(
 			"p3",
-			"Wer standen sich im großen Zweikampf vor Troja als Vorkämpfer beider Seiten gegenüber?",
+			"Welche beiden Vorkämpfer standen sich im großen Zweikampf vor Troja gegenüber?",
 			"~Hektor (Troja) und Achilles (Griechen)",
 			[
 				["~Theseus als Verteidiger Trojas und Daedalus als Feldherr der Griechen", "Theseus und Daedalus gehören in die Kreta-Sagen."],

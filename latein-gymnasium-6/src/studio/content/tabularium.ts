@@ -84,7 +84,7 @@ export const TABULARIUM: StudioLesson[] = [
 					["dēfēnsās", "Treffer: PPP Akkusativ Plural Femininum passend zu *urbēs*!", true],
 					["oppugnant.", "Hauptprädikat."],
 				],
-				"KNG-Brücke *urbēs ↔ dēfēnsās* perfekt gefunden!",
+				"KNG-Brücke *urbēs ↔ dēfēnsās* sicher gefunden!",
 			),
 			place(
 				"boxes",
@@ -303,7 +303,7 @@ export const TABULARIUM: StudioLesson[] = [
 						],
 					],
 				],
-				"Wortblock- und Konstruktionsmethode perfekt beherrscht!",
+				"Wortblock- und Konstruktionsmethode sicher unterschieden!",
 			),
 		],
 		tips: [
@@ -856,7 +856,7 @@ export const TABULARIUM: StudioLesson[] = [
 					],
 				],
 				"~Danke für das faire Feedback – zusammen wird das Plakat richtig stark!",
-				"Team-Feedback perfekt gemeistert!",
+				"Gutes Team-Feedback geübt!",
 				{ look: "3" },
 			),
 		],

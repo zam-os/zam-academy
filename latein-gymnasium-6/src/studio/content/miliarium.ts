@@ -42,7 +42,7 @@ export const MILIARIUM: StudioLesson[] = [
 		picture: adj3Scene,
 		finalLook: "a0 k1",
 		hook: "Stell *vetus* (alt) auf den Genitiv Plural und vergleiche es mit dem i-Stamm *gravis*!",
-		found: "*dīves*, *pauper* und *vetus* sind konsonantisch: Ablativ Singular *-e*, Genitiv Plural *-um* und Neutrum Plural *vetera*.",
+		found: "*dīves*, *pauper* und *vetus* sind konsonantisch: Ablativ Singular *-e*, Genitiv Plural *-um* – und bei *vetus* Neutrum Plural *vetera*.",
 		explore: {
 			kind: "tune",
 			controls: [
@@ -83,7 +83,7 @@ export const MILIARIUM: StudioLesson[] = [
 				kind: "text",
 				title: "Die drei Ausnahmen: dīves, pauper, vetus",
 				look: "a0 k1",
-				text: "Nur drei wichtige einendige Adjektive bleiben rein konsonantisch: *dīves, dīvitis* (reich), *pauper, pauperis* (arm) und *vetus, veteris* (alt) – mit Ablativ Singular *-e*, Genitiv Plural *-um* und Neutrum Plural *vetera*.",
+				text: "Nur drei wichtige einendige Adjektive bleiben rein konsonantisch: *dīves, dīvitis* (reich), *pauper, pauperis* (arm) und *vetus, veteris* (alt) – mit Ablativ Singular *-e* und Genitiv Plural *-um*; *vetus* bildet zudem im Neutrum Plural *vetera*.",
 				chips: [
 					[c("abl", declineAdj3(ADJ3.pauper, 0, 4), "cum amīcō …"), c("gen", declineAdj3(ADJ3.vetus, 1, 1), "exempla …"), c("nom", declineAdj3(ADJ3.vetus, 1, 0, true), "Ntr. Pl.")],
 				],
@@ -243,7 +243,7 @@ export const MILIARIUM: StudioLesson[] = [
 				kind: "text",
 				title: "Lautwechsel -n- und doppeltes haec",
 				look: "2",
-				text: "Vor *-c* wird *-m* zu *-n-*: *hunc* (Akk. m.), *hanc* (Akk. f.). Und pass bei *haec* auf: Es ist sowohl Nom. Sg. fem. (*haec fēmina*) als auch Nom./Akk. Pl. neutr. (*haec verba*)!",
+				text: "Vor *-c* wird *-m* zu *-n-*: *hunc* (Akk. m.), *hanc* (Akk. f.). Achte bei *haec* besonders auf die Doppelrolle: Es ist sowohl Nom. Sg. fem. (*haec fēmina*) als auch Nom./Akk. Pl. neutr. (*haec verba*)!",
 				chips: [
 					[c("acc", declinePronoun("hic", 0, 3, 0), "Akk. Sg. m."), c("acc", declinePronoun("hic", 0, 3, 1), "Akk. Sg. f.")],
 					[c("nom", declinePronoun("hic", 0, 0, 1), "Sg. f. oder Pl. n.")],
