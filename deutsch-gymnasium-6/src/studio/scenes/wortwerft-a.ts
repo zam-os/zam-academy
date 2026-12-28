@@ -152,7 +152,7 @@ export const towedSentence: Picture = {
 	${when("3", `${at(180, 250, `${cabin}${hull(300, "#2f6db5", text(verb("Es ", "stürmt", ","), 38, "#fff"))}`)}${at(576, 240, `${cabin}${hull(400, "#24693a", text(verb("aber wir ", "fahren", " los."), 36, "#fff"))}`, 1, -4)}`, "drop-in")}`,
 };
 
-/* ---------- Adverbialsätze: warten vor dem Studio ---------- */
+/* ---------- Adverbialsätze: leise vor dem Studio ---------- */
 const lampOn = (on: boolean) =>
 	`${on ? '<circle r="44" fill="#ff5a4a" opacity=".35"/>' : ""}<circle r="22" fill="${on ? "#ff3b2f" : "#7a3d38"}" stroke="#33303c" stroke-width="6"/>`;
 const waiting = (hands: boolean) =>
@@ -162,7 +162,7 @@ export const quietDoor: Picture = {
 	art: `${indoor("#e8e2d2", "#9a7a5c")}${at(620, 360, door("#46618a"), 1.15)}${at(620, 88, sign("Tonstudio", 240, "#fff3cf"))}
 	${when("!2 !4", waiting(false))}${when("4", waiting(true))}${when("2", waiting(false))}
 	${when("!2", at(500, 190, lampOn(false)))}
-	${when("0", at(250, 92, sign("Wir warten …", 350)))}
+	${when("0", at(246, 92, sign("Wir bleiben leise …", 452)))}
 	${when("1", `${at(250, 60, sign("nachdem wir", 300, "#d9e8f6"))}${at(250, 134, sign("geklingelt haben", 410, "#d9e8f6"))}<rect x="704" y="230" width="40" height="56" rx="8" fill="#33303c"/><circle cx="724" cy="258" r="10" fill="#ffd166"/>${at(752, 206, waves("#e07a1a", 2))}`, "drop-in")}
 	${when("2", `${at(250, 60, sign("weil gerade eine", 370, "#ffd9cf"))}${at(250, 134, sign("Aufnahme läuft", 360, "#ffd9cf"))}${at(500, 190, lampOn(true))}`, "drop-in")}
 	${when("3", `${at(250, 60, sign("damit es drinnen", 380, "#d6efd9"))}${at(250, 134, sign("still bleibt", 280, "#d6efd9"))}${at(404, 250, waves("#5f6472", 5), 1.2)}${at(462, 250, cross("#d2423a", 1.6))}`, "drop-in")}

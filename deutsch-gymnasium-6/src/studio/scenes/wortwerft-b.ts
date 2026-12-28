@@ -110,12 +110,12 @@ const plank = (words: string, w: number, colour: string) =>
 const pulled = (first: string) =>
 	`<path d="M470 24V128" stroke="#33303c" stroke-width="7"/><path d="M450 128Q450 152 470 152T490 132" fill="none" stroke="#33303c" stroke-width="8" stroke-linecap="round"/>${at(470, 226, `<rect x="-46" y="-66" width="92" height="132" rx="10" fill="#ffd166"/>${text(first, 96, "#7a3d1e")}`)}`;
 export const letterCrane: Picture = {
-	label: "Ein Kran in der Werft, an seinem Haken hängt der Anfangsbuchstabe von lesen",
+	label: "Ein Kran in der Werft, an seinem Haken hängt der Anfangsbuchstabe von angeln",
 	art: `${indoor("#dfe6ea", "#a9927a", "#7d6750")}<path d="M0 24H800" stroke="#e07a1a" stroke-width="18"/><path d="M60 24V312M740 24V312" stroke="#e07a1a" stroke-width="16"/>
-	${when("0", `<path d="M470 24V70" stroke="#33303c" stroke-width="7"/><path d="M450 70Q450 94 470 94T490 74" fill="none" stroke="#33303c" stroke-width="8" stroke-linecap="round"/>${at(470, 246, plank("l", 72, "#e6e2d6"))}${at(600, 246, plank("esen", 176, "#e6e2d6"))}${at(270, 246, '<rect x="-120" y="-46" width="240" height="92" rx="10" fill="none" stroke="#7d6750" stroke-width="6" stroke-dasharray="14 12"/>')}`)}
-	${when("1", `${at(300, 246, plank("das", 170, "#cfe0f3"))}${pulled("L")}${at(612, 246, plank("esen", 176, "#ffe7b0"))}`, "drop-in")}
-	${when("2", `${at(288, 246, plank("beim", 210, "#cfe0f3"))}${pulled("L")}${at(612, 246, plank("esen", 176, "#ffe7b0"))}`, "drop-in")}
-	${when("3", `<path d="M470 24V70" stroke="#33303c" stroke-width="7"/><path d="M450 70Q450 94 470 94T490 74" fill="none" stroke="#33303c" stroke-width="8" stroke-linecap="round"/>${at(300, 246, plank("wir", 170, "#d6efd9"))}${at(470, 246, plank("l", 72, "#d6efd9"))}${at(600, 246, plank("esen", 176, "#d6efd9"))}`, "drop-in")}
+	${when("0", `<path d="M470 24V70" stroke="#33303c" stroke-width="7"/><path d="M450 70Q450 94 470 94T490 74" fill="none" stroke="#33303c" stroke-width="8" stroke-linecap="round"/>${at(470, 246, plank("a", 76, "#e6e2d6"))}${at(620, 246, plank("ngeln", 212, "#e6e2d6"))}${at(270, 246, '<rect x="-120" y="-46" width="240" height="92" rx="10" fill="none" stroke="#7d6750" stroke-width="6" stroke-dasharray="14 12"/>')}`)}
+	${when("1", `${at(300, 246, plank("das", 170, "#cfe0f3"))}${pulled("A")}${at(628, 246, plank("ngeln", 212, "#ffe7b0"))}`, "drop-in")}
+	${when("2", `${at(288, 246, plank("beim", 210, "#cfe0f3"))}${pulled("A")}${at(628, 246, plank("ngeln", 212, "#ffe7b0"))}`, "drop-in")}
+	${when("3", `<path d="M470 24V70" stroke="#33303c" stroke-width="7"/><path d="M450 70Q450 94 470 94T490 74" fill="none" stroke="#33303c" stroke-width="8" stroke-linecap="round"/>${at(300, 246, plank("wir", 170, "#d6efd9"))}${at(470, 246, plank("a", 76, "#d6efd9"))}${at(620, 246, plank("ngeln", 212, "#d6efd9"))}`, "drop-in")}
 	${when("1 2", at(400, 356, text("wird zum Nomen", 42, "#fff8e6")))}${when("3", at(400, 356, text("bleibt ein Verb", 42, "#fff8e6")))}`,
 };
 

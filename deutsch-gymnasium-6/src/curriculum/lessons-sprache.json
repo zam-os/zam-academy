@@ -93,13 +93,14 @@
 		},
 		"cases": [
 			{
-				"prompt": "In welchem Beispiel ist die Wendung übertragen?",
+				"prompt": "Wo ist „ins Wasser fallen“ nur ein Bild?",
 				"options": [
-					"In A beim Modellbau.",
-					"In B beim Wäschekorb."
+					"„Unser Sommerfest fiel ins Wasser.“",
+					"„Mein Schlüssel fiel ins Wasser.“"
 				],
-				"answer": "In A beim Modellbau.",
-				"feedback": "Der Kontext entscheidet, ob eine tatsächliche oder eine bildhafte Handlung gemeint ist."
+				"answer": "„Unser Sommerfest fiel ins Wasser.“",
+				"feedback": "Ein Fest kann nicht untergehen, es fällt aus. Der Schlüssel versinkt wirklich.",
+				"former": "In A beim Modellbau."
 			},
 			{
 				"prompt": "Muss jede Zusammenarbeit scheitern, weil es viele Köche gibt?",
@@ -231,13 +232,14 @@
 				"feedback": "Die Vorzeitigkeit ist durch Plusquamperfekt und „nachdem“ markiert."
 			},
 			{
-				"prompt": "Welche Form ist Futur II?",
+				"prompt": "Welche Form steht im Futur II?",
 				"options": [
-					"Sie wird lesen.",
-					"Sie wird gelesen haben."
+					"Er wird ankommen.",
+					"Er wird angekommen sein."
 				],
-				"answer": "Sie wird gelesen haben.",
-				"feedback": "Futur II enthält hier „wird“, das Partizip II und „haben“."
+				"answer": "Er wird angekommen sein.",
+				"feedback": "„Wird“, das Partizip II und „sein“: Dann ist die Ankunft schon geschehen.",
+				"former": "Sie wird gelesen haben."
 			}
 		],
 		"tasks": {
@@ -487,13 +489,14 @@
 				"feedback": "Die Wortgruppe kennzeichnet das Subjekt. Im Akkusativ hieße es „einen guten Leser“."
 			},
 			{
-				"prompt": "Wo beschreibt „ruhig“ die Art einer Tätigkeit?",
+				"prompt": "In welchem Satz sagt „mutig“, wie jemand ist?",
 				"options": [
-					"Nuri ist ruhig.",
-					"Nuri liest ruhig."
+					"Lea sprang mutig ins Becken.",
+					"Lea war mutig."
 				],
-				"answer": "Nuri liest ruhig.",
-				"feedback": "In „liest ruhig“ erfährst du, auf welche Weise Nuri liest."
+				"answer": "Lea war mutig.",
+				"feedback": "„War“ knüpft „mutig“ an Lea. Nach „sprang“ erfährst du nur, auf welche Weise sie springt.",
+				"former": "Nuri liest ruhig."
 			}
 		],
 		"tasks": {
@@ -559,7 +562,7 @@
 					"Als es klingelte, gingen wir hinaus."
 				],
 				"answer": "Als es klingelte, gingen wir hinaus.",
-				"feedback": "Der vorangestellte Nebensatz besetzt die erste Stelle. Danach folgt das finite Verb des Hauptsatzes."
+				"feedback": "Der vorangestellte Nebensatz zählt wie ein einziges Satzglied. Gleich danach folgt das finite Verb des Hauptsatzes."
 			}
 		],
 		"tasks": {
@@ -608,13 +611,14 @@
 		},
 		"cases": [
 			{
-				"prompt": "Welche Funktion hat „damit es drinnen ruhig bleibt“?",
+				"prompt": "Welcher Satz antwortet auf die Frage „Wann?“",
 				"options": [
-					"Finalsatz: Zweck",
-					"Kausalsatz: Grund"
+					"Nachdem wir geklingelt haben, warten wir.",
+					"Weil noch Unterricht ist, warten wir."
 				],
-				"answer": "Finalsatz: Zweck",
-				"feedback": "Der Nebensatz nennt, was die Wartenden erreichen wollen."
+				"answer": "Nachdem wir geklingelt haben, warten wir.",
+				"feedback": "„Nachdem“ nennt den Zeitpunkt: zuvor klingeln, danach warten. „Weil“ nennt einen Grund.",
+				"former": "Finalsatz: Zweck"
 			},
 			{
 				"prompt": "Was beantwortet „indem wir Handzeichen geben“?",
@@ -673,13 +677,14 @@
 		},
 		"cases": [
 			{
-				"prompt": "Was ist der Nebensatz in „Dass es still ist, fällt mir auf“?",
+				"prompt": "Womit ersetzt du den Nebensatz in „Nuri bemerkt, dass das Tor offen ist“?",
 				"options": [
-					"Subjektsatz",
-					"Objektsatz"
+					"diesen Umstand",
+					"dieser Umstand"
 				],
-				"answer": "Subjektsatz",
-				"feedback": "„Diese Stille fällt mir auf“ zeigt, was auffällt und im Nominativ steht."
+				"answer": "diesen Umstand",
+				"feedback": "Wen oder was bemerkt Nuri? Diesen Umstand. Der Akkusativ zeigt dir den Objektsatz.",
+				"former": "Subjektsatz"
 			},
 			{
 				"prompt": "Was ist der Nebensatz in „Mira fragt, ob alle da sind“?",
@@ -755,7 +760,7 @@
 					"Der Roman in der Bücherei hat einen roten Einband."
 				],
 				"answer": "Der Roman in der Bücherei hat einen roten Einband.",
-				"feedback": "Im zweiten Satz verrät „in der Bücherei“, welcher Roman gemeint ist. Im ersten Satz gibt die Wortgruppe an, wo der Roman liegt."
+				"feedback": "„Der Roman in der Bücherei“ gehört zusammen: Die Wortgruppe verrät, welcher Roman gemeint ist. Nach „liegt“ nennt sie dagegen den Ort."
 			}
 		],
 		"tasks": {
@@ -996,13 +1001,14 @@
 		"lehrplan": "D6 · 4.3",
 		"cases": [
 			{
-				"prompt": "Welche Schreibweisen vervollständigen Satz eins richtig?",
+				"prompt": "„Ben macht nur … Willen mit.“ Was gehört in die Lücke?",
 				"options": [
-					"Ihr seid seit gestern eine aufmerksame Gruppe.",
-					"Ihr seit seid gestern eine aufmerksame Gruppe."
+					"wider",
+					"wieder"
 				],
-				"answer": "Ihr seid seit gestern eine aufmerksame Gruppe.",
-				"feedback": "„seid“ passt als Verbform zum Subjekt „Ihr“; „seit gestern“ benennt eine Zeitdauer seit einem Zeitpunkt."
+				"answer": "wider",
+				"feedback": "Ben macht gegen seinen Willen mit. „Wider“ heißt gegen, „wieder“ hieße noch einmal.",
+				"former": "Ihr seid seit gestern eine aufmerksame Gruppe."
 			},
 			{
 				"prompt": "Welche Formen gehören in Satz zwei?",
@@ -1319,13 +1325,14 @@
 		},
 		"cases": [
 			{
-				"prompt": "Was hilft bei „Wald“?",
+				"prompt": "Was hilft bei der Schreibung von „Häuser“?",
 				"options": [
-					"Die verwandte längere Form „Wälder“.",
-					"Ein zufällig gewähltes Synonym."
+					"Das verwandte Wort „Haus“ mit au.",
+					"Die längere Form „Häuserreihe“."
 				],
-				"answer": "Die verwandte längere Form „Wälder“.",
-				"feedback": "Die Verlängerung zeigt den stammgleichen Auslaut d."
+				"answer": "Das verwandte Wort „Haus“ mit au.",
+				"feedback": "„Haus“ erklärt das äu. „Häuserreihe“ ist zwar länger, enthält aber dieselbe unsichere Stelle.",
+				"former": "Die verwandte längere Form „Wälder“."
 			},
 			{
 				"prompt": "Muss jeder lange Vokal ein h bekommen?",
