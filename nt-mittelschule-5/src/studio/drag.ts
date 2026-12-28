@@ -7,6 +7,16 @@ export interface DragOptions {
 	targets: string;
 	drop: (item: HTMLElement, target: HTMLElement, event: PointerEvent) => void;
 }
+/**
+ * A mouse sends one more click right after a drag; it must not select. A finger
+ * sends none, so the catcher is gone again before the next touch: otherwise it
+ * would swallow the first tap after a wrong drop.
+ */
+function skipClickOfDrag(): void {
+	const skip = (click: Event) => click.stopImmediatePropagation();
+	addEventListener("click", skip, { capture: true });
+	setTimeout(() => removeEventListener("click", skip, { capture: true }), 0);
+}
 export function enableDrag(root: HTMLElement, options: DragOptions): void {
 	for (const item of root.querySelectorAll<HTMLElement>(options.items)) {
 		item.addEventListener("pointerdown", (down) => {
@@ -44,12 +54,7 @@ export function enableDrag(root: HTMLElement, options: DragOptions): void {
 				item.classList.remove("dragging");
 				item.style.transform = "";
 				if (!moved) return;
-				// The browser still sends a click after a drag; it must not select.
-				item.addEventListener("click", (e) => e.stopImmediatePropagation(), {
-					capture: true,
-					once: true,
-				});
-				setTimeout(() => item.dispatchEvent(new Event("dragsettled")), 0);
+				if (event.type === "pointerup") skipClickOfDrag();
 				if (place) options.drop(item, place, event);
 			};
 			addEventListener("pointermove", move);
