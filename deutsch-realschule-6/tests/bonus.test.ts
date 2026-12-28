@@ -194,6 +194,67 @@ describe("the answers, worked out again from the words", () => {
 		expect(intime).toEqual(["A"]);
 		expect(bus.answer).toContain("Fahrt A");
 	});
+	it("d6-wege-hoeren: turns left and right as seen by whoever is walking", () => {
+		const { rounds } = studioLesson("d6-wege-hoeren");
+		const crossing = rounds[1];
+		if (crossing.kind !== "tune") throw new Error("The crossing is no tune round");
+		// The four arms of the crossing, as [x, y] with y pointing down.
+		const arm: Record<string, [number, number]> = {
+			Schultor: [0, 1], Bücherei: [-1, 0], Park: [1, 0], Turnhalle: [0, -1],
+		};
+		const [comes, goes] = crossing.controls;
+		const reach = ([f, g]: number[]) => {
+			const start = Object.keys(arm).find((name) => comes.stops[f].endsWith(name)) ?? "";
+			const [x, y] = [-arm[start][0], -arm[start][1]];
+			const way = { links: [y, -x], geradeaus: [x, y], rechts: [-y, x] }[goes.stops[g]] ?? [];
+			const end = Object.keys(arm).find((n) => arm[n][0] === way[0] + 0 && arm[n][1] === way[1] + 0);
+			return { start, end };
+		};
+		const all = comes.stops.flatMap((_, f) => goes.stops.map((_, g) => [f, g]));
+		for (const set of all)
+			expect(crossing.read(set)).toMatch(new RegExp(`${reach(set).end}\\.$`));
+		for (const { text, fits } of crossing.orders) {
+			const [, start, end] = /^Vo[mn] (?:der )?(\S+) zu[mr] (\S+)$/.exec(text) ?? [];
+			expect(all.filter((set) => fits(set)), text).toEqual(
+				all.filter((set) => reach(set).start === start && reach(set).end === end),
+			);
+			expect(all.filter((set) => fits(set))).toHaveLength(1);
+		}
+	});
+	it("d6-leserolle: finishes 180 pages with one reading plan per wish", () => {
+		const plan = studioLesson("d6-leserolle").rounds[1];
+		if (plan.kind !== "tune") throw new Error("The reading plan is no tune round");
+		const days = [3, 5, 7];
+		const all = [5, 10, 15, 20].flatMap((pages, i) =>
+			days.map((day, k) => ({ set: [i, k], pages, day, weeks: Math.ceil(180 / (pages * day)) })),
+		);
+		const wish: ((x: (typeof all)[number]) => boolean)[] = [
+			(x) => x.day === 3 && x.weeks <= 4,
+			(x) => x.pages <= 10 && x.weeks <= 4,
+			(x) => x.day < 7 && x.weeks <= 2,
+		];
+		for (const [i, order] of plan.orders.entries()) {
+			const good = all.filter((x) => wish[i](x)).map((x) => x.set);
+			expect(good.length).toBeGreaterThan(0);
+			expect(all.filter((x) => order.fits(x.set)).map((x) => x.set)).toEqual(good);
+		}
+		for (const x of all)
+			expect(numbers(plan.read(x.set))).toEqual([x.pages * x.day, x.weeks]);
+	});
+	it("d6-woerterbuch: sorts and opens the pages like a dictionary", () => {
+		const { compare } = new Intl.Collator("de");
+		const t = task<OrderTask>("d6-woerterbuch/umlaut", "order");
+		expect([...t.parts].sort(compare)).toEqual(t.parts);
+		const book = studioLesson("d6-woerterbuch").rounds[1];
+		if (book.kind !== "tune") throw new Error("The dictionary is no tune round");
+		const pages = book.controls[0].stops.map((stop) => stop.split(" bis "));
+		expect(pages.flat()).toEqual(pages.flat().sort(compare));
+		for (const order of book.orders) {
+			const [word] = quoted(order.text);
+			const right = pages.findIndex(([a, b]) => compare(a, word) <= 0 && compare(word, b) <= 0);
+			expect(pages.flatMap((_, i) => (order.fits([i]) ? [i] : [])), word).toEqual([right]);
+		}
+	});
 	it("d6-zeichensetzung: adds the commas and nothing else", () => {
 		for (const [t, commas] of [
 			[task<WriteTask>("d6-zeichensetzung/goat", "write"), 4],
