@@ -229,13 +229,14 @@
 				"feedback": "Die Kinder brauchen zuerst die Ausleihregel."
 			},
 			{
-				"prompt": "Was gehört auf deinen Stichwortzettel?",
+				"prompt": "Im Klassenrat wirbst du für eine zweite Spielekiste. Womit endet dein Beitrag am besten?",
 				"options": [
-					"Der ganze Beitrag Wort für Wort",
-					"Pausenhof → Liste → Rückgabe"
+					"„Und dann klingelte es zum Unterricht.“",
+					"„Können wir es eine Woche lang ausprobieren?“"
 				],
-				"answer": "Pausenhof → Liste → Rückgabe",
-				"feedback": "Wenige Stichwörter helfen beim freien Sprechen."
+				"answer": "„Können wir es eine Woche lang ausprobieren?“",
+				"feedback": "Die Frage lädt zu einer Entscheidung ein. Das Klingeln wäre der Schluss einer Erzählung.",
+				"former": "Pausenhof → Liste → Rückgabe"
 			}
 		],
 		"tasks": {

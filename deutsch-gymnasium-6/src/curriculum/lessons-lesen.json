@@ -88,13 +88,14 @@
 		},
 		"cases": [
 			{
-				"prompt": "Woran erkennst du in B eine Szene?",
+				"prompt": "Welches Merkmal passt zu Text C?",
 				"options": [
-					"Figurenname und Hinweis zur Sprechweise",
-					"Der Schlüssel kommt im Text vor."
+					"Kurze Verse, in denen eine Tür träumt.",
+					"Zwei Figuren, die miteinander reden."
 				],
-				"answer": "Figurenname und Hinweis zur Sprechweise",
-				"feedback": "Der Figurenname verteilt die Rede und „leise“ gibt eine Spielanweisung."
+				"answer": "Kurze Verse, in denen eine Tür träumt.",
+				"feedback": "C steht in Versen und lässt die Tür etwas tun, was sonst nur Lebewesen können.",
+				"former": "Figurenname und Hinweis zur Sprechweise"
 			},
 			{
 				"prompt": "Welche Frage beantwortet D?",
@@ -162,13 +163,14 @@
 				"feedback": "Der Text setzt ein wunderbares Wesen an einen realen Ort."
 			},
 			{
-				"prompt": "Warum funktioniert Ariadnes Plan?",
+				"prompt": "Was zeigt der Satz „Binde das Ende hier fest“ über Ariadne?",
 				"options": [
-					"Der Faden leuchtet von selbst.",
-					"Das feste Ende markiert den Ausgang."
+					"Sie will selbst mit ins Labyrinth gehen.",
+					"Sie denkt schon vor dem Aufbruch an den Rückweg."
 				],
-				"answer": "Das feste Ende markiert den Ausgang.",
-				"feedback": "Der Text erklärt den Rückweg durch den befestigten Faden."
+				"answer": "Sie denkt schon vor dem Aufbruch an den Rückweg.",
+				"feedback": "Das feste Ende nützt Theseus erst beim Zurückgehen. Ariadne plant also voraus.",
+				"former": "Das feste Ende markiert den Ausgang."
 			}
 		],
 		"tasks": {
@@ -225,7 +227,7 @@
 					"„Mina war plötzlich die Mutigste“"
 				],
 				"answer": "„richtete sie sich auf“",
-				"feedback": "Nur die erste Formulierung steht tatsächlich im Übungstext."
+				"feedback": "„richtete sie sich auf“ steht Wort für Wort im Übungstext. Die andere Formulierung ist erfunden."
 			},
 			{
 				"prompt": "Welche Deutung ist angemessen?",
@@ -358,13 +360,14 @@
 				"feedback": "„Wie“ verknüpft zwei Vorstellungen; „flüstert“ ist hier eine Personifikation."
 			},
 			{
-				"prompt": "Welche Deutung erklärt eine Wirkung?",
+				"prompt": "Was bewirkt der Ausdruck „Der Regen klopft“?",
 				"options": [
-					"Es gibt Wörter im Gedicht.",
-					"„Plitsch, platsch“ macht das Tropfengeräusch hörbar."
+					"„Klopft“ ist ein Verb im Präsens.",
+					"Der Regen erscheint wie ein Besucher, der hereinmöchte."
 				],
-				"answer": "„Plitsch, platsch“ macht das Tropfengeräusch hörbar.",
-				"feedback": "Eine Wirkungserklärung geht über das bloße Aufzählen von Mitteln hinaus."
+				"answer": "Der Regen erscheint wie ein Besucher, der hereinmöchte.",
+				"feedback": "Die Bestimmung stimmt, erklärt aber keine Wirkung. Die liegt in der Vorstellung, die der Vers weckt.",
+				"former": "„Plitsch, platsch“ macht das Tropfengeräusch hörbar."
 			}
 		],
 		"tasks": {
@@ -413,13 +416,14 @@
 		},
 		"cases": [
 			{
-				"prompt": "Welche Notiz lässt dich die Stelle später gut belegen?",
+				"prompt": "Welcher Satz gehört im Lesetagebuch in die Spalte „Lesefrage“?",
 				"options": [
-					"Kap. 3: Mina wartet auf Stille, bevor sie hinaufsteigt.",
-					"Irgendwo war es spannend."
+					"Warum wartet Mina, bis es still ist?",
+					"Mina steigt zur Luke hinauf."
 				],
-				"answer": "Kap. 3: Mina wartet auf Stille, bevor sie hinaufsteigt.",
-				"feedback": "Kapitel und Textdetail führen dich zur Stelle zurück."
+				"answer": "Warum wartet Mina, bis es still ist?",
+				"feedback": "Die Frage begleitet dich beim Weiterlesen. Der andere Satz hält ein Ereignis fest.",
+				"former": "Kap. 3: Mina wartet auf Stille, bevor sie hinaufsteigt."
 			},
 			{
 				"prompt": "Wie vergleichst du Hörbuch und Buch sinnvoll?",
