@@ -10,36 +10,17 @@
 			"Beispiel: Du untersuchst eine öffentliche Hecke am Schulweg. Beschreibe Lage und Umgebung, ohne private Adressen einzutragen. Eine angepflanzte Hecke ist Teil einer Kulturlandschaft und kann trotzdem vielen Arten Lebensraum bieten. Wildnis ist nicht einfach eine ungepflegte Ecke: Sie wird weitgehend von natürlichen Prozessen bestimmt. Dein Feldbogen beginnt mit einer Frage und Beobachtungen; die App bestätigt deren Inhalt nicht."
 		],
 		"takeaway": "Ökosystem bedeutet Lebensraum und Lebensgemeinschaft in Wechselwirkung.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was gehört zum Biotop?",
 			"answer": "Die unbelebten Bedingungen des Lebensraums.",
-			"wrong": ["Ausschließlich die Tiere.", "Nur eine einzelne Pflanzenart."],
-			"explanation": "Die Lebensgemeinschaft heißt Biozönose; Biotop bezeichnet den Lebensraum."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Ein Ökosystem vor deiner Haustür",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Abiotischer Faktor", "Biotische Beziehung"],
-			"entries": [
-				{
-					"text": "Bodenfeuchte an der Hecke.",
-					"target": 0,
-					"feedback": "Sie ist eine unbelebte Bedingung."
-				},
-				{
-					"text": "Eine Meise frisst eine Raupe.",
-					"target": 1,
-					"feedback": "Hier wirken Lebewesen aufeinander."
-				},
-				{
-					"text": "Schatten verändert die Bodentemperatur.",
-					"target": 0,
-					"feedback": "Licht und Temperatur sind abiotische Größen."
-				}
+			"wrong": [
+				"Ausschließlich die Tiere.",
+				"Nur eine einzelne Pflanzenart."
 			],
-			"conclusion": "Ökosystem bedeutet Lebensraum und Lebensgemeinschaft in Wechselwirkung."
+			"explanation": "Die Lebensgemeinschaft heißt Biozönose; Biotop bezeichnet den Lebensraum."
 		},
 		"tasks": {
 			"1": {
@@ -82,7 +63,9 @@
 			"Beispiel mit erfundenen Übungsdaten: Eine Hecke trägt im April wenig, im Juni viel und im Dezember kein Laub. Das ist zunächst ein Jahresrhythmus. Wenn eine Feuchtstelle bei vergleichbarer Jahreszeit über viele Jahre seltener Wasser führt, kann das einen längerfristigen Wandel anzeigen. Für dessen Ursachen brauchst du zusätzliche Daten, etwa Niederschlag und Eingriffe. Der Feldbogen trennt Messwerte, Herkunft und Schlussfolgerung."
 		],
 		"takeaway": "Vergleiche gleiche Jahreszeiten über mehrere Jahre, wenn du langfristigen Wandel beurteilen willst.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was spricht zunächst für einen Jahresrhythmus?",
 			"answer": "Eine Hecke treibt im Frühling aus und verliert im Herbst Laub.",
@@ -91,34 +74,6 @@
 				"Jeder Temperaturunterschied ist langfristiger Klimawandel."
 			],
 			"explanation": "Wiederkehrende saisonale Veränderungen unterscheiden sich von mehrjährigem Wandel."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Ein Lebensraum verändert sich",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Jahresrhythmus",
-				"Möglicher langfristiger Wandel",
-				"Unzureichende Vergleichsbasis"
-			],
-			"entries": [
-				{
-					"text": "Laubaustrieb im Frühling und Laubfall im Herbst.",
-					"target": 0,
-					"feedback": "Dies wiederholt sich im Jahreslauf."
-				},
-				{
-					"text": "Ein Gewässer führt im selben Monat über viele Jahre weniger Wasser.",
-					"target": 1,
-					"feedback": "Vergleichbare Zeitpunkte können auf mehrjährigen Wandel hinweisen."
-				},
-				{
-					"text": "Ein Winterfoto wird direkt mit einem Sommerfoto verglichen.",
-					"target": 2,
-					"feedback": "Jahreszeit und Langzeitveränderung werden vermischt."
-				}
-			],
-			"conclusion": "Vergleiche gleiche Jahreszeiten über mehrere Jahre, wenn du langfristigen Wandel beurteilen willst."
 		},
 		"tasks": {
 			"1": {
@@ -161,7 +116,9 @@
 			"Beispiel: Eine Raupe frisst Blätter, eine erwachsene Schmetterlingsart saugt Nektar. Entwicklungsstadien können verschiedene Ressourcen nutzen. Moose an einer schattigen, feuchten Stelle liefern einen Hinweis auf Bedingungen, sind aber kein exaktes Messgerät. Zeigerorganismen weisen auf bestimmte Umweltverhältnisse hin; eine einzelne Art oder Beobachtung beweist deren Ursache nicht. Beschreibe Merkmale und beobachtete Beziehungen getrennt von Vermutungen."
 		],
 		"takeaway": "Eine Nische umfasst Ansprüche und Beziehungen einer Art, nicht nur ihren Aufenthaltsort.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was beschreibt eine ökologische Nische?",
 			"answer": "Umweltansprüche und Beziehungen einer Art.",
@@ -170,34 +127,6 @@
 				"Eine absichtlich gebaute Höhle für jede Art."
 			],
 			"explanation": "Die Nische umfasst beispielsweise Nahrung, Feuchte, Zeit und Beziehungen."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Angepasstheiten und ökologische Nischen",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Nahrungsbeziehung",
-				"Abiotischer Anspruch",
-				"Nicht ausreichend für die ganze Nische"
-			],
-			"entries": [
-				{
-					"text": "Eine Raupe nutzt bestimmte Blätter als Nahrung.",
-					"target": 0,
-					"feedback": "Die Nahrungswahl ist ein Teil ihrer Nische."
-				},
-				{
-					"text": "Eine Art braucht dauerhaft feuchten Boden.",
-					"target": 1,
-					"feedback": "Feuchtigkeit ist eine unbelebte Bedingung."
-				},
-				{
-					"text": "Die Angabe „sitzt auf einem Ast“.",
-					"target": 2,
-					"feedback": "Ein Ort allein beschreibt nicht alle Ansprüche und Beziehungen."
-				}
-			],
-			"conclusion": "Eine Nische umfasst Ansprüche und Beziehungen einer Art, nicht nur ihren Aufenthaltsort."
 		},
 		"tasks": {
 			"1": {
@@ -239,7 +168,10 @@
 			"Beispiel: Eine Heuschrecke entwickelt sich aus dem Ei über mehrere Nymphenstadien zum erwachsenen Tier; ein Puppenstadium fehlt. Insekten können Pflanzen bestäuben, Blätter fressen, andere Tiere erbeuten oder an Zersetzungsprozessen mitwirken. Sie sind selbst Nahrung für viele Arten. Beobachte aus Abstand: Ein fremdartiges Aussehen ist kein Grund, ein Tier zu töten. Für echte Artkenntnis brauchst du passende Abbildungen und Beobachtungen."
 		],
 		"takeaway": "Sechs Beine am Brustabschnitt kennzeichnen erwachsene Insekten; Entwicklungswege können sich unterscheiden.",
-		"sourceIds": ["lp", "insects"],
+		"sourceIds": [
+			"lp",
+			"insects"
+		],
 		"quiz": {
 			"question": "Welches Merkmal passt zum erwachsenen Insekt?",
 			"answer": "Drei Beinpaare am Brustabschnitt.",
@@ -248,34 +180,6 @@
 				"Eine Wirbelsäule mit innerem Knochenskelett."
 			],
 			"explanation": "Der Grundbauplan unterscheidet Insekten von Spinnen und Wirbeltieren."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Insekten: Bau, Entwicklung und Bedeutung",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Vollständige Verwandlung",
-				"Unvollständige Verwandlung",
-				"Kein Insekt"
-			],
-			"entries": [
-				{
-					"text": "Schmetterling: Ei, Raupe, Puppe, Falter.",
-					"target": 0,
-					"feedback": "Das Puppenstadium gehört zur vollständigen Verwandlung."
-				},
-				{
-					"text": "Heuschrecke: Ei, Nymphe, erwachsenes Tier.",
-					"target": 1,
-					"feedback": "Die Entwicklung erfolgt ohne Puppe."
-				},
-				{
-					"text": "Spinne mit acht Beinen.",
-					"target": 2,
-					"feedback": "Spinnen gehören zu einer anderen Gliederfüßergruppe."
-				}
-			],
-			"conclusion": "Sechs Beine am Brustabschnitt kennzeichnen erwachsene Insekten; Entwicklungswege können sich unterscheiden."
 		},
 		"tasks": {
 			"1": {
@@ -317,7 +221,9 @@
 			"Beispiel: Weniger Raupen können die Nahrungsgrundlage einer Meise verändern. Daraus folgt nicht, dass alle Bestände exakt gleich oder sofort reagieren. Auf jeder Ernährungsstufe wird Energie für Lebensvorgänge genutzt und als Wärme abgegeben; nur ein Teil steht der nächsten Stufe zur Verfügung. Eine Energiepyramide wird deshalb nach oben schmaler. Sie ist keine allgemeine Regel, dass immer weniger einzelne Tiere vorkommen müssen."
 		],
 		"takeaway": "Pfeile führen von Nahrung zum Fresser; Energie wird weitergegeben und teilweise als Wärme abgegeben.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Was bedeutet der Pfeil Blatt → Raupe?",
 			"answer": "Die Raupe frisst das Blatt.",
@@ -326,30 +232,6 @@
 				"Die Raupe verwandelt sich in ein Blatt."
 			],
 			"explanation": "Die festgelegte Pfeilrichtung beschreibt den Weg der Nahrung zum Fresser."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Nahrungskette, Netz und Pyramide",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": ["Produzent", "Konsument", "Beziehung im Netz"],
-			"entries": [
-				{
-					"text": "Eine grüne Pflanze bildet energiereiche Stoffe.",
-					"target": 0,
-					"feedback": "Sie nutzt Lichtenergie zum Aufbau von Biomasse."
-				},
-				{
-					"text": "Eine Meise frisst Raupen.",
-					"target": 1,
-					"feedback": "Sie nimmt organische Nahrung auf."
-				},
-				{
-					"text": "Eine Meise nutzt Raupen und weitere Insekten.",
-					"target": 2,
-					"feedback": "Mehrere Nahrungsquellen verbinden Ketten zum Netz."
-				}
-			],
-			"conclusion": "Pfeile führen von Nahrung zum Fresser; Energie wird weitergegeben und teilweise als Wärme abgegeben."
 		},
 		"tasks": {
 			"1": {
@@ -378,8 +260,7 @@
 					"Ich trenne Beziehungen von exakten Bestandsprognosen."
 				]
 			}
-		},
-		"model": "foodweb"
+		}
 	},
 	{
 		"id": "b6-stoffkreislauf",
@@ -392,7 +273,9 @@
 			"Beispiel: Ein abgefallenes Blatt wird von Bodentieren zerkleinert und von Pilzen und Bakterien weiter abgebaut. Freigesetzte Mineralsalze können von Wurzeln aufgenommen werden. Die Energie des Blatts kehrt nicht als Sonnenlicht zurück: Sie wird bei Lebensvorgängen weitergegeben und als Wärme abgegeben. Das biologische Gleichgewicht ist dynamisch; Bestände und Stoffflüsse schwanken, statt immer exakt gleich zu bleiben."
 		],
 		"takeaway": "Stoffe können wieder in den Kreislauf gelangen; nutzbare Energie braucht ständig neue Zufuhr.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welche Rolle haben Destruenten?",
 			"answer": "Sie bauen tote organische Stoffe ab und setzen unter anderem Mineralsalze frei.",
@@ -401,35 +284,6 @@
 				"Sie sind ausschließlich lebende grüne Blätter."
 			],
 			"explanation": "Zersetzung verbindet abgestorbenes Material mit erneut verfügbaren Stoffen."
-		},
-		"workshop": {
-			"kind": "timeline",
-			"title": "Deine Werkstatt: Stoffe kreisen, Energie fließt",
-			"instruction": "Bringe die Schritte in die richtige Reihenfolge.",
-			"categories": [],
-			"entries": [
-				{
-					"text": "Eine Pflanze baut organische Stoffe auf.",
-					"target": 0,
-					"feedback": "Licht liefert Energie für den Aufbau."
-				},
-				{
-					"text": "Ein Blatt wird gefressen oder fällt später ab.",
-					"target": 1,
-					"feedback": "Organische Stoffe werden weitergegeben oder sterben ab."
-				},
-				{
-					"text": "Bodentiere, Pilze und Bakterien wirken am Abbau mit.",
-					"target": 2,
-					"feedback": "Material wird zerkleinert und chemisch weiter abgebaut."
-				},
-				{
-					"text": "Freigesetzte Mineralsalze werden von Wurzeln aufgenommen.",
-					"target": 3,
-					"feedback": "Ein Teil der Stoffe gelangt erneut in Pflanzen."
-				}
-			],
-			"conclusion": "Stoffe können wieder in den Kreislauf gelangen; nutzbare Energie braucht ständig neue Zufuhr."
 		},
 		"tasks": {
 			"1": {
@@ -471,7 +325,9 @@
 			"Beispiel: Wird eine Hecke entfernt, können Schatten und Bodenfeuchte abnehmen sowie Nahrung und Brutplätze verloren gehen. Eine Ersatzpflanzung kann helfen, ersetzt aber nicht sofort eine alte Hecke. Eine Alternative ist abschnittsweise Pflege mit erhaltenen Rückzugsorten. Im Feldbogen hältst du eigene Beobachtungen, eine begründete Handlung und deren Grenzen fest. Besprich eine Schutzidee im Unterricht, bevor du am Lebensraum etwas veränderst."
 		],
 		"takeaway": "Verknüpfe Eingriff → Umweltfaktoren → Lebensgemeinschaft und begründe eine passende Schutzmaßnahme.",
-		"sourceIds": ["lp"],
+		"sourceIds": [
+			"lp"
+		],
 		"quiz": {
 			"question": "Welche Begründung verbindet Eingriff und Wirkung nachvollziehbar?",
 			"answer": "Weniger Schatten kann den Boden erwärmen und feuchtigkeitsabhängige Arten beeinträchtigen.",
@@ -480,34 +336,6 @@
 				"Eine neue Pflanze ersetzt sofort alle Funktionen einer alten Hecke."
 			],
 			"explanation": "Die Wirkung wird über veränderte Bedingungen und Ansprüche der Arten erklärt."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Deine Werkstatt: Eingriffe prüfen und Schutz begründen",
-			"instruction": "Ordne jede Aussage zu. Begründe die Entscheidung zuerst für dich.",
-			"categories": [
-				"Beleg oder Zusammenhang",
-				"Wertmaßstab",
-				"Handlungsoption"
-			],
-			"entries": [
-				{
-					"text": "Nach der Rodung fehlen schattige Bodenstellen.",
-					"target": 0,
-					"feedback": "Die beobachtete Bedingung ist ein prüfbarer Ausgangspunkt."
-				},
-				{
-					"text": "Ein wertvoller Brutplatz soll erhalten bleiben.",
-					"target": 1,
-					"feedback": "Das ist ein offengelegtes Schutzkriterium."
-				},
-				{
-					"text": "Nur einen Teil der Hecke auf einmal pflegen.",
-					"target": 2,
-					"feedback": "Das ist eine mögliche Maßnahme mit zu prüfenden Folgen."
-				}
-			],
-			"conclusion": "Verknüpfe Eingriff → Umweltfaktoren → Lebensgemeinschaft und begründe eine passende Schutzmaßnahme."
 		},
 		"tasks": {
 			"1": {
