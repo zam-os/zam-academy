@@ -1,6 +1,13 @@
-import { LESSONS } from "../curriculum";
+import { findLesson, LESSONS } from "../curriculum";
 import { canReview } from "../practice";
-import type { Level } from "../types";
+import {
+	goalKey,
+	goalsReached,
+	solvedKey,
+	studioDone,
+	type TaskGroup,
+} from "../studio/stars";
+import type { TextSlot } from "../types";
 
 export const STORAGE_KEY = "franzoesisch_gym6_academy_progress_v1";
 /**
@@ -9,18 +16,25 @@ export const STORAGE_KEY = "franzoesisch_gym6_academy_progress_v1";
  * this package saves (and so drops ids it no longer knows), it hands those
  * entries over once, while the new package has nothing saved of its own.
  */
-export const SECOND_LANGUAGE_STORAGE_KEY = "franzoesisch_2fs_gym6_academy_progress_v1";
+export const SECOND_LANGUAGE_STORAGE_KEY =
+	"franzoesisch_2fs_gym6_academy_progress_v1";
 const secondLanguage = (key: string) => key.startsWith("f6-2-");
 
 /** Only the second-language entries of a saved state, or null when there are none. */
 export function secondLanguageEntries(raw: string | null): string | null {
 	try {
 		const value: unknown = JSON.parse(raw ?? "null");
-		if (!value || typeof value !== "object" || Array.isArray(value)) return null;
+		if (!value || typeof value !== "object" || Array.isArray(value))
+			return null;
 		const data = value as Record<string, unknown>;
 		const picked: Record<string, unknown> = {};
 		let found = false;
-		for (const field of ["quizDone", "practiceDone", "workshopDone", "writingDone"]) {
+		for (const field of [
+			"quizDone",
+			"practiceDone",
+			"workshopDone",
+			"writingDone",
+		]) {
 			const list = Array.isArray(data[field])
 				? (data[field] as unknown[]).filter(
 						(entry) => typeof entry === "string" && secondLanguage(entry),
@@ -38,7 +52,10 @@ export function secondLanguageEntries(raw: string | null): string | null {
 			picked[field] = Object.fromEntries(entries);
 			found ||= entries.length > 0;
 		}
-		if (typeof data.activeLessonId === "string" && secondLanguage(data.activeLessonId))
+		if (
+			typeof data.activeLessonId === "string" &&
+			secondLanguage(data.activeLessonId)
+		)
 			picked.activeLessonId = data.activeLessonId;
 		if (data.level === 2) picked.level = 2;
 		return found ? JSON.stringify(picked) : null;
@@ -70,15 +87,32 @@ export function handOverSecondLanguage(): string | null {
 }
 
 /** This package's state plus the second-language entries that are still pending. */
-function withPending(progress: Progress, pending: string): Record<string, unknown> {
+function withPending(
+	progress: Progress,
+	pending: string,
+): Record<string, unknown> {
 	const extra = JSON.parse(pending) as Record<string, unknown>;
 	const state: Record<string, unknown> = { ...progress };
-	for (const field of ["quizDone", "practiceDone", "workshopDone", "writingDone"] as const)
-		state[field] = [...new Set([...progress[field], ...((extra[field] as string[]) ?? [])])];
+	for (const field of [
+		"quizDone",
+		"practiceDone",
+		"workshopDone",
+		"writingDone",
+	] as const)
+		state[field] = [
+			...new Set([
+				...progress[field],
+				...((extra[field] as string[]) ?? []),
+			]),
+		];
 	state.drafts = { ...((extra.drafts as object) ?? {}), ...progress.drafts };
-	state.listening = { ...((extra.listening as object) ?? {}), ...progress.listening };
+	state.listening = {
+		...((extra.listening as object) ?? {}),
+		...progress.listening,
+	};
 	return state;
 }
+
 export interface ListeningEvidence {
 	synthetic: boolean;
 	partner: boolean;
@@ -87,16 +121,25 @@ export interface Progress {
 	/** A confirmed reset must also replace the state held by older tabs. */
 	resetAt: number;
 	activeLessonId: string;
-	level: Level;
 	quizDone: string[];
 	practiceDone: string[];
 	workshopDone: string[];
 	writingDone: string[];
 	drafts: Record<string, string>;
 	listening: Record<string, ListeningEvidence>;
+	/**
+	 * Lessons already finished under the v0.2 rule (workshop + quiz + practice
+	 * + Text 1 model comparison, plus listening where applicable) stay finished.
+	 */
+	earlier: string[];
+	/** Individual workshop goals reached in the 5-step studio ("<lesson>:<1..3>"). */
+	goals: string[];
+	/** Individual practice and bonus tasks solved ("<lesson>:<1|bonus>:<task>"). */
+	solved: string[];
 }
-export const writingKey = (id: string, level: Level): string =>
-	`${id}:${level}`;
+
+export const writingKey = (id: string, slot: TextSlot): string =>
+	`${id}:${slot}`;
 const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
 const writingKeys = new Set(
 	LESSONS.flatMap((lesson) => [
@@ -107,19 +150,36 @@ const writingKeys = new Set(
 const listeningIds = new Set(
 	LESSONS.filter((lesson) => lesson.listening).map((lesson) => lesson.id),
 );
+const goalKeys = new Set(
+	LESSONS.flatMap((lesson) => [1, 2, 3].map((g) => goalKey(lesson.id, g))),
+);
+const isSolvedEntry = (entry: string): boolean => {
+	const parts = entry.split(":");
+	if (parts.length !== 3) return false;
+	const [id, group, task] = parts;
+	return (
+		lessonIds.has(id) &&
+		(group === "1" || group === "bonus") &&
+		/^[a-z0-9-]{1,32}$/i.test(task)
+	);
+};
+
 export function freshProgress(): Progress {
 	return {
 		resetAt: 0,
 		activeLessonId: LESSONS[0].id,
-		level: 1,
 		quizDone: [],
 		practiceDone: [],
 		workshopDone: [],
 		writingDone: [],
 		drafts: {},
 		listening: {},
+		earlier: [],
+		goals: [],
+		solved: [],
 	};
 }
+
 const strings = (value: unknown, allowed: Set<string>): string[] =>
 	Array.isArray(value)
 		? [
@@ -131,6 +191,29 @@ const strings = (value: unknown, allowed: Set<string>): string[] =>
 				),
 			]
 		: [];
+
+const hasListened = (
+	listening: Progress["listening"],
+	id: string,
+): boolean =>
+	listening[id]?.synthetic === true || listening[id]?.partner === true;
+
+/** A legacy v0.2 finished lesson had workshop + quiz + practice + Text 1 (+ listening). */
+const legacyFinished = (
+	id: string,
+	workshopDone: string[],
+	quizDone: string[],
+	practiceDone: string[],
+	writingDone: string[],
+	drafts: Record<string, string>,
+	listening: Progress["listening"],
+): boolean =>
+	workshopDone.includes(id) &&
+	quizDone.includes(id) &&
+	practiceDone.includes(id) &&
+	writingDone.includes(writingKey(id, 1)) &&
+	canReview(drafts[writingKey(id, 1)] ?? "") &&
+	(!listeningIds.has(id) || hasListened(listening, id));
 
 export function parseProgress(raw: string | null): Progress {
 	const base = freshProgress();
@@ -156,7 +239,6 @@ export function parseProgress(raw: string | null): Progress {
 		)
 			for (const [id, mode] of Object.entries(data.listening)) {
 				if (!listeningIds.has(id)) continue;
-				// Read the original single-mode format without losing a completed exercise.
 				const evidence =
 					mode && typeof mode === "object"
 						? (mode as Record<string, unknown>)
@@ -165,6 +247,39 @@ export function parseProgress(raw: string | null): Progress {
 				const partner = mode === "partner" || evidence.partner === true;
 				if (synthetic || partner) listening[id] = { synthetic, partner };
 			}
+		const quizDone = strings(data.quizDone, lessonIds);
+		const practiceDone = strings(data.practiceDone, lessonIds);
+		const workshopDone = strings(data.workshopDone, lessonIds);
+		const writingDone = strings(data.writingDone, writingKeys).filter((key) =>
+			canReview(drafts[key] ?? ""),
+		);
+		const explicitEarlier = strings(data.earlier, lessonIds);
+		const inferredEarlier =
+			data.earlier === undefined
+				? LESSONS.map((l) => l.id).filter((id) =>
+						legacyFinished(
+							id,
+							workshopDone,
+							quizDone,
+							practiceDone,
+							writingDone,
+							drafts,
+							listening,
+						),
+					)
+				: [];
+		const earlier = [...new Set([...explicitEarlier, ...inferredEarlier])];
+		const goals = strings(data.goals, goalKeys);
+		const solved = Array.isArray(data.solved)
+			? [
+					...new Set(
+						data.solved.filter(
+							(entry): entry is string =>
+								typeof entry === "string" && isSolvedEntry(entry),
+						),
+					),
+				]
+			: [];
 		return {
 			resetAt:
 				typeof data.resetAt === "number" &&
@@ -177,20 +292,21 @@ export function parseProgress(raw: string | null): Progress {
 				lessonIds.has(data.activeLessonId)
 					? data.activeLessonId
 					: base.activeLessonId,
-			level: data.level === 2 ? 2 : 1,
-			quizDone: strings(data.quizDone, lessonIds),
-			practiceDone: strings(data.practiceDone, lessonIds),
-			workshopDone: strings(data.workshopDone, lessonIds),
-			writingDone: strings(data.writingDone, writingKeys).filter((key) =>
-				canReview(drafts[key] ?? ""),
-			),
+			quizDone,
+			practiceDone,
+			workshopDone,
+			writingDone,
 			drafts,
 			listening,
+			earlier,
+			goals,
+			solved,
 		};
 	} catch {
 		return base;
 	}
 }
+
 export function loadProgress(): Progress {
 	handOverSecondLanguage();
 	try {
@@ -199,6 +315,7 @@ export function loadProgress(): Progress {
 		return freshProgress();
 	}
 }
+
 /**
  * Finished checks grow across tabs. Only a text edited since this tab's last
  * saved baseline may replace a newer stored draft; an assessment belongs to
@@ -210,7 +327,7 @@ export function mergeProgress(
 	baseline: Progress,
 ): Progress {
 	if (stored.resetAt > own.resetAt)
-		return { ...stored, activeLessonId: own.activeLessonId, level: own.level };
+		return { ...stored, activeLessonId: own.activeLessonId };
 	if (own.resetAt > stored.resetAt) return own;
 	const join = (a: string[], b: string[]) => [...new Set([...a, ...b])];
 	const drafts: Progress["drafts"] = {};
@@ -240,6 +357,9 @@ export function mergeProgress(
 		quizDone: join(stored.quizDone, own.quizDone),
 		practiceDone: join(stored.practiceDone, own.practiceDone),
 		workshopDone: join(stored.workshopDone, own.workshopDone),
+		earlier: join(stored.earlier, own.earlier),
+		goals: join(stored.goals, own.goals),
+		solved: join(stored.solved, own.solved),
 		drafts,
 		writingDone: join(
 			stored.writingDone.filter((key) => drafts[key] === stored.drafts[key]),
@@ -290,14 +410,46 @@ export function markSyntheticListening(progress: Progress, id: string): void {
 		partner: progress.listening[id]?.partner === true,
 	};
 }
+
+export function recordGoal(progress: Progress, id: string, goal: number): void {
+	const key = goalKey(id, goal);
+	if (goalKeys.has(key) && !progress.goals.includes(key))
+		progress.goals.push(key);
+	if (goalsReached(progress, id) === 3 && !progress.workshopDone.includes(id))
+		progress.workshopDone.push(id);
+}
+
+export function recordTask(
+	progress: Progress,
+	id: string,
+	group: TaskGroup,
+	taskId: string,
+): void {
+	if (group === "1" && taskId === "quiz") {
+		if (!progress.quizDone.includes(id)) progress.quizDone.push(id);
+		return;
+	}
+	const key = solvedKey(id, group, taskId);
+	if (isSolvedEntry(key) && !progress.solved.includes(key))
+		progress.solved.push(key);
+	if (
+		group === "1" &&
+		(taskId === "short-0" || taskId === "short-1") &&
+		progress.solved.includes(solvedKey(id, "1", "short-0")) &&
+		progress.solved.includes(solvedKey(id, "1", "short-1")) &&
+		!progress.practiceDone.includes(id)
+	)
+		progress.practiceDone.push(id);
+}
+
 /** Any edit invalidates the comparison and self-assessment of that exact draft. */
 export function updateDraft(
 	progress: Progress,
 	id: string,
-	level: Level,
+	slot: TextSlot,
 	text: string,
 ): void {
-	const key = writingKey(id, level);
+	const key = writingKey(id, slot);
 	const trimmed = text.slice(0, 8000);
 	if (progress.drafts[key] !== trimmed) {
 		progress.drafts[key] = trimmed;
@@ -306,23 +458,60 @@ export function updateDraft(
 		);
 	}
 }
-export function isComplete(progress: Progress, id: string): boolean {
-	const lesson = LESSONS.find((entry) => entry.id === id);
+
+export function confirmWriting(
+	progress: Progress,
+	id: string,
+	slot: TextSlot,
+	compared: string,
+): boolean {
+	const key = writingKey(id, slot);
+	if (progress.drafts[key] !== compared || !canReview(compared)) return false;
+	if (!progress.writingDone.includes(key)) progress.writingDone.push(key);
+	return true;
+}
+
+export const written = (
+	progress: Progress,
+	id: string,
+	slot: TextSlot,
+): boolean => {
+	const key = writingKey(id, slot);
 	return (
-		!!lesson &&
-		progress.workshopDone.includes(id) &&
-		progress.quizDone.includes(id) &&
-		progress.practiceDone.includes(id) &&
-		progress.writingDone.includes(writingKey(id, 1)) &&
-		canReview(progress.drafts[writingKey(id, 1)] ?? "") &&
-		(!lesson.listening ||
-			progress.listening[id]?.synthetic === true ||
-			progress.listening[id]?.partner === true)
+		progress.writingDone.includes(key) &&
+		canReview(progress.drafts[key] ?? "")
+	);
+};
+
+export const hasBegun = (progress: Progress): boolean =>
+	progress.goals.length > 0 ||
+	progress.solved.length > 0 ||
+	progress.quizDone.length > 0 ||
+	progress.practiceDone.length > 0 ||
+	progress.workshopDone.length > 0 ||
+	progress.earlier.length > 0 ||
+	Object.values(progress.drafts).some((text) => text.trim().length > 0);
+
+/**
+ * Completed once workshop + required tasks (or a legacy v0.2 finish) are done,
+ * plus listening confirmation in the three listening lessons. Bonus tasks
+ * never gate completion and never finish a half-done lesson.
+ */
+export function isComplete(progress: Progress, id: string): boolean {
+	const lesson = findLesson(id);
+	if (!lesson) return false;
+	const listened = !lesson.listening || hasListened(progress.listening, id);
+	return (
+		listened &&
+		(progress.earlier.includes(id) || studioDone(progress, lesson))
 	);
 }
-export function completion(
-	progress: Progress,
-): { completed: number; total: number; percent: number } {
+
+export function completion(progress: Progress): {
+	completed: number;
+	total: number;
+	percent: number;
+} {
 	const completed = LESSONS.filter((lesson) =>
 		isComplete(progress, lesson.id),
 	).length;

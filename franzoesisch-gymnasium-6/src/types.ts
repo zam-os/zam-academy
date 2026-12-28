@@ -1,4 +1,6 @@
 export type Level = 1 | 2;
+/** Text 1 is the main prompt in Zeigen; Text 2 is the voluntary Extra. */
+export type TextSlot = 1 | 2;
 export interface Source {
 	id: string;
 	label: string;
