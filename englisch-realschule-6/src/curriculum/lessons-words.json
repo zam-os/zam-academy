@@ -20,33 +20,7 @@
 			"lp",
 			"cambridge"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Which word means 'ohne Hilfe / hilflos' using the correct suffix?",
-			"answer": "helpless",
-			"wrong": [
-				"helpful",
-				"unhelpful"
-			],
-			"explanation": "Die Nachsilbe -less bedeutet ohne (helpless = ohne Hilfe / hilflos), während -ful voll von bedeutet (helpful = hilfsbereit) und un- das Gegenteil zu helpful bildet."
-		},
-		"takeaway": "Wortbildung spart Nachschlagen: un- (Gegenteil), -ful (voll von), -less (ohne), -y (Nomen → Adjektiv: rainy/sunny), -ing (Verb → Tätigkeit als Nomen: cycling/reading).",
-		"practice": [
-			{
-				"prompt": "Make the opposite of 'friendly' with a prefix: ___ (Gegenteil: unfreundlich)",
-				"answers": [
-					"unfriendly"
-				],
-				"feedback": "Das Präfix un- bildet aus friendly das Gegenteil unfriendly."
-			},
-			{
-				"prompt": "Make an adjective from 'sun': Today it is bright and ___. (Schreibung beachten!)",
-				"answers": [
-					"sunny"
-				],
-				"feedback": "sun → sunny (Verdopplung des n nach kurzem betontem Vokal)."
-			}
-		],
+		"takeaway": "Wortbildung spart Nachschlagen: un- (Gegenteil), -ful (voll von), -less (ohne), -y (Nomen → Adjektiv: *rainy/sunny*), -ing (Verb → Tätigkeit als Nomen: *cycling/reading*).",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -60,7 +34,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Erkläre auf Deutsch einem Mitschüler, wie man die drei unbekannten Wörter 'colourless', 'unusual' und 'cloudless' aus bekannten Wortteilen erschließt, ohne im Wörterbuch nachzuschlagen.",
+				"prompt": "Erkläre auf Deutsch einem Mitschüler, wie man die drei unbekannten Wörter ‘*colourless*’, ‘*unusual*’ und ‘*cloudless*’ aus bekannten Wortteilen erschließt, ohne im Wörterbuch nachzuschlagen.",
 				"model": "1. 'colourless' besteht aus colour (Farbe) + -less (ohne) → farblos. 2. 'unusual' besteht aus un- (Gegenteil) + usual (üblich/gewöhnlich) → ungewöhnlich. 3. 'cloudless' besteht aus cloud (Wolke) + -less (ohne) → wolkenlos.",
 				"criteria": [
 					"Ich zerlege alle drei Wörter sauber in Stamm und Vor-/Nachsilbe.",
@@ -69,49 +43,109 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Präfix für Gegenteil",
-					"before": "Walking in wet shoes feels",
-					"after": ".",
-					"options": [
-						"uncomfortable",
-						"comfortful",
-						"comforty"
-					],
-					"answer": "uncomfortable",
-					"explanation": "Das Präfix un- bildet das Gegenteil uncomfortable."
-				},
-				{
-					"label": "Suffix für Eigenschaft",
-					"before": "Take care — don't be",
-					"after": "with your passport!",
-					"options": [
-						"careless",
-						"carey",
-						"uncare"
-					],
-					"answer": "careless",
-					"explanation": "care + -less bedeutet unachtsam / ohne Sorgfalt."
-				},
-				{
-					"label": "Nominalisierung mit -ing",
-					"before": "",
-					"after": "in Scottish lochs is cold even in summer.",
-					"options": [
-						"Swimming",
-						"Swimmed",
-						"Unswim"
-					],
-					"answer": "Swimming",
-					"explanation": "Die -ing-Form macht das Verb swim zum Nomen (das Schwimmen)."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Wortbausteine",
+			"frames": [
+				{
+					"icon": "sun",
+					"term": "sunny",
+					"label": "sonnig",
+					"text": "Mit *-y* wird aus einem Nomen ein Adjektiv, etwa *rainy* oder *sunny*. Vorne kehrt *un-* die Bedeutung um wie in *unfriendly*."
+				},
+				{
+					"icon": "bag",
+					"term": "careless",
+					"label": "unachtsam",
+					"text": "*Careful* heißt sorgfältig. Die Endung *-ful* zeigt „voll von“, *-less* bedeutet ohne."
+				},
+				{
+					"icon": "wave",
+					"term": "swimming",
+					"label": "das Schwimmen",
+					"text": "*Swimming is fun.* Mit *-ing* wird das Schwimmen zum Satzgegenstand. Bei *swim* verdoppelst du das m."
+				}
+			],
+			"mark": {
+				"prompt": "Welche Wörter drücken das Fehlen von etwas aus?",
+				"segments": [
+					"helpless",
+					"helpful",
+					"careless",
+					"rainy"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Vergleiche die Endungen."
+			},
+			"talk": {
+				"question": "*What is the opposite of friendly with a prefix?*",
+				"answer": "Unfriendly.",
+				"wrong": [
+					"Friendship.",
+					"Friendly."
+				],
+				"tip": "Füge vorne zwei Buchstaben an."
+			},
+			"find": {
+				"prompt": "Aus welchem Motiv wird *sunny*?",
+				"icon": "sun"
+			}
+		},
+		"quiz": {
+			"question": "Welches Wort bedeutet hilflos?",
+			"answer": "helpless",
+			"wrong": [
+				"helpful",
+				"unhelpful"
+			],
+			"tip": "Welche Endung bedeutet „ohne“?",
+			"explanation": "*-less* bedeutet „ohne“. *Helpless* heißt also „hilflos“."
+		},
+		"practice": [
+			{
+				"question": "*The sky is bright and __.* (Adjektiv aus *sun*)",
+				"answers": [
+					"sunny"
+				],
+				"tip": "Verdopple den Endkonsonanten."
+			},
+			{
+				"question": "*Be __!* (sorgfältig, aus *care*)",
+				"answers": [
+					"careful"
+				],
+				"tip": "Die Endung für „voll von“ hat nur ein *l*."
+			},
+			{
+				"question": "*__ is fun.* (Tätigkeit aus *read*)",
+				"answers": [
+					"reading"
+				],
+				"tip": "Bilde die Tätigkeit mit drei zusätzlichen Buchstaben."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*He never takes care with his passport.* Verwende ein einziges Adjektiv aus *care*. *He is __.*",
+				"answers": [
+					"careless"
+				],
+				"tip": "Ihm fehlt die Sorgfalt."
+			},
+			{
+				"question": "Wo ist die Tätigkeit selbst das Subjekt?",
+				"answer": "Cycling keeps us fit and healthy.",
+				"wrong": [
+					"We are cycling to school.",
+					"They were cycling in heavy rain."
+				],
+				"tip": "Suche die Antwort auf „Was hält uns fit?“"
+			}
+		]
 	},
 	{
 		"id": "e6-chunks-prepositions",
@@ -123,8 +157,8 @@
 			"5"
 		],
 		"paragraphs": [
-			"Englische Wörter lernen sich am besten in festen Paaren statt einzeln. Zu den wichtigsten Kollokationen (collocations) gehören feste Verb-Nomen- oder Präpositionsverbindungen wie to go on foot (zu Fuß gehen — nicht *by foot!), to take a photo (ein Foto machen — nicht *make a photo) und to make a mistake (einen Fehler machen).",
-			"Ebenso häufig im Alltag sind phrasal verbs (Verben mit festem Zusatzwort, dessen Bedeutung man zusammen lernt): to look after (auf jemanden/etwas aufpassen: „Who is looking after your dog?“), to find out (herausfinden) und to pick up (abholen oder aufheben). Ergänze sie mit den Orts- und Richtungspräpositionen along, by, above, across und through zu klaren Sätzen."
+			"Englische Wörter lernen sich am besten in festen Paaren statt einzeln. Zu den wichtigsten Kollokationen (collocations) gehören feste Verb-Nomen- oder Präpositionsverbindungen wie to go on foot (zu Fuß gehen — nicht *by foot*!), to take a photo (ein Foto machen — nicht *make a photo*) und to make a mistake (einen Fehler machen).",
+			"Ebenso häufig im Alltag sind phrasal verbs (Verben mit festem Zusatzwort, dessen Bedeutung man zusammen lernt): to look after (auf jemanden/etwas aufpassen: „*Who is looking after your dog?*“), to find out (herausfinden) und to pick up (abholen oder aufheben). Ergänze sie mit den Orts- und Richtungspräpositionen along, by, above, across und through zu klaren Sätzen."
 		],
 		"material": "Weekend Notes · Volunteering at the Park\n• Because our car stayed at home, we decided to go on foot through the park.\n• Look! Two signs hang above the gate, and a small café sits right by the pond.\n• Maya stayed behind to look after the little backpacks while Leo walked across the footbridge to take a photo.\n• Nobody minded when Sam made a mistake with the map — we soon found out the right path!",
 		"materialLabel": "Eigenes englisches Übungsmaterial · feste Wendungen im Alltagskontext",
@@ -133,33 +167,7 @@
 			"lp",
 			"cambridge"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Which English collocation is idiomatic for 'zu Fuß gehen'?",
-			"answer": "to go on foot",
-			"wrong": [
-				"to go with foot",
-				"to walk on feet"
-			],
-			"explanation": "Die feste englische Wendung lautet immer to go on foot (während Bus, Zug oder Rad by bus / by train / by bike heißen)."
-		},
-		"takeaway": "Lerne feste Wortverbindungen zusammen: go on foot, take a photo, make a mistake, look after (aufpassen auf), find out (herausfinden), sowie Präpositionen along, by, above, across, through.",
-		"practice": [
-			{
-				"prompt": "We left the car at home and went on ___. (zu Fuß: Nomen im Singular)",
-				"answers": [
-					"foot"
-				],
-				"feedback": "go on foot steht immer im Singular foot."
-			},
-			{
-				"prompt": "Can you look ___ my cat while I am in London? (phrasal verb: aufpassen auf)",
-				"answers": [
-					"after"
-				],
-				"feedback": "look after bedeutet sich kümmern um / aufpassen auf."
-			}
-		],
+		"takeaway": "Lerne feste Wortverbindungen zusammen: *go on foot, take a photo, make a mistake, look after* (aufpassen auf), *find out* (herausfinden), sowie Präpositionen *along, by, above, across, through*.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -173,7 +181,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Korrigiere die drei wörtlichen Übersetzungsfehler aus dem Deutschen und erkläre die richtigen englischen Kollokationen auf Deutsch: 'I go by foot. I make a photo of London. I must look on my little brother.'",
+				"prompt": "Korrigiere die drei wörtlichen Übersetzungsfehler aus dem Deutschen und erkläre die richtigen englischen Kollokationen auf Deutsch: ‘*I go by foot. I make a photo of London. I must look on my little brother.*’",
 				"model": "1. Statt 'by foot' heißt es auf Englisch 'on foot': 'I go on foot.' (mit Fahrzeugen steht by, zu Fuß steht on). 2. Fotos werden im Englischen 'genommen', nicht gemacht: 'I take a photo of London.' 3. Auf jemanden aufpassen heißt 'look after': 'I must look after my little brother.'",
 				"criteria": [
 					"Ich korrigiere alle drei Sätze fehlerfrei.",
@@ -182,49 +190,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Kollokation mit foot",
-					"before": "Our school is close, so we usually go",
-					"after": ".",
-					"options": [
-						"on foot",
-						"by foot",
-						"at foot"
-					],
-					"answer": "on foot",
-					"explanation": "Die feste Verbindung lautet go on foot."
-				},
-				{
-					"label": "Phrasal verb",
-					"before": "My aunt promised to",
-					"after": "our plants during the trip.",
-					"options": [
-						"look after",
-						"look above",
-						"look through"
-					],
-					"answer": "look after",
-					"explanation": "look after bedeutet sich kümmern um / aufpassen auf."
-				},
-				{
-					"label": "Kollokation mit photo",
-					"before": "Let's stop by the lake and",
-					"after": "of the castle.",
-					"options": [
-						"take a photo",
-						"do a photo",
-						"make a photo"
-					],
-					"answer": "take a photo",
-					"explanation": "Auf Englisch heißt es take a photo (nicht make/do)."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Feste Wortpaare",
+			"frames": [
+				{
+					"icon": "shoes",
+					"term": "go on foot",
+					"label": "zu Fuß gehen",
+					"text": "Lerne den ganzen Ausdruck *go on foot*. *Walk along the river, across the bridge and through the park.*"
+				},
+				{
+					"icon": "cat",
+					"term": "look after",
+					"label": "aufpassen auf",
+					"text": "*Look after the cat.* Das zweite Wort ändert die Bedeutung. *Find out* heißt herausfinden."
+				},
+				{
+					"icon": "camera",
+					"term": "take a photo",
+					"label": "fotografieren",
+					"text": "*Take a photo* gehört zusammen wie *make a mistake*. *By* bedeutet bei, *above* heißt oberhalb."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Teile von „aufpassen auf“.",
+				"segments": [
+					"Please",
+					"look",
+					"after",
+					"my cat."
+				],
+				"targets": [
+					1,
+					2
+				],
+				"hint": "Das kleine Wort nach dem Verb gehört dazu."
+			},
+			"talk": {
+				"question": "*Who can feed my cat while I'm away?*",
+				"answer": "I'll look after it.",
+				"wrong": [
+					"I'll look for my pen.",
+					"I'll take a train."
+				],
+				"tip": "Gesucht ist Hilfe bei der Betreuung."
+			},
+			"find": {
+				"prompt": "Deine Nachbarin verreist. Wer braucht Futter?",
+				"icon": "cat"
+			}
+		},
+		"quiz": {
+			"question": "Wie heißt „zu Fuß gehen“ als feste Wendung?",
+			"answer": "go on foot",
+			"wrong": [
+				"go by feet",
+				"go with the foot"
+			],
+			"tip": "Denk an das Nomen im Singular.",
+			"explanation": "Merke dir *on foot* zusammen. *Foot* bleibt in der Einzahl."
+		},
+		"practice": [
+			{
+				"question": "*Please look __ my cat.* (aufpassen)",
+				"answers": [
+					"after"
+				],
+				"tip": "Lerne das Verb mit dem kleinen Begleiter."
+			},
+			{
+				"question": "*Don't __ a mistake.* (festes Verb)",
+				"answers": [
+					"make"
+				],
+				"tip": "Ein Fehler wird gemacht."
+			},
+			{
+				"question": "*Let's find __ the price.* (herausfinden)",
+				"answers": [
+					"out"
+				],
+				"tip": "Der Begleiter bedeutet allein „hinaus“."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Korrigiere beide Verbindungen in *Make a photo and take a mistake.*",
+				"answer": "Take a photo and make a mistake.",
+				"wrong": [
+					"Make a photo and make a mistake.",
+					"Take a photo and take a mistake."
+				],
+				"tip": "Ordne jedem Nomen sein eigenes Verb zu."
+			},
+			{
+				"question": "*The sign is above the door by the river.* Wo suchst du?",
+				"answer": "~Am Fluss, über der Tür.",
+				"wrong": [
+					"~Im Fluss, unter der Brücke.",
+					"~Durch die Tür, weit vom Fluss."
+				],
+				"tip": "Beachte sowohl die Höhe als auch die Nähe."
+			}
+		]
 	},
 	{
 		"id": "e6-infinitive-ing",
@@ -237,7 +307,7 @@
 		],
 		"paragraphs": [
 			"Wenn auf ein englisches Verb sofort ein zweites Verb folgt, entscheidet das erste Verb, ob dahinter to + Grundform (to-infinitive) oder die -ing-Form steht. In Klasse 6 lernst du zwei wichtige Gruppen sicher kennen: Zu den häufigsten Verben mit to-Infinitiv gehören decide to do sth., want to do sth., hope to do sth., plan to do sth. und learn to do sth.",
-			"Beispiel für die zweite Gruppe (verb + -ing): Nach Verben wie avoid (vermeiden), enjoy (genießen), finish (beenden) oder keep (weitermachen mit) folgt die -ing-Form: „We avoid wasting water“, „Mia enjoys listening to Scottish folk music“, „Have you finished reading that chapter?“. Lerne diese Muster immer gleich als ganzen Baustein (chunk) mit!"
+			"Beispiel für die zweite Gruppe (verb + -ing): Nach Verben wie avoid (vermeiden), enjoy (genießen), finish (beenden) oder keep (weitermachen mit) folgt die -ing-Form: „*We avoid wasting water*“, „Mia enjoys listening to Scottish folk music“, „*Have you finished reading that chapter?*“. Lerne diese Muster immer gleich als ganzen Baustein (chunk) mit!"
 		],
 		"material": "Club Noticeboard · Choices After School\n• Our drama group has decided to perform a short comedy in July.\n• We hope to invite our parents and teachers to the school hall.\n• Please avoid shouting backstage before the show starts!\n• Most pupils really enjoy practising dialogues with a partner.",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Verbmuster im Schulklub",
@@ -246,33 +316,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Which sentence uses the verb pattern correctly?",
-			"answer": "We decided to walk along the river, and we avoided cycling in the mud.",
-			"wrong": [
-				"We decided walking along the river, and we avoided to cycle in the mud.",
-				"We enjoyed to walk along the river, and we hoped cycling in the mud."
-			],
-			"explanation": "decide und hope verlangen to + Grundform; avoid und enjoy verlangen die -ing-Form."
-		},
-		"takeaway": "verb + to-infinitive: decide to, want to, hope to, plan to. verb + -ing: avoid doing, enjoy doing, finish doing, keep doing. Immer als ganzen chunk mitlernen!",
-		"practice": [
-			{
-				"prompt": "Please avoid ___ (make) too much noise in the library. (-ing-Form nach avoid)",
-				"answers": [
-					"making"
-				],
-				"feedback": "Nach avoid folgt die -ing-Form; bei make entfällt das stumme -e: making."
-			},
-			{
-				"prompt": "Next summer we hope ___ visit our exchange partner in Brighton. (Infinitiv-Anschluss nach hope)",
-				"answers": [
-					"to"
-				],
-				"feedback": "Nach hope steht der to-Infinitiv: hope to visit."
-			}
-		],
+		"takeaway": "*verb + to-infinitive*: *decide to, want to, hope to, plan to*. *verb + -ing*: *avoid doing, enjoy doing, finish doing, keep doing*. Immer als ganzen *chunk* mitlernen!",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -286,7 +330,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Erkläre auf Deutsch die Regel für die zwei Satzfehler: 'Sam enjoys to listen to rock music.' und 'We decided staying at home.' und gib die richtigen Sätze an.",
+				"prompt": "Erkläre auf Deutsch die Regel für die zwei Satzfehler: ‘*Sam enjoys to listen to rock music.*’ und ‘*We decided staying at home.*’ und gib die richtigen Sätze an.",
 				"model": "Im Englischen bestimmt das erste Verb die Form des zweiten: enjoy gehört zu den Verben mit -ing-Form ('Sam enjoys listening to rock music.'), während decide immer den Infinitiv mit to verlangt ('We decided to stay at home.').",
 				"criteria": [
 					"Ich erkenne beide falschen Anschlüsse.",
@@ -295,49 +339,109 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Nach decide",
-					"before": "Our class decided",
-					"after": "a charity cake stall.",
-					"options": [
-						"to organise",
-						"organising",
-						"organise"
-					],
-					"answer": "to organise",
-					"explanation": "decide verlangt to + Grundform."
-				},
-				{
-					"label": "Nach avoid",
-					"before": "Try to avoid",
-					"after": "plastic bottles.",
-					"options": [
-						"buying",
-						"to buy",
-						"buy"
-					],
-					"answer": "buying",
-					"explanation": "avoid verlangt die -ing-Form."
-				},
-				{
-					"label": "Nach enjoy",
-					"before": "Do you enjoy",
-					"after": "English comics?",
-					"options": [
-						"reading",
-						"to read",
-						"read"
-					],
-					"answer": "reading",
-					"explanation": "enjoy verbindet sich mit der -ing-Form."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Was folgt dem Verb?",
+			"frames": [
+				{
+					"icon": "sign",
+					"term": "decide to go",
+					"label": "sich entscheiden zu gehen",
+					"text": "*Decide, hope, want* und *plan* kannst du mit *to* und der Grundform verbinden. *We hope to visit York.*"
+				},
+				{
+					"icon": "guitar",
+					"term": "enjoy listening",
+					"label": "gerne zuhören",
+					"text": "*Mia enjoys listening to folk music.* Nach *enjoy, avoid, keep* und *finish* passt die *-ing*-Form."
+				},
+				{
+					"icon": "bike",
+					"term": "avoid cycling",
+					"label": "Radfahren vermeiden",
+					"text": "Lerne das Wortpaar als Einheit. *I decided to walk to avoid cycling in the rain.*"
+				}
+			],
+			"mark": {
+				"prompt": "Welche zwei Verben passen direkt vor *reading* als Tätigkeit?",
+				"segments": [
+					"enjoy",
+					"decide",
+					"hope",
+					"finish"
+				],
+				"targets": [
+					0,
+					3
+				],
+				"hint": "Prüfe, welche Verben kein *to* brauchen."
+			},
+			"talk": {
+				"question": "*What do you hope to do?*",
+				"answer": "I hope to travel.",
+				"wrong": [
+					"I hope travelling.",
+					"I hope to travelling."
+				],
+				"tip": "Verbinde die Hoffnung mit dem Infinitiv."
+			},
+			"find": {
+				"prompt": "Was möchtest du lieber vermeiden?",
+				"icon": "bike"
+			}
+		},
+		"quiz": {
+			"question": "Welcher Satz ist richtig?",
+			"answer": "I enjoy reading.",
+			"wrong": [
+				"I enjoy to read.",
+				"I enjoy read books."
+			],
+			"tip": "Das erste Verb bestimmt die Form.",
+			"explanation": "Auf *enjoy* folgt die Form mit *-ing*."
+		},
+		"practice": [
+			{
+				"question": "*We decided __ stay.* (ein Wort)",
+				"answers": [
+					"to"
+				],
+				"tip": "Der Infinitiv braucht einen Begleiter."
+			},
+			{
+				"question": "*Avoid __ noise.* (Form von *make*)",
+				"answers": [
+					"making"
+				],
+				"tip": "Das stumme *e* entfällt."
+			},
+			{
+				"question": "*Keep __.* (Form von *swim*)",
+				"answers": [
+					"swimming"
+				],
+				"tip": "Verdopple das *m*."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Verbessere nur die Verbform in *Mia enjoys to listen to folk music.* Schreibe den Satz.",
+				"answers": [
+					"Mia enjoys listening to folk music."
+				],
+				"tip": "Lass die Präposition vor *folk music* stehen."
+			},
+			{
+				"question": "Was passt für beide Lücken in *We hope __ early and finish __ before noon*?",
+				"answer": "to start, packing",
+				"wrong": [
+					"starting, to pack",
+					"to start, to pack"
+				],
+				"tip": "Die beiden Verben verlangen verschiedene Anschlüsse."
+			}
+		]
 	},
 	{
 		"id": "e6-classroom-grammar-terms",
@@ -350,7 +454,7 @@
 			"5"
 		],
 		"paragraphs": [
-			"Im Englischunterricht der 6. Klasse verstehst und nutzt du erweiterte Unterrichtswendungen (additional classroom phrases), um selbstständig auf Englisch zu fragen und zu arbeiten: „What page are we on?“, „Could you explain that exercise again, please?“, „How do you pronounce this word?“ oder „May I borrow a dictionary?“",
+			"Im Englischunterricht der 6. Klasse verstehst und nutzt du erweiterte Unterrichtswendungen (additional classroom phrases), um selbstständig auf Englisch zu fragen und zu arbeiten: „*What page are we on?*“, „*Could you explain that exercise again, please?*“, „*How do you pronounce this word?*“ oder „May I borrow a dictionary?“",
 			"Gleichzeitig hilft dir ein sicherer Umgang mit grammatikalischen Fachbegriffen (grammatical terms) im Lehrwerk und im Wörterbuch: noun (Nomen), verb (Verb), adjective (Adjektiv), pronoun (Pronomen), preposition (Präposition), tense (Zeitform), infinitive (Grundform) und past participle (3. Verbform). Wenn im Grammatikteil deines Buchs steht „Form the present perfect with have/has + past participle“, weißt du sofort, wo in der Verbtabelle und im Anhang du nachschauen musst."
 		],
 		"material": "Classroom & Study Help Sheet:\n• “Excuse me, Mrs Miller, what page are we on?” — “Page 48, exercise 3.”\n• “How do you pronounce 'borough'?” — “Let's check the phonetic symbols in our word list or an online learner's dictionary.”\n• Grammar labels you see in reference sections:\n  – noun (n.): city, luggage\n  – verb (v.): decide, bought, written (past participle)\n  – adjective (adj.): helpful, biggest\n  – pronoun (pron.): anything, yours\n  – preposition (prep.): across, through",
@@ -360,33 +464,7 @@
 			"lp",
 			"cambridge"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "You want to ask your teacher politely which textbook page the class is working on. What do you ask?",
-			"answer": "Excuse me, what page are we on?",
-			"wrong": [
-				"Tell me the page number now!",
-				"Where is the page on the table?"
-			],
-			"explanation": "What page are we on? ist die gebräuchliche englische Unterrichtswendung."
-		},
-		"takeaway": "Classroom phrases (What page are we on?, How do you pronounce …?) steuern den Unterricht auf Englisch. Abkürzungen im Wörterbuch (n., v., adj., pron., prep., past participle) führen schnell zur passenden Regel.",
-		"practice": [
-			{
-				"prompt": "What ___ are we on? (Wort für Buchseite in der classroom phrase)",
-				"answers": [
-					"page"
-				],
-				"feedback": "What page are we on? fragt nach der aktuellen Seite im Buch."
-			},
-			{
-				"prompt": "In a dictionary, 'adj.' stands for ___. (englischer Fachbegriff für Eigenschaftswort)",
-				"answers": [
-					"adjective"
-				],
-				"feedback": "adj. ist die Abkürzung für adjective."
-			}
-		],
+		"takeaway": "*Classroom phrases* (*What page are we on?, How do you pronounce …?*) steuern den Unterricht auf Englisch. Abkürzungen im Wörterbuch (*n., v., adj., pron., prep., past participle*) führen schnell zur passenden Regel.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -400,7 +478,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Im Grammatikanhang deines Lehrwerks steht: 'Use the past participle of irregular verbs (3rd column) and watch out for uncountable nouns.' Erkläre auf Deutsch, was damit gemeint ist, und gib je ein Beispiel.",
+				"prompt": "Im Grammatikanhang deines Lehrwerks steht: ‘*Use the past participle of irregular verbs (3rd column) and watch out for uncountable nouns.*’ Erkläre auf Deutsch, was damit gemeint ist, und gib je ein Beispiel.",
 				"model": "'past participle (3rd column)' bedeutet die 3. Stammform unregelmäßiger Verben aus der Verbtabelle, zum Beispiel 'written' (von write) oder 'gone' (von go) für das Present Perfect. 'uncountable nouns' sind nicht zählbare Nomen im Singular wie 'luggage' oder 'information', vor denen man nicht a/an oder many benutzt.",
 				"criteria": [
 					"Ich übersetze und erkläre past participle richtig mit Beispiel.",
@@ -409,49 +487,109 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Unterrichtsfrage",
-					"before": "Excuse me, what",
-					"after": "are we on?",
-					"options": [
-						"page",
-						"word",
-						"sentence"
-					],
-					"answer": "page",
-					"explanation": "What page are we on? fragt nach der richtigen Buchseite."
-				},
-				{
-					"label": "Wortart im Wörterbuch",
-					"before": "The word 'across' is a",
-					"after": "(prep.).",
-					"options": [
-						"preposition",
-						"pronoun",
-						"participle"
-					],
-					"answer": "preposition",
-					"explanation": "prep. steht für preposition (Präposition)."
-				},
-				{
-					"label": "Verbform erkennen",
-					"before": "In 'We have seen London', 'seen' is the",
-					"after": "of 'see'.",
-					"options": [
-						"past participle",
-						"infinitive",
-						"adjective"
-					],
-					"answer": "past participle",
-					"explanation": "Die 3. Verbform im Present Perfect heißt past participle."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Im Wörterbuch",
+			"frames": [
+				{
+					"icon": "book",
+					"term": "What page are we on?",
+					"label": "Buchseite erfragen",
+					"text": "*Excuse me, what page are we on?* Mit *How do you pronounce …?* fragst du nach der Aussprache. Nutze das Wortverzeichnis."
+				},
+				{
+					"icon": "pencil",
+					"term": "past participle",
+					"label": "dritte Verbform",
+					"text": "*Write, wrote, written.* Die dritte Form findest du in der Verbtabelle. *Infinitive* heißt Grundform und *tense* Zeitform."
+				},
+				{
+					"icon": "sign",
+					"term": "preposition",
+					"label": "Präposition",
+					"text": "Im Wörterbuch steht *n.* für *noun* (Nomen), *v.* für *verb* (Verb), *adj.* für *adjective* (Adjektiv), *pron.* für *pronoun* (Pronomen) und *prep.* für *preposition* (Präposition)."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Nomen.",
+				"segments": [
+					"city",
+					"across",
+					"luggage",
+					"helpful"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Suche Wörter mit der Abkürzung *n.*"
+			},
+			"talk": {
+				"question": "*What page are we on?*",
+				"answer": "Page forty-eight.",
+				"wrong": [
+					"At four o'clock.",
+					"Forty-eight pounds."
+				],
+				"tip": "Nenne eine Buchseite."
+			},
+			"find": {
+				"prompt": "Welchen Fachbegriff brauchst du für *written*?",
+				"icon": "pencil"
+			}
+		},
+		"quiz": {
+			"question": "Wie fragst du höflich nach der aktuellen Buchseite?",
+			"answer": "Excuse me, what page are we on?",
+			"wrong": [
+				"Tell me the page number right now!",
+				"Where did you put my exercise book?"
+			],
+			"tip": "Suche einen höflichen Einstieg.",
+			"explanation": "*Excuse me* ist ein höflicher Einstieg. *What page* fragt nach der Buchseite."
+		},
+		"practice": [
+			{
+				"question": "*adj.* (englische Wortart ausschreiben)",
+				"answers": [
+					"adjective"
+				],
+				"tip": "Sie bezeichnet eine Eigenschaft."
+			},
+			{
+				"question": "*prep.* (englische Wortart ausschreiben)",
+				"answers": [
+					"preposition"
+				],
+				"tip": "Dazu gehört *across*."
+			},
+			{
+				"question": "*write, wrote, __* (dritte Form)",
+				"answers": [
+					"written"
+				],
+				"tip": "Die Tabelle hilft bei unregelmäßigen Verben."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*Please underline the past participle in “They have seen it”.* Tippe nur das gesuchte Wort.",
+				"answers": [
+					"seen"
+				],
+				"tip": "Unterscheide Hilfsverb und dritte Form."
+			},
+			{
+				"question": "*Book a ticket.* Welcher Eintrag passt zu *book* hier?",
+				"answer": "book v. – make a reservation",
+				"wrong": [
+					"book n. – a volume",
+					"booking n. – a reservation"
+				],
+				"tip": "Am Satzanfang steht eine Aufforderung."
+			}
+		]
 	},
 	{
 		"id": "e6-pronunciation",
@@ -465,7 +603,7 @@
 		],
 		"paragraphs": [
 			"Im Englischen klingen Wörter nicht immer so, wie man sie schreibt, und britisches (BE) und amerikanisches Englisch (AE) weichen manchmal in der Aussprache ab: So spricht man tomato im BE meist /təˈmɑːtəʊ/, im AE /təˈmeɪtoʊ/; bei schedule beginnt das BE oft mit /ʃ/, das AE mit /sk/. Stumme Buchstaben wie das k in knight oder das s in island bleiben stumm.",
-			"Genauso wichtig bei längeren Sätzen ist die Satzbetonung (sentence stress): Unwichtige Funktionswörter klingen im normalen Redefluss schwach (weak form: „I can swim“ → /kən/), während betonte Wörter zur Hervorhebung oder Verneinung stark klingen (strong form: „Yes, I CAN!“ /kæn/ oder „We ARE going tomorrow!“). Höre das Übungsskript an, vergleiche auch im Cambridge Learner's Dictionary und sprich die Sätze laut mit richtiger Intonation!"
+			"Genauso wichtig bei längeren Sätzen ist die Satzbetonung (sentence stress): Unwichtige Funktionswörter klingen im normalen Redefluss schwach (weak form: „*I can swim*“ → /kən/), während betonte Wörter zur Hervorhebung oder Verneinung stark klingen (strong form: „*Yes, I CAN!*“ /kæn/ oder „*We ARE going tomorrow!*“). Höre das Übungsskript an, vergleiche auch im Cambridge Learner's Dictionary und sprich die Sätze laut mit richtiger Intonation!"
 		],
 		"material": "Read-Aloud Practice · Stress and Intonation:\n1. Neutral weak stress: “I can meet you at four, and we can walk to the bus stop.”\n2. Strong contrast stress: “Sam says you can't come, wait — yes, I CAN come!”\n3. Longer sentence intonation: “When we visited Edinburgh last autumn, we walked up to the castle and saw the sea.”\n4. Silent letters & BE/AE check: island (/ˈaɪlənd/), knight (/naɪt/), tomato (BE /təˈmɑːtəʊ/ · AE /təˈmeɪtoʊ/).",
 		"materialLabel": "Eigenes englisches Hör- und Ausspracheskript · Nachschlage-Übung mit Wörterbuch-Link",
@@ -475,33 +613,7 @@
 			"cambridge",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Wann benutzt man bei einem Hilfsverb wie 'can' die starke Betonung (strong form /kæn/) statt der schwachen Form (/kən/)?",
-			"answer": "Wenn man das Wort im Satz besonders hervorhebt oder am Satzende als Kurzantwort nutzt („Yes, I CAN!“).",
-			"wrong": [
-				"Immer nur im amerikanischen Englisch, niemals im britischen Englisch.",
-				"Immer in der Satzmitte, wenn man besonders schnell liest."
-			],
-			"explanation": "Im Satzfluss sind Funktionswörter oft schwach (/kən/); zur Betonung, Korrektur oder in Kurzantworten werden sie stark gesprochen (/kæn/)."
-		},
-		"takeaway": "Achte auf stumme Buchstaben (island, knight), BE/AE-Varianten und die Satzbetonung: Funktionswörter im Fluss oft schwach (weak form), bei Hervorhebung und Kurzantworten stark (strong form).",
-		"practice": [
-			{
-				"prompt": "In the word 'island', which consonant letter is silent (nicht gesprochen)? ___ (ein Buchstabe)",
-				"answers": [
-					"s"
-				],
-				"feedback": "In island /ˈaɪlənd/ ist das s stumm."
-			},
-			{
-				"prompt": "In 'Yes, I can!', is 'can' pronounced in its weak or strong form? ___ (weak oder strong)",
-				"answers": [
-					"strong"
-				],
-				"feedback": "Am Ende einer Kurzantwort trägt can die starke Betonung (strong form /kæn/)."
-			}
-		],
+		"takeaway": "Achte auf stumme Buchstaben (*island, knight*), BE/AE-Varianten und die Satzbetonung: Funktionswörter im Fluss oft schwach (*weak form*), bei Hervorhebung und Kurzantworten stark (*strong form*).",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -515,7 +627,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Erkläre auf Deutsch, wie du ein elektronisches Lernwörterbuch (wie das verlinkte Cambridge Learner's Dictionary) nutzt, um die Aussprache und Betonung eines neuen Wortes wie 'comfortable' oder 'tomato' genau nachzuvollziehen.",
+				"prompt": "Erkläre auf Deutsch, wie du ein elektronisches Lernwörterbuch (wie das verlinkte Cambridge Learner's Dictionary) nutzt, um die Aussprache und Betonung eines neuen Wortes wie ‘*comfortable*’ oder ‘*tomato*’ genau nachzuvollziehen.",
 				"model": "Ich gebe das Wort im Wörterbuch ein, höre beide Audiobeispiele für britisches (UK) und amerikanisches Englisch (US) an und schaue auf das Betonungszeichen (ˈ) vor der betonten Silbe sowie die Lautschrift. So erkenne ich sofort, dass bei 'comfortable' die erste Silbe betont wird und das Wort kürzer klingt, als die Schreibung vermuten lässt.",
 				"criteria": [
 					"Ich nenne das Abhören von UK/US-Audio und das Prüfen von Lautschrift/Betonungszeichen.",
@@ -524,49 +636,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sound",
-			"goals": [
-				{
-					"label": "Stumme Buchstaben",
-					"before": "In 'island' (/ˈaɪlənd/), the silent letter is",
-					"after": ".",
-					"options": [
-						"s",
-						"i",
-						"d"
-					],
-					"answer": "s",
-					"explanation": "island wird /ˈaɪlənd/ gesprochen — das s ist stumm."
-				},
-				{
-					"label": "Starke Betonung",
-					"before": "In the short answer 'Yes, I CAN!', 'can' uses its",
-					"after": ".",
-					"options": [
-						"strong form",
-						"weak form",
-						"silent form"
-					],
-					"answer": "strong form",
-					"explanation": "In Kurzantworten und bei Gegensatzbetonung steht die strong form."
-				},
-				{
-					"label": "Wortbetonung",
-					"before": "In 'to-MA-to', the stress mark (ˈ) sits before the",
-					"after": "syllable.",
-					"options": [
-						"second",
-						"first",
-						"last"
-					],
-					"answer": "second",
-					"explanation": "Betont wird die zweite Silbe (/təˈmɑːtəʊ/ bzw. /təˈmeɪtoʊ/)."
-				}
-			]
-		},
 		"listening": true,
-		"speaking": true
+		"speaking": true,
+		"studio": {
+			"topic": "Laute und Betonung",
+			"frames": [
+				{
+					"icon": "island",
+					"term": "island",
+					"label": "stummes s",
+					"text": "Höre auf die Satzmelodie. Bei *island* bleibt das s stumm, bei *knight* das k. Lass dir die Wörter auch vorlesen."
+				},
+				{
+					"icon": "chat",
+					"term": "Yes, I can!",
+					"label": "stark betont",
+					"text": "Unbetont klingt *can* oft /kən/. Beim Widerspruch und in der Kurzantwort *Yes, I CAN!* ist es stark /kæn/."
+				},
+				{
+					"icon": "search",
+					"term": "tomato",
+					"label": "zweite Silbe betont",
+					"text": "Prüfe Lautschrift und Ton im Cambridge-Wörterbuch. Der Strich ˈ steht vor der betonten Silbe. Britisch /təˈmɑːtəʊ/, amerikanisch /təˈmeɪtoʊ/."
+				}
+			],
+			"mark": {
+				"prompt": "Welche beiden Wörter beginnen mit einem stummen k?",
+				"segments": [
+					"knight",
+					"kite",
+					"knee",
+					"key"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Achte auf den Anfang *kn-*."
+			},
+			"talk": {
+				"question": "*Do you say the s in island?*",
+				"answer": "No, it's silent.",
+				"wrong": [
+					"Yes, it sounds like a z.",
+					"Yes, say it twice."
+				],
+				"tip": "Sprich das Wort in zwei Silben."
+			},
+			"find": {
+				"prompt": "Wo bleibt ein Buchstabe stumm?",
+				"icon": "island"
+			}
+		},
+		"quiz": {
+			"question": "Wann hörst du eine starke Form von *can*?",
+			"answer": "~Bei betontem Widerspruch",
+			"wrong": [
+				"~Nur in amerikanischen Fragen",
+				"~Bei jeder unbetonten Aussage"
+			],
+			"tip": "Achte auf die Hervorhebung.",
+			"explanation": "Wenn du widersprichst, betonst du *can* und sprichst den Vokal deutlich."
+		},
+		"practice": [
+			{
+				"question": "*island* (stummer Buchstabe)",
+				"answers": [
+					"s"
+				],
+				"tip": "Er steht hinter dem ersten Vokal."
+			},
+			{
+				"question": "*knight* (stummer Anfangsbuchstabe)",
+				"answers": [
+					"k"
+				],
+				"tip": "Du hörst gleich ein n."
+			},
+			{
+				"question": "*tomato* (Nummer der betonten Silbe als Ziffer)",
+				"answers": [
+					"2"
+				],
+				"tip": "Suche den Strich vor der Silbe."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Du hörst /naɪt/. Welche zwei Schreibungen passen zu „Nacht“ und „Ritter“, in dieser Reihenfolge?",
+				"answer": "night, knight",
+				"wrong": [
+					"knight, night",
+					"night, kite"
+				],
+				"tip": "Der stumme Anfangsbuchstabe unterscheidet die Wörter im Schriftbild."
+			},
+			{
+				"question": "Ben sagt *You can’t come.* Welches Wort in *Yes, I can come!* betonst du für die Fähigkeit?",
+				"answer": "can",
+				"wrong": [
+					"come",
+					"yes"
+				],
+				"tip": "Betone genau das Wort, das der Verneinung widerspricht."
+			}
+		]
 	},
 	{
 		"id": "e6-listening-stories",
@@ -589,34 +763,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Listen for the global topic and a key detail: Why did Lucas call Maya while she was cleaning the garage?",
-			"answer": "To tell her about the eco-club planting twelve trees next Saturday morning.",
-			"wrong": [
-				"To ask Maya to come to Edinburgh for a charity run.",
-				"To complain that it was snowing in Seattle."
-			],
-			"explanation": "Im Gespräch erwähnt Maya das Baumpflanzprojekt des eco-club am nächsten Samstagmorgen um 9:30 Uhr."
-		},
 		"takeaway": "Erfolgreich hören in zwei Schritten: 1. Globalverstehen (Wer? Wo? Hauptthema?) — 2. Detailverstehen (Uhrzeiten, Zahlen, konkrete Pläne notieren). Einzelne unbekannte Wörter überhören!",
-		"practice": [
-			{
-				"prompt": "How many young trees is Maya's eco-club going to plant? ___ trees (Zahl)",
-				"answers": [
-					"12",
-					"twelve"
-				],
-				"feedback": "Der eco-club pflanzt zwölf junge Bäume (twelve young trees)."
-			},
-			{
-				"prompt": "What time does the tree planting start next Saturday? At ___ a.m. (Uhrzeit aus dem Hörtext)",
-				"answers": [
-					"9:30"
-				],
-				"feedback": "Maya nennt 9:30 a.m. als Startzeit."
-			}
-		],
 		"tasks": {
 			"1": {
 				"language": "de",
@@ -639,49 +786,119 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "1. Durchgang: Global",
-					"before": "On the first listen, focus on",
-					"after": ".",
-					"options": [
-						"who is speaking and the main topic",
-						"every single unknown word",
-						"spelling every adjective"
-					],
-					"answer": "who is speaking and the main topic",
-					"explanation": "Beim ersten Hören geht es um Sprecher, Ort und Hauptthema."
-				},
-				{
-					"label": "2. Durchgang: Details",
-					"before": "On the second listen, jot down",
-					"after": ".",
-					"options": [
-						"times, numbers and key plans",
-						"whole paragraphs word for word",
-						"German translations of names"
-					],
-					"answer": "times, numbers and key plans",
-					"explanation": "Beim zweiten Hören sicherst du konkrete Zahlen, Zeiten und Fakten als Notiz."
-				},
-				{
-					"label": "Umgang mit Lücken",
-					"before": "If you miss one difficult word,",
-					"after": ".",
-					"options": [
-						"keep listening for context clues",
-						"stop immediately and give up",
-						"translate everything literally"
-					],
-					"answer": "keep listening for context clues",
-					"explanation": "Weiterhören und den Zusammenhang nutzen verhindert, dass der Faden reißt."
-				}
-			]
-		},
 		"listening": true,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Zuhören in zwei Durchgängen",
+			"frames": [
+				{
+					"icon": "phone",
+					"term": "main idea",
+					"label": "Hauptthema",
+					"text": "Achte auf Personen, Ort und Thema. Ben und Maya sprechen im erfundenen Telefonat über ihre Projekte. Überhöre unbekannte Einzelwörter."
+				},
+				{
+					"icon": "tree",
+					"term": "plant trees",
+					"label": "Bäume pflanzen",
+					"text": "Notiere beim zweiten Hören Details wie Anzahl, Uhrzeit und Pläne. Mayas Klub will zwölf Bäume am Teich pflanzen."
+				},
+				{
+					"icon": "rain",
+					"term": "rain on the window",
+					"label": "Regen am Fenster",
+					"text": "Geräusche und Bilder helfen dir, Ort und Stimmung zu verstehen. Regen am Fenster stützt Mayas Wetterbeschreibung."
+				}
+			],
+			"mark": {
+				"prompt": "Was notierst du für den Pflanztermin? Markiere Tag und Uhrzeit.",
+				"segments": [
+					"garden gloves",
+					"next Saturday",
+					"by the pond",
+					"9:30 a.m."
+				],
+				"targets": [
+					1,
+					3
+				],
+				"hint": "Such zwei Zeitangaben."
+			},
+			"talk": {
+				"question": "*What should we bring for our hands?*",
+				"answer": "Garden gloves.",
+				"wrong": [
+					"An empty mug.",
+					"Paper posters."
+				],
+				"tip": "Was schützt die Hände beim Pflanzen?",
+				"excerpt": "Everyone is bringing garden gloves and a reusable mug."
+			},
+			"find": {
+				"prompt": "Welches Geräusch hörst du am Fenster?",
+				"icon": "rain"
+			}
+		},
+		"quiz": {
+			"question": "Was plant Mayas Umweltklub für nächsten Samstag?",
+			"answer": "~Bäume am Parkteich pflanzen",
+			"wrong": [
+				"~Den Schulhof sauber machen",
+				"~Einen Spendenlauf organisieren"
+			],
+			"tip": "Achte darauf, was Maya über ihren Klub in Seattle erzählt.",
+			"excerpt": "Our school eco-club is going to plant twelve young trees by the park pond next Saturday morning!",
+			"explanation": "Maya erzählt von der Pflanzaktion in Seattle. Ben berichtet vom Spendenlauf in Edinburgh."
+		},
+		"practice": [
+			{
+				"question": "*They start at __ a.m.* (Uhrzeit mit Doppelpunkt)",
+				"answers": [
+					"9:30",
+					"09:30",
+					"nine thirty",
+					"half past nine"
+				],
+				"tip": "Hör auf Mayas Angabe zum Beginn.",
+				"excerpt": "At 9:30 a.m."
+			},
+			{
+				"question": "*They meet by the park __.* (Gewässer im Hörtext)",
+				"answers": [
+					"pond"
+				],
+				"tip": "Gesucht ist ein Teich.",
+				"excerpt": "We are going to plant trees by the park pond."
+			},
+			{
+				"question": "*Ben has made __.* (Plakate)",
+				"answers": [
+					"posters"
+				],
+				"tip": "Hör auf Bens Projekt in Schottland.",
+				"excerpt": "We've just finished making posters."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Drei Gruppen teilen die zwölf Bäume gleich auf. *How many trees per group?* (Zahl)",
+				"answers": [
+					"4",
+					"four"
+				],
+				"tip": "Verteile die Gesamtzahl auf drei Teams."
+			},
+			{
+				"question": "Was gehört trotz des Ortswechsels im Gespräch zusammen?",
+				"answer": "Seattle, trees and gloves",
+				"wrong": [
+					"Edinburgh, trees and apple juice",
+					"Seattle, posters for the charity run"
+				],
+				"tip": "Trenne Bens Vorhaben von Mayas Plan.",
+				"excerpt": "Ben in Edinburgh made posters. Maya in Seattle needs garden gloves."
+			}
+		]
 	},
 	{
 		"id": "e6-reading-techniques",
@@ -705,39 +922,12 @@
 			"lp",
 			"bbc-bitesize"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Du suchst im Text blitzschnell nur die Menge an Haferflocken (oats), ohne jeden Satz durchzulesen. Welche Lesetechnik wendest du an?",
-			"answer": "scanning (gezieltes Absuchen nach Zahlen und Schlüsselwörtern)",
-			"wrong": [
-				"extensive reading (gemütliches Durchlesen einer ganzen Buchgeschichte)",
-				"reading aloud (lautes Vorlesen vor der Klasse)"
-			],
-			"explanation": "Um eine bestimmte Zahl (150 g) oder ein Stichwort sofort zu finden, nutzt man scanning."
-		},
-		"takeaway": "skimming → Überblick/Hauptthema (reading for gist); scanning → gezielt Zahlen/Namen/Zeiten suchen; reading for detail → Arbeitsschritte und Bedingungen genau erfassen und markieren.",
-		"practice": [
-			{
-				"prompt": "Scan the text: How many grams of oats do you need? ___ g (Zahl)",
-				"answers": [
-					"150"
-				],
-				"feedback": "Unter Ingredients steht 150 g oats."
-			},
-			{
-				"prompt": "Read step 3 carefully: How many minutes do you wait before frying? ___ minutes (Zahl in Ziffern oder Wort)",
-				"answers": [
-					"10",
-					"ten"
-				],
-				"feedback": "Wait ten minutes before frying small spoonfuls."
-			}
-		],
+		"takeaway": "*skimming* → Überblick/Hauptthema (*reading for gist*); *scanning* → gezielt Zahlen/Namen/Zeiten suchen; *reading for detail* → Arbeitsschritte und Bedingungen genau erfassen und markieren.",
 		"tasks": {
 			"1": {
 				"language": "de",
 				"prompt": "Beantworte auf Deutsch in drei kurzen Sätzen: (1) Worum geht es im Aushang insgesamt (gist)? (2) Wann und wo findet der Workshop statt (scanning)? (3) Welche Alternative gibt es für jemanden ohne Kuhmilch (detail)?",
-				"model": "1. Der Aushang lädt zu einem Kochworkshop im Jugendzentrum Glasgow ein und zeigt ein Rezept für schottische Hafer-Pfannkuchen. 2. Er findet am Freitag, den 22. Mai, von 16:00 bis 18:15 Uhr in Kitchen B statt. 3. Kuhmilch kann durch Hafermilch (oat milk) ersetzt werden; außerdem sollte man eine Schürze mitbringen.",
+				"model": "1. Der Aushang lädt zu einem Kochworkshop im Jugendzentrum Glasgow ein und zeigt ein Rezept für schottische Hafer-Pfannkuchen. 2. Er findet am Freitag, den 22. Mai, von 16:00 bis 18:15 Uhr in Kitchen B statt. 3. Kuhmilch kann durch Hafermilch (oat milk) ersetzt werden; außerdem sollte man eine Schürze mitbringen.",
 				"criteria": [
 					"Ich trenne Hauptthema, gesuchte Fakten und Detailangabe sauber.",
 					"Uhrzeit, Datum und Raum stimmen genau.",
@@ -755,49 +945,116 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Hauptthema schnell erfassen",
-					"before": "Reading titles and first lines quickly for gist is",
-					"after": ".",
-					"options": [
-						"skimming",
-						"scanning",
-						"copying"
-					],
-					"answer": "skimming",
-					"explanation": "skimming überfliegt den Text für den Gesamteindruck (gist)."
-				},
-				{
-					"label": "Zahlen und Namen finden",
-					"before": "Searching quickly for '22 May' or '150 g' is",
-					"after": ".",
-					"options": [
-						"scanning",
-						"skimming",
-						"translating"
-					],
-					"answer": "scanning",
-					"explanation": "scanning sucht gezielt nach konkreten Daten, Namen oder Zahlen."
-				},
-				{
-					"label": "Genaue Schritte prüfen",
-					"before": "Checking every cooking step carefully is",
-					"after": ".",
-					"options": [
-						"reading for detail",
-						"skipping unknown lines",
-						"skimming"
-					],
-					"answer": "reading for detail",
-					"explanation": "Für exakte Anleitungen braucht man reading for detail."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Ein Rezept lesen",
+			"frames": [
+				{
+					"icon": "book",
+					"term": "skimming",
+					"label": "überfliegen",
+					"text": "Überfliege Titel und erste Zeilen. Beim *reading for gist* geht es um das Hauptthema, hier einen Kochkurs."
+				},
+				{
+					"icon": "search",
+					"term": "scanning",
+					"label": "gezielt suchen",
+					"text": "Suche gezielt Zahlen, Zeiten oder Namen. Die Zutat *oats* führt dich zur Menge 150 g."
+				},
+				{
+					"icon": "bowl",
+					"term": "reading for detail",
+					"label": "genau lesen",
+					"text": "Prüfe die Reihenfolge. Markiere Schlüsselwörter und notiere, dass der Teig vor dem Braten zehn Minuten ruht."
+				}
+			],
+			"mark": {
+				"prompt": "Welche beiden Angaben nennen Zutaten mit ihrer Menge?",
+				"segments": [
+					"Kitchen B",
+					"150 g oats",
+					"22 May",
+					"250 ml milk"
+				],
+				"targets": [
+					1,
+					3
+				],
+				"hint": "Markiere die zwei Einträge aus der Zutatenliste."
+			},
+			"talk": {
+				"question": "*What should I bring to protect my clothes?*",
+				"answer": "An apron.",
+				"wrong": [
+					"A teaspoon.",
+					"Some milk."
+				],
+				"tip": "Suche den Hinweis nach dem Rezept.",
+				"excerpt": "Note: Bring an apron!"
+			},
+			"find": {
+				"prompt": "Wie findest du schnell eine Uhrzeit?",
+				"icon": "search"
+			}
+		},
+		"quiz": {
+			"question": "Wie findest du nur das Datum möglichst schnell?",
+			"answer": "scanning",
+			"wrong": [
+				"reading aloud",
+				"extensive reading"
+			],
+			"tip": "Suche gezielt eine Zahl mit Monatsnamen.",
+			"explanation": "Beim *scanning* suchst du eine bestimmte Angabe, etwa eine Zahl."
+		},
+		"practice": [
+			{
+				"question": "*We need __ ml of milk.* (Ziffern)",
+				"answers": [
+					"250"
+				],
+				"tip": "Suche die Einheit für Flüssigkeit.",
+				"excerpt": "150 g oats, 1 egg, 250 ml milk."
+			},
+			{
+				"question": "*Wait __ minutes.* (Zahl)",
+				"answers": [
+					"10",
+					"ten"
+				],
+				"tip": "Lies den Schritt vor dem Braten.",
+				"excerpt": "Wait ten minutes before frying."
+			},
+			{
+				"question": "*Kitchen __* (Buchstabe des Raums)",
+				"answers": [
+					"B"
+				],
+				"tip": "Suche hinter der Uhrzeit.",
+				"excerpt": "Room: Kitchen B."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Du ersetzt die Milch wie im Rezept erlaubt. Was bleibt gleich?",
+				"answer": "The waiting time before frying.",
+				"wrong": [
+					"The milk still comes from a cow.",
+					"The milk is removed without a substitute."
+				],
+				"tip": "Lies den Hinweis zur Hafermilch.",
+				"excerpt": "Milk can be replaced by oat milk."
+			},
+			{
+				"question": "*Fry for two minutes each side.* Wie lange braucht ein Pfannkuchen für beide Seiten in Minuten? (Zahl)",
+				"answers": [
+					"4",
+					"four"
+				],
+				"tip": "Berücksichtige beide Seiten."
+			}
+		]
 	},
 	{
 		"id": "e6-text-types",
@@ -820,33 +1077,7 @@
 			"lp",
 			"bbc-bitesize"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Woran erkennst du bei Auszug B ('1. Fold … 2. Draw … 3. Label …') sofort Textsorte und Textabsicht?",
-			"answer": "Nummerierte Schritte und Imperative zeigen eine Anleitung (instruction), die genau erklärt, wie etwas Schritt für Schritt hergestellt wird.",
-			"wrong": [
-				"Die Imperative zeigen ein persönliches Tagebuch über Gefühle.",
-				"Es ist ein Gedicht, weil drei Sätze untereinander stehen."
-			],
-			"explanation": "Nummerierte Arbeitsschritte im Imperativ sind das typische Merkmal einer Anleitung oder eines Rezepts."
-		},
 		"takeaway": "Aufbau verrät die Textabsicht: Geschichten nennen Figuren/Ort/Zeit/Handlung; Anleitungen nutzen nummerierte Imperative; Plakate heben Ort/Zeit/Einladung hervor; Comics nutzen Panels und Sprechblasen; Gedichte/Songs nutzen Strophen und Reime.",
-		"practice": [
-			{
-				"prompt": "In extract C, where does Emma find the old ticket? In a library book in ___ (Stadt)",
-				"answers": [
-					"York"
-				],
-				"feedback": "Der Handlungsort (where) ist York."
-			},
-			{
-				"prompt": "In extract A, which word rhymes with 'shines'? ___ (Reimwort aus Zeile 2)",
-				"answers": [
-					"lines"
-				],
-				"feedback": "shines und lines bilden ein Reimpaar."
-			}
-		],
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -869,49 +1100,114 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Merkmal von Comics",
-					"before": "A comic tells a story with drawings and",
-					"after": ".",
-					"options": [
-						"speech bubbles",
-						"numbered recipes",
-						"bus timetables"
-					],
-					"answer": "speech bubbles",
-					"explanation": "Sprechblasen (speech bubbles) und Bildfelder (panels) prägen Comics."
-				},
-				{
-					"label": "Merkmal einer Anleitung",
-					"before": "Step-by-step instructions usually begin with",
-					"after": ".",
-					"options": [
-						"imperatives (e.g. Fold, Mix)",
-						"rhyming lines",
-						"past progressive forms"
-					],
-					"answer": "imperatives (e.g. Fold, Mix)",
-					"explanation": "Anleitungen nutzen klare Befehlsformen (Imperative)."
-				},
-				{
-					"label": "W-Fragen in Geschichten",
-					"before": "To understand a story's opening, check",
-					"after": ".",
-					"options": [
-						"who, where, when and what",
-						"only the page numbers",
-						"only the last word"
-					],
-					"answer": "who, where, when and what",
-					"explanation": "Personen, Ort, Zeit und Handlung erschließen den Kern einer Geschichte."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Textspuren",
+			"frames": [
+				{
+					"icon": "pencil",
+					"term": "instructions",
+					"label": "Anleitung",
+					"text": "Nummerierte Schritte mit Befehlen wie *Fold, Mix, Wait* leiten dich an. Ein Plakat lädt ein und nennt Anlass, Ort und Zeit."
+				},
+				{
+					"icon": "book",
+					"term": "story",
+					"label": "Erzählung",
+					"text": "Frage bei Geschichten *Who? Where? When? What happens?* So findest du Figuren, Ort, Zeit und Handlung."
+				},
+				{
+					"icon": "chat",
+					"term": "speech bubble",
+					"label": "Sprechblase",
+					"text": "Ein Comic nutzt Bildfelder und Sprechblasen. Gedichte und Lieder erkennst du oft an Strophen und Reimen wie *shines* und *lines*."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Aufforderungen.",
+				"segments": [
+					"Fold the paper.",
+					"The paper is blue.",
+					"Draw a map.",
+					"York is a city."
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Ein Befehl beginnt hier mit der Grundform."
+			},
+			"talk": {
+				"question": "*Where did Emma find the ticket?*",
+				"answer": "Inside a library book.",
+				"wrong": [
+					"Under a train seat.",
+					"In a school bag."
+				],
+				"tip": "Denk an die Geschichte in York.",
+				"excerpt": "Emma found an old train ticket inside a library book in York."
+			},
+			"find": {
+				"prompt": "Wo steht, was eine Comicfigur sagt?",
+				"icon": "chat"
+			}
+		},
+		"quiz": {
+			"question": "Was ist *1. Fold … 2. Draw … 3. Label …*?",
+			"answer": "~Eine Bastelanleitung",
+			"wrong": [
+				"~Eine Erzählung",
+				"~Eine Einladung zum Fest"
+			],
+			"tip": "Was sollen Lesende tun?",
+			"explanation": "Nummerierte Schritte und Aufforderungen zeigen dir die Reihenfolge beim Basteln."
+		},
+		"practice": [
+			{
+				"question": "*Emma found the ticket in __.* (Stadt im Text)",
+				"answers": [
+					"York"
+				],
+				"tip": "Der letzte Ortsname hilft.",
+				"excerpt": "Emma found a ticket in a library book in York."
+			},
+			{
+				"question": "*Shines* (Reimwort aus dem Auszug)",
+				"answers": [
+					"lines"
+				],
+				"tip": "Lies die Enden der beiden Anfangszeilen.",
+				"excerpt": "Across the hills the morning shines, we walk along the coastal lines."
+			},
+			{
+				"question": "*Speech __* (Blasen, Plural)",
+				"answers": [
+					"bubbles"
+				],
+				"tip": "Dort steht im Comic der Dialog."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*Join our book fair! Friday at four.* Welche wichtige Angabe fehlt für Besucher?",
+				"answer": "The place",
+				"wrong": [
+					"The day of the week",
+					"The event itself"
+				],
+				"tip": "Prüfe Ort, Zeit und Anlass einzeln."
+			},
+			{
+				"question": "*At seven Emma found a ticket in York.* Welche Zuordnung stimmt?",
+				"answer": "When – at seven, what – found a ticket",
+				"wrong": [
+					"Where – at seven, when – in York",
+					"Who – a ticket, where – Emma"
+				],
+				"tip": "Unterscheide Zeit, Handlung und Person."
+			}
+		]
 	},
 	{
 		"id": "e6-class-reader",
@@ -926,7 +1222,7 @@
 		],
 		"paragraphs": [
 			"In der 6. Klasse liest du eine einfache englische Ganzschrift (a class reader), zum Beispiel eine spannende Detektiv-, Tier- oder Abenteuergeschichte. Anders als bei einer kurzen Grammatikübung geht es beim extensiven Lesen (extensive reading) darum, im Lesefluss zu bleiben und die Handlung Kapitel für Kapitel zu genießen.",
-			"Beispielstrategie: Wenn in dem Satz „The lantern flickered beside the dusty wooden chest“ das Wort flickered oder dusty neu ist, bleibst du nicht hängen! Du erkennst schon aus lantern (Laterne), beside und wooden chest (Holzkiste), dass ein Licht neben einer alten Kiste leuchtet — das reicht völlig für das Verstehen der Handlung. Nur Schlüsselwörter, die mehrmals vorkommen und für die Szene wichtig sind, schlägst du nach. Das Lesen einer vollständigen Ganzschrift übernimmst du mit einem echten Buch oder E-Reader außerhalb dieser App."
+			"Beispielstrategie: Wenn in dem Satz „*The lantern flickered beside the dusty wooden chest*“ das Wort flickered oder dusty neu ist, bleibst du nicht hängen! Du erkennst schon aus lantern (Laterne), beside und wooden chest (Holzkiste), dass ein Licht neben einer alten Kiste leuchtet — das reicht völlig für das Verstehen der Handlung. Nur Schlüsselwörter, die mehrmals vorkommen und für die Szene wichtig sind, schlägst du nach. Das Lesen einer vollständigen Ganzschrift übernimmst du mit einem echten Buch oder E-Reader außerhalb dieser App."
 		],
 		"material": "Chapter 1 Excerpt · The Secret of Beacon Hill (Original Reader Sample)\nRain tapped quietly against the attic window. Twelve-year-old Clara held her pocket torch and looked around the narrow room. Behind a pile of old sea charts sat a small brass compass with an engraved date: 1924. Clara wiped the dust off the glass and smiled — this clue might explain why her grandfather had kept the attic key in an envelope marked 'For a brave explorer'.",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Auszug aus einer fiktiven Ganzschrift zum extensiven Lesen",
@@ -935,33 +1231,7 @@
 			"lp",
 			"bbc-bitesize"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Was ist beim extensiven Lesen einer einfachen englischen Ganzschrift richtig, wenn dir ein einzelnes unbekanntes Adjektiv (z. B. 'brass') begegnet?",
-			"answer": "Man überliest das Einzelwort zunächst, erschließt den Zusammenhang aus dem Kontext (small … compass) und liest flüssig weiter.",
-			"wrong": [
-				"Man bricht das Kapitel ab und schlägt jedes einzelne Adjektiv vor dem Weiterlesen nach.",
-				"Man übersetzt jeden Satz wörtlich ins Deutsche ins Heft."
-			],
-			"explanation": "Elementares extensives Lesen hält den Lesefluss aufrecht, überliest unwichtige Einzelwörter und stützt sich auf Schlüsselwörter und Kontext."
-		},
 		"takeaway": "Beim extensiven Lesen einer Ganzschrift zählt die Gesamthandlung: Einzelne unbekannte Wörter überlesen, aus dem Zusammenhang erschließen, nur wichtige Schlüsselwörter nachschlagen und Kapitelergebnisse im Lesetagebuch festhalten.",
-		"practice": [
-			{
-				"prompt": "Look at the excerpt: What object does Clara find behind the sea charts? A small ___ (Gegenstand)",
-				"answers": [
-					"compass"
-				],
-				"feedback": "Auch ohne 'brass' zu kennen, versteht man den wichtigen Fund: a small compass."
-			},
-			{
-				"prompt": "Which year is written on the compass? ___ (Jahreszahl)",
-				"answers": [
-					"1924"
-				],
-				"feedback": "Auf dem Kompass steht das Jahr 1924."
-			}
-		],
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -975,7 +1245,7 @@
 			},
 			"2": {
 				"language": "de",
-				"prompt": "Erkläre auf Deutsch einem Mitschüler, der bei dem Kapitelauszug über die Wörter 'brass' und 'engraved' stolpert, warum er beide zunächst überlesen darf und wie er den Satz trotzdem sicher versteht.",
+				"prompt": "Erkläre auf Deutsch einem Mitschüler, der bei dem Kapitelauszug über die Wörter ‘*brass*’ und ‘*engraved*’ stolpert, warum er beide zunächst überlesen darf und wie er den Satz trotzdem sicher versteht.",
 				"model": "Man muss 'brass' und 'engraved' hier nicht sofort nachschlagen: Man kennt 'small compass' (kleiner Kompass) und sieht den Doppelpunkt vor '1924', also steht die Jahreszahl direkt auf dem Kompass eingraviert bzw. darauf. So versteht man sofort das wichtige Rätsel der Geschichte, ohne beim Lesen stecken zu bleiben.",
 				"criteria": [
 					"Ich wende die Strategie des Überlesens einzelner unbekannter Wörter an.",
@@ -984,49 +1254,116 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Unbekanntes Einzelwort",
-					"before": "If one descriptive word is new, you can",
-					"after": "and keep reading.",
-					"options": [
-						"skip it at first",
-						"stop reading the book",
-						"memorise the whole dictionary"
-					],
-					"answer": "skip it at first",
-					"explanation": "Beim extensiven Lesen überliest man unwichtige Einzelwörter zunächst."
-				},
-				{
-					"label": "Kontext nutzen",
-					"before": "Words next to the unknown word (e.g. 'small ... compass: 1924') give",
-					"after": ".",
-					"options": [
-						"context clues",
-						"punctuation errors",
-						"grammar mistakes"
-					],
-					"answer": "context clues",
-					"explanation": "Umgebungswörter und Zahlen liefern klare Kontext-Hinweise."
-				},
-				{
-					"label": "Lesetagebuch führen",
-					"before": "After each chapter, note",
-					"after": "in two or three lines.",
-					"options": [
-						"main events and characters",
-						"every comma on the page",
-						"only the page numbers"
-					],
-					"answer": "main events and characters",
-					"explanation": "Knappe Notizen zu Figuren und Haupthandlung sichern das Kapitelverständnis."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Claras Fund",
+			"frames": [
+				{
+					"icon": "book",
+					"term": "keep reading",
+					"label": "weiterlesen",
+					"text": "Lies die Ganzschrift für die Handlung. Wenn nur *brass* in *a small brass compass* neu ist, lies erst weiter."
+				},
+				{
+					"icon": "compass",
+					"term": "context clues",
+					"label": "Hinweise im Umfeld",
+					"text": "Alte Seekarten und der Kompass helfen beim Erschließen. Schlage wiederkehrende Schlüsselwörter nach, wenn sie die Handlung blockieren."
+				},
+				{
+					"icon": "pencil",
+					"term": "reading log",
+					"label": "Lesetagebuch",
+					"text": "Notiere nach jedem Kapitel Figuren, Ort, wichtigstes Ereignis und eine Vermutung zum nächsten Kapitel. Lies das ganze Buch im Unterricht."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Hinweise auf Seefahrt.",
+				"segments": [
+					"attic window",
+					"sea charts",
+					"compass",
+					"envelope"
+				],
+				"targets": [
+					1,
+					2
+				],
+				"hint": "Womit finden Reisende den Weg auf See?"
+			},
+			"talk": {
+				"question": "*Where is Clara in this chapter?*",
+				"answer": "In the attic.",
+				"wrong": [
+					"On a ship.",
+					"In the garden."
+				],
+				"tip": "Denk an den Raum unter dem Dach.",
+				"excerpt": "Rain tapped quietly against the attic window. Clara looked around the room."
+			},
+			"find": {
+				"prompt": "Welcher Fund gibt Clara Rätsel auf?",
+				"icon": "compass"
+			}
+		},
+		"quiz": {
+			"question": "Ein einzelnes unwichtiges Wort ist neu. Was hilft dem Lesefluss?",
+			"answer": "~Erst den Kontext nutzen und weiterlesen",
+			"wrong": [
+				"~Jeden Satz übersetzen",
+				"~Das Kapitel abbrechen"
+			],
+			"tip": "Achte auf den Verlauf der Handlung.",
+			"explanation": "Der Zusammenhang hilft dir oft weiter. Schlage gezielt nach, wenn dir etwas Wichtiges fehlt."
+		},
+		"practice": [
+			{
+				"question": "*Clara finds a __.* (Navigationsgerät)",
+				"answers": [
+					"compass"
+				],
+				"tip": "Die Nadel zeigt die Richtung.",
+				"excerpt": "Behind a pile of old sea charts sat a small brass compass."
+			},
+			{
+				"question": "*The engraved year is __.* (Ziffern)",
+				"answers": [
+					"1924"
+				],
+				"tip": "Suche die Zahl im Auszug.",
+				"excerpt": "A small brass compass with an engraved date: 1924."
+			},
+			{
+				"question": "*The attic __ was in an envelope.* (Schlüssel)",
+				"answers": [
+					"key"
+				],
+				"tip": "Damit öffnet Clara die Tür.",
+				"excerpt": "Grandfather kept the attic key in an envelope."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Welche Notiz trennt Beobachtung und Vermutung?",
+				"answer": "A date is on the compass. It may be a clue.",
+				"wrong": [
+					"The date proves Clara sailed in that year.",
+					"Clara knows exactly what the date means."
+				],
+				"tip": "Was liest Clara tatsächlich auf dem Gegenstand?",
+				"excerpt": "Clara smiled. This clue might explain the hidden key."
+			},
+			{
+				"question": "*Compass* erscheint mehrmals. Ohne das Wort verstehst du den Fund nicht. Was tust du?",
+				"answer": "~Das Schlüsselwort gezielt nachschlagen.",
+				"wrong": [
+					"~Alle unbekannten Wörter des Buchs abschreiben.",
+					"~Den Fund aus dem Lesetagebuch weglassen."
+				],
+				"tip": "Hier hängt die Handlung vom Gegenstand ab."
+			}
+		]
 	},
 	{
 		"id": "e6-writing-linking",
@@ -1041,7 +1378,7 @@
 		],
 		"paragraphs": [
 			"Wenn du über ein Urlaubserlebnis schreibst oder eine Bildergeschichte (picture story) kommentierst, wirken kurze Einzelsätze ohne Verbindung schnell abgehackt. In Klasse 6 verbindest du Handlungsschritte durch zeitliche und logische Bindewörter (linking words): before (bevor/vorher), after (nachdem/danach), next (als Nächstes), then (dann) und so (deshalb/also).",
-			"Beispiel an der Bildergeschichte im Workshop: „Before the trip, Leo packs his bag and checks the timetable app. Then at the station, he realises the train has just left! So next they buy two new tickets for 10:15.“ Achte zusätzlich auf die richtige Rechtschreibung, Satzzeichen bei wörtlicher Rede sowie bei Briefen/E-Mails auf Anrede und Schluss."
+			"Beispiel an der Bildergeschichte bei „Zeigen“: „*Before the trip, Leo packs his bag and checks the timetable app. Then at the station, he realises the train has just left! So next they buy two new tickets for 10:15.*“ Achte zusätzlich auf die richtige Rechtschreibung, Satzzeichen bei wörtlicher Rede sowie bei Briefen/E-Mails auf Anrede und Schluss."
 		],
 		"material": "Holiday Story Model · A Rainy Boat Trip\nDear Sam,\nHow are you? Last weekend my family visited Lake Windermere. Before we got on the boat, we bought warm tea and checked the sky. Next, the boat crossed the lake, and we saw green hills everywhere. Then dark clouds arrived, so we sat inside and played cards! After the rain stopped, we saw a bright rainbow over the water.\nWrite soon!\nBest wishes, Mia",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Urlaubsbericht und dreiteilige Bildergeschichte",
@@ -1050,37 +1387,11 @@
 			"lp",
 			"bbc-bitesize"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Look at Panel 2 and Panel 3 of the comic strip: 'The 10:00 train has just left, ___ they buy tickets for 10:15.' Which linking word shows the result?",
-			"answer": "so",
-			"wrong": [
-				"before",
-				"while"
-			],
-			"explanation": "so leitet die Folge/Lösung ein (deshalb kaufen sie neue Tickets)."
-		},
-		"takeaway": "linking words gliedern Geschichten und Berichte: before (vorher/bevor), after (nachher/nachdem), next (als Nächstes), then (dann), so (deshalb/also). Prüfe am Ende immer Rechtschreibung und Zeitformen.",
-		"practice": [
-			{
-				"prompt": "___ we got on the boat, we checked the sky. (Bindewort: bevor)",
-				"answers": [
-					"Before"
-				],
-				"feedback": "Before drückt aus, was zeitlich vorher geschah."
-			},
-			{
-				"prompt": "Dark clouds arrived, ___ we sat inside the boat. (Bindewort: deshalb)",
-				"answers": [
-					"so"
-				],
-				"feedback": "so verbindet Ursache und Folge (deshalb)."
-			}
-		],
+		"takeaway": "*linking words* gliedern Geschichten und Berichte: *before* (vorher/bevor), *after* (nachher/nachdem), *next* (als Nächstes), *then* (dann), *so* (deshalb/also). Prüfe am Ende immer Rechtschreibung und Zeitformen.",
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Look at the 3-panel comic strip above and write a short commented picture story (5–6 sentences) telling what happens from morning until the next train. Use 'before', 'then' and 'so'.",
+				"prompt": "Look at the 3-panel comic strip and write a short commented picture story (5–6 sentences) telling what happens from morning until the next train. Use 'before', 'then' and 'so'.",
 				"model": "Before the trip starts, Leo packs his backpack carefully and checks the departure time in his app. He feels excited about his day out! Then he and his friend arrive at the station, and they see the train leaving the platform. Leo shouts, 'Oh no, the train has just left!' So they stay calm and buy two new tickets for 10:15 instead.",
 				"criteria": [
 					"Alle drei Bildfelder der Geschichte werden beschrieben.",
@@ -1099,49 +1410,113 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "comic-frame",
-			"goals": [
-				{
-					"label": "Panel 1: Vorbereitung",
-					"before": "",
-					"after": "the trip, Leo packs his bag.",
-					"options": [
-						"Before",
-						"So",
-						"After"
-					],
-					"answer": "Before",
-					"explanation": "Das Packen passiert zeitlich vor der Fahrt: Before the trip …"
-				},
-				{
-					"label": "Panel 2: Nächster Moment",
-					"before": "",
-					"after": "at the station, the train pulls away!",
-					"options": [
-						"Then",
-						"Before",
-						"So"
-					],
-					"answer": "Then",
-					"explanation": "Then führt die Handlung zum Bahnhof weiter."
-				},
-				{
-					"label": "Panel 3: Folge",
-					"before": "They missed the 10:00 train,",
-					"after": "they buy tickets for 10:15.",
-					"options": [
-						"so",
-						"before",
-						"after"
-					],
-					"answer": "so",
-					"explanation": "so leitet das Ergebnis / die Lösung ein."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Zug verpasst",
+			"frames": [
+				{
+					"icon": "bag",
+					"term": "before",
+					"label": "bevor",
+					"text": "*Before Leo leaves, he packs his bag.* Achte auf die Reihenfolge. *After* bedeutet nachdem."
+				},
+				{
+					"icon": "train",
+					"term": "then",
+					"label": "dann",
+					"text": "*Next, he runs to the station. Then the train leaves.* *Next* und *then* verbinden die Bilder zeitlich."
+				},
+				{
+					"icon": "ticket",
+					"term": "so",
+					"label": "deshalb",
+					"text": "*They miss the train, so they buy new tickets.* Prüfe Zeitform, Schreibung und Satzzeichen. Bei E-Mails gehören Anrede und Schluss dazu."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die beiden Bindewörter.",
+				"segments": [
+					"Before",
+					"we left,",
+					"we packed.",
+					"Then",
+					"we ran."
+				],
+				"targets": [
+					0,
+					3
+				],
+				"hint": "Suche „bevor“ und „dann“."
+			},
+			"talk": {
+				"question": "*Why do they buy new tickets?*",
+				"answer": "They missed the train.",
+				"wrong": [
+					"They caught the train.",
+					"They stayed at home."
+				],
+				"tip": "Schau auf die Abfahrt.",
+				"excerpt": "Leo and his friend reach the station just as the train pulls away."
+			},
+			"find": {
+				"prompt": "Welches Wort erklärt die Folge?",
+				"icon": "ticket"
+			}
+		},
+		"quiz": {
+			"question": "Welches Wort zeigt eine Folge?",
+			"answer": "so",
+			"wrong": [
+				"before",
+				"while"
+			],
+			"tip": "Gesucht ist „deshalb“.",
+			"explanation": "Mit *so* führst du das Ergebnis ein. *Before* und *while* ordnen zeitlich."
+		},
+		"practice": [
+			{
+				"question": "*__ we left, we packed.* (bevor)",
+				"answers": [
+					"before"
+				],
+				"tip": "Das Packen passiert zuerst."
+			},
+			{
+				"question": "*__ lunch we ran.* (nach)",
+				"answers": [
+					"after"
+				],
+				"tip": "Das Essen ist vorbei."
+			},
+			{
+				"question": "*__ we sat down.* (dann, vier Buchstaben)",
+				"answers": [
+					"then"
+				],
+				"tip": "Gesucht ist das Wort mit *th*."
+			}
+		],
+		"bonus": [
+			{
+				"question": "*After we packed, we left.* Welche Fassung sagt dasselbe?",
+				"answer": "We packed before we left.",
+				"wrong": [
+					"We left before we packed.",
+					"We packed after we left."
+				],
+				"tip": "Verfolge die beiden Handlungen getrennt."
+			},
+			{
+				"question": "Ein Bericht von gestern. Welche Fassung bleibt in der Zeit und erklärt die Folge?",
+				"answer": "We missed the train, so we walked.",
+				"wrong": [
+					"We miss the train, so we walked.",
+					"We walked before we missed the train."
+				],
+				"tip": "Prüfe beide Verben und die Richtung der Folge."
+			}
+		]
 	},
 	{
 		"id": "e6-creative-dialogue",
@@ -1166,33 +1541,7 @@
 			"lp",
 			"bbc-le"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Wie unterstützt du beim kurzen englischen Vortrag (short talk) das möglichst freie Sprechen am besten?",
-			"answer": "Mit einer übersichtlichen Stichwortkarte (key words) statt abgelesener voller Absätze sowie Blickkontakt und deutlicher Intonation.",
-			"wrong": [
-				"Man schreibt jede einzelne Silbe aus und liest sie möglichst schnell vom Blatt ab.",
-				"Man benutzt gar keine Notizen und hofft, dass einem unterwegs etwas einfällt."
-			],
-			"explanation": "Knappe Notizen (cue cards) geben Sicherheit für den Aufbau, ohne zum starren Ablesen zu verleiten."
-		},
-		"takeaway": "Beim Vortragen zählen Mimik, Gestik und Intonation. Für einen short talk genügen Notizkarten mit 4 Teilen: Begrüßung/Thema, Kernfakten, eigener Eindruck, Schluss/Dank.",
-		"practice": [
-			{
-				"prompt": "Open your short talk: Hello everyone! ___ I'd like to talk about Cornwall. (Zeitwort: heute)",
-				"answers": [
-					"Today"
-				],
-				"feedback": "Today I'd like to talk about … ist ein klarer Einstieg für einen short talk."
-			},
-			{
-				"prompt": "Finish your rhyme to match 'bay': We laughed all ___. (Reimwort)",
-				"answers": [
-					"day"
-				],
-				"feedback": "bay und day reimen sich."
-			}
-		],
+		"takeaway": "Beim Vortragen zählen Mimik, Gestik und Intonation. Für einen *short talk* genügen Notizkarten mit 4 Teilen: Begrüßung/Thema, Kernfakten, eigener Eindruck, Schluss/Dank.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -1215,49 +1564,112 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Einstieg im short talk",
-					"before": "Step 1 (Greeting & topic):",
-					"after": "",
-					"options": [
-						"Hello everyone, today I'd like to talk about...",
-						"Thank you for listening, goodbye!",
-						"Wait, what page are we on?"
-					],
-					"answer": "Hello everyone, today I'd like to talk about...",
-					"explanation": "So eröffnest du deinen Kurzvortrag freundlich und klar."
-				},
-				{
-					"label": "Freies Sprechen stützen",
-					"before": "Step 2 (During the talk, look at):",
-					"after": "",
-					"options": [
-						"short key words on a cue card",
-						"three pages of tiny handwritten text",
-						"the floor behind your desk"
-					],
-					"answer": "short key words on a cue card",
-					"explanation": "Knappe Stichwörter stützen das freie Sprechen."
-				},
-				{
-					"label": "Ausdruck beim Dialog",
-					"before": "Step 3 (When acting out a dialogue, use):",
-					"after": "",
-					"options": [
-						"clear intonation, gestures and eye contact",
-						"a flat monotone whisper",
-						"German translations after every word"
-					],
-					"answer": "clear intonation, gestures and eye contact",
-					"explanation": "Intonation, Gestik und Blickkontakt machen Dialoge lebendig."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": true
+		"speaking": true,
+		"studio": {
+			"topic": "Kurzvortrag",
+			"frames": [
+				{
+					"icon": "chat",
+					"term": "greeting",
+					"label": "Begrüßung",
+					"text": "Starte mit Begrüßung und Thema. *Hello everyone! Today I'd like to talk about Cornwall.*"
+				},
+				{
+					"icon": "pencil",
+					"term": "cue card",
+					"label": "Stichwortkarte",
+					"text": "Notiere zwei bis drei Fakten in Stichwörtern. Sprich frei. Zeige Gefühle mit Mimik, Gestik und Stimmführung."
+				},
+				{
+					"icon": "wave",
+					"term": "impression",
+					"label": "Eindruck",
+					"text": "Teile einen Eindruck wie *I loved the waves.* Beende den Vortrag mit einem Dank. Reime wie *bay* und *day* helfen beim Vortragen."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere zwei knappe Stichpunkte für die Karte.",
+				"segments": [
+					"sandy beaches",
+					"I loved every single beach.",
+					"fishing villages",
+					"We walked past the boats."
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Suche Wortgruppen ohne vollständigen Satz."
+			},
+			"talk": {
+				"question": "*What impressed you most?* Beschreibe dein Gefühl.",
+				"answer": "I felt amazed by the waves.",
+				"wrong": [
+					"The bus left at nine.",
+					"My talk has four parts."
+				],
+				"tip": "Du sollst einen Eindruck schildern."
+			},
+			"find": {
+				"prompt": "Was hilft dir beim freien Vortragen?",
+				"icon": "pencil"
+			}
+		},
+		"quiz": {
+			"question": "Was hilft beim freien Sprechen?",
+			"answer": "~Eine Karte mit Stichwörtern",
+			"wrong": [
+				"~Ein Text zum Ablesen",
+				"~Lange ausformulierte Absätze"
+			],
+			"tip": "Du möchtest ins Publikum schauen.",
+			"explanation": "Stichwörter erinnern dich an die Reihenfolge und lassen dir den Blick ins Publikum frei."
+		},
+		"practice": [
+			{
+				"question": "*__ everyone!* (Begrüßung im Muster)",
+				"answers": [
+					"Hello"
+				],
+				"tip": "Suche den Anfang des Vortrags.",
+				"excerpt": "Hello everyone! Today I’d like to talk about Cornwall."
+			},
+			{
+				"question": "*We laughed all __.* (Tag, Reim auf *bay*)",
+				"answers": [
+					"day"
+				],
+				"tip": "Die Dauer ist ein ganzer Tag."
+			},
+			{
+				"question": "*Thank you for __.* (Verb *listen* ergänzen)",
+				"answers": [
+					"listening"
+				],
+				"tip": "Nach *for* steht hier die Tätigkeitsform."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Ordne den Schluss nach den Fakten.",
+				"answer": "My impression, then thanks.",
+				"wrong": [
+					"My greeting, then the topic.",
+					"Thanks, then the first fact."
+				],
+				"tip": "Was kommt kurz vor der Verabschiedung?"
+			},
+			{
+				"question": "*Wow, those waves!* Was zeigt Staunen in einem Dialog?",
+				"answer": "~Augen öffnen, aufs Meer zeigen, Stimme heben.",
+				"wrong": [
+					"~Ins Heft sehen und gleichförmig ablesen.",
+					"~Die Hände verstecken und müde flüstern."
+				],
+				"tip": "Verbinde Gesicht, Bewegung und Stimme."
+			}
+		]
 	},
 	{
 		"id": "e6-vocab-strategies",
@@ -1272,42 +1684,16 @@
 		],
 		"paragraphs": [
 			"Einzelne Vokabelpaare wie „trip — Ausflug“ vergisst man schnell wieder. Viel besser bleiben Wörter im Gedächtnis, wenn du sie nach zwei Ordnungsprinzipien verknüpfst: Ein Wortfeld (word field) sammelt thematisch passende Wörter und Wendungen rund um ein Thema (z. B. Travelling: ticket, platform, ferry, luggage, delay, to arrive, to miss a train). Eine Wortfamilie (word family) sammelt Wörter mit demselben Wortstamm über verschiedene Wortarten hinweg: help (Nomen/Verb) – helpful (Adjektiv) – helpless (Adjektiv) – helpfully.",
-			"Beispiel für dein Vokabellernen: Notiere neue Wörter gleich in einem eigenen kleinen Beispielsatz („I missed the bus, so I went on foot“), ordne sie in Gedanken einem Bild oder einer Karte zu und übe kurze Umschreibungen („It's another word for …“, „It's the opposite of …“). Auch Internationalismen (computer, festival, hotel) und Sprachvergleiche mit Deutsch oder anderen Familiensprachen helfen beim Erschließen."
+			"Beispiel für dein Vokabellernen: Notiere neue Wörter gleich in einem eigenen kleinen Beispielsatz („*I missed the bus, so I went on foot*“), ordne sie in Gedanken einem Bild oder einer Karte zu und übe kurze Umschreibungen („It's another word for …“, „It's the opposite of …“). Auch Internationalismen (computer, festival, hotel) und Sprachvergleiche mit Deutsch oder anderen Familiensprachen helfen beim Erschließen."
 		],
-		"material": "Notebook Page · Word Field 'Weather' & Word Family 'Care':\n• Word field Weather: storm, cloud, cloudy, lightning, forecast, temperature, freezing, mild, raincoat.\n• Word family Care: care (noun/verb) → careful (adj.) → careless (adj.) → carefully.\n• Context sentence: “Always be careful when cycling in stormy weather.”\n• Paraphrase check: “'Freezing' is another word for 'very cold', and 'mild' is the opposite of 'freezing'.”",
+		"material": "Notebook Page · Word Field 'Weather' & Word Family 'Care':\n• Word field Weather: storm, cloud, cloudy, lightning, forecast, temperature, freezing, mild, raincoat.\n• Word family Care: care (noun/verb) → careful (adj.) → careless (adj.) → carefully.\n• Context sentence: “Always be careful when cycling in stormy weather.”\n• Paraphrase check: “'Freezing' is another word for 'very cold', and 'hot' is the opposite of 'cold'.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Lernseite zu Wortfeldern und Wortfamilien",
 		"materialLanguage": "en",
 		"sourceIds": [
 			"lp",
 			"cambridge"
 		],
-		"quiz": {
-			"optionLanguage": "de",
-			"question": "Was unterscheidet eine Wortfamilie (word family) von einem Wortfeld (word field)?",
-			"answer": "Eine Wortfamilie gehört zum selben Wortstamm (z. B. help, helpful, helpless), ein Wortfeld zu einem gemeinsamen Thema (z. B. rain, cloud, forecast, umbrella).",
-			"wrong": [
-				"Eine Wortfamilie besteht nur aus Verben, ein Wortfeld nur aus Präpositionen.",
-				"Beide Wörter bedeuten genau dasselbe und unterscheiden sich nicht."
-			],
-			"explanation": "Wortfamilie = gleicher Stamm über verschiedene Wortarten; Wortfeld = thematisch zusammengehörige Wörter."
-		},
-		"takeaway": "Wortschatz verankern: (1) Wortfelder nach Thema sammeln, (2) Wortfamilien nach Stamm bilden, (3) Vokabeln im eigenen Beispielsatz notieren, (4) mit Umschreibungen (synonym / opposite) aktivieren.",
-		"practice": [
-			{
-				"prompt": "Add one adjective from the same word family as 'care' (meaning unachtsam): ___",
-				"answers": [
-					"careless"
-				],
-				"feedback": "careless gehört zur Wortfamilie care."
-			},
-			{
-				"prompt": "Find the word in the Weather word field that means 'Vorhersage': ___ (englisches Wort aus dem Wortfeld)",
-				"answers": [
-					"forecast"
-				],
-				"feedback": "weather forecast bedeutet Wettervorhersage."
-			}
-		],
+		"takeaway": "Wortschatz verankern: (1) Wortfelder nach Thema sammeln, (2) Wortfamilien nach Stamm bilden, (3) Vokabeln im eigenen Beispielsatz notieren, (4) mit Umschreibungen (*synonym / opposite*) aktivieren.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -1330,49 +1716,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Wortfeld ergänzen",
-					"before": "Word field 'Media': smartphone, message, password,",
-					"after": ".",
-					"options": [
-						"website",
-						"umbrella",
-						"pumpkin"
-					],
-					"answer": "website",
-					"explanation": "website gehört inhaltlich ins Wortfeld Media."
-				},
-				{
-					"label": "Wortfamilie ergänzen",
-					"before": "Word family 'use': use, useful,",
-					"after": ".",
-					"options": [
-						"reusable",
-						"ticket",
-						"sunny"
-					],
-					"answer": "reusable",
-					"explanation": "reusable teilt denselben Wortstamm use."
-				},
-				{
-					"label": "Lückentext im Kontext",
-					"before": "Always keep a safe",
-					"after": "so strangers cannot read your data.",
-					"options": [
-						"password",
-						"luggage",
-						"platform"
-					],
-					"answer": "password",
-					"explanation": "password passt sinnvoll in den Sicherheits-Kontextsatz."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": false
+		"speaking": false,
+		"studio": {
+			"topic": "Wörter vernetzen",
+			"frames": [
+				{
+					"icon": "rain",
+					"term": "word field",
+					"label": "Wortfeld",
+					"text": "Ein Thema verbindet ein Wortfeld wie *rain, cloud, forecast, raincoat*. Ergänze eigene Wörter aus dem Wörterbuch."
+				},
+				{
+					"icon": "tree",
+					"term": "word family",
+					"label": "Wortfamilie",
+					"text": "Ein gemeinsamer Stamm verbindet *care, careful, careless*. Notiere einen Beispielsatz wie *Be careful on your bike.* So lernst du Begleiter und Wortart."
+				},
+				{
+					"icon": "chat",
+					"term": "paraphrase",
+					"label": "Umschreibung",
+					"text": "Fehlt dir ein Wort, nutze *It's another word for …* oder *It's the opposite of …*. *Freezing* heißt hier *very cold*."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere zwei Verwandte von *use*.",
+				"segments": [
+					"useful",
+					"careful",
+					"reusable",
+					"rainy"
+				],
+				"targets": [
+					0,
+					2
+				],
+				"hint": "Suche den gemeinsamen Stamm."
+			},
+			"talk": {
+				"question": "*What does freezing mean here?*",
+				"answer": "Very cold.",
+				"wrong": [
+					"Very warm.",
+					"Quite dry."
+				],
+				"tip": "Denk an Eis."
+			},
+			"find": {
+				"prompt": "Wo gehören *rain*, *wind* und *cloud* zusammen?",
+				"icon": "rain"
+			}
+		},
+		"quiz": {
+			"question": "Was verbindet *help, helpful, helpless*?",
+			"answer": "~Derselbe Wortstamm",
+			"wrong": [
+				"~Nur das Thema Wetter",
+				"~Dieselbe Wortart"
+			],
+			"tip": "Betrachte den gemeinsamen Anfang.",
+			"explanation": "Der Stamm *help* bleibt erhalten, die Endungen ändern die Bedeutung."
+		},
+		"practice": [
+			{
+				"question": "*Be __!* (vorsichtig, aus *care*)",
+				"answers": [
+					"careful"
+				],
+				"tip": "Du brauchst die positive Eigenschaft."
+			},
+			{
+				"question": "*Weather __* (Vorhersage)",
+				"answers": [
+					"forecast"
+				],
+				"tip": "Gesucht ist ein Wort aus dem Wetterfeld."
+			},
+			{
+				"question": "*Use* (Adjektiv mit der Bedeutung „wiederverwendbar“)",
+				"answers": [
+					"reusable"
+				],
+				"tip": "Nutze die Vorsilbe für „erneut“."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Welche Reihe verbindet dasselbe Thema mit unterschiedlichen Wortstämmen?",
+				"answer": "cloud, rain, wind",
+				"wrong": [
+					"care, careless, careful",
+					"use, useful, useless"
+				],
+				"tip": "Suche drei Begriffe aus dem Wetterfeld."
+			},
+			{
+				"question": "Welcher Eintrag zeigt dir zugleich Wortart und typischen Begleiter von *careful*?",
+				"answer": "careful (adj.) – Be careful with glass.",
+				"wrong": [
+					"careful (adj.) – careful, careful, careful",
+					"careful – care, careless, carefully"
+				],
+				"tip": "Suche einen Beispielsatz mit Präposition."
+			}
+		]
 	},
 	{
 		"id": "e6-my-topics",
@@ -1386,7 +1834,7 @@
 		],
 		"paragraphs": [
 			"Im letzten Themenbereich des Lehrplans stehen deine eigenen Interessensgebiete im Mittelpunkt — etwa dein Lieblingsverein, ein Haustier, ein Musikinstrument, ein Computerspiel, ein Buch oder ein Wunschreiseziel. In Klasse 6 verbindest du nun alles, was du gelernt hast: Du berichtest über vergangene Erfahrungen (Simple Past), gegenwärtige Hobbys (Simple Present / Present Perfect) und künftige Vorhaben (will / going-to future).",
-			"Beispiel für einen kleinen Abschlussvortrag mit Notizen: „Last autumn I started learning guitar. Now I practise three times a week, and I've just learnt my first Scottish folk song! Next year I am going to join our school band.“ Drücke dabei auch Gefühle und Eindrücke aus („I felt nervous at first, but now I'm proud“) und verweise auf ein Bild oder eine Karte, wenn du es deiner Klasse vorstellst."
+			"Beispiel für einen kleinen Abschlussvortrag mit Notizen: „Last autumn I started learning guitar. Now I practise three times a week, and I've just learnt my first Scottish folk song! Next year I am going to join our school band.“ Drücke dabei auch Gefühle und Eindrücke aus („*I felt nervous at first, but now I'm proud*“) und verweise auf ein Bild oder eine Karte, wenn du es deiner Klasse vorstellst."
 		],
 		"material": "Student Project Card · Sam's Topic: Skateboarding in Our Town\n• Experience (past): “Two years ago, my cousin gave me an old skateboard, and I fell three times on my first afternoon!”\n• Present & progress: “Now I practise twice a week at the youth park. I've just learned how to jump over a low step!”\n• Future plan: “Next summer I'm going to take part in a charity skate day, and I hope my friends will come and cheer.”\n• Feeling: “It makes me feel free and happy after a long school day.”",
 		"materialLabel": "Eigenes englisches Übungsmaterial · Projektbeispiel für eigene Interessensgebiete",
@@ -1395,33 +1843,7 @@
 			"lp",
 			"bbc-bitesize"
 		],
-		"quiz": {
-			"optionLanguage": "en",
-			"question": "Which sentence in Sam's project expresses his feelings and impressions in simple English?",
-			"answer": "It makes me feel free and happy after a long school day.",
-			"wrong": [
-				"I've just learned how to jump over a low step.",
-				"Two years ago, my cousin gave me an old skateboard."
-			],
-			"explanation": "feel free and happy drückt Gefühle und Eindrücke zum Hobby klar aus."
-		},
-		"takeaway": "Verbinde bei deinem eigenen Thema drei Zeitebenen (Erfahrung im Simple Past, Gegenwart/Fortschritt, Plan im going-to-/will-future) mit Gefühlen, Notizkarte und anschaulichem Material.",
-		"practice": [
-			{
-				"prompt": "Look at Sam's project: When did his cousin give him the skateboard? Two years ___ (Signalwort Simple Past)",
-				"answers": [
-					"ago"
-				],
-				"feedback": "two years ago steht für vor zwei Jahren im Simple Past."
-			},
-			{
-				"prompt": "How does skateboarding make Sam feel? It makes him feel ___ and happy. (erstes Gefühlsadjektiv)",
-				"answers": [
-					"free"
-				],
-				"feedback": "Im Projekt steht: It makes me feel free and happy."
-			}
-		],
+		"takeaway": "Verbinde bei deinem eigenen Thema drei Zeitebenen (Erfahrung im *Simple Past*, Gegenwart/Fortschritt, Plan im *going-to-/will-future*) mit Gefühlen, Notizkarte und anschaulichem Material.",
 		"tasks": {
 			"1": {
 				"language": "en",
@@ -1444,48 +1866,111 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Zeitebene Vergangenheit",
-					"before": "Last summer I",
-					"after": "my first guitar chords.",
-					"options": [
-						"learnt",
-						"am learning",
-						"will learn"
-					],
-					"answer": "learnt",
-					"explanation": "Last summer verlangt Simple Past (learnt / learned)."
-				},
-				{
-					"label": "Frischer Fortschritt",
-					"before": "I have",
-					"after": "finished learning a whole folk song!",
-					"options": [
-						"just",
-						"ago",
-						"yesterday"
-					],
-					"answer": "just",
-					"explanation": "Im Present Perfect zeigt just den frischen Erfolg."
-				},
-				{
-					"label": "Gefühl ausdrücken",
-					"before": "Playing music with friends makes me feel",
-					"after": ".",
-					"options": [
-						"happy and confident",
-						"ago and yesterday",
-						"platform and ticket"
-					],
-					"answer": "happy and confident",
-					"explanation": "happy and confident beschreibt Gefühle und Eindrücke."
-				}
-			]
-		},
 		"listening": false,
-		"speaking": true
+		"speaking": true,
+		"studio": {
+			"topic": "Mein Hobby",
+			"frames": [
+				{
+					"icon": "board",
+					"term": "two years ago",
+					"label": "mein Start",
+					"text": "Erzähle den Start im *Simple Past*. *Two years ago my cousin gave me a skateboard.*"
+				},
+				{
+					"icon": "star",
+					"term": "I've just learned …",
+					"label": "mein Fortschritt",
+					"text": "*I practise twice a week. I've just learned a new trick.* Verbinde Gewohnheit und heutigen Erfolg."
+				},
+				{
+					"icon": "camera",
+					"term": "my next goal",
+					"label": "mein nächstes Ziel",
+					"text": "*I'm going to join a charity skate day. I feel proud.* Zeige ein Foto oder dein Brett. Notiere Start, Fortschritt und Ziel auf einer Karte."
+				}
+			],
+			"mark": {
+				"prompt": "Markiere die Hinweise auf Vergangenheit und Zukunft.",
+				"segments": [
+					"last year",
+					"right now",
+					"today",
+					"next summer"
+				],
+				"targets": [
+					0,
+					3
+				],
+				"hint": "Gesucht sind letztes Jahr und nächster Sommer."
+			},
+			"talk": {
+				"question": "*How often does Sam practise?*",
+				"answer": "Twice a week.",
+				"wrong": [
+					"Two years ago.",
+					"Next summer."
+				],
+				"tip": "Du brauchst die Häufigkeit.",
+				"excerpt": "Sam: Now I practise twice a week at the youth park."
+			},
+			"find": {
+				"prompt": "Wie sprichst du über deinen nächsten Plan?",
+				"icon": "camera"
+			}
+		},
+		"quiz": {
+			"question": "Was drückt ein Gefühl aus?",
+			"answer": "I feel proud of my progress.",
+			"wrong": [
+				"I practise every week.",
+				"I own a new board."
+			],
+			"tip": "Achte auf einen inneren Eindruck.",
+			"explanation": "*Proud* beschreibt, wie du dich fühlst, wenn dir etwas gelungen ist."
+		},
+		"practice": [
+			{
+				"question": "*Two years __* (vor zwei Jahren)",
+				"answers": [
+					"ago"
+				],
+				"tip": "Das kleine Zeitwort steht am Ende."
+			},
+			{
+				"question": "*My cousin __ me a board.* (Vergangenheit von *give*)",
+				"answers": [
+					"gave"
+				],
+				"tip": "Nutze die unregelmäßige Form."
+			},
+			{
+				"question": "*I'm __ to enter a race.* (Plan)",
+				"answers": [
+					"going"
+				],
+				"tip": "Die Absicht steht fest."
+			}
+		],
+		"bonus": [
+			{
+				"question": "Welche Reihenfolge passt zu Start, Gewohnheit und Plan?",
+				"answer": "I started. I train. I'm going to race.",
+				"wrong": [
+					"I train. I started. I'm going to race.",
+					"I'll race. I train. I started."
+				],
+				"tip": "Ordne die Zeitformen den drei Stationen zu."
+			},
+			{
+				"question": "Welche Ergänzung verbindet sichtbares Material und einen persönlichen Eindruck?",
+				"answer": "Here's my board. I'm proud of this jump.",
+				"wrong": [
+					"Here's my board. It's made of wood.",
+					"I love skating. It makes me very happy."
+				],
+				"tip": "Du brauchst sowohl einen Gegenstand als auch ein Gefühl."
+			}
+		]
 	}
 ]
