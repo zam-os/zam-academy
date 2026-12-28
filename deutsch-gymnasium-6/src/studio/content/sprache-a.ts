@@ -591,14 +591,14 @@ const zeitformen: StudioLesson = {
 	rounds: [
 		tune(
 			"Zur richtigen Boje",
-			"Wo auf dem Fluss liegt das Lesen? Steuere das Boot für jeden Satz.",
+			"Jeder Auftrag beschreibt, wann Leila liest. Steuere das Boot zu der Zeitform, die genau das ausdrückt.",
 			[{ id: "t", label: "Boje", stops: TENSES, slider: true }],
 			[3],
 			([t]) => `${TENSES[t]}: ${["sie hatte gelesen", "sie las", "sie hat gelesen", "sie liest", "sie wird lesen", "sie wird gelesen haben"][t]}`,
 			[
-				["Als der Bus kam, war das Buch schon aus.", ([t]) => t === 0, "Zwei Dinge sind vorbei. Das Lesen war noch früher dran als der Bus."],
-				["Morgen ab acht beginnt Leila mit Kapitel eins.", ([t]) => t === 4, "Morgen fängt es erst an. Fertig ist da noch nichts."],
-				["Bis Sonntag ist die letzte Seite geschafft.", ([t]) => t === 5, "Sonntag kommt noch, aber dann ist alles gelesen."],
+				["Der Bus kam gestern. Mit dem Buch war Leila da schon fertig.", ([t]) => t === 0, "Zwei Dinge sind vorbei. Das Lesen war noch früher dran als der Bus."],
+				["Mit dem Lesen fängt Leila morgen um acht an.", ([t]) => t === 4, "Morgen fängt es erst an. Fertig ist da noch nichts."],
+				["Das Buch liegt noch ungelesen da. Am Sonntag soll das Lesen schon hinter Leila liegen.", ([t]) => t === 5, "Sonntag kommt noch, aber dann ist alles gelesen."],
 			],
 			"Dreimal richtig angelegt, von ganz früher bis ganz später.",
 			{ look: ([t]) => String(t), picture: timeBoat },

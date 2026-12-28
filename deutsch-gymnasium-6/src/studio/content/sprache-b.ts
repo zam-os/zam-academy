@@ -170,10 +170,10 @@ const relativsaetze: StudioLesson = {
 		),
 		tap(
 			"gull",
-			"„Der Kapitän, dem ich gestern half, jagte die Möwe mit dem Fischkopf.“\nWelche zwei Teile sind Attribute?",
-			["Der Kapitän,", "dem ich gestern half,", "jagte", "die Möwe", "mit dem Fischkopf."],
+			"„Der Kapitän, dem ich gestern half, jagte die Möwe mit dem roten Schnabel.“\nWelche zwei Teile sind Attribute?",
+			["Der Kapitän,", "dem ich gestern half,", "jagte", "die Möwe", "mit dem roten Schnabel."],
 			[1, 4],
-			"„Dem ich gestern half“ beschreibt den Kapitän. „Mit dem Fischkopf“ beschreibt die Möwe: Sie hat ihn geklaut.",
+			"„Dem ich gestern half“ beschreibt den Kapitän. „Mit dem roten Schnabel“ beschreibt die Möwe: Daran erkennst du sie.",
 			"Such die beiden Nomen. Was wird über jedes zusätzlich gesagt?",
 		),
 	],

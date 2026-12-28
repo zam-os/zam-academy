@@ -549,7 +549,7 @@ const figuren: StudioLesson = {
 				["Sami dreht einen Stein um.", "seen", "Das tut Sami. Es steht so da, nur nicht wörtlich."],
 				["Der Stein landet in Samis Tasche.", "seen", "Das wird erzählt, hier in deinen Worten."],
 				["„Den kenne ich“", "quote", "Vergleiche die Wörter und die Anführungszeichen."],
-				["„Schnell steckte er ihn ein“", "quote", "Wort für Wort aus dem Text."],
+				["„Schnell steckte er ihn ein“", "quote", "Vergleiche Wort für Wort: Genau so steht es im Text. Auch Erzähltes kannst du zitieren."],
 				["Den Fund will Sami wohl für sich behalten.", "sense", "„Wohl“ verrät: Hier schließt jemand etwas."],
 				["Der Stein scheint eine Erinnerung zu wecken.", "sense", "Davon steht nichts da. Es ist ein Gedanke zum Text."],
 			],

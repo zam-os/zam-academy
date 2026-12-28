@@ -96,8 +96,8 @@ export interface Segment {
 }
 export interface MarkRound {
 	kind: "mark";
-	/** "cut" offers the gap behind each letter, "chat" shows messages. */
-	layout: "text" | "notes" | "cut" | "chat";
+	/** "chat" shows messages. */
+	layout: "text" | "notes" | "chat";
 	title: string;
 	prompt: string;
 	segments: Segment[];

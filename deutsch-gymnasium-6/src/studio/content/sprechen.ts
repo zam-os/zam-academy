@@ -1064,9 +1064,9 @@ const diskutieren: StudioLesson = {
 			"Vier Sätze, vier Aufgaben. Zusammen überzeugen sie.",
 		),
 		mark(
-			"cut",
+			"notes",
 			"Triff den Einwand",
-			"Sam sagt: „Das Eintragen dauert zu lange.“ Welche drei Antworten gehen darauf ein?",
+			"Sam sagt: „Das Eintragen dauert zu lange.“ Tippe die drei Antworten an, die darauf eingehen.",
 			[
 				["Name und Spiel reichen, das sind zwei Wörter.", "Genau: Wenig zu schreiben spart Zeit.", true],
 				["Listen sind eben modern.", "Mit der Zeit hat das nichts zu tun."],
