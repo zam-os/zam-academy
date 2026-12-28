@@ -158,7 +158,7 @@ const germCells: StudioLesson = {
 				["Zwei Keimzellen verschmelzen.", "b", "Das ist bei beiden die Befruchtung."],
 				["Ein Pollenschlauch wächst.", "p", "Pollen gibt es nur bei Pflanzen."],
 				["Erbinformation wird neu gemischt.", "b", "Das passiert bei jeder Befruchtung."],
-				["Die Eizelle liegt in einer Samenanlage.", "p", "Aus ihr wird später ein Samen."],
+				["Die Eizelle liegt in einer Samenanlage.", "p", "Aus der Samenanlage wird später ein Samen."],
 			],
 			"Der Weg ist anders, das Ziel ist gleich.",
 		),
