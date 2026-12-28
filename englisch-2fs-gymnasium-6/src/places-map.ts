@@ -41,7 +41,7 @@ export const focusItem = (
 ): string => {
 	const list = Array.isArray(keys) ? keys : [keys];
 	const on = list.includes(active);
-	return `data-focus-item="${esc(list.join(" "))}"${on ? "" : mode === "hide" ? " hidden" : ' data-dim="true"'}`;
+	return `data-focus-item="${esc(JSON.stringify(list))}"${on ? "" : mode === "hide" ? " hidden" : ' data-dim="true"'}`;
 };
 
 export function readout(text: string): string {
@@ -137,19 +137,64 @@ export const REPUBLIC_OF_IRELAND = [
 ] as const satisfies readonly MapPoint[];
 
 export const ISLES_PLACES = {
-	london: { name: "London", pin: [356, 300], labelAt: [348, 296], anchor: "end" },
-	edinburgh: { name: "Edinburgh", pin: [282, 128], labelAt: [274, 124], anchor: "end" },
-	cardiff: { name: "Cardiff", pin: [266, 318], labelAt: [262, 312], anchor: "end" },
-	belfast: { name: "Belfast", pin: [190, 170], labelAt: [184, 166], anchor: "end" },
-	dublin: { name: "Dublin", pin: [192, 244], labelAt: [184, 240], anchor: "end" },
+	london: {
+		name: "London",
+		pin: [356, 300],
+		labelAt: [344, 296],
+		anchor: "end",
+	},
+	edinburgh: {
+		name: "Edinburgh",
+		pin: [282, 128],
+		labelAt: [270, 124],
+		anchor: "end",
+	},
+	cardiff: {
+		name: "Cardiff",
+		pin: [266, 318],
+		labelAt: [254, 314],
+		anchor: "end",
+	},
+	belfast: {
+		name: "Belfast",
+		pin: [190, 170],
+		labelAt: [181, 165],
+		anchor: "end",
+	},
+	dublin: {
+		name: "Dublin",
+		pin: [192, 244],
+		labelAt: [180, 240],
+		anchor: "end",
+	},
 } as const;
 
 export const ISLES_FOCUS: FocusEntry[] = [
-	{ key: "uk", label: "United Kingdom", note: "The United Kingdom: England, Scotland, Wales and Northern Ireland. Its capital is London." },
-	{ key: "gb", label: "Great Britain", note: "Great Britain is the big island with England, Scotland and Wales." },
-	{ key: "ireland", label: "Ireland (island)", note: "The island of Ireland: Northern Ireland (UK) and the Republic of Ireland (capital: Dublin)." },
-	{ key: "capitals", label: "Capitals", note: "Capitals: London (UK and England), Edinburgh, Cardiff, Belfast and Dublin." },
-	{ key: "seas", label: "Seas", note: "The Irish Sea lies between Great Britain and Ireland, the North Sea in the east, the English Channel in the south." },
+	{
+		key: "uk",
+		label: "United Kingdom",
+		note: "The United Kingdom: England, Scotland, Wales and Northern Ireland. Its capital is London.",
+	},
+	{
+		key: "gb",
+		label: "Great Britain",
+		note: "Great Britain is the big island with England, Scotland and Wales.",
+	},
+	{
+		key: "ireland",
+		label: "Ireland (island)",
+		note: "The island of Ireland: Northern Ireland (UK) and the Republic of Ireland (capital: Dublin).",
+	},
+	{
+		key: "capitals",
+		label: "Capitals",
+		note: "Capitals: London (UK and England), Edinburgh, Cardiff, Belfast and Dublin.",
+	},
+	{
+		key: "seas",
+		label: "Seas",
+		note: "The Irish Sea lies between Great Britain and Ireland, the North Sea in the east, the English Channel in the south.",
+	},
 ];
 
 export function renderBritishIsles(active = "uk"): string {
@@ -166,8 +211,7 @@ export function renderBritishIsles(active = "uk"): string {
 		<text class="region-name" text-anchor="middle" x="270" y="78">Scotland</text>
 		<text class="region-name" text-anchor="middle" x="330" y="262">England</text>
 		<text class="region-name" text-anchor="middle" x="262" y="262">Wales</text>
-		<text class="region-name" text-anchor="middle" x="176" y="181">Northern</text>
-		<text class="region-name" text-anchor="middle" x="176" y="191">Ireland</text>
+		<text class="region-name" text-anchor="middle" x="176" y="190">N. Ireland</text>
 		<text class="region-name" text-anchor="middle" x="140" y="276">Republic</text>
 		<text class="region-name" text-anchor="middle" x="140" y="290">of Ireland</text>
 	</g>
@@ -203,15 +247,56 @@ export function riverY(x: number): number {
 }
 
 export const LONDON_SIGHTS = {
-	buckingham: { name: "Buckingham Palace", pin: [80, 96], labelAt: [80, 84], anchor: "middle", note: "Buckingham Palace is the King's official home in London. Watch the Changing of the Guard!" },
-	trafalgar: { name: "Trafalgar Square", pin: [214, 104], labelAt: [214, 92], anchor: "middle", note: "Trafalgar Square has got Nelson's Column and the National Gallery." },
-	parliament: { name: "Parliament · Big Ben", pin: [200, 182], labelAt: [200, 146], anchor: "middle", note: "The Houses of Parliament are next to the river. Big Ben is the great bell in the Elizabeth Tower." },
-	eye: { name: "London Eye", pin: [236, 230], labelAt: [244, 244], anchor: "start", note: "The London Eye is a big wheel on the other side of the river, opposite the Houses of Parliament." },
-	tower: { name: "Tower of London", pin: [396, 112], labelAt: [396, 100], anchor: "middle", note: "The Tower of London is an old castle. You can see the Crown Jewels there." },
-	towerBridge: { name: "Tower Bridge", pin: [430, 147], labelAt: [436, 178], anchor: "middle", note: "Tower Bridge has got two towers. It can open for big ships." },
+	buckingham: {
+		name: "Buckingham Palace",
+		pin: [80, 96],
+		labelAt: [80, 84],
+		anchor: "middle",
+		note: "Buckingham Palace is the King's official home in London. Watch the Changing of the Guard!",
+	},
+	trafalgar: {
+		name: "Trafalgar Square",
+		pin: [214, 104],
+		labelAt: [214, 92],
+		anchor: "middle",
+		note: "Trafalgar Square has got Nelson's Column and the National Gallery.",
+	},
+	parliament: {
+		name: "Parliament · Big Ben",
+		pin: [200, 182],
+		labelAt: [200, 146],
+		anchor: "middle",
+		note: "The Houses of Parliament are next to the river. Big Ben is the great bell in the Elizabeth Tower.",
+	},
+	eye: {
+		name: "London Eye",
+		pin: [236, 230],
+		labelAt: [244, 244],
+		anchor: "start",
+		note: "The London Eye is a big wheel on the other side of the river, opposite the Houses of Parliament.",
+	},
+	tower: {
+		name: "Tower of London",
+		pin: [396, 112],
+		labelAt: [396, 100],
+		anchor: "middle",
+		note: "The Tower of London is an old castle. You can see the Crown Jewels there.",
+	},
+	towerBridge: {
+		name: "Tower Bridge",
+		pin: [430, 147],
+		labelAt: [436, 178],
+		anchor: "middle",
+		note: "Tower Bridge has got two towers. It can open for big ships.",
+	},
 } as const;
 
-export const LONDON_NORTH: (keyof typeof LONDON_SIGHTS)[] = ["buckingham", "trafalgar", "parliament", "tower"];
+export const LONDON_NORTH: (keyof typeof LONDON_SIGHTS)[] = [
+	"buckingham",
+	"trafalgar",
+	"parliament",
+	"tower",
+];
 
 export function renderLondonMap(active = "parliament"): string {
 	const entries = Object.entries(LONDON_SIGHTS).map(([key, sight]) => ({
@@ -219,7 +304,9 @@ export function renderLondonMap(active = "parliament"): string {
 		label: sight.name,
 		note: sight.note,
 	}));
-	const river = THAMES.map(([x, y], index) => `${index ? "L" : "M"}${x} ${y}`).join(" ");
+	const river = THAMES.map(
+		([x, y], index) => `${index ? "L" : "M"}${x} ${y}`,
+	).join(" ");
 	return `<div class="london-explorer" data-focus-root="london" data-focus-mode="dim">${focusButtons(entries, active, "Sehenswürdigkeit wählen")}<figure class="places-map"><svg viewBox="0 0 480 280" role="img" aria-label="Lernskizze von London an der Themse. Nördlich des Flusses: Buckingham Palace, Trafalgar Square, die Houses of Parliament mit Big Ben und der Tower of London. Südlich, gegenüber dem Parlament: das London Eye. Im Osten überquert die Tower Bridge den Fluss.">
 	<rect width="480" height="280" rx="16" class="town-bg"/>
 	<rect x="96" y="96" width="86" height="36" rx="12" class="park"/><text class="park-label" x="139" y="118" text-anchor="middle">St James's Park</text>
@@ -307,20 +394,71 @@ export const HAWAII = [
 ] as const satisfies readonly MapPoint[];
 
 export const NA_PLACES = {
-	ottawa: { name: "Ottawa", pin: [490, 135], labelAt: [490, 125], anchor: "middle" },
-	toronto: { name: "Toronto", pin: [455, 146], labelAt: [450, 142], anchor: "end" },
-	vancouver: { name: "Vancouver", pin: [215, 140], labelAt: [222, 134], anchor: "start" },
-	washington: { name: "Washington, D.C.", pin: [500, 205], labelAt: [494, 209], anchor: "end" },
-	newYork: { name: "New York", pin: [532, 180], labelAt: [526, 184], anchor: "end" },
-	anchorage: { name: "Anchorage", pin: [100, 110], labelAt: [100, 100], anchor: "middle" },
-	honolulu: { name: "Honolulu", pin: [176, 314], labelAt: [176, 330], anchor: "middle" },
+	ottawa: {
+		name: "Ottawa",
+		pin: [490, 135],
+		labelAt: [490, 122],
+		anchor: "middle",
+	},
+	toronto: {
+		name: "Toronto",
+		pin: [455, 146],
+		labelAt: [443, 142],
+		anchor: "end",
+	},
+	vancouver: {
+		name: "Vancouver",
+		pin: [215, 140],
+		labelAt: [227, 134],
+		anchor: "start",
+	},
+	washington: {
+		name: "Washington, D.C.",
+		pin: [500, 205],
+		labelAt: [488, 209],
+		anchor: "end",
+	},
+	newYork: {
+		name: "New York",
+		pin: [532, 180],
+		labelAt: [520, 184],
+		anchor: "end",
+	},
+	anchorage: {
+		name: "Anchorage",
+		pin: [100, 110],
+		labelAt: [100, 97],
+		anchor: "middle",
+	},
+	honolulu: {
+		name: "Honolulu",
+		pin: [176, 314],
+		labelAt: [176, 340],
+		anchor: "middle",
+	},
 } as const;
 
 export const NA_FOCUS: FocusEntry[] = [
-	{ key: "lower48", label: "Lower 48", note: "The Lower 48 are the 48 states next to each other. The capital, Washington, D.C., and New York are in the east." },
-	{ key: "alaska", label: "Alaska", note: "Alaska is a state in the far north-west, next to Canada." },
-	{ key: "hawaii", label: "Hawaii", note: "Hawaii is a group of islands in the middle of the Pacific Ocean." },
-	{ key: "canada", label: "Canada", note: "Canada is north of the USA. Its capital is Ottawa; people speak English and French." },
+	{
+		key: "lower48",
+		label: "Lower 48",
+		note: "The Lower 48 are the 48 states next to each other. The capital, Washington, D.C., and New York are in the east.",
+	},
+	{
+		key: "alaska",
+		label: "Alaska",
+		note: "Alaska is a state in the far north-west, next to Canada.",
+	},
+	{
+		key: "hawaii",
+		label: "Hawaii",
+		note: "Hawaii is a group of islands in the middle of the Pacific Ocean.",
+	},
+	{
+		key: "canada",
+		label: "Canada",
+		note: "Canada is north of the USA. Its capital is Ottawa; people speak English and French.",
+	},
 ];
 
 export function renderNorthAmerica(active = "lower48"): string {
@@ -330,7 +468,10 @@ export function renderNorthAmerica(active = "lower48"): string {
 		[178, 312, 6, 4],
 		[192, 320, 9, 6],
 	]
-		.map(([x, y, rx, ry]) => `<ellipse class="land land-usa" cx="${x}" cy="${y}" rx="${rx}" ry="${ry}"/>`)
+		.map(
+			([x, y, rx, ry]) =>
+				`<ellipse class="land land-usa" cx="${x}" cy="${y}" rx="${rx}" ry="${ry}"/>`,
+		)
 		.join("");
 	return `<div class="na-explorer" data-focus-root="na" data-focus-mode="dim">${focusButtons(NA_FOCUS, active, "Teil Nordamerikas wählen")}<figure class="places-map"><svg viewBox="0 0 640 380" role="img" aria-label="Lernskizze von Nordamerika. Norden ist oben, nicht maßstäblich. Kanada liegt im Norden, darunter die Lower 48 der USA. Alaska liegt im Nordwesten neben Kanada, Hawaii als Inselgruppe im Pazifik.">
 	<rect width="640" height="380" rx="16" class="sea"/>
@@ -347,10 +488,30 @@ export function renderNorthAmerica(active = "lower48"): string {
 /* ---------- Washington, D.C. and New York ---------- */
 
 export const DC_SIGHTS = {
-	lincoln: { name: "Lincoln Memorial", pin: [40, 150], labelAt: [30, 176], anchor: "start" },
-	monument: { name: "Washington Monument", pin: [112, 150], labelAt: [112, 110], anchor: "middle" },
-	capitol: { name: "Capitol", pin: [204, 150], labelAt: [204, 192], anchor: "middle" },
-	whiteHouse: { name: "White House", pin: [112, 70], labelAt: [112, 56], anchor: "middle" },
+	lincoln: {
+		name: "Lincoln Memorial",
+		pin: [40, 150],
+		labelAt: [30, 176],
+		anchor: "start",
+	},
+	monument: {
+		name: "Washington Monument",
+		pin: [112, 150],
+		labelAt: [112, 110],
+		anchor: "middle",
+	},
+	capitol: {
+		name: "Capitol",
+		pin: [204, 150],
+		labelAt: [204, 192],
+		anchor: "middle",
+	},
+	whiteHouse: {
+		name: "White House",
+		pin: [112, 70],
+		labelAt: [112, 56],
+		anchor: "middle",
+	},
 } as const;
 
 export const MANHATTAN = [
@@ -365,20 +526,68 @@ export const MANHATTAN = [
 ] as const satisfies readonly MapPoint[];
 
 export const NY_SIGHTS = {
-	centralPark: { name: "Central Park", pin: [360, 96], labelAt: [398, 92], anchor: "start" },
-	timesSquare: { name: "Times Square", pin: [356, 140], labelAt: [398, 140], anchor: "start" },
-	empire: { name: "Empire State Building", pin: [362, 166], labelAt: [398, 168], anchor: "start" },
-	liberty: { name: "Statue of Liberty", pin: [306, 240], labelAt: [306, 258], anchor: "middle" },
+	centralPark: {
+		name: "Central Park",
+		pin: [360, 96],
+		labelAt: [398, 92],
+		anchor: "start",
+	},
+	timesSquare: {
+		name: "Times Square",
+		pin: [356, 140],
+		labelAt: [398, 140],
+		anchor: "start",
+	},
+	empire: {
+		name: "Empire State Building",
+		pin: [362, 166],
+		labelAt: [398, 168],
+		anchor: "start",
+	},
+	liberty: {
+		name: "Statue of Liberty",
+		pin: [306, 240],
+		labelAt: [306, 258],
+		anchor: "middle",
+	},
 } as const;
 
 export const CITY_FOCUS: FocusEntry[] = [
-	{ key: "whiteHouse", label: "White House", note: "The White House: the President lives and works here." },
-	{ key: "capitol", label: "Capitol", note: "The Capitol with its white dome: Congress meets here." },
-	{ key: "mall", label: "National Mall", note: "The National Mall goes from the Capitol to the Lincoln Memorial. The Washington Monument stands in the middle." },
-	{ key: "liberty", label: "Statue of Liberty", note: "The Statue of Liberty stands on a small island. It was a present from France." },
-	{ key: "empire", label: "Empire State Building", note: "The Empire State Building is a skyscraper in Manhattan. It opened in 1931." },
-	{ key: "centralPark", label: "Central Park", note: "Central Park is a big park in the middle of Manhattan." },
-	{ key: "timesSquare", label: "Times Square", note: "Times Square is bright and loud, with huge screens." },
+	{
+		key: "whiteHouse",
+		label: "White House",
+		note: "The White House: the President lives and works here.",
+	},
+	{
+		key: "capitol",
+		label: "Capitol",
+		note: "The Capitol with its white dome: Congress meets here.",
+	},
+	{
+		key: "mall",
+		label: "National Mall",
+		note: "The National Mall goes from the Capitol to the Lincoln Memorial. The Washington Monument stands in the middle.",
+	},
+	{
+		key: "liberty",
+		label: "Statue of Liberty",
+		note: "The Statue of Liberty stands on a small island. It was a present from France.",
+	},
+	{
+		key: "empire",
+		label: "Empire State Building",
+		note: "The Empire State Building is a skyscraper in Manhattan. It opened in 1931.",
+	},
+	{
+		key: "centralPark",
+		label: "Central Park",
+		note: "Central Park is a big park in the middle of Manhattan.",
+	},
+	{
+		key: "timesSquare",
+		label: "Times Square",
+		note: "Times Square is bright and loud, with huge screens.",
+	},
 ];
 
 export function renderTwoCities(active = "whiteHouse"): string {
@@ -403,8 +612,16 @@ export function renderTwoCities(active = "whiteHouse"): string {
 /* ---------- City and country scene ---------- */
 
 export const SCENE_FOCUS: FocusEntry[] = [
-	{ key: "city", label: "In the city", note: "In the city there are a lot of shops, buses and a cinema, but there's a lot of traffic too." },
-	{ key: "country", label: "In the country", note: "In the country there are fields, hills, a farm and sheep. It's quiet, but there aren't many buses." },
+	{
+		key: "city",
+		label: "In the city",
+		note: "In the city there are a lot of shops, buses and a cinema, but there's a lot of traffic too.",
+	},
+	{
+		key: "country",
+		label: "In the country",
+		note: "In the country there are fields, hills, a farm and sheep. It's quiet, but there aren't many buses.",
+	},
 ];
 
 export function renderCityCountry(active = "city"): string {
@@ -425,5 +642,5 @@ export function renderCityCountry(active = "city"): string {
 		<ellipse class="sheep" cx="290" cy="176" rx="10" ry="6"/><ellipse class="sheep" cx="316" cy="182" rx="10" ry="6"/><ellipse class="sheep" cx="340" cy="174" rx="10" ry="6"/>
 		<text class="scene-caption" x="360" y="22" text-anchor="middle">village · countryside</text>
 	</g>
-	</svg><figcaption>Klicke auf Stadt oder Land und vergleiche.</figcaption></figure>${readout(SCENE_FOCUS.find((entry) => entry.key === active)!.note)}</div>`;
+	</svg><figcaption>Wähle Stadt oder Land und vergleiche.</figcaption></figure>${readout(SCENE_FOCUS.find((entry) => entry.key === active)!.note)}</div>`;
 }

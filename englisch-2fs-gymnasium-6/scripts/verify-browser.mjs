@@ -1,21 +1,23 @@
-import { spawn } from "node:child_process";
-import {
-	mkdirSync,
-	mkdtempSync,
-	readFileSync,
-	rmSync,
-	writeFileSync,
-} from "node:fs";
+// Opens the built single file in an own headless Chrome with an empty profile.
+// Parts can run at the same time: BROWSER_QA_PART=lessons|studio|positions,
+// BROWSER_QA_VIEWS=light-1280,dark-320 and BROWSER_QA_SLICE=1/3 split the
+// studio part.
 import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { runnerImport } from "vite";
+import { auditPositions, auditStudio } from "./audit-studio.mjs";
 
-const root = fileURLToPath(new URL("../", import.meta.url));
-const output = process.env.BROWSER_QA_DIR ?? join(tmpdir(), "zam-e6s-browser");
-mkdirSync(output, { recursive: true });
-const lessons = JSON.parse(readFileSync(`${root}/src/curriculum/lessons.json`));
-const profile = mkdtempSync(join(tmpdir(), "zam-english6-2fs-browser-"));
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const STORE = "englisch_2fs_gym6_academy_progress_v1";
+const out =
+	process.env.BROWSER_QA_DIR ??
+	mkdtempSync(join(tmpdir(), "zam-englisch-2fs-gym6-qa-"));
+mkdirSync(out, { recursive: true });
+const profile = mkdtempSync(join(tmpdir(), "zam-englisch-2fs-gym6-profile-"));
 const chrome = spawn(
 	process.env.CHROME_BIN ??
 		"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -28,464 +30,883 @@ const chrome = spawn(
 		"--disable-sync",
 		"--disable-default-apps",
 		"--no-default-browser-check",
+		// Without this Chrome ignores the 201st change of address in 10 seconds.
+		"--disable-ipc-flooding-protection",
 		`--user-data-dir=${profile}`,
 		"about:blank",
 	],
-	{ stdio: ["ignore", "ignore", "pipe", "pipe", "pipe"] },
+	{ stdio: ["ignore", "ignore", "ignore", "pipe", "pipe"] },
 );
-let seq = 0;
-let buffer = "";
+const closed = new Promise((done) => chrome.once("close", done));
 const pending = new Map();
-const closed = new Promise((resolve) => chrome.once("close", resolve));
+const exceptions = [];
+const external = [];
+let nextId = 0;
+let buffer = "";
+let sessionId;
 chrome.on("error", (error) => {
 	for (const job of pending.values()) job.reject(error);
 });
-const errors = [];
-const requests = [];
 chrome.stdio[4].on("data", (chunk) => {
-	buffer += chunk.toString();
-	let index;
-	while ((index = buffer.indexOf("\0")) >= 0) {
-		const line = buffer.slice(0, index);
-		buffer = buffer.slice(index + 1);
-		if (!line) continue;
-		const msg = JSON.parse(line);
-		if (msg.id) {
-			const job = pending.get(msg.id);
-			pending.delete(msg.id);
-			if (!job) continue;
-			if (msg.error) job.reject(Error(JSON.stringify(msg.error)));
-			else job.resolve(msg.result);
-		} else {
-			if (msg.method === "Runtime.exceptionThrown")
-				errors.push(msg.params.exceptionDetails);
-			if (msg.method === "Network.requestWillBeSent")
-				requests.push(msg.params.request.url);
-		}
+	buffer += chunk;
+	const lines = buffer.split("\0");
+	buffer = lines.pop();
+	for (const line of lines) {
+		const m = JSON.parse(line);
+		if (m.id) {
+			const job = pending.get(m.id);
+			pending.delete(m.id);
+			if (m.error) job?.reject(new Error(JSON.stringify(m.error)));
+			else job?.resolve(m.result);
+		} else if (m.method === "Runtime.exceptionThrown")
+			exceptions.push(m.params.exceptionDetails);
+		else if (
+			m.method === "Network.requestWillBeSent" &&
+			/^https?:/.test(m.params.request.url)
+		)
+			external.push(m.params.request.url);
 	}
 });
-function send(method, params = {}, sessionId, timeout = 15000) {
+function send(method, params = {}) {
 	return new Promise((resolve, reject) => {
-		const id = ++seq;
-		const timer = setTimeout(() => {
-			pending.delete(id);
-			const hint = params?.expression ? ` [${String(params.expression).slice(0, 120)}]` : "";
-			reject(Error(`Chrome timed out: ${method}${hint}`));
-		}, timeout);
-		pending.set(id, {
-			resolve: (value) => {
-				clearTimeout(timer);
-				resolve(value);
-			},
-			reject: (error) => {
-				clearTimeout(timer);
-				reject(error);
-			},
-		});
+		const id = ++nextId;
+		pending.set(id, { resolve, reject });
 		chrome.stdio[3].write(
-			`${JSON.stringify({
-				id,
-				method,
-				params,
-				...(sessionId ? { sessionId } : {}),
-			})}\0`,
+			`${JSON.stringify({ id, method, params, ...(sessionId ? { sessionId } : {}) })}\0`,
 		);
 	});
 }
-let session;
-const page = (method, params) => send(method, params, session);
-const evaluate = async (expression) => {
-	const value = await page("Runtime.evaluate", {
+async function evaluate(expression) {
+	const r = await send("Runtime.evaluate", {
 		expression,
-		returnByValue: true,
 		awaitPromise: true,
+		returnByValue: true,
 	});
-	if (value.exceptionDetails)
-		throw Error(JSON.stringify(value.exceptionDetails));
-	return value.result.value;
-};
-const screenshot = async (name) => {
-	const result = await page("Page.captureScreenshot", {
-		format: "png",
-		captureBeyondViewport: true,
-	});
-	writeFileSync(`${output}/${name}.png`, Buffer.from(result.data, "base64"));
-};
-const frame = () =>
-	evaluate(
-		"new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))",
-	);
-const route = async (hash) => {
-	await evaluate(`new Promise(r => {
-		const target = ${JSON.stringify(hash)};
-		const norm = h => h.replace(/^#/, "");
-		if (norm(location.hash) === norm(target)) { r(); return; }
-		const onHash = () => { removeEventListener("hashchange", onHash); r(); };
-		addEventListener("hashchange", onHash);
-		location.hash = target;
-	})`);
-	await frame();
-};
-let currentTargetId;
-async function openTab(width, height, mobile) {
-	if (currentTargetId) {
-		await send("Target.closeTarget", { targetId: currentTargetId });
-		currentTargetId = undefined;
-	}
-	const { targetId } = await send(
-		"Target.createTarget",
-		{ url: "about:blank" },
-		undefined,
-		60000,
-	);
-	currentTargetId = targetId;
-	session = (await send("Target.attachToTarget", { targetId, flatten: true }))
-		.sessionId;
-	await page("Page.enable");
-	await page("Runtime.enable");
-	await page("Network.enable");
-	await page("Emulation.setDeviceMetricsOverride", {
-		width,
-		height,
-		deviceScaleFactor: 1,
-		mobile,
-	});
-	await page("Page.navigate", {
-		url: pathToFileURL(join(root, "dist/index.html")).href,
-	});
+	if (r.exceptionDetails) throw new Error(JSON.stringify(r.exceptionDetails));
+	return r.result.value;
+}
+/** What stands on the page, with the no-break spaces read as spaces. */
+const plain = (text) => text.replaceAll("\u00a0", " ").trim();
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+async function go(url, title) {
+	await send("Page.navigate", { url });
 	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector(".hero")')) break;
-		await new Promise((r) => setTimeout(r, 25));
+		if (
+			await evaluate(
+				`document.querySelector('main h1')?.textContent.replaceAll('\u00a0',' ').trim()===${JSON.stringify(title)}`,
+			)
+		) {
+			await evaluate(
+				"new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))",
+			);
+			return;
+		}
+		await pause(20);
 	}
+	throw new Error(`Page did not render: ${url}`);
+}
+async function shot(name) {
+	const metrics = await send("Page.getLayoutMetrics");
+	const height = Math.ceil(metrics.cssContentSize.height);
+	const { data } = await send("Page.captureScreenshot", {
+		format: "jpeg",
+		quality: 60,
+		captureBeyondViewport: true,
+		clip: { x: 0, y: 0, width: await evaluate("innerWidth"), height, scale: 1 },
+	});
+	writeFileSync(`${out}/${name}.jpg`, Buffer.from(data, "base64"));
+}
+const part = process.env.BROWSER_QA_PART ?? "all";
+assert.ok(
+	["all", "studio", "positions", "lessons", "measure"].includes(part),
+	"Unknown browser check",
+);
+// The lessons are TypeScript files; Vite reads them without a server.
+const { module: curriculum } = await runnerImport(
+	join(root, "src/curriculum/index.ts"),
+	{ root, configFile: false, logLevel: "error" },
+);
+const lessons = curriculum.LESSONS;
+const base = pathToFileURL(
+	process.env.BROWSER_QA_FILE ?? join(root, "dist/index.html"),
+).href;
+const report = [];
+/** Exercises the DOM, not the checking functions imported by the app. */
+function exercise(l) {
+	const one = (s) => document.querySelector(s);
+	const all = (s) => [...document.querySelectorAll(s)];
+	const check = (ok, msg) => {
+		if (!ok) throw Error(l.id + " " + msg);
+	};
+	const click = (s) => {
+		check(one(s), s);
+		one(s).click();
+	};
+	const page = (i) => click('#step [data-page="' + i + '"]');
+	const step = (id) => click('button[data-step="' + id + '"]');
+	const good = () => check(one("#say.good"), "no positive feedback");
+	const hint = () =>
+		check(one("#say.hint"), "no feedback after a wrong answer");
+	const finished = () => Boolean(one("#finished").textContent);
+	check(!one("#level"), "level selector");
+	step("understand");
+	for (let i = 0; i < 3; i++) {
+		page(i);
+		check(
+			one("#step").innerText.includes(l.studio.frames[i].label),
+			"piece " + i,
+		);
+	}
+	page(3);
+	check(one(".memo-card"), "memo");
+	click(".story summary");
+	check(
+		one(".story")
+			.innerText.replaceAll(" ", " ")
+			.includes(
+				l.paragraphs[0].replaceAll("*", "").replaceAll(" ", " ").slice(0, 25),
+			),
+		"missing long text",
+	);
+	check(
+		one(".story .explorer")?.checkVisibility(),
+		"missing interactive reading material",
+	);
+	step("workshop");
+	page(0);
+	click('[data-card="1"]');
+	click('[data-zone="0"]');
+	hint();
+	for (let i = 0; i < 3; i++) {
+		click('[data-card="' + i + '"]');
+		click('[data-zone="' + i + '"]');
+		good();
+	}
+	page(1);
+	const targets = l.studio.mark.targets;
+	for (const i of l.studio.mark.segments.keys())
+		if (!targets.includes(i)) {
+			click('[data-segment="' + i + '"]');
+			hint();
+		}
+	for (const i of targets) {
+		click('[data-segment="' + i + '"]');
+		good();
+	}
+	page(2);
+	if (l.studio.talk.excerpt)
+		check(
+			one(".bench .excerpt")?.textContent === l.studio.talk.excerpt,
+			"missing conversation context",
+		);
+	for (const b of all("[data-reply]"))
+		if (b.dataset.reply !== "0") {
+			b.click();
+			hint();
+		}
+	click('[data-reply="0"]');
+	good();
+	check(one("#stars .on"), "no workshop star");
+	step("practice");
+	const tasks = [l.quiz, ...l.practice, ...l.bonus];
+	const run = (i) => {
+		page(i);
+		const t = tasks[i];
+		const prompt = one(".question").textContent;
+		check(
+			prompt.replaceAll(" ", " ") ===
+				t.question.replaceAll("*", "").replaceAll(" ", " "),
+			"wrong prompt " + i,
+		);
+		if (t.excerpt)
+			check(
+				one(".excerpt span[lang=en]")?.textContent === t.excerpt,
+				"missing task context " + i,
+			);
+		check(Boolean(one(".tip")) === i < 4, "tip " + i);
+		check(!one("#say").textContent, "premature help");
+		if ("answers" in t) {
+			const type = (value) => {
+				one("#short").value = value;
+				one("#typed").requestSubmit();
+			};
+			type("zzz");
+			hint();
+			for (const a of t.answers) {
+				type(a.replace(/^~/, "").replaceAll("'", "’"));
+				good();
+			}
+		} else {
+			const buttons = all("[data-answer]");
+			check(buttons.length === 3, "options");
+			for (const w of t.wrong) {
+				buttons.find((b) => b.dataset.answer === w).click();
+				hint();
+			}
+			buttons.find((b) => b.dataset.answer === t.answer).click();
+			good();
+		}
+		check(one('#step [data-page="' + i + '"].on'), "page not marked " + i);
+	};
+	for (const i of [0, 1, 2, 4, 5]) run(i);
+	check(!finished(), "bonus completed a partial lesson");
+	run(3);
+	check(finished() === !l.listening, "wrong listening gate");
+	if (l.listening) {
+		step("understand");
+		page(0);
+		click("#partner-listened");
+		check(finished(), "no credit for partner");
+		click("#partner-listened");
+		check(!finished(), "withdrawal");
+		click("#partner-listened");
+	}
+	step("show");
+	for (let i = 0; i < 2; i++) {
+		page(i);
+		const suffix = i ? "-2" : "";
+		check(
+			one(".task-prompt").textContent.replaceAll(" ", " ") ===
+				l.tasks[i + 1].prompt.replaceAll("*", "").replaceAll(" ", " "),
+			"writing prompt",
+		);
+		if (l.id === "e6s-north-america" && !i)
+			check(one(".frame .explorer svg")?.checkVisibility(), "missing map");
+		if (
+			l.id === "e6s-listening" ||
+			l.id === "e6s-reading" ||
+			(!i &&
+				["e6s-sounds", "e6s-rhyme", "e6s-writing", "e6s-mediation"].includes(
+					l.id,
+				))
+		)
+			check(
+				one(".frame .excerpt")?.checkVisibility() &&
+					one(".story .material").textContent === l.material,
+				"missing writing context",
+			);
+		const text = one("textarea");
+		const value = "\n\nMy text <b> & my words for " + l.id + " " + i;
+		text.value = value;
+		text.dispatchEvent(new Event("input"));
+		page(1 - i);
+		page(i);
+		check(one("textarea").value === value, "draft changed");
+		click("#compare" + suffix);
+		check(one(".model-answer p").textContent === l.tasks[i + 1].model, "model");
+		for (const c of all(".criterion")) c.click();
+		click("#accept" + suffix);
+		check(
+			one("#writing-status" + suffix).textContent.includes("✓"),
+			"comparison",
+		);
+	}
+	check(finished() && one(".postcard"), "no postcard");
+	return tasks.length;
+}
+
+async function pointerTest(kind) {
+	const touch = kind === "touch";
+	const point = (selector) =>
+		evaluate(
+			`(()=>{const b=document.querySelector('${selector}').getBoundingClientRect();return {x:Math.round(b.left+b.width/2),y:Math.round(b.top+b.height/2)}})()`,
+		);
+	const emit = async (type, p) => {
+		if (touch)
+			await send("Input.dispatchTouchEvent", {
+				type: "touch" + type,
+				touchPoints: type === "End" ? [] : [p],
+			});
+		else
+			await send("Input.dispatchMouseEvent", {
+				type: {
+					Start: "mousePressed",
+					Move: "mouseMoved",
+					End: "mouseReleased",
+				}[type],
+				button: "left",
+				buttons: type === "End" ? 0 : 1,
+				clickCount: 1,
+				...p,
+			});
+	};
+	const drag = async (n, z) => {
+		const a = await point('[data-card="' + n + '"]'),
+			b = await point('[data-zone="' + z + '"]');
+		await emit("Start", a);
+		await emit("Move", { x: a.x, y: a.y - 12 });
+		await emit("Move", b);
+		await pause(45);
+		await emit("End", b);
+		await pause(80);
+	};
+	await send("Emulation.setTouchEmulationEnabled", { enabled: touch });
+	await evaluate(
+		`document.querySelector('button[data-step="workshop"]').click();document.querySelector('[data-page="0"]').click()`,
+	);
+	await drag(0, 1);
+	assert.equal(
+		await evaluate('!!document.querySelector("#say.hint")'),
+		true,
+		kind + " wrong drop",
+	);
+	const tap = await point('[data-card="0"]');
+	await emit("Start", tap);
+	await emit("End", tap);
+	await pause(80);
+	assert.equal(
+		await evaluate(
+			`document.querySelector('[data-card="0"]').getAttribute('aria-pressed')`,
+		),
+		"true",
+		kind + " next tap",
+	);
+	await drag(0, 0);
+	assert.equal(
+		await evaluate('document.querySelectorAll("[data-card]").length'),
+		2,
+		kind + " correct drop",
+	);
+	await send("Emulation.setTouchEmulationEnabled", { enabled: false });
+}
+// Exercise each of the retained diagrams independently of the three rounds.
+// Use the rendered controls, including every legal position of both dials.
+function explore(index) {
+	const root = document.querySelector(".explorer");
+	const one = (s) => root.querySelector(s);
+	const all = (s) => [...root.querySelectorAll(s)];
+	const set = (el, value) => {
+		el.value = value;
+		el.dispatchEvent(new Event(el.matches("select") ? "change" : "input"));
+	};
+	const keys = all("[data-focus-key]");
+	const transform = one("[data-transform]");
+	const clock = one("#clock-hour");
+	const day = one("#date-day");
+	const items = all("[data-shop-qty]");
+	if (keys.length) {
+		const button = keys[index];
+		button.click();
+		if (
+			button.getAttribute("aria-pressed") !== "true" ||
+			one("[data-focus-readout]").textContent !== button.dataset.note
+		)
+			throw Error("focus feedback");
+		if (
+			one(".pairs-row") &&
+			!all(".pairs-row[data-focus-item]").some(
+				(row) =>
+					row.dataset.dim !== "true" &&
+					row.firstElementChild.textContent === button.dataset.focusKey,
+			)
+		)
+			throw Error("highlighted pair");
+		if (index === 0 && one("[data-calendar-shift]")) {
+			const label = one("[data-calendar-year]");
+			const year = +label.textContent;
+			one('[data-calendar-shift="1"]').click();
+			if (+label.textContent !== year + 1) throw Error("calendar");
+			one('[data-calendar-shift="-1"]').click();
+		}
+	} else if (transform) {
+		set(transform, index);
+		if (
+			one(".transform-in").textContent !==
+			transform.selectedOptions[0].textContent
+		)
+			throw Error("word machine");
+	} else if (clock) {
+		const h = Math.floor(index / 12),
+			m = (index % 12) * 5;
+		set(clock, h);
+		set(one("#clock-minute"), m);
+		const two = (n) => String(n).padStart(2, "0");
+		if (
+			!one("#clock-readout").textContent.startsWith(two(h) + ":" + two(m)) ||
+			!one("#minute-hand")
+				.getAttribute("transform")
+				.startsWith("rotate(" + m * 6 + " ")
+		)
+			throw Error("clock");
+	} else if (day) {
+		const m = Math.floor(index / 31);
+		set(one("#date-month"), m);
+		set(day, (index % 31) + 1);
+		const d = Math.min((index % 31) + 1, new Date(2024, m + 1, 0).getDate());
+		if (
+			+day.value !== d ||
+			!one("[data-date-written]").textContent.includes(
+				one("[data-date-day]").textContent +
+					" " +
+					one("[data-date-month]").textContent,
+			)
+		)
+			throw Error("date");
+	} else if (items.length) {
+		items.forEach((e, i) =>
+			set(
+				e,
+				index === 0
+					? 0
+					: index === 1
+						? [1, 2, 0, 0, 0][i]
+						: index === 2
+							? 3
+							: i === 2
+								? 1
+								: 0,
+			),
+		);
+		set(one("[data-shop-note]"), index === 2 ? 500 : 2000);
+		if (index === 1 && !one("[data-shop-total]").textContent.includes("14"))
+			throw Error("shop");
+	} else throw Error("missing controls");
+	const small = all("svg text").filter(
+		(el) =>
+			el.checkVisibility() &&
+			el.getBoundingClientRect().width &&
+			parseFloat(getComputedStyle(el).fontSize) *
+				Math.abs(el.getScreenCTM().a) <
+				13.95,
+	);
+	if (small.length)
+		throw Error("small labels: " + small.map((x) => x.textContent).join(", "));
+	if (/NaN|undefined/.test(root.innerText)) throw Error("bad readout");
+	return (
+		keys.length || transform?.options.length || (clock ? 288 : day ? 372 : 4)
+	);
+}
+let states = 0;
+async function checkExplorer(l) {
+	await evaluate('document.querySelector(".explorer summary").click()');
+	for (const width of [320, 1280]) {
+		await send("Emulation.setDeviceMetricsOverride", {
+			width,
+			height: 900,
+			deviceScaleFactor: 1,
+			mobile: width < 500,
+		});
+		await evaluate(
+			`document.documentElement.dataset.theme="${width === 320 ? "dark" : "light"}"`,
+		);
+		assert.equal(
+			await evaluate("document.documentElement.scrollWidth"),
+			width,
+			l.id + " width " + width,
+		);
+		if (width === 1280)
+			await evaluate('document.querySelector(".explorer .zoom")?.click()');
+		let length = 1;
+		for (let i = 0; i < length; i++) {
+			try {
+				length = await evaluate("(" + explore + ")(" + i + ")");
+			} catch (e) {
+				throw Error(l.id + " " + i + " " + e.message);
+			}
+			if (width === 1280) states++;
+			if (i === 0 || width === 1280) {
+				const clip = await evaluate(
+					`(()=>{ const box=document.querySelector(".explorer").getBoundingClientRect();return {x:Math.max(0,box.left+scrollX),y:box.top+scrollY,width:box.width,height:box.height,scale:1}})()`,
+				);
+				const { data } = await send("Page.captureScreenshot", {
+					format: "jpeg",
+					quality: 75,
+					captureBeyondViewport: true,
+					clip,
+				});
+				writeFileSync(
+					`${out}/extra-${width}-${l.id}-${i}.jpg`,
+					Buffer.from(data, "base64"),
+				);
+			}
+			if (width === 320) break;
+		}
+	}
+	await evaluate(
+		'document.querySelector("button[data-step=understand]").click();document.querySelector(".story summary").click()',
+	);
+	for (const width of [320, 1280]) {
+		await send("Emulation.setDeviceMetricsOverride", {
+			width,
+			height: 900,
+			deviceScaleFactor: 1,
+			mobile: width < 500,
+		});
+		assert.equal(
+			await evaluate("document.documentElement.scrollWidth"),
+			width,
+			l.id + " reading width",
+		);
+		await shot("reading-" + width + "-" + l.id);
+	}
+}
+
+async function checkLessons() {
+	await send("Page.navigate", { url: base });
+	await pause(300);
+	await evaluate("document.documentElement.dataset.motion='calm'");
+	for (const theme of ["light", "dark"]) {
+		await evaluate(`document.documentElement.dataset.theme='${theme}'`);
+		for (const width of [320, 1280]) {
+			await send("Emulation.setDeviceMetricsOverride", {
+				width,
+				height: 900,
+				deviceScaleFactor: 1,
+				mobile: width < 500,
+			});
+			for (const v of ["path", "reference"]) {
+				await evaluate(`document.querySelector('[data-view="${v}"]').click()`);
+				assert.equal(
+					await evaluate("document.documentElement.scrollWidth"),
+					width,
+				);
+				await shot(theme + "-" + width + "-" + v);
+			}
+			await evaluate(
+				`document.querySelector('[data-view="path"]').click();document.querySelector("#all-rooms").click()`,
+			);
+			assert.equal(
+				await evaluate("document.querySelectorAll('.lesson-link').length"),
+				lessons.length,
+			);
+			await shot(theme + "-" + width + "-list");
+		}
+	}
+	for (const [i, kind] of ["mouse", "touch"].entries()) {
+		const l = lessons[i];
+		await go(base + "#lesson=" + l.id, l.title);
+		await pointerTest(kind);
+	}
+	// Start each functional run without marks from sibling audits.
+	await evaluate(
+		'document.querySelector("#reset").click();document.querySelector("#confirm-reset").click()',
+	);
+	let tasks = 0,
+		looks = 0;
+	for (const l of lessons) {
+		for (const level of [1, 2]) {
+			await go(base + "#lesson=" + l.id + "&level=" + level, l.title);
+			assert.equal(
+				await evaluate("document.querySelector('#step').dataset.step"),
+				"discover",
+			);
+		}
+		for (let i = 0; i < 3; i++) {
+			const term = await evaluate(
+				`(()=>{const el=document.querySelector('[data-find="${i}"]');el.focus();el.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter'}));return document.querySelector('#caption b')?.textContent})()`,
+			);
+			assert.equal(term, l.studio.frames[i].term);
+			assert.equal(
+				await evaluate(
+					'document.querySelector("#caption").textContent.startsWith("Gefunden!")',
+				),
+				l.studio.frames[i].icon === l.studio.find.icon,
+			);
+			await shot("look-" + l.id + "-" + i);
+			looks++;
+		}
+		await checkExplorer(l);
+		tasks += await evaluate("(" + exercise + ")(" + JSON.stringify(l) + ")");
+	}
+	assert.equal(tasks, lessons.length * 6);
+	await evaluate('document.querySelector("#home").click()');
+	assert.equal(
+		await evaluate('document.querySelectorAll(".album .postcard").length'),
+		lessons.length,
+	);
+	// The strip renders off-screen cards lazily. Scroll by three cards
+	// and verify their bounds before taking each picture.
+	await evaluate(
+		'document.querySelector(".album").scrollIntoView({block:"center",behavior:"instant"})',
+	);
+	for (let i = 0; i < lessons.length; i += 3) {
+		const shown = await evaluate(`(async()=>{
+ const strip=document.querySelector(".album-strip");
+ const cards=Array.from(strip.querySelectorAll(".postcard")).slice(${i},${i}+3);
+ const bounds=strip.getBoundingClientRect();
+ const delta=cards[0].getBoundingClientRect().left-bounds.left;
+ strip.scrollTo({left:strip.scrollLeft+delta,behavior:"instant"});
+ await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+ return cards.map(c=>[c.getBoundingClientRect().left,c.getBoundingClientRect().right,bounds.left,bounds.right]);
+ })()`);
+		for (const [x, y, a, b] of shown)
+			assert.ok(
+				x >= a - 2 && y <= b + 2,
+				"Postcard group " + i + " " + JSON.stringify(shown),
+			);
+		// Keep the viewport fixed. Full-page capture resizes it and can
+		// re-snap a horizontally scrolling strip to a different card.
+		const { data } = await send("Page.captureScreenshot", {
+			format: "jpeg",
+			quality: 75,
+		});
+		writeFileSync(
+			join(out, (i === 0 ? "album" : "album-" + i) + ".jpg"),
+			Buffer.from(data, "base64"),
+		);
+	}
+	const id = lessons[0].id,
+		half = lessons[4].id;
+	const old = {
+		level: 2,
+		quizDone: [id, half],
+		practiceDone: [id, half],
+		workshopDone: [id, half],
+		writingDone: [id + ":1"],
+		drafts: {
+			[id + ":1"]: "\n\nA complete text saved in the old app.",
+			[id + ":2"]: "\nMy extra text.",
+		},
+		listening: { [half]: { partner: true, synthetic: false } },
+	};
+	await evaluate(
+		`localStorage.setItem("${STORE}",${JSON.stringify(JSON.stringify(old))})`,
+	);
+	await send("Page.reload");
+	await pause(300);
+	await go(base + "#lesson=" + half + "&level=2", lessons[4].title);
+	assert.equal(
+		await evaluate("!!document.querySelector('#finished').textContent"),
+		false,
+	);
+	await evaluate(
+		`document.querySelector('button[data-step="practice"]').click()`,
+	);
+	assert.deepEqual(
+		await evaluate(
+			`Array.from(document.querySelectorAll('#step [data-page]'),b=>b.classList.contains('on'))`,
+		),
+		[true, true, true, false, false, false],
+	);
+	await go(base + "#lesson=" + id + "&level=2", lessons[0].title);
+	assert.equal(
+		await evaluate("!!document.querySelector('#finished').textContent"),
+		true,
+	);
+	await evaluate(`document.querySelector('button[data-step="show"]').click()`);
+	assert.equal(
+		await evaluate("document.querySelector('#draft').value"),
+		old.drafts[id + ":1"],
+	);
+	await evaluate("document.querySelector('[data-page=\"1\"]').click()");
+	assert.equal(
+		await evaluate("document.querySelector('#draft-2').value"),
+		old.drafts[id + ":2"],
+	);
+	await evaluate(
+		'document.querySelector("#reset").click();document.querySelector("#confirm-reset").click()',
+	);
+	assert.deepEqual(
+		await evaluate(`JSON.parse(localStorage.getItem("${STORE}")).drafts`),
+		{},
+	);
+	report.push({
+		tasks,
+		looks,
+		explorerStates: states,
+		rounds: lessons.length * 3,
+		writers: lessons.length * 2,
+		legacyLinks: lessons.length * 2,
+		drag: ["mouse", "touch"],
+	});
+}
+
+async function qa() {
+	const { targetId } = await send("Target.createTarget", {
+		url: "about:blank",
+	});
+	({ sessionId } = await send("Target.attachToTarget", {
+		targetId,
+		flatten: true,
+	}));
+	await send("Page.enable");
+	await send("Runtime.enable");
+	await send("Network.enable");
+	await send("Emulation.setDeviceMetricsOverride", {
+		width: 1280,
+		height: 1000,
+		deviceScaleFactor: 1,
+		mobile: false,
+	});
+	if (part === "all" || part === "positions") {
+		await send("Page.navigate", { url: base });
+		await pause(300);
+		const audit = await auditPositions({
+			send,
+			evaluate,
+			ids: lessons.map((l) => l.id),
+		});
+		console.log(JSON.stringify(audit, null, 1));
+		report.push({ positions: audit.summary });
+		assert.deepEqual(audit.problems, []);
+	}
+	if (part === "all" || part === "studio") {
+		await send("Page.navigate", { url: base });
+		await pause(150);
+		const audit = await auditStudio({
+			send,
+			evaluate,
+			go,
+			shot,
+			base,
+			lessons,
+		});
+		console.log(JSON.stringify(audit, null, 1));
+		report.push({ studio: audit.summary });
+		assert.deepEqual(audit.problems, []);
+	}
+	if (part === "all" || part === "lessons") {
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 1280,
+			height: 1000,
+			deviceScaleFactor: 1,
+			mobile: false,
+		});
+		await checkLessons();
+	}
+	if (part === "measure") {
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 1280,
+			height: 800,
+			deviceScaleFactor: 1,
+			mobile: false,
+		});
+		const rows = [];
+		for (const { id, title } of lessons) {
+			await go(base + "#lesson=" + id, title);
+			// Count the settled state. An entering step initially has zero opacity.
+			await evaluate("document.documentElement.dataset.motion='calm'");
+			const legacy = await evaluate('!!document.querySelector("#level")');
+			const steps = legacy
+				? ["legacy"]
+				: ["discover", "understand", "workshop", "practice", "show"];
+			for (const step of steps) {
+				if (!legacy)
+					await evaluate(
+						`document.querySelector('[data-step="${step}"]').click()`,
+					);
+				const pages = await evaluate(
+					'document.querySelectorAll("#step [data-page]").length || 1',
+				);
+				for (let page = 0; page < pages; page++) {
+					if (pages > 1)
+						await evaluate(
+							'document.querySelectorAll("#step [data-page]")[' +
+								page +
+								"].click()",
+						);
+					rows.push({
+						id,
+						step,
+						page,
+						...(await evaluate("(" + measure + ")()")),
+					});
+				}
+			}
+			if (id === lessons[0].id) {
+				if (!legacy)
+					await evaluate(
+						'document.querySelector("[data-step=discover]").click()',
+					);
+				await shot(legacy ? "before" : "after");
+			}
+		}
+		const range = (values) => {
+			values.sort((a, b) => a - b);
+			return {
+				median:
+					(values[Math.floor((values.length - 1) / 2)] +
+						values[Math.floor(values.length / 2)]) /
+					2,
+				max: values.at(-1),
+			};
+		};
+		const entry = rows.filter((r) => ["discover", "legacy"].includes(r.step));
+		report.push({
+			screens: rows.length,
+			pictures: entry.filter((r) => r.picture).length,
+			interactive: entry.filter((r) => r.interactive).length,
+			words: range(rows.map((r) => r.words)),
+			before: range(entry.map((r) => r.before)),
+			small: range(rows.map((r) => r.small)),
+		});
+		writeFileSync(out + "/measure.json", JSON.stringify(rows));
+	}
+}
+function measure() {
+	const main = document.querySelector("main");
+	const step = document.querySelector("#step") ?? main;
+	const visible = (e) =>
+		e.getBoundingClientRect().width > 0 &&
+		e.checkVisibility({ opacityProperty: true });
+	const first = [
+		...step.querySelectorAll(
+			"button:not(.hear,#back,[data-page]),input,select:not(#level),[role=button],textarea",
+		),
+	].find(visible);
+	if (!first && (step === main || step.dataset.step === "discover"))
+		throw Error("No lesson action visible");
+	const walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
+	let words = 0,
+		before = 0,
+		small = 0,
+		total = 0;
+	for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+		const e = node.parentElement;
+		if (
+			!node.textContent.trim() ||
+			e.closest("script,style,select,svg") ||
+			!visible(e)
+		)
+			continue;
+		const n = node.textContent.trim().split(/\s+/).length;
+		words += n;
+		if (
+			first &&
+			node.compareDocumentPosition(first) & Node.DOCUMENT_POSITION_FOLLOWING
+		)
+			before += n;
+		total++;
+		if (parseFloat(getComputedStyle(e).fontSize) < 14) small++;
+	}
+	return {
+		words,
+		before,
+		small: Math.round((small * 100) / total),
+		picture: !!step.querySelector("svg:not(.hear svg)"),
+		interactive:
+			!!step.querySelector("svg:not(.hear svg)") &&
+			!!step.querySelector(
+				"svg.scene,[data-focus-root],[data-transform],#clock-hour,[data-date-day],[data-shop-qty]",
+			),
+	};
 }
 
 try {
-	await openTab(1280, 1100, false);
-	assert.equal(
-		await evaluate('document.querySelectorAll(".lesson-link").length'),
-		43,
-	);
-	let states = 0;
-	for (const theme of ["light", "dark"]) {
-		await openTab(1280, 1100, false);
-		await evaluate(
-			`document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
-		);
-		await route("");
-		await screenshot(`path-${theme}`);
-		for (const lesson of lessons)
-			for (const level of [1, 2]) {
-				await route(`#lesson=${lesson.id}&level=${level}`);
-				const result = await evaluate(
-					`({title:document.querySelector('main h1')?.textContent,prompt:document.querySelector('.task-prompt')?.textContent,body:document.querySelector('main')?.innerText,quiz:document.querySelectorAll('.quiz-choice').length,practice:document.querySelectorAll('.practice-input').length,goals:document.querySelectorAll('[data-workshop]').length,over:document.documentElement.scrollWidth>innerWidth,initial:document.querySelector('#workshop-status')?.textContent})`,
-				);
-				assert.equal(result.title, lesson.title);
-				assert.equal(result.prompt, lesson.tasks[level].prompt);
-				assert.equal(result.quiz, 3);
-				assert.equal(result.practice, 2);
-				assert.equal(result.goals, 3);
-				assert.ok(result.initial.startsWith("0 von 3"));
-				assert.equal(result.over, false, lesson.id);
-				assert.ok(!/NaN|undefined/.test(result.body), lesson.id);
-				if (["e6s-hello", "e6s-numbers", "e6s-time", "e6s-family", "e6s-home", "e6s-this-that", "e6s-some-any", "e6s-simple-present", "e6s-modals", "e6s-word-order", "e6s-shopping", "e6s-clothes", "e6s-festivals", "e6s-british-isles", "e6s-london", "e6s-north-america", "e6s-washington-new-york", "e6s-city-country", "e6s-listening", "e6s-sounds", "e6s-rhyme"].includes(lesson.id)) {
-					await screenshot(`${lesson.id}-level${level}-${theme}`);
-				}
-				states++;
-			}
-		await route("#view=reference");
-		assert.ok(
-			(await evaluate('document.querySelector("main").innerText')).includes(
-				"Sprachwerkstatt",
-			),
-		);
-		await screenshot(`reference-${theme}`);
-	}
-	await openTab(1280, 1100, false);
-	for (const lesson of lessons) {
-		await route(`#lesson=${lesson.id}&level=1`);
-		await evaluate(
-			`var answers=${JSON.stringify(lesson.workshop.goals.map((g) => g.answer))};document.querySelectorAll('[data-workshop]').forEach((el,i)=>{el.value=answers[i];el.dispatchEvent(new Event('change',{bubbles:true}));});`,
-		);
-		const status = await evaluate(
-			'document.querySelector("#workshop-status").textContent',
-		);
-		assert.ok(status.startsWith("3 von 3"), `${lesson.id}: got ${status}`);
-	}
-	const first = lessons[0];
-	await route(`#lesson=${first.id}&level=1`);
-	await evaluate(
-		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.wrong[0])}).click()`,
-	);
-	assert.ok(
-		!(
-			await evaluate('document.querySelector("#quiz-feedback").innerText')
-		).includes(first.quiz.explanation),
-	);
-	await evaluate(
-		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.answer)}).click()`,
-	);
-	await evaluate(
-		`var answers=${JSON.stringify(first.practice.map((p) => p.answers[0]))};document.querySelectorAll('.practice-input').forEach((el,i)=>{el.value=answers[i];});document.querySelector('#practice-form').requestSubmit()`,
-	);
-	await evaluate(
-		`var draft=document.querySelector('#draft');draft.value='Hello Amy. My name is Mia and I come from Augsburg in Germany.';draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click()`,
-	);
-	assert.equal(
-		await evaluate('document.querySelector("#accept").disabled'),
-		true,
-	);
-	await evaluate(
-		`document.querySelectorAll('.criterion').forEach(el=>{el.checked=true;el.dispatchEvent(new Event('change',{bubbles:true}));});document.querySelector('#accept').click()`,
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-strip").innerText')
-		).includes("1 von 43"),
-	);
-	await page("Page.reload");
-	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector("#draft")')) break;
-		await new Promise((r) => setTimeout(r, 20));
-	}
-	assert.ok(
-		(await evaluate('document.querySelector("#draft").value')).includes(
-			"come from Augsburg",
-		),
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-strip").innerText')
-		).includes("1 von 43"),
-	);
-	await evaluate(
-		`var draft=document.querySelector('#draft');draft.value='Hello, my name is Mia. Nice to meet you, Amy!';draft.dispatchEvent(new Event('input',{bubbles:true}));`,
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-strip").innerText')
-		).includes("0 von 43"),
-	);
-
-	// Cross-tab reset: resetting in a second tab clears open lesson inputs and feedback
-	await evaluate(
-		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.answer)}).click()`,
-	);
-	await evaluate(
-		`var answers=${JSON.stringify(first.practice.map((p) => p.answers[0]))};document.querySelectorAll('.practice-input').forEach((el,i)=>{el.value=answers[i];el.dispatchEvent(new Event('input',{bubbles:true}));});document.querySelector('#practice-form').requestSubmit()`,
-	);
-	await evaluate(
-		`var draft=document.querySelector('#draft');draft.value='Hello Amy. My name is Mia and I come from Augsburg in Germany.';draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(el=>{el.checked=true;el.dispatchEvent(new Event('change',{bubbles:true}));});document.querySelector('#accept').click()`,
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-strip").innerText')
-		).includes("1 von 43"),
-	);
-	const tab1Session = session;
-	const { targetId: tab2Id } = await send(
-		"Target.createTarget",
-		{ url: "about:blank" },
-		undefined,
-		60000,
-	);
-	session = (await send("Target.attachToTarget", { targetId: tab2Id, flatten: true }))
-		.sessionId;
-	await page("Page.enable");
-	await page("Runtime.enable");
-	await page("Page.navigate", {
-		url: pathToFileURL(join(root, "dist/index.html")).href,
-	});
-	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector("#reset")')) break;
-		await new Promise((r) => setTimeout(r, 25));
-	}
-	await evaluate(
-		'document.querySelector("#reset").click();document.querySelector("#confirm-reset").click();',
-	);
-	await send("Target.closeTarget", { targetId: tab2Id });
-	session = tab1Session;
-	for (let i = 0; i < 40; i++) {
-		const stripped = await evaluate(
-			'document.querySelector("#progress-strip")?.innerText ?? ""',
-		);
-		if (stripped.includes("0 von 43")) break;
-		await new Promise((r) => setTimeout(r, 25));
-	}
-	const afterCrossReset = await evaluate(`({
-		strip: document.querySelector("#progress-strip").innerText,
-		practiceValues: [...document.querySelectorAll(".practice-input")].map(el => el.value),
-		practiceFeedback: document.querySelector("#practice-feedback").innerText,
-		quizFeedback: document.querySelector("#quiz-feedback").innerText,
-		workshopStatus: document.querySelector("#workshop-status").textContent,
-		draft: document.querySelector("#draft").value
-	})`);
-	assert.ok(afterCrossReset.strip.includes("0 von 43"));
-	assert.deepEqual(afterCrossReset.practiceValues, ["", ""]);
-	assert.equal(afterCrossReset.practiceFeedback, "");
-	assert.equal(afterCrossReset.quizFeedback, "");
-	assert.ok(afterCrossReset.workshopStatus.startsWith("0 von 3"));
-	assert.equal(afterCrossReset.draft, "");
-
-	// Interactive Grade 6 (second foreign language) explorers.
-	const text = (selector) =>
-		evaluate(`document.querySelector(${JSON.stringify(selector)})?.textContent ?? ""`);
-	const readout = (root) => text(`[data-focus-root=${root}] [data-focus-readout]`);
-	const press = (root, key) =>
-		evaluate(`document.querySelector('[data-focus-root=${root}] [data-focus-key="${key}"]').click()`);
-
-	await route("#lesson=e6s-time&level=1");
-	await evaluate(`var h=document.querySelector('#clock-hour');h.value='19';h.dispatchEvent(new Event('input'));var m=document.querySelector('#clock-minute');m.value='45';m.dispatchEvent(new Event('input'));`);
-	assert.equal(await text("#clock-readout"), "19:45 · It's quarter to eight. · 7:45 p.m.");
-	assert.equal(await evaluate('document.querySelector("#minute-hand").getAttribute("transform")'), "rotate(270 110 110)");
-
-	await route("#lesson=e6s-numbers&level=1");
-	await evaluate(`var d=document.querySelector('#date-day');d.value='3';d.dispatchEvent(new Event('input'));var mo=document.querySelector('#date-month');mo.value='4';mo.dispatchEvent(new Event('change'));`);
-	assert.equal(await text("[data-date-written]"), "My birthday is on 3rd May.");
-	assert.equal(await text("[data-date-spoken]"), "Say: on the third of May");
-
-	await route("#lesson=e6s-shopping&level=1");
-	assert.ok((await text("[data-shop-total]")).includes("fourteen pounds"));
-	await evaluate(`var n=document.querySelector('[data-shop-note]');n.value='1000';n.dispatchEvent(new Event('change'));`);
-	assert.ok((await text("[data-shop-change]")).includes("isn't enough"));
-
-	await route("#lesson=e6s-family&level=1");
-	await press("family", "lucy");
-	assert.ok((await readout("family")).includes("her mum is Kate"));
-	assert.equal(await evaluate(`document.querySelector('.node-lucy .node-owner').hasAttribute('hidden')`), false);
-	assert.equal(await evaluate(`document.querySelector('.node-me .node-owner').hasAttribute('hidden')`), true);
-
-	await route("#lesson=e6s-home&level=1");
-	await press("room", "between");
-	assert.equal(await readout("room"), "The ball is between the bed and the desk.");
-
-	await route("#lesson=e6s-word-order&level=1");
-	await press("blocks", "1");
-	assert.ok((await readout("blocks")).includes("Place before time"));
-	assert.equal(await evaluate(`document.querySelector('[data-focus-root=blocks] [data-focus-item="0"]').hasAttribute('hidden')`), true);
-
-	await route("#lesson=e6s-simple-present&level=1");
-	await press("frequency", "never");
-	assert.ok((await readout("frequency")).includes("never"));
-
-	await route("#lesson=e6s-modals&level=1");
-	await press("signs", "neednt");
-	assert.ok((await readout("signs")).includes("keine Pflicht"));
-
-	await route("#lesson=e6s-festivals&level=1");
-	await evaluate(`document.querySelector('[data-calendar-shift="1"]').click()`);
-	const year = Number(await text("[data-calendar-year]"));
-	assert.ok((await readout("calendar")).includes(String(year)));
-	assert.ok((await readout("calendar")).includes("5th November"));
-
-	await route("#lesson=e6s-british-isles&level=1");
-	await press("isles", "ireland");
-	assert.ok((await readout("isles")).includes("Republic of Ireland"));
-	assert.equal(await evaluate(`document.querySelector('.land-scotland').getAttribute('data-dim')`), "true");
-
-	await route("#lesson=e6s-london&level=1");
-	await press("london", "eye");
-	assert.ok((await readout("london")).includes("opposite"));
-
-	await route("#lesson=e6s-north-america&level=1");
-	await press("na", "hawaii");
-	assert.ok((await readout("na")).includes("Pacific"));
-
-	await route("#lesson=e6s-washington-new-york&level=1");
-	await press("cities", "liberty");
-	assert.ok((await readout("cities")).includes("France"));
-
-	await route("#lesson=e6s-food&level=1");
-	await press("chat", "ask");
-	assert.ok((await readout("chat")).includes("pass me the salt"));
-
-	await route("#lesson=e6s-sounds&level=1");
-	await press("sound", "up");
-	assert.ok((await readout("sound")).includes("goes up"));
-
-	await route("#lesson=e6s-to-be&level=1");
-	await evaluate(`var s=document.querySelector('[data-transform]');s.value='6';s.dispatchEvent(new Event('change'));`);
-	assert.equal(await text(".transform-out"), "they are – they're – they aren't");
-
-	await route("#lesson=e6s-listening&level=1");
-	await evaluate('document.querySelector("#partner-listened").click()');
-	assert.ok((await text("#listened-status")).includes("Partner"));
-
-	await route("#lesson=e6s-writing&level=1");
-	assert.ok((await evaluate('document.querySelector(".account-note")?.innerText ?? ""')).includes("Wo bleibt mein Text"));
-
-	for (const width of [390, 720]) {
-		for (const theme of ["light", "dark"]) {
-			await openTab(width, 844, width === 390);
-			await evaluate("localStorage.clear()");
-			await page("Page.reload");
-			for (let i = 0; i < 100; i++) {
-				if (await evaluate('!!document.querySelector(".hero")')) break;
-				await new Promise((r) => setTimeout(r, 25));
-			}
-			await evaluate(
-				`document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
-			);
-			for (const id of ["", ...lessons.map((l) => l.id), "reference"]) {
-				await route(
-					id === "reference"
-						? "#view=reference"
-						: id
-							? `#lesson=${id}&level=2`
-							: "",
-				);
-				assert.equal(
-					await evaluate("document.documentElement.scrollWidth>innerWidth"),
-					false,
-					`overflow ${width} ${id}`,
-				);
-				if (
-					[
-						"",
-						"e6s-family",
-						"e6s-london",
-						"e6s-north-america",
-						"e6s-shopping",
-						"e6s-word-order",
-						"reference",
-					].includes(id)
-				)
-					await screenshot(`mobile-${width}-${id || "path"}-${theme}`);
-			}
-		}
-	}
-	assert.deepEqual(errors, []);
-	assert.deepEqual(
-		requests.filter((url) => /^https?:/.test(url)),
-		[],
-	);
+	await qa();
+	// The built offline app must not ask the network for anything.
+	assert.deepEqual(exceptions, []);
+	assert.deepEqual(external, []);
 	writeFileSync(
-		`${output}/report.json`,
-		JSON.stringify(
-			{
-				states,
-				lessons: 43,
-				workshopGoals: 129,
-				themes: ["light", "dark"],
-				levels: [1, 2],
-				responsiveWidths: [390, 720, 1280],
-				runtimeErrors: 0,
-				externalRequests: 0,
-				outputDir: output,
-			},
-			null,
-			2,
-		),
+		`${out}/report.json`,
+		JSON.stringify({ report, exceptions, external }, null, 2),
 	);
-	console.log(
-		`ok: ${states} lesson/level/theme views; 129 goals; responsive checks at 390/720/1280 px; all explorers and persistence checks; no runtime errors or network requests. Output: ${output}`,
-	);
+	console.log(JSON.stringify({ report, exceptions, external, artifacts: out }));
 } finally {
 	chrome.kill();
 	await closed;
-	rmSync(profile, {
-		recursive: true,
-		force: true,
-		maxRetries: 5,
-		retryDelay: 100,
-	});
+	// A helper process of Chrome may still write for a moment. A profile that
+	// cannot be removed is no finding about the app.
+	for (let attempt = 1; ; attempt++) {
+		try {
+			rmSync(profile, { recursive: true, force: true });
+			break;
+		} catch (error) {
+			if (attempt === 20) {
+				console.warn(`Temporary profile left at ${profile}: ${error.code}`);
+				break;
+			}
+			await new Promise((done) => setTimeout(done, 150));
+		}
+	}
 }

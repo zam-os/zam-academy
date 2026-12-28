@@ -1,6 +1,13 @@
 import { CORE_LESSONS, LESSONS } from "../curriculum";
 import { canReview } from "../practice";
-import type { Level } from "../types";
+import {
+	goalKey,
+	goalsReached,
+	solvedKey,
+	tasksSolved,
+	practiceTasks,
+} from "../studio/stars";
+import type { Lesson, Level } from "../types";
 
 export const STORAGE_KEY = "englisch_2fs_gym6_academy_progress_v1";
 export interface ListeningEvidence {
@@ -13,6 +20,8 @@ export interface Progress {
 	activeLessonId: string;
 	level: Level;
 	includeFoundations: boolean;
+	goals: string[];
+	solved: string[];
 	quizDone: string[];
 	practiceDone: string[];
 	workshopDone: string[];
@@ -29,6 +38,12 @@ const writingKeys = new Set(
 		writingKey(lesson.id, 2),
 	]),
 );
+const goalIds = new Set(
+	LESSONS.flatMap((l) => [1, 2, 3].map((g) => goalKey(l.id, g))),
+);
+const solvedIds = new Set(
+	LESSONS.flatMap((l) => practiceTasks(l).map((_, i) => solvedKey(l, i))),
+);
 const listeningIds = new Set(
 	LESSONS.filter((lesson) => lesson.listening).map((lesson) => lesson.id),
 );
@@ -38,6 +53,8 @@ export function freshProgress(): Progress {
 		activeLessonId: CORE_LESSONS[0].id,
 		level: 1,
 		includeFoundations: false,
+		goals: [],
+		solved: [],
 		quizDone: [],
 		practiceDone: [],
 		workshopDone: [],
@@ -91,7 +108,20 @@ export function parseProgress(raw: string | null): Progress {
 				const partner = mode === "partner" || evidence.partner === true;
 				if (synthetic || partner) listening[id] = { synthetic, partner };
 			}
+		const solved = strings(data.solved, solvedIds);
+		// v0.0 had no individual task marks. Capture credit only once,
+		// before a learner can write a new optional text or solve a bonus.
+		if (!("solved" in data)) {
+			const written = strings(data.writingDone, writingKeys);
+			for (const lesson of LESSONS) {
+				const key = writingKey(lesson.id, 1);
+				if (written.includes(key) && canReview(drafts[key] ?? ""))
+					solved.push(solvedKey(lesson, 3));
+			}
+		}
 		return {
+			solved,
+			goals: strings(data.goals, goalIds),
 			resetAt:
 				typeof data.resetAt === "number" &&
 				Number.isSafeInteger(data.resetAt) &&
@@ -163,6 +193,8 @@ export function mergeProgress(
 	}
 	return {
 		...own,
+		goals: join(stored.goals, own.goals),
+		solved: join(stored.solved, own.solved),
 		quizDone: join(stored.quizDone, own.quizDone),
 		practiceDone: join(stored.practiceDone, own.practiceDone),
 		workshopDone: join(stored.workshopDone, own.workshopDone),
@@ -236,11 +268,8 @@ export function isComplete(progress: Progress, id: string): boolean {
 	const lesson = LESSONS.find((entry) => entry.id === id);
 	return (
 		!!lesson &&
-		progress.workshopDone.includes(id) &&
-		progress.quizDone.includes(id) &&
-		progress.practiceDone.includes(id) &&
-		progress.writingDone.includes(writingKey(id, 1)) &&
-		canReview(progress.drafts[writingKey(id, 1)] ?? "") &&
+		goalsReached(progress, id) === 3 &&
+		tasksSolved(progress, lesson) &&
 		(!lesson.listening ||
 			progress.listening[id]?.synthetic === true ||
 			progress.listening[id]?.partner === true)
@@ -260,3 +289,34 @@ export function completion(
 		percent: Math.round((100 * completed) / visible.length),
 	};
 }
+
+export function recordGoal(p: Progress, id: string, goal: number) {
+	const key = goalKey(id, goal);
+	if (goalIds.has(key) && !p.goals.includes(key)) p.goals.push(key);
+}
+export function recordTask(p: Progress, lesson: Lesson, page: number) {
+	const list = page === 0 ? p.quizDone : p.solved;
+	const key = page === 0 ? lesson.id : solvedKey(lesson, page);
+	if (!list.includes(key)) list.push(key);
+}
+export function confirmWriting(
+	p: Progress,
+	id: string,
+	slot: Level,
+	text: string,
+) {
+	const key = writingKey(id, slot);
+	if (!canReview(text) || text !== p.drafts[key]) return false;
+	if (!p.writingDone.includes(key)) p.writingDone.push(key);
+	return true;
+}
+export const hasBegun = (p: Progress) =>
+	Boolean(
+		p.goals.length ||
+			p.solved.length ||
+			p.quizDone.length ||
+			p.practiceDone.length ||
+			p.workshopDone.length ||
+			Object.keys(p.drafts).length ||
+			Object.keys(p.listening).length,
+	);

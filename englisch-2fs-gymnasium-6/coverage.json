@@ -1,22 +1,25 @@
 {
 	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/englisch/2-fremdsprache",
-	"checked": "2026-11-24",
-	"curriculum_sha256": "e89029c6804747de18c4198122bba40149902bfdd80346c253c189b4f5e56024",
+	"checked": "2026-12-28",
+	"curriculum_sha256": "36c36106aa4771c76765449748a7666fba60ea9981d2b7ae13960f4c0ae4ef91",
 	"neighbours": {
 		"primary": {
 			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/3/englisch/zweistuendig",
-			"sha256": "ebc4ab35274ac3306497f4624cc4e5505179de07718ad3000529d2cda9e71bdf",
-			"note": "Grundschule English 3/4 (two lessons a week) gives elementary words, phrases and phonetic basics; the grade 6 second-language plan builds on them ('aufbauend auf den Vorkenntnissen aus der Grundschule')."
+			"sha256": "a387aa898e8990bf042511b9d24243f591f58df8839c0e422d82c2a231b7d00e",
+			"note": "Grundschule English 3/4 (two lessons a week) gives elementary words, phrases and phonetic basics; the grade 6 second-language plan builds on them ('aufbauend auf den Vorkenntnissen aus der Grundschule').",
+			"fixture_sha256": "ebc4ab35274ac3306497f4624cc4e5505179de07718ad3000529d2cda9e71bdf"
 		},
 		"grade6_first_language": {
 			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/englisch/1-fremdsprache",
-			"sha256": "35684fbe52bba27222d0f8de828afa6ec3078356d6284e0b8914c6bcd985e0ca",
-			"note": "Grade 6 as first foreign language (englisch-gymnasium-6) is a separate path in the third year of English; its will-future, comparison, relative clauses and present perfect are not part of this package."
+			"sha256": "8a5a8b8c5a19bf6838f1aa16778a2b14b392c2d84a6dbf5fb713fdf976589c0c",
+			"note": "Grade 6 as first foreign language (englisch-gymnasium-6) is a separate path in the second year of English at the Gymnasium. Its will-future, comparison, relative clauses and present perfect are not part of this package.",
+			"fixture_sha256": "35684fbe52bba27222d0f8de828afa6ec3078356d6284e0b8914c6bcd985e0ca"
 		},
 		"grade7_second_language": {
 			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/englisch/2-fremdsprache",
-			"sha256": "e66b2c2d4a923fd266a05e26aae2aad7932d65487ec1e8601b89682567592df7",
-			"boundary": "Grade 7 as second foreign language introduces further indefinite determiners, adjectives and adverbs with comparison, reflexive pronouns, although/so that/while, relative and contact clauses, one(s), possessive pronouns, the resultative present perfect, the past progressive, the will and timetable future, could/may/might/should with substitutes and conditional I, plus Cornwall or the Lake District, Florida or the Rockies, Celts, Romans and 1066. Those targets are outside this package."
+			"sha256": "1c765dd0617645ffef80f915aeba7fcf6c56a03f225464a15ac751bc404864d6",
+			"boundary": "Grade 7 as second foreign language introduces further indefinite determiners, adjectives and adverbs with comparison, reflexive pronouns, although/so that/while, relative and contact clauses, one(s), possessive pronouns, the resultative present perfect, the past progressive, the will and timetable future, could/may/might/should with substitutes and conditional I, plus Cornwall or the Lake District, Florida or the Rockies, Celts, Romans and 1066. Those targets are outside this package.",
+			"fixture_sha256": "e66b2c2d4a923fd266a05e26aae2aad7932d65487ec1e8601b89682567592df7"
 		}
 	},
 	"scope": "Bavaria, Gymnasium, English as second foreign language (first year at the Gymnasium, after Grundschule English); one common Fachlehrplan for Jahrgangsstufe 6 across Ausbildungsrichtungen.",
@@ -44,7 +47,7 @@
 				"e6s-listening"
 			],
 			"status": "supported",
-			"evidence": "Jess's voice message trains gist (an invitation to the zoo), detail (meeting time, bus time, jacket) and feelings (excited, worried) with the mood explorer. Real recordings with natural voices remain extra practice."
+			"evidence": "Jess invites Lena to the zoo. Learners listen for the meeting time, bus departure, jacket and feelings. A separate explorer illustrates mood words. Natural voices and video need further practice."
 		},
 		{
 			"id": "E6F-03",
@@ -57,7 +60,7 @@
 				"e6s-world"
 			],
 			"status": "implemented",
-			"evidence": "A postcard, an animal story, a leisure-centre web page, a Bonfire Night report and a forum post are read for main points and details with questions, workshops and tasks."
+			"evidence": "A postcard, an animal story, a leisure-centre notice, a Bonfire Night report and an introduction in an online forum are read for main points and details through the reading guides, questions and writing tasks."
 		},
 		{
 			"id": "E6F-04",
@@ -119,7 +122,7 @@
 				"e6s-classroom"
 			],
 			"status": "implemented",
-			"evidence": "Emails, a holiday postcard, a birthday message and a classroom dialogue are written on two levels and compared with a model and three self-check criteria."
+			"evidence": "Learners write emails, a holiday postcard, a birthday message and a classroom dialogue. Each prompt has a model and three criteria for self-assessment. A second prompt offers optional practice."
 		},
 		{
 			"id": "E6F-09",
@@ -131,7 +134,7 @@
 				"e6s-have-got"
 			],
 			"status": "implemented",
-			"evidence": "Spelling rules for plurals (-es, -ies), -er words and capital letters are trained in workshops and checked short answers; the writing lesson ends with a proof-reading checklist."
+			"evidence": "Examples and tasks cover capitals, plural endings (-es, -ies) and words in -er. In the writing lesson learners check the organisation of their reply and compare their text with a model."
 		},
 		{
 			"id": "E6F-10",
@@ -152,8 +155,8 @@
 				"e6s-mediation",
 				"e6s-listening"
 			],
-			"status": "implemented",
-			"evidence": "A leisure-centre page is passed on in German and an invented German pool page in English, with negation of the opposite as a compensation strategy; the voice message is summarised in German."
+			"status": "supported",
+			"evidence": "A leisure-centre page is passed on in German and an invented German pool page in English, with negation of the opposite as a compensation strategy; the voice message is summarised in German. Live exchanges and feedback on spontaneous speech still require a partner or teacher."
 		},
 		{
 			"id": "E6F-12",
@@ -270,7 +273,7 @@
 				"e6s-articles"
 			],
 			"status": "supported",
-			"evidence": "Learners match IPA symbols to sounds ([θ], [ð], [ɪ], [iː], [æ], [ðə] and [ði]) in the workshop and quick check; training their own pronunciation with recordings continues in class."
+			"evidence": "Learners compare ship and sheep with their IPA symbols and try minimal pairs aloud. The article and sound notes include further IPA examples. Individual pronunciation practice with authentic recordings and feedback remains necessary."
 		},
 		{
 			"id": "E6F-20",
@@ -418,8 +421,8 @@
 				"e6s-shopping",
 				"e6s-school"
 			],
-			"status": "implemented",
-			"evidence": "Meeting people, table talk, shopping and school situations are worked through with the language of learning areas 1 to 4."
+			"status": "supported",
+			"evidence": "Meeting people, table talk, shopping and school situations are worked through with the language of learning areas 1 to 4. Live exchanges and feedback on spontaneous speech still require a partner or teacher."
 		},
 		{
 			"id": "E6F-32",
@@ -518,5 +521,6 @@
 			"status": "implemented",
 			"evidence": "happy – lucky, drive – go – ride, word-for-word errors, short forms, intonation and aspect (I read – I'm reading) are compared with German and the first foreign language."
 		}
-	]
+	],
+	"curriculum_fixture_sha256": "e89029c6804747de18c4198122bba40149902bfdd80346c253c189b4f5e56024"
 }
