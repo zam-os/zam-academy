@@ -38,7 +38,7 @@ describe("Grade 6 progression", () => {
 		expect(l.paragraphs.join(" ")).toContain("Sprichwort");
 		expect(
 			checkCases(l.cases, [
-				"Jo ist über den Fund sehr erleichtert.",
+				"Sie hat sich die Beine in den Bauch gestanden.",
 				"Wiederholtes Üben mit Hilfe kann die Fertigkeit verbessern.",
 			]),
 		).toEqual([true, true]);
