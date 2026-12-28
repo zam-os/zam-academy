@@ -110,9 +110,9 @@ export const ville: Picture = {
 	].join(""),
 };
 
-/** 19. Wegbeschreibung in Dijon: Start unten → geradeaus zum Café → links Bibliothek / rechts Musée / geradeaus Gare. */
+/** 19. Wegbeschreibung in Dijon: Start unten → geradeaus zum Café an der Kreuzung → links Bibliothek / rechts Musée / geradeaus Gare. */
 export const chemin: Picture = {
-	label: "Stadtplan: vom Start unten geradeaus zum Café, dann links zur Bibliothek, rechts zum Museum oder weiter zum Bahnhof",
+	label: "Stadtplan: vom Start unten geradeaus zum Café an der Kreuzung, dann links zur Bibliothek, rechts zum Museum oder weiter zum Bahnhof",
 	art: [
 		`<rect width="800" height="400" fill="#e9e4d3"/>`,
 		// City blocks
@@ -124,14 +124,17 @@ export const chemin: Picture = {
 		`<rect x="366" y="0" width="68" height="400" fill="#c4ccd6"/>`,
 		`<rect x="0" y="178" width="800" height="60" fill="#c4ccd6"/>`,
 		`<path d="M400 18V386M22 208H778" stroke="#fff" stroke-width="4" stroke-dasharray="16 14" opacity=".8"/>`,
+		// Corner café marker right on the SE corner of the central crossroads
+		`<rect x="446" y="240" width="160" height="66" rx="10" fill="#f5e2c6" stroke="#c43a49" stroke-width="4"/>`,
+		at(526, 240, awning(158, "#c43a49", "#fff8ec")),
 		// Place labels (all >= 38, well inside blocks)
 		at(400, 56, plate(164, "Gare", "#2f5fa8", "#fff", 40)),
 		at(168, 108, plate(272, "Bibliothèque", "#2c7040", "#fff", 38)),
 		at(636, 108, plate(190, "Musée", "#74408f", "#fff", 40)),
-		at(554, 304, plate(164, "Café", "#c43a49", "#fff", 40)),
+		at(526, 274, plate(144, "Café", "#c43a49", "#fff", 38)),
 		at(400, 358, plate(190, "Départ", "#fffdf6", INK, 40)),
 		// Route arrows per choice
-		when("1", arrow(400, 322, 400, 214, BLUE, 10) + label(182, 314, "tout droit", "#fff5cc", BLUE, 40)),
+		when("1", arrow(400, 322, 400, 210, BLUE, 10) + label(182, 314, "tout droit", "#fff5cc", BLUE, 40)),
 		when(
 			"2",
 			`<path d="M400 322V208H178" fill="none" stroke="#2c7040" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>` +
@@ -148,16 +151,21 @@ export const chemin: Picture = {
 };
 
 /** 20. Wetterbericht (Hörlektion): Nantes, Brest und Lyon auf der Frankreichkarte. */
-const [nx, ny] = [FRANCE_CITIES.Nantes[0] + MAP_SHIFT[0], FRANCE_CITIES.Nantes[1] + MAP_SHIFT[1]];
-const [bx, by] = [FRANCE_CITIES.Brest[0] + MAP_SHIFT[0], FRANCE_CITIES.Brest[1] + MAP_SHIFT[1]];
-const [lx, ly] = [FRANCE_CITIES.Lyon[0] + MAP_SHIFT[0], FRANCE_CITIES.Lyon[1] + MAP_SHIFT[1]];
+export const METEO_MAP = { x: 10, y: 24, s: 0.88 } as const;
+const meteoPt = (town: keyof typeof FRANCE_CITIES): [number, number] => [
+	Math.round(FRANCE_CITIES[town][0] * METEO_MAP.s + METEO_MAP.x),
+	Math.round(FRANCE_CITIES[town][1] * METEO_MAP.s + METEO_MAP.y),
+];
+const [nx, ny] = meteoPt("Nantes");
+const [bx, by] = meteoPt("Brest");
+const [lx, ly] = meteoPt("Lyon");
 export const meteo: Picture = {
 	label: "Wetterkarte für Samstag: Nantes morgens Regen und mittags schön, Brest Wind, Lyon morgens kalt und nachmittags schön",
 	art: [
 		`<rect width="800" height="400" fill="#cbe5f2"/>`,
 		at(
-			MAP_SHIFT[0],
-			MAP_SHIFT[1],
+			METEO_MAP.x,
+			METEO_MAP.y,
 			land("#dce8b9", "#fff8e2") +
 				river("seine") +
 				river("loire") +
@@ -166,56 +174,57 @@ export const meteo: Picture = {
 				cityDot("Nantes", BLUE, 9) +
 				cityDot("Brest", TEAL, 9) +
 				cityDot("Lyon", RED, 9),
+			METEO_MAP.s,
 		),
 		// Map selection rings
-		when("1 all", `<circle cx="${nx}" cy="${ny}" r="22" fill="none" stroke="#b8332a" stroke-width="6"/>`),
-		when("2 all", `<circle cx="${bx}" cy="${by}" r="22" fill="none" stroke="#12696b" stroke-width="6"/>`),
-		when("3 all", `<circle cx="${lx}" cy="${ly}" r="22" fill="none" stroke="#2f5fa8" stroke-width="6"/>`),
-		// Right forecast card (x = 432..784, width 352)
-		`<rect x="432" y="24" width="352" height="352" rx="16" fill="#fffdf6" stroke="#7f9fb8" stroke-width="5"/>`,
+		when("1 all", `<circle cx="${nx}" cy="${ny}" r="20" fill="none" stroke="#b8332a" stroke-width="6"/>`),
+		when("2 all", `<circle cx="${bx}" cy="${by}" r="20" fill="none" stroke="#12696b" stroke-width="6"/>`),
+		when("3 all", `<circle cx="${lx}" cy="${ly}" r="20" fill="none" stroke="#2f5fa8" stroke-width="6"/>`),
+		// Right forecast card (x = 368..788, width 420, center 578)
+		`<rect x="368" y="20" width="420" height="360" rx="16" fill="#fffdf6" stroke="#7f9fb8" stroke-width="5"/>`,
 		when(
 			"0 all",
-			at(608, 66, text("MÉTÉO · SAM.", 40, BLUE)) +
-				`<rect x="448" y="98" width="320" height="82" rx="10" fill="#e6f2fb"/>` +
-				at(608, 122, text("Nantes", 36, BLUE)) +
-				at(608, 160, text("pluie → beau", 36, INK)) +
-				`<rect x="448" y="190" width="320" height="80" rx="10" fill="#e6f6ec"/>` +
-				at(608, 214, text("Brest", 36, TEAL)) +
-				at(608, 250, text("du vent", 36, INK)) +
-				`<rect x="448" y="280" width="320" height="82" rx="10" fill="#fde8e8"/>` +
-				at(608, 304, text("Lyon", 36, RED)) +
-				at(608, 342, text("froid → beau", 36, INK)),
+			at(578, 56, text("MÉTÉO · SAM.", 38, BLUE)) +
+				`<rect x="382" y="84" width="392" height="90" rx="10" fill="#e6f2fb"/>` +
+				at(578, 110, text("Nantes · matin pluie", 36, BLUE)) +
+				at(578, 152, text("midi : il fait beau", 36, INK)) +
+				`<rect x="382" y="182" width="392" height="90" rx="10" fill="#e6f6ec"/>` +
+				at(578, 208, text("Brest · du vent", 36, TEAL)) +
+				at(578, 250, text("toute la journée", 36, INK)) +
+				`<rect x="382" y="280" width="392" height="90" rx="10" fill="#fde8e8"/>` +
+				at(578, 306, text("Lyon · matin froid", 36, RED)) +
+				at(578, 348, text("après-midi : beau", 36, INK)),
 		),
 		when(
 			"1",
 			`<g clip-path="url(#mclip)">` +
-				`<defs><clipPath id="mclip"><rect x="442" y="34" width="332" height="136" rx="10"/></clipPath></defs>` +
-				`<rect x="442" y="34" width="332" height="136" fill="#7aa6c4"/>` +
+				`<defs><clipPath id="mclip"><rect x="382" y="34" width="392" height="136" rx="10"/></clipPath></defs>` +
+				`<rect x="382" y="34" width="392" height="136" fill="#7aa6c4"/>` +
 				rain +
-				at(530, 96, cloud("#dce6ee"), 0.72) +
-				sun(698, 92, 26) +
+				at(496, 96, cloud("#dce6ee"), 0.72) +
+				sun(686, 92, 26) +
 				`</g>` +
-				at(608, 212, text("NANTES", 44, BLUE)) +
-				at(608, 272, text("Matin : il pleut", 36, INK)) +
-				at(608, 330, text("Midi : beau", 38, BROWN)),
+				at(578, 212, text("NANTES", 44, BLUE)) +
+				at(578, 272, text("Matin : il pleut", 36, INK)) +
+				at(578, 330, text("Midi : beau", 38, BROWN)),
 		),
 		when(
 			"2",
-			`<rect x="442" y="34" width="332" height="136" rx="10" fill="#b7dce8"/>` +
-				`<path d="M474 82H676Q704 82 704 62M488 116H716Q744 116 744 136M470 146H640" fill="none" stroke="#12696b" stroke-width="8" stroke-linecap="round"/>` +
-				at(608, 214, text("BREST", 44, TEAL)) +
-				at(608, 276, text("Il y a du vent", 38, INK)) +
-				at(608, 332, text("toute la journée", 36, TEAL)),
+			`<rect x="382" y="34" width="392" height="136" rx="10" fill="#b7dce8"/>` +
+				`<path d="M430 82H676Q704 82 704 62M446 116H716Q744 116 744 136M426 146H640" fill="none" stroke="#12696b" stroke-width="8" stroke-linecap="round"/>` +
+				at(578, 214, text("BREST", 44, TEAL)) +
+				at(578, 276, text("Il y a du vent", 38, INK)) +
+				at(578, 332, text("toute la journée", 36, TEAL)),
 		),
 		when(
 			"3",
-			`<rect x="442" y="34" width="160" height="136" rx="10" fill="#9cc6e4"/>` +
-				`<rect x="614" y="34" width="160" height="136" rx="10" fill="#ffe7a8"/>` +
-				at(522, 102, text("FROID", 38, BLUE)) +
-				sun(694, 102, 30) +
-				at(608, 214, text("LYON", 44, RED)) +
-				at(608, 274, text("Matin : froid", 38, BLUE)) +
-				at(608, 330, text("Après-midi : beau", 36, BROWN)),
+			`<rect x="382" y="34" width="188" height="136" rx="10" fill="#9cc6e4"/>` +
+				`<rect x="586" y="34" width="188" height="136" rx="10" fill="#ffe7a8"/>` +
+				at(476, 102, text("FROID", 38, BLUE)) +
+				sun(680, 102, 30) +
+				at(578, 214, text("LYON", 44, RED)) +
+				at(578, 274, text("Matin : froid", 38, BLUE)) +
+				at(578, 330, text("Après-midi : beau", 36, BROWN)),
 		),
 	].join(""),
 };

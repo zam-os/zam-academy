@@ -1,9 +1,32 @@
 // Stop 7: Avignon (Feste & Mittwochsvergleich, Schulplakat, Comic in drei Bildern).
 import { figure } from "../people";
-import { BLUE, BROWN, GREEN, INK, PURPLE, RED, label, plate, speech } from "./ink";
+import { BLUE, BROWN, GREEN, INK, PURPLE, RED, label, plate } from "./ink";
 import { type Picture, at, when } from "./picture";
-import { basket, bike, indoor, outdoor, sun, text } from "./props";
+import { basket, bike, bubble, indoor, outdoor, sun, text } from "./props";
 import { calendar, schoolBag } from "./things";
+
+const twoLineSpeech = (
+	x: number,
+	y: number,
+	top: string,
+	bottom: string,
+	w: number,
+	tx: number,
+	ty: number,
+	colour: string,
+): string =>
+	at(
+		x,
+		y,
+		bubble(
+			w,
+			98,
+			tx,
+			ty,
+			at(0, -19, text(top, 36)) + at(0, 21, text(bottom, 36)),
+			colour,
+		),
+	);
 
 /** 24. Feste & konkrete Mittwochsvergleiche: 0 = Start, 1 = rentrée, 2 = galette, 3 = Pâques, 4 = mercredi. */
 export const calendrier: Picture = {
@@ -94,8 +117,8 @@ export const affiche: Picture = {
 		at(242, 278, text("Concert · 16 h", 38, BLUE)),
 		at(242, 340, text("Entrée gratuite", 38, GREEN)),
 		// Bike parking notice bottom right
-		at(554, 348, bike("#54606f"), 0.56),
-		at(676, 336, text("Entrée", 38, BROWN)),
+		at(598, 294, bike("#54606f"), 0.52),
+		at(598, 340, text("Vélos à l’entrée", 36, BROWN)),
 	].join(""),
 };
 
@@ -117,23 +140,23 @@ export const bd: Picture = {
 		// Beat 1: Case 1 (Jade searching ticket)
 		when(
 			"1 2 3",
-			at(140, 368, figure("jade", { mood: "worried", right: [40, -110, 52, -96] }), 0.74) +
-				speech(140, 124, "Mon billet ?", 0, 52, "#fff5cc", 36),
+			at(140, 368, figure("jade", { mood: "worried", right: [40, -110, 52, -96] }), 0.72) +
+				twoLineSpeech(140, 128, "Où est", "mon billet ?", 222, 0, 66, "#fff5cc"),
 		),
 		// Beat 2: Case 2 (Caption Plus tard… + Malik checking bag)
 		when(
 			"2 3",
-			at(400, 102, plate(224, "Plus tard…", "#f4eaf9", PURPLE, 36)) +
-				at(366, 368, figure("malik", { mood: "think" }), 0.72) +
-				at(460, 360, schoolBag("#2f7fb5"), 0.74) +
-				speech(410, 180, "Pas ici !", -24, 48, "#e6f2fb", 36),
+			at(400, 96, plate(224, "Plus tard…", "#f4eaf9", PURPLE, 36)) +
+				at(366, 372, figure("malik", { mood: "think" }), 0.68) +
+				at(460, 360, schoolBag("#2f7fb5"), 0.7) +
+				twoLineSpeech(400, 184, "Il n’est", "pas ici.", 192, -24, 62, "#e6f2fb"),
 		),
 		// Beat 3: Case 3 (Jade finds ticket in her pocket!)
 		when(
 			"3",
-			at(660, 368, figure("jade", { mood: "happy", left: [-40, -112, -52, -130] }), 0.74) +
-				`<rect x="590" y="260" width="52" height="32" rx="5" fill="#ffe08a" stroke="#b88414" stroke-width="3"/>` +
-				speech(660, 124, "Trouvé !", 0, 52, "#e6f6ec", 36),
+			at(660, 368, figure("jade", { mood: "happy", left: [-40, -112, -52, -130] }), 0.72) +
+				`<rect x="590" y="264" width="52" height="32" rx="5" fill="#ffe08a" stroke="#b88414" stroke-width="3"/>` +
+				twoLineSpeech(660, 128, "Ah, je l’ai", "trouvé !", 216, 0, 66, "#e6f6ec"),
 		),
 	].join(""),
 };

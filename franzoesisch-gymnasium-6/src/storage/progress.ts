@@ -198,7 +198,7 @@ const hasListened = (
 ): boolean =>
 	listening[id]?.synthetic === true || listening[id]?.partner === true;
 
-/** A legacy v0.2 finished lesson had workshop + quiz + practice + Text 1 or 2 (+ listening). */
+/** A legacy v0.2 finished lesson had workshop + quiz + practice + Text 1 (+ listening). */
 const legacyFinished = (
 	id: string,
 	workshopDone: string[],
@@ -211,11 +211,8 @@ const legacyFinished = (
 	workshopDone.includes(id) &&
 	quizDone.includes(id) &&
 	practiceDone.includes(id) &&
-	([1, 2] as const).some(
-		(slot) =>
-			writingDone.includes(writingKey(id, slot)) &&
-			canReview(drafts[writingKey(id, slot)] ?? ""),
-	) &&
+	writingDone.includes(writingKey(id, 1)) &&
+	canReview(drafts[writingKey(id, 1)] ?? "") &&
 	(!listeningIds.has(id) || hasListened(listening, id));
 
 export function parseProgress(raw: string | null): Progress {

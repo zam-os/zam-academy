@@ -410,7 +410,7 @@ export const JOURNEE: StudioLesson[] = [
 			to: "1 000 000",
 			label: "Zahlen von 200 bis 1 000 000 erkunden",
 			stops: [
-				"200 am Ende: *deux cents* – glatte Hunderter bekommen ein *-s*.",
+				"200 (ohne weitere Zahl): *deux cents* – glatte Hunderter bekommen ein *-s*.",
 				"201: *deux cent un* – folgt eine Zahl, fällt das *-s* weg.",
 				"2 345: *deux mille trois cent quarante-cinq* – Block für Block lesen.",
 				"3 000: *trois mille* – *mille* bekommt nie ein *-s*.",
@@ -420,15 +420,15 @@ export const JOURNEE: StudioLesson[] = [
 		},
 		finalLook: "podium",
 		hook: "Schieb die Zähltafel der Bibliothek in Nantes bis zu einer Million hoch. Wo steht ein *-s* und wo nicht?",
-		found: "*Cents* trägt ein *-s* nur am Ende, *mille* bleibt unverändert, *million* bekommt im Plural ein *-s*.",
+		found: "*Cents* trägt ein *-s*, wenn keine Zahl folgt; *mille* bleibt unverändert, *million* bekommt im Plural *-s*.",
 		pieces: [
 			{
 				kind: "text",
 				title: "Cent und mille",
 				look: "0",
-				text: "Glatte Mehrzahlen von *cent* am Ende bekommen ein *-s*: *deux cents*. Folgt eine Zahl, fällt es weg: *deux cent un*. *Mille* bleibt immer unverändert (*trois mille*).",
+				text: "Glatte Mehrzahlen von *cent* bekommen ein *-s*, wenn keine weitere Zahl folgt: *deux cents* (auch in *deux cents livres*). Folgt eine Zahl, fällt es weg: *deux cent un*. *Mille* bleibt unverändert (*trois mille*).",
 				chips: [
-					[c("object", "deux cents", "200 · am Ende"), c("helper", "deux cent un", "201 · kein -s")],
+					[c("object", "deux cents", "200 · ohne Folgezahl"), c("helper", "deux cent un", "201 · kein -s")],
 					[c("object", "trois mille", "3 000 · ohne -s")],
 				],
 			},
@@ -462,7 +462,7 @@ export const JOURNEE: StudioLesson[] = [
 					["nos", "Ohne -s", "helper"],
 				],
 				[
-					["deux cents", "withs", "Glatte 200 am Ende bekommt ein *-s*."],
+					["deux cents", "withs", "Glatte 200 ohne weitere Zahl bekommt ein *-s*."],
 					["deux millions", "withs", "*Million* ist ein Nomen und bekommt im Plural *-s*."],
 					["deux cent un", "nos", "Hinter *cent* folgt *un* – deshalb kein *-s*."],
 					["trois mille", "nos", "*Mille* ist immer unverändert."],
@@ -531,14 +531,14 @@ export const JOURNEE: StudioLesson[] = [
 		],
 		extra: reqChoice(
 			"p3",
-			"Wie schreibst du 200 am Satzende?",
+			"Wie schreibst du 200, wenn keine weitere Zahl folgt (z.\u00a0B. *deux ___ livres*)?",
 			"deux cents",
 			[
-				["deux cent", "Glatte Hunderter am Satzende brauchen ein *-s*."],
+				["deux cent", "Wenn keine weitere Zahl folgt, bekommt glattes *cent* im Plural ein *-s*."],
 				["deux cent un", "Das ist 201, nicht 200."],
 			],
-			"Glatte Mehrzahlen von *cent* am Satzende bekommen ein *-s*: *deux cents*.",
-			"Folgt nach 200 noch eine Ziffer? Nein – also mit *-s*.",
+			"Glatte Mehrzahlen von *cent* tragen ein *-s*, sobald keine weitere Zahl folgt – auch mitten im Satz (*deux cents livres*).",
+			"Folgt hinter 200 noch eine weitere Zahl? Nein – also mit *-s*.",
 		),
 		bonus: [
 			bonusType(
@@ -637,7 +637,7 @@ export const JOURNEE: StudioLesson[] = [
 				look: "all",
 				text: "Fehlt ein Wort, umschreibe es über Ort oder Zweck: *une médiathèque* = *un endroit où on peut lire et écouter de la musique*. Gegenteile helfen auch: *chaud* ↔ *froid*.",
 				chips: [
-					[c("object", "chaud", "warm"), c("helper", "↔"), c("object", "froid", "kalt")],
+					[c("object", "chaud", "warm"), c("helper", "~↔"), c("object", "froid", "kalt")],
 				],
 			},
 			{

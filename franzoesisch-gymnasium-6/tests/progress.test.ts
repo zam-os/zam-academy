@@ -110,17 +110,22 @@ describe("independent listening evidence", () => {
 });
 
 describe("old v0.2 saves and voluntary bonus rules", () => {
-	it("keeps finished v0.2 lessons finished (including listening) and preserves drafts", () => {
+	it("keeps finished v0.2 lessons finished (Text 1 + listening) and preserves drafts from both slots", () => {
 		const saved = {
 			activeLessonId: "f6-1-routine",
 			level: 2,
 			quizDone: ["f6-1-routine", id],
 			practiceDone: ["f6-1-routine", id],
 			workshopDone: ["f6-1-routine", id],
-			writingDone: [writingKey("f6-1-routine", 1), writingKey(id, 2)],
+			writingDone: [
+				writingKey("f6-1-routine", 1),
+				writingKey(id, 1),
+				writingKey(id, 2),
+			],
 			drafts: {
 				[writingKey("f6-1-routine", 1)]: "À sept heures, je prends le petit déjeuner.",
-				[writingKey(id, 2)]: firstText,
+				[writingKey(id, 1)]: firstText,
+				[writingKey(id, 2)]: changedText,
 			},
 			listening: { [id]: { synthetic: false, partner: true } },
 		};
@@ -129,7 +134,26 @@ describe("old v0.2 saves and voluntary bonus rules", () => {
 		expect(isComplete(parsed, "f6-1-routine")).toBe(true);
 		expect(isComplete(parsed, id)).toBe(true);
 		expect(parsed.drafts[writingKey("f6-1-routine", 1)]).toContain("sept heures");
-		expect(parsed.drafts[writingKey(id, 2)]).toBe(firstText);
+		expect(parsed.drafts[writingKey(id, 1)]).toBe(firstText);
+		expect(parsed.drafts[writingKey(id, 2)]).toBe(changedText);
+	});
+	it("does not retroactively finish a v0.2 lesson that only completed Text 2, while preserving its draft", () => {
+		const onlyText2 = "f6-1-weekend";
+		const saved = {
+			level: 2,
+			quizDone: [onlyText2],
+			practiceDone: [onlyText2],
+			workshopDone: [onlyText2],
+			writingDone: [writingKey(onlyText2, 2)],
+			drafts: {
+				[writingKey(onlyText2, 2)]:
+					"Salut, Emma ! D’abord, je suis allée au marché. À bientôt !",
+			},
+		};
+		const parsed = parseProgress(JSON.stringify(saved));
+		expect(parsed.earlier).toEqual([]);
+		expect(isComplete(parsed, onlyText2)).toBe(false);
+		expect(parsed.drafts[writingKey(onlyText2, 2)]).toContain("marché");
 	});
 	it("never lets bonus tasks finish a half-done lesson from v0.2 or v0.3", () => {
 		const half = "f6-1-ville";

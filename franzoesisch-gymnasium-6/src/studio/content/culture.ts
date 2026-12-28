@@ -64,7 +64,7 @@ export const CULTURE: StudioLesson[] = [
 				look: "4",
 				text: "Der Mittwoch ist je nach Schule verschieden. Im Beispiel endet Jades Unterricht um 12 Uhr, Bens um 15 Uhr – beide haben mittwochs Unterricht und machen nachmittags etwas mit anderen. Nenne konkrete Personen und auch Gemeinsamkeiten!",
 				chips: [
-					[c("subject", "Jade : 12 h"), c("subject", "Ben : 15 h"), c("helper", "Gemeinsam: Unterricht & Freizeit")],
+					[c("subject", "Jade : 12 h"), c("subject", "Ben : 15 h"), c("helper", "~Gemeinsam: Unterricht & Freizeit")],
 				],
 			},
 		],
@@ -258,7 +258,7 @@ export const CULTURE: StudioLesson[] = [
 				look: "titre",
 				text: "Suche auf einem Plakat immer zuerst Thema (Was?), Termin (Wann?) und Ort (Wo?): *Festival du collège*, *Samedi 18 mai · 14 h*, *cour du collège*.",
 				chips: [
-					[c("subject", "Was? Thema"), c("time", "Wann? Termin"), c("place", "Wo? Ort")],
+					[c("subject", "~Was? Thema"), c("time", "~Wann? Termin"), c("place", "~Wo? Ort")],
 				],
 			},
 			{
@@ -364,7 +364,7 @@ export const CULTURE: StudioLesson[] = [
 				["~Im Comic-Atelier.", "Im Atelier findet der Workshop statt; Fahrräder bleiben draußen."],
 				["~Direkt vor der Bühne.", "Fahrräder werden am Eingang abgestellt (*à l’entrée*)."],
 			],
-			"Auf dem Plakat steht *Les vélos restent à l’entrée* (Fahrräder bleiben am Eingang).",
+			"Auf dem Plakat steht *Vélos à l’entrée* (im Text: *Les vélos restent à l’entrée* – Fahrräder bleiben am Eingang).",
 			"Schau unten rechts auf das Fahrradsymbol auf dem Plakat.",
 		),
 		bonus: [
@@ -439,7 +439,7 @@ export const CULTURE: StudioLesson[] = [
 				look: "2",
 				text: "In die Sprechblase kommt genau das, was die Figur spricht. Eine kleine Bildunterschrift ergänzt Ort, Zeit oder einen Übergang wie *Plus tard…*",
 				chips: [
-					[c("subject", "Sprechblase", "gesprochene Worte"), c("time", "Plus tard…", "Bildunterschrift")],
+					[c("subject", "~Sprechblase", "gesprochene Worte"), c("time", "Plus tard…", "Bildunterschrift")],
 				],
 			},
 			{

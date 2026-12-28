@@ -173,7 +173,7 @@ describe("Actual page event handlers", () => {
 		await app.click("#check");
 		expect(app.say()).toBe(flat(b1.help ?? ""));
 	});
-	it("keeps a v0.2 finished lesson finished on the map and never lets bonus finish a half-done one", async () => {
+	it("keeps a v0.2 finished lesson (Text 1) finished on the map, keeps a Text-2-only v0.2 lesson unfinished and never lets bonus finish it", async () => {
 		const done = lessonOf("f6-1-routine");
 		const half = lessonOf("f6-1-ville");
 		const v02 = {
@@ -182,10 +182,12 @@ describe("Actual page event handlers", () => {
 			quizDone: [done.id, half.id],
 			practiceDone: [done.id, half.id],
 			workshopDone: [done.id, half.id],
-			writingDone: [writingKey(done.id, 2)],
+			writingDone: [writingKey(done.id, 1), writingKey(half.id, 2)],
 			drafts: {
-				[writingKey(done.id, 2)]:
+				[writingKey(done.id, 1)]:
 					"À sept heures, je prends le petit déjeuner. Puis je vais au collège.",
+				[writingKey(half.id, 2)]:
+					"Dans ce village de Bretagne, Max prend le car.",
 			},
 		};
 		const app = await openApp("", v02);
@@ -198,6 +200,7 @@ describe("Actual page event handlers", () => {
 		expect(
 			app.get(`[data-lesson="${half.id}"]`).classList.contains("complete"),
 		).toBe(false);
+		expect(app.read().drafts[writingKey(half.id, 2)]).toContain("Bretagne");
 		await app.click(`[data-lesson="${half.id}"]`);
 		app.step("practice");
 		await practisePages(app, half, bonusPages(half));

@@ -79,7 +79,7 @@ function greeting(state: JourneyState): string {
 		return `<h1>${whole ? `${STOPS[arrival.stage].name} geschafft!` : "Neues Reise-Ticket!"}</h1><div class="print">${ticket(arrival, studioLesson(arrival.id))}</div>${count}`;
 	}
 	if (!begun)
-		return `<h1>Zweite Etappe durch Frankreich</h1>${says("lina", '<span lang="fr">Salut\u00a0!</span> Ich bin Lina – unser Zug aus Klasse\u00a05 rollt weiter zu acht neuen Zielen.')}${says("noe", "Und ich bin Noé! Mit neuen Freunden erlebst du dein zweites Jahr Französisch – jede Lektion bringt ein Reise-Ticket.")}`;
+		return `<h1>Zweite Etappe durch Frankreich</h1>${says("lina", '<span lang="fr">Salut\u00a0!</span> Ich bin Lina – unser Zug aus Klasse\u00a05 rollt weiter.')}${says("noe", "Und ich bin Noé! Acht neue Ziele – jede Lektion bringt ein Reise-Ticket.")}`;
 	return `<h1>Zweite Etappe durch Frankreich</h1>${says("lina", next ? `Unser Zug wartet in ${STOPS[next.stage].name}.` : 'Alle acht Ziele geschafft. <span lang="fr">Bravo\u00a0!</span>')}${count}`;
 }
 

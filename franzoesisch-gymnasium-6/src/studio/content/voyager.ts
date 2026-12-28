@@ -254,7 +254,7 @@ export const VOYAGER: StudioLesson[] = [
 				look: "2",
 				text: "In *à onze heures au lieu de dix heures trente* markiert *au lieu de* den ersetzten alten Zeitpunkt. Es gilt elf Uhr, Gleis sechs: „Der Zug fährt um elf Uhr von Gleis sechs ab.“",
 				chips: [
-					[c("place", "Nantes"), c("time", "11 h (neu)", "gilt!"), c("place", "voie 6")],
+					[c("place", "Nantes"), c("time", "11 h", "neu · gilt!"), c("place", "voie 6")],
 					[c("helper", "au lieu de 10 h 30", "ersetzt")],
 				],
 			},
@@ -371,9 +371,9 @@ export const VOYAGER: StudioLesson[] = [
 			"Extra: Bahnhofsauskunft mit französischer Rückfrage und deutscher Weitergabe für Nantes.",
 		],
 		starts: [
-			"Der Zug nach Nantes fährt jetzt",
+			"~Der Zug nach Nantes fährt jetzt",
 			"Excusez-moi, le train pour Nantes part",
-			"Neuer Start: elf Uhr, Gleis",
+			"~Neuer Start: elf Uhr, Gleis",
 		],
 		topic: "Verkehrshinweise hören und vermitteln",
 		card: "Le train pour Nantes part à onze heures, voie six.",
@@ -490,7 +490,7 @@ export const VOYAGER: StudioLesson[] = [
 				],
 				"~Danke fürs Nachschauen, dann nehme ich die Suppe und den Obstsalat!",
 				"Karte und Rezept sicher erklärt!",
-				{ look: "0" },
+				{ look: "card" },
 			),
 		],
 		tips: [
@@ -538,7 +538,7 @@ export const VOYAGER: StudioLesson[] = [
 			"Extra: Bestelle höflich Gericht und Dessert und erkläre einer zweiten Person ihre Wahl.",
 		],
 		starts: [
-			"Ja, der Teig enthält",
+			"~Ja, der Teig enthält",
 			"Je voudrais la crêpe au fromage et",
 			"D’abord, mettez",
 		],

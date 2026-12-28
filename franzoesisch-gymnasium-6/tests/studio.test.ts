@@ -292,9 +292,9 @@ describe("workshop rounds", () => {
 				),
 			);
 	});
-	it("shows the referenced picture in every round that asks about a map, photo, board, poster, menu, form or comic", () => {
+	it("shows the referenced picture in every round that asks about a map, photo, board, poster, menu, form, comic or pictures", () => {
 		const mustShowPicture =
-			/\b(Foto|Karte|Plan|Plakat|Tafel|Formular|Wetterkarte|Balkengrafik|Comic|Bild|Case 2)\b/i;
+			/(?:^|[^\p{L}])(Foto|Photo|Karte|Karten|Plan|Plakat|Tafel|Formular|Wetterkarte|Balkengrafik|Comic|Bild|Bilder|Bildern|Bildebenen|Skizze|Case 2)(?=$|[^\p{L}])/iu;
 		for (const s of STUDIO) {
 			s.rounds.forEach((r, i) => {
 				const texts = [r.title, r.prompt];
@@ -314,6 +314,10 @@ describe("workshop rounds", () => {
 				).toBe(true);
 			});
 		}
+		// Specific review regressions: three scenes that must show their picture/ingredients
+		expect((STUDIO.find((s) => s.id === "f6-1-weekend")?.rounds[0] as { look?: string })?.look).toBe("cards");
+		expect((STUDIO.find((s) => s.id === "f6-1-restaurant")?.rounds[2] as { look?: string })?.look).toBe("card");
+		expect((STUDIO.find((s) => s.id === "f6-1-accord")?.rounds[2] as { looks?: string[] | null })?.looks).toBeTruthy();
 	});
 	it("marks German dialogue lines with ~ so French TTS never speaks German", () => {
 		const germanTalk =
@@ -656,28 +660,52 @@ describe("text rules and ZAM card coverage", () => {
 		for (const s of STUDIO)
 			expect(s.hook.split(/\s+/).length, s.id).toBeLessThanOrEqual(20);
 	});
-	it("puts a card for a German word on the right shelf", () => {
-		const cards = STUDIO.flatMap((s) => [
+	it("puts a card, chip or starter for a German word on the right shelf (~)", () => {
+		const items = STUDIO.flatMap((s) => [
+			...s.pieces.flatMap((p) =>
+				p.kind === "text"
+					? (p.chips ?? []).flat().map((chip) => ({
+							where: `${s.id} chip`,
+							text: chip.text,
+						}))
+					: [],
+			),
+			...s.starts.map((text) => ({ where: `${s.id} start`, text })),
 			...s.rounds.flatMap((r) =>
 				r.kind === "place"
-					? r.cards.map((c) => c.text)
+					? r.cards.map((c) => ({ where: `${s.id} card`, text: c.text }))
 					: r.kind === "talk"
-						? r.turns.flatMap((t) => t.options.map((o) => o.text))
+						? r.turns.flatMap((t) =>
+								t.options.map((o) => ({ where: `${s.id} talk`, text: o.text })),
+							)
 						: r.kind === "mixer"
-							? r.lines.flatMap((l) => l.options.map((o) => o.text))
+							? r.lines.flatMap((l) =>
+									l.options.map((o) => ({
+										where: `${s.id} mixer`,
+										text: o.text,
+									})),
+								)
 							: [],
 			),
 			...[s.extra, ...s.bonus].flatMap((t) =>
 				t.kind === "choice"
-					? [t.answer, ...t.wrong]
+					? [t.answer, ...t.wrong].map((text) => ({
+							where: `${s.id} ${t.id}`,
+							text,
+						}))
 					: t.kind === "tap"
-						? t.segments
+						? t.segments.map((text) => ({
+								where: `${s.id} ${t.id}`,
+								text,
+							}))
 						: [],
 			),
 		]);
-		const german = /\b(und|nicht|der|das|ist|ein|eine|kein|weil|für)\b|[äß]/;
-		for (const card of cards)
-			if (german.test(card)) expect(card).toMatch(/^~/);
+		const german =
+			/\b(und|nicht|der|die|das|ist|ein|eine|kein|weil|für|neu|Was|Wann|Wo|Thema|Termin|Ort|Sprechblase|Abdecken|Abrufen|Durchgang|Vokabelanhang|Lernheft|Gemeinsam|Unterricht|Freizeit|Atlantik|Zug|jetzt|Neuer|Uhr|Gleis|Teig|Akzente|Karte|Abfahrt|Morgen|decke|Korrigiert)\b|[äöüß]|^↔$/;
+		for (const { where, text } of items)
+			if (german.test(text))
+				expect(text, `${where}: "${text}"`).toMatch(/^~/);
 	});
 	it("keeps every explanation piece concise", () => {
 		for (const s of STUDIO)

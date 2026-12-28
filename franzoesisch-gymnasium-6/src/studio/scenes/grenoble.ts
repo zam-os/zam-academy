@@ -58,40 +58,52 @@ export const trajet: Picture = {
 	].join(""),
 };
 
-/** 23. Menü & Crêpe-Rezept: beats 0 = Menu du jour, 1 = farine dans un bol, 2 = œufs + lait, 3 = faites cuire. */
+/** 23. Menü & Crêpe-Rezept: beats 0 = Menu du jour, 1 = farine dans un bol, 2 = œufs + lait, 3 = faites cuire, card = Menü + Zutatenliste. */
 export const restaurant: Picture = {
-	label: "Tageskarte im Bistro (Suppe, Käse-Crêpe, Obstsalat) und die drei Schritte des Crêpe-Rezepts",
+	label: "Tageskarte im Bistro (Suppe, Käse-Crêpe, Obstsalat) und die drei Schritte und Zutaten des Crêpe-Rezepts",
 	art: [
 		indoor("#f5e4c8", "#bc8d60", "#825a36"),
-		// Left: Bistro menu slate (x=24..456, width 432)
-		`<rect x="24" y="28" width="432" height="340" rx="14" fill="#26323d" stroke="#8a5f3b" stroke-width="6"/>`,
-		at(240, 76, text("MENU DU JOUR", 42, "#ffe08a")),
-		`<path d="M52 106H428" stroke="#6f8090" stroke-width="3"/>`,
-		at(240, 152, text("1. Soupe de légumes", 38, "#eef4f8")),
-		at(240, 224, text("2. Crêpe au fromage", 38, "#fff5cc")),
-		at(240, 296, text("3. Salade de fruits", 38, "#c9f2d4")),
-		// Right: Kitchen recipe counter (x=474..782)
-		at(628, 362, table(294, "#c98a55", 88)),
-		when("0", label(628, 128, "Recette · 3 étapes", "#fffdf6", INK, 36) + at(628, 274, bowl("#2f5fa8"))),
+		// Left: Bistro menu slate (x=20..440, width 420, center 230)
+		`<rect x="20" y="28" width="420" height="340" rx="14" fill="#26323d" stroke="#8a5f3b" stroke-width="6"/>`,
+		at(230, 76, text("MENU DU JOUR", 42, "#ffe08a")),
+		`<path d="M46 106H414" stroke="#6f8090" stroke-width="3"/>`,
+		at(230, 152, text("1. Soupe de légumes", 36, "#eef4f8")),
+		at(230, 224, text("2. Crêpe au fromage", 36, "#fff5cc")),
+		at(230, 296, text("3. Salade de fruits", 36, "#c9f2d4")),
+		// Right: Kitchen recipe counter (x=456..784, center 620)
+		when("0 1 2 3", at(620, 362, table(294, "#c98a55", 88))),
+		when("0", label(620, 128, "Recette · 3 étapes", "#fffdf6", INK, 36) + at(620, 274, bowl("#2f5fa8"))),
 		when(
 			"1",
-			label(628, 92, "1 · D’abord", "#e6f2fb", BLUE, 40) +
-				label(628, 162, "farine → bol", "#fffdf6", INK, 38) +
-				at(628, 274, bowl("#2f5fa8")),
+			label(620, 92, "1 · D’abord", "#e6f2fb", BLUE, 40) +
+				label(620, 162, "farine → bol", "#fffdf6", INK, 38) +
+				at(620, 274, bowl("#2f5fa8")),
 		),
 		when(
 			"2",
-			label(628, 92, "2 · Ensuite", "#e6f6ec", GREEN, 40) +
-				label(628, 162, "2 œufs + lait", "#fffdf6", INK, 38) +
-				at(588, 274, bowl("#2c7040")) +
-				`<ellipse cx="678" cy="252" rx="16" ry="22" fill="#f7e3c3" stroke="#b9935c" stroke-width="3"/>` +
-				`<ellipse cx="716" cy="252" rx="16" ry="22" fill="#f7e3c3" stroke="#b9935c" stroke-width="3"/>`,
+			label(620, 92, "2 · Ensuite", "#e6f6ec", GREEN, 40) +
+				label(620, 162, "2 œufs + lait", "#fffdf6", INK, 38) +
+				at(580, 274, bowl("#2c7040")) +
+				`<ellipse cx="670" cy="252" rx="16" ry="22" fill="#f7e3c3" stroke="#b9935c" stroke-width="3"/>` +
+				`<ellipse cx="708" cy="252" rx="16" ry="22" fill="#f7e3c3" stroke="#b9935c" stroke-width="3"/>`,
 		),
 		when(
 			"3",
-			label(628, 92, "3 · Enfin", "#fde8e8", RED, 40) +
-				label(628, 162, "faites cuire !", "#fff5cc", RED, 38) +
-				at(628, 274, crepe, 1.15),
+			label(620, 92, "3 · Enfin", "#fde8e8", RED, 40) +
+				label(620, 162, "faites cuire !", "#fff5cc", RED, 38) +
+				at(620, 274, crepe, 1.15),
+		),
+		when(
+			"card",
+			`<rect x="456" y="28" width="328" height="340" rx="14" fill="#fffdf6" stroke="#8a5f3b" stroke-width="5"/>` +
+				at(620, 74, text("INGRÉDIENTS", 36, RED)) +
+				`<path d="M480 104H760" stroke="#cfc3a8" stroke-width="3"/>` +
+				`<rect x="474" y="122" width="292" height="58" rx="10" fill="#e6f2fb"/>` +
+				at(620, 151, text("farine (bol)", 36, BLUE)) +
+				`<rect x="474" y="192" width="292" height="58" rx="10" fill="#fff5cc"/>` +
+				at(620, 221, text("2 œufs", 38, BROWN)) +
+				`<rect x="474" y="262" width="292" height="62" rx="10" fill="#fde8e8" stroke="#b8332a" stroke-width="3"/>` +
+				at(620, 293, text("un peu de lait", 36, RED)),
 		),
 	].join(""),
 };

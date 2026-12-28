@@ -96,41 +96,41 @@ export const etrePasse: Picture = {
 	].join(""),
 };
 
-/** 16. Wochenend-Erzählung in drei Bildern: beats 0..3 (D’abord, Puis, Ensuite). */
+/** 16. Wochenend-Erzählung in drei Bildern: beats 0..3 (D’abord, Puis, Ensuite) + "cards" (drei Bilder ohne französische Lösungswörter). */
 export const weekend: Picture = {
 	label: "Wochenende in drei Bildern: erst Markt (d’abord), dann Äpfel kaufen (puis), danach Kuchen backen (ensuite)",
 	art: [
 		indoor("#f3e8d8", "#b98a5f", "#805a36"),
 		// Frame 1: D'abord (market)
 		`<rect x="26" y="48" width="234" height="296" rx="14" fill="#eef6ee" stroke="#2f5fa8" stroke-width="5"/>`,
-		at(143, 86, text("1 · D’abord", 40, BLUE)),
+		when("0 1 2 3", at(143, 86, text("1 · D’abord", 40, BLUE))),
+		when("cards", at(143, 86, text("Bild 1", 40, BLUE))),
 		when(
-			"1 2 3",
+			"1 2 3 cards",
 			at(143, 122, awning(210, "#c43a49", "#fff8ec")) +
-				at(143, 308, figure("jade", { mood: "happy" }), 0.65) +
-				at(143, 326, plate(210, "au marché", "#fffdf6", INK, 38)),
+				at(143, 308, figure("jade", { mood: "happy" }), 0.65),
 		),
+		when("1 2 3", at(143, 326, plate(210, "au marché", "#fffdf6", INK, 38))),
 		// Arrow 1 -> 2
-		when("2 3", arrow(262, 196, 282, 196, BLUE, 7)),
+		when("2 3 cards", arrow(262, 196, 282, 196, BLUE, 7)),
 		// Frame 2: Puis (apples)
 		`<rect x="283" y="48" width="234" height="296" rx="14" fill="#fff8ec" stroke="#2c7040" stroke-width="5"/>`,
-		at(400, 86, text("2 · Puis", 40, GREEN)),
+		when("0 1 2 3", at(400, 86, text("2 · Puis", 40, GREEN))),
+		when("cards", at(400, 86, text("Bild 2", 40, GREEN))),
 		when(
-			"2 3",
+			"2 3 cards",
 			at(362, 232, apple("#d2423a"), 1.15) +
-				at(438, 232, apple("#63aa54"), 1.15) +
-				at(400, 326, plate(220, "des pommes", "#fffdf6", INK, 36)),
+				at(438, 232, apple("#63aa54"), 1.15),
 		),
+		when("2 3", at(400, 326, plate(220, "des pommes", "#fffdf6", INK, 36))),
 		// Arrow 2 -> 3
-		when("3", arrow(519, 196, 539, 196, GREEN, 7)),
+		when("3 cards", arrow(519, 196, 539, 196, GREEN, 7)),
 		// Frame 3: Ensuite (tart)
 		`<rect x="540" y="48" width="234" height="296" rx="14" fill="#fef2e6" stroke="#b8332a" stroke-width="5"/>`,
-		at(657, 86, text("3 · Ensuite", 40, RED)),
-		when(
-			"3",
-			at(657, 248, cake(3), 0.95) +
-				at(657, 326, plate(210, "une tarte !", "#fffdf6", RED, 38)),
-		),
+		when("0 1 2 3", at(657, 86, text("3 · Ensuite", 40, RED))),
+		when("cards", at(657, 86, text("Bild 3", 40, RED))),
+		when("3 cards", at(657, 248, cake(3), 0.95)),
+		when("3", at(657, 326, plate(210, "une tarte !", "#fffdf6", RED, 38))),
 		when("0", label(400, 206, "Samedi en trois images", "#fffdf6", INK, 44)),
 	].join(""),
 };

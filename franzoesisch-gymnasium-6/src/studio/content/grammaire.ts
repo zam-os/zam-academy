@@ -156,7 +156,7 @@ export const GRAMMAIRE: StudioLesson[] = [
 			mixer(
 				"Endungen abgleichen",
 				"Wähle zu jedem Nomen die exakt angepasste Adjektivform.",
-				null,
+				["n0 c0", "n3 c1", "n2 c1", "n2 c1"],
 				[
 					[
 						"Sur la photo, il y a une ",
@@ -1007,7 +1007,7 @@ export const GRAMMAIRE: StudioLesson[] = [
 				kind: "text",
 				title: "Ouvrir: Endungen wie -er",
 				look: "2",
-				text: "*Ouvrir* endet auf *-ir*, trägt aber Endungen wie *parler*: *j’ouvre, tu ouvres, elle ouvre, nous ouvrons, vous ouvrez, elles ouvrent*.",
+				text: "*Ouvrir* endet auf *-ir*, trägt aber Endungen wie *parler*: *j’ouvre, tu ouvres, elle ouvre, nous ouvrons, vous ouvrez, elles ouvrent*. Beispiel: *Tu ouvres la porte.*",
 				chips: [
 					[c("verb", "j’ouvre"), c("verb", "tu ouvres"), c("verb", "nous ouvrons"), c("verb", "elles ouvrent")],
 				],

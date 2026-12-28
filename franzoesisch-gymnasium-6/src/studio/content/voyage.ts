@@ -1,5 +1,5 @@
 // Stop 5: Dijon (Bildbeschreibung, Frankreichkarte, Wegbeschreibung, Wetterbericht).
-import { MAP_SHIFT, chemin, meteo, photo, ville } from "../scenes/dijon";
+import { MAP_SHIFT, METEO_MAP, chemin, meteo, photo, ville } from "../scenes/dijon";
 import { FRANCE_CITIES, type Town } from "../scenes/map";
 import type { StudioLesson } from "../types";
 import {
@@ -16,6 +16,10 @@ import {
 const cityAt = (town: Town): [number, number] => [
 	Math.round(FRANCE_CITIES[town][0] + MAP_SHIFT[0]),
 	Math.round(FRANCE_CITIES[town][1] + MAP_SHIFT[1]),
+];
+const meteoAt = (town: Town): [number, number] => [
+	Math.round(FRANCE_CITIES[town][0] * METEO_MAP.s + METEO_MAP.x),
+	Math.round(FRANCE_CITIES[town][1] * METEO_MAP.s + METEO_MAP.y),
 ];
 
 export const VOYAGE: StudioLesson[] = [
@@ -279,7 +283,7 @@ export const VOYAGE: StudioLesson[] = [
 				look: "bretagne",
 				text: "Die *Bretagne* liegt im Nordwesten am Atlantik und am Ärmelkanal; ihre Hauptstadt ist *Rennes*. *Nantes* gehört heute zu *Pays de la Loire* und ist historisch mit der Bretagne verbunden.",
 				chips: [
-					[c("place", "Bretagne", "Nordwesten"), c("place", "Rennes", "Hauptstadt"), c("place", "Atlantik & Ärmelkanal")],
+					[c("place", "Bretagne", "Nordwesten"), c("place", "Rennes", "Hauptstadt"), c("place", "~Atlantik & Ärmelkanal")],
 				],
 			},
 			{
@@ -476,7 +480,7 @@ export const VOYAGE: StudioLesson[] = [
 					["biblio", 168, 108, "Bibliothèque", 62],
 					["musee", 636, 108, "Musée", 62],
 					["gare", 400, 56, "Gare", 56],
-					["cafe", 554, 304, "Café", 56],
+					["cafe", 526, 268, "Café", 56],
 				],
 				[
 					["Allez tout droit jusqu’au café, puis tournez à gauche.", "biblio", "Links nach dem Café liegt die *Bibliothèque*."],
@@ -565,13 +569,13 @@ export const VOYAGE: StudioLesson[] = [
 			),
 			bonusChoice(
 				"b2",
-				"Schau auf den Plan: Wie kommst du vom *Départ* am schnellsten zum *Musée*?",
+				"Ein Gast will zum Museum (*le musée*). Vom Start geht es geradeaus bis zum Café, dort liegt das Museum rechts. Welche höfliche Wegbeschreibung stimmt?",
 				"Allez tout droit jusqu’au café, puis tournez à droite.",
 				[
-					["Allez tout droit jusqu’au café, puis tournez à gauche.", "Links am Café gelangst du zur Bibliothek."],
-					["Allez tout droit jusqu’à la gare, puis tournez à gauche.", "Dann bist du schon an der Kreuzung vorbeigelaufen."],
+					["Allez tout droit jusqu’au café, puis tournez à gauche.", "*À gauche* führt nach links, nicht nach rechts zum Museum."],
+					["Allez tout droit jusqu’à la gare, puis tournez à droite.", "Der Orientierungspunkt zum Abbiegen ist das Café, nicht der Bahnhof."],
 				],
-				"Vom Start gehst du geradeaus bis zum Café und biegst dort rechts zum Museum ab.",
+				"Zuerst geradeaus bis zum Orientierungspunkt (*jusqu’au café*), dann rechts abbiegen (*puis tournez à droite*).",
 			),
 		],
 		again: "Wegdialog (*Excusez-moi, pour aller… ?*) lesen",
@@ -597,17 +601,17 @@ export const VOYAGE: StudioLesson[] = [
 				{
 					text: "Nantes",
 					say: "*À Nantes, il pleut le matin. À midi, il fait beau.* – Ort und Zeit zusammen prüfen!",
-					at: [cityAt("Nantes")[0], cityAt("Nantes")[1], 36],
+					at: [meteoAt("Nantes")[0], meteoAt("Nantes")[1], 36],
 				},
 				{
 					text: "Brest",
 					say: "*À Brest, il y a du vent toute la journée.* – den ganzen Tag windig.",
-					at: [cityAt("Brest")[0], cityAt("Brest")[1], 36],
+					at: [meteoAt("Brest")[0], meteoAt("Brest")[1], 36],
 				},
 				{
 					text: "Lyon",
 					say: "*À Lyon, il fait froid le matin, mais il fait beau l’après-midi.*",
-					at: [cityAt("Lyon")[0], cityAt("Lyon")[1], 36],
+					at: [meteoAt("Lyon")[0], meteoAt("Lyon")[1], 36],
 				},
 			],
 		},
@@ -636,8 +640,8 @@ export const VOYAGE: StudioLesson[] = [
 				look: "3",
 				text: "*À Nantes, il pleut le matin. À midi, il fait beau.* Beide Sätze stimmen gleichzeitig, weil *à midi* eine neue Tageszeit für Nantes ankündigt.",
 				chips: [
-					[c("place", "Nantes"), c("time", "matin: il pleut"), c("time", "midi: il fait beau")],
-					[c("place", "Lyon"), c("time", "matin: froid"), c("time", "après-midi: beau")],
+					[c("place", "Nantes"), c("time", "matin : il pleut"), c("time", "midi : il fait beau")],
+					[c("place", "Lyon"), c("time", "matin : froid"), c("time", "après-midi : beau")],
 				],
 			},
 		],

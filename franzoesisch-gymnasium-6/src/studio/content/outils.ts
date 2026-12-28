@@ -187,7 +187,7 @@ export const OUTILS: StudioLesson[] = [
 		starts: [
 			"Où est le vélo ?",
 			"Dans la rue ou devant",
-			"Akzente: où (Ort) und",
+			"~Akzente: où (Ort) und",
 		],
 		topic: "Laute, Lautschrift und Akzente",
 		card: "Où est le vélo ? Dans la rue ou devant l’école ?",
@@ -220,7 +220,7 @@ export const OUTILS: StudioLesson[] = [
 				look: "1",
 				text: "Decke zuerst die französische Seite ab und rufe eine kleine Wortgruppe ab: *la gare, à la gare, Je vais à la gare*. Markiere danach, was du morgen noch einmal übst.",
 				chips: [
-					[c("helper", "1. Abdecken"), c("verb", "2. Abrufen"), c("object", "3. Prüfen & wiederholen")],
+					[c("helper", "~1. Abdecken"), c("verb", "~2. Abrufen"), c("object", "~3. Prüfen & wiederholen")],
 				],
 			},
 			{
@@ -229,7 +229,7 @@ export const OUTILS: StudioLesson[] = [
 				look: "3",
 				text: "Lies denselben Text zweimal mit je einem Ziel: erst Sinn und Reihenfolge, danach gezielt eine Sprachregel, etwa die Angleichung (*l’accord*): *Elles sont arrivées*, *ils sont arrivés*.",
 				chips: [
-					[c("subject", "Durchgang 1", "Sinn & Reihenfolge"), c("verb", "Durchgang 2", "eine Regel (l’accord)")],
+					[c("subject", "~Durchgang 1", "Sinn & Reihenfolge"), c("verb", "~Durchgang 2", "eine Regel (l’accord)")],
 				],
 			},
 			{
@@ -238,7 +238,7 @@ export const OUTILS: StudioLesson[] = [
 				look: "2",
 				text: "Bist du bei einer Verbform oder Schreibweise unsicher, schlage gezielt im Vokabelanhang oder in der Verbübersicht deines Lehrwerks nach und vergleiche mit deinem Heft.",
 				chips: [
-					[c("place", "Verbübersicht"), c("place", "Vokabelanhang"), c("object", "eigenes Lernheft")],
+					[c("place", "~Verbübersicht"), c("place", "~Vokabelanhang"), c("object", "~eigenes Lernheft")],
 				],
 			},
 		],
@@ -355,9 +355,9 @@ export const OUTILS: StudioLesson[] = [
 			"Extra: Überarbeite den kurzen Entwurf (*Elles sont arrivé…*) und nenne deinen eigenen Kontrollpunkt.",
 		],
 		starts: [
-			"Karte 1: die Abfahrt →",
-			"Morgen decke ich die",
-			"Korrigiert: Elles sont arrivées à Lyon. Ensuite,",
+			"~Karte 1: die Abfahrt →",
+			"~Morgen decke ich die",
+			"~Korrigiert: Elles sont arrivées à Lyon. Ensuite,",
 		],
 		topic: "Aktiv abrufen, überarbeiten, nachschlagen",
 		card: "Elles sont arrivées à Lyon.",

@@ -425,6 +425,7 @@ export const PASSE: StudioLesson[] = [
 					["Ensuite, nous avons préparé une tarte. À bientôt !", "s4", "Zuletzt wird der Kuchen gebacken und verabschiedet."],
 				],
 				"E-Mail-Rahmen und Reihenfolge stimmen perfekt!",
+				{ look: "cards" },
 			),
 			mixer(
 				"Être oder avoir im Wechsel",
