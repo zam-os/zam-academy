@@ -106,8 +106,8 @@ const lesestrategien: StudioLesson = {
 			"0",
 			[
 				["title", 520, 64, "Schulbücherei", 28, 210],
-				["days", 596, 128, "Di und Do", 28, 112],
-				["term", 596, 188, "3 Wochen", 28, 112],
+				["days", 596, 128, "Di und Do", 28, 122],
+				["term", 596, 188, "3 Wochen", 28, 122],
 				["rule", 520, 287, "Verlängern nur, wenn nicht vorgemerkt.", 48, 228],
 			],
 			[
@@ -1289,12 +1289,12 @@ const diskontinuierlich: StudioLesson = {
 			"Tippe im Fahrplan auf die richtige Uhrzeit.",
 			"0",
 			[
-				["a1", 556, 128, "Abfahrt A, 14:10 Uhr", 27, 62],
-				["a2", 690, 128, "Ankunft A, 14:28 Uhr", 27, 62],
-				["b1", 556, 186, "Abfahrt B, 14:30 Uhr", 27, 62],
-				["b2", 690, 186, "Ankunft B, 14:48 Uhr", 27, 62],
-				["c1", 556, 244, "Abfahrt C, 14:50 Uhr", 27, 62],
-				["c2", 690, 244, "Ankunft C, 15:08 Uhr", 27, 62],
+				["a1", 550, 128, "Abfahrt A, 14:10 Uhr", 27, 67],
+				["a2", 698, 128, "Ankunft A, 14:28 Uhr", 27, 67],
+				["b1", 550, 186, "Abfahrt B, 14:30 Uhr", 27, 67],
+				["b2", 698, 186, "Ankunft B, 14:48 Uhr", 27, 67],
+				["c1", 550, 244, "Abfahrt C, 14:50 Uhr", 27, 67],
+				["c2", 698, 244, "Ankunft C, 15:08 Uhr", 27, 67],
 			],
 			[
 				["Wann kommt Fahrt A am Museum an?", "a2", "Zeile A, Spalte „an“."],

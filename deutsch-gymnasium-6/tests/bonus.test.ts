@@ -299,6 +299,43 @@ describe("the answers, worked out again from the words", () => {
 	});
 });
 
+// Every typed answer, written down a second time from the words of the task.
+const TYPED: Record<string, string> = {
+	"d6-vorlesen/contrast": "Wer",
+	"d6-erzaehlung/shout": "brüllte",
+	"d6-ereignisbericht/crates": "Nachdem Leila die Kisten ausgepackt hatte, kam der Regen.",
+	"d6-vorgang/passive": "Der Falz wird mit dem Finger nachgezogen.",
+	"d6-ueberarbeiten/shelf": "Nuri stellt das Buch ins Regal.",
+	"d6-sprachebenen/plan": "Könnten Sie mir bitte den Plan geben?",
+	"d6-wortarten/plural": "Die alten Boote schaukeln dort.",
+	"d6-zeitformen/letter": "Sami wird den Brief bis Montag geschrieben haben.",
+	"d6-aktiv-passiv/storm": "Das Segel wurde vom Sturm zerrissen.",
+	"d6-satzverknuepfung/cold": "Obwohl das Wasser eiskalt ist, springt Mila hinein.",
+	"d6-adverbialsaetze/horn": "Weil es neblig ist, hupt die Fähre.",
+	"d6-subjekt-objektsatz/ferry": "Opa bemerkt, dass die Fähre abfährt.",
+	"d6-relativsaetze/captain": "Der Kapitän, dem Mila winkt, lacht.",
+	"d6-dehnung/train": "Der Sohn fährt mit der Bahn zum Meer.",
+	"d6-schaerfung/scout": "Bei Regen rennt der Junge mit der Mütze in die Hütte.",
+	"d6-aehnliche-woerter/since": "Seit gestern fiel mir nichts mehr ein.",
+	"d6-das-dass/song": "Das Lied, das du summst, zeigt, dass du froh bist.",
+	"d6-nominalisierung/wait": "Warten",
+	"d6-nominalisierung/swim": "Nach dem Schwimmen gibt es etwas Warmes zu trinken.",
+	"d6-fremdwoerter/heart": "Stethoskop",
+	"d6-zeichensetzung/soap": "Bring bitte Seife, Schwämme und Lappen mit.",
+	"d6-zeichensetzung/goat":
+		"Der Dampfer, der gestern ankam, bringt Briefe, Pakete und eine Ziege, aber niemand erwartet sie.",
+	"d6-schreibstrategien/bone": "Der Hund träumt von einem Berg Knochen.",
+};
+it("takes every typed answer as it is written down here", () => {
+	const typed = [
+		...ALL,
+		...STUDIO.map((s) => ({ key: `${s.id}/${s.own.id}`, task: s.own })),
+	].filter(({ task }) => task.kind === "write");
+	expect(typed.map(({ key }) => key).sort()).toEqual(Object.keys(TYPED).sort());
+	for (const { key, task } of typed)
+		expect(solves(task, TYPED[key]), key).toBe(true);
+});
+
 // Solved a second time from the words of the task, without looking at the
 // marked answers: a word of every segment that has to be tapped.
 const TAPPED: Record<string, string[]> = {

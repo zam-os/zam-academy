@@ -41,7 +41,7 @@
   "deutsch-bos-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "deutsch-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "deutsch-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
-  "deutsch-gymnasium-6": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
+  "deutsch-gymnasium-6": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"], "dependsOn": ["deutsch-gymnasium-5"]},
   "deutsch-gymnasium-7": {"cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-gymnasium-8": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-gymnasium-10": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},

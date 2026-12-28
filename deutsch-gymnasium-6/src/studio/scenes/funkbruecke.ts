@@ -92,7 +92,7 @@ export const swapSlide: Picture = {
 	<rect x="214" y="26" width="560" height="244" rx="8" fill="#4b4660"/><rect x="224" y="36" width="540" height="224" fill="#fffdf6"/>
 	${when("0", at(244, 54, lines(500, 13, "#8b93a7", 16)))}
 	${when("1", `${at(494, 66, text("So läuft der Büchertausch", 38))}${at(250, 108, lines(470, 6, "#8b93a7", 24))}`)}
-	${when("2", `${at(304, 114, cover("#d9513f"), 1.2)}${at(494, 114, token, 1.2)}${at(684, 114, cover("#4f94bd"), 1.2)}${arrow(358, 114, 434, 114)}${arrow(552, 114, 630, 114)}${at(304, 206, text("Buch", 40))}${at(494, 206, text("Marke", 40))}${at(684, 190, text("neues", 38))}${at(684, 232, text("Buch", 38))}`)}
+	${when("2", `${at(304, 114, cover("#d9513f"), 1.2)}${at(494, 114, token, 1.2)}${at(684, 114, cover("#4f94bd"), 1.2)}${arrow(376, 114, 424, 114)}${arrow(566, 114, 614, 114)}${at(304, 200, text("Buch", 40))}${at(494, 200, text("Marke", 38))}${at(684, 182, text("neues", 38))}${at(684, 220, text("Buch", 38))}`)}
 	${when("3", `${at(400, 150, cover("#d9513f"), 1.5)}${at(494, 150, cover("#7fae5c"), 1.5)}${at(588, 150, cover("#8f5aa8"), 1.5)}`)}
 	${at(110, 372, `${when("0", figure("mira", { mood: "worried", glance: 5 }))}${when("1", figure("mira", { mood: "think", glance: 5, right: [46, -104, 64, -128] }))}${when("2", figure("mira", { mood: "sing", glance: 0, right: [52, -118, 92, -156] }))}${when("3", figure("mira", { mood: "think", glance: 5 }))}`)}
 	${[270, 400, 530, 660].map((x, i) => at(x, 396, `<path d="M-44 24C-44-18-24-26 0-26S44-18 44 24Z" fill="${["#e07a3a", "#5b8fd0", "#7fae5c", "#d94f70"][i]}"/><circle cy="-50" r="27" fill="${["#3b2a22", "#c98b3a", "#231a1c", "#8a4a26"][i]}"/>`)).join("")}

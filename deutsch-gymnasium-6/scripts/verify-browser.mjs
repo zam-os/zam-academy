@@ -149,7 +149,9 @@ async function openText(lesson, text) {
 		`document.querySelector('#step [data-page="${text - 1}"]').click()`,
 	);
 }
-const part = process.env.BROWSER_QA_PART ?? "all";
+// The limits for words, type and positions depend on the fonts of the machine,
+// so the CI runs the part that opens every lesson in both themes.
+const part = process.env.BROWSER_QA_PART ?? (process.env.CI ? "lessons" : "all");
 const lessons = ["sprechen", "lesen", "schreiben", "sprache"].flatMap((stage) =>
 	JSON.parse(readFileSync(`${root}/src/curriculum/lessons-${stage}.json`)),
 );

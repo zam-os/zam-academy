@@ -96,7 +96,7 @@ export const foldedCard: Picture = {
 	label: "Ein Blatt Papier auf einem Holztisch, das zur Klappkarte wird",
 	art: `${wood}
 	${when("0", `${at(330, 200, sheet(230, 330), 1, 14)}${at(620, 210, pencil(190), 1, -62)}`)}
-	${when("1", `${at(400, 200, sheet(520, 300))}${at(228, 200, text("links", 44, "#2f6db5"))}${at(566, 200, text("rechts", 44, "#c2452f"))}`, "drop-in")}
+	${when("1", `${at(400, 200, sheet(520, 300))}${at(262, 200, text("links", 44, "#2f6db5"))}${at(534, 200, text("rechts", 44, "#c2452f"))}`, "drop-in")}
 	${when("2", `<rect x="400" y="50" width="260" height="300" fill="#fffdf6"/><path d="M400 50L250 14V386L400 350Z" fill="#e9e2cf"/><path d="M400 50V350" stroke="#b8ad92" stroke-width="5"/><path d="M270 160C330 60 470 60 600 150" fill="none" stroke="#2f6db5" stroke-width="11" stroke-dasharray="22 16"/>${arrow(585, 138, 616, 166, "#2f6db5", 11)}${at(560, 300, text("rechts", 40, "#c2452f"))}`, "drop-in")}
 	${when("3", `<path d="M404 56H666V356H404Z" fill="#000" opacity=".14"/><rect x="400" y="50" width="260" height="300" rx="3" fill="#fffdf6"/><path d="M400 50V350" stroke="#8f8468" stroke-width="9"/>${finger(392, 230, 20)}<path d="M346 90V200" stroke="#2f6db5" stroke-width="10" stroke-dasharray="20 14"/>${arrow(346, 200, 346, 226, "#2f6db5", 10)}${at(530, 200, text("Falz", 46, "#2f6db5"))}`, "drop-in")}
 	${when("4", `<path d="M400 60L160 34V346L400 372Z" fill="#f4eedd"/><path d="M400 60L640 34V346L400 372Z" fill="#fffdf6"/><path d="M400 60V372" stroke="#b8ad92" stroke-width="6"/>${at(520, 160, text("Liebe", 50, "#8f5aa8"))}${at(520, 220, text("Oma!", 50, "#8f5aa8"))}${at(280, 200, heart(2.2))}${at(706, 330, pencil(150), 1, 40)}`, "drop-in")}`,

@@ -1014,11 +1014,11 @@ main:has(.studio) {
 	}
 }
 .find.waiting .find-ring {
-	stroke: #fff;
-	stroke-width: 6;
+	/* Dark dashes in a light glow show on white paper and on a night sky. */
+	stroke: #1f3a56;
+	stroke-width: 5;
 	stroke-dasharray: 13 11;
-	opacity: 0.95;
-	filter: drop-shadow(0 0 3px #0009);
+	filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff);
 }
 .tries {
 	margin-top: 1rem;

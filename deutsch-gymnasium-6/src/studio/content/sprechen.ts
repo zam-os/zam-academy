@@ -493,7 +493,7 @@ const vorlesen: StudioLesson = {
 		write(
 			"contrast",
 			"Lea ruft: „ICH habe den Koffer gefunden!“ Sie betont das erste Wort.\nAuf welche Frage antwortet sie damit? Ergänze das Fragewort: „___ hat den Koffer gefunden?“",
-			["wer"],
+			["Wer", "wer"],
 			"Betont ist die Person, also lautet die Frage „Wer?“. Mit Betonung auf „Koffer“ hieße die Frage: Was hast du gefunden?",
 			"Das betonte Wort ist die Antwort. Wonach wurde gefragt: nach Ort, Zeit, Ding oder Person?",
 		),
@@ -727,9 +727,9 @@ const kurzvortrag: StudioLesson = {
 			"Mira spricht, du bist ihre Hand. Tippe auf der Folie an, was sie gerade erklärt.",
 			"2",
 			[
-				["book", 304, 128, "rotes Buch, der erste Kasten", 74],
-				["token", 494, 128, "runde Marke in der Mitte", 74],
-				["new", 684, 128, "blaues Buch, der letzte Kasten", 74],
+				["book", 304, 146, "rotes Buch, der erste Kasten", 100, 66],
+				["token", 494, 146, "runde Marke in der Mitte", 100, 70],
+				["new", 684, 146, "blaues Buch, der letzte Kasten", 100, 66],
 			],
 			[
 				["„Damit dürft ihr euch etwas aussuchen.“", "token", "Womit bezahlt man beim Tauschen?"],

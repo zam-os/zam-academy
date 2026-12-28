@@ -163,8 +163,8 @@ export const busStop: Picture = {
 	label: "Ein Fahrplan mit drei Fahrten, daneben wartet Sami an der Haltestelle",
 	art: `${outdoor("#bfe3f0", "#f3f6dc", "#a3d08c", "#b9bfca")}${at(562, 176, sheet(460, 300))}
 	${plan("0", 0)}${plan("1", 1)}${plan("2", 2)}
-	${at(418, 66, text("Fahrt", 38, "#2f6db5"))}${at(556, 66, text("ab", 38, "#2f6db5"))}${at(690, 66, text("an", 38, "#2f6db5"))}<path d="M352 96H772M486 40V270M622 40V270" stroke="#c9ced9" stroke-width="4"/>
-	${[["A", "14:10", "14:28"], ["B", "14:30", "14:48"], ["C", "14:50", "15:08"]].map(([a, b, c], i) => `${at(418, 128 + i * 58, text(a, 42))}${at(556, 128 + i * 58, text(b, 42))}${at(690, 128 + i * 58, text(c, 42))}`).join("")}
+	${at(418, 66, text("Fahrt", 38, "#2f6db5"))}${at(550, 66, text("ab", 38, "#2f6db5"))}${at(698, 66, text("an", 38, "#2f6db5"))}<path d="M352 96H772M478 40V270M624 40V270" stroke="#c9ced9" stroke-width="4"/>
+	${[["A", "14:10", "14:28"], ["B", "14:30", "14:48"], ["C", "14:50", "15:08"]].map(([a, b, c], i) => `${at(418, 128 + i * 58, text(a, 42))}${at(550, 128 + i * 58, text(b, 42))}${at(698, 128 + i * 58, text(c, 42))}`).join("")}
 	${at(110, 382, figure("sami", { mood: "think", glance: 4 }))}
 	${at(196, 96, `${when("0", clock(14, 5, 56))}${when("1", clock(14, 20, 56))}${when("2", clock(14, 35, 56))}${when("3", clock(14, 55, 56))}`)}
 	${when("0", at(270, 392, bus, 0.8))}${when("1", at(720, 392, bus, 0.5))}${when("2", at(780, 392, bus, 0.45))}

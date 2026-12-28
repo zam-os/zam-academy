@@ -76,7 +76,7 @@ export const changingWords: Picture = {
 /* ---------- Zeitformen: das Boot auf dem Zeitfluss ---------- */
 const buoys = [80, 208, 336, 464, 592, 720];
 const tense = (n: number, name: string, form: string, colour: string) =>
-	when(String(n), `${at(400, 62, sheet(560, 88, text(form, 44, "#2a2430"), colour))}${at(400, 146, text(name, 42, "#1f3a56"))}`);
+	when(String(n), `${at(380, 74, sheet(560, 124, `${at(0, -28, text(form, 44, "#2a2430"))}${at(0, 30, text(name, 40, "#1f3a56"))}`, colour))}`);
 export const timeBoat: Picture = {
 	label: "Ein Boot auf einem breiten Fluss mit sechs Bojen, eine davon heißt jetzt",
 	art: `${outdoor("#bfe3f0", "#f6f3dc")}${sun(740, 60, 30)}${water(276)}
