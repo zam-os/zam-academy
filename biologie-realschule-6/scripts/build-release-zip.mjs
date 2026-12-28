@@ -59,27 +59,32 @@ const linuxShPath = join(bundleDir, "start-linux.sh");
 writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
-const readmeTxt = `ZAM ACADEMY · GRADE 6 BIOLOGY · BAVARIAN REALSCHULE
+const readmeTxt = `========================================================================
+ZAM ACADEMY · BIOLOGIE 6 REALSCHULE (LehrplanPLUS Bayern)
+========================================================================
 
-Version 0: teacher review and teacher videos are still open.
+SOFORT-START OHNE INSTALLATION
+1. Entpacke dieses ZIP-Archiv in einen beliebigen Ordner.
+2. Starte die App per Doppelklick:
+   - Windows: "Start-Windows.bat" oder "${appFile}"
+   - macOS:   "${appFile}" oder "Start-Mac.command"
+   - Linux:   "${appFile}" oder "./start-linux.sh"
 
-Unzip this archive. Open ${appFile} in a modern browser, or use the launcher:
-Windows: Start-Windows.bat
-macOS: Start-Mac.command
-Linux: start-linux.sh
+Keine Installation, kein Server und kein Internet erforderlich.
+Dein Fortschritt bleibt im Browser gespeichert.
 
-The complete training app works offline without installation or an account.
-It includes 30 lessons, two exercise levels, workshops, four qualitative
-visual models, a reference view and a field notebook. Progress and notes stay
-in this browser. If local storage is unavailable, the app shows a notice.
-External reference links open only when clicked and require internet access.
-Practical investigations, presentations and classroom discussion take place
-outside the app. Written answers are self-assessed against explicit criteria.
+Jede Lektion hat fünf Schritte:
+Entdecken, Verstehen, Werkstatt, Üben und Zeigen.
+Beim Üben kommen ein Schnellcheck, drei Aufgaben mit Tipp und zwei schwerere
+Bonusaufgaben. Eine Lektion ist fertig, wenn du die Werkstatt und die Aufgaben
+mit Tipp geschafft hast. Der Bonus ist freiwillig.
 
-The companion ZAM cell contains 60 cards. It is stored separately as cell.json
-in the source package and is available from the public Academy catalog at
-https://academy.zam-os.org/biologie-realschule-6/ .
-This version does not transfer or retire existing learning histories.
+Echte Versuche, das Mikroskopieren und Beobachtungen draußen gehören in den
+Unterricht. Deine Texte und der Feldbogen bleiben in deinem Browser.
+
+Behalten mit ZAM: Die Zelle "Biologie 6 Realschule (ZAM Academy)" hält, was du
+hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.
+========================================================================
 `;
 writeFileSync(join(bundleDir, "README-START.txt"), readmeTxt, "utf8");
 

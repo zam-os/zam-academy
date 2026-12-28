@@ -1,12 +1,14 @@
 # Grade 6 Realschule Biology: curriculum and inventory
 
-Checked on 13 November 2026 against the live [LehrplanPLUS Biology 6 Fachlehrplan](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/biologie), titled “LehrplanPLUS - Realschule - 6 - Biologie - Fachlehrpläne”. This is one common curriculum, without separate Wahlpflichtfächergruppen. The new package is `biologie-realschule-6` and is published under its `preview` publication marker. Thomas authorized publication of the remaining local-only packages on 2026-11-14. Academy registration, catalog flag, Pages build and the visible teacher-review/video notice are aligned.
+Checked on 13 November 2026 against the live [LehrplanPLUS Biology 6 Fachlehrplan](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/biologie), titled “LehrplanPLUS - Realschule - 6 - Biologie - Fachlehrpläne”. This is one common curriculum, without separate Wahlpflichtfächergruppen. The package is `biologie-realschule-6`. Thomas authorized publication of the remaining local-only packages on 2026-11-14; it is published as version 0 (teacher review and teacher videos are open).
 
 The fetched HTML has SHA-256 `18e3f425233be9e45765845e2b4c0aa4f44c4684909412efa6bdb2613a9930ab`. `node biologie-realschule-6/scripts/check-curriculum.mjs <saved-page>` checked all 46 competence rows: 0 not found after whitespace normalization, with the source hash matching. The matrix preserves their official German wording. Source excerpts are checked against the fetched page rather than reconstructed from memory.
 
+Fetched again on 28 December 2026: all 46 wordings are still on the page, 0 not found. The SHA-256 of the HTML has changed (now `8ceca154…`), so the script stops at the hash for a page saved today; the recorded date and hash stay those of the check on 13 November.
+
 | Official section | Expectations | Package treatment |
 | --- | --- | --- |
-| LB 1.1: scientific inquiry | 11 | Five methods lessons plus controlled germination, models and identification work |
+| LB 1.1: scientific inquiry | 11 | Five methods lessons plus controlled germination, adjustable pictures and identification work |
 | LB 1.2: communication | 7 | Sources, protocols, diagrams, terminology and a presentation plan |
 | LB 1.3: evaluation | 3 | Facts versus values, decisive criteria, two actions and consequences |
 | LB 2: reproduction and sexuality, about 18 hours | 13 | Ten lessons from genes and puberty to flowers, dispersal and germination |
@@ -21,7 +23,7 @@ The live [Biology 5 page](https://www.lehrplanplus.bayern.de/fachlehrplan/realsc
 
 Grade 6 therefore introduces genes only as parts of hereditary material and avoids DNA coding, Mendelian crosses, detailed leaf anatomy and quantitative metabolism. Sexual development is taught through general, fictional examples; learners are never asked to disclose personal experiences. The course distinguishes pollination from fertilization and a pollen grain from a male gamete. Mammal live birth is qualified with exceptions, frog development is identified as a species example, and thermoregulation models make no precise species predictions.
 
-Biology 8 and Biology 10 Academy packages retain their published identities and content. The Grade 6 lessons neither revise those packages nor move their histories. The Biology 10 shell was copied and adapted with its explanatory comments, quiz/workshop handlers, self-assessment, local persistence, source view and offline build. Its older-grade models and optional content were replaced by Grade 6 content and four qualitative models.
+Biology 8 and Biology 10 Academy packages retain their published identities and content. The Grade 6 lessons neither revise those packages nor move their histories. Version 0.0 used the Biology 10 shell with two levels and four models. Version 0.1 uses the lesson page of the Grade 5 packages (see [Form since version 0.1](#form-since-version-01)); explanations, quick checks and writing tasks are unchanged.
 
 ## Approved history migration (`2026-11-14`)
 
@@ -37,7 +39,7 @@ The byte-exact LF snapshots come from `zam-os/zam`; [replaces-de-by.json](../bio
 
 The previous stempel candidate (`01K4B5P0000000000000000J03`) is explicitly excluded from a Grade 6 transfer: the approved Grade 5 package already transfers it to `b5-bluete-vielfalt-check`.
 
-Total: **3 A transfers via `replaces`, 0 B, 37 C `keep-active`**, approved on `2026-11-14` (`2026.11.2`). The preview cell declares three explicit `replaces` mappings and no `retired_items`.
+Total: **3 A transfers via `replaces`, 0 B, 37 C `keep-active`**, approved on `2026-11-14` (`2026.11.2`). The cell declares three explicit `replaces` mappings and no `retired_items`.
 
 `ZAM_CORE=<published 0.54.0 file URL> node biologie-realschule-6/scripts/validate-cell.mjs` installs all five old cells into a disposable library, creates 40 cards and 80 recall reviews, and verifies on repeated installation that the 3 A histories (6 reviews) transfer cleanly onto their `replaces` targets, the 37 C cards stay active untouched, the 57 new cards enrol fresh (97 total cards), and a collision where both old and new cards already have reviews is refused. No personal library is opened.
 
@@ -51,12 +53,12 @@ The following live pages were fetched and their actual HTML titles read. Links a
 | [BIÖG: condom](https://www.familienplanung.de/verhuetung/verhuetungsmethoden/kondom/) | Das Kondom - familienplanung.de |
 | [Federal environment ministry: insects](https://www.bundesumweltministerium.de/faqs/insektenschutz) | BMUKN: Insektenschutz \| Cluster |
 
+## Form since version 0.1
+
+Thomas asked on 27 December 2026 to remove level 2 from the Grade 6 packages and to raise them to the Grade 5 form ([plan](plans/2026-12-27-grade-6-upgrade.md)). Every lesson now has five steps: Entdecken (a picture that reacts), Verstehen, Werkstatt (three rounds), Üben (one row: quick check, three tasks with a tip, two voluntary bonus tasks) and Zeigen. The former level 2 was only a second writing task; it stays as a voluntary second text. The four former models became workshop rounds and discovery pictures. The field sheet stays in its three lessons and is voluntary.
+
+Lessons finished in version 0.0 stay finished, own texts and the field sheet are kept, and old links with `&level=` open the lesson. `cell.json`, `replaces-de-by.json`, lesson ids and the quick checks did not change; in `coverage.json` only `evidence` and one entry of `limitations` did.
+
 ## Verification evidence
 
-- `npm ci --ignore-scripts --no-audit --no-fund`, `npm run typecheck`, `npm test`: 48 tests passed.
-- `npm run package:zip` and `node scripts/verify-release.mjs`: self-contained HTML, exact ZIP bytes, all three launchers and shell syntax passed.
-- `node --test scripts/build-catalog.test.mjs scripts/academy-registry.test.mjs`: 51 tests passed; preview flags, visible notice, catalog and Pages registration agree.
-- `ZAM_CORE=<published 0.54.0 file URL> node scripts/validate-cells.mjs`: every cell, including this preview, installed and passed the card-text/choice checks.
-- Package history-preservation validation: 30 atoms, 60 fresh cards; 40 old cards and 80 reviews preserved.
-
-`node biologie-realschule-6/scripts/browser-smoke.mjs /private/tmp/zam-bio6-browser` passed 120 desktop lesson/level/theme combinations and 64 phone-width views, including the path and reference views. Its actual-handler checks covered wrong/right quiz answers, timeline moves, classification, rubric gating, draft invalidation, reload persistence, all model goals, field notes and the ZAM preview notice. The report recorded 0 runtime errors and 0 external requests. Screenshots were captured for visual inspection; the Academy home link was moved below the content after inspection showed it covering text on phones. Teacher review and the separate video step remain visibly marked as open in the published preview.
+The numbers of the current version are in the description of its pull request; [the package README](../biologie-realschule-6/README.md#entwickeln-und-prüfen) names every command. The browser check of version 0.0 (`browser-smoke.mjs`) was replaced by `scripts/verify-browser.mjs`, which opens each step of each lesson in the built file.

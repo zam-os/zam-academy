@@ -30,7 +30,7 @@
 	"limitations": [
 		"Supported rows prepare practical, observational, oral or social competence; the activity still takes place in class.",
 		"All written answers use explicit self-assessment, not automated content grading.",
-		"The four visual models are qualitative classroom simplifications, not biological measurements or personal health advice.",
+		"The workshop models (for example blossom, pollination, germination, body temperature and food web) are qualitative classroom simplifications, not biological measurements or personal health advice; all people and measured values of the camp are invented.",
 		"Teacher review and teacher videos remain open. The package is published as version 0, shown in the app and the Academy atlas."
 	],
 	"rows": [
@@ -41,7 +41,7 @@
 			"competence": "verwenden mithilfe von genauen Anleitungen gängige Mess- und Laborgeräte sowie geeignete Substanzen sachgerecht und zielführend, um Untersuchungen wie Messungen oder Experimente durchzuführen.",
 			"lessons": ["b6-forschen"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Eine Frage fair untersuchen; Level 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-forschen: workshop rounds „Der Weg zum Ergebnis“, „Der faire Vergleich“, „Emils Fehler“; text 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Use real measuring equipment with teacher guidance."
 		},
 		{
@@ -51,7 +51,7 @@
 			"competence": "führen mithilfe von Anleitungen Beobachtungen an realen oder abgebildeten biologischen Phänomenen durch, um sie anhand von wenigen vorgegebenen Kriterien strukturiert zu beschreiben.",
 			"lessons": ["b6-bestimmen", "b6-verhalten"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Vergleichen und mit einem Schlüssel bestimmen; Level 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bestimmen: workshop rounds „Merkmal oder nur ein Eindruck?“, „Fünf Tiere, ein Schlüssel“, „Ein guter Vergleich“; text 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. | b6-verhalten: workshop rounds „Eine Art oder zwei?“, „Welchen Nutzen hat es?“, „Romys Protokoll“; text 1: Plane eine kurze Amselbeobachtung mit drei Protokollangaben und unterscheide Beobachtung und Deutung des Gesangs. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Make a real or pictorial observation using supplied criteria."
 		},
 		{
@@ -61,7 +61,7 @@
 			"competence": "vergleichen unter vorgegebener Schwerpunktsetzung reale oder abgebildete biologische Phänomene und erkennen so Gemeinsamkeiten und Unterschiede.",
 			"lessons": ["b6-bestimmen", "b6-wirbeltierklassen"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Vergleichen und mit einem Schlüssel bestimmen; Level 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bestimmen: workshop rounds „Merkmal oder nur ein Eindruck?“, „Fünf Tiere, ein Schlüssel“, „Ein guter Vergleich“; text 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. | b6-wirbeltierklassen: workshop rounds „Welche Haut gehört wozu?“, „Vier im Meer“, „Hilft das beim Einordnen?“; text 1: Erkläre an Delfin und Pinguin, warum „lebt im Wasser“ keine Wirbeltierklasse festlegt. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Compare original specimens or suitable detailed images."
 		},
 		{
@@ -71,7 +71,7 @@
 			"competence": "verwenden Lichtmikroskope und Präparate zielgerichtet und sachgemäß, um Strukturen zu erkennen und zu beschreiben sowie sie ggf. anhand einer Zeichnung darzustellen.",
 			"lessons": ["b6-mikroskop"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Kleine Strukturen sichtbar machen; Level 1: Du sollst Federäste betrachten. Begründe die Wahl einer Lupe und nenne zwei Angaben für deine Zeichnung. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-mikroskop: workshop rounds „Kennst du die Teile?“, „Vom Präparat zur Zeichnung“, „Was gehört in die Zeichnung?“; text 1: Du sollst Federäste betrachten. Begründe die Wahl einer Lupe und nenne zwei Angaben für deine Zeichnung. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Operate the microscope, prepare a specimen and draw what is actually seen."
 		},
 		{
@@ -81,7 +81,7 @@
 			"competence": "führen anhand von konkreten Anleitungen einfache Experimente durch, unterscheiden dabei Variablen und Konstanten und begründen die Notwendigkeit eines Kontrollversuchs.",
 			"lessons": ["b6-forschen", "b6-keimung"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Eine Frage fair untersuchen; Level 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-forschen: workshop rounds „Der Weg zum Ergebnis“, „Der faire Vergleich“, „Emils Fehler“; text 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. | b6-keimung: workshop rounds „Keimt sie oder nicht?“, „Keimen oder weiterwachsen?“, „Dein Bohnenglas“; text 1: Vergleiche drei Bohnenansätze: trocken und warm; feucht mit Luft und warm; feucht mit Luft und dunkel bei gleicher Wärme. Was erwartest du zunächst und später? Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Carry out the controlled experiment and document repeated observations."
 		},
 		{
@@ -91,7 +91,7 @@
 			"competence": "bestimmen Lebewesen mithilfe von Abbildungen und Beschreibungen in einfacher Fachsprache oder einfachen dichotomen Bestimmungsschlüsseln, um sie zu benennen und Angepasstheiten an den jeweiligen Lebensraum aufzuzeigen.",
 			"lessons": ["b6-bestimmen", "b6-fruechte"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Vergleichen und mit einem Schlüssel bestimmen; Level 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bestimmen: workshop rounds „Merkmal oder nur ein Eindruck?“, „Fünf Tiere, ein Schlüssel“, „Ein guter Vergleich“; text 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. | b6-fruechte: workshop rounds „Wer reist wie?“, „Fliegt der Flügel besser?“, „Das gleiche Prinzip“; text 1: Vergleiche Ahornfrucht und Klettfrucht: Nenne je ein Merkmal, seine Funktion und eine technische Übertragung. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Identify actual organisms with suitable identification resources."
 		},
 		{
@@ -101,7 +101,7 @@
 			"competence": "unterscheiden die Phasen der naturwissenschaftlichen Untersuchung, bringen die Phasen in eine richtige Reihenfolge bzw. planen oder vervollständigen den Ablauf eines Erkenntniswegs anhand vorgegebener Kriterien, um Fragestellungen systematisch zu bearbeiten.",
 			"lessons": ["b6-forschen"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Eine Frage fair untersuchen; Level 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-forschen: workshop rounds „Der Weg zum Ergebnis“, „Der faire Vergleich“, „Emils Fehler“; text 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Carry out and reflect on a full investigation."
 		},
 		{
@@ -111,7 +111,7 @@
 			"competence": "wählen zu einer einfachen Problemstellung aus mehreren vorgegebenen Erkenntnismethoden die sinnvollste aus und begründen die Auswahl.",
 			"lessons": ["b6-forschen", "b6-quellen"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Eine Frage fair untersuchen; Level 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-forschen: workshop rounds „Der Weg zum Ergebnis“, „Der faire Vergleich“, „Emils Fehler“; text 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. | b6-quellen: workshop rounds „Jeder Satz an seinen Platz“, „Setz die Punkte“, „Wachstumswasser im Test“; text 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Select and justify a method for a new problem in class."
 		},
 		{
@@ -121,7 +121,7 @@
 			"competence": "beschreiben mögliche Fehlerquellen und Möglichkeiten der Fehlervermeidung für Beobachtungen, Vergleiche und Experimente, die in der Anordnung bzw. Durchführung liegen und erkennen so die Notwendigkeit gewissenhafter Planung und sorgfältigen Arbeitens.",
 			"lessons": ["b6-forschen", "b6-voegel"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Eine Frage fair untersuchen; Level 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-forschen: workshop rounds „Der Weg zum Ergebnis“, „Der faire Vergleich“, „Emils Fehler“; text 1: Plane mit 20 Bohnensamen einen Vergleich zur Frage, ob Wasser die Keimung beeinflusst. Nenne Variable, zwei Konstanten und eine Fehlerquelle. | b6-voegel: workshop rounds „Wozu dient die Feder?“, „Im Ei“, „21 Tage bis zum Küken“; text 1: Erkläre zwei verschiedene Federfunktionen und nenne zwei Bedingungen oder Bestandteile für die Entwicklung eines Kükens im Ei. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Inspect actual apparatus and implementation for errors."
 		},
 		{
@@ -131,7 +131,7 @@
 			"competence": "übertragen einfache Sachverhalte auf ein Modell bzw. setzen ein Modell zu einem einfachen Sachverhalt in Bezug und beschreiben durch den Vergleich von Modell und Realität Möglichkeiten und Grenzen eines Modells.",
 			"lessons": ["b6-bestimmen", "b6-temperatur", "b6-nahrungsnetz"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Vergleichen und mit einem Schlüssel bestimmen; Level 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bestimmen: workshop rounds „Merkmal oder nur ein Eindruck?“, „Fünf Tiere, ein Schlüssel“, „Ein guter Vergleich“; text 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. | b6-temperatur: workshop rounds „Gleichwarm oder wechselwarm?“, „Zwei Kurven“, „Amsel und Eidechse“; text 1: Vergleiche Amsel und Eidechse an einem kühlen Morgen. Erkläre Wärmequelle und je eine Verhaltensweise. | b6-nahrungsnetz: workshop rounds „Welcher Pfeil stimmt?“, „Produzent oder Konsument?“, „Ein Netz im Test“; text 1: Erkläre die Nahrungskette Blatt → Raupe → Meise → Sperber. Warum steht nach oben weniger nutzbare Energie zur Verfügung? Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Compare the classroom model with an original phenomenon."
 		},
 		{
@@ -141,7 +141,7 @@
 			"competence": "erstellen nach Anleitung einfache Modelle, die leicht verständliche Aspekte biologischer Sachverhalte abbilden, um Eigenschaften oder Zusammenhänge vereinfacht zu beschreiben.",
 			"lessons": ["b6-fruechte", "b6-voegel"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Samen ausbreiten: Natur als Vorbild; Level 1: Vergleiche Ahornfrucht und Klettfrucht: Nenne je ein Merkmal, seine Funktion und eine technische Übertragung. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-fruechte: workshop rounds „Wer reist wie?“, „Fliegt der Flügel besser?“, „Das gleiche Prinzip“; text 1: Vergleiche Ahornfrucht und Klettfrucht: Nenne je ein Merkmal, seine Funktion und eine technische Übertragung. | b6-voegel: workshop rounds „Wozu dient die Feder?“, „Im Ei“, „21 Tage bis zum Küken“; text 1: Erkläre zwei verschiedene Federfunktionen und nenne zwei Bedingungen oder Bestandteile für die Entwicklung eines Kükens im Ei. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Build and test a physical model following instructions."
 		},
 		{
@@ -151,7 +151,7 @@
 			"competence": "wählen anhand weniger Kriterien begründet aus vorgegebenen Quellen aus, um die unterschiedliche Güte von Informationsquellen zu biologischen Inhalten einzuschätzen und einfache Informationen nach vorgegebenen Fragestellungen zu erschließen.",
 			"lessons": ["b6-quellen", "b6-pubertaet"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Daten festhalten und Quellen prüfen; Level 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-quellen: workshop rounds „Jeder Satz an seinen Platz“, „Setz die Punkte“, „Wachstumswasser im Test“; text 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. | b6-pubertaet: workshop rounds „Was gehört wohin?“, „Der Klassenchat“, „Sprechstunde im Lesezelt“; text 1: Unterscheide primäre und sekundäre Geschlechtsmerkmale an zwei Beispielen. Erkläre, warum Gleichaltrige keinen identischen Entwicklungsplan haben. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Read and compare real sources using the criteria."
 		},
 		{
@@ -161,7 +161,7 @@
 			"competence": "protokollieren Teile von Arbeitsabläufen bzw. Ergebnisse nach detaillierten Vorgaben, um sie (z. B. mithilfe von kurzen Texten, einfachen Tabellen bzw. Grafiken oder Zeichnungen) darzustellen.",
 			"lessons": ["b6-quellen", "b6-verhalten"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Daten festhalten und Quellen prüfen; Level 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-quellen: workshop rounds „Jeder Satz an seinen Platz“, „Setz die Punkte“, „Wachstumswasser im Test“; text 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. | b6-verhalten: workshop rounds „Eine Art oder zwei?“, „Welchen Nutzen hat es?“, „Romys Protokoll“; text 1: Plane eine kurze Amselbeobachtung mit drei Protokollangaben und unterscheide Beobachtung und Deutung des Gesangs. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Write a protocol of a practical activity."
 		},
 		{
@@ -171,7 +171,7 @@
 			"competence": "stellen einfache biologische Sachverhalte (z. B. Strukturen, Zusammenhänge) dar und wählen ggf. aus vorgegebenen, sachgerechten Darstellungsformen (z. B. Texte, Grafiken, Schemata) eine geeignete aus, in die sie die Sachverhalte überführen.",
 			"lessons": ["b6-quellen", "b6-jahreszeiten"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Daten festhalten und Quellen prüfen; Level 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-quellen: workshop rounds „Jeder Satz an seinen Platz“, „Setz die Punkte“, „Wachstumswasser im Test“; text 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. | b6-jahreszeiten: workshop rounds „Rhythmus oder Wandel?“, „Lies die Säulen“, „Das passende Foto“; text 1: Deute die erfundene Laubreihe April: wenig, Juni: viel, Dezember: kein Laub. Welche zusätzliche Reihe brauchst du für eine Aussage über mehrere Jahre? Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Produce an original table, diagram or labelled drawing."
 		},
 		{
@@ -181,7 +181,7 @@
 			"competence": "verwenden biologische Fachbegriffe, um einfache Sachverhalte angemessen zu beschreiben und nachvollziehbar weiterzugeben.",
 			"lessons": ["b6-bestimmen", "b6-lebensraum"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Vergleichen und mit einem Schlüssel bestimmen; Level 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bestimmen: workshop rounds „Merkmal oder nur ein Eindruck?“, „Fünf Tiere, ein Schlüssel“, „Ein guter Vergleich“; text 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. | b6-lebensraum: workshop rounds „Biotop oder Biozönose?“, „Wer beeinflusst wen?“, „Hecke wächst“; text 1: Beschreibe eine Hecke als Ökosystem. Nenne zwei abiotische Bedingungen und zwei Mitglieder der Lebensgemeinschaft. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Apply terms to new observations."
 		},
 		{
@@ -191,7 +191,7 @@
 			"competence": "beschreiben Beziehungen zwischen wenigen Fakten oder Sachverhalten und stellen so einfache biologische Zusammenhänge her.",
 			"lessons": ["b6-nischen", "b6-nahrungsnetz"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Angepasstheiten und ökologische Nischen; Level 1: Beschreibe für eine blattfressende Raupe drei mögliche Bestandteile ihrer Nische. Erkläre, warum „lebt in der Hecke“ nicht reicht. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-nischen: workshop rounds „Die Nische der Kohlmeise“, „Welche Stelle?“, „Hinweis oder Beweis?“; text 1: Beschreibe für eine blattfressende Raupe drei mögliche Bestandteile ihrer Nische. Erkläre, warum „lebt in der Hecke“ nicht reicht. | b6-nahrungsnetz: workshop rounds „Welcher Pfeil stimmt?“, „Produzent oder Konsument?“, „Ein Netz im Test“; text 1: Erkläre die Nahrungskette Blatt → Raupe → Meise → Sperber. Warum steht nach oben weniger nutzbare Energie zur Verfügung? Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Explain relationships from original evidence."
 		},
 		{
@@ -201,7 +201,7 @@
 			"competence": "nutzen einfache biologietypische Medien (z. B. Originalia, Abbildungen, Modelle) bzw. Protokolle, um Sachverhalte nach einer vorgegebenen Struktur in überwiegend freier Rede bzw. mithilfe von Anschauungsmaterial zu präsentieren.",
 			"lessons": ["b6-quellen", "b6-schutz"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Daten festhalten und Quellen prüfen; Level 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-quellen: workshop rounds „Jeder Satz an seinen Platz“, „Setz die Punkte“, „Wachstumswasser im Test“; text 1: Beschreibe die Sprosslängen von Tag eins, drei und fünf. Wähle eine Darstellung und trenne Ergebnis und Ursache. | b6-schutz: workshop rounds „Was folgt woraus?“, „Beleg, Maßstab oder Frage?“, „Gespräch am Bauzaun“; text 1: Eine Hecke soll vollständig entfernt werden. Beschreibe eine Wirkungskette und eine Alternative mit möglicher Grenze. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Give the actual structured oral presentation."
 		},
 		{
@@ -211,7 +211,7 @@
 			"competence": "stellen eine Position dar, indem sie eine begründete Behauptung zu einfachen biologischen Zusammenhängen mit passenden Fakten und mit geeigneten Beispielen untermauern.",
 			"lessons": ["b6-bewerten", "b6-schutz"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Fakten und Werte unterscheiden; Level 1: Vergleiche Dauerlicht und zeitlich begrenztes Licht am Teich. Nenne zu jeder Option eine mögliche Folge und dein entscheidendes Kriterium. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bewerten: workshop rounds „Beschreibung oder Bewertung?“, „Drei Meinungen, drei Lampen“, „Im Gemeinderat“; text 1: Vergleiche Dauerlicht und zeitlich begrenztes Licht am Teich. Nenne zu jeder Option eine mögliche Folge und dein entscheidendes Kriterium. | b6-schutz: workshop rounds „Was folgt woraus?“, „Beleg, Maßstab oder Frage?“, „Gespräch am Bauzaun“; text 1: Eine Hecke soll vollständig entfernt werden. Beschreibe eine Wirkungskette und eine Alternative mit möglicher Grenze. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Discuss an independently supported position."
 		},
 		{
@@ -221,7 +221,7 @@
 			"competence": "ordnen einzelne Aussagen nach beschreibendem oder bewertendem Inhalt (Fakten vs. Bewertungen) und erkennen so Unterschiede zwischen Entscheidungen ausschließlich pragmatisch-technischer Natur (z. B. Wie entscheidet man, zu welcher Wirbeltierklasse ein Lurch gehört?) und Entscheidungen, die ethisch-moralische Überlegungen erfordern (z. B. Wie entscheidet man, ab wann man sich für den Erhalt einer Art einsetzt? – Beispielsweise für Lurche: Erhalt von Biotopen, Krötenwanderungen).",
 			"lessons": ["b6-bewerten"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Fakten und Werte unterscheiden; Level 1: Vergleiche Dauerlicht und zeitlich begrenztes Licht am Teich. Nenne zu jeder Option eine mögliche Folge und dein entscheidendes Kriterium. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bewerten: workshop rounds „Beschreibung oder Bewertung?“, „Drei Meinungen, drei Lampen“, „Im Gemeinderat“; text 1: Vergleiche Dauerlicht und zeitlich begrenztes Licht am Teich. Nenne zu jeder Option eine mögliche Folge und dein entscheidendes Kriterium. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Discuss facts and values in a new case."
 		},
 		{
@@ -231,7 +231,7 @@
 			"competence": "bewerten und entscheiden ethisch-moralische Fragen im biologischen Kontext überwiegend nonkompensatorisch, d. h. nach einem Schwellenwertkriterium (z. B. zu giftig, zu teuer), das als ausschlaggebend genannt werden kann.",
 			"lessons": ["b6-bewerten"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Fakten und Werte unterscheiden; Level 1: Vergleiche Dauerlicht und zeitlich begrenztes Licht am Teich. Nenne zu jeder Option eine mögliche Folge und dein entscheidendes Kriterium. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bewerten: workshop rounds „Beschreibung oder Bewertung?“, „Drei Meinungen, drei Lampen“, „Im Gemeinderat“; text 1: Vergleiche Dauerlicht und zeitlich begrenztes Licht am Teich. Nenne zu jeder Option eine mögliche Folge und dein entscheidendes Kriterium. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Discuss the decisive threshold with others."
 		},
 		{
@@ -241,7 +241,7 @@
 			"competence": "beschreiben zu einer Konfliktfrage mit biologischem Inhalt zwei Handlungsoptionen, um mögliche Folgen (überwiegend kurzfristige und unmittelbare) abzuschätzen.",
 			"lessons": ["b6-bewerten", "b6-schutz"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Fakten und Werte unterscheiden; Level 1: Vergleiche Dauerlicht und zeitlich begrenztes Licht am Teich. Nenne zu jeder Option eine mögliche Folge und dein entscheidendes Kriterium. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bewerten: workshop rounds „Beschreibung oder Bewertung?“, „Drei Meinungen, drei Lampen“, „Im Gemeinderat“; text 1: Vergleiche Dauerlicht und zeitlich begrenztes Licht am Teich. Nenne zu jeder Option eine mögliche Folge und dein entscheidendes Kriterium. | b6-schutz: workshop rounds „Was folgt woraus?“, „Beleg, Maßstab oder Frage?“, „Gespräch am Bauzaun“; text 1: Eine Hecke soll vollständig entfernt werden. Beschreibe eine Wirkungskette und eine Alternative mit möglicher Grenze. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Discuss two feasible actions and immediate consequences."
 		},
 		{
@@ -251,7 +251,7 @@
 			"competence": "unterscheiden mithilfe von Vergleichen zwischen Merkmalen, die vererbt, und solchen, die durch Umweltbedingungen erworben werden, und entwickeln dadurch eine Vorstellung, dass die Variabilität von Lebewesen sowohl durch Erbanlagen geprägt als auch durch die Umwelt festgelegt werden.",
 			"lessons": ["b6-merkmale"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Erbanlagen und Umwelt wirken zusammen; Level 1: Zwei gleiche Stecklinge erhalten verschieden viel Wasser und wachsen unterschiedlich. Was zeigt das über Erbanlagen und Umwelt? Level 2 adds a distinct transfer case.",
+			"evidence": "b6-merkmale: workshop rounds „Erworben oder beides zusammen?“, „Die Katzenfamilie“, „Emil fragt nach“; text 1: Zwei gleiche Stecklinge erhalten verschieden viel Wasser und wachsen unterschiedlich. Was zeigt das über Erbanlagen und Umwelt? Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -261,7 +261,7 @@
 			"competence": "beschreiben Gene als Teil der Erbsubstanz und Träger von Erbinformation, um eine einfache Vorstellung davon zu besitzen, dass die Erbinformation an eine stoffliche Grundlage gebunden ist.",
 			"lessons": ["b6-merkmale"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Erbanlagen und Umwelt wirken zusammen; Level 1: Zwei gleiche Stecklinge erhalten verschieden viel Wasser und wachsen unterschiedlich. Was zeigt das über Erbanlagen und Umwelt? Level 2 adds a distinct transfer case.",
+			"evidence": "b6-merkmale: workshop rounds „Erworben oder beides zusammen?“, „Die Katzenfamilie“, „Emil fragt nach“; text 1: Zwei gleiche Stecklinge erhalten verschieden viel Wasser und wachsen unterschiedlich. Was zeigt das über Erbanlagen und Umwelt? Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -271,7 +271,7 @@
 			"competence": "begründen die Verschmelzung von Keimzellen beim Menschen und bei Samenpflanzen als Voraussetzung für die Neukombination von Merkmalsanlagen und damit als Wesenszug der sexuellen Fortpflanzung.",
 			"lessons": ["b6-keimzellen"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Befruchtung verbindet Erbinformation; Level 1: Vergleiche die Befruchtung beim Menschen und bei einer Samenpflanze. Nenne eine Gemeinsamkeit und einen Unterschied im Weg der Keimzellen. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-keimzellen: workshop rounds „Mensch, Pflanze oder beide?“, „Ein Kind aus zwei Reihen“, „Der Weg bei der Kirsche“; text 1: Vergleiche die Befruchtung beim Menschen und bei einer Samenpflanze. Nenne eine Gemeinsamkeit und einen Unterschied im Weg der Keimzellen. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -281,7 +281,7 @@
 			"competence": "legen ausgehend von der Unterscheidung zwischen primären und sekundären Geschlechtsmerkmalen, körperliche und geistig-seelische Veränderungen während der Pubertät dar, um die mit dieser Entwicklungsphase einhergehenden Unsicherheiten zu bewältigen.",
 			"lessons": ["b6-pubertaet"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Pubertät: Veränderungen verstehen; Level 1: Unterscheide primäre und sekundäre Geschlechtsmerkmale an zwei Beispielen. Erkläre, warum Gleichaltrige keinen identischen Entwicklungsplan haben. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-pubertaet: workshop rounds „Was gehört wohin?“, „Der Klassenchat“, „Sprechstunde im Lesezelt“; text 1: Unterscheide primäre und sekundäre Geschlechtsmerkmale an zwei Beispielen. Erkläre, warum Gleichaltrige keinen identischen Entwicklungsplan haben. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -291,7 +291,7 @@
 			"competence": "stellen einen Bezug zwischen den Geschlechtsorganen des Menschen und deren Funktion her, um mit körpereigenen Vorgängen und denen von zukünftigen Partnern verantwortungsvoll umzugehen sowie die Hygiene der Geschlechtsorgane als einen wesentlichen Aspekt der Gesunderhaltung des eigenen Körpers zu begründen.",
 			"lessons": ["b6-organe"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Fortpflanzungsorgane arbeiten zusammen; Level 1: Beschreibe den Weg einer Eizelle vom Eierstock bis zur möglichen Entwicklung in der Gebärmutter. Unterscheide Befruchtung und Einnistung. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-organe: workshop rounds „Welches Organ ist es?“, „Fünf Nummern“, „Gut für den Körper?“; text 1: Beschreibe den Weg einer Eizelle vom Eierstock bis zur möglichen Entwicklung in der Gebärmutter. Unterscheide Befruchtung und Einnistung. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Discuss responsible handling and hygiene in age-appropriate classroom teaching."
 		},
 		{
@@ -301,7 +301,7 @@
 			"competence": "kennzeichnen den Geschlechtsverkehr als die natürliche Voraussetzung für die Entstehung neuen Lebens beim Menschen und sind damit befähigt, verantwortungsvoll mit Methoden der Empfängnisverhütung umzugehen.",
 			"lessons": ["b6-verantwortung"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Befruchtung, Verhütung und Verantwortung; Level 1: Erkläre, wie ein Kondom zur Schwangerschaftsverhütung beiträgt. Unterscheide diese Aufgabe vom Schutz vor Infektionen und vom Einverständnis. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-verantwortung: workshop rounds „Stimmt das?“, „Drei verschiedene Aufgaben“, „Lia sagt Nein“; text 1: Erkläre, wie ein Kondom zur Schwangerschaftsverhütung beiträgt. Unterscheide diese Aufgabe vom Schutz vor Infektionen und vom Einverständnis. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Discuss contraception and responsibility with qualified age-appropriate teaching."
 		},
 		{
@@ -311,7 +311,7 @@
 			"competence": "skizzieren das Zusammenwirken verschiedener Organe als Fortpflanzungssystem und erkennen daraus Gemeinsamkeiten und Unterschiede der sexuellen Fortpflanzung bei ausgewählten Lebewesen.",
 			"lessons": ["b6-organe", "b6-keimzellen", "b6-bluete"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Fortpflanzungsorgane arbeiten zusammen; Level 1: Beschreibe den Weg einer Eizelle vom Eierstock bis zur möglichen Entwicklung in der Gebärmutter. Unterscheide Befruchtung und Einnistung. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-organe: workshop rounds „Welches Organ ist es?“, „Fünf Nummern“, „Gut für den Körper?“; text 1: Beschreibe den Weg einer Eizelle vom Eierstock bis zur möglichen Entwicklung in der Gebärmutter. Unterscheide Befruchtung und Einnistung. | b6-keimzellen: workshop rounds „Mensch, Pflanze oder beide?“, „Ein Kind aus zwei Reihen“, „Der Weg bei der Kirsche“; text 1: Vergleiche die Befruchtung beim Menschen und bei einer Samenpflanze. Nenne eine Gemeinsamkeit und einen Unterschied im Weg der Keimzellen. | b6-bluete: workshop rounds „Welche Aufgabe hat das Teil?“, „Wer bin ich?“, „Von der Blüte zur Kirsche“; text 1: Beschreibe den Stempel einer Blüte von oben nach unten und erkläre die Lage der Eizelle. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -321,7 +321,7 @@
 			"competence": "unterscheiden die geschlechtliche und ungeschlechtliche Fortpflanzung als Strategien für die Reproduktion von Lebewesen.",
 			"lessons": ["b6-vermehrung"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Geschlechtlich oder ungeschlechtlich?; Level 1: Vergleiche die Entstehung einer Erdbeerpflanze aus einem Samen und aus einem Ausläufer. Verwende Keimzellen und Erbinformation. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-vermehrung: workshop rounds „Mit oder ohne Befruchtung?“, „Wer kommt woher?“, „So entsteht eine Ausläuferpflanze“; text 1: Vergleiche die Entstehung einer Erdbeerpflanze aus einem Samen und aus einem Ausläufer. Verwende Keimzellen und Erbinformation. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -331,7 +331,7 @@
 			"competence": "untersuchen den Bau einer Blüte, charakterisieren sie als Fortpflanzungsorgane der Blütenpflanzen und erläutern Angepasstheiten an den Bestäubungsmechanismus.",
 			"lessons": ["b6-bluete", "b6-bestaeubung"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Die Blüte als Fortpflanzungsorgan; Level 1: Beschreibe den Stempel einer Blüte von oben nach unten und erkläre die Lage der Eizelle. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bluete: workshop rounds „Welche Aufgabe hat das Teil?“, „Wer bin ich?“, „Von der Blüte zur Kirsche“; text 1: Beschreibe den Stempel einer Blüte von oben nach unten und erkläre die Lage der Eizelle. | b6-bestaeubung: workshop rounds „Von der Biene zur Kirsche“, „Hasel oder Kirsche?“, „Dein eigener Versuch“; text 1: Erkläre den Weg vom Pollentransport zur Befruchtung bei einer Kirschblüte. Nenne die Rolle des Pollenschlauchs. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Observe and dissect a real flower under guidance."
 		},
 		{
@@ -341,7 +341,7 @@
 			"competence": "begründen die Bestäubung der Pflanze als Voraussetzung ihrer Befruchtung und beschreiben auf der Grundlage von Untersuchungen die Entwicklung von Samen bzw. Früchten sowie Möglichkeiten der Ausbreitung.",
 			"lessons": ["b6-bestaeubung", "b6-fruechte"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Von Bestäubung zu Befruchtung; Level 1: Erkläre den Weg vom Pollentransport zur Befruchtung bei einer Kirschblüte. Nenne die Rolle des Pollenschlauchs. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bestaeubung: workshop rounds „Von der Biene zur Kirsche“, „Hasel oder Kirsche?“, „Dein eigener Versuch“; text 1: Erkläre den Weg vom Pollentransport zur Befruchtung bei einer Kirschblüte. Nenne die Rolle des Pollenschlauchs. | b6-fruechte: workshop rounds „Wer reist wie?“, „Fliegt der Flügel besser?“, „Das gleiche Prinzip“; text 1: Vergleiche Ahornfrucht und Klettfrucht: Nenne je ein Merkmal, seine Funktion und eine technische Übertragung. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Investigate real flowers, seeds and fruit development."
 		},
 		{
@@ -351,7 +351,7 @@
 			"competence": "vergleichen auf der Grundlage von selbst durchgeführten Experimenten die Ausbreitung von Samen und Früchten mit technischen Entwicklungen wie der Bionik.",
 			"lessons": ["b6-fruechte"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Samen ausbreiten: Natur als Vorbild; Level 1: Vergleiche Ahornfrucht und Klettfrucht: Nenne je ein Merkmal, seine Funktion und eine technische Übertragung. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-fruechte: workshop rounds „Wer reist wie?“, „Fliegt der Flügel besser?“, „Das gleiche Prinzip“; text 1: Vergleiche Ahornfrucht und Klettfrucht: Nenne je ein Merkmal, seine Funktion und eine technische Übertragung. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Build and test dispersal models in a controlled experiment."
 		},
 		{
@@ -361,7 +361,7 @@
 			"competence": "bestimmen Samen und Früchte von heimischen Pflanzen, um dadurch vielfältige Formenkenntnisse zu erlangen, die als Grundlage für eine schützende Einstellung gegenüber der Natur dienen.",
 			"lessons": ["b6-fruechte"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Samen ausbreiten: Natur als Vorbild; Level 1: Vergleiche Ahornfrucht und Klettfrucht: Nenne je ein Merkmal, seine Funktion und eine technische Übertragung. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-fruechte: workshop rounds „Wer reist wie?“, „Fliegt der Flügel besser?“, „Das gleiche Prinzip“; text 1: Vergleiche Ahornfrucht und Klettfrucht: Nenne je ein Merkmal, seine Funktion und eine technische Übertragung. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Identify real local seeds and fruits using a suitable resource."
 		},
 		{
@@ -371,7 +371,7 @@
 			"competence": "beschreiben mithilfe von Experimenten Keimungs- und Wachstumsbedingungen einer Pflanze, um den Entwicklungszyklus als eine Generation zu verstehen.",
 			"lessons": ["b6-keimung"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Vom Samen zur neuen Generation; Level 1: Vergleiche drei Bohnenansätze: trocken und warm; feucht mit Luft und warm; feucht mit Luft und dunkel bei gleicher Wärme. Was erwartest du zunächst und später? Level 2 adds a distinct transfer case.",
+			"evidence": "b6-keimung: workshop rounds „Keimt sie oder nicht?“, „Keimen oder weiterwachsen?“, „Dein Bohnenglas“; text 1: Vergleiche drei Bohnenansätze: trocken und warm; feucht mit Luft und warm; feucht mit Luft und dunkel bei gleicher Wärme. Was erwartest du zunächst und später? Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Perform a real germination and growth experiment over time."
 		},
 		{
@@ -381,7 +381,7 @@
 			"competence": "identifizieren auf der Grundlage von Beobachtungen ausgewählte Organe oder Organsysteme und deren Abwandlungen bei unterschiedlichen Wirbeltierklassen und stellen deren Angepasstheit an die Lebensweise sowie beispielhaft die Vorbildfunktion für technische Entwicklungen dar.",
 			"lessons": ["b6-fische", "b6-reptilien", "b6-voegel", "b6-saeugetiere"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Fische: Atmung und Bewegung im Wasser; Level 1: Erkläre an einer Forelle zwei Angepasstheiten an das Leben im Wasser und nenne eine Grenze eines Papierfischmodells. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-fische: workshop rounds „Ein Atemzug der Forelle“, „Welcher Teil hilft wobei?“, „Die Schwimmblase“; text 1: Erkläre an einer Forelle zwei Angepasstheiten an das Leben im Wasser und nenne eine Grenze eines Papierfischmodells. | b6-reptilien: workshop rounds „Zauneidechse oder Grasfrosch?“, „A oder B?“, „Emil und die „Schlange““; text 1: Vergleiche Haut und Entwicklung von Zauneidechse und Grasfrosch. Erkläre je einen Bezug zur Lebensweise. | b6-voegel: workshop rounds „Wozu dient die Feder?“, „Im Ei“, „21 Tage bis zum Küken“; text 1: Erkläre zwei verschiedene Federfunktionen und nenne zwei Bedingungen oder Bestandteile für die Entwicklung eines Kükens im Ei. | b6-saeugetiere: workshop rounds „Alle oder nur manche?“, „Knochen suchen“, „Bau und Lebensweise“; text 1: Vergleiche die Vordergliedmaßen von Maulwurf und Fledermaus: Nenne Gemeinsamkeit, Abwandlung und Funktion. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Compare original specimens or detailed images and test a bionics model."
 		},
 		{
@@ -391,7 +391,7 @@
 			"competence": "beschreiben anhand konkreter Beispiele Regulationsvorgänge bei Wirbeltieren (z. B. Körpertemperatur).",
 			"lessons": ["b6-temperatur"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Körpertemperatur regulieren; Level 1: Vergleiche Amsel und Eidechse an einem kühlen Morgen. Erkläre Wärmequelle und je eine Verhaltensweise. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-temperatur: workshop rounds „Gleichwarm oder wechselwarm?“, „Zwei Kurven“, „Amsel und Eidechse“; text 1: Vergleiche Amsel und Eidechse an einem kühlen Morgen. Erkläre Wärmequelle und je eine Verhaltensweise. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -401,7 +401,7 @@
 			"competence": "stellen verschiedene Formen der Individualentwicklung von Wirbeltieren dar, um Veränderungen und Entwicklungen anhand konkreter Beispiele (z. B. vollkommene Verwandlung bei Amphibien, Entwicklung eines Kükens) zu beschreiben.",
 			"lessons": ["b6-amphibien", "b6-voegel"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Amphibien: Entwicklung zwischen Wasser und Land; Level 1: Beschreibe drei Veränderungen vom Laich zum jungen Grasfrosch und erkläre die Bedeutung eines erreichbaren Laichgewässers. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-amphibien: workshop rounds „Vom Laich zum Frosch“, „Kaulquappe oder Frosch?“, „Hilf den Fröschen“; text 1: Beschreibe drei Veränderungen vom Laich zum jungen Grasfrosch und erkläre die Bedeutung eines erreichbaren Laichgewässers. | b6-voegel: workshop rounds „Wozu dient die Feder?“, „Im Ei“, „21 Tage bis zum Küken“; text 1: Erkläre zwei verschiedene Federfunktionen und nenne zwei Bedingungen oder Bestandteile für die Entwicklung eines Kükens im Ei. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Observe actual development or suitable documented records."
 		},
 		{
@@ -411,7 +411,7 @@
 			"competence": "beobachten Beispiele innerartlicher und zwischenartlicher Kommunikation bei Wirbeltieren – auch am Original – und zeigen die Bedeutung von Verhalten (z. B. Sozialverhalten, Balzverhalten, Brutverhalten, Gruppenbildung) etwa für das Überleben oder eine erfolgreiche Fortpflanzung auf.",
 			"lessons": ["b6-verhalten"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Verhalten und Kommunikation beobachten; Level 1: Plane eine kurze Amselbeobachtung mit drei Protokollangaben und unterscheide Beobachtung und Deutung des Gesangs. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-verhalten: workshop rounds „Eine Art oder zwei?“, „Welchen Nutzen hat es?“, „Romys Protokoll“; text 1: Plane eine kurze Amselbeobachtung mit drei Protokollangaben und unterscheide Beobachtung und Deutung des Gesangs. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Observe animals without disturbing them and discuss signals and responses."
 		},
 		{
@@ -421,7 +421,7 @@
 			"competence": "ordnen Wirbeltiere anhand charakteristischer Merkmale den verschiedenen Wirbeltierklassen zu und gewinnen dadurch einen Überblick über die Wirbeltierklassen.",
 			"lessons": ["b6-wirbeltierklassen"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Wirbeltiere nach Merkmalen ordnen; Level 1: Erkläre an Delfin und Pinguin, warum „lebt im Wasser“ keine Wirbeltierklasse festlegt. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-wirbeltierklassen: workshop rounds „Welche Haut gehört wozu?“, „Vier im Meer“, „Hilft das beim Einordnen?“; text 1: Erkläre an Delfin und Pinguin, warum „lebt im Wasser“ keine Wirbeltierklasse festlegt. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -431,7 +431,7 @@
 			"competence": "bestimmen einheimische Wirbeltiere mithilfe von einfachen Bestimmungshilfen und entwickeln dadurch Formenkenntnisse, die als Grundlage für eine schützende Einstellung gegenüber der Natur, vor allem gegenüber gefährdeten Arten, dienen.",
 			"lessons": ["b6-bestimmen", "b6-amphibien", "b6-reptilien"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Vergleichen und mit einem Schlüssel bestimmen; Level 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-bestimmen: workshop rounds „Merkmal oder nur ein Eindruck?“, „Fünf Tiere, ein Schlüssel“, „Ein guter Vergleich“; text 1: Entwirf einen Schlüssel für Amsel, Grasfrosch und Zauneidechse mit zwei aufeinanderfolgenden Fragen. | b6-amphibien: workshop rounds „Vom Laich zum Frosch“, „Kaulquappe oder Frosch?“, „Hilf den Fröschen“; text 1: Beschreibe drei Veränderungen vom Laich zum jungen Grasfrosch und erkläre die Bedeutung eines erreichbaren Laichgewässers. | b6-reptilien: workshop rounds „Zauneidechse oder Grasfrosch?“, „A oder B?“, „Emil und die „Schlange““; text 1: Vergleiche Haut und Entwicklung von Zauneidechse und Grasfrosch. Erkläre je einen Bezug zur Lebensweise. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Identify actual native vertebrates and discuss local protection."
 		},
 		{
@@ -441,7 +441,7 @@
 			"competence": "beschreiben (z. B. durch die Auswertung von Messungen, Interpretation von Datendiagrammen) langfristige und jahresrhythmische Veränderungen in einem Ökosystem, um die veränderten Lebensbedingungen der Lebensgemeinschaft einzuschätzen.",
 			"lessons": ["b6-jahreszeiten"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Ein Lebensraum verändert sich; Level 1: Deute die erfundene Laubreihe April: wenig, Juni: viel, Dezember: kein Laub. Welche zusätzliche Reihe brauchst du für eine Aussage über mehrere Jahre? Level 2 adds a distinct transfer case.",
+			"evidence": "b6-jahreszeiten: workshop rounds „Rhythmus oder Wandel?“, „Lies die Säulen“, „Das passende Foto“; text 1: Deute die erfundene Laubreihe April: wenig, Juni: viel, Dezember: kein Laub. Welche zusätzliche Reihe brauchst du für eine Aussage über mehrere Jahre? Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Collect comparable seasonal and multi-year evidence for a local ecosystem."
 		},
 		{
@@ -451,7 +451,7 @@
 			"competence": "stellen das Ökosystem als das Zusammenwirken von Lebensraum und Lebensgemeinschaften dar und erkennen so, dass vielschichtig vernetzte abiotische Faktoren die Lebensgrundlage für die Lebensgemeinschaft bilden.",
 			"lessons": ["b6-lebensraum"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Ein Ökosystem vor deiner Haustür; Level 1: Beschreibe eine Hecke als Ökosystem. Nenne zwei abiotische Bedingungen und zwei Mitglieder der Lebensgemeinschaft. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-lebensraum: workshop rounds „Biotop oder Biozönose?“, „Wer beeinflusst wen?“, „Hecke wächst“; text 1: Beschreibe eine Hecke als Ökosystem. Nenne zwei abiotische Bedingungen und zwei Mitglieder der Lebensgemeinschaft. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Explore and document an actual local ecosystem."
 		},
 		{
@@ -461,7 +461,7 @@
 			"competence": "erstellen auf der Grundlage von exemplarischen Pflanzen- und Tierbeobachtungen Beschreibungen. Dadurch kennzeichnen sie Angepasstheiten und zeigen gleichzeitig auf, wie Lebewesen in einem Ökosystem vergesellschaftet sind.",
 			"lessons": ["b6-nischen", "b6-lebensraum"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Angepasstheiten und ökologische Nischen; Level 1: Beschreibe für eine blattfressende Raupe drei mögliche Bestandteile ihrer Nische. Erkläre, warum „lebt in der Hecke“ nicht reicht. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-nischen: workshop rounds „Die Nische der Kohlmeise“, „Welche Stelle?“, „Hinweis oder Beweis?“; text 1: Beschreibe für eine blattfressende Raupe drei mögliche Bestandteile ihrer Nische. Erkläre, warum „lebt in der Hecke“ nicht reicht. | b6-lebensraum: workshop rounds „Biotop oder Biozönose?“, „Wer beeinflusst wen?“, „Hecke wächst“; text 1: Beschreibe eine Hecke als Ökosystem. Nenne zwei abiotische Bedingungen und zwei Mitglieder der Lebensgemeinschaft. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Make original plant and animal observations and descriptions."
 		},
 		{
@@ -471,7 +471,7 @@
 			"competence": "beschreiben Angepasstheiten von Insekten an das Leben im Ökosystem, der Entwicklung sowie ggf. des Verhaltens. Dadurch erlangen sie einen Einblick in die Schönheit und Vielfalt dieser Tiergruppe, bauen Vorbehalte ab und entwickeln statt dessen ihr gegenüber eine schützende Haltung.",
 			"lessons": ["b6-insekten"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Insekten: Bau, Entwicklung und Bedeutung; Level 1: Vergleiche die Entwicklung von Schmetterling und Heuschrecke. Nenne außerdem zwei ökologische Aufgaben von Insekten. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-insekten: workshop rounds „Insekt oder nicht?“, „Ein Falter entsteht“, „Zwei Wege ins Leben“; text 1: Vergleiche die Entwicklung von Schmetterling und Heuschrecke. Nenne außerdem zwei ökologische Aufgaben von Insekten. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Observe native insects and investigate their life histories."
 		},
 		{
@@ -481,7 +481,7 @@
 			"competence": "erschließen schematische Darstellungen von Räuber-Beutebeziehungen eines Ökosystems und erläutern sie als Nahrungsketten, Nahrungsnetze und – unter Berücksichtigung der Trophieebenen – als Nahrungspyramide. So entwickeln sie eine Vorstellung von den engen Verflechtungen innerhalb einer Lebensgemeinschaft und der Stellung des Menschen als Teil von Ökosystemen.",
 			"lessons": ["b6-nahrungsnetz", "b6-stoffkreislauf"],
 			"status": "implemented",
-			"evidence": "Guided digital work: Deine Werkstatt: Nahrungskette, Netz und Pyramide; Level 1: Erkläre die Nahrungskette Blatt → Raupe → Meise → Sperber. Warum steht nach oben weniger nutzbare Energie zur Verfügung? Level 2 adds a distinct transfer case.",
+			"evidence": "b6-nahrungsnetz: workshop rounds „Welcher Pfeil stimmt?“, „Produzent oder Konsument?“, „Ein Netz im Test“; text 1: Erkläre die Nahrungskette Blatt → Raupe → Meise → Sperber. Warum steht nach oben weniger nutzbare Energie zur Verfügung? | b6-stoffkreislauf: workshop rounds „Der Weg eines Blattes“, „Kreist es oder fließt es?“, „Garten in der Flasche“; text 1: Beschreibe den Weg eines Stoffanteils vom abgefallenen Blatt zurück in eine Pflanze. Nenne die beteiligten Rollen. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Written answers are self-assessed against explicit criteria; this is not a practical performance certificate."
 		},
 		{
@@ -491,7 +491,7 @@
 			"competence": "stellen für ein heimatnahes Ökosystem Zusammenhänge zwischen Eingriffen des Menschen in die Natur und den sich dadurch verändernden abiotischen Faktoren her. Aus den damit verbundenen Auswirkungen auf die Lebensgemeinschaft entwickeln sie Schutzmaßnahmen oder vollziehen diese nach und reflektieren ihr eigenes Verhalten.",
 			"lessons": ["b6-schutz"],
 			"status": "supported",
-			"evidence": "Guided digital work: Deine Werkstatt: Eingriffe prüfen und Schutz begründen; Level 1: Eine Hecke soll vollständig entfernt werden. Beschreibe eine Wirkungskette und eine Alternative mit möglicher Grenze. Level 2 adds a distinct transfer case.",
+			"evidence": "b6-schutz: workshop rounds „Was folgt woraus?“, „Beleg, Maßstab oder Frage?“, „Gespräch am Bauzaun“; text 1: Eine Hecke soll vollständig entfernt werden. Beschreibe eine Wirkungskette und eine Alternative mit möglicher Grenze. Text 2 of each lesson is a voluntary transfer case.",
 			"additional": "Check actual interventions, discuss measures and reflect on personal behaviour."
 		}
 	]
