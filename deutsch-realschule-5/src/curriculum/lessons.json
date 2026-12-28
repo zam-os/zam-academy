@@ -888,13 +888,15 @@
         "feedback": "Der Suchbegriff benennt Ort, gesuchte Angabe und Wochentag."
       },
       {
-        "prompt": "Die Bücherei hat an einem Feiertag vielleicht andere Zeiten. Wie prüfst du das?",
+        "prompt": "Du suchst nach „Stadtbücherei Öffnungszeiten“. Es kommen Treffer aus vielen Städten. Was machst du?",
         "options": [
-          "Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
-          "Ich übernehme immer die Zeiten des Blogs."
+          "Ich nehme einfach den obersten Treffer.",
+          "Ich lösche ein Wort und suche noch einmal.",
+          "Ich schreibe den Namen meiner Stadt dazu."
         ],
-        "answer": "Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
-        "feedback": "Eine Ausnahme lässt sich mit einer aktuellen Auskunft der zuständigen Stelle klären."
+        "answer": "Ich schreibe den Namen meiner Stadt dazu.",
+        "former": "Ich schaue nach einem aktuellen Hinweis der Bücherei oder frage dort nach.",
+        "feedback": "Mit dem Namen der Stadt wird deine Suche genauer. Der oberste Treffer kann zu einer ganz anderen Bücherei gehören, und mit weniger Wörtern findest du noch mehr Unpassendes."
       }
     ],
     "tasks": {

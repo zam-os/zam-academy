@@ -206,7 +206,7 @@ describe("Curriculum and publication contract", () => {
 			new Set(
 				LESSONS.flatMap((l) => l.cases.map((c) => c.options.indexOf(c.answer))),
 			).size,
-		).toBe(2);
+		).toBe(3);
 	});
 	it("bundles a listening story with a transcript and native controls", () => {
 		const l = findLesson(`d${GRADE}-fabelhoeren`);

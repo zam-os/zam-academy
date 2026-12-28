@@ -56,6 +56,7 @@ const zuhoeren: StudioLesson = {
 				],
 				[c("time", "Treffen neu: Donnerstag", "notiert")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -65,6 +66,7 @@ const zuhoeren: StudioLesson = {
 				[c("time", "Am Donnerstag ist das Treffen.", "wiederholt")],
 				[c("place", "In welchem Raum?", "nachgefragt")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -390,6 +392,7 @@ const vorlesen: StudioLesson = {
 				[c("place", "Der Regen klopft ans Fensterbrett"), c("plain", "ohne Pause")],
 				[c("place", "und weckt den kleinen Spatz im Bett.")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -909,6 +912,7 @@ const meinung: StudioLesson = {
 				[c("dative", "Du möchtest spielen.", "aufgreifen")],
 				[c("verb", "Können wir uns abwechseln?", "Vorschlag")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -997,7 +1001,7 @@ const meinung: StudioLesson = {
 	],
 	tips: [
 		"Welcher Satz sagt, wozu die Leseecke gut ist?",
-		"Such den Satz, von dem alle etwas haben.",
+		"Worum geht es in Jos Grund? Such den Satz, der davon erzählt.",
 		"Welche Antwort nimmt Jos Wunsch ernst?",
 	],
 	slips: [

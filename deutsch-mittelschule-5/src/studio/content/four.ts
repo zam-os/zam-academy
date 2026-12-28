@@ -33,6 +33,7 @@ export const listening: StudioLesson = {
 				[c("plain", "Eine Maus suchte Schutz vor dem Regen.", "gehört")],
 				[c("start", "Maus: Schutz vor Regen", "notiert")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -795,6 +796,7 @@ export const sentenceParts: StudioLesson = {
 					c("accusative", "den Hund."),
 				],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -814,6 +816,7 @@ export const sentenceParts: StudioLesson = {
 					c("accusative", "ihn."),
 				],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -873,6 +876,7 @@ export const sentenceParts: StudioLesson = {
 					c("accusative", "den Hund."),
 				],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",

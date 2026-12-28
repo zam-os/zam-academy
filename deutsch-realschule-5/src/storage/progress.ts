@@ -58,9 +58,11 @@ export function parseProgress(raw: string | null): Progress {
 		for (const [id, answers] of Object.entries(record(data.cases))) {
 			const lesson = findLesson(id);
 			if (lesson && Array.isArray(answers))
-				base.cases[id] = lesson.cases.map((c, i) =>
-					c.options.includes(answers[i]) ? answers[i] : "",
-				);
+				base.cases[id] = lesson.cases.map((c, i) => {
+					// Solved before the question changed: it stays solved.
+					if (c.former && answers[i] === c.former) return c.answer;
+					return c.options.includes(answers[i]) ? answers[i] : "";
+				});
 		}
 		base.quizDone = list(data.quizDone, ids);
 		base.writingDone = list(data.writingDone, keys).filter((k) =>

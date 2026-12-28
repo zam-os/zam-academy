@@ -574,7 +574,7 @@ class LessonApp {
 		const shown = piece.look
 			? `<div class="frame small-frame">${this.picture(piece.look)}</div>`
 			: "";
-		this.root.innerHTML = `${dots}<h2>${esc(piece.title)}</h2><p class="lead">${esc(piece.text)}</p>${shown}<div class="board" ${rows.length ? "" : "hidden"}>${rows.map((row) => `<div class="chip-row">${row.map(chipHtml).join("")}</div>`).join('<span class="board-arrow" aria-hidden="true">↓</span>')}</div>`;
+		this.root.innerHTML = `${dots}<h2>${esc(piece.title)}</h2><p class="lead">${esc(piece.text)}</p>${shown}<div class="board" ${rows.length ? "" : "hidden"}>${rows.map((row) => `<div class="chip-row">${row.map(chipHtml).join("")}</div>`).join(piece.leads ? '<span class="board-arrow" aria-hidden="true">↓</span>' : "")}</div>`;
 		this.bindDots();
 	}
 

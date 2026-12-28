@@ -28,6 +28,12 @@ open the lesson. `src/studio/former-level.ts` keeps the ids of the former
 Level 2 for this; a bonus answer never completes a Level 2 that was only half
 done.
 
+In the lesson on research one of the two cases only repeated the quick check, so
+version 0.4 asks something new there. `former` in `src/curriculum/lessons.json`
+keeps the earlier right answer: whoever had solved the old case does not solve
+the new one again. `tests/fixtures/former-answers.json` holds all right answers
+of version 0.3 for the test of this.
+
 | Folder | Content |
 | --- | --- |
 | `src/studio/content/` | the texts, rounds and tasks of all lessons, one file per room |
@@ -73,7 +79,7 @@ practice or preparation. The [curriculum and card inventory](../docs/deutsch-5-c
 explains the role of classroom practice and how the 16 legacy cards were
 compared. The 77 ZAM cards live in [the cell](cell.json).
 
-This package is published in ZAM Academy at version 0.2 (`publication.json`;
+This package is published in ZAM Academy at version 0.4 (`publication.json`;
 `0.n` means not yet accepted by a teacher of the grade). Thomas approved `replaces-de-by.json` on 2026-11-13 (cell version
 `2026.11.2`: 8 `replaces` transfers, 5 `retired_items`, 3 legacy cards kept
 active).

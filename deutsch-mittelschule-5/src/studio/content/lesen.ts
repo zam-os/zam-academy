@@ -44,6 +44,7 @@ const lesespuren: StudioLesson = {
 				[c("plain", "Der Eisvogel", "Überschrift")],
 				[c("genitive", "Was frisst der Eisvogel?", "deine Frage")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -64,6 +65,7 @@ const lesespuren: StudioLesson = {
 				[c("genitive", "übrige Bücher")],
 				[c("fact", "Bücher, die noch da sind", "aus dem Zusammenhang")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -392,6 +394,7 @@ const klang: StudioLesson = {
 				[c("genitive", "Der Bach flüstert.", "sprachliches Bild")],
 				[c("genitive", "Der Bach klingt wie leises Flüstern.", "Vergleich")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -535,6 +538,7 @@ const lesetagebuch: StudioLesson = {
 				[c("time", "Kapitel 2", "Fundstelle"), c("fact", "Ein Hund taucht auf.", "Ereignis")],
 				[c("guess", "Amira ist vorsichtig.", "Eindruck"), c("verb", "Wem gehört er?", "Frage")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -994,6 +998,7 @@ const recherche: StudioLesson = {
 				[c("genitive", "Wann ist die Stadtbücherei am Samstag offen?", "Frage")],
 				[c("subject", "Stadtbücherei"), c("accusative", "Öffnungszeiten"), c("time", "Samstag")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -1070,7 +1075,7 @@ const recherche: StudioLesson = {
 	tips: [
 		"Wer legt die Öffnungszeiten fest?",
 		"Gute Suchwörter stammen aus deiner Frage.",
-		"An Feiertagen gilt oft etwas Besonderes. Wer weiß das zuerst?",
+		"Woher soll die Suchmaschine wissen, welche Bücherei du meinst?",
 	],
 	own: tap(
 		"date",
@@ -1303,6 +1308,7 @@ const chat: StudioLesson = {
 				[c("plain", "Das war ja toll!", "ehrlich oder spöttisch?")],
 				[c("dative", "Meinst du den Vortrag?", "nachfragen")],
 			],
+			leads: true,
 		},
 		{
 			kind: "text",
@@ -1325,6 +1331,7 @@ const chat: StudioLesson = {
 				[c("middle", "in unserem Chat wird Jo geärgert. Können Sie helfen?", "Anliegen")],
 				[c("end", "Viele Grüße von Mira", "Gruß")],
 			],
+			leads: true,
 		},
 	],
 	rounds: [
@@ -1380,7 +1387,7 @@ const chat: StudioLesson = {
 	],
 	tips: [
 		"Jo hat Nein gesagt. Das genügt.",
-		"Welche Antwort würde dir an Jos Stelle helfen?",
+		"Klingt es höflich? Und weiß Frau Aydin sofort, was Emre braucht?",
 		"Mehrdeutig heißt: Man kann es verschieden verstehen.",
 	],
 	own: choice(
@@ -1857,7 +1864,7 @@ const hoerspiel: StudioLesson = {
 	],
 	tips: [
 		"Beim Hören gibt es kein Bild. Was bleibt?",
-		"Lies dir beide Tonpläne leise vor.",
+		"Schließ die Augen und stell dir jedes Geräusch vor.",
 		"Konkret heißt: Man weiß, welche Stelle gemeint ist.",
 	],
 	own: tap(

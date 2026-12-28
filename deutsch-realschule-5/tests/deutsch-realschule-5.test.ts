@@ -329,7 +329,7 @@ describe("Lernpfad und veröffentlichbarer Vertrag", () => {
 			new Set(
 				LESSONS.flatMap((l) => l.cases.map((c) => c.options.indexOf(c.answer))),
 			).size,
-		).toBe(2);
+		).toBe(3);
 	});
 });
 

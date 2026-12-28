@@ -42,6 +42,7 @@ import {
 } from "../src/studio/stars";
 import type { Explore, Round } from "../src/studio/types";
 import type { Lesson } from "../src/types";
+import former from "./fixtures/former-answers.json";
 
 const lessonOf = (id: string): Lesson => {
 	const lesson = findLesson(id);
@@ -415,6 +416,18 @@ describe("text rules", () => {
 		for (const s of STUDIO)
 			expect(s.hook.split(/\s+/).length).toBeLessThanOrEqual(20);
 	});
+	it("draws arrows only between rows that follow from each other", () => {
+		// Read board by board: a new arrow needs the same decision.
+		const leading = STUDIO.flatMap((s) =>
+			s.pieces.filter((p) => p.kind === "text" && p.leads),
+		);
+		expect(leading).toHaveLength(17);
+		for (const piece of leading)
+			expect(
+				piece.kind === "text" && (piece.chips?.length ?? 0),
+				piece.title,
+			).toBeGreaterThan(1);
+	});
 	it("keeps every explanation to a few sentences", () => {
 		for (const s of STUDIO)
 			for (const piece of s.pieces)
@@ -502,6 +515,52 @@ describe("stars and stored progress", () => {
 		// The quick check and the cases already count towards the second star.
 		recordSolved(progress, story.id, "1", studioLesson(story.id).own.id);
 		expect(starsOf(progress, story)).toEqual([false, true, false]);
+	});
+	it("keeps a case solved whose question has changed since", () => {
+		const changed = LESSONS.filter((l) => l.cases.some((c) => c.former));
+		expect(changed).toHaveLength(1);
+		for (const lesson of changed) {
+			const stored = (answers: string[]) =>
+				parseProgress(JSON.stringify({ cases: { [lesson.id]: answers } }))
+					.cases[lesson.id];
+			const old = former[lesson.id as keyof typeof former];
+			expect(stored(old)).toEqual(lesson.cases.map((c) => c.answer));
+			lesson.cases.forEach((c, i) => {
+				if (!c.former) return;
+				// The former answer is no choice any more, and three are offered.
+				expect(c.former).toBe(old[i]);
+				expect(c.options).not.toContain(c.former);
+				expect(c.options).toHaveLength(3);
+			});
+			expect(stored(["Nein", "Nein"])).toEqual(["", ""]);
+		}
+	});
+	it("keeps every lesson finished that version 0.3 had finished", () => {
+		// The right answers of version 0.3, copied from its lessons.json.
+		expect(Object.keys(former)).toEqual(LESSONS.map((l) => l.id));
+		for (const [id, cases] of Object.entries(former)) {
+			const lesson = lessonOf(id);
+			const text = writingKey(id, 1);
+			const written = parseProgress(
+				JSON.stringify({
+					quizDone: [id],
+					cases: { [id]: cases },
+					drafts: { [text]: "Mein eigener Text aus der alten Fassung." },
+					writingDone: [text],
+				}),
+			);
+			expect(isComplete(written, id), id).toBe(true);
+			const solved = parseProgress(
+				JSON.stringify({
+					quizDone: [id],
+					cases: { [id]: cases },
+					goals: [1, 2, 3].map((goal) => `${id}:${goal}`),
+					solved: [`${id}:1:${studioLesson(id).own.id}`],
+				}),
+			);
+			expect(tasksOpen(solved, lesson), id).toBe(0);
+			expect(starsOf(solved, lesson).slice(0, 2), id).toEqual([true, true]);
+		}
 	});
 	/** Progress as version 0.1 stored it, with these tasks of level 2. */
 	const formerProgress = (lesson: Lesson, tasks: string[]): Progress => {
