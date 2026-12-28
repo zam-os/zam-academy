@@ -1,6 +1,13 @@
 import { CORE_LESSONS, LESSONS } from "../curriculum";
 import { canReview } from "../practice";
-import type { Level } from "../types";
+import {
+	goalKey,
+	goalsReached,
+	solvedKey,
+	studioDone,
+	type TaskGroup,
+} from "../studio/stars";
+import type { TextSlot } from "../types";
 
 export const STORAGE_KEY = "zam-academy:latein-gymnasium-6:v1";
 
@@ -11,123 +18,198 @@ export interface RecitationEvidence {
 
 export interface Progress {
 	schema: 1;
+	/** A confirmed reset must also replace the state held by older tabs. */
+	resetAt: number;
 	activeLessonId: string;
-	level: Level;
 	includeFoundations: boolean;
-	workshopDone: string[];
 	quizDone: string[];
 	practiceDone: string[];
+	workshopDone: string[];
 	writingDone: string[];
-	recitation: Record<string, RecitationEvidence>;
 	drafts: Record<string, string>;
-	resetAt: number;
+	recitation: Record<string, RecitationEvidence>;
+	/**
+	 * Lessons already finished under the v0.0 rule (workshop + quiz + practice
+	 * + Text 1 model comparison, plus recitation where applicable) stay finished.
+	 */
+	earlier: string[];
+	/** Individual workshop goals reached in the 5-step studio ("<lesson>:<1..3>"). */
+	goals: string[];
+	/** Individual practice and bonus tasks solved ("<lesson>:<1|bonus>:<task>"). */
+	solved: string[];
 }
 
-const VALID_IDS = new Set(LESSONS.map((lesson) => lesson.id));
-const VALID_WRITING_KEY = (key: string): boolean => {
-	const match = /^([a-z0-9-]+):([12])$/.exec(key);
-	return !!match && VALID_IDS.has(match[1]);
-};
+export const writingKey = (id: string, slot: TextSlot): string =>
+	`${id}:${slot}`;
 
-export const writingKey = (id: string, level: Level): string =>
-	`${id}:${level}`;
+const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
+const writingKeys = new Set(
+	LESSONS.flatMap((lesson) => [
+		writingKey(lesson.id, 1),
+		writingKey(lesson.id, 2),
+	]),
+);
+const recitationIds = new Set(
+	LESSONS.filter((lesson) => lesson.recitation).map((lesson) => lesson.id),
+);
+const goalKeys = new Set(
+	LESSONS.flatMap((lesson) => [1, 2, 3].map((g) => goalKey(lesson.id, g))),
+);
+const isSolvedEntry = (entry: string): boolean => {
+	const parts = entry.split(":");
+	if (parts.length !== 3) return false;
+	const [id, group, task] = parts;
+	return (
+		lessonIds.has(id) &&
+		(group === "1" || group === "bonus") &&
+		/^[a-z0-9-]{1,32}$/i.test(task)
+	);
+};
 
 export function freshProgress(): Progress {
 	return {
 		schema: 1,
+		resetAt: 0,
 		activeLessonId: CORE_LESSONS[0].id,
-		level: 1,
 		includeFoundations: false,
-		workshopDone: [],
 		quizDone: [],
 		practiceDone: [],
+		workshopDone: [],
 		writingDone: [],
-		recitation: {},
 		drafts: {},
-		resetAt: 0,
+		recitation: {},
+		earlier: [],
+		goals: [],
+		solved: [],
 	};
 }
 
-const ids = (value: unknown): string[] =>
+const strings = (value: unknown, allowed: Set<string>): string[] =>
 	Array.isArray(value)
 		? [
 				...new Set(
 					value.filter(
 						(entry): entry is string =>
-							typeof entry === "string" && VALID_IDS.has(entry),
+							typeof entry === "string" && allowed.has(entry),
 					),
 				),
 			]
 		: [];
 
-const writingKeys = (value: unknown): string[] =>
-	Array.isArray(value)
-		? [
-				...new Set(
-					value.filter(
-						(entry): entry is string =>
-							typeof entry === "string" && VALID_WRITING_KEY(entry),
-					),
-				),
-			]
-		: [];
+const hasRecited = (
+	recitation: Progress["recitation"],
+	id: string,
+): boolean =>
+	recitation[id]?.synthetic === true || recitation[id]?.partner === true;
 
-function parseRecitation(value: unknown): Record<string, RecitationEvidence> {
-	if (!value || typeof value !== "object") return {};
-	const result: Record<string, RecitationEvidence> = {};
-	for (const [id, entry] of Object.entries(value as Record<string, unknown>)) {
-		if (!VALID_IDS.has(id)) continue;
-		if (entry === "synthetic") result[id] = { synthetic: true, partner: false };
-		else if (entry === "partner")
-			result[id] = { synthetic: false, partner: true };
-		else if (
-			entry &&
-			typeof entry === "object" &&
-			typeof (entry as RecitationEvidence).synthetic === "boolean" &&
-			typeof (entry as RecitationEvidence).partner === "boolean"
-		) {
-			const { synthetic, partner } = entry as RecitationEvidence;
-			if (synthetic || partner) result[id] = { synthetic, partner };
-		}
-	}
-	return result;
-}
+/** Exact v0.0 completion rule: workshop + quiz + practice + Text 1 (+ recitation where marked). */
+const legacyFinished = (
+	id: string,
+	workshopDone: string[],
+	quizDone: string[],
+	practiceDone: string[],
+	writingDone: string[],
+	drafts: Record<string, string>,
+	recitation: Progress["recitation"],
+): boolean =>
+	workshopDone.includes(id) &&
+	quizDone.includes(id) &&
+	practiceDone.includes(id) &&
+	writingDone.includes(writingKey(id, 1)) &&
+	canReview(drafts[writingKey(id, 1)] ?? "") &&
+	(!recitationIds.has(id) || hasRecited(recitation, id));
 
 export function parseProgress(raw: string | null): Progress {
-	const empty = freshProgress();
-	if (!raw) return empty;
+	const base = freshProgress();
 	try {
-		const data = JSON.parse(raw) as Partial<Progress>;
-		if (!data || typeof data !== "object") return empty;
+		const value: unknown = JSON.parse(raw ?? "null");
+		if (!value || typeof value !== "object" || Array.isArray(value))
+			return base;
+		const data = value as Record<string, unknown>;
 		const drafts: Record<string, string> = {};
-		if (data.drafts && typeof data.drafts === "object") {
-			for (const [key, value] of Object.entries(data.drafts)) {
-				if (VALID_WRITING_KEY(key) && typeof value === "string")
-					drafts[key] = value.slice(0, 8000);
+		if (
+			data.drafts &&
+			typeof data.drafts === "object" &&
+			!Array.isArray(data.drafts)
+		)
+			for (const [key, text] of Object.entries(data.drafts))
+				if (writingKeys.has(key) && typeof text === "string")
+					drafts[key] = text.slice(0, 8000);
+		const recitation: Progress["recitation"] = {};
+		if (
+			data.recitation &&
+			typeof data.recitation === "object" &&
+			!Array.isArray(data.recitation)
+		)
+			for (const [id, mode] of Object.entries(data.recitation)) {
+				if (!recitationIds.has(id)) continue;
+				const evidence =
+					mode && typeof mode === "object"
+						? (mode as Record<string, unknown>)
+						: {};
+				const synthetic = mode === "synthetic" || evidence.synthetic === true;
+				const partner = mode === "partner" || evidence.partner === true;
+				if (synthetic || partner) recitation[id] = { synthetic, partner };
 			}
-		}
+		const quizDone = strings(data.quizDone, lessonIds);
+		const practiceDone = strings(data.practiceDone, lessonIds);
+		const workshopDone = strings(data.workshopDone, lessonIds);
+		const writingDone = strings(data.writingDone, writingKeys).filter((key) =>
+			canReview(drafts[key] ?? ""),
+		);
+		const explicitEarlier = strings(data.earlier, lessonIds);
+		const inferredEarlier =
+			data.earlier === undefined
+				? LESSONS.map((l) => l.id).filter((id) =>
+						legacyFinished(
+							id,
+							workshopDone,
+							quizDone,
+							practiceDone,
+							writingDone,
+							drafts,
+							recitation,
+						),
+					)
+				: [];
+		const earlier = [...new Set([...explicitEarlier, ...inferredEarlier])];
+		const goals = strings(data.goals, goalKeys);
+		const solved = Array.isArray(data.solved)
+			? [
+					...new Set(
+						data.solved.filter(
+							(entry): entry is string =>
+								typeof entry === "string" && isSolvedEntry(entry),
+						),
+					),
+				]
+			: [];
 		return {
 			schema: 1,
-			activeLessonId:
-				typeof data.activeLessonId === "string" &&
-				VALID_IDS.has(data.activeLessonId)
-					? data.activeLessonId
-					: empty.activeLessonId,
-			level: data.level === 2 ? 2 : 1,
-			includeFoundations: Boolean(data.includeFoundations),
-			workshopDone: ids(data.workshopDone),
-			quizDone: ids(data.quizDone),
-			practiceDone: ids(data.practiceDone),
-			writingDone: writingKeys(data.writingDone),
-			recitation: parseRecitation(data.recitation),
-			drafts,
 			resetAt:
-				typeof data.resetAt === "number" && Number.isFinite(data.resetAt)
+				typeof data.resetAt === "number" &&
+				Number.isSafeInteger(data.resetAt) &&
+				data.resetAt >= 0
 					? data.resetAt
 					: 0,
+			activeLessonId:
+				typeof data.activeLessonId === "string" &&
+				lessonIds.has(data.activeLessonId)
+					? data.activeLessonId
+					: base.activeLessonId,
+			includeFoundations: data.includeFoundations === true,
+			quizDone,
+			practiceDone,
+			workshopDone,
+			writingDone,
+			drafts,
+			recitation,
+			earlier,
+			goals,
+			solved,
 		};
 	} catch {
-		return empty;
+		return base;
 	}
 }
 
@@ -139,104 +221,58 @@ export function loadProgress(): Progress {
 	}
 }
 
-const union = (a: string[], b: string[]) => [...new Set([...a, ...b])];
-
-function mergeRecitation(
-	stored: Record<string, RecitationEvidence>,
-	own: Record<string, RecitationEvidence>,
-	baseline: Record<string, RecitationEvidence>,
-): Record<string, RecitationEvidence> {
-	const result: Record<string, RecitationEvidence> = {};
-	for (const id of new Set([...Object.keys(stored), ...Object.keys(own)])) {
-		const base = baseline[id];
-		const left = stored[id];
-		const right = own[id];
-		const synthetic =
-			Boolean(left?.synthetic) || Boolean(right?.synthetic);
-		const ownPartner = Boolean(right?.partner);
-		const changed = ownPartner !== Boolean(base?.partner);
-		const partner = changed ? ownPartner : Boolean(left?.partner);
-		if (synthetic || partner) result[id] = { synthetic, partner };
-	}
-	return result;
-}
-
-/** Combine concurrent tabs without losing another tab's drafts or checks. */
+/** Combine concurrent tabs without losing another tab's drafts, checks or resets. */
 export function mergeProgress(
 	stored: Progress,
 	own: Progress,
 	baseline?: Progress,
 ): Progress {
 	if (!baseline) return own;
+	if (stored.resetAt > own.resetAt)
+		return { ...stored, activeLessonId: own.activeLessonId };
 	if (own.resetAt > stored.resetAt) return own;
-	if (stored.resetAt > own.resetAt) {
-		const reset = freshProgress();
-		reset.resetAt = stored.resetAt;
-		return reset;
-	}
-	const drafts = { ...stored.drafts };
+	const join = (a: string[], b: string[]) => [...new Set([...a, ...b])];
+	const drafts: Progress["drafts"] = {};
 	for (const key of new Set([
+		...Object.keys(stored.drafts),
 		...Object.keys(own.drafts),
-		...Object.keys(baseline.drafts),
 	])) {
-		if (own.drafts[key] === baseline.drafts[key]) continue;
-		if (own.drafts[key] === undefined) delete drafts[key];
-		else drafts[key] = own.drafts[key];
+		const edited = (own.drafts[key] ?? "") !== (baseline.drafts[key] ?? "");
+		drafts[key] = edited
+			? (own.drafts[key] ?? "")
+			: (stored.drafts[key] ?? own.drafts[key] ?? "");
 	}
-	const keys = new Set([
-		...stored.writingDone,
-		...own.writingDone,
-		...baseline.writingDone,
-	]);
-	const writingDone: string[] = [];
-	for (const key of keys) {
-		const inStored = stored.writingDone.includes(key),
-			inOwn = own.writingDone.includes(key),
-			inBase = baseline.writingDone.includes(key);
-		const storedDraftChanged =
-			(stored.drafts[key] ?? "") !== (baseline.drafts[key] ?? "");
-		const ownDraftChanged =
-			(own.drafts[key] ?? "") !== (baseline.drafts[key] ?? "");
-		const keep =
-			inOwn !== inBase
-				? inOwn
-				: inStored &&
-					!(
-						ownDraftChanged &&
-						!storedDraftChanged &&
-						(own.drafts[key] ?? "") !== (stored.drafts[key] ?? "")
-					);
-		if (keep && canReview(drafts[key] ?? "")) writingDone.push(key);
+	const recitation: Progress["recitation"] = {};
+	for (const id of recitationIds) {
+		const synthetic =
+			stored.recitation[id]?.synthetic === true ||
+			own.recitation[id]?.synthetic === true;
+		const ownPartner = own.recitation[id]?.partner === true;
+		const changed = ownPartner !== (baseline.recitation[id]?.partner === true);
+		const partner = changed
+			? ownPartner
+			: stored.recitation[id]?.partner === true;
+		if (synthetic || partner) recitation[id] = { synthetic, partner };
 	}
 	return {
-		...stored,
-		activeLessonId: own.activeLessonId,
-		level: own.level,
+		...own,
 		includeFoundations:
 			own.includeFoundations !== baseline.includeFoundations
 				? own.includeFoundations
 				: stored.includeFoundations,
-		workshopDone: union(stored.workshopDone, own.workshopDone),
-		quizDone: union(stored.quizDone, own.quizDone),
-		practiceDone: union(stored.practiceDone, own.practiceDone),
-		writingDone,
-		recitation: mergeRecitation(
-			stored.recitation,
-			own.recitation,
-			baseline.recitation,
-		),
+		quizDone: join(stored.quizDone, own.quizDone),
+		practiceDone: join(stored.practiceDone, own.practiceDone),
+		workshopDone: join(stored.workshopDone, own.workshopDone),
 		drafts,
-		resetAt: stored.resetAt,
+		writingDone: join(
+			stored.writingDone.filter((key) => drafts[key] === stored.drafts[key]),
+			own.writingDone.filter((key) => drafts[key] === own.drafts[key]),
+		).filter((key) => canReview(drafts[key] ?? "")),
+		recitation,
+		earlier: join(stored.earlier, own.earlier),
+		goals: join(stored.goals, own.goals),
+		solved: join(stored.solved, own.solved),
 	};
-}
-
-export function resetProgress(
-	current: Progress,
-	now = Date.now(),
-): Progress {
-	const reset = freshProgress();
-	reset.resetAt = Math.max(now, current.resetAt + 1);
-	return reset;
 }
 
 export function saveProgress(
@@ -253,19 +289,23 @@ export function saveProgress(
 	}
 }
 
+export function resetProgress(
+	current: Progress,
+	now = Date.now(),
+): Progress {
+	return {
+		...freshProgress(),
+		resetAt: Math.max(now, current.resetAt + 1),
+	};
+}
+
 export function setPartnerRecitation(
 	progress: Progress,
 	id: string,
-	checked: boolean,
+	partner: boolean,
 ): void {
-	const previous = progress.recitation[id];
-	if (checked)
-		progress.recitation[id] = {
-			synthetic: previous?.synthetic === true,
-			partner: true,
-		};
-	else if (previous?.synthetic)
-		progress.recitation[id] = { synthetic: true, partner: false };
+	const synthetic = progress.recitation[id]?.synthetic === true;
+	if (synthetic || partner) progress.recitation[id] = { synthetic, partner };
 	else delete progress.recitation[id];
 }
 
@@ -276,14 +316,13 @@ export function markSyntheticRecitation(progress: Progress, id: string): void {
 	};
 }
 
-/** Any edit invalidates the comparison and self-assessment of that exact draft. */
 export function updateDraft(
 	progress: Progress,
 	id: string,
-	level: Level,
+	slot: TextSlot,
 	text: string,
 ): void {
-	const key = writingKey(id, level);
+	const key = writingKey(id, slot);
 	const trimmed = text.slice(0, 8000);
 	if (progress.drafts[key] !== trimmed) {
 		progress.drafts[key] = trimmed;
@@ -293,20 +332,77 @@ export function updateDraft(
 	}
 }
 
+export function confirmWriting(
+	progress: Progress,
+	id: string,
+	slot: TextSlot,
+	text: string,
+): boolean {
+	const key = writingKey(id, slot);
+	const trimmed = text.slice(0, 8000);
+	if (!canReview(trimmed)) return false;
+	progress.drafts[key] = trimmed;
+	if (!progress.writingDone.includes(key)) progress.writingDone.push(key);
+	return true;
+}
+
+export const written = (
+	progress: Progress,
+	id: string,
+	slot: TextSlot,
+): boolean =>
+	progress.writingDone.includes(writingKey(id, slot)) &&
+	canReview(progress.drafts[writingKey(id, slot)] ?? "");
+
+export function recordGoal(progress: Progress, id: string, goal: number): void {
+	const key = goalKey(id, goal);
+	if (!progress.goals.includes(key)) progress.goals.push(key);
+	if (goalsReached(progress, id) === 3 && !progress.workshopDone.includes(id))
+		progress.workshopDone.push(id);
+}
+
+export function recordTask(
+	progress: Progress,
+	id: string,
+	group: TaskGroup,
+	task: string,
+): void {
+	if (task === "quiz") {
+		if (!progress.quizDone.includes(id)) progress.quizDone.push(id);
+		return;
+	}
+	const key = solvedKey(id, group, task);
+	if (!progress.solved.includes(key)) progress.solved.push(key);
+	if (
+		group === "1" &&
+		["short-0", "short-1"].every((t) =>
+			progress.solved.includes(solvedKey(id, "1", t)),
+		) &&
+		!progress.practiceDone.includes(id)
+	)
+		progress.practiceDone.push(id);
+}
+
 export function isComplete(progress: Progress, id: string): boolean {
 	const lesson = LESSONS.find((entry) => entry.id === id);
+	if (!lesson) return false;
+	if (progress.earlier.includes(id)) return true;
 	return (
-		!!lesson &&
-		progress.workshopDone.includes(id) &&
-		progress.quizDone.includes(id) &&
-		progress.practiceDone.includes(id) &&
-		progress.writingDone.includes(writingKey(id, 1)) &&
-		canReview(progress.drafts[writingKey(id, 1)] ?? "") &&
-		(!lesson.recitation ||
-			progress.recitation[id]?.synthetic === true ||
-			progress.recitation[id]?.partner === true)
+		studioDone(progress, lesson) &&
+		(!lesson.recitation || hasRecited(progress.recitation, id))
 	);
 }
+
+export const hasBegun = (progress: Progress): boolean =>
+	progress.earlier.length > 0 ||
+	progress.goals.length > 0 ||
+	progress.solved.length > 0 ||
+	progress.quizDone.length > 0 ||
+	progress.practiceDone.length > 0 ||
+	progress.workshopDone.length > 0 ||
+	progress.writingDone.length > 0 ||
+	Object.keys(progress.recitation).length > 0 ||
+	Object.values(progress.drafts).some((text) => text.trim().length > 0);
 
 export function completion(
 	progress: Progress,
