@@ -171,11 +171,11 @@ export const busStop: Picture = {
 	${when("3", `${[0, 1, 2].map((i) => `<path d="M366 ${126 + i * 58}H758" stroke="#c2452f" stroke-width="6"/>`).join("")}${at(560, 366, text("weg!", 56, "#c2452f"))}`)}`,
 };
 const bar = (x: number, votes: number, colour: string, name: string) =>
-	`<rect x="${x - 44}" y="${322 - votes * 30}" width="88" height="${votes * 30}" fill="${colour}"/>${at(x, 298 - votes * 30, text(String(votes), 42))}${at(x, 354, text(name, 34))}`;
+	`<rect x="${x - 44}" y="${322 - votes * 30}" width="88" height="${votes * 30}" fill="${colour}"/>${at(x, 298 - votes * 30, text(String(votes), 42))}${at(x, 354, text(name, 40))}`;
 export const bookVotes: Picture = {
 	label: "Säulendiagramm: Abenteuer 8, Tiere 6, Fantasie 4, Sachbuch 2 Stimmen",
 	art: `<rect width="800" height="400" fill="#fffdf6"/>${[2, 4, 6, 8].map((n) => `<path d="M70 ${322 - n * 30}H780" stroke="#e3dfd2" stroke-width="3"/>`).join("")}
-	${bar(152, 8, "#e07a3a", "Abenteuer")}${bar(334, 6, "#4f94bd", "Tiere")}${bar(504, 4, "#8f5aa8", "Fantasie")}${bar(692, 2, "#5b9a52", "Sachbuch")}
+	${bar(142, 8, "#e07a3a", "Abenteuer")}${bar(320, 6, "#4f94bd", "Tiere")}${bar(486, 4, "#8f5aa8", "Fantasie")}${bar(692, 2, "#5b9a52", "Sachbuch")}
 	<path d="M70 40V322H786" fill="none" stroke="#5b6478" stroke-width="6"/>${at(560, 60, text("20 Kinder", 44, "#7a4a1e"))}`,
 };
 
@@ -187,8 +187,8 @@ export const threeSources: Picture = {
 	art: `${indoor("#e6e0f0", "#a9744a")}
 	${when("1", at(140, 168, shine(150, "#d9f5c8")), "drop-in")}
 	${at(140, 168, sheet(220, 236, `${at(0, -80, text("Bücherei", 42, "#2f6db5"))}${at(0, -16, text("Di + Do", 46))}${at(0, 34, text("Pause", 42))}${at(0, 88, text("aktuell", 38, "#24693a"))}`))}
-	${at(420, 372, table(290))}${at(420, 286, laptop(`${at(0, -118, text("Lenas Blog", 34, "#a5441a"))}${at(0, -74, text("täglich!", 40))}`), 0.95)}
-	${at(680, 250, `<rect x="-100" y="-126" width="200" height="232" rx="8" fill="#3c6e8d"/><rect x="-86" y="-110" width="172" height="78" rx="4" fill="#fffdf6"/>${at(0, -90, text("Schul-", 36))}${at(0, -54, text("ordnung", 34))}`)}
+	${at(420, 372, table(290))}${at(420, 286, laptop(`${at(0, -118, text("Blog", 44, "#a5441a"))}${at(0, -74, text("täglich!", 40))}`), 0.95)}
+	${at(680, 250, `<rect x="-100" y="-126" width="200" height="232" rx="8" fill="#3c6e8d"/><rect x="-96" y="-114" width="192" height="86" rx="4" fill="#fffdf6"/>${at(0, -90, text("Schul-", 40))}${at(0, -54, text("ordnung", 40))}`)}
 	${when("0", at(520, 66, text("Wann ist offen?", 50, "#7a4a1e")))}
 	${when("1", at(420, 70, sheet(200, 84, tick("#2f9a4c", 1.6))), "drop-in")}
 	${when("2", `${at(480, 66, sheet(370, 76, text("3 Jahre alt!", 46, "#c2452f")))}<path d="M330 150L510 262M510 150L330 262" stroke="#c2452f" stroke-width="11" stroke-linecap="round" opacity=".85"/>`, "drop-in")}

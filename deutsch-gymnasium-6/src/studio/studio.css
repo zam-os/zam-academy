@@ -1169,6 +1169,11 @@ main:has(.studio) {
 .beside .boxes {
 	grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+/* Three places stand side by side like the columns of the sheet beside them. */
+.beside .boxes:has(> :nth-child(3):last-child) {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 0.5rem;
+}
 .cards {
 	display: flex;
 	flex-wrap: wrap;
@@ -2260,6 +2265,18 @@ main summary {
 }
 
 /* ---------- narrow screens ---------- */
+/* On a phone the picture of a round needs the whole width to stay readable. */
+@media (max-width: 620px) {
+	.beside {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0.7rem;
+	}
+}
+@media (max-width: 359px) {
+	.beside .boxes:has(> :nth-child(3):last-child) {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
 @media (max-width: 860px) {
 	.split {
 		grid-template-columns: minmax(0, 1fr);

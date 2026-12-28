@@ -38,7 +38,7 @@ const hoerbericht: StudioLesson = {
 		{
 			kind: "listen",
 			title: "Erstes Hören: Worum geht es?",
-			text: "Hör nur zu. Merk dir, was geschah und wie es ausging. Mitschreiben musst du noch nicht.",
+			text: "Eine Computerstimme liest den Bericht. Hör nur zu und merk dir, was geschah und wie es ausging.",
 		},
 		{
 			kind: "listen",
@@ -978,7 +978,7 @@ const gespraech: StudioLesson = {
 		),
 		choice(
 			"room",
-			"Drei Wünsche für den Musikraum am Vormittag: Ada probt bis 10 Uhr leise Gitarre. Zoe tanzt ab 10:30 Uhr. Tim will laut trommeln und niemanden stören.\nWelcher Vorschlag passt für alle drei?",
+			"Musikraum am Vormittag: Ada probt bis 10 Uhr leise Gitarre. Zoe tanzt ab 10:30 Uhr. Tim will laut trommeln und niemanden stören.\nWas passt für alle drei?",
 			"Tim trommelt zwischen Adas Probe und Zoes Tanz.",
 			[
 				"Tim trommelt vor 10 Uhr, dafür aber nur ganz kurz.",
@@ -1240,9 +1240,9 @@ const szenisch: StudioLesson = {
 			"Mimik im Gesicht, Gestik mit den Händen, Haltung im ganzen Körper, dazu die Stimme.",
 		),
 		place(
-			"rows",
-			"Fülle den Beobachtungsbogen",
-			"Der Bogen im Bild hat schon eine Zeile. Ordne zwei weitere Beobachtungen zu Sam ein.",
+			"boxes",
+			"Der Beobachtungsbogen",
+			"Im Bild steht schon eine Zeile. Ergänze zwei weitere zu Sam.",
 			[
 				["means", "Mittel", "verb"],
 				["spot", "Stelle", "place"],

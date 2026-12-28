@@ -268,18 +268,18 @@ const schreibziele: StudioLesson = {
 		place(
 			"rows",
 			"Ein Grund für jeden Wunsch",
-			"Lege zu jedem Vorschlag den Grund, der ihn stützt.",
+			"Welcher Grund stützt welchen Vorschlag?",
 			[
-				["wood", "Wir brauchen Schilder aus Holz,", "subject"],
-				["early", "Wir hängen sie schon am Morgen auf,", "time"],
 				["few", "Wir malen nur drei Schilder,", "accusative"],
-				["big", "Wir schreiben ganz groß,", "place"],
+				["wood", "Wir nehmen Holz,", "subject"],
+				["early", "Wir hängen sie morgens auf,", "time"],
+				["big", "Wir schreiben groß,", "place"],
 			],
 			[
 				["weil der Wind Pappe wegträgt.", "wood", "Dieser Grund handelt vom Material."],
 				["damit alle vor der ersten Pause Bescheid wissen.", "early", "Dieser Grund handelt von der Zeit."],
 				["denn mehr liest im Vorbeigehen niemand.", "few", "Dieser Grund handelt von der Anzahl."],
-				["damit man es auch vom Tor aus lesen kann.", "big", "Dieser Grund handelt von der Entfernung."],
+				["damit man es vom Tor aus lesen kann.", "big", "Dieser Grund handelt von der Entfernung."],
 			],
 			"Jeder Grund passt nur zu seinem Vorschlag. Ein vertauschter Grund überzeugt niemanden.",
 		),
@@ -398,7 +398,7 @@ const erzaehlung: StudioLesson = {
 		place(
 			"steps",
 			"Etwas kratzt im Keller",
-			"Samis Geschichte ist durcheinandergeraten. Bring sie in Ordnung.",
+			"Bring Samis Geschichte in Ordnung.",
 			[
 				["one", "1", "start"],
 				["two", "2", "middle"],
@@ -432,8 +432,8 @@ const erzaehlung: StudioLesson = {
 		),
 		place(
 			"rows",
-			"Hinweise, die sich auszahlen",
-			"Welche Auflösung ist durch welchen Hinweis vorbereitet?",
+			"Hinweis und Auflösung",
+			"Welcher Hinweis verrät welche Auflösung?",
 			[
 				["seed", "Am Brief klebt Vogelfutter.", "subject"],
 				["lemon", "Das Papier riecht nach Zitrone.", "time"],

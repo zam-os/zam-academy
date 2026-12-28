@@ -469,8 +469,8 @@ const dehnung: StudioLesson = {
 	],
 	tips: [
 		"Schau dir „Stuhl“, „lahm“, „Huhn“ und „Uhr“ noch einmal an.",
-		"In einem Paar kommt überhaupt kein i vor.",
-		"Erinnere dich an die Karte mit dem Vorhang.",
+		"Sprich beide Wörter. Such dann nach einem stummen Buchstaben.",
+		"Dasselbe Kostüm trägt das Wort auf der Karte mit dem Vorhang.",
 	],
 	slips: [
 		"„Rad“ und „Zug“ klingen lang und kommen trotzdem ohne h aus.",
@@ -635,7 +635,7 @@ const schaerfung: StudioLesson = {
 	tips: [
 		"Wie werden „Decke“ und „Mütze“ geschrieben?",
 		"Sprich beide Wörter. Bei welchem ist das a kurz?",
-		"Reimt sich das Wort auf „hacken“ oder auf „Haken“?",
+		"Bilde die Grundform und sprich das a: Klingt es kurz oder lang?",
 	],
 	slips: [
 		"Dann klänge der Vokal davor lang, wie in „Haken“.",
@@ -733,10 +733,10 @@ const aehnlicheWoerter: StudioLesson = {
 			"Schnee am Morgen",
 			"Vier Wörter, vier Lücken. Setz sie ein.",
 			[
-				["are", "Ihr", "verb"],
-				["since", "schon", "time"],
-				["fell", "Uhr wach. In der Nacht", "verb"],
-				["much", "sehr", "accusative"],
+				["are", "Ihr ", "verb"],
+				["since", " schon ", "time"],
+				["fell", " Uhr wach. In der Nacht ", "verb"],
+				["much", " sehr ", "accusative"],
 			],
 			[
 				["seid", "are", "Zu „ihr“ gehört die Verbform mit d."],
@@ -745,7 +745,7 @@ const aehnlicheWoerter: StudioLesson = {
 				["viel", "much", "Gemeint ist eine große Menge."],
 			],
 			"Erst die Wortart, dann die Schreibung: So bleibt nichts durcheinander.",
-			{ tail: "Schnee.", fresh: ["fell"] },
+			{ tail: " Schnee.", fresh: ["fell"] },
 		),
 		mark(
 			"chat",
@@ -800,7 +800,7 @@ const aehnlicheWoerter: StudioLesson = {
 	tips: [
 		"Sag weiter auf: ich bin, du bist, er ist, wir sind, ihr …",
 		"Macht Ben gern mit?",
-		"Welches der zwei Wörter kommt von „auffallen“?",
+		"Welches Wort ist mit „Wahrheit“ verwandt?",
 	],
 	slips: [
 		"Das wäre die Form mit t, wie in „seit gestern“.",
@@ -812,12 +812,12 @@ const aehnlicheWoerter: StudioLesson = {
 	],
 	starts: ["Ihr seid seit …", "„Seid“ gehört zu …"],
 	own: choice(
-		"bucket",
-		"„Der Eimer … um, und … Wasser lief aus.“\nWelche Wörter gehören nacheinander in die Lücken?",
-		"fiel und viel",
-		["viel und fiel", "fiel und fiel", "viel und viel"],
-		"„Umfallen, er fiel um“ ist ein Verb. „Viel Wasser“ ist das Gegenteil von „wenig Wasser“.",
-		"Wo steht das Verb, und wo steht eine Menge?",
+		"coffee",
+		"„Der Koch … Kaffee, und Lina … ein Bild davon.“\nWelche Wörter gehören nacheinander in die Lücken?",
+		"mahlt und malt",
+		["malt und mahlt", "mahlt und mahlt", "malt und malt"],
+		"Kaffee wird gemahlen, also in der Mühle zerrieben. Ein Bild wird gemalt, mit Stift oder Farbe.",
+		"Ein Wort ist mit „Mühle“ verwandt und hat wie sie ein h.",
 	),
 	bonus: [
 		tap(
@@ -1133,7 +1133,7 @@ const nominalisierung: StudioLesson = {
 	own: write(
 		"wait",
 		"„Das lange warten macht müde.“\nEin Wort ist falsch geschrieben. Schreib nur dieses Wort richtig auf.",
-		["Warten"],
+		["Warten", "das Warten", "Das Warten"],
 		"Es heißt „das lange Warten“. „Lange“ bleibt klein, denn es beschreibt das Warten.",
 		"„Das“ gehört nicht zu „lange“. Zu welchem Wort gehört es?",
 	),
@@ -1231,7 +1231,7 @@ const fremdwoerter: StudioLesson = {
 			],
 			[
 				["die Wissenschaft vom Leben", "bio", "„Bio“ heißt Leben."],
-				["ein Gerät, das Wärme misst", "thermo", "„Thermo“ heißt Wärme."],
+				["ein Gerät, das zeigt, wie warm es ist", "thermo", "„Thermo“ heißt Wärme."],
 				["eine selbst geschriebene Unterschrift", "auto", "„Auto“ heißt selbst."],
 				["eine Nachricht aus der Ferne", "tele", "„Tele“ heißt fern."],
 			],
@@ -1636,7 +1636,7 @@ const schreibstrategien: StudioLesson = {
 		"Schreibst du „er gibt“ mit b oder p?\nWelches Wort beweist es?",
 		"geben",
 		["gibst", "Gips", "Angebot"],
-		"In „geben“ folgt auf das b ein Vokal, darum hörst du es. In „gibst“ klingt es wieder wie p.",
+		"In „geben“ folgt auf das b ein Vokal, darum hörst du es. In „gibst“ klingt es wieder wie p, und „Angebot“ gehört zu „bieten“.",
 		"Such eine Form desselben Verbs, in der nach dem Buchstaben ein Vokal kommt.",
 	),
 	bonus: [

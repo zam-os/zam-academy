@@ -88,7 +88,7 @@ export const brokenString: Picture = {
 	${when("a0", `${at(440, 130, sheet(116, 150, `${at(-42, -44, lines(84, 6, "#9aa3b5", 18))}<path d="M-58 20L-30 8-6 26 20 6 58 22" fill="none" stroke="#c2452f" stroke-width="5"/>`), 1, 12)}`)}
 	${when("a1", `<path d="M342 62C420 40 400 150 452 118M342 300C380 260 410 300 430 262" fill="none" stroke="#c2452f" stroke-width="6" stroke-linecap="round"/>${at(436, 186, text("pling!", 42, "#c2452f"))}`)}
 	${at(650, 170, sheet(276, 260, `${at(0, -88, text("Konzert", 46, "#2f6db5"))}${at(0, -30, text("heute", 40))}`, "#fff3cf"))}
-	${when("b0", at(650, 214, `${text("viel, viel, viel", 34, "#5b6478")}${at(0, 50, text("?", 50, "#c2452f"))}`))}
+	${when("b0", at(650, 214, `${text("viel, viel …", 40, "#5b6478")}${at(0, 50, text("?", 50, "#c2452f"))}`))}
 	${when("b1", at(650, 200, `<g transform="rotate(-14)"><rect x="-126" y="-32" width="252" height="64" fill="#c2352c"/>${text("fällt aus", 44, "#fff")}</g>`), "drop-in")}`,
 };
 

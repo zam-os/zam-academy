@@ -7,22 +7,17 @@ import sourceChecks from "../source-checks.json";
 import { LESSONS, SOURCES, STAGES } from "../src/curriculum";
 import { renderMaterial } from "../src/material";
 import {
-	exploredGoals,
-	modelBlocks,
-	renderLanguageModel,
-} from "../src/language-model";
-import {
 	canAccept,
 	canReview,
 	checkCases,
 	esc,
-	normalise,
-	quizOptions,
 } from "../src/practice";
 import {
 	completion,
+	confirmWriting,
 	freshProgress,
 	isComplete,
+	isWritten,
 	loadProgress,
 	parseProgress,
 	saveProgress,
@@ -30,11 +25,13 @@ import {
 	writingKey,
 	STORAGE_KEY,
 } from "../src/storage/progress";
-import { renderVisual } from "../src/visuals";
+import { optionsOf } from "../src/studio/engine";
 import { parseTrainingDeepLink, trainingBaseUrl } from "../src/zam/zam-link";
+import type { Lesson } from "../src/types";
 import contract from "./fixtures/public-contract.json";
 import legacy from "./fixtures/de-by-gymnasium-7-deutsch-konjunktiv-indirekte-rede-passiv-syntax-kvt.json";
 
+const quizOptions = (l: Lesson) => optionsOf(`${l.id}quiz`, l.quiz.answer, l.quiz.wrong);
 const items = cell.atoms.flatMap((a) => a.practice_items);
 const lesson = (slug: string) => {
 	const found = LESSONS.find((l) => l.id === `d6-${slug}`);
@@ -59,8 +56,8 @@ describe("Grade 6 Gymnasium package contract", () => {
 			STAGES.map((s) => LESSONS.filter((l) => l.stage === s.id).length),
 		).toEqual([8, 12, 8, 21]);
 		expect(publication).toMatchObject({ schema: 1, status: "ready" });
-		expect(STORAGE_KEY).toContain("deutsch_gym6");
-		expect(STORAGE_KEY).not.toMatch(/rs6|rs5|mittelschule/);
+		// The key of version 0.0: another one would lose what learners have done.
+		expect(STORAGE_KEY).toBe("deutsch_gym6_progress_v1");
 	});
 	it("maps all 42 expectations and qualifies activities outside the app", () => {
 		expect(coverage.rows).toHaveLength(42);
@@ -180,42 +177,15 @@ describe("Grade 6 Gymnasium package contract", () => {
 			}
 		},
 	);
-	it.each(LESSONS.map((l) => [l.id, l] as const))(
-		"%s has three explorable visual goals",
-		(_, l) => {
-			expect(l.visual.steps).toHaveLength(3);
-			expect(new Set(l.visual.steps.map((s) => s.text)).size).toBe(3);
-			const html = renderVisual(l);
-			expect(html).toContain('role="img"');
-			expect(html.match(/data-visual-step=/g)).toHaveLength(3);
-			expect(html.match(/aria-pressed="false"/g)).toHaveLength(3);
-			expect(html.match(/data-model-reached="false"/g)).toHaveLength(3);
-			expect(html).not.toMatch(/NaN|undefined|aria-pressed="true"/);
-			for (const step of l.visual.steps)
-				expect(step.detail.length).toBeGreaterThan(30);
-		},
-	);
-	it("changes visible grammatical content in every language model", () => {
-		const models = LESSONS.filter((l) => l.visual.initial);
-		expect(models).toHaveLength(29);
-		expect(models.filter((l) => l.stage === "sprache").map((l) => l.id)).toEqual(
-			LESSONS.filter((l) => l.stage === "sprache").map((l) => l.id),
-		);
-		for (const l of models) {
-			const initial = JSON.stringify(modelBlocks(l, -1));
-			expect(modelBlocks(l, -1).length).toBeGreaterThan(0);
-			const variants = new Set<string>();
-			for (let i = 0; i < 3; i++) {
-				const state = modelBlocks(l, i);
-				expect(state.length).toBeGreaterThan(0);
-				expect(JSON.stringify(state)).not.toBe(initial);
-				variants.add(JSON.stringify(state));
-				expect(renderLanguageModel(l, i)).not.toMatch(/NaN|undefined/);
-			}
-			expect(variants.size).toBe(3);
-		}
-		expect(exploredGoals(new Set())).toEqual([false, false, false]);
-		expect(exploredGoals(new Set([0, 1, 2]))).toEqual([true, true, true]);
+	it("varies quick-check and case answer positions", () => {
+		expect(
+			new Set(LESSONS.map((l) => quizOptions(l).indexOf(l.quiz.answer))).size,
+		).toBe(3);
+		expect(
+			new Set(
+				LESSONS.flatMap((l) => l.cases.map((c) => c.options.indexOf(c.answer))),
+			).size,
+		).toBeGreaterThanOrEqual(2);
 	});
 	it("keeps source links checked and listening transcripts available on demand", () => {
 		expect(SOURCES.map((s) => s.url)).toEqual(sourceChecks.sources.map((s) => s.url));
@@ -224,8 +194,8 @@ describe("Grade 6 Gymnasium package contract", () => {
 		for (const id of ["hoerbericht", "gedicht"]) {
 			const l = lesson(id);
 			const html = renderMaterial(l);
-			expect(html).toContain("<audio controls");
-			expect(html).toContain("<details>");
+			expect(html).toContain('<audio controls preload="none"');
+			expect(html).not.toMatch(/src="https?:/);
 			expect(html).toContain(esc(l.material));
 			expect(html).toContain("Computerstimme");
 		}
@@ -282,8 +252,10 @@ describe("Learner boundaries", () => {
 		p.drafts[key] = "Ein längerer geprüfter eigener Entwurf.";
 		p.writingDone = [key];
 		expect(isComplete(p, l.id)).toBe(true);
-		expect(isComplete(p, l.id, 2)).toBe(false);
+		expect(isWritten(p, l.id, 2)).toBe(false);
+		const old = p.drafts[key];
 		updateDraft(p, l.id, 1, "Ein anderer Entwurf mit neuen Aussagen.");
+		expect(confirmWriting(p, l.id, 1, old)).toBe(false);
 		expect(isComplete(p, l.id)).toBe(false);
 		expect(completion(p).completed).toBe(0);
 	});
@@ -304,20 +276,17 @@ describe("Learner boundaries", () => {
 		expect(await saveProgress(freshProgress())).toBe(false);
 		vi.unstubAllGlobals();
 	});
-	it("escapes learner content and normalises only harmless input differences", () => {
+	it("escapes learner content", () => {
 		expect(esc('<script>"&</script>')).toBe(
 			"&lt;script&gt;&quot;&amp;&lt;/script&gt;",
 		);
-		expect(normalise("  Drei   Wörter! ")).toBe("drei wörter");
 	});
-	it("supports stable lesson links and rejects invalid levels", () => {
-		expect(parseTrainingDeepLink("#lesson=d6-ariadne&level=2")).toMatchObject({
-			lessonId: "d6-ariadne",
-			level: 2,
-		});
-		expect(
-			parseTrainingDeepLink("#lesson=d6-ariadne&level=99").level,
-		).toBeUndefined();
+	it("opens stable lesson links, also those with a former level", () => {
+		for (const hash of ["", "&level=1", "&level=2", "&level=99"])
+			expect(parseTrainingDeepLink(`#lesson=d6-ariadne${hash}`)).toEqual({
+				lessonId: "d6-ariadne",
+			});
+		expect(parseTrainingDeepLink("#lesson=%3Cscript%3E")).toEqual({});
 		expect(
 			trainingBaseUrl("/deutsch-gymnasium-6/", "?lesson=old&level=1&from=zam"),
 		).toBe("/deutsch-gymnasium-6/?from=zam");

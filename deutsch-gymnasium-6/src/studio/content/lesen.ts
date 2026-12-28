@@ -141,14 +141,14 @@ const lesestrategien: StudioLesson = {
 	bonus: [
 		choice(
 			"games",
-			"Am Spieleschrank hängt:\n„Verliehen wird nur in der Mittagspause. Wer noch ein Spiel zu Hause hat, bekommt kein zweites. Kaputte Spiele kommen in die rote Kiste.“\nBen steht in der Mittagspause da. Sein Quiz liegt seit Montag daheim. Was gilt?",
+			"Am Spieleschrank hängt:\n„Verleih nur mittags. Wer noch ein Spiel daheim hat, bekommt kein zweites. Kaputtes kommt in die rote Kiste.“\nBen fragt mittags. Sein Quiz liegt noch daheim. Was gilt?",
 			"Heute bekommt er keines, erst muss das Quiz zurück.",
 			[
-				"Er bekommt eines, denn es ist gerade Mittagspause.",
+				"Er bekommt eines, denn es ist Mittag.",
 				"Er bekommt eines, sobald das Quiz in der roten Kiste liegt.",
-				"Er muss bis zur nächsten Mittagspause warten und darf dann.",
+				"Morgen Mittag bekommt er ganz sicher eines.",
 			],
-			"Beide Bedingungen müssen stimmen: Mittagspause ja, aber zu Hause liegt noch ein Spiel. Die rote Kiste ist nur für Kaputtes da, und Warten allein ändert nichts.",
+			"Beide Bedingungen müssen stimmen: Mittag ist es, aber zu Hause liegt noch ein Spiel. Die rote Kiste ist nur für Kaputtes da, und Warten allein ändert nichts.",
 			"Prüfe Bens Lage an jedem der drei Sätze.",
 		),
 		order(
@@ -292,7 +292,7 @@ const textsorten: StudioLesson = {
 				"MIRA (seufzt): Schon wieder zu.",
 				"Ben zog einen Zettel aus der Tasche.",
 				"Darauf stand eine Nummer.",
-				"BEN (liest vor): Drei, null, vier.",
+				"BEN (liest vor): Drei, sechs, vier.",
 				"Draußen schlug es acht.",
 			],
 			[0, 3],
@@ -365,8 +365,8 @@ const ariadne: StudioLesson = {
 	rounds: [
 		place(
 			"boxes",
-			"Aus der Schatzkiste der Sagen",
-			"Was gibt es wirklich, was gehört in die Sagenwelt, was ist ein ganz gewöhnlicher Gegenstand?",
+			"Schatzkiste der Sagen",
+			"Ordne die sechs Fundstücke. Was gibt es nur in der Sage?",
 			[
 				["real", "wirklicher Ort", "fact"],
 				["saga", "Sagenwesen", "guess"],
@@ -474,9 +474,9 @@ const ariadne: StudioLesson = {
 		),
 		order(
 			"icarus",
-			"Jemand erzählt eine andere Sage durcheinander:\n„Ikarus stürzte ins Meer, weil das Wachs schmolz. Er war zu nah an die Sonne geflogen, obwohl ihn sein Vater vor dem Start gewarnt hatte. Die Flügel hatte der Vater aus Federn und Wachs gebaut.“\nOrdne nach der Zeit.",
+			"Noch eine Sage, durcheinander erzählt:\n„Ikarus stürzte ins Meer, weil das Wachs schmolz. Er war zu nah an die Sonne geflogen, obwohl ihn sein Vater gewarnt hatte. Die Flügel hatte der Vater aus Federn und Wachs gebaut.“\nOrdne nach der Zeit.",
 			[
-				"Der Vater baut Flügel aus Federn und Wachs.",
+				"Der Vater baut Flügel.",
 				"Er warnt Ikarus vor der Sonne.",
 				"Ikarus fliegt zu hoch.",
 				"Das Wachs schmilzt.",
@@ -539,7 +539,7 @@ const figuren: StudioLesson = {
 		place(
 			"boxes",
 			"Sami und der Stein",
-			"Lies: Sami drehte den Stein um. „Den kenne ich“, murmelte er. Schnell steckte er ihn ein. – Was ist Beobachtung, was Zitat, was Deutung?",
+			"Sami drehte den Stein um. „Den kenne ich“, murmelte er. Schnell steckte er ihn ein. – Was ist was?",
 			[
 				["seen", "Beobachtung", "start"],
 				["quote", "Zitat", "middle"],
@@ -797,7 +797,7 @@ const gedicht: StudioLesson = {
 		{
 			kind: "listen",
 			title: "Hör dem Regen zu",
-			text: "Vier Verse. Achte auf die Wörter am Ende und auf das Geräusch im dritten Vers.",
+			text: "Eine Computerstimme liest vier Verse. Achte auf die Wörter am Ende und auf das Geräusch im dritten Vers.",
 			cues: [
 				[0, "v1"],
 				[2.4, "v2"],
@@ -1077,10 +1077,10 @@ const ganzschrift: StudioLesson = {
 		),
 		choice(
 			"audio",
-			"Im Hörbuch knarrt in Kapitel 3 eine Treppe, und die Stimme wird langsamer. Im Buch steht nur: „stieg sie zur Luke hinauf“.\nWas schreibst du in deinen Vergleich?",
+			"Im Hörbuch knarrt eine Treppe, die Stimme wird langsamer. Im Buch steht nur: „stieg sie zur Luke hinauf“.\nWas schreibst du zum Vergleich?",
 			"Im Buch stelle ich mir Geräusche selbst vor, hier hört man die Spannung.",
 			[
-				"Das Hörbuch ist falsch, denn im Buch steht kein Wort von einer Treppe, die knarrt.",
+				"Das Hörbuch ist falsch, denn im Buch knarrt keine Treppe.",
 				"Das Hörbuch ist besser, weil es länger dauert.",
 				"Beide sind gleich, denn Mina steigt beide Male hinauf.",
 			],
@@ -1444,8 +1444,8 @@ const recherche: StudioLesson = {
 			"Ordne jeder Frage die beste Anlaufstelle zu.",
 			[
 				["word", "Was bedeutet „Siegel“?", "start"],
-				["where", "In welchem Regal steht das Buch über Kreta?", "place"],
-				["topic", "Wie lebten die Menschen im alten Griechenland?", "fact"],
+				["where", "Wo steht das Buch über Kreta?", "place"],
+				["topic", "Wie lebte man im alten Griechenland?", "fact"],
 				["today", "Fällt morgen Sport aus?", "time"],
 			],
 			[

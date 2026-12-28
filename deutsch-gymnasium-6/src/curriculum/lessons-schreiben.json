@@ -480,13 +480,14 @@
 		"lehrplan": "D6 · 3.1 / 3.3",
 		"cases": [
 			{
-				"prompt": "Was verbessert die Orientierung?",
+				"prompt": "Jemand sucht in deiner Einladung nur den Treffpunkt. Wo steht er am besten?",
 				"options": [
-					"Überschrift und ein eigener Absatz für Ort und Termin.",
-					"Ein einziges sehr langes Wort ohne Abstände."
+					"Im Absatz mit Tag und Ort gleich unter der Überschrift.",
+					"Am Ende, im selben Satz wie der Gruß."
 				],
-				"answer": "Überschrift und ein eigener Absatz für Ort und Termin.",
-				"feedback": "Absätze gliedern unterschiedliche Informationen."
+				"answer": "Im Absatz mit Tag und Ort gleich unter der Überschrift.",
+				"feedback": "Was zusammengehört, steht beieinander. So muss niemand den ganzen Text absuchen.",
+				"former": "Überschrift und ein eigener Absatz für Ort und Termin."
 			},
 			{
 				"prompt": "Du verschiebst „Dort tauschen wir Bücher.“ ganz an den Anfang der Einladung. Was prüfst du?",

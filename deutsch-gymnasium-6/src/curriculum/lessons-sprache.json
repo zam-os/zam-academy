@@ -547,13 +547,14 @@
 		},
 		"cases": [
 			{
-				"prompt": "Welche Verbindung nennt einen Grund?",
+				"prompt": "Welcher Nebensatz nennt einen Grund?",
 				"options": [
-					"weil es regnet",
-					"als es klingelte"
+					"weil der Schlüssel fehlte",
+					"als der Schlüssel fehlte"
 				],
-				"answer": "weil es regnet",
-				"feedback": "„Weil“ nennt den Grund. „Als“ gibt hier den Zeitpunkt an."
+				"answer": "weil der Schlüssel fehlte",
+				"feedback": "„Weil“ sagt, warum etwas geschah. „Als“ nennt nur den Zeitpunkt.",
+				"former": "weil es regnet"
 			},
 			{
 				"prompt": "Welche Wortstellung stimmt?",
@@ -873,22 +874,24 @@
 		"lehrplan": "D6 · 4.3",
 		"cases": [
 			{
-				"prompt": "Welches Paar zeigt langes i auf zwei Schreibweisen?",
+				"prompt": "Beide Wörter klingen lang. Welches kommt ohne Dehnungszeichen aus?",
 				"options": [
-					"Brief und Tiger.",
-					"Saal und Zahn."
+					"Schwan",
+					"Zahn"
 				],
-				"answer": "Brief und Tiger.",
-				"feedback": "„Brief“ hat ie, „Tiger“ hat einfaches i. Beide i-Laute sind lang."
+				"answer": "Schwan",
+				"feedback": "In „Schwan“ genügt ein einfaches a. „Zahn“ hat zusätzlich ein stummes h.",
+				"former": "Brief und Tiger."
 			},
 			{
-				"prompt": "Welche Schreibung passt zur Bedeutung „ein Raum für viele Menschen“?",
+				"prompt": "Zwei Schuhe gehören zusammen. Was sind sie?",
 				"options": [
-					"Sahl",
-					"Saal"
+					"ein Pahr",
+					"ein Paar"
 				],
-				"answer": "Saal",
-				"feedback": "„Saal“ hat einen Doppelvokal. „Wahl“ klingt ähnlich und hat Dehnungs-h."
+				"answer": "ein Paar",
+				"feedback": "„Paar“ gehört zu den wenigen Wörtern mit aa. Du lernst sie wie Vokabeln.",
+				"former": "Saal"
 			}
 		],
 		"tasks": {
@@ -937,22 +940,24 @@
 		"lehrplan": "D6 · 4.3",
 		"cases": [
 			{
-				"prompt": "Welches Wort bezeichnet das Nagetier?",
+				"prompt": "Was treibt durchsichtig im Meer?",
 				"options": [
-					"Rate",
-					"Ratte"
+					"Quallen",
+					"Qualen"
 				],
-				"answer": "Ratte",
-				"feedback": "Der Tiername hat kurzes a und zwei t. „Rate“ hat langes a."
+				"answer": "Quallen",
+				"feedback": "„Quallen“ hat ein kurzes a und darum ll. „Qualen“ mit langem a sind große Schmerzen.",
+				"former": "Ratte"
 			},
 			{
-				"prompt": "Welche Schreibung passt zu „Brot im Ofen zubereiten“?",
+				"prompt": "Was macht Tinka mit ihren Krallen?",
 				"options": [
-					"backen",
-					"baken"
+					"Sie krazt.",
+					"Sie kratzt."
 				],
-				"answer": "backen",
-				"feedback": "Der Vokal ist kurz. Im Wortstamm steht dafür vor der Endung ck."
+				"answer": "Sie kratzt.",
+				"feedback": "Das a ist kurz, danach hörst du nur ein z. Statt „zz“ schreibst du „tz“.",
+				"former": "backen"
 			}
 		],
 		"tasks": {
@@ -1011,13 +1016,14 @@
 				"former": "Ihr seid seit gestern eine aufmerksame Gruppe."
 			},
 			{
-				"prompt": "Welche Formen gehören in Satz zwei?",
+				"prompt": "Opa beteuert, dass seine Geschichte stimmt. Was sagt er?",
 				"options": [
-					"Nach dem Regen viel mir fiel Neues auf.",
-					"Nach dem Regen fiel mir viel Neues auf."
+					"„Alles daran ist war!“",
+					"„Alles daran ist wahr!“"
 				],
-				"answer": "Nach dem Regen fiel mir viel Neues auf.",
-				"feedback": "„fiel“ gehört zu „auffallen“ im Präteritum; „viel Neues“ nennt die Menge."
+				"answer": "„Alles daran ist wahr!“",
+				"feedback": "„Wahr“ heißt nicht gelogen. „War“ gehört zu „sein“: ich war, du warst.",
+				"former": "Nach dem Regen fiel mir viel Neues auf."
 			}
 		],
 		"tasks": {

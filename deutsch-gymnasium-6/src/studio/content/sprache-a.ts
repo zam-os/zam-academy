@@ -473,9 +473,9 @@ const wortarten: StudioLesson = {
 			"Die passende Form",
 			"Füll die Lücken. Zwei Karten bleiben übrig.",
 			[
-				["verb", "Gestern", "verb"],
-				["whom", "Juna", "dative"],
-				["what", "Bruder zwei", "accusative"],
+				["verb", "Gestern ", "verb"],
+				["whom", " Juna ", "dative"],
+				["what", " Bruder zwei ", "accusative"],
 			],
 			[
 				["schenkte", "verb", "„Gestern“ verlangt eine Vergangenheit."],
@@ -485,7 +485,7 @@ const wortarten: StudioLesson = {
 				["spannendes", "", "Das passt nur zu einem einzigen Buch."],
 			],
 			"Verb, Pronomen, Adjektiv: Alle drei haben sich nach ihrem Satz gerichtet.",
-			{ tail: "Bücher." },
+			{ tail: " Bücher." },
 		),
 	],
 	tips: [
@@ -769,8 +769,8 @@ const aktivPassiv: StudioLesson = {
 		),
 		place(
 			"rows",
-			"Umgebaut in derselben Zeit",
-			"Such zu jedem Aktivsatz den Passivsatz. Achte auf die Zeitform.",
+			"Aktiv wird Passiv",
+			"Such den Passivsatz in derselben Zeitform.",
 			[
 				["now", "Nuri angelt einen Schuh.", "subject"],
 				["past", "Nuri angelte einen Schuh.", "subject"],
@@ -848,7 +848,7 @@ const aktivPassiv: StudioLesson = {
 				"Das Segel wurde vom Sturm zerrissen.",
 				"Das Segel wurde von dem Sturm zerrissen.",
 				"Das Segel wurde durch den Sturm zerrissen.",
-				"Vom Sturm wurde das Segel zerrissen.",
+				"Vom Sturm wurde das Segel zerrissen.", "Von dem Sturm wurde das Segel zerrissen.", "Durch den Sturm wurde das Segel zerrissen.",
 			],
 			"„Das Segel wurde vom Sturm zerrissen.“ „Zerriss“ ist Präteritum, darum „wurde“. Mit „vom“ nennst du den Sturm.",
 			"Das Segel rückt nach vorn, die Zeit bleibt dieselbe.",
@@ -1678,15 +1678,15 @@ const adverbialsaetze: StudioLesson = {
 	bonus: [
 		choice(
 			"glue",
-			"Kim öffnet das Fenster. Grund: Es riecht nach Leim. Zweck: Frische Luft soll herein.\nWelcher Satz sagt beides richtig?",
-			"Weil es nach Leim riecht, öffnet Kim das Fenster, damit frische Luft hereinkommt.",
+			"Kim lüftet. Grund: Es riecht nach Leim. Zweck: Der Geruch soll verschwinden.\nWelcher Satz sagt beides richtig?",
+			"Weil es nach Leim riecht, lüftet Kim, damit der Geruch verschwindet.",
 			[
-				"Damit es nach Leim riecht, öffnet Kim das Fenster, weil frische Luft hereinkommt.",
-				"Nachdem es nach Leim riecht, öffnet Kim das Fenster, indem frische Luft hereinkommt.",
-				"Weil frische Luft hereinkommt, öffnet Kim das Fenster, damit es nach Leim riecht.",
+				"Damit es nach Leim riecht, lüftet Kim, weil der Geruch verschwindet.",
+				"Nachdem es nach Leim riecht, lüftet Kim, indem der Geruch verschwindet.",
+				"Weil der Geruch verschwindet, lüftet Kim, damit es nach Leim riecht.",
 			],
-			"Der Geruch ist schon da, also „weil“. Die frische Luft soll erst kommen, also „damit“.",
-			"Was war schon vor dem Öffnen da, und was soll danach so sein?",
+			"Der Geruch ist schon da, also „weil“. Verschwinden soll er erst, also „damit“.",
+			"Was war schon vor dem Lüften da, und was soll danach so sein?",
 		),
 		write(
 			"horn",
@@ -1848,7 +1848,7 @@ const subjektObjektsatz: StudioLesson = {
 			"„Opa bemerkt die Abfahrt der Fähre.“\nMach aus dem Objekt einen Nebensatz mit „dass“.",
 			[
 				"Opa bemerkt, dass die Fähre abfährt.",
-				"Opa bemerkt, dass die Fähre losfährt.",
+				"Opa bemerkt, dass die Fähre losfährt.", "Opa bemerkt, dass die Fähre ablegt.",
 				"Opa bemerkt, dass die Fähre abgefahren ist.",
 			],
 			"„Opa bemerkt, dass die Fähre abfährt.“ Aus dem Nomen „Abfahrt“ wird das Verb „abfährt“. Es steht am Ende des Objektsatzes.",

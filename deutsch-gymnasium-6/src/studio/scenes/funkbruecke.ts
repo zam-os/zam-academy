@@ -159,5 +159,5 @@ export const watchSheet: Picture = {
 	<path d="M270 60V344M488 60V344M66 116H734" stroke="#9aa3b5" stroke-width="5"/>
 	${at(168, 88, text("Mittel", 42, "#2f6db5"))}${at(379, 88, text("Stelle", 42, "#24693a"))}${at(618, 88, text("Wirkung", 42, "#a5441a"))}
 	${at(168, 230, `<g transform="translate(0 96)">${figure("jo", { mood: "worried", left: [-34, -88, 20, -84], right: [34, -88, -20, -88], holds: crossed })}</g>`, 0.95)}
-	${at(379, 200, text("„Gib es", 40))}${at(379, 250, text("mir!“", 40))}${at(618, 224, text("abweisend", 38))}`,
+	${at(379, 200, text("„Gib es", 40))}${at(379, 250, text("mir!“", 40))}${at(618, 224, text("abweisend", 40))}`,
 };
