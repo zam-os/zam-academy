@@ -551,7 +551,7 @@ const satzglieder: StudioLesson = {
 			],
 			["kira", "gives", "when", "what", "how"],
 			3,
-			"Viermal ein anderer Anfang, und das Verb blieb immer auf Platz zwei.",
+			"Drei verschiedene Anfänge, und das Verb blieb immer auf Platz zwei.",
 		),
 		place(
 			"boxes",

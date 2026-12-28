@@ -87,9 +87,9 @@ export const quietLibrary: Picture = {
 	art: `${indoor("#e8dcc4", "#a9744a")}${at(100, 300, shelf(170, 230, 3, 5))}
 	${when("0 2", '<path d="M560 40V400" stroke="#8a5a34" stroke-width="16"/>')}
 	${at(170, 388, `${table(120, "#c98a55", 60)}`)}${at(150, 392, figure("amira", { mood: "happy", glance: 2, seated: true }), 0.82)}
-	${when("0", `${at(330, 388, figure("aydin", { mood: "worried", glance: 3 }))}${at(380, 84, bubble(300, 126, -30, 104, `${at(0, -26, text("Wird das nicht", 36))}${at(0, 26, text("zu laut?", 36))}`))}`)}
-	${when("1", `${at(330, 388, figure("aydin", { mood: "worried", glance: 3 }))}${readers(["lina", "tom", "mira"], 440, 384, 70, 0.7)}${readers(["sam", "elif", "ben"], 650, 384, 60, 0.7)}${at(330, 100, text("???", 70, "#c2452f"))}${at(600, 130, waves("#e4572e"))}${at(470, 170, waves("#e4572e"))}`, "drop-in")}
-	${when("2", `${at(330, 388, figure("aydin", { mood: "happy", glance: 3 }))}${readers(["lina", "tom"], 430, 384, 74, 0.72)}${readers(["sam", "elif"], 640, 384, 80, 0.72)}${at(430, 74, sheet(220, 66, text("Gruppe 1", 40, "#24693a")))}${at(684, 74, sheet(210, 66, text("Gruppe 2", 40, "#2f6db5")))}${at(330, 152, tick("#2f9a4c", 1.4))}`, "drop-in")}`,
+	${when("0", `${at(330, 388, figure("kaya", { mood: "worried", glance: 3 }))}${at(380, 84, bubble(300, 126, -30, 104, `${at(0, -26, text("Wird das nicht", 36))}${at(0, 26, text("zu laut?", 36))}`))}`)}
+	${when("1", `${at(330, 388, figure("kaya", { mood: "worried", glance: 3 }))}${readers(["lina", "tom", "mira"], 440, 384, 70, 0.7)}${readers(["sam", "elif", "ben"], 650, 384, 60, 0.7)}${at(330, 100, text("???", 70, "#c2452f"))}${at(600, 130, waves("#e4572e"))}${at(470, 170, waves("#e4572e"))}`, "drop-in")}
+	${when("2", `${at(330, 388, figure("kaya", { mood: "happy", glance: 3 }))}${readers(["lina", "tom"], 430, 384, 74, 0.72)}${readers(["sam", "elif"], 640, 384, 80, 0.72)}${at(430, 74, sheet(220, 66, text("Gruppe 1", 40, "#24693a")))}${at(684, 74, sheet(210, 66, text("Gruppe 2", 40, "#2f6db5")))}${at(330, 152, tick("#2f9a4c", 1.4))}`, "drop-in")}`,
 };
 
 /* ---------- Überarbeiten: was im Kopf der Leserin ankommt ---------- */

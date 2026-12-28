@@ -249,7 +249,7 @@ export const LOOKS = {
 		legs: "#6f6355",
 		shoes: "#5a4032",
 	},
-	/** Grown-ups: the caretaker, the librarian, a trainer and a grandfather. */
+	/** Grown-ups: the caretaker, a teacher, the librarian, a trainer and a grandfather. */
 	care: {
 		skin: "#efc6a2",
 		shade: "#d6a57b",
@@ -269,6 +269,17 @@ export const LOOKS = {
 		trim: "#2a6d50",
 		legs: "#4b3f5c",
 		shoes: "#7a3d35",
+		glasses: true,
+	},
+	kaya: {
+		skin: "#eec39c",
+		shade: "#d3a074",
+		hair: "#6b3a2e",
+		style: "bun",
+		top: "#8a4f8f",
+		trim: "#6b3a70",
+		legs: "#3f4a5c",
+		shoes: "#4a2f3a",
 		glasses: true,
 	},
 	trainer: {
@@ -320,6 +331,7 @@ export const NAMES: Record<Who, string> = {
 	kind: "das Kind",
 	care: "Hausmeisterin",
 	aydin: "Frau Aydin",
+	kaya: "Frau Kaya",
 	trainer: "Trainerin",
 	opa: "Opa",
 };

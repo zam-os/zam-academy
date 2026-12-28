@@ -697,7 +697,7 @@ const brief: StudioLesson = {
 		talk(
 			"Frau Kaya ruft an",
 			"Du bist Mira. Überzeuge Frau Kaya, ohne ihre Sorge wegzuwischen.",
-			"aydin",
+			"kaya",
 			"mira",
 			[
 				[

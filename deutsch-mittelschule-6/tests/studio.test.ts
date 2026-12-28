@@ -34,6 +34,7 @@ import {
 	tapTarget,
 } from "../src/studio/engine";
 import { MOTTO, type NewsroomState, newsroomHtml, ROOMS } from "../src/studio/newsroom";
+import { LOOKS, NAMES } from "../src/studio/people";
 import { type Picture, pictureHtml } from "../src/studio/scenes/picture";
 import {
 	bonusTasks,
@@ -415,6 +416,25 @@ describe("workshop rounds", () => {
 	});
 });
 
+describe("the people", () => {
+	it("speak under the name the round gives them", () => {
+		const talks = rounds.flatMap(({ round }) => (round.kind === "talk" ? [round] : []));
+		expect(talks).toHaveLength(4);
+		for (const round of talks) {
+			const told = `${round.title} ${round.prompt}`;
+			expect(told).toContain(`Du bist ${NAMES[round.you]}.`);
+			expect(told).toMatch(new RegExp(`\\b${NAMES[round.partner]}s?\\b`, "u"));
+			const adults = JSON.stringify(round).match(/(?:Frau|Herr) \p{Lu}\p{Ll}+/gu) ?? [];
+			for (const adult of adults) expect(adult).toBe(NAMES[round.partner]);
+		}
+	});
+	it("shows Frau Kaya in the library, not somebody else", () => {
+		const { art } = studioLesson("d6-brief").picture;
+		expect(art).toContain(LOOKS.kaya.top);
+		expect(art).not.toContain(LOOKS.aydin.top);
+	});
+});
+
 describe("the sentence train", () => {
 	const trains = rounds.flatMap(({ round }) =>
 		round.kind === "shunt" ? [round] : [],
@@ -430,6 +450,31 @@ describe("the sentence train", () => {
 				expect(sentenceOf(round.wagons, order)).toMatch(/^\p{Lu}.*\.$/u);
 		},
 	);
+	it("lets every natural sentence leave, also the one of the lesson", () => {
+		const [round] = trains;
+		const said = (signal: string) =>
+			allOrders(round.wagons.map((w) => w.id))
+				.filter((order) => order[1] === "gives" && signalFor(round.wagons, order) === signal)
+				.map((order) => sentenceOf(round.wagons, order))
+				.sort();
+		expect(said("go")).toEqual([
+			"Danach schneidet Kira das Band mit einer Schere.",
+			"Danach schneidet Kira mit einer Schere das Band.",
+			"Das Band schneidet Kira danach mit einer Schere.",
+			"Kira schneidet danach das Band mit einer Schere.",
+			"Kira schneidet danach mit einer Schere das Band.",
+			"Kira schneidet das Band danach mit einer Schere.",
+			"Mit einer Schere schneidet Kira danach das Band.",
+		]);
+		expect(said("odd")).toHaveLength(24 - 7);
+		expect(lessonOf("d6-satzglieder").material).toContain(
+			"Danach schneidet sie das Band mit einer Schere.",
+		);
+		const start = startRound(round);
+		if (start.kind !== "shunt") throw new Error("state");
+		expect(signalFor(round.wagons, start.order)).toBe("go");
+		expect(start.led).toEqual([]);
+	});
 	it("counts one departure per leading wagon and has enough of them", () => {
 		expect(trains).toHaveLength(1);
 		for (const round of trains) {

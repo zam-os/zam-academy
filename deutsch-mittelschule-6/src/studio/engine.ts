@@ -215,20 +215,23 @@ export type Signal = "go" | "question" | "odd" | "stuck";
 
 /**
  * May this train leave? In a German statement the finite verb is second.
- * Behind it the subject comes first unless it already leads, and the
- * accusative object closes the sentence unless it leads. Other orders with
- * the verb in second place are not called wrong, only unusual ("odd").
+ * Behind it the subject comes first unless it already leads. The time stands
+ * before the manner and never closes the sentence; the definite object may
+ * stand anywhere among them. Other orders with the verb in second place are
+ * not called wrong, only unusual ("odd"). A train with other wagons needs
+ * its own look at this rule: `tests/studio.test.ts` lists every sentence.
  */
 export function signalFor(wagons: Wagon[], order: string[]): Signal {
 	const roles = order.map((id) => wagons.find((w) => w.id === id)?.role);
 	const verb = roles.indexOf("verb");
 	const subject = roles.indexOf("subject");
-	const accusative = roles.indexOf("accusative");
-	const last = roles.length - 1;
-	const tail = accusative === last || accusative === 0;
-	if (verb === 0) return subject === 1 && tail ? "question" : "stuck";
+	const time = roles.indexOf("time");
+	const manner = roles.indexOf("middle");
+	const natural =
+		time <= 0 || (time < roles.length - 1 && (manner === 0 || time < manner));
+	if (verb === 0) return subject === 1 && natural ? "question" : "stuck";
 	if (verb !== 1) return "stuck";
-	return (subject === 0 || subject === 2) && tail ? "go" : "odd";
+	return (subject === 0 || subject === 2) && natural ? "go" : "odd";
 }
 
 export function sentenceOf(wagons: Wagon[], order: string[], end = "."): string {
