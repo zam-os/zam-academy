@@ -1,19 +1,19 @@
 import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
-import { CARD_COUNT, CORE_LESSONS, LESSONS, SOURCES, STAGES } from "../src/curriculum";
+import {
+	CARD_COUNT,
+	CORE_LESSONS,
+	LESSONS,
+	SOURCES,
+	STAGES,
+} from "../src/curriculum";
 import {
 	renderTownMap,
 	renderUkCitiesMap,
 	renderUsaMap,
 } from "../src/places-map";
-import {
-	canAccept,
-	canReview,
-	checkPractice,
-	quizFeedback,
-	quizOptions,
-} from "../src/practice";
+import { canAccept, canReview, checkPractice } from "../src/practice";
 import {
 	britishDateSpoken,
 	comparisonOutput,
@@ -21,9 +21,12 @@ import {
 	numberWords,
 	ordinalSuffix,
 	ordinalWord,
-	workshopGoals,
 } from "../src/workshop";
-import { ZAM_ACADEMY_APP_URL, ZAM_CELL_ID, lessonLink } from "../src/zam/zam-link";
+import {
+	ZAM_ACADEMY_APP_URL,
+	ZAM_CELL_ID,
+	lessonLink,
+} from "../src/zam/zam-link";
 import contract from "./fixtures/public-contract.json";
 
 const ULID_RE = /^[0-7][0-9A-HJKMNP-TV-Z]{25}$/;
@@ -50,46 +53,31 @@ describe("englisch-mittelschule-6 curriculum content", () => {
 		}
 	});
 
-	it("meets lesson depth, two-level distinction and workshop standards", () => {
+	it("meets lesson depth, two different writing prompts and workshop standards", () => {
 		for (const lesson of LESSONS) {
 			expect(lesson.paragraphs.length).toBeGreaterThanOrEqual(2);
 			expect(lesson.paragraphs.join(" ").length).toBeGreaterThanOrEqual(350);
 			expect(lesson.takeaway.length).toBeGreaterThan(30);
 			expect(lesson.material.length).toBeGreaterThanOrEqual(95);
 
-			const options = quizOptions(lesson);
+			const options = [lesson.quiz.answer, ...lesson.quiz.wrong];
 			expect(options).toHaveLength(3);
 			expect(new Set(options).size).toBe(3);
-			expect(options).toContain(lesson.quiz.answer);
-			expect(quizFeedback(lesson, lesson.quiz.answer)).toMatch(/^Richtig\./);
-
-			expect(lesson.workshop.goals).toHaveLength(3);
-			expect(workshopGoals(lesson.workshop, ["", "", ""])).toEqual([
-				false,
-				false,
-				false,
-			]);
-			for (const goal of lesson.workshop.goals) {
-				expect(goal.options).toHaveLength(3);
-				expect(new Set(goal.options).size).toBe(3);
-				expect(goal.options).toContain(goal.answer);
-			}
-			expect(
-				workshopGoals(
-					lesson.workshop,
-					lesson.workshop.goals.map((g) => g.answer),
-				),
-			).toEqual([true, true, true]);
+			expect(lesson.studio.frames).toHaveLength(3);
+			expect(lesson.studio.mark.targets.length).toBeGreaterThan(0);
+			expect(lesson.studio.talk.wrong).toHaveLength(2);
 
 			expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
 			expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);
 			expect(lesson.tasks[1].criteria).toHaveLength(3);
 			expect(lesson.tasks[2].criteria).toHaveLength(3);
 
-			expect(lesson.practice.length).toBeGreaterThanOrEqual(2);
+			expect(lesson.practice.length).toBe(3);
 			for (const item of lesson.practice) {
 				for (const accepted of item.answers) {
-					expect(checkPractice([item], [accepted])).toEqual([true]);
+					expect(checkPractice([item], [accepted.replace(/^~/, "")])).toEqual([
+						true,
+					]);
 				}
 			}
 		}
@@ -115,20 +103,15 @@ describe("englisch-mittelschule-6 curriculum content", () => {
 				lesson.quiz.answer,
 				...lesson.quiz.wrong,
 				lesson.quiz.explanation,
-				...lesson.practice.map((p) => `${p.prompt} ${p.feedback}`),
+				...lesson.practice.map((p) => `${p.question} ${p.tip}`),
 				lesson.tasks[1].prompt,
 				lesson.tasks[2].prompt,
 				...lesson.tasks[1].criteria,
 				...lesson.tasks[2].criteria,
 				lesson.tasks[1].model,
 				lesson.tasks[2].model,
-				...lesson.workshop.goals.flatMap((g) => [
-					g.label,
-					g.before ?? "",
-					g.after ?? "",
-					...g.options,
-					g.explanation,
-				]),
+				JSON.stringify(lesson.studio),
+				JSON.stringify(lesson.bonus),
 			].join(" ");
 			checkNoGrade7(combined);
 		}

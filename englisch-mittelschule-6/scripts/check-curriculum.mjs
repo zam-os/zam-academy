@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { dirname, resolve } from "node:path";
+import { basename, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -85,10 +85,25 @@ const lessons = JSON.parse(
   readFileSync(resolve(root, "src/curriculum/lessons.json"), "utf8"),
 );
 
-if (coverage.curriculum_sha256 !== e6Sha) {
-  throw new Error(
-    `coverage.json curriculum_sha256 (${coverage.curriculum_sha256}) != ${e6Sha}`,
-  );
+// Keep the checked-in snapshots free of tracker scripts injected into newer
+// responses. A new fetch can change HTML without changing a competence.
+for (const [prefix, fixture] of [
+  ["curriculum", e6Path],
+  ["prior_curriculum", e5Path],
+  ["boundary_curriculum", e7rPath],
+]) {
+  const name = basename(fixture);
+  if (coverage[prefix + "_fixture_sha256"] !== sha256File(fixture))
+    throw new Error(`Invalid snapshot hash for ${name}`);
+  if (process.env.CURRICULUM_DIR) {
+    const current = resolve(process.env.CURRICULUM_DIR, name);
+    if (sha256File(current) !== coverage[prefix + "_sha256"])
+      throw new Error(`New response for ${name}, check its text and record the new hash`);
+    if (htmlToNormalizedText(readFileSync(current, "utf8")) !==
+        htmlToNormalizedText(readFileSync(fixture, "utf8")))
+      throw new Error(`Changed curriculum text in ${name}`);
+    console.log(`${name}: checked response hash and normalized text`);
+  }
 }
 
 const lessonIds = new Set(lessons.map((l) => l.id));
@@ -136,5 +151,5 @@ if (notFound > 0) {
 }
 
 console.log(
-  `check-curriculum: ${coverage.rows.length} rows, 0 not found; ${coveredLessons.size}/${lessons.length} lessons covered (SHA-256 ${e6Sha.slice(0, 12)}…)`,
+  `check-curriculum: ${coverage.rows.length} rows, 0 not found; ${coveredLessons.size}/${lessons.length} lessons covered (snapshot SHA-256 ${e6Sha.slice(0, 12)}…)`,
 );

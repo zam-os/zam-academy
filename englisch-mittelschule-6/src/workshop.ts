@@ -1,17 +1,12 @@
 import { esc } from "./practice";
 import {
 	renderTownMap,
+	renderRoom,
 	renderUkCitiesMap,
 	renderUsaMap,
 } from "./places-map";
-import type { Lesson, Workshop } from "./types";
-
-export function workshopGoals(
-	workshop: Workshop,
-	answers: string[],
-): boolean[] {
-	return workshop.goals.map((goal, i) => answers[i] === goal.answer);
-}
+import type { Lesson, Level } from "./types";
+import { findLesson } from "./curriculum";
 
 const ONES = [
 	"zero",
@@ -147,137 +142,85 @@ export function comparisonOutput(
 	const b = Math.max(10, Math.min(100, Math.round(heightB)));
 	if (a === b) {
 		return {
-			en: `Tower A (${a} m) is as tall as Tower B (${b} m).`,
+			en: `Tower A (${a} m) is as tall as Tower B (${b} m).`,
 			de: "Gleichstand: Bei gleicher Höhe verwendest du as + Grundform + as.",
 		};
 	}
 	if (a > b) {
 		return {
-			en: `Tower A (${a} m) is taller than Tower B (${b} m). Tower A is the tallest.`,
-			de: "Komparativ mit -er + than, Superlativ mit the + -est.",
+			en: `Tower A (${a} m) is taller than Tower B (${b} m). Tower B is shorter than Tower A.`,
+			de: "Bei zwei Türmen vergleichst du mit der Endung -er.",
 		};
 	}
 	return {
-		en: `Tower B (${b} m) is taller than Tower A (${a} m). Tower A is shorter than Tower B.`,
+		en: `Tower B (${b} m) is taller than Tower A (${a} m). Tower A is shorter than Tower B.`,
 		de: "Beide Vergleichsformen hängen -er an (taller, shorter) und stehen vor than.",
 	};
 }
 
 function illustration(lesson: Lesson): string {
+	if (lesson.scene) return renderRoom(lesson.scene);
+	if (lesson.graphic) {
+		const { values, unit } = lesson.graphic;
+		const max = Math.max(...values.map((v) => v.value));
+		return `<div lang="en">${values.map(({ label, value }) => `<div class="bar"><span>${esc(label)}</span><meter aria-label="${esc(label)}" max="${max}" value="${value}"></meter><b>${value}</b></div>`).join("")}${esc(unit)}</div>`;
+	}
 	if (lesson.mapKind === "uk") return renderUkCitiesMap();
 	if (lesson.mapKind === "usa") return renderUsaMap();
 	if (lesson.mapKind === "town") return renderTownMap();
-	if (lesson.workshop.kind === "number")
-		return `<div class="number-explorer"><label for="number-slider">Zahl zerlegen: 0 bis 1000</label><input id="number-slider" type="range" min="0" max="1000" value="347"><div id="number-parts" aria-live="polite"></div><p id="number-words" lang="en" aria-live="polite"></p><p class="small">Nach hundred folgt im britischen Englisch and vor Zehnern und Einern: three hundred and forty-seven.</p></div>`;
-	if (lesson.workshop.kind === "ordinal")
-		return `<div class="ordinal-explorer"><div class="explorer-row"><div><label for="ordinal-slider">Tag im Monat: 1 bis 31</label><input id="ordinal-slider" type="range" min="1" max="31" value="14"></div><div><label for="ordinal-month">Monat</label><select id="ordinal-month"><option>January</option><option>February</option><option>March</option><option>April</option><option selected>May</option><option>June</option><option>July</option><option>August</option><option>September</option><option>October</option><option>November</option><option>December</option></select></div></div><div class="ordinal-readout"><span id="ordinal-figure" class="number-part" lang="en"></span><span id="ordinal-word" lang="en" aria-live="polite"></span></div><p id="ordinal-date" lang="en" aria-live="polite"></p><p class="small">Achte auf die Ausnahmen: first (1st), second (2nd), third (3rd), fifth (5th), eighth (8th), ninth (9th), twelfth (12th) und -ieth bei 20th/30th.</p></div>`;
-	if (lesson.workshop.kind === "compare")
-		return `<div class="compare-explorer"><div class="explorer-row"><div><label for="compare-a">Tower A: <span id="compare-a-val">65 m</span></label><input id="compare-a" type="range" min="10" max="100" value="65"></div><div><label for="compare-b">Tower B: <span id="compare-b-val">40 m</span></label><input id="compare-b" type="range" min="10" max="100" value="40"></div></div><svg viewBox="0 0 340 140" role="img" aria-label="Balkenvergleich von Tower A und Tower B"><line x1="20" y1="120" x2="320" y2="120" class="compare-baseline"/><rect id="bar-a" x="75" y="55" width="60" height="65" rx="6" class="compare-bar-a"/><rect id="bar-b" x="205" y="80" width="60" height="40" rx="6" class="compare-bar-b"/><text x="105" y="136" text-anchor="middle">Tower A</text><text x="235" y="136" text-anchor="middle">Tower B</text></svg><p id="compare-en" lang="en" aria-live="polite"></p><p id="compare-de" class="small" aria-live="polite"></p></div>`;
+	if (lesson.id === "e6m-numbers-to-1000")
+		return `<div class="number-explorer"><label for="number-slider">Zahl zerlegen: 0 bis 1000</label><input id="number-slider" type="range" min="0" max="1000" value="347"><div id="number-parts" aria-live="polite"></div><p id="number-words" lang="en" aria-live="polite"></p><p class="small">Nach <span lang="en">hundred</span> folgt im britischen Englisch <span lang="en">and</span> vor dem Rest.</p></div>`;
+	if (lesson.id === "e6m-ordinals-dates")
+		return `<div class="ordinal-explorer"><div class="explorer-row"><div><label for="ordinal-slider">Tag im Monat (2026)</label><input id="ordinal-slider" type="range" min="1" max="31" value="14"></div><div><label for="ordinal-month">Monat</label><select id="ordinal-month" lang="en"><option>January</option><option>February</option><option>March</option><option>April</option><option selected>May</option><option>June</option><option>July</option><option>August</option><option>September</option><option>October</option><option>November</option><option>December</option></select></div></div><div class="ordinal-readout"><span id="ordinal-figure" class="number-part" lang="en"></span><span id="ordinal-word" lang="en" aria-live="polite"></span></div><p id="ordinal-date" lang="en" aria-live="polite"></p><p class="small">Achte auf die Ausnahmen: first (1st), second (2nd), third (3rd), fifth (5th), eighth (8th), ninth (9th), twelfth (12th) und -ieth bei 20th/30th.</p></div>`;
+	if (lesson.id === "e6m-adjectives-comparison")
+		return `<div class="compare-explorer"><div class="explorer-row"><div><label for="compare-a">Tower A: <span id="compare-a-val">65 m</span></label><input id="compare-a" type="range" min="10" max="100" step="5" value="65"></div><div><label for="compare-b">Tower B: <span id="compare-b-val">40 m</span></label><input id="compare-b" type="range" min="10" max="100" step="5" value="40"></div></div><svg viewBox="0 0 340 162" role="img" aria-label="Balkenvergleich von Tower A und Tower B"><line x1="20" y1="120" x2="320" y2="120" class="compare-baseline"/><rect id="bar-a" x="75" y="55" width="60" height="65" rx="6" class="compare-bar"/><rect id="bar-b" x="205" y="80" width="60" height="40" rx="6" class="compare-bar-alt"/><text x="105" y="151" font-size="26" fill="currentColor" text-anchor="middle">Tower A</text><text x="235" y="151" font-size="26" fill="currentColor" text-anchor="middle">Tower B</text></svg><p id="compare-en" lang="en" aria-live="polite"></p><p id="compare-de" class="small" aria-live="polite"></p></div>`;
 	return "";
 }
 
-export function renderWorkshop(lesson: Lesson, sceneHtml = ""): string {
-	const mode = lesson.workshop.mode ?? "select";
-	const useChips = mode === "chips" || mode === "order" || mode === "hotspot";
-	const hint =
-		mode === "order"
-			? "Klicke die passende Wortfolge an und baue den Satz Schritt für Schritt zusammen."
-			: mode === "chips"
-				? "Wähle die passende Zuordnungskarte per Klick aus."
-				: mode === "hotspot"
-					? "Erkunde das Bild bzw. die Karte und klicke den passenden Baustein an."
-					: "Wähle passende Bausteine aus, prüfe das Ergebnis und erreiche alle drei Ziele. Du kannst jede Auswahl ändern.";
-	return `<section class="panel workshop" aria-labelledby="workshop-title"><h2 id="workshop-title">Deine Entdeckerwerkstatt</h2><p>${hint}</p>${illustration(lesson)}${sceneHtml}<div class="construction">${lesson.workshop.goals
-		.map((goal, i) => {
-			const rotated = [
-				...goal.options.slice(i + 1),
-				...goal.options.slice(0, i + 1),
-			];
-			const control = useChips
-				? `<input type="hidden" id="workshop-${i}" data-workshop="${i}" value=""><span class="word-slot" data-slot="${i}" lang="en" aria-live="polite">___</span>`
-				: `<select id="workshop-${i}" data-workshop="${i}"><option value="">Baustein wählen…</option>${rotated.map((option) => `<option lang="en" value="${esc(option)}">${esc(option)}</option>`).join("")}</select>`;
-			const chipsHtml = useChips
-				? `<div class="chip-group" role="group" aria-label="${esc(goal.label)}">${rotated.map((option) => `<button type="button" class="chip-option" data-goal-chip="${i}" data-value="${esc(option)}" aria-pressed="false" lang="en">${esc(option)}</button>`).join("")}</div>`
-				: "";
-			return `<div class="construction-row" data-goal="${i}"><span class="goal-number" aria-hidden="true">${i + 1}</span><div><label for="workshop-${i}">${esc(goal.label)}</label><div class="word-chain">${goal.before ? `<span class="word-piece" lang="en">${esc(goal.before)}</span><span aria-hidden="true">→</span>` : ""}${control}${goal.after ? `<span class="word-piece" lang="en">${esc(goal.after)}</span>` : ""}</div>${chipsHtml}<p class="goal-feedback small" role="status">Ziel noch offen.</p></div></div>`;
-		})
-		.join("")}</div><p id="workshop-status" role="status">0 von 3 Zielen erreicht.</p></section>`;
+const title = (l: Lesson) =>
+	l.scene?.title ??
+	l.graphic?.title ??
+	(l.mapKind
+		? "Karte erkunden"
+		: l.id.endsWith("1000")
+			? "Zahlen zerlegen"
+			: l.id.endsWith("dates")
+				? "Datum einstellen"
+				: "Türme vergleichen");
+export function explorer(id: string) {
+	const l = findLesson(id)!;
+	const art = illustration(l);
+	return art
+		? `<details class="explorer"><summary>${esc(title(l))}</summary>${art}</details>`
+		: "";
 }
-
-export function bindWorkshop(
-	lesson: Lesson,
-	container: HTMLElement,
-	complete: () => void,
-): void {
-	const inputs = [
-		...container.querySelectorAll<HTMLSelectElement | HTMLInputElement>(
-			"[data-workshop]",
-		),
-	];
-	const evaluate = () => {
-		const reached = workshopGoals(
-			lesson.workshop,
-			inputs.map((entry) => entry.value),
-		);
-		container
-			.querySelectorAll<HTMLElement>("[data-goal]")
-			.forEach((row, i) => {
-				row.dataset.reached = String(reached[i]);
-				row.querySelector(".goal-feedback")!.textContent = reached[i]
-					? `✓ ${lesson.workshop.goals[i].explanation}`
-					: inputs[i].value
-						? "Noch offen. Vergleiche den Baustein mit der Erklärung und dem Material."
-						: "Ziel noch offen.";
-			});
-		const count = reached.filter(Boolean).length;
-		container.querySelector("#workshop-status")!.textContent =
-			`${count} von 3 Zielen erreicht.${count === 3 ? " Werkstatt gespeichert." : ""}`;
-		if (count === 3) complete();
-	};
-	for (const input of inputs) input.addEventListener("change", evaluate);
-	for (const chip of container.querySelectorAll<HTMLButtonElement>(
-		"[data-goal-chip]",
-	)) {
-		chip.addEventListener("click", () => {
-			const goalIndex = Number(chip.dataset.goalChip);
-			const value = chip.dataset.value ?? "";
-			const target = inputs[goalIndex];
-			if (!target) return;
-			target.value = value;
-			for (const sibling of container.querySelectorAll<HTMLButtonElement>(
-				`[data-goal-chip="${goalIndex}"]`,
-			)) {
-				sibling.setAttribute("aria-pressed", String(sibling === chip));
-			}
-			const slot = container.querySelector<HTMLElement>(
-				`[data-slot="${goalIndex}"]`,
-			);
-			if (slot) {
-				slot.textContent = value;
-				slot.dataset.filled = "true";
-			}
-			evaluate();
-		});
+export function readingIllustration(id: string) {
+	const l = findLesson(id)!;
+	const art = illustration(l);
+	return art
+		? `<div class="explorer"><h3>${esc(title(l))}</h3>${art}</div>`
+		: "";
+}
+export function writingMaterial(l: Lesson, _slot: Level) {
+	return l.mapKind || l.scene || l.graphic
+		? `<div class="explorer">${illustration(l)}</div>`
+		: "";
+}
+export function bindExplorer(container: HTMLElement) {
+	for (const b of container.querySelectorAll<HTMLButtonElement>("[data-pin]")) {
+		b.onclick = () => {
+			const [x, y] = b.dataset.pin!.split(",");
+			container
+				.querySelector("#pin")!
+				.setAttribute("transform", `translate(${x} ${y})`);
+			container.querySelector("#pin-label")!.textContent = b.textContent;
+			container.querySelector("#area")!.textContent = b.dataset.area
+				? " · " + b.dataset.area
+				: "";
+			for (const other of container.querySelectorAll("[data-pin]"))
+				other.setAttribute("aria-pressed", String(other === b));
+		};
 	}
-	for (const button of container.querySelectorAll<HTMLButtonElement>(
-		"[data-map-focus]",
-	))
-		button.addEventListener("click", () => {
-			const selected = button.getAttribute("aria-pressed") !== "true";
-			for (const other of container.querySelectorAll("[data-map-focus]"))
-				other.setAttribute(
-					"aria-pressed",
-					String(other === button && selected),
-				);
-			for (const layer of container.querySelectorAll<SVGGElement>(
-				"[data-map-layer]",
-			))
-				layer.style.opacity =
-					selected && layer.dataset.mapLayer !== button.dataset.mapFocus
-						? "0.18"
-						: "1";
-		});
-
 	const number = container.querySelector<HTMLInputElement>("#number-slider");
 	if (number) {
 		const update = () => {
@@ -287,22 +230,30 @@ export function bindWorkshop(
 					.map((part) => `<span class="number-part">${part}</span>`)
 					.join('<span aria-hidden="true"> + </span>')}`;
 			container.querySelector("#number-words")!.textContent =
-				`Englisch: ${numberWords(n)}`;
+				`${numberWords(n)}`;
 		};
 		number.addEventListener("input", update);
 		update();
 	}
 
-	const ordinalSlider = container.querySelector<HTMLInputElement>("#ordinal-slider");
-	const ordinalMonth = container.querySelector<HTMLSelectElement>("#ordinal-month");
+	const ordinalSlider =
+		container.querySelector<HTMLInputElement>("#ordinal-slider");
+	const ordinalMonth =
+		container.querySelector<HTMLSelectElement>("#ordinal-month");
 	if (ordinalSlider && ordinalMonth) {
 		const update = () => {
+			ordinalSlider.max = String(
+				new Date(
+					Date.UTC(2026, ordinalMonth.selectedIndex + 1, 0),
+				).getUTCDate(),
+			);
 			const day = Number(ordinalSlider.value);
 			const month = ordinalMonth.value;
-			container.querySelector("#ordinal-figure")!.textContent = ordinalSuffix(day);
+			container.querySelector("#ordinal-figure")!.textContent =
+				ordinalSuffix(day);
 			container.querySelector("#ordinal-word")!.textContent = ordinalWord(day);
 			container.querySelector("#ordinal-date")!.textContent =
-				`Gesprochenes Datum (UK): ${britishDateSpoken(day, month)}`;
+				`${britishDateSpoken(day, month)}`;
 		};
 		ordinalSlider.addEventListener("input", update);
 		ordinalMonth.addEventListener("change", update);
@@ -315,8 +266,8 @@ export function bindWorkshop(
 		const update = () => {
 			const a = Number(compareA.value);
 			const b = Number(compareB.value);
-			container.querySelector("#compare-a-val")!.textContent = `${a} m`;
-			container.querySelector("#compare-b-val")!.textContent = `${b} m`;
+			container.querySelector("#compare-a-val")!.textContent = `${a} m`;
+			container.querySelector("#compare-b-val")!.textContent = `${b} m`;
 			const barA = container.querySelector("#bar-a")!;
 			const barB = container.querySelector("#bar-b")!;
 			barA.setAttribute("y", String(120 - a));
