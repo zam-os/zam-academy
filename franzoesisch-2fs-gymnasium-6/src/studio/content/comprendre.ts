@@ -570,29 +570,30 @@ const mediation: StudioLesson = {
 			{ look: "0" },
 		),
 		talk(
-			"Hilfe an der Bäckerei",
-			"Vermittle zwischen deinem deutschen Freund und der französischen Verkäuferin.",
+			"Hilfe am Schulfest",
+			"Lies das Schild und vermittle deinem Freund Ben die passenden Infos.",
 			"ben",
 			"lea",
 			[
-				["Hey, was steht auf dem Schild über das Fest?", [
-					["~Das Fest ist Samstag um 15\u00a0Uhr im Park und kostet 2\u00a0€.", "Genau die Infos, die Ben braucht!", true],
-					["~Hallo und bis bald!", "Die Grußformel allein beantwortet Bens Frage nicht."],
+				["~Hey, was steht auf dem Schild über das Fest?", [
+					["~Das Fest kostet 2\u00a0€.", "Genau das steht auf dem Schild (*Fête : 2\u00a0€*)!", true],
+					["~Das Fest kostet 1,50\u00a0€.", "1,50\u00a0€ steht bei *Baguette*, beim Fest steht *2\u00a0€*."],
 				]],
-				["Und wo geht es hier wieder raus?", [
+				["~Und wo geht es hier wieder raus?", [
 					["~Der Ausgang ist rechts.", "Kurz und richtig vermittelt!", true],
 					["~Ein Baguette kostet 1,50\u00a0€.", "Ben fragt nach dem Ausgang, nicht nach Brot."],
 				]],
 			],
-			"Danke dir, das hat super geholfen!",
+			"~Danke dir, das hat super geholfen!",
 			"Ben hat alles verstanden – starke Sprachmittlung!",
+			{ look: "0" },
 		),
 		mixer(
 			"Regeln guter Sprachmittlung",
 			"Wähle jeweils das klügste Vorgehen.",
 			null,
 			[
-				["~Ein Preis auf dem Schild ist verwischt. Du…", [
+				["~Ein Preis auf einem Schild ist verwischt. Du…", [
 					["~fragst nach oder sagst, dass er unklar ist.", "Ehrlich und verlässlich!", true],
 					["~denkst dir einfach 5 € aus.", "Bei Sprachmittlung darfst du nie Angaben erfinden."],
 				]],
@@ -655,7 +656,7 @@ const mediation: StudioLesson = {
 		"Dein deutscher Freund fragt nach Tag, Uhrzeit, Ort und Eintritt des Festes. Antworte auf Deutsch.",
 		"Vermittle ein kleines Kaufgespräch (Baguette, 1,50\u00a0€) in beide Richtungen.",
 	],
-	starts: ["Das Fest ist am…", "Der Eintritt kostet…", "Un baguette, s’il vous plaît."],
+	starts: ["Das Fest ist am…", "Der Eintritt kostet…", "Une baguette, s’il vous plaît."],
 	card: "Sinngemäß vermitteln · nichts erfinden !",
 };
 

@@ -162,12 +162,15 @@ export const talk = (
 	turns: TurnRow[],
 	last: string,
 	done: string,
+	extra: { look?: string; picture?: Picture } = {},
 ): TalkRound => ({
 	kind: "talk",
 	title,
 	prompt,
 	partner,
 	you,
+	...(extra.look !== undefined ? { look: extra.look } : {}),
+	...(extra.picture ? { picture: extra.picture } : {}),
 	turns: turns.map(([says, rows]) => ({ says, options: options(rows) })),
 	last,
 	done,
@@ -182,6 +185,7 @@ export const shunt = (
 	order: string[],
 	need: number,
 	done: string,
+	requiredStarts?: string[],
 ): ShuntRound => ({
 	kind: "shunt",
 	title,
@@ -190,6 +194,7 @@ export const shunt = (
 	core,
 	order,
 	need,
+	...(requiredStarts ? { requiredStarts } : {}),
 	done,
 });
 

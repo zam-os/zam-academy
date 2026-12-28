@@ -328,7 +328,11 @@ function solveRound(app: App, round: Round): void {
 				: rest.flatMap((id) =>
 						all(rest.filter((r) => r !== id)).map((more) => [id, ...more]),
 					);
-		const green = all(ids).filter((o) => signalFor(round.core, o) === "go");
+		const green = all(ids).filter(
+			(o) =>
+				signalFor(round.core, o) === "go" &&
+				(!round.requiredStarts?.length || round.requiredStarts.includes(o[0])),
+		);
 		const orders = [...new Map(green.map((o) => [o[0], o])).values()];
 		for (const order of orders.slice(0, round.need)) {
 			order.forEach((id, to) => {

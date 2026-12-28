@@ -316,7 +316,7 @@ const loisirs: StudioLesson = {
 					["Oui, nous prendons le bus !", "Im Plural fällt das *-d-* von *prendre* weg."],
 				]],
 				["On joue au foot ou on fait du vélo ?", [
-					["Je joue au foot, puis une pause !", "Sport und Pause – genau richtig!", true],
+					["Je joue au foot, puis je fais une pause !", "Sport und Pause – genau richtig!", true],
 					["Je joue du foot.", "Bei Ballspielen heißt es *jouer au foot*."],
 				]],
 			],
@@ -669,6 +669,7 @@ const futur: StudioLesson = {
 			["s", "h", "v", "p", "t"],
 			2,
 			"Der Kern *nous allons jouer* bleibt immer zusammen!",
+			["t", "s"],
 		),
 	],
 	tips: [

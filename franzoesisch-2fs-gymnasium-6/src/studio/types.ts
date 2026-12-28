@@ -130,6 +130,8 @@ export interface ShuntRound {
 	order: string[];
 	/** How many different wagons must have led a departed train. */
 	need: number;
+	/** Optional exact wagon ids that must each lead a departed train. */
+	requiredStarts?: string[];
 	done: string;
 }
 /** A place in the picture that can be tapped. */
@@ -189,6 +191,10 @@ export interface TalkRound {
 	prompt: string;
 	partner: Who;
 	you: Who;
+	/** Optional scene look shown beside/above the dialogue when the turns refer to a picture. */
+	look?: string;
+	/** Optional other picture shown in this round. */
+	picture?: Picture;
 	turns: { says: string; options: Option[] }[];
 	/** What the partner says at the end. */
 	last: string;

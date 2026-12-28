@@ -714,7 +714,7 @@ describe("one row of tasks and bonus quality rules", () => {
 		}
 	});
 
-	it("independently verifies every single one of the 92 bonus tasks", () => {
+	it("covers every single one of the 92 bonus tasks via rule/tool check or documented hand-check", () => {
 		expect(STUDIO).toHaveLength(46);
 		expect(ALL_BONUS).toHaveLength(46 * BONUS_TASKS);
 		const ruleKeys = Object.keys(RULE_CHECKED);

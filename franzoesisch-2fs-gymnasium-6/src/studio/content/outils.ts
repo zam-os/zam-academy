@@ -719,7 +719,7 @@ const projet: StudioLesson = {
 			[
 				["1", "1. Titre", "subject"],
 				["2", "2. Lieu", "place"],
-				["3", "3. Information", "verb"],
+				["3", "3. In\u00adfor\u00adma\u00adtion", "verb"],
 				["4", "4. Source", "helper"],
 				["5", "5. Rückblick", "time"],
 			],
@@ -890,7 +890,7 @@ const bd: StudioLesson = {
 		mixer(
 			"Passt der Text zum Bild?",
 			"Prüfe Sprechblasen und Ortsangaben.",
-			null,
+			["3", "3", "3", "3"],
 			[
 				["~Die Katze sitzt IM Rucksack:", [
 					["Le chat est dans le sac.", "Genau: *dans* heißt „in“!", true],
@@ -926,6 +926,7 @@ const bd: StudioLesson = {
 			],
 			"Miaou ! Bravo pour ta BD !",
 			"Zugreise geschafft – bravo für dein ganzes Postkarten-Album!",
+			{ look: "3" },
 		),
 	],
 	tips: [

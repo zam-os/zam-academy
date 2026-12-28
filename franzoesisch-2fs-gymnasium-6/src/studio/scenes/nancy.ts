@@ -74,12 +74,12 @@ export const mediationScene: Picture = {
 	label:
 		"Sprachmittlung am Schulfest: französische Schilder (Baguette 1,50 €, Entrée 2 €, Sortie rechts) werden sinngemäß auf Deutsch erklärt",
 	art: `<rect width="800" height="400" fill="#e6eff2"/>
-	${at(154, 386, figure("lea", { mood: "happy", glance: 4 }), 0.94)}
-	${at(646, 386, figure("ben", { mood: "happy", glance: -4 }), 0.94)}
-	<rect x="242" y="42" width="316" height="202" rx="14" fill="#fffdf6" stroke="#1f7050" stroke-width="5"/>
-	${at(400, 92, text("Baguette : 1,50 €", 38, INK))}
-	${at(400, 148, text("Fête : 2 €", 38, BLUE))}
-	${at(400, 204, text("Sortie : à droite →", 38, RED))}
+	${at(118, 386, figure("lea", { mood: "happy", glance: 4 }), 0.94)}
+	${at(682, 386, figure("ben", { mood: "happy", glance: -4 }), 0.94)}
+	<rect x="202" y="42" width="396" height="202" rx="14" fill="#fffdf6" stroke="#1f7050" stroke-width="5"/>
+	${at(400, 92, text("Baguette : 1,50 €", 36, INK))}
+	${at(400, 148, text("Fête : 2 €", 36, BLUE))}
+	${at(400, 204, text("Sortie : à droite →", 36, RED))}
 	${when("1", `${arrow(254, 296, 546, 296, GREEN, 8)}${label(400, 336, "Das Fest kostet 2 €.", GREEN, "#fff", 38)}`, "drop-in")}
 	${when("2", `${arrow(254, 296, 546, 296, BLUE, 8)}${label(400, 336, "Ein Baguette: 1,50 €.", BLUE, "#fff", 38)}`, "drop-in")}
 	${when("3", `${arrow(254, 296, 546, 296, PURPLE, 8)}${label(400, 336, "Ausgang ist rechts.", PURPLE, "#fff", 38)}`, "drop-in")}

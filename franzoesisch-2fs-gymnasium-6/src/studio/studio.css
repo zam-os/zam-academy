@@ -426,12 +426,14 @@ main:has(.studio) {
 	stroke: #a86a00;
 }
 .stepper {
-	display: grid;
-	grid-template-columns: repeat(5, 1fr);
-	gap: 0.3rem;
+	display: flex;
+	gap: 0.25rem;
 	list-style: none;
 	padding: 0;
 	margin: 0.4rem 0 0.9rem;
+}
+.stepper li {
+	flex: 1 0 auto;
 }
 .stepper button {
 	width: 100%;
@@ -440,12 +442,13 @@ main:has(.studio) {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	gap: 0.45rem;
+	gap: 0.4rem;
 	border: 0;
 	border-bottom: 4px solid var(--line);
 	background: transparent;
 	font-size: 0.95rem;
 	font-weight: 600;
+	white-space: nowrap;
 	color: var(--muted);
 	padding: 0.35rem 0.2rem;
 }
@@ -1036,7 +1039,7 @@ main:has(.studio) {
 }
 .split .steps .zone {
 	display: grid;
-	grid-template-columns: fit-content(46%) minmax(0, 1fr);
+	grid-template-columns: fit-content(54%) minmax(0, 1fr);
 	align-items: center;
 	min-height: 2.9rem;
 }
@@ -1205,6 +1208,7 @@ button.paper-card:hover {
 	font-size: 1.05rem;
 	padding: 0.5rem 0.8rem;
 	background: color-mix(in srgb, var(--role) 24%, var(--surface));
+	hyphens: auto;
 }
 .zone-cards {
 	display: grid;
@@ -1906,6 +1910,7 @@ main summary {
 }
 @media (max-width: 740px) {
 	.stepper {
+		display: grid;
 		grid-template-columns: repeat(5, auto);
 	}
 	.stepper button {
@@ -2019,7 +2024,7 @@ main summary {
 	.steps .zone,
 	.boxes:has(.zone:nth-child(4)) .zone {
 		display: grid;
-		grid-template-columns: fit-content(46%) minmax(0, 1fr);
+		grid-template-columns: fit-content(54%) minmax(0, 1fr);
 		align-items: center;
 		min-height: 3.2rem;
 	}

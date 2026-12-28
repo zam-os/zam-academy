@@ -419,7 +419,11 @@ function drawTalk(host: RoundHost, round: TalkRound, state: TalkState): void {
 		.map((t, i) => `${line(false, t.says)}${line(true, reply(from + i))}`)
 		.join("");
 	const turn = round.turns[state.said];
-	body.innerHTML = `<div class="talk">${past}${line(false, turn?.says ?? round.last, true)}</div>${
+	const scene =
+		round.look !== undefined
+			? `<div class="frame round-frame">${pictureHtml(round.picture ?? host.picture, round.look)}</div>`
+			: "";
+	const dialogue = `<div class="talk">${past}${line(false, turn?.says ?? round.last, true)}</div>${
 		turn
 			? `<div class="answers">${shuffled(`${round.title}${state.said}`, turn.options)
 					.map(
@@ -429,6 +433,9 @@ function drawTalk(host: RoundHost, round: TalkRound, state: TalkState): void {
 					.join("")}</div>`
 			: ""
 	}<p class="tally" aria-hidden="true">${round.turns.map((_, i) => `<i class="${i < state.said ? "on" : ""}"></i>`).join("")}</p>`;
+	body.innerHTML = scene
+		? `<div class="split">${scene}<div class="do">${dialogue}</div></div>`
+		: dialogue;
 	for (const button of all(body, "[data-reply]"))
 		button.addEventListener("click", () => {
 			const result = answerTalk(round, state, Number(button.dataset.reply));
@@ -463,15 +470,25 @@ function drawShunt(
 	const { wagons } = round;
 	const { order } = state;
 	const signal = signalFor(round.core, order);
-	const slots = Array.from(
-		{ length: Math.max(round.need, state.led.length) },
-		(_, i) => {
-			const wagon = wagons.find((w) => w.id === state.led[i]);
-			return wagon
-				? `<li class="on" data-role="${wagon.role}" lang="fr">${esc(wagon.start)} …</li>`
-				: "<li>noch frei</li>";
-		},
-	).join("");
+	const slots = round.requiredStarts?.length
+		? round.requiredStarts
+				.map((id) => {
+					const wagon = wagons.find((w) => w.id === id);
+					if (!wagon) return "<li>noch frei</li>";
+					return state.led.includes(id)
+						? `<li class="on" data-role="${wagon.role}" lang="fr">${esc(wagon.start)} …</li>`
+						: `<li>Start: <span lang="fr">${esc(wagon.start)}</span> …</li>`;
+				})
+				.join("")
+		: Array.from(
+				{ length: Math.max(round.need, state.led.length) },
+				(_, i) => {
+					const wagon = wagons.find((w) => w.id === state.led[i]);
+					return wagon
+						? `<li class="on" data-role="${wagon.role}" lang="fr">${esc(wagon.start)} …</li>`
+						: "<li>noch frei</li>";
+				},
+			).join("");
 	const redraw = (next: string[], keep: string) => {
 		const before = positions(body);
 		const moved = { ...state, order: next };
@@ -532,7 +549,8 @@ function drawShunt(
 			host.say(
 				result.fresh
 					? `*${sentenceOf(wagons, order)}* Gute Fahrt!`
-					: "Diese Abfahrt gab es schon. Stell etwas anderes nach vorn.",
+					: result.say ||
+							"Diese Abfahrt gab es schon. Stell etwas anderes nach vorn.",
 				result.fresh ? "good" : "hint",
 			);
 	};

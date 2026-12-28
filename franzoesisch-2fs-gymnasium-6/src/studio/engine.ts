@@ -92,7 +92,9 @@ export function roundDone(round: Round, state: RoundState): boolean {
 			return pick !== null && line.options[pick]?.strong === true;
 		});
 	if (round.kind === "shunt" && state.kind === "shunt")
-		return state.led.length >= round.need;
+		return round.requiredStarts?.length
+			? round.requiredStarts.every((id) => state.led.includes(id))
+			: state.led.length >= round.need;
 	if (round.kind === "spot" && state.kind === "spot")
 		return state.found >= round.calls.length;
 	if (round.kind === "tune" && state.kind === "tune")
@@ -245,12 +247,24 @@ export function depart(
 ): Outcome<ShuntState> & { signal: Signal; fresh: boolean } {
 	const signal = signalFor(round.core, state.order);
 	const first = state.order[0];
-	const fresh = signal === "go" && !state.led.includes(first);
+	const required = round.requiredStarts;
+	const wanted = !required?.length || required.includes(first);
+	const fresh = signal === "go" && wanted && !state.led.includes(first);
+	let say = "";
+	if (signal === "go" && !wanted && required?.length) {
+		const missing = required
+			.filter((id) => !state.led.includes(id))
+			.map((id) => round.wagons.find((w) => w.id === id)?.start)
+			.filter(Boolean)
+			.map((label) => `*${label}*`)
+			.join(" oder ");
+		say = `Guter Satz! Für das Ziel starte noch mit ${missing}.`;
+	}
 	return {
 		signal,
 		fresh,
 		ok: signal === "go",
-		say: "",
+		say,
 		state: fresh ? { ...state, led: [...state.led, first] } : state,
 	};
 }

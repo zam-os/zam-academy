@@ -128,7 +128,7 @@ const france: StudioLesson = {
 		mixer(
 			"Himmelsrichtungen prüfen",
 			"Vervollständige die Sätze mithilfe der Karte.",
-			null,
+			["0", "1", "2", "3"],
 			[
 				["À l’ouest de la France, il y a", [
 					["l’Atlantique.", "Richtig: im Westen liegt der Atlantik!", true],
@@ -423,8 +423,8 @@ const bretagne: StudioLesson = {
 			"Beobachtung oder Vorurteil?",
 			"Sortiere jede Aussage in die passende Kiste.",
 			[
-				["obs", "Genaue Beobachtung", "object"],
-				["ster", "Verallgemeinerung", "verb"],
+				["obs", "Genaue Be\u00adob\u00adach\u00adtung", "object"],
+				["ster", "Ver\u00adall\u00adge\u00admei\u00adne\u00adrung", "verb"],
 			],
 			[
 				["Sur cette photo, il y a une crêpe.", "obs", "Das beschreibt nur ein einzelnes Foto."],
@@ -473,6 +473,7 @@ const bretagne: StudioLesson = {
 			],
 			"Chacun a ses goûts !",
 			"Du beschreibst Bilder sachlich und ohne Klischees!",
+			{ look: "0" },
 		),
 	],
 	tips: [

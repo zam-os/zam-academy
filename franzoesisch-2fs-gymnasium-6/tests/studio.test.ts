@@ -77,7 +77,9 @@ const allOrders = (ids: string[]): string[][] =>
 			);
 const departures = (round: ShuntRound): string[][] => {
 	const green = allOrders(round.wagons.map((w) => w.id)).filter(
-		(order) => signalFor(round.core, order) === "go",
+		(order) =>
+			signalFor(round.core, order) === "go" &&
+			(!round.requiredStarts?.length || round.requiredStarts.includes(order[0])),
 	);
 	return [...new Map(green.map((order) => [order[0], order])).values()];
 };
@@ -168,7 +170,7 @@ const GRAMMAR: [string, number, Record<string, string[]>][] = [
 	["f6-2-quel", 0, { "quel": ["jour", "prénom"], "quelle": ["classe", "heure"], "quels": ["jeux"], "quelles": ["langues"] }],
 	["f6-2-negation", 1, { "de": ["Il n’a pas … cahier.", "Je n’ai pas … chat.", "Tu n’as pas … livre."], "le · la · les": ["Elle n’aime pas … pluie.", "Il n’aime pas … chats.", "Je n’aime pas … tennis."] }],
 	["f6-2-negation-suite", 0, { "ne … plus": ["~nicht mehr"], "ne … jamais": ["~nie"], "ne … rien": ["~nichts"] }],
-	["f6-2-objets", 0, { "direkt: COD": ["Elle écrit une carte.", "Je lis un livre.", "Nous attendons Lina."], "mit à: COI": ["Elle écrit à Sam.", "Je parle à Lina.", "Tu donnes le livre à Zoé."] }],
+	["f6-2-objets", 0, { "direkt: COD": ["Elle écrit une carte.", "Je lis un livre.", "Nous attendons Lina."], "mit à: COI": ["Elle écrit à Sam.", "Je parle à Lina.", "Nous écrivons à Zoé."] }],
 	["f6-2-objets-directs", 0, { "le": ["le train", "son vélo"], "la": ["la carte", "la ligne 2"], "les": ["les horaires", "les photos"] }],
 	["f6-2-vouloir-pouvoir", 0, { "je (wollen)": ["veux"], "nous (wollen)": ["voulons"], "ils (wollen)": ["veulent"], "il (können)": ["peut"], "nous (können)": ["pouvons"] }],
 	["f6-2-ecole", 0, { "lire": ["il lit", "ils lisent"], "dire": ["nous disons", "vous dites"], "écrire": ["j’écris", "nous écrivons"] }],
@@ -364,6 +366,58 @@ describe("the sentence train", () => {
 		expect(moveWagon(order, "d", 0)).toEqual(["d", "a", "b", "c"]);
 		expect(moveWagon(order, "a", -1)).toEqual(order);
 		expect(moveWagon(order, "a", 9)).toEqual(["b", "c", "d", "a"]);
+	});
+	it("requires the exact starting wagons when requiredStarts is set (f6-2-futur)", () => {
+		const futur = STUDIO.find((s) => s.id === "f6-2-futur");
+		const round = futur?.rounds[2];
+		if (!round || round.kind !== "shunt") throw new Error("missing shunt");
+		expect(round.requiredStarts).toEqual(["t", "s"]);
+		const start = startRound(round);
+		if (start.kind !== "shunt") throw new Error("state");
+		// Starting with "Au parc," (p) is a valid sentence, but must not count toward ["t", "s"].
+		const withPlace = depart(round, { ...start, order: ["p", "s", "h", "v", "t"] });
+		expect(withPlace.ok).toBe(true);
+		expect(withPlace.fresh).toBe(false);
+		expect(withPlace.say).toContain("Demain");
+		const withNous = depart(round, { ...withPlace.state, order: ["s", "h", "v", "p", "t"] });
+		expect(roundDone(round, withNous.state)).toBe(false);
+		const withDemain = depart(round, { ...withNous.state, order: ["t", "s", "h", "v", "p"] });
+		expect(roundDone(round, withDemain.state)).toBe(true);
+	});
+	it("shows the referenced picture in every round that asks about a map, sign, photo or comic", () => {
+		const mustShowPicture = /\b(mithilfe der Karte|auf dem Schild|Bretagne-Bilder|sur cette photo|zum Bild|Case 2|Mini-Comic)\b/i;
+		for (const s of STUDIO) {
+			s.rounds.forEach((r, i) => {
+				const texts = [r.title, r.prompt];
+				if (r.kind === "mixer")
+					texts.push(...r.lines.flatMap((l) => [l.before, l.after]));
+				if (r.kind === "talk")
+					texts.push(...r.turns.map((t) => t.says));
+				if (!mustShowPicture.test(texts.join(" "))) return;
+				const hasPicture =
+					r.kind === "spot" ||
+					r.kind === "tune" ||
+					(r.kind === "mixer" && Boolean(r.looks)) ||
+					(r.kind === "place" && r.look !== undefined) ||
+					(r.kind === "talk" && r.look !== undefined);
+				expect(hasPicture, `${s.id} round ${i + 1} (${r.kind}) must show its picture`).toBe(true);
+			});
+		}
+	});
+	it("uses feminine articles for baguette across all studio texts", () => {
+		for (const s of STUDIO) {
+			const blob = JSON.stringify(s);
+			expect(blob, s.id).not.toMatch(/\bun baguette\b/i);
+		}
+	});
+	it("marks German dialogue lines with ~ so French TTS never speaks German", () => {
+		const germanTalk = /\b(steht|Schild|geholfen|Danke|wieder|raus|Fest|Ausgang)\b/i;
+		for (const s of STUDIO)
+			for (const r of s.rounds)
+				if (r.kind === "talk")
+					for (const line of [...r.turns.map((t) => t.says), r.last])
+						if (germanTalk.test(line))
+							expect(line.startsWith("~"), `${s.id}: ${line}`).toBe(true);
 	});
 });
 
