@@ -459,7 +459,7 @@ class LessonApp {
 			studio.mark.prompt,
 			"Wie antwortest du im erfundenen Gespräch?",
 		][n];
-		this.root.innerHTML = `${this.dots(n, done, "Ziel")}<h2>${["Paare finden", "Spuren markieren", "Mit Jay sprechen"][n]}</h2><p class="lead">${rich(lead)}</p><div id="bench" class="bench"></div><div id="say" class="say-line" role="status"></div>${this.material()}`;
+		this.root.innerHTML = `${this.dots(n, done, "Ziel")}<h2>${["Paare finden", "Spuren markieren", "Mit Jay sprechen"][n]}</h2><p class="lead">${rich(lead)}</p><div id="bench" class="bench"></div><div id="say" class="say-line" role="status"></div>${n === 2 && lesson.mapKind === "town" ? readingIllustration(lesson.id) : ""}${this.material()}`;
 		this.bindDots();
 		drawRound(
 			{

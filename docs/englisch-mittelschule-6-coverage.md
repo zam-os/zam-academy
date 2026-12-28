@@ -29,7 +29,7 @@ The same `BROWSER_QA_PART=measure node scripts/verify-browser.mjs` run at 1280 Ã
 | Measure | 0.0 | 0.1 |
 | --- | ---: | ---: |
 | Lessons with an interactive picture on entry | 6 of 36 | 36 of 36 |
-| Visible words in the main content | 549.5 / 687 | 70 / 115 |
+| Visible words in the main content | 549.5 / 687 | 70 / 118 |
 | Words before the first learning action on entry | 183 / 250 | 29 / 35 |
 | Share of visible text nodes below 14 px | 29% / 34% | 0% / 0% |
 

@@ -319,12 +319,12 @@ const cases: Record<string, [RegExp, string][]> = {
 	],
 	"reading-tv-digital": [
 		[/19:20.*19:30/, "10"],
-		[/späteren Anruf.*7:30 pm/, "Could we talk at eight instead?"],
+		[/später anrufen.*7:30 pm UK time/, "Could we talk at eight instead?"],
 	],
 	"holidays-travel": [
 		[/Vergangenheit.*visit a park.*Last summer/, "visited"],
 		[
-			/across the road.*Ferienhaus zum Strand/,
+			/opposite a sandy beach.*road ran between.*Ferienhaus zum Strand/,
 			"I cross the road to the beach.",
 		],
 	],
@@ -466,36 +466,44 @@ describe("transfer from the two bonus scenarios", () => {
 	});
 });
 
-// v0.0 stored a group mark. The sizes below come from the old lesson file
-// in the order pinned by the contract fixture.
-const oldGroupSizes = [
-	2, 2, 3, 2, 3, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3,
-	3, 3, 3, 3, 3, 2, 3, 3, 2, 3,
-];
-it.each(LESSONS.map((l, i) => ({ lesson: l, size: oldGroupSizes[i] })))(
-	"restores the original $size answers in $lesson.id",
-	({ lesson, size }) => {
+// v0.0 stored one group mark, even for the twelve groups with three inputs.
+it.each(LESSONS)(
+	"preserves completed and partial v0.0 saves in $id",
+	(lesson) => {
 		const { id } = lesson;
-		const saved = {
-			level: 2,
-			quizDone: [id],
-			practiceDone: [id],
-			workshopDone: [id],
-			listening: { [id]: "partner" },
-		};
-		const p = parseProgress(JSON.stringify(saved));
-		for (const page of [0, 1, 2, 3, 4, 5])
-			expect(pageSolved(p, lesson, page)).toBe(page <= size);
-		for (const page of [4, 5]) recordTask(p, lesson, page);
-		expect(isComplete(parseProgress(JSON.stringify(p)), id)).toBe(size === 3);
 		const drafts = {
 			[id + ":1"]: "\nA complete text with the original assessment.",
-			[id + ":2"]: "\n\nExtra writing",
+			[id + ":2"]: "\n\nA fully assessed extra text.",
 		};
-		const finished = parseProgress(
-			JSON.stringify({ ...saved, drafts, writingDone: [id + ":1"] }),
-		);
-		expect(isComplete(finished, id)).toBe(true);
-		expect(finished.drafts).toEqual(drafts);
+		for (const level of [1, 2]) {
+			const saved = {
+				level,
+				quizDone: [id],
+				practiceDone: [id],
+				workshopDone: [id],
+				listening: { [id]: "partner" },
+				drafts,
+				writingDone: [id + ":2"],
+			};
+			const restore = (value: unknown) => parseProgress(JSON.stringify(value));
+			const p = restore(saved);
+			expect(p.practiceDone).toEqual([id]);
+			for (const page of [0, 1, 2, 3, 4, 5])
+				expect(pageSolved(p, lesson, page)).toBe(page <= 2);
+			expect(isComplete(p, id)).toBe(false);
+			for (const page of [4, 5]) {
+				recordTask(p, lesson, page);
+				expect(isComplete(restore(p), id)).toBe(false);
+			}
+			p.writingDone.push(id + ":1");
+			expect(isComplete(restore(p), id)).toBe(false);
+			recordTask(p, lesson, 3);
+			expect(isComplete(restore(p), id)).toBe(true);
+			const finished = restore({ ...saved, writingDone: [id + ":1"] });
+			expect(isComplete(finished, id)).toBe(true);
+			expect(finished.drafts).toEqual(drafts);
+			updateDraft(finished, id, 1, "");
+			expect(isComplete(restore(finished), id)).toBe(true);
+		}
 	},
 );

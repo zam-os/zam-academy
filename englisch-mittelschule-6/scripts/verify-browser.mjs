@@ -225,6 +225,18 @@ function exercise(l) {
 		good();
 	}
 	page(2);
+	if (l.mapKind === "town") {
+		check(
+			one(".geo svg")?.checkVisibility(),
+			"missing town map in conversation",
+		);
+		const bridge = all("[data-pin]").find((b) => b.textContent === "Bridge");
+		bridge.click();
+		check(
+			one("#pin-label").textContent === "Bridge",
+			"workshop map did not change",
+		);
+	}
 	for (const b of all("[data-reply]"))
 		if (b.dataset.reply !== "0") {
 			b.click();
@@ -557,7 +569,7 @@ async function checkLessons() {
 		);
 	}
 	const id = lessons[0].id,
-		half = lessons[1].id;
+		half = lessons[2].id;
 	const old = {
 		level: 2,
 		quizDone: [id, half],
@@ -575,6 +587,20 @@ async function checkLessons() {
 	);
 	await send("Page.reload");
 	await pause(300);
+	await go(base + "#lesson=" + half + "&level=2", lessons[2].title);
+	assert.equal(
+		await evaluate("!!document.querySelector('#finished').textContent"),
+		false,
+	);
+	await evaluate(
+		`document.querySelector('button[data-step="practice"]').click()`,
+	);
+	assert.deepEqual(
+		await evaluate(
+			`Array.from(document.querySelectorAll('#step [data-page]'),b=>b.classList.contains('on'))`,
+		),
+		[true, true, true, false, false, false],
+	);
 	await go(base + "#lesson=" + id + "&level=2", lessons[0].title);
 	assert.equal(
 		await evaluate("!!document.querySelector('#finished').textContent"),

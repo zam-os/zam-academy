@@ -21,7 +21,7 @@ Ella from Liverpool and Jay from Chicago guide learners through six stages on a 
 
 The three workshop rounds and the first four practice tasks complete the lesson. Listening lessons also require a completed reading by a local voice or a confirmed reading by another person. Writing and bonus work are optional. The album collects postcards.
 
-The browser keeps progress in `englisch_ms6_academy_progress_v1`. Both old `&level=` links still open the lesson. Version 0.0 stored a single practice mark per group. It covers the original two or three answers. An assessed first draft in a legacy save preserves credit for the added third answer. New drafts and bonus marks cannot supply that credit. The app does not upload writing or progress.
+The browser keeps progress in `englisch_ms6_academy_progress_v1`. Both old `&level=` links still open the lesson. Version 0.0 stored a single practice mark per group. The whole group, whether it contained two or three inputs, covers the first two guided tasks. Each lesson has a new third prompt. An assessed first draft in a legacy save supplies credit for that prompt once. New drafts and bonus marks cannot supply that credit. The app does not upload writing or progress.
 
 ## Building and checking
 

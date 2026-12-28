@@ -375,27 +375,12 @@
         "excerpt": "We will stay for four nights in room twelve. Breakfast is from seven thirty to nine o'clock."
       },
       {
-        "question": "*When does breakfast finish?* (Uhrzeit ohne Zusatz)",
+        "question": "*Hometown: ___* Welche Stadt trägst du für Lukas ein?",
         "answers": [
-          "9",
-          "9 o'clock",
-          "nine",
-          "nine o'clock",
-          "09:00",
-          "9:00",
-          "9 am",
-          "9 a.m.",
-          "9:00 am",
-          "09:00 am",
-          "9am",
-          "nine am",
-          "nine a.m.",
-          "9 o’clock in the morning",
-          "09.00",
-          "9.00"
+          "Augsburg"
         ],
-        "tip": "Das Ende steht nach *to*.",
-        "excerpt": "We will stay for four nights in room twelve. Breakfast is from seven thirty to nine o'clock."
+        "tip": "Suche die Stadt nach *from*.",
+        "excerpt": "My name is Lukas Weber and I am from Augsburg in Germany."
       }
     ],
     "tasks": {
@@ -813,12 +798,12 @@
       },
       "talk": {
         "question": "*Excuse me, how do I get to the park from the hostel?*",
-        "answer": "Go east across the bridge.",
+        "answer": "Walk along River Street and go across the bridge.",
         "wrong": [
-          "Go west to the station.",
-          "Stay at the bus stop."
+          "Walk back to the station and wait there.",
+          "Stay on this side of the river at the bus stop."
         ],
-        "tip": "Der Park liegt östlich vom Fluss."
+        "tip": "Folge der *River Street* und überquere die Brücke."
       }
     },
     "bonus": [
@@ -1116,14 +1101,13 @@
       "mark": {
         "prompt": "Markiere die zwei Hinweise darauf, dass Ben ohne Schlüssel dasteht.",
         "segments": [
-          "At the front door",
-          "his hands are empty.",
-          "He remembers",
-          "his keys on the kitchen table."
+          "Back at the front door,",
+          "his hands are empty:",
+          "his keys are on the kitchen table."
         ],
         "targets": [
           1,
-          3
+          2
         ],
         "hint": "Achte auf seine Hände und den Ort der Schlüssel."
       },
@@ -1791,14 +1775,12 @@
         "excerpt": "A dark green backpack is missing. Bring it to Room 14. No bicycles on the playground."
       },
       {
-        "question": "*No ___ on the playground.*",
+        "question": "*Lost on ___.* Ergänze den Wochentag.",
         "answers": [
-          "bicycles",
-          "bikes",
-          "cycles"
+          "Wednesday"
         ],
-        "tip": "Gesucht sind Fahrzeuge mit zwei Rädern und Pedalen.",
-        "excerpt": "A dark green backpack is missing. Bring it to Room 14. No bicycles on the playground."
+        "tip": "Der Wochentag steht vor *afternoon*.",
+        "excerpt": "Lost on Wednesday afternoon near the Bus Stop on River Street: a dark green backpack with a small orange football keyring."
       }
     ],
     "tasks": {
@@ -1946,7 +1928,7 @@
           "four"
         ],
         "tip": "Notiere Tor und Nummer.",
-        "excerpt": "Meet at Gate 4 at two o’clock."
+        "excerpt": "We will meet at Gate 4 at two o'clock."
       },
       {
         "question": "*Bring your red ___.*",
@@ -1955,16 +1937,15 @@
           "baseball cap"
         ],
         "tip": "Gesucht ist die Kopfbedeckung.",
-        "excerpt": "Bring your red cap and a bottle of water."
+        "excerpt": "Please bring your red cap and a bottle of water."
       },
       {
-        "question": "*Call me back ___.* (heute Abend, mit *t*)",
+        "question": "Ergänze Daves Wort für „heute Abend“. *Can you call me back ___?*",
         "answers": [
-          "tonight",
-          "this evening"
+          "tonight"
         ],
-        "tip": "Nutze die Zeitangabe am Ende.",
-        "excerpt": "Please phone me this evening."
+        "tip": "Suche die Zeitangabe zwischen *back* und *on*.",
+        "excerpt": "Can you call me back tonight on 312-555-0194?"
       }
     ],
     "tasks": {
@@ -2267,7 +2248,7 @@
       "Eine Klassenfahrt (*class trip*) oder ein Schullandheimaufenthalt (*school camp*) liefert tolle Anlässe für eine persönliche E‑Mail oder Postkarte an Familie und Freunde. Eine persönliche englische E‑Mail folgt einem festen Aufbau: Anrede (*Hi / Dear ...*), Begrüßung und Ort, zwei bis drei Erlebnisse mit Bausteinen und ein passender Schlussgruß (*Best wishes / Love / See you soon*, ...).",
       "Wenn du Textbausteine aus einer Vorlage nutzt (z. B. *We arrived at ...*, *Tomorrow we will ...*, *Our room has ...*), kannst du flüssige Sätze zu einer kleinen, lebendigen Nachricht aneinanderreihen."
     ],
-    "takeaway": "Eine E-Mail beginnt zum Beispiel mit *Dear Sam,*. Beschreibe Ort und Unterkunft, erzähle von zwei Erlebnissen und verabschiede dich etwa mit *Best wishes* oder *Love*.",
+    "takeaway": "Ben begrüßt seine Eltern mit *Hi Mum and Dad,* und endet mit *Love, Ben*. Beschreibe Ort und Unterkunft, erzähle von zwei Erlebnissen und verabschiede dich etwa mit *Best wishes* oder *Love*.",
     "material": "Email from school camp:\nSubject: Greetings from Wales!\nHi Mum and Dad,\nWe arrived safely at our school camp in northern Wales yesterday afternoon. Our cabin has four beds and a big window with a view of the green hills. This morning we hiked up a hill and took lots of photos. Right now, Mia is writing postcards and Tom is playing table tennis outside. Tomorrow our class will visit a real medieval castle near the sea.\nSee you on Friday!\nLove, Ben",
     "materialLabel": "E-Mail aus dem Schullandheim · Wales",
     "materialLanguage": "en",
@@ -2284,7 +2265,7 @@
       ],
       "explanation": "Im Text steht: *Tomorrow our class will visit a real medieval castle near the sea.*",
       "tip": "Achte auf den Satz mit *tomorrow*.",
-      "excerpt": "Tomorrow our class will visit a medieval castle near the sea."
+      "excerpt": "Tomorrow our class will visit a real medieval castle near the sea."
     },
     "practice": [
       {
@@ -2329,7 +2310,7 @@
       "2": {
         "language": "en",
         "prompt": "Schreibe eine ausführlichere E-Mail (sieben Sätze) aus einem Schullandheim in Großbritannien: Reise, Zimmer, Wetter, ein kleines Problem und Pläne für morgen.",
-        "model": "Hi Alex, greetings from our *class trip* near Edinburgh! We arrived at the youth hostel on Monday afternoon after a long bus ride. I share a cosy room with three classmates, and our window looks out onto old trees. Unfortunately, it was windy and rainy this morning, and I forgot my raincoat on the bus! Luckily, our teacher had a spare umbrella for me. Right now, our group is cooking pasta in the hostel kitchen. Tomorrow we will visit Edinburgh Castle! Write back soon, Tim",
+        "model": "Hi Alex, greetings from our class trip near Edinburgh! We arrived at the youth hostel on Monday afternoon after a long bus ride. I share a cosy room with three classmates, and our window looks out onto old trees. Unfortunately, it was windy and rainy this morning, and I forgot my raincoat on the bus! Luckily, our teacher had a spare umbrella for me. Right now, our group is cooking pasta in the hostel kitchen. Tomorrow we will visit Edinburgh Castle! Write back soon, Tim",
         "criteria": [
           "Die E-Mail verbindet Ort, Unterkunft, Wetter und ein kleines Problem.",
           "Du verwendest mindestens zwei verschiedene Zeitformen (z. B. simple past, *present progressive*, *will-future*).",
@@ -2360,11 +2341,11 @@
           "icon": "castle",
           "term": "a castle",
           "label": "Burg",
-          "text": "Mit *tomorrow* beginnt der Ausblick. Beginne die Mail mit *Hi Sam,* und beende sie mit *Love, Ben*."
+          "text": "Mit *tomorrow* kündigt Ben den Besuch der Burg an. Seine Mail an die Eltern beginnt mit *Hi Mum and Dad,* und endet mit *Love, Ben*."
         }
       ],
       "mark": {
-        "prompt": "Markiere die beiden Namen in der Anrede.",
+        "prompt": "Markiere beide Personen, die Ben begrüßt.",
         "segments": [
           "Hi",
           "Mum",
@@ -3304,7 +3285,7 @@
       "Bei digitaler Kommunikation (*digital communication*) achtest du auf höfliche Sprache und klare Absprachen: Wer, wann, welches Thema oder welcher Link ist gemeint? In Gruppenchats und E‑Mails helfen kurze Begrüßungen, eindeutige Sätze und ein nettes Ende Missverständnisse zu vermeiden."
     ],
     "takeaway": "Halte Chatnachrichten und E-Mails kurz und freundlich. Nenne bei einer Verabredung Uhrzeit, Ort und bei Bedarf die Zeitzone.",
-    "material": "Group chat between Maya (York) and Leo (Regensburg):\nMaya: Hi Leo! Are you free this evening? I am watching a cool nature documentary about bears in Alaska on TV right now.\nLeo: Hi Maya! Sounds great! Right now I am finishing an adventure comic. Will you tell me the channel or the TV title?\nMaya: Sure! It is 'Wild North' on channel 4. Let's talk about it on our video call tonight at 7:30 pm UK time!\nLeo: Deal! See you online at 7:30 UK time.",
+    "material": "Group chat between Maya (York) and Leo (Regensburg):\nMaya: Hi Leo! Are you free this evening? I am watching a cool nature documentary about bears in Alaska on TV right now.\nLeo: Hi Maya! Sounds great! Right now I am finishing an adventure comic. Will you tell me the channel or the TV title?\nMaya: Sure! It is 'Wild North' on channel 4. Let's talk about it on our video call tonight at 7:30 pm UK time!\nLeo: Deal! See you online at 7:30 pm UK time.",
     "materialLabel": "Gruppenchat · Lesen, Fernsehen & Video-Anruf",
     "materialLanguage": "en",
     "sourceIds": [
@@ -3346,7 +3327,14 @@
           "seven thirty",
           "half past seven",
           "seven thirty pm",
-          "half past seven in the evening"
+          "half past seven in the evening",
+          "7:30 pm UK time",
+          "7:30 UK time",
+          "19:30 UK time",
+          "7:30 p.m. UK time",
+          "at 7:30 pm UK time",
+          "at 7:30 pm",
+          "19:30 Uhr"
         ],
         "tip": "Sie sprechen am Abend.",
         "excerpt": "Video call at 7:30 pm UK time."
@@ -3408,7 +3396,7 @@
           "icon": "camera",
           "term": "video call",
           "label": "Videoanruf",
-          "text": "Beim *video call* seht und hört ihr euch. *See you online at 7:30 pm* heißt „Wir sehen uns um 19:30 Uhr online“ (Ortszeit)."
+          "text": "Beim *video call* seht und hört ihr euch. *7:30 pm UK time* ist 19:30 Uhr in York. Für Leo in Regensburg ist es dann 20:30 Uhr."
         }
       ],
       "mark": {
@@ -3438,7 +3426,7 @@
     },
     "bonus": [
       {
-        "question": "Die Sendung endet um 19:20 Uhr, der Anruf beginnt um 19:30 Uhr. Wie viele Minuten sind dazwischen?",
+        "question": "In York endet die Sendung um 19:20 Uhr und der Anruf beginnt um 19:30 Uhr. Wie viele Minuten sind dazwischen?",
         "answers": [
           "10",
           "ten",
@@ -3448,7 +3436,7 @@
         "tip": "Ziehe die Minuten der Endzeit von denen der Startzeit ab."
       },
       {
-        "question": "Du willst einen späteren Anruf vorschlagen und dabei höflich bleiben. Welche Antwort passt zu *Are you free at 7:30 pm?*",
+        "question": "Du möchtest später anrufen. Welche höfliche Antwort passt zu *Are you free at 7:30 pm UK time?* Bleib bei britischer Zeit.",
         "answer": "Could we talk at eight instead?",
         "wrong": [
           "Yes, half past seven is fine.",
@@ -3473,7 +3461,7 @@
       "Nutze feste Verbindungsbausteine, damit deine Sätze sich nicht abgehackt lesen: *Last summer we travelled to ...*, *First we packed our suitcases ...*, *Every morning we walked along the beach ...* und für kommende Ferien: *Next summer we will visit ...*."
     ],
     "takeaway": "Verbinde Reiseziel, Verkehrsmittel, Unterkunft und Erlebnis. *Last August we travelled to …* blickt zurück. *Next summer we will …* führt in die Zukunft.",
-    "material": "Holiday letter:\nDear Tom,\nLast August, my family travelled by train to Cornwall in the south-west of England. We stayed in a small cottage opposite a sandy beach. On the first day, the weather was windy and cool, so we bought warm jumpers in town. Later the sun came out, and we swam in the cold Atlantic Ocean and ate fish and chips. Next summer, we will visit a national park in the USA!\nBest wishes,\nSophie",
+    "material": "Holiday letter:\nDear Tom,\nLast August, my family travelled by train to Cornwall in the south-west of England. We stayed in a small cottage opposite a sandy beach. A road ran between the cottage and the beach. On the first day, the weather was windy and cool, so we bought warm jumpers in town. Later the sun came out, and we swam in the cold Atlantic Ocean and ate fish and chips. Next summer, we will visit a national park in the USA!\nBest wishes,\nSophie",
     "materialLabel": "Ferienbrief · Reise nach Cornwall",
     "materialLanguage": "en",
     "sourceIds": [
@@ -3627,8 +3615,8 @@
           "I take a train to the mountains.",
           "I stay on the cottage side of the road."
         ],
-        "tip": "*Opposite* bedeutet gegenüber.",
-        "excerpt": "Our cottage is across the road from a sandy beach."
+        "tip": "Der Strand liegt gegenüber. Was liegt zwischen ihm und dem Ferienhaus?",
+        "excerpt": "We stayed in a small cottage opposite a sandy beach. A road ran between the cottage and the beach."
       }
     ]
   },
@@ -4323,11 +4311,11 @@
         "tip": "Du brauchst nur ein einziges *t*."
       },
       {
-        "question": "Schreibe *thirty-first* mit Ziffern und Endung.",
+        "question": "Ergänze das Datum. *The twenty-second of May* wird zu *___ May*. Nutze Ziffern mit Endung.",
         "answers": [
-          "31st"
+          "22nd"
         ],
-        "tip": "Die Endung kommt von *first*."
+        "tip": "Die Endung kommt von *second*."
       }
     ],
     "tasks": {
@@ -4471,12 +4459,11 @@
         "tip": "Verbinde den Namen mit dem Ort."
       },
       {
-        "question": "*A ___ of tea.* (Tasse)",
+        "question": "*One foot, two ___.*",
         "answers": [
-          "cup",
-          "mug"
+          "feet"
         ],
-        "tip": "Gesucht ist das Gefäß mit Henkel."
+        "tip": "Wie bei *tooth* ändert sich der Vokal."
       }
     ],
     "tasks": {
@@ -4620,11 +4607,12 @@
         "tip": "Die Hügel sind weit weg."
       },
       {
-        "question": "*There is ___ in the box.* (nichts)",
+        "question": "*___ is knocking at the door.* (jemand, ein Wort)",
         "answers": [
-          "nothing"
+          "somebody",
+          "someone"
         ],
-        "tip": "Es geht um eine Sache, keine Person."
+        "tip": "Du weißt nur, dass es eine Person ist."
       }
     ],
     "tasks": {
@@ -4919,13 +4907,11 @@
         "tip": "Du hast die Wahl."
       },
       {
-        "question": "*The bank is ___ the post office.* (gegenüber)",
+        "question": "*Wash your hands ___ lunch.* (vor, zeitlich)",
         "answers": [
-          "opposite",
-          "across from",
-          "directly opposite"
+          "before"
         ],
-        "tip": "Die Gebäude stehen auf verschiedenen Straßenseiten."
+        "tip": "Gesucht ist das Gegenteil von *after*."
       }
     ],
     "tasks": {
@@ -5068,11 +5054,11 @@
         "tip": "Das *e* ist schon da."
       },
       {
-        "question": "*This game is ___ than that game.* (einfacher, von *easy*)",
+        "question": "*Today is ___ than yesterday.* (heißer, von *hot*)",
         "answers": [
-          "easier"
+          "hotter"
         ],
-        "tip": "Das *y* wird vor der Endung zu *i*."
+        "tip": "Verdopple das *t* vor der Endung."
       }
     ],
     "tasks": {
@@ -5373,11 +5359,11 @@
         "tip": "Verneine die Form von *be*."
       },
       {
-        "question": "*Who is ___ across the yard?* (Form von *run*)",
+        "question": "*Who is ___ on the bench?* (Form von *sit*)",
         "answers": [
-          "running"
+          "sitting"
         ],
-        "tip": "Verdopple das *n*."
+        "tip": "Verdopple das *t* vor *-ing*."
       }
     ],
     "tasks": {
@@ -5521,12 +5507,12 @@
         "tip": "Es passiert gerade."
       },
       {
-        "question": "*I usually ___ coffee.* (einfache Gegenwart, *not drink*)",
+        "question": "*Ben usually ___ to school.* (einfache Gegenwart, *not walk*)",
         "answers": [
-          "don't drink",
-          "do not drink"
+          "doesn't walk",
+          "does not walk"
         ],
-        "tip": "Verneine eine Gewohnheit mit *do*."
+        "tip": "Verneine bei *Ben* mit *does* und der Grundform."
       }
     ],
     "tasks": {
@@ -5828,11 +5814,11 @@
         "tip": "Das Häufigkeitswort steht nach *is*."
       },
       {
-        "question": "Bilde eine Frage ab *Did* mit Ort vor Zeit. *yesterday / at the station / did you meet / Tim*",
+        "question": "Bilde eine Frage ab *Did* mit Ort vor Zeit. *yesterday / in town / did you see / your friends*",
         "answers": [
-          "Did you meet Tim at the station yesterday?"
+          "Did you see your friends in town yesterday?"
         ],
-        "tip": "Setze das Objekt gleich hinter *meet*."
+        "tip": "Setze das Objekt gleich hinter *see*."
       }
     ],
     "tasks": {

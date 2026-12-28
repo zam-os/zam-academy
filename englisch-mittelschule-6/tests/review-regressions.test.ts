@@ -294,3 +294,42 @@ describe("no history transfer contract in Vitest", () => {
 		expect(JSON.stringify(cell)).not.toMatch(/"replaces"|"retired_items"/);
 	});
 });
+
+describe("lesson clues agree with the source material", () => {
+	it("addresses the recipients of the camp email", () => {
+		const l = findLesson("e6m-class-trip-camp")!;
+		const greeting = l.material.split("\n")[2];
+		expect(greeting).toBe("Hi Mum and Dad,");
+		expect(l.studio.frames[2].text).toContain(greeting);
+		expect(l.studio.mark.segments.join(" ")).toMatch(/^Hi Mum and Dad,/);
+	});
+	it("keeps the call in UK time and identifies both local clocks", () => {
+		const l = findLesson("e6m-reading-tv-digital")!;
+		const time = "7:30 pm UK time";
+		expect(l.material).toContain(time);
+		expect(l.studio.frames[2].text).toContain(time);
+		expect(l.studio.frames[2].text).toMatch(
+			/19:30\sUhr in York.*Regensburg.*20:30\sUhr/,
+		);
+		expect(l.bonus[0].question).toMatch(/York.*19:20.*19:30/);
+		expect(l.bonus[1].question).toContain(time);
+		expect(checkPractice([l.practice[1]], [time])).toEqual([true]);
+	});
+	it("quotes the caller's actual request and tests the missing word", () => {
+		const l = findLesson("e6m-answering-machine")!;
+		const t = l.practice[2];
+		expect(l.material).toContain(t.excerpt);
+		expect(t.excerpt).toContain("call me back tonight on");
+		expect(t.answers).toEqual(["tonight"]);
+	});
+	it("grounds the keys, bridge and beach in the stories", () => {
+		const routine = findLesson("e6m-routines-problems")!;
+		expect(routine.material).toContain(routine.studio.mark.segments.join(" "));
+		const l = findLesson("e6m-directions-listening")!;
+		expect(l.material.toLowerCase()).toContain(
+			l.studio.talk.answer.toLowerCase().replace(/\.$/, ""),
+		);
+		const trip = findLesson("e6m-holidays-travel")!;
+		expect(trip.material).toContain(trip.bonus[1].excerpt);
+	});
+});

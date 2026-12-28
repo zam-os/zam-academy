@@ -24,29 +24,12 @@ export const goalReached = (p: Progress, id: string, goal: number) =>
 	p.workshopDone.includes(id) || p.goals.includes(goalKey(id, goal));
 export const goalsReached = (p: Progress, id: string) =>
 	[1, 2, 3].filter((g) => goalReached(p, id, g)).length;
-// Only these v0.0 practice groups already had a third short answer.
-const threeInOriginal = new Set([
-	"e6m-youth-hostel-check-in",
-	"e6m-directions-listening",
-	"e6m-lost-notices-signs",
-	"e6m-ordinals-dates",
-	"e6m-plurals-quantities-genitive",
-	"e6m-object-indefinite-demo",
-	"e6m-phrasal-collocations-gerund",
-	"e6m-prepositions-conjunctions",
-	"e6m-adjectives-comparison",
-	"e6m-present-progressive",
-	"e6m-simple-vs-progressive",
-	"e6m-adverbs-svo-place-time",
-]);
 export function pageSolved(p: Progress, lesson: Lesson, page: number): boolean {
 	if (!page) return p.quizDone.includes(lesson.id);
-	// The original app persisted a single mark for the entire practice group.
-	if (
-		page <= (threeInOriginal.has(lesson.id) ? 3 : 2) &&
-		p.practiceDone.includes(lesson.id)
-	)
-		return true;
+	// A v0.0 group carried one mark, even for groups with three inputs.
+	// Its whole credit goes to the first two pages. Page 3 has a new prompt
+	// or the one-time credit for a previously assessed first text.
+	if (page <= 2 && p.practiceDone.includes(lesson.id)) return true;
 	return p.solved.includes(solvedKey(lesson, page));
 }
 export const tasksSolved = (p: Progress, l: Lesson) =>
