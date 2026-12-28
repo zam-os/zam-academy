@@ -2,12 +2,12 @@
 import { figure } from "../people";
 import { at, move, type Picture, when } from "./picture";
 import {
+	arrow,
 	basket,
 	box,
 	bubble,
 	cloud,
 	cross,
-	door,
 	indoor,
 	night,
 	openBook,
@@ -17,7 +17,7 @@ import {
 	table,
 	text,
 	thought,
-	waves,
+	tick,
 } from "./props";
 
 /* ---------- building blocks of the shipyard ---------- */
@@ -140,3 +140,86 @@ export const towedSentence: Picture = {
 };
 
 export { sail, sign };
+
+/* ---------- Verbformen: die Stanze hängt überall -te an ---------- */
+const gear = (r: number, colour: string) =>
+	`<circle r="${r}" fill="none" stroke="${colour}" stroke-width="16"/><g stroke="${colour}" stroke-width="16">${[0, 45, 90, 135].map((a) => `<path d="M0 ${-r - 14}V${r + 14}" transform="rotate(${a})" stroke-dasharray="20 ${2 * r - 12}"/>`).join("")}</g><circle r="9" fill="${colour}"/>`;
+export const stampMachine: Picture = {
+	label: "Sami bedient eine Stanzmaschine, die an jedes Verb die Endung te hängt",
+	art: `${indoor("#dfe6ea", "#a9927a", "#7d6750")}${at(96, 388, figure("sami", { mood: "happy", glance: 5, right: [44, -116, 66, -142] }))}
+	<path d="M170 246V150H214" fill="none" stroke="#54606f" stroke-width="10" stroke-linecap="round"/><circle cx="170" cy="250" r="13" fill="#d2423a"/>
+	<path d="M210 366V96H470V366Z" fill="#4a6d8c"/><path d="M210 96H470V122H210Z" fill="#6b8fae"/><path d="M262 96L236 36H444L418 96Z" fill="#33506b"/>
+	${at(292, 180, gear(22, "#f2b632"))}${at(348, 206, gear(16, "#e8e2d2"))}${at(340, 292, sheet(150, 74, text("+ te", 48, "#a33524"), "#fff3da"))}
+	<path d="M470 318H790V340H470Z" fill="#33415c"/><g fill="#8b93a7"><circle cx="500" cy="352" r="12"/><circle cx="600" cy="352" r="12"/><circle cx="700" cy="352" r="12"/><circle cx="780" cy="352" r="12"/></g>
+	${when("0", at(628, 180, text("?", 120, "#8b93a7")))}
+	${when("1", `${at(340, 60, text("lachen", 42, "#fff"))}${at(628, 268, sheet(250, 88, text("lachte", 52), "#d9f0dc"))}${at(628, 150, tick("#2e7d4f", 1.5))}`, "drop-in")}
+	${when("2", `${at(340, 60, text("singen", 42, "#fff"))}${at(628, 268, sheet(250, 88, text("singte", 52), "#ffd9cf"))}${at(560, 146, cross("#c2452f", 1.1))}${at(668, 146, text("sang", 52, "#24693a"))}`, "drop-in")}
+	${when("3", `${at(340, 60, text("bringen", 42, "#fff"))}${at(628, 268, sheet(250, 88, text("bringte", 52), "#ffd9cf"))}${at(530, 146, cross("#c2452f", 1.1))}${at(676, 146, text("brachte", 52, "#24693a"))}`, "drop-in")}`,
+};
+
+/* ---------- Präpositionen: die Ente am Steg ---------- */
+const duck = '<path d="M-52-30C-46-4 46 0 58-34 40-30 26-40 4-40-16-40-30-50-52-30Z" fill="#f2c230"/><path d="M-14-30C4-16 30-18 40-30 24-36 4-36-14-30Z" fill="#d9a21e"/><circle cx="-36" cy="-56" r="21" fill="#f2c230"/><path d="M-54-58L-80-50-54-44Z" fill="#e0702a"/><circle cx="-42" cy="-61" r="4" fill="#2a2024"/>';
+const way = (d: string) => `<path d="${d}" fill="none" stroke="#fff" stroke-width="9" stroke-dasharray="4 20" stroke-linecap="round"/>`;
+export const duckPier: Picture = {
+	label: "Eine gelbe Ente an einem Bootssteg",
+	art: `${outdoor("#a9d6ec", "#eef8ea")}${at(716, 60, cloud())}${at(400, 330, '<path d="M-300-10V70M-60-10V70M180-10V70" stroke="#6b4630" stroke-width="18"/>')}${water(322)}
+	${when("a1+b0", at(236, 346, duck, 1.1))}${when("a1+b1", `${way("M740 340Q620 306 300 340")}${at(236, 346, duck, 1.1)}`)}
+	<rect x="76" y="218" width="530" height="30" rx="4" fill="#a9744a"/><path d="M76 224H606" stroke="#fff" stroke-width="5" opacity=".3"/><path d="M100 248V322M340 248V322M580 248V322" stroke="#8a5a34" stroke-width="18"/>
+	${when("a0+b0", at(300, 218, duck, 1.1))}${when("a0+b1", `${way("M724 334C740 200 520 110 372 176")}${at(300, 218, duck, 1.1)}`)}
+	${when("a2+b0", at(700, 346, duck, 1.1))}${when("a2+b1", `${way("M420 366Q540 330 624 352")}${at(700, 346, duck, 1.1)}`)}
+	${["auf", "unter", "neben"].map((p, i) => `${when(`a${i}+b0`, at(400, 58, sheet(500, 78, text(`${p} dem Steg`, 46), "#d9e8f6")))}${when(`a${i}+b1`, at(400, 58, sheet(500, 78, text(`${p} den Steg`, 46), "#ffe0cc")))}`).join("")}`,
+};
+
+/* ---------- Wortschatz: der Baum und das Feld ---------- */
+const leaf = (word: string, w: number) =>
+	`<path d="M${-w / 2} 0Q${-w / 2 + 14}-40 ${-w / 2 + 48}-36H${w / 2 - 48}Q${w / 2 - 14}-34 ${w / 2} 0Q${w / 2 - 14} 34 ${w / 2 - 48} 36H${-w / 2 + 48}Q${-w / 2 + 14} 40 ${-w / 2} 0Z" fill="#f3fbe4" stroke="#2f7d46" stroke-width="5"/>${text(word, 38)}`;
+const bloom = (word: string, w: number, stem: number) =>
+	`<path d="M0 30V${stem}" stroke="#3f8f4f" stroke-width="9"/>${[-1, 1].map((d) => `<circle cx="${d * (w / 2 - 6)}" cy="-14" r="24" fill="#e88bb0"/><circle cx="${d * (w / 2 - 6)}" cy="16" r="24" fill="#e88bb0"/>`).join("")}<rect x="${-w / 2}" y="-35" width="${w}" height="70" rx="30" fill="#fff6d8" stroke="#e88bb0" stroke-width="5"/>${text(word, 38)}`;
+export const treeField: Picture = {
+	label: "Links ein Baum mit dem Wort spiel am Stamm, rechts ein leeres Feld, dazwischen Tom mit einem Korb",
+	art: `${outdoor("#bfe3f0", "#f3f6dc", "#a3d08c", "#8fc07a")}<path d="M150 372C166 300 160 250 156 200H234C230 250 224 300 240 372Z" fill="#8a5a34"/><path d="M194 24C90 14 20 70 34 134 40 200 130 226 194 210 262 228 356 196 358 130 366 62 292 14 194 24Z" fill="#5da55f"/>
+	${at(196, 298, sheet(140, 62, text("spiel", 42), "#fff3da"))}<path d="M470 330H790V400H440Z" fill="#a9744a"/><path d="M462 350H800M452 376H800" stroke="#7a4d2c" stroke-width="6"/>
+	${at(400, 384, figure("tom", { mood: "happy", glance: 0, right: [44, -92, 40, -66] }), 0.9)}${at(446, 384, basket(), 0.7)}
+	${when("1 5", at(196, 76, leaf("Spielplatz", 264)), "drop-in")}${when("3 5", at(196, 160, leaf("verspielt", 244)), "drop-in")}
+	${when("2 5", at(530, 226, bloom("toben", 156, 118)), "drop-in")}${when("4 5", at(640, 110, bloom("herumtollen", 262, 230)), "drop-in")}`,
+};
+/** Two words, four things: for the round about words with two meanings. */
+export const twinWords: Picture = {
+	label: "Eine Burg auf einem Hügel, ein großes Vorhängeschloss, ein krähender Hahn und ein tropfender Wasserhahn",
+	art: `<rect width="800" height="400" fill="#dcecf6"/><path d="M0 200H800M400 0V400" stroke="#fff" stroke-width="12"/>
+	<path d="M20 194Q200 110 380 194Z" fill="#8fc07a"/><path d="M110 150V54H128V68H146V54H164V84H236V54H254V68H272V54H290V150Z" fill="#c9b9a0"/><path d="M182 150V116Q200 98 218 116V150Z" fill="#6b4630"/><path d="M200 84V26" stroke="#6b4630" stroke-width="6"/><path d="M203 28L248 40 203 54Z" fill="#d2423a"/>
+	<path d="M556 98V66C556 14 644 14 644 66V98" fill="none" stroke="#8b93a7" stroke-width="18"/><rect x="528" y="92" width="144" height="98" rx="14" fill="#f2b632"/><circle cx="600" cy="130" r="13" fill="#6b4630"/><path d="M592 134H608L614 170H586Z" fill="#6b4630"/>
+	<g transform="translate(200 386)"><path d="M-14-30V-4M12-30V-4M-26-2h20M2-2h20" stroke="#e0a13a" stroke-width="7" stroke-linecap="round"/><path d="M40-60C100-70 106-140 70-156 74-120 54-108 30-104Z" fill="#2f6db5"/><path d="M52-66C96-90 92-140 58-150 62-122 40-110 26-100Z" fill="#24693a"/><path d="M-46-120C-52-60-30-26 6-26 44-26 60-62 48-96 20-84-4-96-14-132Z" fill="#c9553d"/><circle cx="-30" cy="-132" r="26" fill="#c9553d"/><path d="M-52-150C-56-176-38-172-34-160-30-180-14-174-16-156Z" fill="#d2423a"/><path d="M-54-138L-86-142-54-124Z" fill="#e0a13a"/><path d="M-46-112C-58-98-44-88-38-104Z" fill="#d2423a"/><circle cx="-38" cy="-138" r="5" fill="#2a2024"/></g>
+	<g transform="translate(600 300)"><path d="M-120-34H20Q70-34 70 16V30H30V18Q30 6 16 6H-120Z" fill="#aab4c2"/><path d="M-136-50H-116V22H-136Z" fill="#8b93a7"/><path d="M-30-34V-62" stroke="#8b93a7" stroke-width="16"/><path d="M-72-70H12" stroke="#d2423a" stroke-width="18" stroke-linecap="round"/><path d="M50 44Q66 66 50 76 34 66 50 44Z" fill="#3f8fc4"/></g>`,
+};
+
+/* ---------- Satzkern: das Verb als Kapitän ---------- */
+/** One place on board: the words on a plank, their bearer above it. */
+const seat = (x: number, w: number, words: string, colour: string, above: string) =>
+	`${at(x, 184, above)}${at(x, 220, sheet(w, 72, text(words, 38), colour))}`;
+const kim = (mood: "sing" | "happy") => at(0, 0, figure("kim", { mood, glance: 3 }), 0.76);
+const ball6 = '<circle cy="-34" r="32" fill="#d2423a"/><path d="M-32-34H32M0-66V-2" stroke="#fff" stroke-width="6"/>';
+export const verbCaptain: Picture = {
+	label: "Opa Lorenz steht als Kapitän auf einem langen Boot, auf dem noch Platz ist",
+	art: `${outdoor("#a9d6ec", "#eef8ea")}${water(330)}${at(400, 256, hull(700, "#b5623a", "", 100))}${at(104, 256, captain({ mood: "happy", glance: 5, right: [44, -104, 70, -120] }), 0.9)}
+	${when("0", `${at(450, 84, text("Welches Verb fährt?", 46, "#1f3a56"))}${at(430, 316, text("?", 70, "#fff"))}`)}
+	${when("1", `${at(430, 316, text("gähnt", 50, "#ffe07a"))}${seat(300, 150, "Kim", "#d9e8f6", kim("sing"))}`, "drop-in")}
+	${when("2", `${at(430, 316, text("fängt", 50, "#ffe07a"))}${seat(300, 150, "Kim", "#d9e8f6", kim("happy"))}${seat(500, 200, "den Ball", "#ffe9b8", ball6)}`, "drop-in")}
+	${when("3", `${at(430, 316, text("stellt", 50, "#ffe07a"))}${seat(250, 110, "Kim", "#d9e8f6", kim("happy"))}${seat(414, 194, "die Kiste", "#ffe9b8", box(100, 70))}${seat(628, 206, "aufs Deck", "#d5efd9", arrow(0, -84, 0, -10, "#2e7d4f", 13))}`, "drop-in")}`,
+};
+
+/* ---------- Umstellen: Was steht im Licht? ---------- */
+const boot = '<path d="M-26-70H16V-26C40-24 52-14 52 0H-26Z" fill="#6b4a2c"/><path d="M-26-70H16V-56H-26Z" fill="#8a6540"/><path d="M-30 0H54V9H-30Z" fill="#3a2a1c"/><circle cx="24" cy="-8" r="6" fill="#3a2a1c"/>';
+const beam = (cx: number, cy: number, r: number) =>
+	`<path fill-rule="evenodd" d="M0 122H800V400H0ZM${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0Z" fill="#141a2e" opacity=".58"/>`;
+export const frontLight: Picture = {
+	label: "Opa Lorenz sitzt bei Sonnenaufgang auf dem Steg und angelt einen alten Stiefel",
+	art: `${outdoor("#f7d9b0", "#fdf1dc")}${sun(660, 200, 42)}${water(330)}${pier(0, 300, 330)}${at(210, 300, captain({ mood: "happy", glance: 5, right: [44, -100, 66, -118] }), 0.78)}
+	<path d="M261 208L450 150" stroke="#6b4630" stroke-width="8" stroke-linecap="round"/><path d="M450 150V236" stroke="#54606f" stroke-width="4"/>${at(452, 306, boot, 1.05)}
+	${when("1", beam(214, 224, 100))}${when("2", beam(660, 218, 92))}${when("3", beam(464, 270, 84))}
+	<rect width="800" height="122" fill="#fffdf6"/>
+	${when("0", at(400, 62, text("Wer kommt ins Licht?", 48)))}
+	${when("1", `${at(400, 36, text("Opa Lorenz angelt", 44))}${at(400, 90, text("jeden Morgen einen alten Stiefel.", 38, "#5a4a63"))}`)}
+	${when("2", `${at(400, 36, text("Jeden Morgen angelt", 44))}${at(400, 90, text("Opa Lorenz einen alten Stiefel.", 38, "#5a4a63"))}`)}
+	${when("3", `${at(400, 36, text("Einen alten Stiefel angelt", 44))}${at(400, 90, text("Opa Lorenz jeden Morgen.", 38, "#5a4a63"))}`)}`,
+};

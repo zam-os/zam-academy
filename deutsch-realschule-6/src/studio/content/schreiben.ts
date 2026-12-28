@@ -1,14 +1,18 @@
 // Flaschenpost-Kajüte: Schreiben.
 import {
 	aulaMonday,
+	blueTin,
+	brokenSwing,
 	foldedCard,
 	ideaWall,
+	lostShelf,
+	pageDesk,
 	quietCorner,
 	stoppedClock,
 	textLens,
 } from "../scenes/flaschenpost";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, order, place, spot, talk, tap, write } from "./make";
+import { c, choice, mark, mixer, order, place, spot, talk, tap, tune, write } from "./make";
 
 /* ---------- Schreibplan ---------- */
 const schreibplan: StudioLesson = {
@@ -159,6 +163,155 @@ const schreibplan: StudioLesson = {
 			[1, 3],
 			"Öffnungszeiten gehören in eine Information, eine Materialliste gehört in eine Anleitung. Die anderen drei Stationen bilden einen Handlungsbogen.",
 			"Lies nur die Stationen, in denen etwas geschieht.",
+		),
+	],
+};
+
+/* ---------- Textform und Absätze bewusst wählen ---------- */
+const textgestaltung: StudioLesson = {
+	id: "d6-textgestaltung",
+	picture: brokenSwing,
+	explore: {
+		kind: "choose",
+		options: [
+			{ text: "erzählen", say: "Lio liest und hält den Atem an. Wann die Schaukel wieder geht, weiß er nicht." },
+			{ text: "informieren", say: "Eva weiß Bescheid: Vor Montag braucht sie nicht zu kommen." },
+			{ text: "um etwas bitten", say: "Der Hausmeister liest einen klaren Wunsch und holt sein Werkzeug." },
+		],
+	},
+	finalLook: "3",
+	again: "Den Entwurf zur Ruhezone noch einmal lesen",
+	headline: "Eine Schaukel, drei Schlagzeilen",
+	hook: "Die Schaukel ist gerissen. Juna will darüber schreiben. Aber was soll ihr Text erreichen? Probiere alles aus.",
+	found: "Dieselbe Schaukel, drei verschiedene Texte. Was hineingehört, hängt davon ab, was der Text bewirken soll.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Zuerst die Frage: Wozu?",
+			text: "Entscheide vor dem ersten Satz, was dein Text erreichen soll. Danach richtet sich alles andere.",
+			chips: [
+				[c("time", "Knack! Ich flog durch die Luft.", "erzählen")],
+				[c("fact", "Schaukel gesperrt bis Montag", "informieren")],
+				[c("subject", "Bitte reparieren Sie die Schaukel.", "ein Anliegen vorbringen")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Neuer Gedanke, neuer Absatz",
+			text: "Ein Absatz hält zusammen, was zusammengehört. Kommt ein neuer Gedanke, machst du einen neuen Absatz. Im Textfeld genügt dafür eine Leerzeile.",
+			chips: [
+				[c("start", "Bitte reparieren Sie die Schaukel.", "Wunsch")],
+				[c("middle", "Sie ist die einzige auf dem Hof.", "Begründung")],
+				[c("end", "Wir helfen gern beim Streichen.", "Vorschlag")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Überschrift und Liste",
+			text: "Eine Überschrift sagt, worum es geht. Eine Liste macht Schritte übersichtlich. Eine spannende Geschichte zerhackt sie.",
+			chips: [
+				[c("fact", "1. anmelden  2. aussuchen  3. mitnehmen", "Liste: gut für Schritte")],
+				[c("guess", "1. Ich schaukelte.  2. Es knackte.", "Liste: schlecht für Spannung")],
+			],
+		},
+	],
+	rounds: [
+		mark(
+			"text",
+			"Wo ist Luft nötig?",
+			"In diesem Brief fehlen zwei Absätze. Tippe die Sätze an, mit denen ein neuer Gedanke beginnt.",
+			[
+				["Wir wünschen uns einen Trinkbrunnen auf dem Hof.", "Damit fängt der Brief an. Davor braucht es keinen Absatz."],
+				["Er könnte neben der Turnhalle stehen.", "Das gehört noch zum Wunsch: Es sagt, wo."],
+				["Im Sommer sind unsere Flaschen schon mittags leer.", "Genau: Ab hier geht es um den Grund.", true],
+				["Dann bekommen viele Kopfschmerzen.", "Das führt den Grund weiter."],
+				["Unsere Klasse könnte beim Kuchenverkauf Geld dafür sammeln.", "Genau: Hier kommt ein Vorschlag.", true],
+				["Damit wäre ein Anfang gemacht.", "Der Satz gehört noch zum Vorschlag."],
+			],
+			"Wunsch, Grund, Vorschlag: drei Gedanken, drei Absätze.",
+		),
+		place(
+			"boxes",
+			"Was will dieser Satz?",
+			"Sechs Sätze über ein Schulfest. Wer erzählt, wer informiert, wer hat ein Anliegen?",
+			[
+				["tell", "erzählen", "time"],
+				["inform", "informieren", "fact"],
+				["ask", "Anliegen", "subject"],
+			],
+			[
+				["Da ging mitten im Lied das Licht aus.", "tell", "Hier wird es spannend."],
+				["Ich tastete mich an der Wand entlang.", "tell", "Jemand schildert, was er erlebt hat."],
+				["Das Fest beginnt um 15 Uhr in der Aula.", "inform", "Zeit und Ort, sonst nichts."],
+				["Karten kosten zwei Euro.", "inform", "Diese Angabe braucht jeder Gast."],
+				["Könnten wir das Licht vorher prüfen lassen?", "ask", "Hier möchte jemand etwas erreichen."],
+				["Wir bitten um einen zweiten Ausgang, weil es eng war.", "ask", "Achte auf „bitten“ und den Grund mit „weil“."],
+			],
+			"Ein Fest, drei Absichten. An der Absicht erkennst du die Textform.",
+		),
+		tune(
+			"Junas Seitenwerkstatt",
+			"Stell die Seite so ein, dass sie zum Auftrag passt.",
+			[
+				{ id: "h", label: "Überschrift", stops: ["ohne", "mit"] },
+				{ id: "p", label: "Absätze", stops: ["keine", "nach Gedanken", "nach jedem Satz"] },
+				{ id: "l", label: "Liste", stops: ["ohne", "mit"] },
+			],
+			[0, 0, 0],
+			(s) =>
+				`${s[0] ? "Mit" : "Ohne"} Überschrift, ${["alles in einem Block", "nach Gedanken gegliedert", "nach jedem Satz abgehackt"][s[1]]}, ${s[2] ? "mit Liste" : "ohne Liste"}.`,
+			[
+				["Ein Aushang erklärt in vier Schritten, wie man ein Fundstück abholt.", (s) => s[0] === 1 && s[2] === 1 && s[1] !== 2, "Man soll im Vorbeigehen sehen, worum es geht, und die Schritte zählen können."],
+				["Eine spannende Geschichte für die Pausenpost, mit Titel und in Absätzen", (s) => s[0] === 1 && s[1] === 1 && s[2] === 0, "Eine Liste würde die Spannung zerhacken."],
+				["Eine Nachricht an Oma: Wunsch, Grund, Dank. Ein Titel wäre hier komisch.", (s) => s[0] === 0 && s[1] === 1 && s[2] === 0, "Drei Gedanken, aber weder Titel noch Liste."],
+			],
+			"Dreimal eingestellt, dreimal anders: Die Form folgt dem Zweck.",
+			{ picture: pageDesk },
+		),
+	],
+	tips: [
+		"Wer eine Bitte hat, will überzeugen. Was hilft dabei?",
+		"Denk an Junas Brief: Wann fing ein neuer Absatz an?",
+		"Beim Informieren will niemand etwas haben. Es wird nur etwas erklärt.",
+	],
+	slips: [
+		"Ein Krimi unterhält. Die Schulleitung wüsste danach nicht, was du dir wünschst.",
+		"Mit Beleidigungen verärgerst du die Leute, die dir helfen könnten.",
+	],
+	jobs: ["Gliedere den Entwurf in drei Absätze.", "Schreib zwei Anfänge: einen zum Erzählen, einen zum Informieren."],
+	starts: ["Anliegen: …", "Begründung: …", "Vorschlag und Schluss: …"],
+	own: choice(
+		"poster",
+		"„Achtung! Plötzlich stand ich vor einem verschlossenen Tor, und mir wurde ganz kalt …“\nSo beginnt ein Aushang über neue Öffnungszeiten. Was ist das Problem?",
+		"Er erzählt spannend, statt gleich die Zeiten zu nennen.",
+		["Er ist zu höflich für einen Aushang.", "Er hat zu viele Absätze für seinen Inhalt."],
+		"Ein Aushang soll informieren. Wer vorbeigeht, sucht die Uhrzeit und keine Gänsehaut.",
+		"Was sucht jemand, der vor dem Aushang stehen bleibt?",
+	),
+	bonus: [
+		order(
+			"letter",
+			"In diesem Anliegen stehen die Absätze durcheinander. Bring sie in Ordnung.",
+			[
+				"Wir bitten Sie um ein Dach für die Fahrradständer.",
+				"Sobald es regnet, sind nämlich alle Sättel nass.",
+				"Eine einfache Plane würde dagegen schon helfen.",
+				"Vielen Dank, dass Sie unseren Vorschlag prüfen.",
+			],
+			"„Nämlich“ begründet den Wunsch, „dagegen“ greift die nassen Sättel auf, und „unseren Vorschlag“ meint die Plane. So hängt jeder Absatz am vorigen.",
+			"Achte auf „nämlich“ und „dagegen“. Was muss davor schon gesagt sein?",
+		),
+		choice(
+			"mixed",
+			"„Das Freibad öffnet am Samstag. Letztes Jahr bin ich dort ausgerutscht, das war vielleicht peinlich! Der Eintritt kostet drei Euro.“\nDer Text soll informieren. Was tust du?",
+			"Ich streiche den mittleren Satz, denn er erzählt ein Erlebnis.",
+			[
+				"Ich setze nach jedem der drei Sätze einen neuen Absatz.",
+				"Ich streiche den letzten Satz, denn Zahlen stören beim Lesen.",
+				"Ich stelle das Ausrutschen an den Anfang, damit es spannend wird.",
+			],
+			"Öffnung und Eintritt sind Auskünfte. Der Ausrutscher unterhält, hilft aber niemandem bei der Planung. Ein Absatz würde nur verdecken, dass er nicht dazugehört.",
+			"Prüfe jeden Satz: Braucht ihn jemand, der am Samstag schwimmen gehen will?",
 		),
 	],
 };
@@ -642,6 +795,177 @@ const vorgang: StudioLesson = {
 	],
 };
 
+/* ---------- Einen Gegenstand genau beschreiben ---------- */
+const gegenstand: StudioLesson = {
+	id: "d6-gegenstand",
+	picture: lostShelf,
+	explore: {
+		kind: "beats",
+		calls: ["„Sie ist schön!“", "„Grün, aus Metall“", "„Schwarzer Schraubdeckel“", "„Delle unten rechts“"],
+		captions: [
+			"Sechs Flaschen im Fundregal. Eine gehört Aylin. Wie beschreibt sie ihre?",
+			"„Schön“ sind sie alle. Es bleiben sechs.",
+			"Rot und Blau fallen weg, das Glas auch. Es bleiben drei.",
+			"Eine hat einen Bügel statt eines Schraubdeckels. Es bleiben zwei.",
+			"Nur eine hat diese Delle. Gefunden!",
+		],
+	},
+	finalLook: "4",
+	again: "Die Beschreibung der Fundsache noch einmal lesen",
+	headline: "Delle bringt Flasche zurück",
+	hook: "Aylin sucht ihre Trinkflasche. Im Regal stehen sechs. Hilf ihr mit immer genaueren Angaben.",
+	found: "Mit jeder genauen Angabe blieben weniger übrig. Den Ausschlag gab ein kleines Merkmal, das nur ihre Flasche hat.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Beschreiben, nicht loben",
+			text: "„Schön“ kann alles sein. Form, Größe, Material und Farbe sieht man vor sich. Je genauer dein Wort, desto deutlicher das Bild.",
+			chips: [
+				[c("guess", "eine schöne Dose", "Lob")],
+				[c("fact", "eine rechteckige blaue Metalldose", "Merkmale")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Mit den Augen wandern",
+			text: "Beginne mit dem Ganzen. Geh dann einen festen Weg, etwa von außen nach innen. Das besondere Merkmal kommt zum Schluss.",
+			leads: true,
+			chips: [
+				[c("start", "Metalldose, etwa 20 Zentimeter lang", "das Ganze")],
+				[c("middle", "vorn ein Verschluss, innen zwei Fächer", "die Teile")],
+				[c("end", "ein Aufkleber", "das Besondere")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Nur, was man sieht",
+			text: "Vermutungen über den Besitzer gehören nicht hinein. Weißt du etwas nicht, dann lass es weg oder sag, dass es unbekannt ist.",
+			chips: [
+				[c("fact", "Der Name ist unbekannt.", "ehrlich")],
+				[c("guess", "Sie gehört wohl jemandem aus der 5c.", "geraten")],
+			],
+		},
+	],
+	rounds: [
+		spot(
+			"Zeig auf die Stelle",
+			"Tippe in der Zeichnung auf das Teil, das beschrieben wird.",
+			"0",
+			[
+				["lid", 440, 108, "die rechte Seite des Deckels", 46, 120],
+				["star", 248, 106, "die linke Seite des Deckels", 46, 56],
+				["trays", 520, 200, "das Innere", 28, 110],
+				["latch", 400, 255, "der Verschluss", 40, 50],
+				["front", 220, 312, "die Vorderseite", 38, 84],
+			],
+			[
+				["Vorn in der Mitte sitzt ein silberner Klappverschluss.", "latch", "Such etwas Silbernes an der Vorderseite."],
+				["Der Innenraum ist in zwei Fächer geteilt.", "trays", "Schau hinein, nicht darauf."],
+				["Links auf dem Deckel klebt ein kleiner Stern.", "star", "Welche Seite ist von dir aus links?"],
+				["Die Vorderseite ist glatt und blau.", "front", "Dort gibt es weder einen Stern noch ein Fach."],
+			],
+			"„Vorn“, „links“, „innen“: Mit Ortswörtern findet jeder die Stelle.",
+			blueTin,
+		),
+		place(
+			"steps",
+			"Ein Schirm von oben bis unten",
+			"Beschreibe den Schirm in einer festen Ordnung.",
+			[
+				["a", "das Ganze", "start"],
+				["b", "das Dach", "middle"],
+				["c", "der Griff", "middle"],
+				["d", "das Besondere", "end"],
+			],
+			[
+				["Es ist ein langer Stockschirm für Erwachsene.", "a", "Womit weiß man sofort, was für ein Ding es ist?"],
+				["Der Stoff ist gelb mit weißen Punkten.", "b", "Stoff gibt es nur oben am Schirm."],
+				["Unten endet er in einem gebogenen Holzgriff.", "c", "Vom Dach wandert der Blick nach unten."],
+				["In das Holz ist ein kleiner Anker geritzt.", "d", "Das hat wohl kein zweiter Schirm. Und „das Holz“ muss schon bekannt sein."],
+			],
+			"Vom Ganzen zum Anker: Wer das liest, erkennt den Schirm sofort.",
+		),
+		mixer(
+			"Aus Gerede werden Merkmale",
+			"Gefunden wurde ein Schal. Wähle jedes Mal die Angabe, die wirklich hilft.",
+			null,
+			[
+				[
+					"Die Größe:",
+					[
+						["Er ist ziemlich lang.", "Für wen? Ein Maß wäre genauer."],
+						["Er ist etwa zwei Meter lang.", "Das kann man nachmessen.", true],
+						["Er ist so lang wie andere Schals.", "Dann hilft es beim Suchen nicht."],
+					],
+				],
+				[
+					"Die Farbe:",
+					[
+						["Er ist dunkelrot mit drei grauen Streifen.", "Farbe und Muster stehen fest.", true],
+						["Er hat eine komische Farbe.", "Welche denn? „Komisch“ findet jeder etwas anderes."],
+						["Er ist irgendwie rötlich.", "Es geht genauer. Und die Streifen fehlen."],
+					],
+				],
+				[
+					"Das Besondere:",
+					[
+						["Er gehört bestimmt einem Fußballfan.", "Das ist nur vermutet."],
+						["Er hat da so was am Ende.", "Was hat er? Wo genau?"],
+						["An einem Ende fehlen alle Fransen.", "Daran erkennt man genau diesen Schal.", true],
+					],
+				],
+			],
+			"Zwei Meter, dunkelrot mit Streifen, ohne Fransen: Der Schal ist so gut wie zurück.",
+		),
+	],
+	tips: [
+		"Welche Angabe trifft vermutlich nur auf eine einzige Dose zu?",
+		"Der Blick wandert. In welcher Antwort springt er nicht hin und her?",
+		"Eine der beiden Aussagen kann man an der Dose gar nicht sehen.",
+	],
+	slips: [
+		"Wunderschön finden viele ihre Dose. Woran erkennt man genau diese?",
+		"Woher weißt du das? An der Dose steht kein Name.",
+	],
+	jobs: ["Beschreibe die Dose in vier geordneten Sätzen.", "Schreib eine Fundmeldung und erkläre, was fehlt."],
+	starts: ["Die Fundsache ist …", "Vorn hat sie …", "Links auf dem Deckel …"],
+	own: tap(
+		"notice",
+		"Diese Fundanzeige ist noch nicht gut.\nWelche zwei Sätze streichst du?",
+		[
+			"Gefunden wurde eine schwarze Umhängetasche aus Stoff.",
+			"Sie sieht richtig cool aus.",
+			"Auf der Klappe ist ein Kranich gestickt.",
+			"Bestimmt hat sie jemand im Bus getauscht.",
+			"Der Riemen ist mit einem Knoten gekürzt.",
+		],
+		[1, 3],
+		"„Cool“ ist ein Lob, und der Tausch im Bus ist geraten. Material, Kranich und Knoten sind Merkmale, die man sieht.",
+		"Such ein Lob und eine Vermutung.",
+	),
+	bonus: [
+		choice(
+			"claim",
+			"Auf dem Aushang steht nur: „Blaue Metalldose gefunden“. Drei Kinder behaupten, sie gehöre ihnen.\nMit welcher Frage findest du am ehesten heraus, wem sie gehört?",
+			"Was ist an deiner Dose anders als an anderen blauen Dosen?",
+			[
+				"Ist deine Dose aus Metall und auch wirklich blau?",
+				"Wie gut gefällt dir deine Dose auf einer Skala bis zehn?",
+				"Warst du heute in der Nähe des Fundregals?",
+			],
+			"Wer seine Dose kennt, nennt ein besonderes Merkmal, das nicht auf dem Aushang steht. Dass sie blau und aus Metall ist, haben alle drei dort gelesen.",
+			"Welche Antwort könnte nur die richtige Person geben?",
+		),
+		write(
+			"smooth",
+			"„Der Griff ist so glatt wie ein Spiegel.“\nFass den Vergleich in ein einziges Adjektiv: „Der Griff ist …“",
+			["spiegelglatt"],
+			"Aus „glatt wie ein Spiegel“ wird „spiegelglatt“. Genauso entstehen „himmelblau“ und „fingerdick“. Solche Wörter machen eine Beschreibung kurz und genau.",
+			"Setz das Nomen vor das Adjektiv und schreib beides zusammen.",
+		),
+	],
+};
+
 /* ---------- Anliegen ---------- */
 const anliegen: StudioLesson = {
 	id: "d6-anliegen",
@@ -1000,9 +1324,11 @@ const ueberarbeiten: StudioLesson = {
 
 export const SCHREIBEN: StudioLesson[] = [
 	schreibplan,
+	textgestaltung,
 	erzaehlung,
+	gegenstand,
+	anliegen,
 	ereignisbericht,
 	vorgang,
-	anliegen,
 	ueberarbeiten,
 ];

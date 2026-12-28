@@ -1,15 +1,200 @@
 // Funkbrücke: Sprechen und Zuhören.
 import {
+	crossing,
+	deskTalk,
 	doorCase,
 	hallBook,
 	ropeGame,
 	ruleTalk,
 	swapSlide,
+	townMap,
+	TURNS,
 	watchSheet,
 	yardZones,
 } from "../scenes/funkbruecke";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, order, place, spot, talk, tap, write } from "./make";
+import { c, choice, mark, mixer, order, place, spot, talk, tap, tune, write } from "./make";
+
+/* ---------- Gehörtes als Wegskizze sichern ---------- */
+const arms = ["Schultor", "Bücherei", "Park", "Turnhalle"];
+const from = ["vom Schultor", "von der Bücherei", "vom Park", "von der Turnhalle"];
+const into = ["zum Schultor", "zur Bücherei", "zum Park", "zur Turnhalle"];
+const bends = ["links", "geradeaus", "rechts"];
+/** Is this the way from one arm of the crossing to another? */
+const leads = (start: string, end: string) => (s: number[]) =>
+	arms[s[0]] === start && arms[TURNS[s[0]][s[1]]] === end;
+const wegeHoeren: StudioLesson = {
+	id: "d6-wege-hoeren",
+	picture: townMap,
+	explore: {
+		kind: "slide",
+		from: "Schultor",
+		to: "Ziel",
+		label: "Mias Weg durch die Stadt",
+		stops: [
+			"Mia steht am Schultor. Vor ihr plätschert ein Brunnen.",
+			"Geradeaus bis zum Brunnen. Und jetzt?",
+			"Am Brunnen links ab.",
+			"An der Bücherei vorbei. Ist es noch weit?",
+			"Nein! Gleich dahinter liegt rechts die Tür zum Jugendzentrum.",
+		],
+		goal: 4,
+	},
+	finalLook: "4",
+	again: "Die Wegbeschreibung noch einmal lesen",
+	headline: "Mia findet hin, ohne zu suchen",
+	hook: "Mia ist neu hier und sucht das Jugendzentrum. Schieb sie los und merk dir jede Abzweigung.",
+	found: "Start, Richtung, Ort, Ziel: Mehr braucht deine Skizze nicht. Jetzt musst du all das nur noch heraushören.",
+	pieces: [
+		{
+			kind: "listen",
+			title: "Erstes Hören: Wo fängt es an, wo hört es auf?",
+			text: "Eine Computerstimme beschreibt den Weg. Hör nur auf zwei Dinge: den Start und das Ziel.",
+		},
+		{
+			kind: "listen",
+			title: "Zweites Hören: Zeichne mit!",
+			text: "Mal für jede Richtung einen Pfeil und für jeden Ort ein Wort. Eine Angabe brauchst du gar nicht.",
+			cues: [
+				[0, "0"],
+				[1.4, "1"],
+				[3.4, "2"],
+				[4.8, "3"],
+				[6.5, "4"],
+				[10.2, "5"],
+			],
+		},
+		{
+			kind: "text",
+			title: "Lücke? Frag nach!",
+			text: "Fehlt etwas, rate nicht. Frag nach genau dieser Stelle, dann kann die andere Person sie füllen.",
+			chips: [
+				[c("fact", "Brunnen → links", "gehört")],
+				[c("time", "Meinst du links aus meiner Sicht?", "nachgefragt")],
+				[c("guess", "Wird schon rechts sein.", "geraten")],
+			],
+		},
+	],
+	rounds: [
+		spot(
+			"Hast du gut zugehört?",
+			"Tippe im Plan auf den Ort, der gemeint ist.",
+			"0",
+			[
+				["gate", 600, 366, "das Schultor", 36],
+				["well", 600, 256, "der Brunnen", 40],
+				["books", 422, 134, "die Bücherei", 74, 98],
+				["youth", 158, 134, "das Jugendzentrum", 76, 150],
+				["park", 728, 180, "die Baustelle am Park", 62, 66],
+			],
+			[
+				["Hier beginnt der Weg.", "gate", "Wie hieß der erste Satz der Stimme?"],
+				["Hier wechselst du die Richtung.", "well", "Bis dorthin ging es geradeaus."],
+				["Daran gehst du nur vorbei.", "books", "Du gehst nicht hinein. Das Ziel liegt direkt dahinter."],
+				["Diesen Ort lässt du in der Skizze weg.", "park", "Welche Stelle „betrifft diesen Weg nicht“?"],
+			],
+			"Start, Abzweigung, Merkpunkt, und eine Angabe zum Weglassen: Deine Ohren funktionieren.",
+		),
+		tune(
+			"Links ist nicht immer links",
+			"Du siehst Mia von oben. Ihr linker Handschuh ist rot. Schick sie auf dem Plan zum Ziel.",
+			[
+				{ id: "f", label: "Mia kommt", stops: from },
+				{ id: "g", label: "und geht", stops: bends },
+			],
+			[0, 1],
+			(s) => `Mia kommt ${from[s[0]]}, geht ${bends[s[1]]} und kommt ${into[TURNS[s[0]][s[1]]]}.`,
+			[
+				["Vom Schultor zur Bücherei", leads("Schultor", "Bücherei"), "Stell den Start ein und schau auf den roten Handschuh."],
+				["Von der Turnhalle zur Bücherei", leads("Turnhalle", "Bücherei"), "Jetzt schaut Mia nach unten. Welcher Handschuh zeigt zur Bücherei?"],
+				["Vom Park zum Schultor", leads("Park", "Schultor"), "Mia schaut zur Bücherei. Auf welcher Seite liegt das Schultor?"],
+			],
+			"Zweimal zur Bücherei: erst links, dann rechts! Es kommt darauf an, wohin Mia gerade schaut.",
+			{ picture: crossing },
+		),
+		talk(
+			"Opa erklärt den Weg zum Eis",
+			"Du bist Mia. Opa beschreibt dir den Weg zur Eisdiele. Frag nach, sobald etwas fehlt.",
+			"opa",
+			"mia",
+			[
+				[
+					"Geh einfach die Straße runter, und dann musst du links.",
+					[
+						["Wo genau biege ich links ab?", "Du fragst nach der Stelle, die fehlt.", true],
+						["Links, alles klar!", "Links gibt es viele Straßen. Welche meint Opa?"],
+						["Welche Sorten haben die denn?", "Erst musst du hinkommen."],
+					],
+				],
+				[
+					"Ach so, an der Ampel. Dann siehst du die Eisdiele gleich.",
+					[
+						["Ich finde sie bestimmt.", "Vielleicht. Eine kurze Frage spart dir das Suchen."],
+						["Auf welcher Straßenseite ist sie?", "Damit weißt du, wohin du schauen musst.", true],
+						["Warum steht dort eine Ampel?", "Das hilft dir nicht auf dem Weg."],
+					],
+				],
+				[
+					"Auf der rechten Seite, neben der Post.",
+					[
+						["Danke, bis später!", "Eine letzte Probe fehlt noch: Hast du alles richtig verstanden?"],
+						["Und wo ist die Post von gestern?", "Opa meint ein Gebäude, keinen Brief."],
+						["Also: an der Ampel links, dann rechts neben der Post?", "Wer wiederholt, merkt sofort, ob alles stimmt.", true],
+					],
+				],
+			],
+			"Genau so! Und bring mir eine Kugel Zitrone mit.",
+			"Zwei gezielte Fragen, einmal wiederholt: So kommt das Eis nicht zu spät.",
+		),
+	],
+	tips: [
+		"Such die Frage, auf die „links“ oder „rechts“ die Antwort wäre.",
+		"Folge der Stimme Wort für Wort. Welche Notiz geht denselben Weg?",
+		"Du hast eben Mia von oben gesehen. Wovon hing links ab?",
+	],
+	slips: [
+		"Das ist geraten. Vielleicht landest du am Park statt am Ziel.",
+		"Eine echte Frage, aber sie bringt dich am Brunnen nicht weiter.",
+	],
+	jobs: ["Zeichne den Weg mit Pfeilen und beschreib ihn.", "Schick ein neues Kind vom Brunnen aus richtig los."],
+	starts: ["Vom Schultor aus …", "Am Brunnen …", "Direkt dahinter …"],
+	own: tap(
+		"extra",
+		"Du zeichnest den Weg zum Freibad mit.\nWelche zwei Angaben kommen nicht in die Skizze?",
+		[
+			"Geh am Kiosk vorbei",
+			"und dann rechts.",
+			"Der Kiosk hat heute zu.",
+			"Hinter der Brücke",
+			"liegt links das Freibad.",
+			"Dort gibt es gute Pommes.",
+		],
+		[2, 5],
+		"Kiosk, Brücke und Freibad sind Orte auf dem Weg. Ob der Kiosk offen ist und was die Pommes taugen, ändert den Weg nicht.",
+		"Frag bei jedem Stück: Laufe ich ohne diese Angabe falsch?",
+	),
+	bonus: [
+		choice(
+			"back",
+			"Mia geht vom Jugendzentrum denselben Weg zurück zum Schultor. Was tut sie am Brunnen?",
+			"Sie geht rechts, denn sie kommt jetzt aus der anderen Richtung.",
+			[
+				"Sie geht links, denn am Brunnen ging es auch vorhin links.",
+				"Sie geht geradeaus, denn das Schultor liegt hinter dem Brunnen.",
+				"Sie geht links, denn die Bücherei steht noch am selben Platz.",
+			],
+			"Auf dem Hinweg kam Mia vom Schultor und bog links ab. Zurück kommt sie von der Bücherei. Das Schultor liegt nun auf ihrer rechten Seite.",
+			"Dreh den Plan in Gedanken so, dass du von der Bücherei zum Brunnen schaust.",
+		),
+		write(
+			"third",
+			"„Vom Bahnhof bis zur Kirche, dort nach rechts. Dann nimmst du die zweite Straße links. Nein, Moment, die zweite ist gesperrt: also die dritte!“\nIn die wievielte Straße biegst du links ein? Schreib nur dieses eine Wort.",
+			["dritte", "die dritte", "in die dritte", "die 3.", "3."],
+			"Beim Sprechen verbessern sich Leute oft. Dann gilt die letzte Angabe: die dritte Straße. Wer zu früh aufhört zu lauschen, steht vor der Sperre.",
+			"Achte auf „Nein, Moment“. Was gilt danach?",
+		),
+	],
+};
 
 /* ---------- Einen Hörbericht ordnen ---------- */
 const hoerbericht: StudioLesson = {
@@ -1008,11 +1193,194 @@ const szenisch: StudioLesson = {
 	],
 };
 
+/* ---------- Mit Fragen Zusammenhänge erschließen ---------- */
+const interview: StudioLesson = {
+	id: "d6-interview",
+	picture: deskTalk,
+	explore: {
+		kind: "choose",
+		options: [
+			{ text: "„Wie läuft die Ausleihe ab?“", say: "„In der Pause wählen Kinder ein Buch und melden es am Tisch an.“" },
+			{ text: "„Warum gibt es eine Schlange?“", say: "„Viele kommen erst kurz vor dem Klingeln.“" },
+			{ text: "„Was folgt daraus?“", say: "„Manche schaffen die Ausleihe dann nicht mehr.“" },
+			{ text: "„Die Pause ist doch viel zu kurz?“", say: "Frau Kaya nickt nur. Hat sie das wirklich so gemeint?" },
+		],
+	},
+	finalLook: "2",
+	again: "Das Interview noch einmal lesen",
+	headline: "Drei Fragen erklären die Schlange",
+	hook: "Deniz hat ein Mikrofon und vier Fragen. Welche bringt etwas Neues ans Licht? Probiere alle aus.",
+	found: "Drei Fragen holen Ablauf, Grund und Folge hervor. Die vierte legt Frau Kaya die Antwort in den Mund.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Ablauf, Ursache, Folge",
+			text: "Drei Fragen reichen, um eine Sache zu verstehen: Wie geht es? Warum ist es so? Was kommt dabei heraus?",
+			leads: true,
+			chips: [
+				[c("start", "Wie läuft es ab?", "Ablauf")],
+				[c("middle", "Wodurch entsteht das?", "Ursache")],
+				[c("end", "Was folgt daraus?", "Folge")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Drei Sorten Fragen",
+			text: "Offene Fragen lassen erzählen, geschlossene klären etwas Kurzes. Eine Suggestivfrage verrät schon, was du hören willst. Lass sie weg.",
+			chips: [
+				[c("fact", "Was machst du in der Pause?", "offen")],
+				[c("time", "Bist du in der 6b?", "geschlossen")],
+				[c("guess", "Dir ist doch auch langweilig?", "suggestiv")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Fair fragen, genau notieren",
+			text: "Sag, wofür du fragst, und frag, ob die Person einverstanden ist. Schreib auf, was sie gesagt hat, und nicht, was du dir dazu denkst.",
+			chips: [
+				[c("fact", "„Viele kommen kurz vor dem Klingeln.“", "gesagt")],
+				[c("guess", "Die trödeln alle.", "Deutung")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Fragen-Sortierer",
+			"Offen, geschlossen oder suggestiv? Ordne die Fragen.",
+			[
+				["open", "offen", "fact"],
+				["closed", "geschlossen", "time"],
+				["push", "suggestiv", "guess"],
+			],
+			[
+				["Wie verbringst du den Nachmittag?", "open", "Hier kann jemand lange erzählen."],
+				["Was ärgert dich im Schulbus?", "open", "Darauf reicht kein Ja oder Nein."],
+				["Hast du ein Fahrrad?", "closed", "Ja oder nein: Mehr will die Frage nicht wissen."],
+				["Wann beginnt die Probe?", "closed", "Eine Uhrzeit genügt als Antwort."],
+				["Du magst doch bestimmt auch Hunde?", "push", "Achte auf „doch bestimmt“. Welche Antwort wird erwartet?"],
+				["Findest du nicht auch, dass es hier zieht?", "push", "„Nicht auch“ schiebt dich zu einem Ja."],
+			],
+			"„Doch“, „bestimmt“, „nicht auch“: An solchen Wörtern erkennst du die Schubser.",
+		),
+		talk(
+			"Der neue Trinkbrunnen",
+			"Du bist Deniz. Befrag die Hausmeisterin für die Pausenpost: erst Ablauf, dann Ursache, dann Folge.",
+			"care",
+			"deniz",
+			[
+				[
+					"Schieß los, ich habe fünf Minuten Zeit.",
+					[
+						["Der Brunnen ist doch super, oder?", "So legst du ihr die Antwort in den Mund."],
+						["Wie funktioniert der neue Brunnen?", "Damit fragst du nach dem Ablauf.", true],
+						["Ist er blau?", "Das siehst du selbst. Was weiß nur sie?"],
+					],
+				],
+				[
+					"Hebel drücken, dann läuft kaltes Wasser. Nur am Montag bleibt er bis zur Pause aus.",
+					[
+						["Montage sind schrecklich, stimmt’s?", "Das ist deine Meinung. Du willst etwas erfahren."],
+						["Danke. Wie lange arbeiten Sie schon hier?", "Gerade wurde es spannend. Bleib beim Montag!"],
+						["Wodurch kommt das?", "Kurz und genau: Du fragst nach der Ursache.", true],
+					],
+				],
+				[
+					"Das Wasser steht über das Wochenende in der Leitung. Ich spüle sie am Montag erst durch.",
+					[
+						["Welche Folgen hat das für die Kinder?", "Jetzt fehlt nur noch, was daraus folgt.", true],
+						["Also ist der Brunnen dauernd kaputt?", "Das hat sie nicht gesagt."],
+						["Haben Sie das Spülen etwa vergessen?", "Das ist ein Vorwurf. Sie hat gerade das Gegenteil erklärt."],
+					],
+				],
+			],
+			"Am Montag bringen sie besser eine volle Flasche mit. Schreib das ruhig in die Zeitung!",
+			"Ablauf, Ursache, Folge: Dein Artikel ist so gut wie fertig.",
+		),
+		mixer(
+			"Drei Schubser werden fair",
+			"Such zu jeder Suggestivfrage eine neutrale Fassung.",
+			null,
+			[
+				[
+					"„Du liest doch gern?“ wird zu:",
+					[
+						["„Was liest du zurzeit?“", "Diese Frage setzt voraus, dass die Person gerade etwas liest."],
+						["„Welche Rolle spielt Lesen für dich?“", "Viel, wenig, gar keine: Jede Antwort ist möglich.", true],
+						["„Liest du etwa nicht gern?“", "„Etwa nicht“ schubst genauso, nur in die andere Richtung."],
+					],
+				],
+				[
+					"„Der Test war doch viel zu schwer?“ wird zu:",
+					[
+						["„Wie schwer fandest du den Test?“", "Von ganz leicht bis ganz schwer passt jede Antwort.", true],
+						["„Warum war der Test zu schwer?“", "Hier steht „zu schwer“ schon fest."],
+						["„War der Test unfair?“", "Jetzt bringst du ein neues Urteil hinein."],
+					],
+				],
+				[
+					"„Du kommst sicher auch zum Fest?“ wird zu:",
+					[
+						["„Du kommst nicht zum Fest?“", "Das klingt nach einem Vorwurf."],
+						["„Alle kommen zum Fest, du auch?“", "Mit „alle“ machst du Druck."],
+						["„Was hast du am Tag des Festes vor?“", "Niemand muss sich rechtfertigen.", true],
+					],
+				],
+			],
+			"Dreimal ohne Druck gefragt. Jetzt kannst du den Antworten trauen.",
+		),
+	],
+	tips: [
+		"Auf welche Frage könnte jemand ganz verschieden antworten?",
+		"Wer sind „alle“? Und woher weiß man das?",
+		"Frag nach dem Wort, das du nicht verstanden hast.",
+	],
+	slips: [
+		"„Nicht auch“ schiebt die andere Person in eine Richtung.",
+		"„Doch sicher“ verrät, welche Antwort du dir wünschst.",
+	],
+	jobs: ["Entwirf drei Fragen: Ablauf, Ursache, Folge.", "Fass das Interview zusammen und frag noch einmal nach."],
+	starts: ["Wie läuft … ab?", "Wodurch entsteht …?", "Welche Folgen hat …?"],
+	own: tap(
+		"effect",
+		"Tippe die zwei Fragen an, die nach einer Folge fragen.",
+		[
+			"Was passiert, wenn ein Buch zu spät zurückkommt?",
+			"Wo stehen die Comics?",
+			"Wozu führt das Gedränge am Tisch?",
+			"Wer darf hier ausleihen?",
+			"Woher kommen die neuen Bücher?",
+		],
+		[0, 2],
+		"„Was passiert, wenn …“ und „Wozu führt …“ fragen nach dem, was danach kommt. Die anderen fragen nach Ort, Personen und Herkunft.",
+		"Eine Folge kommt zeitlich danach. Welche Fragen blicken nach vorn?",
+	),
+	bonus: [
+		choice(
+			"hidden",
+			"Alle vier Fragen beginnen mit einem W-Wort. Eine schubst trotzdem. Welche?",
+			"Warum ist es in der Mensa immer so laut?",
+			["Wie erlebst du die Mittagspause?", "Was isst du in der Mensa am liebsten?", "Wann gehst du in die Mensa?"],
+			"„Warum ist es immer so laut?“ tut so, als stünde der Lärm schon fest. Wer die Mensa ruhig findet, kann darauf kaum antworten. Ein W-Wort allein macht eine Frage nicht neutral.",
+			"Welche Frage behauptet nebenbei etwas, das vielleicht gar nicht stimmt?",
+		),
+		write(
+			"neutral",
+			"„Findest du nicht auch, dass unser Schulhof langweilig ist?“\nMach daraus eine neutrale Frage. Beginne mit „Wie findest“.",
+			["Wie findest du unseren Schulhof?", "Wie findest du den Schulhof?"],
+			"„Wie findest du unseren Schulhof?“ lässt jede Antwort zu. „Nicht auch“ und „langweilig“ mussten weg.",
+			"Streich das Urteil und alles, was schubst. Was bleibt übrig?",
+		),
+	],
+};
+
 export const SPRECHEN: StudioLesson[] = [
+	wegeHoeren,
 	hoerbericht,
 	feedback,
-	vorlesen,
 	kurzvortrag,
+	vorlesen,
 	gespraech,
+	interview,
 	szenisch,
 ];

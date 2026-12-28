@@ -3,12 +3,8 @@ import { figure } from "../people";
 import { at, type Picture, since, when } from "./picture";
 import {
 	arrow,
-	bike,
 	book,
-	bubble,
 	indoor,
-	lines,
-	night,
 	outdoor,
 	sheet,
 	table,
@@ -96,4 +92,44 @@ export const toolWall: Picture = {
 	${when("1", `<circle cx="150" cy="90" r="66" fill="none" stroke="#ffd166" stroke-width="9"/>${at(210, 240, sign("Korb", 200, "#fffdf6", "#2a2430", 60, 100))}<path d="M316 240H436" stroke="#d9a860" stroke-width="10" stroke-dasharray="20 12"/>${at(560, 240, sign(`Kör<tspan fill="#c2452f">b</tspan>e`, 250, "#d9e8f6", "#2a2430", 60, 100))}${at(400, 366, text("verlängern", 44))}`, "drop-in")}
 	${when("2", `<circle cx="404" cy="84" r="66" fill="none" stroke="#ffd166" stroke-width="9"/>${at(200, 240, sign(`B<tspan fill="#c2452f">au</tspan>m`, 220, "#d9e8f6", "#2a2430", 60, 100))}${at(366, 300, tree("#7fc46a"), 0.62)}${arrow(430, 240, 484, 240, "#fff3cf", 10)}${at(626, 240, sign(`B<tspan fill="#c2452f">äu</tspan>me`, 260, "#fffdf6", "#2a2430", 60, 100))}${at(400, 366, text("ableiten", 44))}`, "drop-in")}
 	${when("3", `<circle cx="650" cy="78" r="70" fill="none" stroke="#ffd166" stroke-width="9"/>${at(400, 240, sign(`das M<tspan fill="#c2452f">oo</tspan>s`, 340, "#fffdf6", "#2a2430", 50, 100))}${at(400, 366, text("nachschlagen und merken", 44))}`, "drop-in")}`,
+};
+
+/* ---------- s-Laute: Gießen durch die Zeit ---------- */
+const can = '<path d="M-34-40H30V28H-34Z" fill="#3f8fc4"/><path d="M30-6L78-36 86-26 30 22Z" fill="#3f8fc4"/><path d="M74-46L96-30" stroke="#2d6d99" stroke-width="10" stroke-linecap="round"/><path d="M-34-30C-72-34-72 20-34 16" fill="none" stroke="#2d6d99" stroke-width="9"/>';
+const pot = (grown: number) =>
+	`<path d="M0-60V${-90 - grown * 44}" stroke="#3f8f4f" stroke-width="9"/>${Array.from({ length: grown + 1 }, (_, i) => `<path d="M0 ${-84 - i * 38}C-40 ${-110 - i * 38}-56 ${-96 - i * 38}-60 ${-78 - i * 38}-34 ${-68 - i * 38}-14 ${-72 - i * 38} 0 ${-84 - i * 38}ZM0 ${-98 - i * 38}C40 ${-124 - i * 38} 56 ${-110 - i * 38} 60 ${-92 - i * 38} 34 ${-82 - i * 38} 14 ${-86 - i * 38} 0 ${-98 - i * 38}Z" fill="#5da55f"/>`).join("")}<path d="M-46-62H46L34 0H-34Z" fill="#c9683e"/><path d="M-52-68H52V-50H-52Z" fill="#b0562f"/>`;
+/** The word with its vowel marked: a long bar or a short dot below. */
+const vowel = (w: number, art: string, mark: string) => at(500, 88, sheet(w, 126, `${at(0, -16, art)}${mark}`, "#fffdf6"));
+const long = (x: number, w: number) => `<path d="M${x - w / 2} 38h${w}" stroke="#2f6db5" stroke-width="10" stroke-linecap="round"/>`;
+const short = (x: number) => `<circle cx="${x}" cy="38" r="9" fill="#c2452f"/>`;
+export const wateringTime: Picture = {
+	label: "Leila und eine Topfpflanze auf dem Deck, darüber das Verb gießen in verschiedenen Formen",
+	art: `${outdoor("#a9d6ec", "#eef8ea")}${water(286)}<path d="M0 340H800V400H0Z" fill="#a9744a"/><path d="M0 346H800" stroke="#fff" stroke-width="5" opacity=".3"/>
+	${when("0", `${at(260, 388, figure("leila", { mood: "happy", glance: 5, right: [48, -108, 78, -124], holds: at(104, -116, can, 0.8, 18) }))}${at(520, 388, pot(0))}<path d="M440 276Q470 292 478 318M452 268Q490 284 500 312" fill="none" stroke="#3f8fc4" stroke-width="7" stroke-dasharray="4 14" stroke-linecap="round"/>${vowel(400, text("sie gießt", 60), long(20, 46))}`)}
+	${when("1", `${at(260, 388, figure("leila", { mood: "think", glance: 5 }))}${at(350, 380, can, 0.8)}${at(520, 388, pot(1))}${vowel(400, text("sie goss", 60), short(22))}`, "drop-in")}
+	${when("2", `${at(260, 388, figure("leila", { mood: "happy", glance: 5, left: [-46, -124, -58, -168], right: [46, -124, 58, -168] }))}${at(520, 388, pot(2))}${vowel(560, text("sie hat gegossen", 56), short(96))}`, "drop-in")}`,
+};
+
+/* ---------- Wörterbuch: der Fuchs im Taxi ---------- */
+export const foxTaxi: Picture = {
+	label: "Ein Fuchs sitzt am Steuer eines gelben Taxis und hält einen Keks aus dem Fenster",
+	art: `${outdoor("#bfe3f0", "#f3f6dc", "#a3d08c", "#8b93a7")}
+	<path d="M0 340H800V400H0Z" fill="#6c7484"/><path d="M20 372H780" stroke="#fff" stroke-width="6" stroke-dasharray="40 30"/>
+	<path d="M250 210L306 108H560L640 210Z" fill="#f2b632"/><path d="M120 330V244Q122 212 160 208H690Q726 212 730 250V330Z" fill="#f2b632"/><path d="M272 206L318 124H420V206Z" fill="#dff1fb"/><path d="M438 206V124H550L614 206Z" fill="#dff1fb"/>
+	<path d="M120 300H730V330H120Z" fill="#d99a1e"/><path d="M150 262H700" stroke="#22252e" stroke-width="16" stroke-dasharray="16 16"/>
+	<circle cx="236" cy="336" r="44" fill="#22252e"/><circle cx="236" cy="336" r="18" fill="#c9d3dc"/><circle cx="610" cy="336" r="44" fill="#22252e"/><circle cx="610" cy="336" r="18" fill="#c9d3dc"/><path d="M120 244H142V270H120Z" fill="#fff3b8"/>
+	<g transform="translate(424 268)"><path d="M-66-92L-66-122-44-102ZM-34-100L-16-122-18-88Z" fill="#c2602a"/><path d="M-72-92C-60-108-28-108-18-88-18-70-26-62-34-62H-56C-70-62-78-78-72-92Z" fill="#e07a3a"/><path d="M-88-66C-72-74-56-72-42-66-50-60-74-58-88-66Z" fill="#fff"/><circle cx="-88" cy="-68" r="6" fill="#2a2024"/><circle cx="-54" cy="-86" r="5" fill="#2a2024"/></g>
+	<path d="M338 210Q300 206 262 178" fill="none" stroke="#e07a3a" stroke-width="16" stroke-linecap="round"/><circle cx="236" cy="162" r="32" fill="#d9a05a"/><g fill="#6b4630"><circle cx="226" cy="152" r="5"/><circle cx="246" cy="158" r="5"/><circle cx="232" cy="172" r="5"/></g>
+	${at(434, 76, sheet(150, 58, text("TAXI", 40), "#fffdf6"))}<path d="M700 330V120" stroke="#6b4630" stroke-width="10"/>
+	${at(672, 96, sheet(230, 66, text("unterwegs", 38), "#d9e8f6"))}
+	${when("fox", '<ellipse cx="376" cy="186" rx="62" ry="52" fill="none" stroke="#c2452f" stroke-width="9"/>')}${when("taxi", '<rect x="346" y="38" width="176" height="78" rx="24" fill="none" stroke="#c2452f" stroke-width="9"/>')}${when("cookie", '<circle cx="236" cy="162" r="46" fill="none" stroke="#c2452f" stroke-width="9"/>')}${when("sign", '<rect x="546" y="54" width="246" height="86" rx="24" fill="none" stroke="#c2452f" stroke-width="9"/>')}
+	${when("fox", at(376, 262, sheet(110, 60, text("chs", 42, "#a33524"))), "drop-in")}${when("taxi", at(306, 60, sheet(60, 60, text("x", 46, "#a33524"))), "drop-in")}${when("cookie", at(150, 120, sheet(84, 60, text("ks", 42, "#a33524"))), "drop-in")}${when("sign", at(746, 176, sheet(84, 60, text("gs", 42, "#a33524"))), "drop-in")}`,
+};
+/** The two words that head a double page of a dictionary. */
+const heads = [["Qualle", "Quark"], ["Quarz", "Quelle"], ["quer", "Quitte"], ["Quiz", "Quote"]];
+export const pageHeads: Picture = {
+	label: "Eine aufgeschlagene Doppelseite im Wörterbuch, oben links und oben rechts steht je ein Leitwort",
+	art: `<rect width="800" height="400" fill="#c99a6b"/><path d="M60 40Q230 10 400 46Q570 10 740 40V372Q570 344 400 380Q230 344 60 372Z" fill="#fffdf6"/><path d="M400 46V380" stroke="#c9c3d6" stroke-width="7"/>
+	<g stroke="#c9c3d6" stroke-width="8" stroke-linecap="round">${[0, 1, 2, 3, 4, 5].map((i) => `<path d="M100 ${156 + i * 33}H${[340, 300, 350, 320, 344, 280][i]}M452 ${156 + i * 33}H${[690, 700, 640, 696, 660, 620][i]}"/>`).join("")}</g>
+	${heads.map(([a, b], i) => when(`p${i}`, `${at(200, 88, text(a, 52, "#1f3a56"))}${at(600, 88, text(b, 52, "#1f3a56"))}`)).join("")}<path d="M100 122H350M450 122H700" stroke="#1f3a56" stroke-width="5"/>`,
 };

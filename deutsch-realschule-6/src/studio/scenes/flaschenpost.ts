@@ -5,9 +5,7 @@ import {
 	arrow,
 	board,
 	book,
-	bubble,
 	clock,
-	cloud,
 	cross,
 	door,
 	envelope,
@@ -18,12 +16,13 @@ import {
 	outdoor,
 	pencil,
 	sheet,
+	shine,
+	star,
+	sun,
 	table,
 	text,
 	thought,
-	tick,
 	tree,
-
 } from "./props";
 
 /* ---------- Schreibplan: die Ideenwand ---------- */
@@ -116,3 +115,55 @@ export const textLens: Picture = {
 	${when("0", at(690, 300, pencil(200), 1, -24))}${when("1", at(470, 312, glass, 0.8), "drop-in")}${when("2", at(712, 176, glass, 0.8), "drop-in")}${when("3", at(730, 110, glass, 0.8), "drop-in")}`,
 };
 
+
+/* ---------- Textform: eine Schaukel, drei Texte ---------- */
+const swingFrame = '<path d="M-96 0L-64-196M-32 0L-64-196M96 0L64-196M32 0L64-196" stroke="#8a5a34" stroke-width="13" stroke-linecap="round"/><path d="M-78-196H78" stroke="#a9744a" stroke-width="16" stroke-linecap="round"/><path d="M-24-190V-58" stroke="#54606f" stroke-width="5"/><path d="M24-190V-128" stroke="#54606f" stroke-width="5"/><path d="M-34-58L30-22" stroke="#c9553d" stroke-width="13" stroke-linecap="round"/>';
+const reader6 = (who: "lio" | "eva" | "wart", mood: "happy" | "sing" | "think") =>
+	at(720, 388, figure(who, { mood, glance: -5, left: [-44, -100, -58, -84] }));
+export const brokenSwing: Picture = {
+	label: "Juna steht mit Stift und leerem Blatt neben einer gerissenen Schaukel",
+	art: `${outdoor("#bfe3f0", "#f3f6dc", "#a3d08c", "#8fc07a")}${sun(48, 50, 24)}${at(134, 376, swingFrame, 1.1)}
+	${at(280, 388, figure("juna", { mood: "think", glance: 5, right: [48, -106, 66, -128], holds: at(78, -140, pencil(56), 1, 130) }))}
+	${at(516, 150, sheet(356, 226))}${when("0", at(516, 150, text("?", 130, "#c9c3d6")))}
+	${when("1", `${at(516, 92, text("Knack!", 56, "#c2452f"))}${at(516, 158, text("Ich flog", 44))}${at(516, 212, text("durch die Luft …", 38))}${reader6("lio", "sing")}`, "drop-in")}
+	${when("2", `${at(516, 88, text("Schaukel", 48, "#2f6db5"))}${at(516, 146, text("gesperrt", 44))}${at(516, 206, text("bis Montag", 42))}${reader6("eva", "think")}`, "drop-in")}
+	${when("3", `${at(516, 88, text("Sehr geehrter", 40))}${at(516, 140, text("Herr Lang,", 40))}${at(516, 206, text("bitte helfen Sie", 38, "#24693a"))}${reader6("wart", "happy")}`, "drop-in")}`,
+};
+/** A page that is laid out: h = heading, p = paragraphs, l = list. */
+const row = (y: number, w: number) => `<path d="M0 ${y}h${w}" stroke="#8b93a7" stroke-width="8" stroke-linecap="round"/>`;
+const rows = (from: number, n: number, gap: number, last = 0.6) =>
+	Array.from({ length: n }, (_, i) => row(from + i * gap, i === n - 1 ? 320 * last : 320)).join("");
+export const pageDesk: Picture = {
+	label: "Eine Seite, deren Aufbau man einstellen kann",
+	art: `<rect width="800" height="400" fill="#cfe0ea"/>${at(150, 392, figure("juna", { mood: "happy", glance: 5, right: [48, -110, 78, -126] }))}${at(500, 200, sheet(420, 372))}
+	<g transform="translate(340 0)">${when("h1", `<rect y="36" width="250" height="26" rx="6" fill="#c2452f"/>`)}
+	${when("p0+l0", rows(98, 10, 27))}${when("p1+l0", `${rows(98, 3, 26)}${rows(206, 3, 26, 0.8)}${rows(314, 2, 26)}`)}${when("p2+l0", [98, 162, 226, 290, 354].map((y) => row(y, 270)).join(""))}
+	${when("p0+l1 p1+l1 p2+l1", `${[0, 1, 2, 3].map((i) => `<circle cx="16" cy="${150 + i * 44}" r="12" fill="#2f6db5"/>${at(48, 150 + i * 44, row(0, [230, 260, 200, 240][i]))}`).join("")}`)}${when("p0+l1", `${rows(98, 1, 26, 1)}${rows(326, 1, 26, 0.7)}`)}${when("p1+l1", `${rows(92, 1, 26, 1)}${rows(348, 1, 26, 0.7)}`)}${when("p2+l1", `${rows(92, 1, 26, 0.6)}${rows(348, 1, 26, 0.4)}`)}</g>`,
+};
+
+/* ---------- Gegenstand: sechs Flaschen im Fundregal ---------- */
+const bottle = (colour: string, lid: "screw" | "loop", kind: "metal" | "glass", dent = false) =>
+	`<path d="M-24-96C-32-86-34-78-34-66V-10Q-34 0-24 0H24Q34 0 34-10V-66C34-78 32-86 24-96Z" fill="${colour}" ${kind === "glass" ? 'opacity=".55"' : ""}/>${kind === "metal" ? '<path d="M-22-74V-16" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".45"/>' : '<path d="M-28-46H28V-8H-28Z" fill="#6fb7d6" opacity=".7"/>'}${lid === "screw" ? '<rect x="-20" y="-116" width="40" height="22" rx="4" fill="#22252e"/><path d="M-10-114v18M0-114v18M10-114v18" stroke="#54606f" stroke-width="3"/>' : '<path d="M-14-96V-108H14V-96" fill="#c9d3dc"/><path d="M-16-108C-16-136 16-136 16-108" fill="none" stroke="#c9d3dc" stroke-width="8"/>'}${dent ? '<path d="M12-20Q22-32 33-26V-12Q22-6 12-20Z" fill="#000" opacity=".38"/>' : ""}`;
+/** Fades from this beat on, when the description no longer fits. */
+const leaves = (beat: number, x: number, y: number, art: string) => {
+	const stays = Array.from({ length: beat }, (_, i) => i).join(" ");
+	return at(x, y, `${when(stays, art)}${since(beat, `<g opacity=".16">${art}</g>`)}`, 1.06);
+};
+export const lostShelf: Picture = {
+	label: "Aylin steht vor einem Regal mit sechs Trinkflaschen, daneben die Hausmeisterin",
+	art: `${indoor("#e8e0d0", "#a9744a")}<rect x="232" y="22" width="400" height="330" rx="8" fill="#7a4d2c"/><path d="M246 36H618V184H246ZM246 198H618V338H246Z" fill="#5c3a22"/>
+	${when("4", at(430, 126, shine(94)))}${leaves(2, 308, 180, bottle("#d2423a", "screw", "metal"))}${at(430, 180, bottle("#4c9a5b", "screw", "metal", true), 1.06)}${leaves(3, 552, 180, bottle("#4c9a5b", "loop", "metal"))}
+	${leaves(2, 308, 334, bottle("#4c9a5b", "screw", "glass"))}${leaves(4, 430, 334, bottle("#4c9a5b", "screw", "metal"))}${leaves(2, 552, 334, bottle("#3f7fc4", "loop", "metal"))}
+	${at(116, 388, `${when("0 1", figure("aylin", { mood: "worried", glance: 5 }))}${when("2 3", figure("aylin", { mood: "think", glance: 5, right: [48, -110, 78, -132] }))}${when("4", figure("aylin", { mood: "happy", glance: 5, left: [-46, -124, -58, -168], right: [46, -124, 58, -168] }))}`)}
+	${at(712, 388, `${when("0 1 2 3", figure("care", { mood: "think", glance: -5 }))}${when("4", figure("care", { mood: "happy", glance: -5, left: [-46, -112, -74, -138] }))}`)}
+	${when("1", at(400, 200, text("?", 200, "#fff6e2")), "drop-in")}`,
+};
+/** The tin from the lost-property box, opened: lid behind, latch in front. */
+export const blueTin: Picture = {
+	label: "Eine geöffnete blaue Metalldose: hinten der Deckel, innen zwei Teile, vorn ein Verschluss",
+	art: `<rect width="800" height="400" fill="#efe2c8"/><path d="M0 330H800V400H0Z" fill="#c99a6b"/>
+	<path d="M176 30H624Q640 30 640 46V166H160V46Q160 30 176 30Z" fill="#2f6db5"/><path d="M182 50H618V166H182Z" fill="#3f82cf"/>${at(248, 106, star(34, "#ffd166"))}
+	<path d="M160 166H640L676 232H124Z" fill="#24558f"/><path d="M178 176H394V224H152ZM406 176H622L648 224H406Z" fill="#dfe9f3"/>
+	<path d="M124 232H676V352Q676 364 664 364H136Q124 364 124 352Z" fill="#2f6db5"/><path d="M124 232H676V246H124Z" fill="#5a98dc"/><path d="M150 272H650" stroke="#fff" stroke-width="5" opacity=".25"/>
+	<rect x="358" y="222" width="84" height="66" rx="9" fill="#d5dce4" stroke="#9aa6b4" stroke-width="5"/><path d="M378 268H422" stroke="#9aa6b4" stroke-width="8" stroke-linecap="round"/>`,
+};

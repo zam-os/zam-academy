@@ -2,12 +2,18 @@
 import {
 	bottleShip,
 	changingWords,
+	duckPier,
 	flyingTowel,
 	freshPaint,
+	frontLight,
 	harbourHelp,
+	stampMachine,
 	threeGreetings,
 	timeBoat,
 	towedSentence,
+	treeField,
+	twinWords,
+	verbCaptain,
 } from "../scenes/wortwerft-a";
 import type { StudioLesson } from "../types";
 import { c, choice, mark, mixer, order, place, shunt, spot, talk, tap, tune, write } from "./make";
@@ -409,7 +415,7 @@ const wortarten: StudioLesson = {
 			text: "Diese Wörter sehen in jedem Satz gleich aus. Du erkennst sie an dem, was sie leisten.",
 			chips: [
 				[c("place", "dort", "Adverb: nennt Umstände"), c("dative", "neben", "Präposition: bestimmt den Fall")],
-				[c("middle", "und", "Konjunktion: verbindet Gleiches"), c("end", "weil", "Subjunktion: leitet Nebensatz ein")],
+				[c("middle", "und", "Konjunktion: verbindet"), c("end", "weil", "auch eine Konjunktion: leitet Nebensatz ein")],
 			],
 		},
 		{
@@ -441,7 +447,7 @@ const wortarten: StudioLesson = {
 				["wir", "pronoun", "„Wir“ steht für Personen, wird zu „uns“."],
 				["dort", "fixed", "„Dort“ ist ein Adverb."],
 				["neben", "fixed", "„Neben“ ist eine Präposition."],
-				["weil", "fixed", "„Weil“ ist eine Subjunktion."],
+				["weil", "fixed", "„Weil“ ist eine Konjunktion."],
 			],
 			"Fünf Wörter können sich umziehen, drei bleiben, wie sie sind.",
 		),
@@ -496,7 +502,7 @@ const wortarten: StudioLesson = {
 	],
 	jobs: [
 		"Bestimme die Wortarten in einem Satz und erkläre eine Veränderung.",
-		"Bestimme einen langen Satz, auch „und“, „neben“ und „weil“.",
+		"Vergleiche „das schnelle Kind“ und „das Kind läuft schnell“.",
 	],
 	starts: ["„Die“ ist ein …", "„Schenkt“ wird zu …, weil …"],
 	own: tap(
@@ -511,9 +517,9 @@ const wortarten: StudioLesson = {
 		choice(
 			"while",
 			"A: „Während der Pause liest Mila.“\nB: „Mila liest, während Ben malt.“\nWelche Wortart hat „während“?",
-			"In A Präposition, in B Subjunktion",
+			"In A Präposition, in B Konjunktion",
 			[
-				"In A Subjunktion, in B Präposition",
+				"In A Konjunktion, in B Präposition",
 				"In beiden Sätzen Adverb",
 				"In beiden Sätzen Konjunktion",
 			],
@@ -1151,7 +1157,7 @@ const adverbiale: StudioLesson = {
 	],
 	slips: [
 		"Auf „wann?“ gibt der Regen keine Antwort.",
-		"„Bleiben“ verlangt kein „wegen“. Die Angabe kannst du einfach weglassen.",
+		"Verschenkt wird in diesem Satz nichts. Frag nach dem Umstand.",
 	],
 	jobs: [
 		"Schreib einen Satz mit allen vier Arten und frag nach jeder Angabe.",
@@ -1213,7 +1219,7 @@ const satzverknuepfung: StudioLesson = {
 		{
 			kind: "text",
 			title: "Satzgefüge",
-			text: "Ein Nebensatz hängt am Hauptsatz. Vorn steht eine Subjunktion wie „weil“, „als“ oder „dass“, ganz hinten das finite Verb.",
+			text: "Ein Nebensatz hängt am Hauptsatz. Vorn steht eine unterordnende Konjunktion wie „weil“, „obwohl“ oder „dass“, ganz hinten das finite Verb.",
 			chips: [[c("start", "Wir warten,", "Hauptsatz"), c("end", "weil es heute stürmt.", "Nebensatz")]],
 		},
 		{
@@ -1269,13 +1275,13 @@ const satzverknuepfung: StudioLesson = {
 					"",
 					[
 						["Denn", "„Denn“ leitet keinen Nebensatz ein."],
-						["Als", "Der Zeitpunkt: In diesem Moment ging es aus.", true],
-						["Dass", "Dann fehlt, was das Singen mit dem Licht zu tun hat."],
+						["Obwohl", "Ohne Licht hört man meist auf. Elif nicht!", true],
+						["Weil", "Singt jemand, weil es dunkel ist? Eher trotzdem."],
 					],
 					"das Licht ausging, sang Elif weiter.",
 				],
 			],
-			"Grund, Gegensatz, Zeitpunkt: Jedes Seil hält.",
+			"Grund, Gegensatz, Trotzdem: Jedes Seil hält.",
 		),
 		mark(
 			"text",
@@ -1294,7 +1300,7 @@ const satzverknuepfung: StudioLesson = {
 	],
 	tips: [
 		"Such das kleine Wort, das einen Nebensatz einleitet.",
-		"Frag einmal „warum?“ und einmal „wann?“.",
+		"Welcher Nebensatz erklärt, warum? Und welcher nennt etwas, das nicht aufhält?",
 		"Der Nebensatz hat den ersten Platz. Was kommt auf den zweiten?",
 	],
 	slips: [
@@ -1303,9 +1309,9 @@ const satzverknuepfung: StudioLesson = {
 	],
 	jobs: [
 		"Verbinde zwei Sätze mit „denn“ und mit „weil“ und benenne, was entsteht.",
-		"Bau ein Satzgefüge mit einem Grund und stell dann den Nebensatz nach vorn.",
+		"Schreib zwei Texte: Einmal hält der Regen dich auf, einmal nicht.",
 	],
-	starts: ["Wir bleiben drinnen, denn …", "Wir bleiben drinnen, weil …"],
+	starts: ["Wir bleiben drinnen, denn …", "Wir bleiben drinnen, weil …", "Obwohl …"],
 	own: choice(
 		"motor",
 		"„Der Motor brummt, … das Boot bewegt sich nicht.“\nWas passt in die Lücke?",
@@ -1332,13 +1338,789 @@ const satzverknuepfung: StudioLesson = {
 	],
 };
 
+/* ---------- Verbformen ---------- */
+const verbformen: StudioLesson = {
+	id: "d6-verbformen",
+	picture: stampMachine,
+	explore: {
+		kind: "choose",
+		options: [
+			{ text: "lachen", say: "„Lachte“ passt. Hier genügt die Endung -te." },
+			{ text: "singen", say: "„Singte“ sagen nur kleine Kinder. Richtig ist „sang“, ganz ohne -te." },
+			{ text: "bringen", say: "Auch „bringte“ ist falsch. Es heißt „brachte“: -te ist da, aber der Vokal hat gewechselt." },
+		],
+	},
+	finalLook: "3",
+	again: "Die sechs Reihen mit Stammformen noch einmal lesen",
+	headline: "Maschine scheitert an „singen“",
+	hook: "Samis Maschine hängt an jedes Verb -te an. Gibt das immer ein richtiges Präteritum? Wirf drei Verben hinein.",
+	found: "Eins von drei Verben kam heil heraus. Die anderen haben ihren eigenen Kopf, und den muss man kennen.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Schwache Verben",
+			text: "Schwache Verben bekommen im Präteritum -te und im Partizip II meist -t. Ihr Stamm bleibt, wie er ist.",
+			chips: [[c("verb", "lachen", "Infinitiv"), c("verb", "lachte", "Präteritum"), c("verb", "gelacht", "Partizip II")]],
+		},
+		{
+			kind: "text",
+			title: "Starke und gemischte Verben",
+			text: "Starke Verben wechseln oft den Vokal, und ihr Partizip II endet auf -en. Einige Verben mischen: neuer Vokal und trotzdem -te. Lerne alle drei Formen zusammen.",
+			chips: [
+				[c("subject", "singen – sang – gesungen", "stark")],
+				[c("place", "bringen – brachte – gebracht", "gemischt")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Was vor dem Partizip passiert",
+			text: "Das ge- steht nicht immer am Anfang, und manchmal fehlt es ganz. Im Perfekt kommt „haben“ oder „sein“ dazu.",
+			chips: [
+				[c("verb", "einkaufen – eingekauft", "ge- in der Mitte"), c("verb", "verkaufen – verkauft", "ohne ge-")],
+				[c("fact", "Sie hat gesungen.", "haben"), c("fact", "Er ist geschwommen.", "sein")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Drei Kisten für Verben",
+			"Schau dir jede Reihe an: Bleibt der Vokal? Und wie endet das Partizip II?",
+			[
+				["weak", "schwach", "verb"],
+				["strong", "stark", "subject"],
+				["mixed", "gemischt", "place"],
+			],
+			[
+				["kochen – kochte – gekocht", "weak", "Der Vokal bleibt o, und am Ende steht -t."],
+				["spielen – spielte – gespielt", "weak", "An „spiel“ ändert sich nichts."],
+				["finden – fand – gefunden", "strong", "Drei verschiedene Vokale, und am Ende -en."],
+				["helfen – half – geholfen", "strong", "Im Präteritum fehlt -te."],
+				["rennen – rannte – gerannt", "mixed", "Neuer Vokal, aber die Endung -te ist da."],
+				["kennen – kannte – gekannt", "mixed", "Vergleiche mit „bringen – brachte“."],
+			],
+			"Vokal und Endung verraten dir, zu welcher Gruppe ein Verb gehört.",
+		),
+		mixer(
+			"Jonas erzählt vom Vormittag",
+			"Er redet im Perfekt. Welche Form passt?",
+			null,
+			[
+				[
+					"Jonas",
+					[
+						["hat das Segel geflickt.", "Flicken ist schwach und braucht „haben“.", true],
+						["ist das Segel geflickt.", "Wer etwas tut, das ein Objekt hat, braucht „haben“."],
+						["hat das Segel geflicken.", "Das Partizip von „flicken“ endet auf -t."],
+					],
+				],
+				[
+					"Dabei",
+					[
+						["hat ihm die Nadel gebrecht.", "„Brechen“ ist ein starkes Verb."],
+						["ist ihm die Nadel gebrochen.", "Brechen – brach – gebrochen. Sie ist jetzt kaputt.", true],
+						["ist ihm die Nadel gebrecht.", "Das Hilfsverb stimmt. Das Partizip noch nicht."],
+					],
+				],
+				[
+					"Zum Glück",
+					[
+						["ist er eine zweite gefunden.", "„Finden“ hat ein Objekt. Welches Hilfsverb passt?"],
+						["hat er eine zweite gefindet.", "Finden – fand – …? Das Partizip endet auf -en."],
+						["hat er eine zweite gefunden.", "Finden – fand – gefunden: stark und mit „haben“.", true],
+					],
+				],
+			],
+			"Geflickt, gebrochen, gefunden: Jonas kann weiternähen.",
+		),
+		mark(
+			"text",
+			"Seltsames im Logbuch",
+			"In drei Sätzen steckt eine Verbform, die es nicht gibt. Tippe die Sätze an.",
+			[
+				["Früh am Morgen fuhren wir los.", "„Fuhren“ stimmt: fahren – fuhr – gefahren."],
+				["Ein Delfin schwimmte neben uns her.", "Genau: Es heißt „schwamm“.", true],
+				["Opa Lorenz lachte laut.", "„Lachte“ stimmt. Das Verb ist schwach."],
+				["„Schaut mal!“, rufte ich.", "Genau: Es heißt „rief“.", true],
+				["Dann tauchte er wieder unter.", "„Tauchte“ stimmt: tauchen – tauchte – getaucht."],
+				["Leider habe ich kein Foto gemachen.", "Genau: „Machen“ ist schwach, also „gemacht“.", true],
+			],
+			"Schwamm, rief, gemacht: Jetzt darf das Logbuch in die Zeitung.",
+		),
+	],
+	tips: [
+		"Sprich die drei Reihen laut. „Schreiben“ ist ein starkes Verb.",
+		"„Fahren“ ist stark. Wie endet dann das Partizip II?",
+		"Mach es wie bei „verkaufen“.",
+	],
+	slips: [
+		"So ginge es bei einem schwachen Verb. „Schreiben“ wechselt aber den Vokal.",
+		"„Schriebte“ mischt zwei Muster, und das Partizip gehört an die dritte Stelle.",
+	],
+	jobs: ["Bilde Sätze mit machen, schreiben und fahren.", "Korrigiere den Satz und erkläre, wie Stammformen helfen."],
+	starts: ["Gestern machte …", "Sie hat …", "Er ist …"],
+	own: write(
+		"pull",
+		"„Mit letzter Kraft … wir das Boot an Land.“\nSetze „ziehen“ im Präteritum ein.",
+		["zogen"],
+		"Ziehen – zog – gezogen: ein starkes Verb. Zu „wir“ gehört die Form „zogen“.",
+		"Der Vokal wechselt, und aus dem h wird ein anderer Buchstabe.",
+	),
+	bonus: [
+		choice(
+			"hang",
+			"„Hängen“ hat zwei Präteritumformen.\n„Lina … das Ruder an die Wand. Dort … es drei Jahre lang.“\nWas passt?",
+			"hängte … hing",
+			["hing … hängte", "hängte … hängte", "hing … hing"],
+			"Wer etwas aufhängt, „hängte“ es auf: Das Verb hat ein Objekt und ist schwach. Was selbst an der Wand hängt, „hing“ dort: Dieses Verb ist stark.",
+			"Im ersten Satz tut Lina etwas mit dem Ruder. Im zweiten tut niemand etwas.",
+		),
+		tap(
+			"withoutge",
+			"Bilde im Kopf das Partizip II.\nWelche drei Verben kommen ohne ge- aus?",
+			["verlieren", "anfangen", "telefonieren", "einladen", "entdecken"],
+			[0, 2, 4],
+			"Verloren, telefoniert, entdeckt: Verben mit ver- und ent- und solche auf -ieren bekommen kein ge-. Bei „angefangen“ und „eingeladen“ steckt es in der Mitte.",
+			"Sprich: Ich habe … Hörst du irgendwo ein ge?",
+		),
+	],
+};
+
+/* ---------- Präpositionen und Kasus ---------- */
+const CASES = ["dem", "den"];
+const praepositionen: StudioLesson = {
+	id: "d6-praepositionen",
+	picture: duckPier,
+	explore: {
+		kind: "tune",
+		controls: [
+			{ id: "a", label: "Präposition", stops: ["auf", "unter", "neben"] },
+			{ id: "b", label: "Frage", stops: ["Wo ist sie?", "Wohin will sie?"] },
+		],
+		start: [0, 0],
+		read: ([a, b]) =>
+			`Die Ente ${["ist", "will"][b]} ${["auf", "unter", "neben"][a]} ${CASES[b]} Steg.`,
+		goal: ([a, b]) => a === 1 && b === 1,
+	},
+	finalLook: "a1 b1",
+	again: "Die Beispielsätze mit Präpositionen noch einmal lesen",
+	headline: "Ente wechselt den Kasus",
+	hook: "Schick die Ente unter den Steg. Achte dabei auf das kleine Wort vor „Steg“.",
+	found: "Der Steg ist derselbe geblieben. Aber auf „Wo?“ antwortest du mit „dem“ und auf „Wohin?“ mit „den“.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Präpositionen bestimmen den Kasus",
+			text: "Viele Präpositionen verlangen immer denselben Kasus. Merk sie dir am besten zusammen mit einem Nomen.",
+			chips: [
+				[c("dative", "mit dem Kapitän", "Dativ"), c("accusative", "für den Kapitän", "Akkusativ")],
+				[c("genitive", "wegen des Sturms", "Genitiv")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Wo oder wohin?",
+			text: "An, auf, in, unter und andere können wechseln: Auf „Wo?“ folgt der Dativ, auf „Wohin?“ der Akkusativ. Bewegung allein genügt nicht. Es muss ein neues Ziel geben.",
+			chips: [
+				[c("dative", "Sie schwimmt im Hafen herum.", "Wo? Sie bleibt dort.")],
+				[c("accusative", "Sie schwimmt in den Hafen.", "Wohin? Sie kommt erst.")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Feste Paare",
+			text: "Manche Verben und Nomen haben eine feste Präposition. Hier hilft keine Frage nach dem Ort. Lerne das Paar mit seinem Kasus.",
+			chips: [
+				[c("accusative", "warten auf den Wind", "Akkusativ")],
+				[c("dative", "teilnehmen an dem Rennen", "Dativ")],
+				[c("dative", "Angst vor dem Sturm", "Dativ")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Welchen Kasus verlangt sie?",
+			"Schau auf das Wort hinter der Präposition und ordne zu.",
+			[
+				["dat", "Dativ", "dative"],
+				["acc", "Akkusativ", "accusative"],
+				["gen", "Genitiv", "genitive"],
+			],
+			[
+				["mit dem Ruder", "dat", "Mit wem oder was? „Dem“ zeigt dir den Kasus."],
+				["bei dem Leuchtturm", "dat", "„Bei“ steht immer mit demselben Kasus wie „mit“."],
+				["für den Koch", "acc", "Für wen? „Den“ zeigt dir den Kasus."],
+				["ohne den Anker", "acc", "Ohne wen oder was? Vergleiche mit „für den“."],
+				["wegen des Nebels", "gen", "„Des“ und das s am Nomen gehören zusammen."],
+				["trotz des Regens", "gen", "„Trotz“ steht wie „wegen“ mit „des“."],
+			],
+			"Mit und bei, für und ohne, wegen und trotz: drei Paare, drei Kasus.",
+		),
+		mixer(
+			"Lina räumt das Deck auf",
+			"Achte darauf, ob nach einem Ziel oder nach einem Ort gefragt ist.",
+			null,
+			[
+				[
+					"Wohin kommt der Eimer? Lina stellt ihn",
+					[
+						["hinter dem Mast.", "So antwortest du auf „Wo?“. Gefragt ist das Ziel."],
+						["hinter den Mast.", "Wohin? Der Eimer bekommt einen neuen Platz.", true],
+						["hinter des Mastes.", "„Hinter“ steht nie mit dem Genitiv."],
+					],
+				],
+				[
+					"Wo steht er jetzt? Er steht",
+					[
+						["zwischen dem Seil und dem Netz.", "Wo? Er bewegt sich nicht mehr.", true],
+						["zwischen das Seil und das Netz.", "Das passt zu „Wohin?“. Der Eimer ist aber schon da."],
+						["zwischen dem Seil und das Netz.", "Beide Nomen brauchen denselben Kasus."],
+					],
+				],
+				[
+					"Fertig! Lina tanzt vor Freude",
+					[
+						["auf das Deck herum.", "Sie ist längst dort. Es gibt kein neues Ziel."],
+						["auf den Deck herum.", "Es heißt „das Deck“. „Den“ passt hier gar nicht."],
+						["auf dem Deck herum.", "Sie bewegt sich, bleibt aber auf dem Deck.", true],
+					],
+				],
+			],
+			"Hinter den Mast, zwischen dem Seil, auf dem Deck: Ziel oder Ort, das entscheidet.",
+		),
+		mark(
+			"notes",
+			"Falsch verbunden",
+			"Auf drei Zetteln passt die Präposition nicht zum Verb. Welche sind es?",
+			[
+				["Ich warte seit einer Stunde an den Bus.", "Genau: Es heißt „warten auf“.", true],
+				["Wir freuen uns auf das Hafenfest.", "„Sich freuen auf“ stimmt. Das Fest kommt noch."],
+				["Opa Lorenz kümmert sich über das Boot.", "Genau: Es heißt „sich kümmern um“.", true],
+				["Leila hat Lust auf ein Eis.", "„Lust auf“ stimmt."],
+				["Jonas erinnert sich von den Sturm.", "Genau: Es heißt „sich erinnern an“.", true],
+				["Kim träumt von einer Weltreise.", "„Träumen von“ stimmt."],
+			],
+			"Warten auf, sich kümmern um, sich erinnern an: Solche Paare lernst du als Ganzes.",
+		),
+	],
+	tips: [
+		"Wird das Buch gerade hingelegt, oder ist es schon da? Denk an die Ente.",
+		"Sprich beide Fassungen laut. Welche hast du schon einmal gehört?",
+		"Ist die Person am Ende in einem anderen Raum?",
+	],
+	slips: [
+		"Das wäre die Antwort auf „Wohin?“. „Liegt“ fragt aber nach dem Ort.",
+		"„Mit“ sagt nicht, wo etwas ist. Und danach stünde „dem“.",
+	],
+	jobs: ["Ergänze die Wortgruppen und erkläre Ort und Ziel.", "Schreib eine Szene mit Ort, Ziel und zwei festen Paaren."],
+	starts: ["mit dem …", "wegen des …", "„Auf dem Tisch“ sagt …"],
+	own: write(
+		"hat",
+		"„Vorsicht! Gleich setzt sich die Möwe auf … Hut!“\nWelcher bestimmte Artikel fehlt?",
+		["den"],
+		"Wohin setzt sie sich? Auf den Hut. Er ist ihr Ziel, also folgt der Akkusativ. Sitzt sie erst einmal, dann sitzt sie auf dem Hut.",
+		"Die Möwe ist noch in der Luft. Fragst du „Wo?“ oder „Wohin?“?",
+	),
+	bonus: [
+		choice(
+			"twice",
+			"„Leila wartet auf dem Steg auf den Kapitän.“\nWarum folgt auf „auf“ einmal „dem“ und einmal „den“?",
+			"Das erste „auf“ nennt den Ort, das zweite gehört fest zu „warten“.",
+			[
+				"Beim zweiten „auf“ bewegt sich Leila auf den Kapitän zu.",
+				"Nach dem zweiten „auf“ im Satz steht immer der Akkusativ.",
+				"Einer der beiden Artikel ist falsch, denn „auf“ hat nur einen Kasus.",
+			],
+			"Wo wartet sie? Auf dem Steg: Dativ. Auf wen wartet sie? „Warten auf“ ist ein festes Paar mit Akkusativ. Leila bewegt sich dabei überhaupt nicht.",
+			"Streiche einmal die eine und einmal die andere Wortgruppe. Was sagt der Satz dann noch?",
+		),
+		choice(
+			"interest",
+			"„Tom interessiert sich … Schiffe. Sein Interesse … Schiffen ist riesig.“\nWelche Präpositionen fehlen?",
+			"für … an",
+			["für … für", "an … für", "an … an"],
+			"Es heißt „sich interessieren für“, aber „Interesse an“. Verb und Nomen gehören zur selben Familie und haben trotzdem verschiedene Präpositionen.",
+			"Setz beides ein und lies laut. Verb und Nomen müssen nicht gleich funktionieren.",
+		),
+	],
+};
+
+/* ---------- Wortschatz ---------- */
+const wortschatz: StudioLesson = {
+	id: "d6-wortschatz",
+	picture: treeField,
+	explore: {
+		kind: "choose",
+		options: [
+			{ text: "Spielplatz", say: "In diesem Wort steckt „spiel“. Es wächst am Baum." },
+			{ text: "toben", say: "Toben ist auch eine Art zu spielen. Aber „spiel“ steckt nicht darin. Es wächst auf dem Feld." },
+			{ text: "verspielt", say: "Vorn steht ver-, in der Mitte „spiel“. Also gehört es an den Baum." },
+			{ text: "herumtollen", say: "Das bedeutet fast dasselbe wie toben. Auf dem Feld steht es richtig." },
+		],
+	},
+	finalLook: "5",
+	again: "Die Wörterlisten noch einmal lesen",
+	headline: "Tom pflanzt Wörter",
+	hook: "Manche Wörter wachsen am Baum, manche auf dem Feld. Warum? Pflanze alle vier.",
+	found: "Am Baum haben alle denselben Stamm. Auf dem Feld sehen alle verschieden aus und bedeuten doch Ähnliches.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Familie oder Feld",
+			text: "Eine Wortfamilie hat einen gemeinsamen Wortstamm. Ein Wortfeld sammelt Wörter mit verwandter Bedeutung.",
+			look: "5",
+		},
+		{
+			kind: "text",
+			title: "Ähnlich, gegensätzlich, doppelt",
+			text: "Synonyme bedeuten Ähnliches, Antonyme das Gegenteil. Homonyme klingen oder schreiben sich gleich, meinen aber Verschiedenes. Was gemeint ist, verrät der Satz.",
+			chips: [
+				[c("subject", "anfangen, beginnen", "Synonyme"), c("time", "laut, leise", "Antonyme")],
+				[c("place", "Schloss am Berg, Schloss am Rad", "Homonyme")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Das treffende Wort",
+			text: "Das stärkste Wort ist nicht immer das beste. In einem Bericht schreibst du nur, was du weißt. In einer Geschichte darfst du die Stimme erfinden.",
+			chips: [
+				[c("fact", "Sie erklärte den Weg.", "Bericht")],
+				[c("guess", "„Da lang“, zischte sie.", "Geschichte")],
+			],
+		},
+	],
+	rounds: [
+		spot(
+			"Welches Ding ist gemeint?",
+			"Zwei Wörter, vier Dinge. Tippe im Bild auf das, was der Satz meint.",
+			"0",
+			[
+				["castle", 200, 100, "die Burg auf dem Hügel", 88, 180],
+				["lock", 600, 100, "das Vorhängeschloss", 88, 180],
+				["cock", 200, 300, "der Hahn mit den Federn", 88, 180],
+				["tap", 600, 300, "der Wasserhahn", 88, 180],
+			],
+			[
+				["Das Schloss klemmt. Hat jemand Öl?", "lock", "Was kann klemmen und braucht Öl?"],
+				["Der Hahn hat die ganze Nacht getropft.", "tap", "Ein Tier tropft nicht."],
+				["Im Schloss wohnte früher ein Herzog.", "castle", "In diesem Schloss braucht man viele Zimmer."],
+				["Der Hahn hat uns um fünf geweckt.", "cock", "Wer macht morgens so viel Lärm?"],
+			],
+			"„Klemmt“, „getropft“, „wohnte“, „geweckt“: Die Nachbarwörter verraten, was gemeint ist.",
+			twinWords,
+		),
+		place(
+			"boxes",
+			"Zwei Körbe für „sehen“",
+			"Teilt das Wort den Stamm mit „sehen“, oder bedeutet es nur Ähnliches?",
+			[
+				["family", "Wortfamilie", "subject"],
+				["field", "Wortfeld", "time"],
+			],
+			[
+				["übersehen", "family", "Streich das „über“. Was bleibt übrig?"],
+				["Fernseher", "family", "In der Mitte steckt „seh“."],
+				["sichtbar", "family", "Sehen und Sicht sind verwandt, auch wenn der Vokal wechselt."],
+				["starren", "field", "Kein „seh“ und kein „sicht“ darin. Was bedeutet es?"],
+				["spähen", "field", "Eine heimliche Art zu schauen."],
+				["blinzeln", "field", "So schaut man in die Sonne. Und der Stamm?"],
+			],
+			"Übersehen gehört zur Familie, spähen zum Feld. Frag nach dem Stamm.",
+		),
+		mixer(
+			"Welches Wort sitzt?",
+			"Achte darauf, wer hier schreibt und was wirklich bekannt ist.",
+			null,
+			[
+				[
+					"Polizeibericht. Die Zeugin",
+					[
+						["jammerte: „Das Boot war leer.“", "Damit behauptest du, dass es ihr schlecht ging."],
+						["sagte: „Das Boot war leer.“", "Sachlich und ohne Vermutung.", true],
+						["plapperte: „Das Boot war leer.“", "Das klingt abwertend."],
+					],
+				],
+				[
+					"Krimi. Nika hielt die Luft an und",
+					[
+						["hauchte: „Da ist jemand.“", "Das passt zur Angst und zur Stille.", true],
+						["brüllte: „Da ist jemand.“", "Dann wäre der Dieb gewarnt."],
+						["verkündete: „Da ist jemand.“", "Verkünden klingt nach einer Bühne."],
+					],
+				],
+				[
+					"Wetterbericht. Am Abend fallen nur wenige feine Tropfen:",
+					[
+						["Es gießt.", "Dabei wird man in Sekunden nass."],
+						["Es schüttet.", "Das ist noch mehr Regen."],
+						["Es nieselt.", "Ein eigenes Wort für feinen Regen.", true],
+					],
+				],
+			],
+			"Sagte, hauchte, nieselt: Treffend ist, was zum Text und zur Sache passt.",
+		),
+	],
+	tips: [
+		"In welcher Reihe steckt überall derselbe Stamm? Ein a darf zu ä werden.",
+		"Bedeuten die beiden Wörter Ähnliches oder das Gegenteil?",
+		"Woher weißt du, wie sie gesprochen hat?",
+	],
+	slips: [
+		"Diese drei bedeuten Verwandtes. Einen gemeinsamen Stamm haben sie nicht.",
+		"Zwei Gegensätze und ein Wort fürs Ohr: Da fehlt der gemeinsame Stamm.",
+	],
+	jobs: ["Sammle ein Wortfeld und eine Wortfamilie und erkläre „Bank“.", "Schreib den Satz zweimal: für einen Bericht und für eine Szene."],
+	starts: ["Wortfeld: …", "Wortfamilie: …", "Auf der Bank …"],
+	own: write(
+		"twin",
+		"„Der Vogel hat eine … verloren.“ – „In meinem Kugelschreiber ist die … gebrochen.“\nWelches Wort passt in beide Sätze?",
+		["Feder"],
+		"Eine Feder wächst am Vogel, eine andere steckt im Kugelschreiber. Gleiches Wort, zwei Bedeutungen: ein Homonym.",
+		"Sie ist leicht, und im Stift springt sie.",
+	),
+	bonus: [
+		choice(
+			"stem",
+			"Nur drei dieser Wörter gehören zur Familie von „Land“.\nWelches gehört nicht dazu?",
+			"Girlande",
+			["Gelände", "Landung", "ländlich"],
+			"In „Girlande“ kommen die Buchstaben l-a-n-d nur zufällig vor. Eine Girlande hat mit Land nichts zu tun. Bei „Gelände“ und „ländlich“ ist a zu ä geworden.",
+			"Prüfe die Bedeutung. Gleiche Buchstaben reichen für eine Familie nicht.",
+		),
+		choice(
+			"fresh",
+			"Das Gegenteil von „frisch“ hängt davon ab, was frisch ist.\nWas ist das Gegenteil von „frische Luft“?",
+			"stickige Luft",
+			["altbackene Luft", "getragene Luft", "welke Luft"],
+			"Frisches Brot wird altbacken, frische Wäsche wird getragen, frische Blumen werden welk. Bei Luft sagt man „stickig“. Ein Antonym muss zum Zusammenhang passen.",
+			"Sprich jede Verbindung laut. Drei Adjektive passen eher zu Brot, Wäsche und Blumen.",
+		),
+	],
+};
+
+/* ---------- Vom Verb zum Satz ---------- */
+const satzkern: StudioLesson = {
+	id: "d6-satzkern",
+	picture: verbCaptain,
+	explore: {
+		kind: "choose",
+		options: [
+			{ text: "gähnt", say: "Wer gähnt? Kim. Mehr braucht dieser Kapitän nicht. Leinen los!" },
+			{ text: "fängt", say: "Wer? Kim. Was? Den Ball. Zwei müssen an Bord sein." },
+			{ text: "stellt", say: "Wer? Was? Und wohin? Erst mit dreien legt das Boot ab." },
+		],
+	},
+	finalLook: "3",
+	again: "Die Mustersätze noch einmal lesen",
+	headline: "Kapitän Verb zählt die Plätze",
+	hook: "Das Verb ist der Kapitän. Es bestimmt, wer unbedingt mitfahren muss. Ruf drei Verben an Bord.",
+	found: "Einer, zwei, drei: Jedes Verb braucht andere Begleiter. Fehlt einer, fragt jeder sofort nach.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Was das Verb verlangt",
+			text: "Manche Verben brauchen nur ein Subjekt. Andere verlangen dazu ein Objekt oder eine Angabe des Ortes.",
+			chips: [
+				[c("subject", "Kim"), c("verb", "gähnt.")],
+				[c("subject", "Kim"), c("verb", "stellt"), c("accusative", "die Kiste"), c("place", "aufs Deck.")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Subjekt und Verb passen zusammen",
+			text: "Steht das Subjekt in der Einzahl, steht auch das gebeugte Verb in der Einzahl. Wird das Subjekt zur Mehrzahl, ändert sich das Verb mit.",
+			chips: [
+				[c("subject", "Der Matrose"), c("verb", "singt.")],
+				[c("subject", "Die Matrosen"), c("verb", "singen.")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Was wegbleiben darf",
+			text: "Manche Angaben machen den Satz nur genauer. Streich sie: Klingt der Rest noch vollständig? Dann waren sie freiwillig an Bord.",
+			chips: [
+				[c("time", "gestern", "darf fehlen")],
+				[c("place", "aufs Deck", "wird bei „stellt“ gebraucht")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Wer muss mit?",
+			"Stell dir zu jedem Verb einen kurzen Satz vor. Welche Plätze müssen besetzt sein?",
+			[
+				["one", "nur: Wer?", "subject"],
+				["two", "Wer? Was?", "accusative"],
+				["three", "Wer? Wem? Was?", "dative"],
+			],
+			[
+				["niesen", "one", "„Tom niest.“ Fehlt dir etwas?"],
+				["blühen", "one", "„Die Rose blüht.“ Fehlt dir etwas?"],
+				["reparieren", "two", "„Jonas repariert …“ Da willst du noch etwas wissen."],
+				["verlieren", "two", "„Lina verliert …“ Was denn?"],
+				["überreichen", "three", "„Opa überreicht …“ Wem? Und was?"],
+				["schenken", "three", "Einer gibt, einer bekommt, und etwas wechselt den Besitzer."],
+			],
+			"Niesen kann man allein. Zum Schenken braucht es zwei Menschen und ein Ding.",
+		),
+		mark(
+			"text",
+			"Halbe Sätze im Hafen",
+			"Drei Sätze brechen zu früh ab. Tippe sie an.",
+			[
+				["Die Flut kommt.", "Kommen braucht hier nur ein Subjekt."],
+				["Jonas begegnet.", "Genau: Wem begegnet er?", true],
+				["Alle Möwen schlafen.", "Schlafen kommt ohne Objekt aus."],
+				["Opa Lorenz besitzt.", "Genau: Was besitzt er?", true],
+				["Der Motor brummt.", "Hier fehlt nichts."],
+				["Leila legt den Schlüssel.", "Genau: Wohin legt sie ihn?", true],
+			],
+			"Wem? Was? Wohin? Deine Nachfrage zeigt, was fehlt.",
+		),
+		mixer(
+			"Der freche Fischdieb",
+			"Achte darauf, ob einer oder mehrere etwas tun und ob alle Plätze besetzt sind.",
+			null,
+			[
+				[
+					"Die Möwen",
+					[
+						["klaut dem Koch einen Fisch.", "Es sind mehrere Möwen."],
+						["klauen dem Koch einen Fisch.", "Mehrzahl passt zu Mehrzahl, und nichts fehlt.", true],
+						["klauen dem Koch.", "Was klauen sie?"],
+					],
+				],
+				[
+					"Der Koch und Lina",
+					[
+						["rennen hinterher.", "Zwei Leute, also Mehrzahl.", true],
+						["rennt hinterher.", "Lina rennt auch mit."],
+						["rennst hinterher.", "Diese Form gehört zu „du“."],
+					],
+				],
+				[
+					"Eine der Möwen",
+					[
+						["legen den Fisch aufs Dach.", "Es ist nur eine von ihnen."],
+						["legt den Fisch.", "Wohin legt sie ihn?"],
+						["legt den Fisch aufs Dach.", "Eine Möwe, und alle drei Plätze sind besetzt.", true],
+					],
+				],
+			],
+			"Der Fisch ist weg, aber die Sätze sind vollständig.",
+		),
+	],
+	tips: [
+		"Zähl nach: „Legen“ fragt nach wer, was und wohin.",
+		"Wie viele Kinder sind es? Danach richtet sich die Form.",
+		"Streich es probeweise und lies den Rest laut.",
+	],
+	slips: [
+		"Was denn? Und wohin? Hier sind noch zwei Plätze leer.",
+		"Alle sind an Bord, nur der Kapitän fehlt: Wo ist das Verb?",
+	],
+	jobs: ["Baue vollständige Sätze mit schlafen, schenken und legen.", "Repariere den Satz auf zwei verschiedene Arten."],
+	starts: ["Das Kind …", "Mina schenkt …", "Jo legt …"],
+	own: tap(
+		"free",
+		"Welche zwei Angaben kannst du streichen?\nDer Satz muss danach noch vollständig sein.",
+		["Jonas", "lehnt", "gleich nach dem Essen", "die Leiter", "trotz des Regens", "an den Mast."],
+		[2, 4],
+		"„Jonas lehnt die Leiter an den Mast.“ Das ist vollständig. Wann er es tut und bei welchem Wetter, ist zusätzlich gesagt. Ohne „an den Mast“ fragt jeder: Wohin?",
+		"„Lehnen“ fragt nach wer, was und wohin.",
+	),
+	bonus: [
+		choice(
+			"halten",
+			"Bei einem dieser Sätze fehlt etwas.\nBei welchem?",
+			"Kim hält mit beiden Händen.",
+			["Der Bus hält am Hafen.", "Das alte Seil hält noch.", "Lina hält die Lampe."],
+			"„Halten“ hat mehrere Bedeutungen. Ein Bus hält an, ein Seil hält stand: Da genügt das Subjekt. Wer etwas in den Händen hält, braucht ein Objekt.",
+			"Was bedeutet „hält“ jeweils? Frag dann nach den Plätzen.",
+		),
+		choice(
+			"crate",
+			"„Eine Kiste voller Äpfel … am Steg.“\nWas fehlt, und warum?",
+			"„steht“, denn das Subjekt ist die eine Kiste.",
+			[
+				"„stehen“, denn es sind viele Äpfel.",
+				"„steht“, denn es gibt nur einen Steg.",
+				"„stehen“, denn direkt davor steht ein Plural.",
+			],
+			"Wer oder was steht am Steg? Eine Kiste voller Äpfel. Der Kern dieser Gruppe ist „Kiste“, also Einzahl. Die Äpfel beschreiben nur, was darin ist. Der Steg hat damit nichts zu tun.",
+			"Streiche „voller Äpfel“ und lies noch einmal.",
+		),
+	],
+};
+
+/* ---------- Umstellen, weglassen, erweitern ---------- */
+const umstellen: StudioLesson = {
+	id: "d6-umstellen",
+	picture: frontLight,
+	explore: {
+		kind: "choose",
+		options: [
+			{ text: "Opa Lorenz", say: "Jetzt geht es zuerst um ihn: Er ist es, der angelt." },
+			{ text: "Jeden Morgen", say: "Nun fällt auf, wie oft das passiert. Jeden Morgen!" },
+			{ text: "Einen alten Stiefel", say: "Keinen Fisch, einen Stiefel! So wird der Satz komisch." },
+		],
+	},
+	finalLook: "3",
+	again: "Minas vier Sätze noch einmal lesen",
+	headline: "Stiefel drängelt sich nach vorn",
+	hook: "Opa Lorenz angelt jeden Morgen einen alten Stiefel. Wer soll vorn im Satz stehen? Probiere alle drei aus.",
+	found: "Dreimal dieselbe Nachricht, dreimal fällt etwas anderes auf. Nur „angelt“ blieb stets an zweiter Stelle.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Ganze Gruppen wandern",
+			text: "Was beim Umstellen zusammenbleibt, ist ein Satzglied. Im Aussagesatz steht genau eines davon vor dem gebeugten Verb.",
+			chips: [
+				[c("accusative", "Einen alten Stiefel"), c("verb", "angelt"), c("subject", "Opa Lorenz")],
+				[c("time", "Jeden Morgen"), c("verb", "angelt"), c("subject", "Opa Lorenz")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Der Anfang knüpft an",
+			text: "Am Satzanfang steht oft etwas, das schon bekannt ist. So hängen deine Sätze aneinander, und nicht jeder beginnt mit demselben Namen.",
+			leads: true,
+			chips: [
+				[c("fact", "Am Steg liegt ein Boot.")],
+				[c("start", "In dem Boot", "knüpft an"), c("fact", "schläft ein Kater.")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Kürzen und erweitern",
+			text: "Mit „er“ oder „es“ wird ein Satz kürzer. Das klappt nur, wenn klar ist, wer gemeint ist. Mit einem Zusatz wird ein Nomen genauer.",
+			chips: [
+				[c("fact", "Er angelt ihn.", "kurz")],
+				[c("fact", "einen löchrigen, grünen Stiefel", "genauer")],
+			],
+		},
+	],
+	rounds: [
+		mark(
+			"notes",
+			"Schiffbruch beim Umstellen",
+			"„Das Boot verlor im Sturm sein Segel.“ Dieser Satz wurde fünfmal umgebaut. Drei Fassungen sind zerbrochen. Welche?",
+			[
+				["Im verlor Sturm das Boot sein Segel.", "Genau: „Im Sturm“ wurde auseinandergerissen.", true],
+				["Im Sturm verlor das Boot sein Segel.", "Heil geblieben: ein Satzglied, dann das Verb."],
+				["Sein Segel das Boot verlor im Sturm.", "Genau: Vor dem Verb stehen zwei Satzglieder.", true],
+				["Sein Segel verlor das Boot im Sturm.", "Heil geblieben: Das Segel fällt jetzt besonders auf."],
+				["Das Boot im Sturm sein Segel verlor.", "Genau: Das Verb ist ans Ende gerutscht.", true],
+			],
+			"Gruppen nicht zerreißen, Verb an die zweite Stelle: Dann übersteht der Satz jeden Umbau.",
+		),
+		place(
+			"rows",
+			"Sätze an der Angel",
+			"Welcher Satz knüpft an welchen an? Achte auf den Satzanfang.",
+			[
+				["tower", "Am Ufer steht ein alter Turm.", "place"],
+				["bus", "Der Bus hatte eine Panne.", "guess"],
+				["rain", "Um acht Uhr begann es zu regnen.", "time"],
+				["chest", "Im Keller lag eine Truhe.", "subject"],
+			],
+			[
+				["Auf seinem Dach nisten Störche.", "tower", "Ein Dach mit Nestern: Was wurde vorher genannt?"],
+				["Deshalb kam Jonas zu spät.", "bus", "„Deshalb“ verlangt einen Grund."],
+				["Kurz danach stand das Zelt unter Wasser.", "rain", "„Kurz danach“ verlangt einen Zeitpunkt."],
+				["In ihr raschelte etwas.", "chest", "„Ihr“ steht für ein Wort mit „die“ oder „eine“."],
+			],
+			"Dach, Grund, Zeitpunkt, „ihr“: Jeder Anfang greift etwas auf.",
+		),
+		mixer(
+			"Umgebaut, aber gleich gemeint?",
+			"Welche Fassung sagt noch dasselbe wie das Original?",
+			null,
+			[
+				[
+					"„Opa Lorenz verkauft am Sonntag keine Fische.“",
+					[
+						["Opa Lorenz verkauft keine Fische.", "Ohne den Sonntag gilt das für jeden Tag."],
+						["Am Sonntag verkauft Opa Lorenz keine Fische.", "Umgestellt, sonst nichts.", true],
+						["Am Sonntag verkauft Opa Lorenz Fische.", "„Keine“ ist weg. Jetzt stimmt das Gegenteil."],
+					],
+				],
+				[
+					"„Nur Leila darf das Segel hissen.“",
+					[
+						["Leila darf nur das Segel hissen.", "Jetzt darf Leila sonst gar nichts."],
+						["Leila darf das Segel hissen.", "Und die anderen? Das steht hier nicht mehr."],
+						["Das Segel darf nur Leila hissen.", "„Nur“ gehört weiterhin zu Leila.", true],
+					],
+				],
+				[
+					"„Kim ruft Lina an. Lina ist krank.“",
+					[
+						["Lina ist krank. Lina ruft Kim an.", "Wer ruft hier wen an? Das wurde vertauscht."],
+						["Kim ruft an und ist krank.", "Jetzt ist die falsche Person krank."],
+						["Lina ist krank. Kim ruft sie an.", "Umgestellt, und „sie“ ist eindeutig.", true],
+					],
+				],
+			],
+			"Wer umbaut, liest nach: Steht da noch dasselbe?",
+		),
+	],
+	tips: [
+		"Such das Verb „bringt“. Steht es an zweiter Stelle, und ist jede Gruppe heil?",
+		"Welche Wörter wandern nur gemeinsam?",
+		"Stell dir vor, jemand hört nur diesen einen Satz. Was fragt er?",
+	],
+	slips: [
+		"Hier sind „am Montag“ und „das Buch“ auseinandergerissen.",
+		"Mina, der Tag und das Buch sind da. Aber was tut Mina?",
+	],
+	jobs: ["Stell den Satz zweimal um und erweitere „das Buch“.", "Überarbeite einen Text, in dem jeder Satz mit „Mina“ beginnt."],
+	starts: ["Am Montag …", "Das Buch …", "Mina bringt das … Buch …"],
+	own: write(
+		"today",
+		"„Die Fähre kommt heute später.“\nStell den Satz um. Beginne mit „Heute“.",
+		["Heute kommt die Fähre später.", "Heute kommt die Fähre später"],
+		"„Heute kommt die Fähre später.“ Das Verb „kommt“ bleibt an zweiter Stelle, und „die Fähre“ rückt dahinter.",
+		"Was steht im Aussagesatz immer an der zweiten Stelle?",
+	),
+	bonus: [
+		choice(
+			"suitcase",
+			"„Am Kai wartet die Frau mit dem gelben Koffer.“\nWelche Gruppe kannst du als Ganzes nach vorn stellen, ohne dass sich der Sinn ändert?",
+			"die Frau mit dem gelben Koffer",
+			["die Frau", "mit dem gelben Koffer", "dem gelben Koffer"],
+			"„Die Frau mit dem gelben Koffer wartet am Kai.“ Der Koffer sagt, welche Frau gemeint ist. Er gehört zu ihr und wandert mit.",
+			"Welche Frau ist gemeint? Alles, was sie beschreibt, muss mitkommen.",
+		),
+		order(
+			"chain",
+			"Jeder Satz greift etwas aus dem vorigen auf. Bring sie in die richtige Folge.",
+			[
+				"Hinter dem Hafen steht eine Werft.",
+				"Dort baut Jonas an einem Segelboot.",
+				"Es soll im Mai ins Wasser.",
+				"Bis dahin fehlt nur noch der Mast.",
+			],
+			"„Dort“ meint die Werft, „es“ das Segelboot und „bis dahin“ den Mai.",
+			"Worauf zeigen „dort“, „es“ und „bis dahin“?",
+		),
+	],
+};
+
 export const SPRACHE_A: StudioLesson[] = [
-	sprachebenen,
 	redensarten,
+	sprachebenen,
 	wortarten,
+	verbformen,
 	zeitformen,
 	aktivPassiv,
+	praepositionen,
+	wortschatz,
+	satzkern,
 	objekte,
 	adverbiale,
 	satzverknuepfung,
+	umstellen,
 ];

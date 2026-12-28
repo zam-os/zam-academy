@@ -1,14 +1,17 @@
 // Wortwerft, zweite Hälfte: genauer sagen, richtig schreiben, Zeichen setzen.
 import {
+	foxTaxi,
 	letterCrane,
+	pageHeads,
 	testHatches,
 	toolWall,
+	wateringTime,
 	whichBoat,
 	whoSnores,
 	wordMachine,
 } from "../scenes/wortwerft-b";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, mixer, place, talk, tap, write } from "./make";
+import { c, choice, mark, mixer, order, place, talk, tap, tune, write } from "./make";
 
 /* ---------- Relativsätze ---------- */
 const relativsaetze: StudioLesson = {
@@ -29,22 +32,21 @@ const relativsaetze: StudioLesson = {
 	headline: "Welches Boot meinst du?",
 	hook: "„Hol das Boot!“, ruft Elif. Fünf liegen da. Mach den Auftrag genauer, bis nur eins übrig bleibt.",
 	found:
-		"Ein Adjektiv, eine Wortgruppe, ein ganzer Satz: Jeder Zusatz hat Boote aussortiert. Solche Zusätze heißen Attribute.",
+		"Ein Adjektiv, eine Wortgruppe, ein ganzer Satz: Jeder Zusatz hat Boote aussortiert. Der Satz am Ende war der genaueste.",
 	pieces: [
 		{
 			kind: "text",
-			title: "Attribute gehören zum Nomen",
-			text: "Ein Attribut beschreibt ein Nomen näher. Stellst du den Satz um, wandert es mit seinem Nomen mit.",
+			title: "Ein Satz, der beschreibt",
+			text: "Ein Relativsatz sagt Genaueres über ein Nomen. Er steht meist direkt dahinter und beginnt mit einem Relativpronomen: der, die, das, den, dem …",
 			chips: [
-				[c("plain", "das"), c("middle", "kleine", "Adjektivattribut"), c("subject", "Boot")],
-				[c("subject", "das Boot"), c("genitive", "der Schule", "Genitivattribut")],
-				[c("subject", "das Boot"), c("place", "mit dem Loch", "Präpositionalattribut")],
+				[c("subject", "das Boot"), c("end", "das leckt", "Relativsatz")],
+				[c("subject", "die Köchin"), c("end", "die immer singt", "Relativsatz")],
 			],
 		},
 		{
 			kind: "text",
-			title: "Auch ein Satz kann Attribut sein",
-			text: "Der Relativsatz steht hinter seinem Nomen. Sein finites Verb steht am Ende, und Kommas zäunen ihn ein.",
+			title: "Verb ans Ende, Zaun herum",
+			text: "Im Relativsatz steht das finite Verb am Ende. Steht er mitten im Satz, zäunen ihn zwei Kommas ein.",
 			chips: [[c("subject", "Das Boot,"), c("end", "das Ben gebaut hat,", "Relativsatz"), c("verb", "schaukelt.")]],
 		},
 		{
@@ -59,26 +61,22 @@ const relativsaetze: StudioLesson = {
 	],
 	rounds: [
 		place(
-			"boxes",
-			"Vier Sorten Zusätze",
-			"Womit wird das Nomen genauer? Sortiere.",
+			"rows",
+			"Wer gehört zu wem?",
+			"Vier Relativsätze haben ihr Nomen verloren. Achte auf das Pronomen und auf den Sinn.",
 			[
-				["adj", "Adjektiv", "middle"],
-				["gen", "Genitiv", "genitive"],
-				["prep", "mit Präposition", "place"],
-				["rel", "Relativsatz", "end"],
+				["key", "der Schlüssel", "subject"],
+				["soup", "die Suppe", "place"],
+				["rope", "das Seil", "time"],
+				["gulls", "die Möwen", "middle"],
 			],
 			[
-				["der rostige Anker", "adj", "„Rostige“ steht vor dem Nomen."],
-				["ein lauter Knall", "adj", "„Lauter“ steht vor dem Nomen."],
-				["der Hut des Kapitäns", "gen", "Wessen Hut? Des Kapitäns."],
-				["die Kiste der Köchin", "gen", "Wessen Kiste? Der Köchin."],
-				["der Schlüssel unter der Matte", "prep", "„Unter“ ist eine Präposition."],
-				["die Suppe ohne Salz", "prep", "„Ohne“ ist eine Präposition."],
-				["die Tür, die klemmt", "rel", "„Klemmt“ ist ein Verb: ein ganzer Nebensatz."],
-				["ein Lied, das im Kopf bleibt", "rel", "„Bleibt“ steht am Ende: ein Nebensatz."],
+				["der im Schloss steckt", "key", "„Der“ ist männlich, und „steckt“ ist Einzahl."],
+				["die viel zu salzig ist", "soup", "„Die … ist“: weiblich und Einzahl."],
+				["das den Mast hält", "rope", "„Das“ ist sächlich."],
+				["die auf dem Dach sitzen", "gulls", "„Die … sitzen“: Hier sind es mehrere."],
 			],
-			"Acht Nomen, und keines ist mehr zu verwechseln.",
+			"Geschlecht, Zahl und Sinn: So findet jeder Relativsatz sein Nomen wieder.",
 		),
 		mixer(
 			"Das fehlende Pronomen",
@@ -133,7 +131,7 @@ const relativsaetze: StudioLesson = {
 	tips: [
 		"Frag im Relativsatz: Wem helfe ich?",
 		"Ein Zaun braucht eine linke und eine rechte Seite.",
-		"In welchem Satz wandert „in der Bücherei“ beim Umstellen mit dem Roman mit?",
+		"Denk an „das Ben gebaut hat“. Welches Wort steht ganz hinten?",
 	],
 	slips: [
 		"Zum Kind würde es passen, zu „helfen“ aber nicht. Achte auf den Fall.",
@@ -141,7 +139,7 @@ const relativsaetze: StudioLesson = {
 	],
 	jobs: [
 		"Verbinde die beiden Satzpaare mit Relativsätzen und erkläre „dem“.",
-		"Bilde zwei Relativsätze und nenne die Attribute zu „Bücher“.",
+		"Verbinde zwei neue Satzpaare und vergleiche „die“ und „der“.",
 	],
 	starts: ["Das Buch, das …", "Das Kind, dem …"],
 	own: write(
@@ -166,7 +164,7 @@ const relativsaetze: StudioLesson = {
 		),
 		tap(
 			"gull",
-			"„Der Kapitän, dem ich gestern half, jagte die Möwe mit dem Fischkopf.“\nWelche zwei Teile sind Attribute?",
+			"„Der Kapitän, dem ich gestern half, jagte die Möwe mit dem Fischkopf.“\nWelche zwei Teile beschreiben ein Nomen genauer?",
 			["Der Kapitän,", "dem ich gestern half,", "jagte", "die Möwe", "mit dem Fischkopf."],
 			[1, 4],
 			"„Dem ich gestern half“ beschreibt den Kapitän. „Mit dem Fischkopf“ beschreibt die Möwe: Sie hat ihn geklaut.",
@@ -206,9 +204,9 @@ const dasDass: StudioLesson = {
 		{
 			kind: "text",
 			title: "Zwei s: kein Ersatz",
-			text: "„Dass“ ist eine Subjunktion. Es leitet einen Nebensatz ein, und kein Ersatzwort passt.",
+			text: "„Dass“ ist eine unterordnende Konjunktion. Es leitet einen Nebensatz ein, und kein Ersatzwort passt.",
 			chips: [
-				[c("guess", "Ich merke, dass es leckt.", "Subjunktion")],
+				[c("guess", "Ich merke, dass es leckt.", "Konjunktion")],
 				[c("plain", "Ich merke, welches es leckt.", "ergibt keinen Sinn")],
 			],
 		},
@@ -700,9 +698,9 @@ const zeichensetzung: StudioLesson = {
 		{
 			kind: "text",
 			title: "Nebensätze einzäunen",
-			text: "Ein Nebensatz wird mit Komma abgetrennt. Steckt er mitten im Satz, braucht er links und rechts eins.",
+			text: "Ein Nebensatz wird mit Komma abgetrennt. Steckt er mitten im Satz, braucht er links und rechts eins, sogar vor „und“.",
 			chips: [
-				[c("start", "Ich winke,"), c("end", "weil Oma kommt.", "am Ende")],
+				[c("start", "Elif sagt,"), c("end", "dass sie friert,", "mittendrin"), c("start", "und holt Tee.")],
 				[c("start", "Die Fähre,"), c("end", "die so laut hupt,", "mittendrin"), c("start", "legt ab.")],
 			],
 		},
@@ -803,7 +801,7 @@ const zeichensetzung: StudioLesson = {
 	],
 	jobs: [
 		"Setz die Zeichen in zwei Sätzen. In einem davon redet Jo.",
-		"Setz alle Zeichen in die kleine Szene mit Nuri und Mira.",
+		"Erkläre ein Komma vor „und“ und schreib zwei eigene Sätze.",
 	],
 	starts: ["Das Buch, …", "„Kommst du …"],
 	own: write(
@@ -995,11 +993,314 @@ const schreibstrategien: StudioLesson = {
 	],
 };
 
+/* ---------- s, ss oder ß ---------- */
+const sLaute: StudioLesson = {
+	id: "d6-s-laute",
+	picture: wateringTime,
+	explore: {
+		kind: "beats",
+		calls: ["Und gestern?", "Und nun ist es getan!"],
+		captions: [
+			"Heute gießt Leila. Das ie ist lang, dahinter steht ß.",
+			"Gestern goss Leila. Das o ist kurz, dahinter steht ss.",
+			"Leila hat gegossen. Das o bleibt kurz, das ss auch.",
+		],
+	},
+	finalLook: "2",
+	again: "Die Wortreihen noch einmal lesen",
+	headline: "Aus gießt wird goss",
+	hook: "Leila gießt ihren Baum. Geh mit ihr durch die Zeit und achte auf den Strich und den Punkt.",
+	found: "Der Vokal wurde kurz, und mit ihm wechselte die Schreibung. Schuld war nicht die Zeit, sondern die Vokallänge.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Zischt es? Dann hör auf den Vokal",
+			text: "Nach langem Vokal und nach au, äu, ei oder eu schreibst du den scharfen s-Laut mit ß. Nach kurzem betontem Vokal schreibst du ss.",
+			chips: [
+				[c("place", "Fuß, Strauß", "langer Vokal oder Doppellaut")],
+				[c("subject", "Fluss, Kuss", "kurzer Vokal")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Zur Sicherheit verlängern",
+			text: "Am Wortende klingt jedes s scharf. Verlängere das Wort: Summt es dann, schreibst du einfaches s.",
+			chips: [
+				[c("time", "Gras – Gräser", "summt")],
+				[c("place", "Gruß – Grüße", "zischt")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Verben können wechseln",
+			text: "Bei manchen Verben ist der Vokal mal lang und mal kurz. Prüfe jede Form für sich. Eine Regel für alle Vergangenheitsformen gibt es nicht.",
+			chips: [
+				[c("verb", "gießen – goss – gegossen")],
+				[c("verb", "lassen – ließ – gelassen")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Drei Fässer für den s-Laut",
+			"Sprich das verlängerte Wort laut. Welcher Buchstabe fehlt?",
+			[
+				["s", "s", "time"],
+				["ss", "ss", "subject"],
+				["sz", "ß", "place"],
+			],
+			[
+				["das Glei…, die Glei…e", "s", "Bei „auf den Gleisen“ summt es."],
+				["das Ei…, ei…ig", "s", "Es ist kalt, und es summt."],
+				["das Fa…, die Fä…er", "ss", "Es zischt, und der Vokal ist kurz."],
+				["der Bi…, die Bi…e", "ss", "Ein kurzes i, danach zischt es."],
+				["hei…, hei…er", "sz", "Es zischt nach einem Doppellaut."],
+				["der Spie…, die Spie…e", "sz", "Es zischt nach einem langen i."],
+			],
+			"Eis und heiß reimen sich, und doch schreibst du sie verschieden. Das Verlängern hilft.",
+		),
+		mixer(
+			"Pech in der Kombüse",
+			"Tom schreibt auf, was gestern beim Kochen geschah. Welche Form stimmt?",
+			null,
+			[
+				[
+					"Zuerst",
+					[
+						["vergass ich das Salz.", "Sprich es laut: Das a ist lang."],
+						["vergaß ich das Salz.", "Langes a, scharfer Laut, also ß.", true],
+						["vergas ich das Salz.", "Verlängere: „wir vergaßen“ zischt."],
+					],
+				],
+				[
+					"Dann",
+					[
+						["floss die Suppe über.", "Kurzes o, also ss.", true],
+						["floß die Suppe über.", "„Fließen“ hat ß. Aber ist das o auch lang?"],
+						["flos die Suppe über.", "„Wir flossen“ zischt. Ein einfaches s reicht nicht."],
+					],
+				],
+				[
+					"Zum Schluss",
+					[
+						["bis ich in eine Chili.", "„Wir bissen“ zischt nach kurzem i."],
+						["biß ich in eine Chili.", "Ist das i in „biss“ lang?"],
+						["biss ich in eine Chili.", "Beißen – biss: Der Vokal ist jetzt kurz.", true],
+					],
+				],
+			],
+			"Vergaß, floss, biss: dreimal gestern, und trotzdem nicht dreimal dieselbe Schreibung.",
+		),
+		mark(
+			"text",
+			"Drei Fehler am Schwarzen Brett",
+			"In drei Zeilen stimmt ein s-Laut nicht. Tippe sie an.",
+			[
+				["Bitte die Blumen gießen!", "Stimmt: langes ie, scharfer Laut."],
+				["Der Schlüßel hängt am Haken.", "Genau: Das ü ist kurz, also „Schlüssel“.", true],
+				["Wer hat mein Glas gefunden?", "Stimmt: „Gläser“ summt."],
+				["Die Straße ist gesperrt.", "Stimmt: langes a, scharfer Laut."],
+				["Vor der Tür liegt ein Kißen.", "Genau: Das i ist kurz, also „Kissen“.", true],
+				["Viele Grüsse von Opa Lorenz", "Genau: Das ü ist lang, also „Grüße“.", true],
+			],
+			"Schlüssel, Kissen, Grüße: Jetzt darf der Zettel hängen bleiben.",
+		),
+	],
+	tips: [
+		"Sprich beide Wörter laut und hör nur auf den Vokal.",
+		"Sprich alle drei Formen. Welche davon hat einen langen Vokal?",
+		"Verlängere das Wort. Zischt es, oder summt es?",
+	],
+	slips: [
+		"Denk an „ließ“ und „vergaß“. Stimmt das dann für jede Vergangenheitsform?",
+		"Der Anfangsbuchstabe hilft nicht. „Rasen“ beginnt auch mit r.",
+	],
+	jobs: ["Erkläre, warum man Fluss, Fuß und Preis so schreibt.", "Schreib Sätze mit den Verbformen und begründe zwei davon."],
+	starts: ["Bei „Fluss“ ist das u …", "„Fuß“ hat …", "Verlängert heißt es …"],
+	own: write(
+		"know",
+		"„Der Kapitän wei… den Weg.“\nErgänze s, ss oder ß und schreib das ganze Wort.",
+		["weiß"],
+		"Nach dem Doppellaut ei zischt es, also „weiß“. Im Infinitiv „wissen“ ist das i kurz, deshalb steht dort ss.",
+		"Welcher Vokal steht vor dem s-Laut: ein kurzer oder ein Doppellaut?",
+	),
+	bonus: [
+		choice(
+			"measure",
+			"Lina hält ein Maßband an das Segel.\nWas schreibt sie auf?",
+			"die Maße des Segels",
+			["die Masse des Segels", "die Mase des Segels", "die Maase des Segels"],
+			"„Maße“ mit langem a und ß sind Länge und Breite. „Masse“ mit kurzem a gibt es auch, sie sagt aber, wie schwer etwas ist. Die Schreibung entscheidet hier über die Bedeutung.",
+			"Zwei der vier Wörter gibt es wirklich. Welches gehört zum Maßband?",
+		),
+		tap(
+			"switch",
+			"Bilde im Kopf das Präteritum zu „ich“.\nBei welchen zwei Verben wechselt die Schreibung zwischen ss und ß?",
+			["grüßen", "schießen", "küssen", "passen", "messen"],
+			[1, 4],
+			"Schießen – schoss, messen – maß: Hier wechselt die Vokallänge. Bei grüßte, küsste und passte bleibt der Vokal, wie er ist.",
+			"Schwache Verben behalten ihren Vokal. Such die starken.",
+		),
+	],
+};
+
+/* ---------- Merkwörter und Wörterbuch ---------- */
+const HEADS = [
+	["Qualle", "Quark"],
+	["Quarz", "Quelle"],
+	["quer", "Quitte"],
+	["Quiz", "Quote"],
+];
+const woerterbuch: StudioLesson = {
+	id: "d6-woerterbuch",
+	picture: foxTaxi,
+	explore: {
+		kind: "finds",
+		spots: [
+			{ id: "fox", x: 376, y: 186, r: 60, label: "das Tier am Steuer", ask: "Wer sitzt am Steuer?", answer: "Ein Fuchs. Du schreibst chs." },
+			{ id: "taxi", x: 434, y: 76, r: 40, w: 84, label: "das Schild auf dem Dach", ask: "Was steht auf dem Dach?", answer: "Taxi. Du schreibst x." },
+			{ id: "cookie", x: 236, y: 162, r: 44, label: "das runde Ding vor dem Fenster", ask: "Was hält der Fahrer in der Pfote?", answer: "Einen Keks. Du schreibst ks." },
+			{ id: "sign", x: 672, y: 96, r: 42, w: 118, label: "das Schild am Straßenrand", ask: "Und was steht am Straßenrand?", answer: "Unterwegs. Du schreibst gs." },
+		],
+	},
+	finalLook: "0 fox taxi cookie sign",
+	again: "Die Übungseinträge noch einmal lesen",
+	headline: "Ein Laut, vier Schreibweisen",
+	hook: "In diesem Bild versteckt sich viermal derselbe Laut. Tippe die Dinge an, sprich mit und schau hin.",
+	found: "Chs, x, ks, gs: Dein Ohr hört keinen Unterschied. Hier hilft nur merken oder nachschlagen.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Wörter zum Merken",
+			text: "Manche Schreibung kannst du nicht hören und oft auch nicht ableiten. Präge dir das ganze Wort mit seiner schwierigen Stelle ein.",
+			chips: [
+				[c("fact", "Pferd", "pf"), c("fact", "Quelle", "qu"), c("fact", "Vogel", "v")],
+				[c("fact", "Keks", "ks"), c("fact", "Taxi", "x"), c("fact", "unterwegs", "gs")],
+			],
+		},
+		{
+			kind: "text",
+			title: "So findest du ein Wort",
+			text: "Such ein Nomen in der Einzahl und ein Verb im Infinitiv. Lies dann den ganzen Eintrag und prüfe, ob die Bedeutung passt.",
+			chips: [
+				[c("subject", "Keks, der", "Stichwort und Artikel")],
+				[c("fact", "Plural: Kekse", "Form"), c("fact", "Gebäckstück", "Bedeutung")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Damit es im Kopf bleibt",
+			text: "Einmal nachschlagen hilft für heute. Mit einer kleinen Merkkarte kannst du das Wort auch nächste Woche noch.",
+			chips: [
+				[c("fact", "Hexe", "das Wort"), c("guess", "x, nicht chs", "Achtung!")],
+				[c("time", "Die Hexe übt Kopfstand.", "mein Satz")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Hör nicht auf dein Ohr",
+			"Alle sechs Wörter klingen an der Lücke gleich. Wie schreibst du sie?",
+			[
+				["chs", "chs", "subject"],
+				["x", "x", "time"],
+				["ks", "ks", "place"],
+			],
+			[
+				["der Da… im Wald", "chs", "Wie beim Fuchs, seinem Nachbarn."],
+				["se… Eier", "chs", "Denk an die Zahl 6 und an „sechzig“."],
+				["der Mi…er in der Küche", "x", "Er kommt von „mixen“."],
+				["der Te…t", "x", "Schau in dein Deutschbuch. Dort steht das Wort oft."],
+				["lin… abbiegen", "ks", "Verwandt mit „der linke Schuh“."],
+				["der Ko…, ein Brennstoff", "ks", "Er endet wie der Keks."],
+			],
+			"Dachs, sechs, Mixer, Text, links, Koks: Hören hilft nicht, merken schon.",
+		),
+		tune(
+			"Blättern mit Köpfchen",
+			"Oben auf jeder Doppelseite steht das erste und das letzte Wort. Schlag die passende Seite auf.",
+			[
+				{
+					id: "p",
+					label: "Doppelseite",
+					stops: HEADS.map(([a, b]) => `${a} bis ${b}`),
+					slider: true,
+				},
+			],
+			[0],
+			([p]) => `Hier stehen die Wörter von „${HEADS[p][0]}“ bis „${HEADS[p][1]}“.`,
+			[
+				["Du suchst „Quatsch“.", ([p]) => p === 1, "Vergleiche den vierten Buchstaben: Qua… Kommt das t vor oder nach dem r?"],
+				["Du suchst „quieken“.", ([p]) => p === 2, "Que… oder Qui…? Vergleiche dann den vierten Buchstaben mit „Quitte“."],
+				["Du suchst „Qualm“.", ([p]) => p === 0, "Das m kommt nach dem l und vor dem r."],
+			],
+			"Die Leitwörter sparen Zeit: Du liest zwei Wörter statt einer ganzen Seite.",
+			{ picture: pageHeads },
+		),
+		mark(
+			"notes",
+			"Quelle ist nicht gleich Quelle",
+			"Im Wörterbuch steht: „1. Wasser, das aus der Erde tritt; 2. Herkunft einer Information“. Wo ist die zweite Bedeutung gemeint?",
+			[
+				["Die Quelle des Bachs liegt im Wald.", "Ein Bach entspringt dort. Das ist Bedeutung 1."],
+				["Nenne am Ende des Referats deine Quellen.", "Genau: Woher hast du dein Wissen?", true],
+				["An der Quelle füllten wir die Flaschen.", "In Flaschen füllt man Wasser, keine Information."],
+				["Für dieses Gerücht gibt es keine sichere Quelle.", "Genau: Niemand weiß, woher es stammt.", true],
+				["Als Quelle diente der Fahrplan.", "Genau: Dort stand die Auskunft.", true],
+			],
+			"Der Eintrag nennt alle Bedeutungen. Welche gilt, sagt dir dein Satz.",
+		),
+	],
+	tips: [
+		"Im Wörterbuch stehen Nomen in der Einzahl. Was ist die Einzahl?",
+		"Das Wort ist mit „knacken“ verwandt.",
+		"Was steht auf der Merkkarte für „Hexe“?",
+	],
+	slips: [
+		"So suchst du bis morgen. Wonach sind die Wörter sortiert?",
+		"Dann hast du das Problem umgangen. Es kommt beim nächsten Text wieder.",
+	],
+	jobs: ["Schreib drei Sätze mit Fuchs, Keks und Quelle.", "Plane, wie du drei unsichere Wörter nachschlägst."],
+	starts: ["Der Fuchs …", "Als Quelle nutze ich …", "Schwierig ist …"],
+	own: write(
+		"entry",
+		"Schreibt man „er lädt“ mit d oder ohne?\nUnter welchem Wort schlägst du nach?",
+		["laden"],
+		"„Er lädt“ ist eine Form von „laden“. Beim Infinitiv findest du auch die schwierigen Formen: du lädst, er lädt.",
+		"Verben stehen im Infinitiv im Wörterbuch.",
+	),
+	bonus: [
+		choice(
+			"compound",
+			"Du suchst „Taxifahrerprüfung“. Das Wort steht nicht im Wörterbuch.\nWas tust du?",
+			"Ich schlage die Teile einzeln nach: Taxi, Fahrer, Prüfung.",
+			[
+				"Ich lasse das Wort weg, denn was nicht im Buch steht, gibt es nicht.",
+				"Ich nehme das Wort, das an dieser Stelle im Alphabet steht.",
+				"Ich trenne es in drei Wörter und schreibe sie einzeln hin.",
+			],
+			"Im Deutschen lassen sich immer neue Zusammensetzungen bilden. Kein Wörterbuch kann alle aufnehmen. Die Bausteine findest du aber, und zusammengesetzt schreibst du sie als ein Wort.",
+			"Aus welchen Bausteinen besteht das lange Wort?",
+		),
+		order(
+			"umlaut",
+			"Im Wörterbuch zählt ä wie a.\nOrdne die vier Wörter so, wie sie dort stehen.",
+			["Fabel", "Fach", "Fächer", "Fackel"],
+			"Fab, Fac, dann der vierte Buchstabe: h kommt vor k. „Fach“ ist kürzer als „Fächer“ und steht deshalb davor. Das ä behandelst du wie ein a.",
+			"Vergleiche Buchstabe für Buchstabe und denk dir das ä als a.",
+		),
+	],
+};
+
 export const SPRACHE_B: StudioLesson[] = [
+	fremdwoerter,
 	relativsaetze,
 	dasDass,
-	nominalisierung,
-	fremdwoerter,
-	zeichensetzung,
 	schreibstrategien,
+	nominalisierung,
+	sLaute,
+	zeichensetzung,
+	woerterbuch,
 ];

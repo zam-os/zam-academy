@@ -3,14 +3,23 @@ import {
 	bookVotes,
 	brightDoor,
 	busStop,
+	doorWatch,
+	gardenFilm,
+	giantStep,
 	libraryNotice,
+	mediaMeter,
+	meterDesk,
+	paperRoll,
 	rainWindow,
+	readingWeek,
 	swapTable,
 	threeSources,
+	threeWorlds,
 	twoViews,
+	wordPress,
 } from "../scenes/lesedeck";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, mixer, order, place, spot, talk, tap, tune } from "./make";
+import { c, choice, mark, mixer, order, place, spot, talk, tap, tune, write } from "./make";
 
 /* ---------- Lesestrategien ---------- */
 const lesestrategien: StudioLesson = {
@@ -158,6 +167,491 @@ const lesestrategien: StudioLesson = {
 			],
 			"Ohne Frage weiß Mia nicht, welches Kapitel sie braucht. Und ob sie es verstanden hat, zeigt sich erst beim Erklären und Nachprüfen.",
 			"Was muss Mia wissen, bevor sie ein Kapitel auswählt?",
+		),
+	],
+};
+
+/* ---------- Kerninhalte mit eigenen Worten sichern ---------- */
+const kernaussagen: StudioLesson = {
+	id: "d6-kernaussagen",
+	picture: wordPress,
+	explore: {
+		kind: "slide",
+		from: "locker",
+		to: "fest",
+		label: "Druck der Wortpresse",
+		stops: [
+			"Vier lange Sätze zur Tauschregel. Wer soll sich das merken?",
+			"Es knirscht: Beispiele und Wiederholungen spritzen heraus.",
+			"Perfekt! Drei Notizen, und nichts Wichtiges fehlt.",
+			"Zu fest! Jetzt darf jeder Bücher nehmen, sogar gegen ein zerrissenes.",
+		],
+		goal: 3,
+	},
+	finalLook: "2",
+	again: "Den Text über die Tauschregel noch einmal lesen",
+	headline: "Presse quetscht Regel zu Brei",
+	hook: "Elif hat eine Wortpresse gebaut. Dreh sie langsam zu. Wann ist der Text kurz genug, und wann zu kurz?",
+	found: "Eine gute Notiz liegt dazwischen: Alles Überflüssige ist weg, aber jede Bedingung steht noch da.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Was darf raus?",
+			text: "Wiederholungen und Beispiele darfst du meistens streichen. Bedingungen bleiben. Fachwörter behältst du und erklärst sie, wenn jemand sie nicht kennt.",
+			chips: [
+				[c("fact", "nur gut erhaltene Bücher", "bleibt: Bedingung")],
+				[c("guess", "zum Beispiel ein Krimi", "kann weg: Beispiel")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Pfeile statt Sätze",
+			text: "Eine Ablaufgrafik zeigt auf einen Blick, was nacheinander passiert. In jedem Kasten stehen nur ein paar Wörter.",
+			leads: true,
+			chips: [
+				[c("start", "Buch prüfen", "gut erhalten?")],
+				[c("middle", "Tauschmarke bekommen")],
+				[c("end", "ein anderes Buch aussuchen")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Was bedeutet der Pfeil?",
+			text: "Ein Pfeil kann „dann“ heißen oder „deshalb“. Könnte man das verwechseln? Dann schreib das Wort dazu.",
+			chips: [
+				[c("time", "Marke holen → Buch aussuchen", "dann")],
+				[c("guess", "Regen → nasser Schulhof", "deshalb")],
+			],
+		},
+	],
+	rounds: [
+		mark(
+			"text",
+			"Streichkonzert",
+			"Dieser Text ist zu lang. Tippe die zwei Stellen an, die du streichen kannst.",
+			[
+				["In der Fahrradwerkstatt reparierst du dein Rad selbst.", "Darum geht es im ganzen Text. Das muss bleiben."],
+				["Werkzeug bekommst du nur gegen Pfand.", "„Nur gegen Pfand“ ist eine Bedingung."],
+				["Neulich war zum Beispiel Toms Klingel dran.", "Genau: Ein Beispiel, ohne das man alles versteht.", true],
+				["Den Pfandschein gibt es im Sekretariat.", "Ohne diese Angabe steht man ohne Werkzeug da."],
+				["Ohne Pfand gibt es also kein Werkzeug.", "Genau: Das stand weiter oben schon einmal.", true],
+			],
+			"Ein Beispiel und eine Wiederholung sind weg. Vermisst sie jemand?",
+		),
+		place(
+			"boxes",
+			"Dann oder deshalb?",
+			"Was heißt der Pfeil: „dann“ oder „deshalb“?",
+			[
+				["then", "dann", "time", "Reihenfolge"],
+				["so", "deshalb", "guess", "Ursache"],
+			],
+			[
+				["Teig rühren → Kuchen backen", "then", "Das Rühren ist nicht der Grund für das Backen. Es kommt nur davor."],
+				["Kapitel 1 → Kapitel 2", "then", "Hier geht es um die Reihenfolge."],
+				["Anmelden → Platz suchen → hinsetzen", "then", "Drei Schritte, einer nach dem anderen."],
+				["Wochenlang kein Wasser → Pflanze welkt", "so", "Frag: Warum welkt die Pflanze?"],
+				["Akku leer → Handy geht aus", "so", "Frag: Warum geht das Handy aus?"],
+				["Seil morsch → Seil reißt", "so", "Frag: Warum reißt das Seil?"],
+			],
+			"Klappt die Frage „Warum?“, dann heißt der Pfeil „deshalb“.",
+		),
+		mixer(
+			"Kurz und trotzdem richtig",
+			"Welche Notiz ist knapp und lässt nichts Wichtiges aus?",
+			null,
+			[
+				[
+					"„Kinder unter zehn Jahren dürfen nur mit einem Erwachsenen klettern.“",
+					[
+						["Kinder: nur mit Erwachsenen", "Gilt das auch für eine Zwölfjährige? Das Alter fehlt."],
+						["unter 10: nur mit Erwachsenen", "Alter und Bedingung stehen noch da.", true],
+						["Klettern erst ab 10", "Auch Jüngere dürfen klettern, nur nicht allein."],
+					],
+				],
+				[
+					"„Der Kurs kostet nichts, nur das Material kostet drei Euro.“",
+					[
+						["alles kostenlos", "Dann steht jemand ohne die drei Euro da."],
+						["Kurs: 3 €", "Die drei Euro gelten nicht für den Kurs."],
+						["Kurs gratis, Material 3 €", "Zwei Angaben, zwei Preise, kein Fehler.", true],
+					],
+				],
+				[
+					"„Bei Regen fällt der Lauf aus, bei Wind findet er statt.“",
+					[
+						["Lauf: nur bei Regen nicht", "Bei Wind wird gelaufen. Das sagt „nur“ mit.", true],
+						["Lauf: nur bei schönem Wetter", "Auch bei Wind wird gelaufen."],
+						["Lauf: bei Wind und Regen", "Bei Regen bleiben alle zu Hause."],
+					],
+				],
+			],
+			"Drei Notizen, die niemanden in die Irre führen.",
+		),
+	],
+	tips: [
+		"Denk an die Presse: Was ging bei zu viel Druck verloren?",
+		"Die Überschrift soll sagen, wobei die Grafik hilft.",
+		"Welches Wort kennt jemand nicht, der zum ersten Mal kommt?",
+	],
+	slips: [
+		"Das ist eine Meinung. Mit ihr kann niemand tauschen.",
+		"So wäre es kein Tausch mehr. Was muss man vorher tun?",
+	],
+	jobs: ["Zeichne drei Kästen mit Pfeilen und erkläre sie.", "Vergleiche eine Stichwortliste mit der Ablaufgrafik."],
+	starts: ["Zuerst …", "Dafür bekommst du …", "Mit der Marke …"],
+	own: choice(
+		"core",
+		"„Im Herbst fressen sich Igel eine Fettschicht an, zum Beispiel mit Käfern und Würmern. Von diesem Fett leben sie den ganzen Winterschlaf lang.“\nWas ist die Kernaussage?",
+		"Igel leben im Winterschlaf von ihrem Fett.",
+		["Igel fressen gern Käfer und Würmer.", "Im Herbst sind viele Igel unterwegs."],
+		"Käfer und Würmer sind Beispiele. Dass Igel im Herbst unterwegs sind, steht gar nicht da. Das Wesentliche ist, wozu das Fett dient.",
+		"Streich das Beispiel. Worauf läuft der Rest hinaus?",
+	),
+	bonus: [
+		choice(
+			"cause",
+			"„Seit September sind Handys im Unterricht verboten. Die Noten sind besser geworden. Warum, weiß noch niemand.“\nJemand notiert: „Handyverbot → bessere Noten“. Was stört daran?",
+			"Der Pfeil sieht nach einer Ursache aus, aber der Text lässt den Grund offen.",
+			[
+				"Die Notiz ist zu kurz, denn es fehlen die ganzen Sätze.",
+				"Der Pfeil müsste andersherum zeigen, von den Noten zum Verbot.",
+				"Der Monat September fehlt, ohne ihn versteht man nichts.",
+			],
+			"Zwei Dinge geschehen nacheinander. Ob das eine das andere verursacht, weiß laut Text niemand. Ein Pfeil ohne Beschriftung behauptet hier zu viel.",
+			"Lies den Pfeil einmal als „dann“ und einmal als „deshalb“. Was davon steht im Text?",
+		),
+		write(
+			"push",
+			"„Fahrräder dürfen über den Hof geschoben werden. Fahren ist überall auf dem Gelände verboten, auch nach dem Unterricht.“\nErgänze die Notiz mit einem Wort: „Rad auf dem Hof: nur …“",
+			["schieben", "geschoben"],
+			"„Nur schieben“ fasst beide Sätze zusammen: Schieben ist erlaubt, Fahren nicht. „Auch nach dem Unterricht“ steckt schon in „überall verboten“ und „nur“.",
+			"Was ist als Einziges erlaubt?",
+		),
+	],
+};
+
+/* ---------- Sagenwelten unterscheiden ---------- */
+const sagen: StudioLesson = {
+	id: "d6-sagen",
+	picture: threeWorlds,
+	explore: {
+		kind: "finds",
+		spots: [
+			{ id: "rock", x: 140, y: 214, r: 82, label: "der Felsen bei Nacht", ask: "Was ist mit dem Felsen?", answer: "In stillen Nächten soll dort eine versunkene Glocke läuten." },
+			{ id: "hero", x: 400, y: 250, r: 82, label: "die Gestalt vor dem Drachen", ask: "Wer traut sich da vor?", answer: "Siegfried. Er wird den Drachen besiegen." },
+			{ id: "bull", x: 660, y: 280, r: 82, label: "der weiße Stier am Meer", ask: "Woher kommt der Stier?", answer: "Es ist gar kein Stier. Es ist Zeus, der höchste griechische Gott." },
+		],
+	},
+	finalLook: "0 rock hero bull",
+	again: "Die vier Beispiele noch einmal lesen",
+	headline: "Drei Sagen und ein stiller Felsen",
+	hook: "Drei Bilder, drei alte Geschichten. Tippe jedes an und finde heraus, was darin nicht mit rechten Dingen zugeht.",
+	found: "Ein Ort, eine Heldentat, ein Gott: Jede Geschichte hat einen anderen Schwerpunkt. Daran erkennst du die Sagenart.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Drei Arten von Sagen",
+			text: "Frag nach dem Schwerpunkt: Wird ein Ort erklärt? Vollbringt jemand eine große Tat? Oder handeln Götter? Manchmal passt mehreres.",
+			chips: [
+				[c("place", "So kam der Felsen zu seinem Namen.", "Heimatsage")],
+				[c("subject", "Er besiegt den Drachen.", "Heldensage")],
+				[c("guess", "Zeus wird zum Stier.", "Göttersage")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Drei berühmte Geschichten",
+			text: "Siegfried tötet einen Drachen. Eine Wölfin säugt Romulus und Remus. Zeus entführt Europa nach Kreta. Sie wollte das nicht: Es ist eine Entführung, keine Reise.",
+			chips: [
+				[c("subject", "Siegfried", "germanisch")],
+				[c("place", "Romulus und Remus", "römisch")],
+				[c("guess", "Zeus und Europa", "griechisch")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Erzählt oder nachgewiesen?",
+			text: "Den Felsen kannst du vielleicht besuchen. Dass dort eine Glocke läutet, ist damit nicht bewiesen. Eine Sage zeigt, was sich Menschen vorstellten.",
+			chips: [
+				[c("fact", "Der Felsen ist vier Meter hoch.", "kann man messen")],
+				[c("guess", "Nachts läutet es im Stein.", "wird erzählt")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Sechs Sagen, drei Regale",
+			"Worum geht es vor allem? Stell jede Sage ins passende Regal.",
+			[
+				["home", "Heimatsage", "place"],
+				["brave", "Heldensage", "subject"],
+				["gods", "Göttersage", "guess"],
+			],
+			[
+				["Im Nixenloch soll eine Nixe wohnen. Daher hat der Teich seinen Namen.", "home", "Die Sage erklärt, warum ein Ort so heißt."],
+				["Neben der Kirche liegt ein Stein. Ein Riese soll ihn dorthin geworfen haben.", "home", "Hier wird etwas erklärt, das man im Dorf sehen kann."],
+				["Eine Kriegerin hält allein eine Brücke gegen ein ganzes Heer.", "brave", "Im Mittelpunkt steht eine außergewöhnliche Tat."],
+				["Ein Königssohn besiegt ein Ungeheuer, vor dem alle fliehen.", "brave", "Schau auf den Mut und die Tat."],
+				["Poseidon ist zornig und lässt das Meer toben.", "gods", "Poseidon ist der griechische Gott des Meeres."],
+				["Thor schleudert seinen Hammer, und es donnert.", "gods", "Thor ist der germanische Gott des Donners."],
+			],
+			"Ort, Tat, Gott: Mit drei Fragen findest du das Regal.",
+		),
+		mark(
+			"text",
+			"Mit Maßband und Kamera",
+			"Eine Sage aus Moorbach. Welche zwei Angaben könntest du an Ort und Stelle nachprüfen?",
+			[
+				["Am Dorfrand steht ein gespaltener Felsen.", "Genau: Hingehen und nachsehen genügt.", true],
+				["Ein Riese schlug ihn vor langer Zeit entzwei.", "Davon gibt es kein Foto. Das wird erzählt."],
+				["Er ärgerte sich über den Lärm der Kirchenglocken.", "Was ein Riese fühlte, kann niemand messen."],
+				["Der Spalt ist einen Meter breit.", "Genau: Dafür reicht ein Maßband.", true],
+				["Bei Vollmond hört man den Riesen noch schnarchen.", "Vielleicht hörst du etwas. Dass es ein Riese ist, weißt du nicht."],
+			],
+			"Felsen und Spalt sind da. Der Riese gehört zur Geschichte.",
+		),
+		mixer(
+			"Erfinde eine Heimatsage",
+			"Im Bild liegt ein seltsamer See. Wähle die Sätze, die eine Heimatsage daraus machen.",
+			["m0", "m1", "m2", "m3"],
+			[
+				[
+					"Der Anfang:",
+					[
+						["Es war einmal ein See in einem fernen Land.", "So fängt ein Märchen an. Eine Heimatsage nennt den Ort."],
+						["Bei Moorbach liegt ein See, der wie ein Fuß aussieht.", "Ein bestimmter Ort mit einer Besonderheit.", true],
+						["Irgendwo gab es irgendwann Wasser.", "Welcher Ort soll das sein?"],
+					],
+				],
+				[
+					"Das Unglaubliche:",
+					[
+						["Hier trat ein Riese auf, als er über die Berge stieg.", "Etwas Übernatürliches erklärt die Form.", true],
+						["Ein Bagger hob den See aus.", "Das könnte sogar stimmen. Sagenhaft ist es nicht."],
+						["Der See hat sauberes Wasser.", "Das erklärt nicht, warum er so aussieht."],
+					],
+				],
+				[
+					"Die Spur bis heute:",
+					[
+						["Und wenn sie nicht gestorben sind, …", "Der Schluss gehört zum Märchen."],
+						["Das Baden kostet zwei Euro.", "Das steht auf einem Schild, nicht in einer Sage."],
+						["Darum heißt er bis heute „Riesentritt“.", "Der Name erinnert an die Geschichte.", true],
+					],
+				],
+			],
+			"Ort, Wunder, Name bis heute: Deine Sage könnte im Heimatbuch stehen.",
+			giantStep,
+		),
+	],
+	tips: [
+		"Wer handelt in dieser Geschichte?",
+		"Was erklärt die Geschichte mit der Glocke?",
+		"Bei welchem der vier Texte könntest du alles nachmessen?",
+	],
+	slips: [
+		"Eine Verwandlung lässt sich nicht messen. Und eine Anleitung gibt es hier nicht.",
+		"Auch Sagen nennen echte Orte. Sachlich werden sie dadurch nicht.",
+	],
+	jobs: ["Ordne A, B und C einer Sagenart zu.", "Vergleiche die Sage von Rom mit einem Bericht."],
+	starts: ["A ist eine …, weil …", "B zeigt …", "In C handelt …"],
+	own: choice(
+		"rome",
+		"Eine Wölfin rettet Romulus und Remus. Später gründet Romulus der Sage nach die Stadt Rom.\nWas können wir daraus lernen?",
+		"Wie sich Menschen in Rom den Anfang ihrer Stadt erzählten",
+		["Wie die Stadt Rom wirklich gebaut wurde", "Wie man junge Wölfe großzieht"],
+		"Die Sage beweist den Ursprung der Stadt nicht. Sie zeigt aber, auf welchen besonderen Anfang man dort stolz war.",
+		"Ist das ein Nachweis oder eine Erzählung? Und wer erzählte sie?",
+	),
+	bonus: [
+		choice(
+			"herakles",
+			"Herakles ist ein Sohn des Zeus. Ein Löwe bedroht das Land, und keine Waffe kann ihn verletzen. Da erwürgt Herakles ihn mit bloßen Händen.\nWelche Zuordnung ist am besten begründet?",
+			"Heldensage, denn alles läuft auf seine außergewöhnliche Tat hinaus.",
+			[
+				"Göttersage, denn in der Geschichte kommt der Name Zeus vor.",
+				"Heimatsage, denn der Löwe lebt in einem bestimmten Land.",
+				"Sachtext, denn Löwen gibt es auch in Wirklichkeit.",
+			],
+			"Merkmale können sich überschneiden: Ein Gott wird genannt, ein Land auch. Entscheidend ist der Schwerpunkt, und das ist der Kampf mit dem Löwen.",
+			"Wovon handeln die meisten Sätze? Danach richtet sich die Sagenart.",
+		),
+		tap(
+			"trace",
+			"Ein Märchen spielt irgendwann und irgendwo. Eine Sage knüpft an etwas Bestimmtes an.\nWelche zwei Stellen sprechen hier für eine Sage?",
+			[
+				"Bei der alten Mühle von Moorbach",
+				"lebte einst ein Müller.",
+				"Eines Nachts klopfte es dreimal.",
+				"Den Abdruck der Hand",
+				"zeigt man noch heute im Mühlstein.",
+				"Da erschrak er sehr.",
+			],
+			[0, 4],
+			"Ein bestimmter Ort und eine Spur, die man angeblich heute noch sehen kann: Beides verankert die Geschichte in der wirklichen Welt. Ein Klopfen in der Nacht gäbe es auch im Märchen.",
+			"Such eine Angabe zum Ort und eine, die bis in die Gegenwart reicht.",
+		),
+	],
+};
+
+/* ---------- Den Witz eines Schwanks erklären ---------- */
+const schwank: StudioLesson = {
+	id: "d6-schwank",
+	picture: doorWatch,
+	explore: {
+		kind: "beats",
+		calls: ["Der Hausmeister geht los", "Er kommt zurück", "Und was sagt Jona?"],
+		captions: [
+			"Der Hausmeister holt zwei Kisten. Jona soll inzwischen auf die Tür achten.",
+			"Jona holt sich einen Stuhl und starrt die Tür an.",
+			"Der Hausmeister ist wieder da, beide Arme voll. Die Tür bleibt zu.",
+			"„Ich sollte sie doch nur im Auge halten“, sagt Jona.",
+		],
+	},
+	finalLook: "3",
+	again: "Den Schwank von der Tür noch einmal lesen",
+	headline: "Tür bestens bewacht, leider zu",
+	hook: "„Halte die Tür im Auge!“ Eine einfache Bitte. Was soll da schon schiefgehen? Schau zu.",
+	found: "Du hast geahnt, was Jona tun sollte. Er tat etwas anderes. Aus diesem Unterschied entsteht der Witz.",
+	pieces: [
+		{
+			kind: "text",
+			title: "So ist ein Schwank gebaut",
+			text: "Zuerst erwartest du etwas. Dann kommt es anders. Am Schluss steht die Pointe, oft nur ein einziger Satz.",
+			leads: true,
+			chips: [
+				[c("start", "Jona wird beim Tragen helfen.", "Erwartung")],
+				[c("middle", "Er schaut nur zu.", "Wendung")],
+				[c("end", "„Ich sollte sie doch nur …“", "Pointe")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Eine Schwäche, die viele kennen",
+			text: "Ein Schwank zeigt gern, wie Menschen sind: Sie prahlen, urteilen zu schnell oder hören nur halb hin. Erkläre, welche Schwäche du entdeckst.",
+			chips: [[c("guess", "prahlen"), c("time", "vorschnell urteilen"), c("plain", "nur halb hinhören")]],
+		},
+		{
+			kind: "text",
+			title: "Fairer Spott",
+			text: "Lachen darfst du über das, was jemand tut. Unfair wird es, wenn über Herkunft, Körper oder Können gelacht wird.",
+			chips: [
+				[c("fact", "Er prahlt und fällt damit herein.", "fair")],
+				[c("guess", "Er spricht mit Akzent.", "unfair")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"steps",
+			"Till Eulenspiegel in der Backstube",
+			"Diesen Schwank erzählt man sich seit 500 Jahren. Bring ihn in die richtige Folge.",
+			[
+				["a", "Ausgangslage", "start"],
+				["b", "Spott", "middle"],
+				["c", "Wendung", "middle"],
+				["d", "Schluss", "end"],
+			],
+			[
+				["Till hilft in einer Bäckerei und fragt, was er backen soll.", "a", "Damit fängt es an: Wer ist wo, und was will er?"],
+				["„Eulen und Meerkatzen!“, spottet der Bäcker.", "b", "Der Bäcker antwortet auf eine Frage. Auf welche?"],
+				["Am Morgen liegt der Laden voller Eulen und Meerkatzen aus Teig.", "c", "Das geht nur, wenn jemand das Wort „Eulen“ schon gesagt hat."],
+				["Der Bäcker tobt. Till verkauft die Tiere und verdient gut daran.", "d", "Erst muss es etwas zu verkaufen geben."],
+			],
+			"Der Bäcker wollte sich lustig machen. Am Ende lacht Till.",
+		),
+		mark(
+			"text",
+			"Der Held im Wirtshaus",
+			"Tippe die zwei Stellen an, die überhaupt nicht zusammenpassen.",
+			[
+				["Ein Reisender rief: „Ich fürchte mich vor nichts!“", "Genau: Hier nimmt er den Mund sehr voll.", true],
+				["Alle im Wirtshaus staunten.", "Das zeigt nur, dass man ihm glaubte."],
+				["Da huschte eine Maus über den Boden.", "Die Maus löst die Wendung aus. Was tut der Mann?"],
+				["Er sprang mit einem Schrei auf den Tisch.", "Genau: So sieht also Furchtlosigkeit aus.", true],
+				["„Nur aus Vorsicht“, sagte er, „ich wollte sie nicht erschrecken.“", "Das ist die Ausrede am Schluss, also die Pointe."],
+			],
+			"Große Worte, kleine Maus: Der Schwank nimmt die Prahlerei aufs Korn.",
+		),
+		mixer(
+			"Beim Wort genommen",
+			"Schreib drei Pointen: Wähle, was jemand tut, der alles wörtlich nimmt.",
+			null,
+			[
+				[
+					"„Nehmen Sie bitte Platz!“, sagt Frau Kaya. Der Besucher …",
+					[
+						["setzt sich auf den Stuhl.", "So war es gemeint. Dann lacht aber niemand."],
+						["klemmt sich den Stuhl unter den Arm und geht.", "Er „nimmt“ den Platz wirklich mit.", true],
+						["fragt nach der Uhrzeit.", "Das hat mit dem Satz nichts zu tun."],
+					],
+				],
+				[
+					"„Fass dich kurz!“, bittet Lea. Tom …",
+					[
+						["tippt sich eine Sekunde lang an die Nase.", "Er „fasst sich“, und zwar kurz.", true],
+						["erzählt nur das Wichtigste.", "Genau so hat Lea es gemeint. Wo bleibt der Witz?"],
+						["holt sein Pausenbrot.", "Das kommt nicht aus dem Satz."],
+					],
+				],
+				[
+					"„Leg einen Zahn zu!“, ruft die Trainerin. Ben …",
+					[
+						["rennt schneller.", "Das wollte die Trainerin. Eine Pointe ist es nicht."],
+						["bindet sich die Schuhe zu.", "Das wäre auch ohne ihren Ruf passiert."],
+						["sucht auf dem Rasen nach einem Zahn.", "Er denkt an echte Zähne.", true],
+					],
+				],
+			],
+			"Dreimal beim Wort genommen, dreimal etwas zu lachen.",
+		),
+	],
+	tips: [
+		"Was wollte der Hausmeister, und was tat Jona?",
+		"Es geht um eine einzelne Schwäche und nicht um alle Menschen.",
+		"Eine Deutung geht weiter als „lustig“. Wo kommst du selbst darin vor?",
+	],
+	slips: [
+		"Über die Farbe der Kisten lacht niemand. Schau auf die Tür.",
+		"Aus einer einzigen Geschichte folgt nichts über alle Kinder.",
+	],
+	jobs: ["Erkläre die Pointe in drei Sätzen.", "Erfinde einen Schwank zu „Wirf einen Blick hinein“."],
+	starts: ["Der Hausmeister erwartet …", "Jona aber …", "Der Schwank zeigt, wie …"],
+	own: choice(
+		"fish",
+		"„Ich kann jedes Tier nachmachen!“, prahlt ein Mann. „Dann mach einen Fisch nach“, sagt ein Kind. Der Mann überlegt lange und schweigt. „Großartig“, ruft das Kind, „genau so klingt er!“\nWelche Schwäche wird hier vorgeführt?",
+		"die Angeberei des Mannes",
+		["die Langeweile des Kindes", "die Stummheit der Fische"],
+		"Der Mann hat zu viel versprochen. Das Kind entlarvt ihn, ohne ihn zu beschimpfen.",
+		"Wer verspricht hier mehr, als er halten kann?",
+	),
+	bonus: [
+		order(
+			"reader",
+			"Dieser Schwank ist durcheinandergeraten. Ordne ihn so, dass die Pointe am Schluss steht.",
+			[
+				"„Ich lese jedes Buch an einem Tag“, prahlte Herr Klug.",
+				"Da drückte ihm ein Mädchen einen dicken Band in die Hand.",
+				"Am nächsten Tag brachte er ihn stolz zurück.",
+				"„Und, worum ging es?“, fragte das Mädchen.",
+				"„Um sieben war ich fertig“, sagte er. „Mehr weiß ich nicht.“",
+			],
+			"Die Prahlerei steht vorn, die Probe folgt. Die Pointe spielt mit „um“: Das Mädchen fragt nach dem Inhalt, Herr Klug nennt eine Uhrzeit.",
+			"Such zuerst den Satz mit der Prahlerei. Welche Antwort passt nicht zur Frage?",
+		),
+		choice(
+			"unfair",
+			"Der Schwank mit dem Fisch soll umgeschrieben werden. Welche Änderung macht den Spott unfair?",
+			"Alle lachen den Mann aus, weil er einen Sprachfehler hat.",
+			[
+				"Der Mann prahlt noch lauter und verspricht auch Pflanzen.",
+				"Das Kind fragt nach einem Regenwurm statt nach einem Fisch.",
+				"Am Ende muss auch der Mann über sich selbst lachen.",
+			],
+			"Für seine Prahlerei kann der Mann etwas, für einen Sprachfehler nicht. Die drei anderen Änderungen spotten weiter nur über das, was er tut.",
+			"Wofür kann der Mann etwas und wofür nicht?",
 		),
 	],
 };
@@ -597,6 +1091,198 @@ const gedicht: StudioLesson = {
 			[2, 3],
 			"Ampel und Straße sind Dinge, die zwinkern und gähnen: Personifikationen. „Wie ein Käfer“ ist ein Vergleich, und der Fahrer ist wirklich ein Mensch.",
 			"Frag bei jedem Vers: Wer handelt, ein Mensch oder ein Ding?",
+		),
+	],
+};
+
+/* ---------- Zwei Bücher lesen und Erfahrungen teilen ---------- */
+const perDay = [5, 10, 15, 20];
+const perWeek = [3, 5, 7];
+const PAGES = 180;
+/** The week in which the last page is read. */
+const lastWeek = (s: number[]) => Math.ceil(PAGES / (perDay[s[0]] * perWeek[s[1]]));
+const leserolle: StudioLesson = {
+	id: "d6-leserolle",
+	picture: paperRoll,
+	explore: {
+		kind: "slide",
+		from: "zu",
+		to: "ausgezogen",
+		label: "Papierstreifen in der Rolle",
+		stops: [
+			"Zwei alte Papprollen, zwei Papierstreifen. Was steht darauf?",
+			"Zuerst der Titel und wer das Buch geschrieben hat.",
+			"Dann kurz, was passiert, und eine Stelle als Beleg.",
+			"Eine Frage, die dich beim Lesen beschäftigt, und dein Urteil.",
+			"Rolle 1 ist voll. Rolle 2 ist noch leer. Was fehlt?",
+		],
+		goal: 4,
+	},
+	finalLook: "4",
+	again: "Die Vorlage für die Lesekarte noch einmal lesen",
+	headline: "Zwei Bücher passen in zwei Rollen",
+	hook: "Leila sammelt ihre Leseerlebnisse in Papprollen. Zieh den Streifen langsam heraus. Was kommt zum Vorschein?",
+	found: "Fünf Felder erzählen von einem Buch. Die zweite Rolle füllt sich erst, wenn du weiterliest.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Zwei ganze Bücher",
+			text: "In diesem Schuljahr liest du mindestens zwei Bücher von vorn bis hinten, und zwar von verschiedenen Autorinnen oder Autoren. Ein Ausschnitt zählt nicht.",
+			look: "4",
+		},
+		{
+			kind: "text",
+			title: "Inhalt und Meinung trennen",
+			text: "Schreib auf, was im Buch geschieht, und daneben, was du davon hältst. Mit „weil“ wird aus deiner Meinung ein Urteil.",
+			chips: [
+				[c("fact", "Nika findet drei Hinweise.", "Inhalt")],
+				[c("guess", "Mir gefällt das, weil ich mitraten kann.", "Urteil")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Für wen ist das Buch?",
+			text: "Eine Empfehlung passt zu bestimmten Leuten. Sag, für wen sie gilt und warum. Den Schluss behältst du für dich.",
+			leads: true,
+			chips: [
+				[c("subject", "Wer Rätsel mag, …", "für wen")],
+				[c("middle", "… denn jedes Kapitel bringt einen neuen Hinweis.", "warum")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"rows",
+			"Vier Kinder, vier Bücher",
+			"Welches Buch passt zu wem? Ordne zu.",
+			[
+				["lio", "Lio löst gern Rätsel.", "subject"],
+				["alex", "Alex will wissen, wie Vulkane entstehen.", "place"],
+				["mila", "Mila will lachen.", "time"],
+				["nuri", "Nuri hat jeden Tag nur zehn Minuten.", "middle"],
+			],
+			[
+				["In jedem Kapitel ist ein Hinweis versteckt.", "lio", "Hier kann man mitraten."],
+				["Ein Sachbuch mit Zeichnungen und Register", "alex", "Für eine Sachfrage hilft kein Roman."],
+				["Der Hund der Schulleiterin frisst alle Einladungen.", "mila", "Stell dir das vor. Wer hätte daran Spaß?"],
+				["40 Kapitel, und keines ist länger als vier Seiten", "nuri", "Kurze Kapitel passen in kurze Pausen."],
+			],
+			"Interesse, Frage, Laune, Zeit: Danach kannst du auch deine zwei Bücher auswählen.",
+		),
+		tune(
+			"Dein Leseplan",
+			"Das Buch hat 180 Seiten. Stell den Plan so ein, dass er zu den Wünschen passt.",
+			[
+				{ id: "s", label: "Seiten am Tag", stops: perDay.map(String) },
+				{ id: "d", label: "Lesetage in der Woche", stops: ["Mo, Mi, Fr", "Mo bis Fr", "jeden Tag"] },
+			],
+			[0, 0],
+			(s) => `${perDay[s[0]] * perWeek[s[1]]} Seiten in der Woche. Ausgelesen in der ${lastWeek(s)}. Woche.`,
+			[
+				[
+					"Nur Montag, Mittwoch, Freitag. In der 4. Woche soll das Buch ausgelesen sein.",
+					(s) => s[1] === 0 && lastWeek(s) <= 4,
+					"Bleib bei drei Tagen und lies dafür mehr Seiten.",
+				],
+				[
+					"Mehr als 10 Seiten am Tag sind dir zu viel. Trotzdem: fertig in der 4. Woche.",
+					(s) => perDay[s[0]] <= 10 && lastWeek(s) <= 4,
+					"Wenn es nicht mehr Seiten werden dürfen, brauchst du mehr Tage.",
+				],
+				[
+					"In zwei Wochen stellst du das Buch vor. Das Wochenende bleibt frei.",
+					(s) => s[1] < 2 && lastWeek(s) <= 2,
+					"Samstag und Sonntag fallen weg. Wie viele Seiten schaffst du an den anderen Tagen?",
+				],
+			],
+			"Mit einem Plan wird aus 180 Seiten ein kleines Stück für jeden Tag.",
+			{ picture: readingWeek },
+		),
+		talk(
+			"Ein Buch für Tom",
+			"Du bist Leila. Tom sucht etwas zum Lesen. Empfiehl ihm dein Buch „Nebel über Block 9“.",
+			"tom",
+			"leila",
+			[
+				[
+					"Und, ist das Buch gut?",
+					[
+						["Ja, voll!", "Und warum? Tom braucht ein Beispiel."],
+						["Ich musste ständig mitraten, wer die Fahrräder stiehlt.", "Du sagst, wie das Buch auf dich gewirkt hat.", true],
+						["Es hat 180 Seiten.", "Das stimmt. Aber ist es deswegen gut?"],
+					],
+				],
+				[
+					"Worum geht es denn?",
+					[
+						["Am Ende war es der Hausmeister.", "Jetzt muss Tom es nicht mehr lesen."],
+						["Lies doch selbst.", "Tom hat dich gefragt. Mach ihn neugierig!"],
+						["Nachts verschwinden Räder, und Nika legt sich auf die Lauer.", "Tom weiß genug, und die Lösung bleibt geheim.", true],
+					],
+				],
+				[
+					"Hm, eigentlich lese ich nur Comics.",
+					[
+						["Dann hast du keine Ahnung von Büchern.", "So greift Tom nie zu."],
+						["Die Kapitel sind kurz, und zu jedem gibt es eine Zeichnung.", "Du gehst darauf ein, was Tom mag.", true],
+						["Comics sind doch keine Bücher.", "Damit redest du Toms Geschmack schlecht."],
+					],
+				],
+			],
+			"Kurze Kapitel und Bilder? Gib mal her!",
+			"Eindruck, Inhalt ohne Lösung, auf Tom eingegangen: So empfiehlt man ein Buch.",
+		),
+	],
+	tips: [
+		"Zwei Rollen, zwei Bücher: Darf dieselbe Person beide geschrieben haben?",
+		"Such die Antwort, die sagt, warum das Buch so wirkt.",
+		"Was hilft dir, wenn du etwas nachschlagen und verstehen willst?",
+	],
+	slips: [
+		"Ein Klappentext macht neugierig. Gelesen ist das Buch damit nicht.",
+		"Ein Übungstext ist kurz. Für eine ganze Rolle reicht er nicht.",
+	],
+	jobs: ["Fülle eine Lesekarte aus oder mach einen Leseplan.", "Vergleiche zwei Bücher oder plane den Vergleich."],
+	starts: ["Titel und Autorin oder Autor: …", "Bis Seite … geschieht …", "Mir gefällt …, weil …"],
+	own: tap(
+		"reasons",
+		"In Rolle 1 stehen fünf Urteile.\nTippe die zwei an, die schon begründet sind.",
+		[
+			"Das Ende war toll.",
+			"Ich mag Nika, weil sie Fehler zugibt.",
+			"Kapitel 4: gähn!",
+			"Dank der kurzen Kapitel bin ich drangeblieben.",
+			"Bestes Buch der Welt!",
+		],
+		[1, 3],
+		"„Weil sie Fehler zugibt“ und „dank der kurzen Kapitel“ nennen einen Grund. Die drei anderen sagen nur, dass etwas gut oder langweilig war.",
+		"Ein Grund braucht nicht immer das Wort „weil“.",
+	),
+	bonus: [
+		choice(
+			"compare",
+			"Du stellst zwei Bücher nebeneinander.\nWelcher Satz vergleicht sie wirklich?",
+			"Beide Hauptfiguren ziehen um, aber nur Nika erzählt selbst davon.",
+			[
+				"Buch 1 handelt von Nika, und Buch 2 hat 240 Seiten.",
+				"Buch 1 finde ich gut, und Buch 2 finde ich auch gut.",
+				"In Buch 1 regnet es oft, in Buch 2 gibt es einen Hund.",
+			],
+			"Ein Vergleich betrachtet dasselbe Merkmal in beiden Büchern: hier den Umzug und wer davon erzählt. Inhalt und Seitenzahl lassen sich nicht vergleichen, und „auch gut“ sagt nichts über die Bücher.",
+			"Prüfe, ob beide Hälften des Satzes über dasselbe Merkmal sprechen.",
+		),
+		order(
+			"talk",
+			"Leilas Buchvorstellung ist durcheinandergeraten. Ordne sie.",
+			[
+				"Mein Buch heißt „Nebel über Block 9“.",
+				"Darin verschwinden jede Nacht Fahrräder aus demselben Hof.",
+				"Deshalb legt sich Nika dort auf die Lauer.",
+				"Was sie im Nebel sieht, verrate ich euch nicht.",
+				"Wer selbst gern ermittelt, kann das Buch bei mir ausleihen.",
+			],
+			"„Darin“ braucht den Titel, „deshalb“ und „dort“ brauchen den Diebstahl im Hof. Die Empfehlung steht am Schluss, wenn alle neugierig sind.",
+			"Achte auf „darin“, „deshalb“ und „dort“. Worauf beziehen sie sich?",
 		),
 	],
 };
@@ -1051,12 +1737,352 @@ const recherche: StudioLesson = {
 	],
 };
 
+/* ---------- Medien nach ihrem Zweck nutzen ---------- */
+const medienfunktionen: StudioLesson = {
+	id: "d6-medienfunktionen",
+	picture: mediaMeter,
+	explore: {
+		kind: "choose",
+		options: [
+			{ text: "Seite des Museums", say: "Öffnungszeiten, Preise, Ausstellung: Das Messgerät für Wissen schießt nach oben." },
+			{ text: "Hörgeschichte", say: "Ein Abenteuer auf hoher See. Du hörst zu, weil es Spaß macht." },
+			{ text: "Videoanruf mit Opa", say: "Hier reden zwei miteinander. Und Opa macht nebenbei Witze." },
+			{ text: "Quiz mit Erklärungen", say: "Zwei Geräte schlagen aus! Raten macht Spaß, und zu jeder Antwort erfährst du etwas." },
+		],
+	},
+	finalLook: "4",
+	again: "Die vier Beispiele noch einmal lesen",
+	headline: "Messgerät schlägt doppelt aus",
+	hook: "Wozu ist das gut? Tippe vier Angebote an und schau, welche Messgeräte sich bewegen.",
+	found: "Manche Angebote haben einen klaren Zweck. Andere mischen zwei. Dann entscheidet, was überwiegt.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Drei Aufgaben von Medien",
+			text: "Medien unterhalten dich, informieren dich oder bringen dich mit anderen ins Gespräch. Das nennt man ihre Funktionen.",
+			chips: [
+				[c("time", "Hörspiel, Komödie, Comic", "unterhalten")],
+				[c("fact", "Lexikon, Fahrplan, Anleitung", "informieren")],
+				[c("place", "Anruf, Chat, Brief", "sich austauschen")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Gemischt ist erlaubt",
+			text: "Ein lustiges Erklärvideo informiert und unterhält. Frag nach dem Schwerpunkt: Was bliebe übrig, wenn du die Witze streichst?",
+			look: "4",
+		},
+		{
+			kind: "text",
+			title: "Erst das Ziel, dann das Medium",
+			text: "Überleg vorher, was du erreichen willst. Prüfe danach, ob es geklappt hat.",
+			leads: true,
+			chips: [
+				[c("start", "Ich will wissen, wann das Freibad öffnet.", "Ziel")],
+				[c("middle", "Seite des Freibads", "Medium")],
+				[c("end", "Uhrzeit gefunden, Stand von heute", "geprüft")],
+			],
+		},
+	],
+	rounds: [
+		tune(
+			"Stell die Messgeräte ein",
+			"Wie viel Spaß, Wissen und Austausch stecken darin? Stell die Geräte passend ein.",
+			[
+				{ id: "a", label: "Spaß", stops: ["aus", "etwas", "viel"] },
+				{ id: "b", label: "Wissen", stops: ["aus", "etwas", "viel"] },
+				{ id: "c", label: "Austausch", stops: ["aus", "etwas", "viel"] },
+			],
+			[0, 0, 0],
+			(s) => {
+				const on = ["unterhält", "informiert", "verbindet Leute"].filter((_, i) => s[i] > 0);
+				return on.length ? `Dieses Angebot ${on.join(" und ")}.` : "Alle Geräte stehen auf null.";
+			},
+			[
+				["Der Wetterbericht im Radio", (s) => s[1] === 2 && s[0] < 2 && s[2] === 0, "Der Sprecher will dir etwas mitteilen. Antworten kannst du ihm nicht."],
+				["Ein witziges Video, das erklärt, warum Katzen schnurren", (s) => s[0] > 0 && s[1] > 0 && s[2] === 0, "Zwei Geräte schlagen aus. Welches bleibt aus?"],
+				["Eine Chatgruppe plant das Zeltlager", (s) => s[2] === 2 && s[0] < 2 && s[1] < 2, "Alle schreiben und antworten. Welches Gerät steht dann ganz oben?"],
+			],
+			"Wetter, Katzenvideo, Zeltlager: drei Angebote, drei ganz verschiedene Mischungen.",
+			{ picture: meterDesk },
+		),
+		place(
+			"rows",
+			"Samis Nachmittag",
+			"Sami hat vier Ziele. Welches Medium hilft ihm jeweils?",
+			[
+				["pool", "wissen, ob das Freibad heute offen ist", "fact"],
+				["train", "auf der Zugfahrt lachen", "time"],
+				["cousin", "der Cousine in Ankara vom Turnier erzählen", "place"],
+				["wolf", "für das Referat nachlesen, was Wölfe fressen", "middle"],
+			],
+			[
+				["Internetseite des Freibads", "pool", "Wer weiß am sichersten, was heute gilt?"],
+				["Comic über einen tollpatschigen Ritter", "train", "Hier geht es nur um gute Laune."],
+				["Sprachnachricht", "cousin", "Sami möchte, dass jemand Bestimmtes ihn hört und antwortet."],
+				["Sachbuch über Wildtiere", "wolf", "Für ein Referat brauchst du geprüftes Wissen."],
+			],
+			"Erst das Ziel, dann das Medium: So verliert Sami keine Zeit.",
+		),
+		mark(
+			"chat",
+			"Wer wartet auf Antwort?",
+			"Im Klassenchat geht alles durcheinander. Auf welche zwei Nachrichten sollte jemand antworten?",
+			[
+				["Eva: Mein Kater schläft gerade in meinem Schulranzen!", "Das soll zum Schmunzeln bringen. Eine Antwort braucht Eva nicht."],
+				["Ben: Kann mir jemand Seite 14 schicken?", "Genau: Ben bittet um etwas und wartet.", true],
+				["Mila: Kraken haben übrigens drei Herzen.", "Das ist eine Information. Man darf staunen, muss aber nicht antworten."],
+				["Lio: Wer bringt morgen den Ball mit?", "Genau: Ohne Antwort gibt es morgen kein Spiel.", true],
+				["Eva: Gute Nacht zusammen!", "Ein Gruß. Niemand wartet hier auf etwas."],
+			],
+			"Ein Chat dient dem Austausch, und trotzdem stecken Spaß und Wissen darin.",
+		),
+	],
+	tips: [
+		"Wer schreibt die Nachricht, und worauf wartet diese Person?",
+		"Denk an die beiden Messgeräte beim Quiz.",
+		"Wer weiß am besten, wann geöffnet ist?",
+	],
+	slips: [
+		"Beim Treffpunkt müssen sich alle einigen. Geht das ohne Austausch?",
+		"Eine Frage ist noch kein geprüftes Wissen. Was will sie erreichen?",
+	],
+	jobs: ["Ordne A bis C zu und begründe die Mischung in D.", "Plane drei Medien für einen Museumsbesuch."],
+	starts: ["A dient vor allem …", "Bei C geht es um …", "D verbindet …"],
+	own: tap(
+		"exchange",
+		"Welche zwei Angebote nutzt du vor allem, um dich mit jemandem auszutauschen?",
+		["ein Brief an die Tante", "ein Lexikonartikel", "ein Telefonat", "ein Hörspiel", "ein Busfahrplan"],
+		[0, 2],
+		"Beim Brief und beim Telefonat gibt es jemanden, der antworten kann. Lexikon und Fahrplan informieren, ein Hörspiel unterhält.",
+		"Frag dich: Wer könnte mir hier antworten?",
+	),
+	bonus: [
+		choice(
+			"ad",
+			"Ein Video zeigt zwei Minuten lang verrückte Tricks mit einem Skateboard. Am Ende steht: „Nur diese Woche: jetzt bestellen!“\nWas ist der eigentliche Zweck?",
+			"Es will etwas verkaufen. Der Spaß soll dir Lust darauf machen.",
+			[
+				"Es will nur unterhalten, denn die Tricks sind lustig.",
+				"Es informiert neutral darüber, welche Skateboards es gibt.",
+				"Es will, dass Skater miteinander ins Gespräch kommen.",
+			],
+			"Das Video unterhält wirklich, aber dafür wurde es nicht gemacht. Der letzte Satz verrät die Absicht: Es ist Werbung.",
+			"Achte auf den letzten Satz im Video. Wem nützt er?",
+		),
+		tap(
+			"blog",
+			"Ein Blogeintrag soll vor allem unterhalten. Zwei Sätze darin geben trotzdem verlässliche Auskunft für andere Besucher. Welche?",
+			[
+				"Popcorn im Haar, und das im Planetarium!",
+				"Die Vorführung beginnt täglich um 17 Uhr.",
+				"Mein Bruder schnarchte lauter als der Urknall.",
+				"Kinder unter sechs Jahren zahlen nichts.",
+				"So einen Abend erlebst du nie wieder.",
+			],
+			[1, 3],
+			"Beginn und Preis kann jeder nachprüfen und nutzen. Popcorn, Schnarchen und der letzte Satz erzählen vom Erlebnis.",
+			"Welche Sätze könnten auch auf der Seite des Planetariums stehen?",
+		),
+	],
+};
+
+/* ---------- Medien begründet bewerten ---------- */
+const medienkritik: StudioLesson = {
+	id: "d6-medienkritik",
+	picture: gardenFilm,
+	explore: {
+		kind: "finds",
+		spots: [
+			{ id: "soil", x: 128, y: 278, r: 78, label: "ein Kind mit Schubkarre im Dunkeln", ask: "Wer steht links im Dunkeln?", answer: "Sam. Er hat zwei Tage lang Erde geschleppt." },
+			{ id: "water", x: 574, y: 278, r: 68, label: "ein Kind mit Gießkanne im Dunkeln", ask: "Wer hält die Gießkanne?", answer: "Lina. Sie hat jeden Morgen gegossen." },
+			{ id: "plan", x: 706, y: 278, r: 62, label: "ein Kind mit einem Plan im Dunkeln", ask: "Und wer steht ganz rechts?", answer: "Tom. Von ihm stammt der Plan für die Beete." },
+		],
+	},
+	finalLook: "0 soil water plan",
+	again: "Die Filmszene noch einmal lesen",
+	headline: "Drei Namen fehlen im Abspann",
+	hook: "Der Garten ist gerettet, die Heldin jubelt. Hat sie das allein geschafft? Tippe ins Dunkle.",
+	found: "Der Film feiert eine Person. Wer genau hinschaut, entdeckt drei weitere. Darüber lohnt sich eine Rezension.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Was in eine Rezension gehört",
+			text: "Erzähl knapp, worum es geht. Bewerte dann und nenn zu jedem Urteil ein Beispiel. Zum Schluss sagst du, für wen sich der Film lohnt.",
+			leads: true,
+			chips: [
+				[c("start", "Eine Gruppe rettet einen Garten.", "Inhalt")],
+				[c("middle", "Die Nebenfiguren bleiben blass.", "Urteil")],
+				[c("middle", "Im Schlussbild fehlen sie ganz.", "Beispiel")],
+				[c("end", "Für alle, die Abenteuer mögen.", "Empfehlung")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Womit misst du?",
+			text: "„Gut“ und „doof“ sind Geschmack. Mit Kriterien wird daraus ein Urteil, das andere verstehen können.",
+			chips: [
+				[c("fact", "Versteht man es?", "Verständlichkeit"), c("fact", "Für wen ist es?", "Zielgruppe")],
+				[c("fact", "Bleibt man dran?", "Unterhaltung"), c("fact", "Was habe ich davon?", "Nutzen")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Vorbilder prüfen",
+			text: "Du darfst eine Figur mögen und trotzdem fragen: Was zeigt der Film nicht? Welche Folgen hätte das im Alltag? Will ich so handeln?",
+			chips: [
+				[c("fact", "mutig, gibt nicht auf", "das gefällt mir")],
+				[c("guess", "dankt niemandem", "das nicht")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"steps",
+			"Eine Rezension bekommt Ordnung",
+			"Es geht um den Film „Das schnellste Floß“. Leg die vier Sätze in eine sinnvolle Folge.",
+			[
+				["a", "Inhalt", "start"],
+				["b", "Urteil", "middle"],
+				["c", "Beispiel dazu", "middle"],
+				["d", "Empfehlung", "end"],
+			],
+			[
+				["Zwei Geschwister bauen ein Floß für ein Rennen.", "a", "Dieser Satz bewertet nicht. Er sagt, worum es geht."],
+				["Der Film ist lustig, aber etwas zu lang.", "b", "Hier steht eine Bewertung. Wo gehört sie hin?"],
+				["Allein der Start des Rennens dauert zwölf Minuten.", "c", "Das belegt, warum der Film zu lang wirkt."],
+				["Trotzdem lohnt er sich für alle, die gern basteln.", "d", "„Für alle, die …“ nennt ein Publikum."],
+			],
+			"Inhalt, Urteil, Beispiel, Empfehlung: Damit kann jeder entscheiden, ob er ins Kino geht.",
+		),
+		mixer(
+			"Vom Geschmack zum Urteil",
+			"Drei Kinder waren im Kino. Such zu jedem Ausruf die begründete Fassung.",
+			null,
+			[
+				[
+					"„Voll langweilig!“",
+					[
+						["Der Film ist wirklich sehr, sehr langweilig.", "Das ist derselbe Ausruf, nur länger."],
+						["Zwanzig Minuten lang reparieren die beiden stumm ihr Floß.", "Jetzt weiß man, woran es liegt.", true],
+						["Im Kino war es warm.", "Das sagt etwas über den Saal, nicht über den Film."],
+					],
+				],
+				[
+					"„Die Musik war super!“",
+					[
+						["Die Trommeln werden schneller, je näher das Ziel kommt.", "Du nennst ein Mittel und eine Stelle.", true],
+						["Alle fanden die Musik super.", "Hast du alle gefragt? Und warum fanden sie das?"],
+						["Es gab Musik von Anfang bis Ende.", "Das beschreibt nur, dass Musik da war."],
+					],
+				],
+				[
+					"„Das kapiert doch keiner!“",
+					[
+						["Die Zuschauer sind selber schuld.", "Das greift Leute an und bewertet nicht den Film."],
+						["Man müsste ihn zweimal ansehen.", "Warum? Der Grund fehlt noch."],
+						["Wer Teil 1 nicht kennt, weiß nicht, wer Kapitän Rost ist.", "So prüft man die Verständlichkeit.", true],
+					],
+				],
+			],
+			"Drei Ausrufe, drei Belege: Darüber kann man reden.",
+		),
+		talk(
+			"Tom und der Videostar",
+			"Du bist Mira. Tom schwärmt von Turbo-Theo, der im Internet gefährliche Sprünge zeigt. Bring ihn zum Nachdenken.",
+			"tom",
+			"mira",
+			[
+				[
+					"Theo ist vom Garagendach gesprungen und einfach weitergelaufen!",
+					[
+						["Theo ist blöd.", "Dann verteidigt Tom ihn nur."],
+						["Was zeigt das Video wohl nicht?", "Du fragst nach dem, was fehlt.", true],
+						["Cool, das machen wir auch!", "Im Alltag kann das im Krankenhaus enden."],
+					],
+				],
+				[
+					"Na ja, da ist ein Schnitt drin. Vielleicht lag unten eine Matte.",
+					[
+						["Dann ist alles an Theo gelogen.", "Das weißt du nicht. Bleib bei dieser einen Szene."],
+						["Matten sind langweilig.", "Genau die Matte schützt ihn vielleicht."],
+						["Und wer ohne Matte springt, sieht im Video nichts davon.", "Du nennst die Folge, die im Video fehlt.", true],
+					],
+				],
+				[
+					"Trotzdem ist er mein Vorbild. Darf ich ihn jetzt nicht mehr mögen?",
+					[
+						["Doch. Sein Mut gefällt mir auch, der Sprung nicht.", "Mögen und prüfen geht zusammen.", true],
+						["Nein, das ist verboten.", "Niemand muss eine Figur ganz ablehnen."],
+						["Mach einfach alles nach, was er tut.", "Ein Vorbild ist keine Anleitung."],
+					],
+				],
+			],
+			"Stimmt. Ich schaue seine Videos, aber aufs Dach steige ich nicht.",
+			"Tom mag Theo noch immer. Nur glaubt er nicht mehr alles.",
+		),
+	],
+	tips: [
+		"Such den Satz mit einem Urteil und einer Einschränkung.",
+		"Wer im Dunkeln stand, sah man erst auf den zweiten Blick. Was könnte noch fehlen?",
+		"Eine gute Empfehlung passt nicht für jeden. Wo steht, für wen?",
+	],
+	slips: [
+		"Das ist Begeisterung ohne Grund. Was genau war gut?",
+		"Mögen und nachmachen sind zweierlei. Und wo steht hier eine Bewertung?",
+	],
+	jobs: ["Schreib eine kurze Rezension der Gartenszene.", "Erfinde einen Schluss, in dem alle vorkommen."],
+	starts: ["Die Szene erzählt …", "Gut gelungen ist …, denn …", "Ich empfehle sie …"],
+	own: choice(
+		"measure",
+		"„Die Sätze sind kurz, und jedes Fachwort wird erklärt.“\nWonach wurde das Sachbuch hier beurteilt?",
+		"nach der Verständlichkeit",
+		["nach der Spannung", "nach dem Preis"],
+		"Kurze Sätze und erklärte Fachwörter helfen beim Verstehen. Ob das Buch spannend ist oder was es kostet, steht nicht da.",
+		"Was wird leichter, wenn Wörter erklärt werden?",
+	),
+	bonus: [
+		choice(
+			"missing",
+			"In einer Serie lernt Kai nie und schreibt trotzdem nur Einsen. Alle bewundern ihn dafür.\nWelche Frage prüft dieses Vorbild am besten?",
+			"Was müsste jemand im echten Leben für solche Noten tun?",
+			[
+				"Welche Noten hatte der Schauspieler früher in der Schule?",
+				"Wie viele Folgen der Serie gibt es schon?",
+				"Warum heißt die Figur ausgerechnet Kai?",
+			],
+			"Die Serie blendet die Arbeit hinter dem Erfolg aus. Wer nach dem Alltag fragt, merkt das. Der Schauspieler ist nicht die Figur, und Name oder Folgenzahl prüfen kein Verhalten.",
+			"Welche Frage hat mit dem zu tun, was die Serie weglässt?",
+		),
+		tap(
+			"groundless",
+			"In dieser Rezension fehlen Begründungen.\nWelche zwei Sätze bewerten, ohne ein Beispiel zu nennen?",
+			[
+				"Der Film dauert 80 Minuten.",
+				"Die Musik ist der Hammer.",
+				"Weil alle zugleich reden, versteht man den Plan erst spät.",
+				"Die Schauspieler sind ganz okay.",
+				"Er läuft seit Donnerstag.",
+			],
+			[1, 3],
+			"„Der Hammer“ und „ganz okay“ sind Urteile ohne Beispiel. Dauer und Starttag bewerten nichts. Der Satz mit „weil“ nennt schon seinen Grund.",
+			"Streiche erst alle Sätze, die gar nicht bewerten.",
+		),
+	],
+};
+
 export const LESEN: StudioLesson[] = [
 	lesestrategien,
+	kernaussagen,
+	sagen,
+	schwank,
 	figuren,
 	perspektive,
 	gedicht,
+	leserolle,
 	sachtexte,
 	diskontinuierlich,
 	recherche,
+	medienfunktionen,
+	medienkritik,
 ];
