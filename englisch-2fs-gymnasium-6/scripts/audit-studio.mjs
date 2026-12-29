@@ -30,8 +30,14 @@ export const WINDOWS = [
 	[375, 700],
 ];
 
+// A desktop scrollbar takes space from the page. A phone may expand the
+// layout viewport to fit overflowing content, so keep the requested cap.
+export function overflowsViewport({ scrollWidth, clientWidth }, width) {
+	return scrollWidth > Math.min(clientWidth, width);
+}
+
 /** Runs in the page: everything a child can see in the open step. */
-function look(width) {
+function look() {
 	const visible = (e) => {
 		const box = e.getBoundingClientRect();
 		return (
@@ -74,8 +80,8 @@ function look(width) {
 		before: 0,
 		small: [],
 		faint: [],
-		// Not innerWidth: a phone view widens it to fit what sticks out.
-		overflow: document.documentElement.scrollWidth > width,
+		scrollWidth: document.documentElement.scrollWidth,
+		clientWidth: document.documentElement.clientWidth,
 		height: document.querySelector(".studio").offsetHeight,
 		broken: /NaN|undefined|\[object|\bnull\b/.test(main.innerText),
 		pictures: step.querySelectorAll("svg.scene, .memo").length,
@@ -208,7 +214,7 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 						await evaluate(
 							`document.querySelectorAll('#step [data-page]')[${page}].click()`,
 						);
-					const seen = await evaluate(`(${look})(${width})`);
+					const seen = await evaluate(`(${look})()`);
 					rows.push({ theme, width, id, step, page, ...seen });
 					// Pictures for the reviewer: desktop light and phone dark.
 					if ((width === 1280) === (theme === "light"))
@@ -221,7 +227,7 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 	const where = (r) =>
 		`${r.theme} ${r.width}px ${r.id} ${r.step} ${r.page + 1}`;
 	const problems = rows.flatMap((r) => [
-		...(r.overflow ? [`${where(r)}: scrolls sideways`] : []),
+		...(overflowsViewport(r, r.width) ? [`${where(r)}: scrolls sideways`] : []),
 		...(r.broken ? [`${where(r)}: broken text`] : []),
 		...(r.words > LIMITS.wordsAtOnce ? [`${where(r)}: ${r.words} words`] : []),
 		...(r.step === "discover" && r.before > LIMITS.wordsBeforeAction

@@ -9,7 +9,11 @@ import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { runnerImport } from "vite";
-import { auditPositions, auditStudio } from "./audit-studio.mjs";
+import {
+	auditPositions,
+	auditStudio,
+	overflowsViewport,
+} from "./audit-studio.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const STORE = "englisch_2fs_gym6_academy_progress_v1";
@@ -104,6 +108,15 @@ async function go(url, title) {
 		await pause(20);
 	}
 	throw new Error(`Page did not render: ${url}`);
+}
+async function checkPageWidth(width, view) {
+	const sizes = await evaluate(
+		"({scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth})",
+	);
+	assert.ok(
+		!overflowsViewport(sizes, width),
+		`${view} at ${width}px: content ${sizes.scrollWidth}px, available ${sizes.clientWidth}px`,
+	);
 }
 async function shot(name) {
 	const metrics = await send("Page.getLayoutMetrics");
@@ -489,11 +502,7 @@ async function checkExplorer(l) {
 		await evaluate(
 			`document.documentElement.dataset.theme="${width === 320 ? "dark" : "light"}"`,
 		);
-		assert.equal(
-			await evaluate("document.documentElement.scrollWidth"),
-			width,
-			l.id + " width " + width,
-		);
+		await checkPageWidth(width, l.id + " explorer");
 		if (width === 1280)
 			await evaluate('document.querySelector(".explorer .zoom")?.click()');
 		let length = 1;
@@ -532,11 +541,7 @@ async function checkExplorer(l) {
 			deviceScaleFactor: 1,
 			mobile: width < 500,
 		});
-		assert.equal(
-			await evaluate("document.documentElement.scrollWidth"),
-			width,
-			l.id + " reading width",
-		);
+		await checkPageWidth(width, l.id + " reading");
 		await shot("reading-" + width + "-" + l.id);
 	}
 }
@@ -556,10 +561,7 @@ async function checkLessons() {
 			});
 			for (const v of ["path", "reference"]) {
 				await evaluate(`document.querySelector('[data-view="${v}"]').click()`);
-				assert.equal(
-					await evaluate("document.documentElement.scrollWidth"),
-					width,
-				);
+				await checkPageWidth(width, theme + " " + v);
 				await shot(theme + "-" + width + "-" + v);
 			}
 			await evaluate(
@@ -569,6 +571,7 @@ async function checkLessons() {
 				await evaluate("document.querySelectorAll('.lesson-link').length"),
 				lessons.length,
 			);
+			await checkPageWidth(width, theme + " lesson list");
 			await shot(theme + "-" + width + "-list");
 		}
 	}
