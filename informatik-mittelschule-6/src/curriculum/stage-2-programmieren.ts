@@ -213,7 +213,8 @@ const sequenzVerfolgen = {
         `Sequenz: ${program.join(" · ")}`,
         ...(level === 2 ? ["Steine: B3 und C4 (blockieren „vor“)", "Spalten A–E von links, Zeilen 1–5 von oben"] : ["Spalten A–E von links, Zeilen 1–5 von oben"]),
       ],
-      formulaHint: "„links“ und „rechts“ drehen nur auf dem Feld, erst „vor“ bewegt um ein Feld weiter.",
+      ...(level === 1 ? { formulaHint: "„links“ und „rechts“ drehen nur auf dem Feld, erst „vor“ bewegt um ein Feld weiter." } : {}),
+      feedbackHint: "Verfolge Startfeld A5 (Norden) Schritt für Schritt: Drehungen ändern nur die Blickrichtung, Steine stoppen ‚vor‘.",
       fields: [choiceField(rng, level === 1 ? "Endfeld" : "Endfeld und Blickrichtung", answer, distractors)],
       steps: [
         "Start bei A5 (Norden), jeden Schritt einzeln eintragen.",
@@ -383,6 +384,7 @@ const bedingungAuswerten = {
         prompt: `Ein Spielstand zeigt genau ${punkte} Punkte. Welche der drei Bedingungen ist in diesem Moment WAHR?`,
         given: [`Aktueller Stand: punkte = ${punkte}`],
         formulaHint: "Setze die gegebene Zahl links ein und prüfe, ob der Vergleich stimmt.",
+        feedbackHint: "Setze die Punktzahl links in jeden Vergleich ein und prüfe, welcher stimmt.",
         fields: [choiceField(rng, "Wahre Bedingung", answer, [wrong1, wrong2])],
         steps: [
           `Setze ${punkte} ein: ${punkte} > ${punkte - 2} stimmt.`,
@@ -394,30 +396,32 @@ const bedingungAuswerten = {
     const val = rng.pick([10, 14, 18]);
     const useInclusive = rng.next() < 0.5;
     if (useInclusive) {
-      const answer = `nicht (wert < ${val}) und wert ≥ ${val}`;
-      const wrong1 = `wert > ${val}`;
+      const answer = `nicht (wert < ${val})`;
+      const wrong1 = `wert > ${val} oder wert < ${val}`;
       const wrong2 = `nicht (wert ≥ ${val})`;
       return {
-        prompt: `Der gemessene Abstand beträgt genau ${val} cm. Welche zusammengesetzte oder verneinte Bedingung ergibt jetzt WAHR?`,
+        prompt: `Der gemessene Abstand beträgt genau ${val} cm. Welche Bedingung ergibt jetzt WAHR?`,
         given: [`Abstand: wert = ${val} cm`, "Beachte den Unterschied zwischen ‚>‘ und ‚≥‘ sowie ‚nicht‘."],
+        feedbackHint: `Prüfe zuerst den Vergleich in der Klammer für wert = ${val} und kehre ihn bei ‚nicht‘ um.`,
         fields: [choiceField(rng, "Wahre Bedingung", answer, [wrong1, wrong2])],
         steps: [
-          `${val} > ${val} ist falsch, aber ${val} ≥ ${val} ist wahr.`,
-          `‚nicht (${val} < ${val})‘ kehrt falsch zu wahr um.`,
+          `${val} < ${val} ist falsch; die Verneinung ‚nicht (falsch)‘ ist wahr.`,
+          `${val} ≥ ${val} ist wahr, also ist ‚nicht (${val} ≥ ${val})‘ falsch; ebenso ist ${val} > ${val} falsch.`,
           `<strong>${answer}</strong>`,
         ],
       };
     }
-    const answer = `nicht (alter < ${val})`;
-    const wrong1 = `alter > ${val}`;
+    const answer = `alter ≥ ${val} und nicht (alter < ${val})`;
+    const wrong1 = `alter > ${val} und nicht (alter = ${val})`;
     const wrong2 = `alter < ${val}`;
     return {
-      prompt: `Ein Ticket gilt ab genau ${val} Jahren. Die Prüfung lautet für einen Wert von genau ${val} Jahren. Welche Bedingung ist WAHR?`,
+      prompt: `Ein Ticket gilt ab genau ${val} Jahren. Die Prüfung läuft für genau ${val} Jahre. Welche Bedingung ist WAHR?`,
       given: [`Alter = ${val} Jahre`],
+      feedbackHint: `Setze ${val} ein: ‚≥‘ schließt Gleichheit ein, ‚>‘ und ‚<‘ schließen sie aus.`,
       fields: [choiceField(rng, "Wahre Bedingung", answer, [wrong1, wrong2])],
       steps: [
-        `${val} < ${val} ist falsch; die Verneinung ‚nicht (falsch)‘ ist wahr.`,
-        `Streng größer (${val} > ${val}) wäre bei Gleichheit falsch.`,
+        `${val} ≥ ${val} ist wahr und ‚nicht (${val} < ${val})‘ ist ebenfalls wahr.`,
+        `Streng größer (${val} > ${val}) und streng kleiner (${val} < ${val}) sind bei Gleichheit falsch.`,
         `<strong>${answer}</strong>`,
       ],
     };
@@ -566,6 +570,7 @@ const altAuswerten = {
           `Regel: wenn Punkte > ${grenze} dann +${bonus} Bonuspunkte`,
         ],
         formulaHint: "Prüfe zuerst, ob die Bedingung wahr ist. Bei ‚falsch‘ bleibt die Punktzahl unverändert.",
+        feedbackHint: "Prüfe zuerst, ob die Bedingung erfüllt ist: Nur bei ‚wahr‘ wird der Bonus addiert.",
         fields: [
           withSlips(
             numberField("Punkte =", result),
@@ -590,6 +595,7 @@ const altAuswerten = {
         `Gemessener Abstand: ${dist} cm`,
         `Regel: wenn Abstand ${inclusive ? "≥" : ">"} ${limit} cm dann Tempo 60 sonst Tempo 25`,
       ],
+      feedbackHint: "Prüfe den Vergleich am Grenzwert genau: ‚≥‘ schließt Gleichheit ein, ‚>‘ nicht.",
       fields: [
         withSlips(
           numberField("Tempo =", speed),
@@ -763,6 +769,7 @@ const schleifeDurchlaeufe = {
           "Die Bedingung ‚vorne frei‘ wird vor jedem Schritt geprüft.",
         ],
         formulaHint: "Ist das Feld direkt vor der Figur sofort blockiert (0 frei), läuft der Schleifenkörper 0-mal.",
+        feedbackHint: "Zähle genau die freien Felder vor dem Stein – auf dem letzten freien Feld stoppt die Schleife.",
         fields: [
           withSlips(
             numberField("Durchläufe =", freeCells),
@@ -797,6 +804,7 @@ const schleifeDurchlaeufe = {
         `Startguthaben: ${start} €`,
         `Schleife: solange Guthaben ≥ ${limit} € → ziehe ${step} € ab`,
       ],
+      feedbackHint: "Ziehe Schritt für Schritt ab, solange das Restguthaben noch mindestens so groß wie die Grenze ist.",
       fields: [
         askRest
           ? withSlips(
@@ -1030,6 +1038,7 @@ const schachtelVerfolgen = {
           "Hinweis: Eine Drehung verbraucht bereits einen Schleifendurchlauf.",
         ],
         formulaHint: "Zähle genau ab: 2-mal ‚vor‘ bis A3, der 3. Durchlauf trifft auf A2-Stein und dreht rechts.",
+        feedbackHint: "Verfolge jeden Durchlauf einzeln: Nach 2 Schritten nach Norden blockiert A2, also dreht Karo dort rechts.",
         fields: [choiceField(rng, "Endfeld und Drehungen", answer, [wrong1, wrong2])],
         steps: [
           "1. Durchlauf: A5 → A4 (vor); 2. Durchlauf: A4 → A3 (vor).",
@@ -1048,6 +1057,7 @@ const schachtelVerfolgen = {
         "Kurve: 1 Durchlauf für ‚rechts drehen‘",
         `Gerade 2: ${gangB} Schritte vor bis zum Stern`,
       ],
+      feedbackHint: "Addiere die Schritte der ersten Geraden, den einen Durchlauf für die Kurve und die Schritte der zweiten Geraden.",
       fields: [
         withSlips(
           numberField("Durchläufe =", total),
@@ -1258,6 +1268,7 @@ const debugSchritteSparen = {
           `Unbereinigtes Programm: ${straight}× vor · ${redundantPair} · rechts drehen (${fullCount} Anweisungen)`,
         ],
         formulaHint: "‚links drehen · rechts drehen‘ hebt sich vollständig auf und kann ersatzlos gestrichen werden.",
+        feedbackHint: "Das Paar ‚links · rechts‘ verändert nichts und entfällt – die übrigen Schritte bleiben.",
         fields: [
           withSlips(
             numberField("Mindestanzahl =", minCount),
@@ -1283,6 +1294,7 @@ const debugSchritteSparen = {
         `Vorher (ohne Schleife): ${reps} · ${inner} = ${unrolled} Blöcke`,
         `Nachher (mit Schleife): 1 Schleifenblock + ${inner} Innenblöcke = ${looped} Blöcke`,
       ],
+      feedbackHint: "Ziehe die Blockzahl mit Schleife (1 + Innenblöcke) von der alten Blockzahl ohne Schleife ab.",
       fields: [
         withSlips(
           numberField("Eingesparte Blöcke =", saved),
@@ -1334,9 +1346,9 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       ],
       quiz: [
         "In welcher Reihenfolge werden Anweisungen in einem Sequenz-Struktogramm ausgeführt?",
-        "Streng der Reihe nach von oben nach unten",
-        "Immer von unten nach oben, beginnend beim letzten Kasten",
-        "Zuerst alle Drehungen oben und erst ganz am Ende die Bewegungen",
+        "Streng von oben nach unten",
+        "Immer von unten nach oben beim letzten Kasten",
+        "Zuerst alle Drehungen oben und ganz am Ende alle Bewegungen",
         "Ein Nassi-Shneiderman-Struktogramm folgt bei einer Sequenz immer der Leserichtung von oben nach unten.",
       ],
       lab: sequenzLab,
@@ -1353,21 +1365,21 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
               "Woran erkennt man eine eindeutige Anweisung ohne Auslegungsspielraum?",
             ),
             cc(
-              "Zwei Sequenzen bestehen aus denselben drei Bausteinen ‚vor · vor · rechts drehen‘ und ‚rechts drehen · vor · vor‘. Was gilt?",
-              "Die veränderte Reihenfolge führt meist auf ein anderes Zielfeld",
+              "Zwei Sequenzen bestehen aus ‚vor · vor · rechts‘ und ‚rechts · vor · vor‘. Was gilt?",
+              "Andere Reihenfolge führt meist auf ein anderes Feld",
               [
-                "Beide Programme enden immer auf demselben Feld, weil alle Befehle vorkommen",
-                "Drehungen werden vor allen ‚vor‘-Befehlen automatisch zuerst ausgeführt",
+                "Beide Programme enden immer auf genau demselben Zielfeld, weil alle drei Befehle vorkommen",
+                "Drehungen werden vor ‚vor‘ automatisch zuerst ausgeführt",
               ],
               "Bei einer Sequenz entscheidet die Reihenfolge der Schritte über das Ergebnis.",
               "Macht es einen Unterschied, ob du erst drehst oder erst geradeaus läufst?",
             ),
             cc(
               "Warum nutzt man in der Informatik ein Struktogramm vor dem Programmieren am Rechner?",
-              "Um die Schrittfolge und Struktur eines Ablaufs übersichtlich und unabhängig von einer bestimmten Programmiersprache zu planen",
+              "Es plant den Ablauf übersichtlich und unabhängig von einer Programmiersprache",
               [
-                "Weil ein Struktogramm ohne weitere Umsetzung direkt wie fertiger Programmcode läuft",
-                "Weil man in einem Struktogramm die genaue Reihenfolge noch offenlassen darf",
+                "Weil ein Struktogramm direkt wie fertiger Code läuft",
+                "Weil darin die Reihenfolge noch offen bleiben darf",
               ],
               "Das Struktogramm klärt den gedanklichen Plan, bevor du ihn in Blöcke oder Text umsetzt.",
               "Hilft das Struktogramm beim Planen vor dem Umsetzen?",
@@ -1375,31 +1387,31 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           ],
           [
             cc(
-              "Du willst einen Tee kochen und als Ablauf zerlegen: ‚Teebeutel einhängen · Wasser einfüllen · Wasser kochen · Tasse holen‘. Welcher Fehler steckt in dieser Sequenz?",
-              "Die Reihenfolge ist unlogisch: Tasse holen und Wasser kochen müssen vor dem Einfüllen und Einhängen stehen",
+              "Du zerlegst Teekochen als ‚Teebeutel einhängen · Wasser einfüllen · Wasser kochen · Tasse holen‘. Welcher Fehler steckt darin?",
+              "Unlogische Reihenfolge: erst Tasse holen und kochen",
               [
-                "Die Schritte sind noch zu klein zerlegt und gehören in einen einzigen Satz",
-                "Im Struktogramm dürfen nur Bewegungen nach rechts oder links stehen",
+                "Die einzelnen Schritte sind zu klein zerlegt und gehören besser zusammen in einen einzigen Satz",
+                "Im Struktogramm stehen nur Richtungsbefehle",
               ],
               "Beim Zerlegen eines Ablaufs prüfst du nicht nur die Teilschritte, sondern auch ihre sachlich richtige Reihenfolge.",
               "Prüfe Schritt für Schritt, ob jeder Schritt auf das Vorherige aufbauen kann.",
             ),
             cc(
-              "Karo soll in einem 5×5-Feld ein Hindernis vor sich umgehen (1 Feld links, 2 Felder vor, 1 Feld rechts, 1 Feld vor). Was ist die kürzeste erste Teilaufgabe?",
-              "Links abbiegen und neben das Hindernis fahren",
+              "Karo soll einen Stein vor sich umgehen (links, 2× vor, rechts, vor). Was ist die erste sinnvolle Teilaufgabe?",
+              "Links abbiegen und neben den Stein fahren",
               [
-                "Sofort ‚vor gehen‘ ausführen und gegen das Hindernis fahren",
-                "Erst einmal alle Randfelder des 5×5-Spielfelds komplett umrunden",
+                "Zuerst einmal alle äußeren Randfelder des kompletten 5×5-Spielfelds vollständig umrunden",
+                "Sofort ‚vor gehen‘ gegen den Stein ausführen",
               ],
               "Sinnvolle Teilschritte gliedern ein Problem in kleine, überprüfbare Abschnitte.",
               "Wie beginnt ein sinnvoller Umgehungs-Teilschritt direkt vor einem Stein?",
             ),
             cc(
               "Welchen Vorteil bietet eine Notationsform wie das Struktogramm beim Arbeiten im Team?",
-              "Alle im Team verstehen die Programmstruktur auf einen Blick, egal welche Block- oder Textumgebung später genutzt wird",
+              "Alle verstehen die Programmstruktur auf einen Blick unabhängig von der Umgebung",
               [
-                "Es übersetzt jeden Entwurf automatisch in fehlerfreien Programmcode",
-                "Es ersetzt anschließend alle Testläufe in der Entwicklungsumgebung",
+                "Es übersetzt jeden Entwurf sofort in Programmcode",
+                "Es ersetzt alle späteren Testläufe am Rechner",
               ],
               "Genormte Notationsformen machen Abläufe zwischen verschiedenen Personen eindeutig lesbar.",
               "Warum einigen sich Informatiker auf gemeinsame Notationsformen?",
@@ -1431,9 +1443,9 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       ],
       quiz: [
         "Wann ist die Bedingung ‚Temperatur ≥ 20 °C‘ genau erfüllt (wahr)?",
-        "Bei genau 20 °C und jedem Wert darüber (z. B. 21 °C)",
-        "Ausschließlich bei Temperaturen über 20 °C, also erst ab 21 °C",
-        "Nur bei Temperaturen bis höchstens 20 °C, darunter immer falsch",
+        "Ab genau 20 °C und darüber (z. B. 20 °C oder 21 °C)",
+        "Ausschließlich über 20 °C, also erst ab 21 °C",
+        "Nur bei Temperaturen bis höchstens 20 °C, darunter nicht",
         "Das Zeichen ‚≥‘ bedeutet ‚größer oder gleich‘ und schließt den Grenzwert 20 °C mit ein.",
       ],
       lab: bedingungLab,
@@ -1450,11 +1462,11 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
               "Welche Formulierung lässt genau zwei Antworten (wahr oder falsch) zu?",
             ),
             cc(
-              "Karo steht mitten auf C3 ohne Stern-Ziel, und die Bedingung lautet ‚auf Stern‘. Wie lautet der Wahrheitswert ‚nicht auf Stern‘?",
-              "wahr, weil ‚auf Stern‘ falsch ist und ‚nicht‘ den Wert umdreht",
+              "Karo steht mitten auf C3 ohne Stern. Wie lautet der Wahrheitswert von ‚nicht auf Stern‘?",
+              "wahr – ‚nicht‘ dreht falsch um",
               [
-                "falsch, weil auf C3 tatsächlich kein Stern liegt",
-                "unbestimmt, solange die Figur noch in Bewegung ist",
+                "falsch, weil auf dem Spielfeld C3 tatsächlich gar kein Ziel-Stern liegt",
+                "unbestimmt während der Bewegung",
               ],
               "Verneinung (nicht) kehrt falsch in wahr um.",
               "Dreht ‚nicht‘ einen Wahrheitswert um?",
@@ -1463,8 +1475,8 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
               "Wann prüft eine Figur die Bedingung ‚vorne frei‘ als FALSCH?",
               "Wenn unmittelbar vor ihr ein Stein liegt oder die Spielfeldwand beginnt",
               [
-                "Wenn hinter der Figur bereits ein Stein überfahren wurde",
-                "Immer dann, wenn rechts oder links von der Figur eine Mauer steht",
+                "Wenn rechts oder links neben der Figur eine Mauer steht",
+                "Wenn hinter ihr ein Stein liegt",
               ],
               "Der Sensor ‚vorne frei‘ blickt genau auf das nächste Feld in Blickrichtung.",
               "Welches Feld schaut sich ‚vorne frei‘ genau an?",
@@ -1472,28 +1484,28 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           ],
           [
             cc(
-              "Ein Freizeitpark lässt Kinder ‚unter 12 Jahren‘ kostenlos hinein, eine Gruppe formuliert die Bedingung ‚Alter ≤ 12‘. Stimmt diese Umsetzung für einen genau 12-Jährigen?",
-              "Nein, ‚unter 12‘ heißt ‚Alter < 12‘; mit ‚≤ 12‘ käme auch ein 12-Jähriger gratis hinein",
+              "Ein Park lässt Kinder ‚unter 12 Jahren‘ gratis hinein, der Code prüft ‚Alter ≤ 12‘. Stimmt das für einen 12-Jährigen?",
+              "Nein – nötig ist ‚Alter < 12‘, nicht ‚≤ 12‘",
               [
-                "Ja, ‚<‘ und ‚≤‘ verhalten sich bei ganzen Jahreszahlen genau gleich",
-                "Ja, weil ‚≤ 12‘ erst ab dem dreizehnten Lebensjahr greift",
+                "Ja, denn ‚<‘ und ‚≤‘ verhalten sich bei ganzen Jahreszahlen genau gleich",
+                "Ja, ‚≤ 12‘ greift erst ab 13 Jahren",
               ],
               "An Grenzen entscheidet genau die Wahl zwischen streng kleiner (<) und kleiner-gleich (≤).",
               "Prüfe das Alter 12 bei beiden Operatoren ‚< 12‘ und ‚≤ 12‘!",
             ),
             cc(
-              "In einem Labyrinth soll eine Spielfigur prüfen, ob sie ‚nicht am Rand‘ steht. Auf welchem Feld eines 5×5-Feldes (A–E, 1–5) ist diese Bedingung WAHR?",
-              "Auf B2 (oder C3, D4 – keines von Spalte A/E oder Zeile 1/5)",
-              ["Auf A1", "Auf E3"],
+              "Auf welchem Feld eines 5×5-Feldes (A–E, 1–5) ist die Bedingung ‚nicht am Rand‘ WAHR?",
+              "Auf B2 (Innenfeld)",
+              ["Auf A1 (linke obere Ecke)", "Auf E3 (rechter Rand)"],
               "Randfelder liegen in Spalte A oder E bzw. Zeile 1 oder 5 – nur das Innenfeld (B–D, 2–4) liegt nicht am Rand.",
               "Welche Spalten und Zeilen bilden den äußeren Rand eines 5×5-Feldes?",
             ),
             cc(
-              "Warum ist die Anweisung ‚wenn es warm wird‘ als Informatik-Bedingung ungeeignet?",
-              "Weil kein fester Schwellenwert genannt ist, ab dem ‚warm‘ eindeutig wahr wird",
+              "Warum ist ‚wenn es warm wird‘ als Informatik-Bedingung ungeeignet?",
+              "Es fehlt ein fester Zahlen-Grenzwert wie ‚Temperatur ≥ 25 °C‘",
               [
-                "Weil Bedingungen in Struktogrammen nur mit Richtungen arbeiten dürfen",
-                "Weil Messwerte erst nach drei Durchläufen verglichen werden können",
+                "Weil Bedingungen im Struktogramm nur Richtungen prüfen",
+                "Weil Sensoren erst nach drei Läufen messen",
               ],
               "Erst ein konkreter Vergleich (z. B. ‚Temperatur ≥ 25 °C‘) macht den Test eindeutig wahr oder falsch.",
               "Wann wissen zwei Sensoren exakt denselben Schwellenwert?",
@@ -1518,15 +1530,15 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
 <div class="merke"><strong>Merke:</strong> Bei einer <strong>einseitigen Alternative</strong> gibt es nur einen <code>dann</code>-Zweig; bei einer <strong>zweiseitigen Alternative</strong> wird je nach Bedingung genau entweder der <code>dann</code>- oder der <code>sonst</code>-Zweig ausgeführt.</div>`,
       rule: "wenn B dann A1 [sonst A2]: bei wahr → A1, bei falsch → nichts (einseitig) oder A2 (zweiseitig)",
       terms: [
-        ["Einseitige Alternative", "wenn <Bedingung> dann <Anweisung>", "Bei ‚falsch‘ wird der Zweig einfach übersprungen"],
-        ["Zweiseitige Alternative", "wenn <Bedingung> dann <A1> sonst <A2>", "Genau einer der beiden Zweige wird ausgeführt"],
+        ["Einseitige Alternative", "wenn &lt;Bedingung&gt; dann &lt;Anweisung&gt;", "Bei ‚falsch‘ wird der Zweig einfach übersprungen"],
+        ["Zweiseitige Alternative", "wenn &lt;Bedingung&gt; dann &lt;A1&gt; sonst &lt;A2&gt;", "Genau einer der beiden Zweige wird ausgeführt"],
         ["Struktogramm der Alternative", "Kopf mit schrägen Linien (wahr links, falsch rechts)", "Zeigt auf einen Blick beide Entscheidungswege"],
       ],
       quiz: [
         "Wie viele Zweige werden bei einer zweiseitigen Alternative (wenn–dann–sonst) bei einem Durchlauf ausgeführt?",
-        "Genau einer – je nach Prüfung ‚dann‘ oder ‚sonst‘",
+        "Genau einer – je nach Bedingung ‚dann‘ oder ‚sonst‘",
         "Immer beide Zweige nacheinander von links nach rechts",
-        "Höchstens einer – bei ‚falsch‘ wird der Kasten übersprungen",
+        "Bei ‚falsch‘ gar keiner",
         "Eine Bedingung ist zu jedem Prüfzeitpunkt entweder wahr oder falsch; deshalb wird exakt ein Zweig betreten.",
       ],
       lab: alternativeLab,
@@ -1536,31 +1548,31 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           "ms6-alt-struktogramm",
           [
             cc(
-              "Woran erkennst du im Nassi-Shneiderman-Struktogramm eine einseitige Alternative gegenüber einer zweiseitigen?",
-              "Bei der einseitigen Alternative bleibt die rechte ‚falsch‘-Spalte leer (∅), bei der zweiseitigen steht dort der ‚sonst‘-Ablauf",
+              "Woran erkennst du im Struktogramm eine einseitige Alternative gegenüber einer zweiseitigen?",
+              "Die rechte ‚falsch‘-Spalte bleibt leer (∅)",
               [
-                "Die einseitige Alternative besitzt im Struktogramm keinen Dreiecks-Kopf",
-                "Bei der zweiseitigen Alternative stehen beide Bedingungen ganz unten",
+                "Die einseitige Alternative hat im Struktogramm überhaupt keinen geteilten Dreiecks-Kopf",
+                "Bei der zweiseitigen stehen Bedingungen unten",
               ],
               "Beide tragen das Entscheidungs-Dreieck oben, aber nur die zweiseitige Alternative füllt auch den ‚falsch‘-Bereich.",
               "Schau im Struktogramm auf die rechte Seite unter ‚falsch‘!",
             ),
             cc(
-              "Eine Figur soll nur dann nach rechts drehen, wenn ein Stein vor ihr steht; ist der Weg frei, braucht sie gar nichts zu tun. Welche Struktur passt genau?",
-              "Einseitige Alternative: wenn vorne Hindernis dann rechts drehen",
+              "Karo soll nur vor einem Stein rechts drehen; ist der Weg frei, tut sie nichts. Welche Struktur passt?",
+              "Einseitig: wenn vorne Hindernis dann rechts drehen",
               [
-                "Zweiseitige Alternative: wenn vorne Hindernis dann rechts sonst auch rechts",
-                "Reine Sequenz ohne jede Bedingung",
+                "Zweiseitig: wenn vorne Hindernis dann rechts drehen sonst ebenfalls rechts drehen",
+                "Reine Sequenz ohne Bedingung",
               ],
               "Wenn bei ‚falsch‘ nichts geschehen soll, genügt die einseitige Alternative (ohne sonst-Zweig).",
               "Brauchst du einen eigenen ‚sonst‘-Zweig, wenn bei freiem Weg nichts passieren soll?",
             ),
             cc(
-              "In einer zweiseitigen Alternative steht: ‚wenn Regen dann Schirm mitnehmen sonst Sonnenbrille einstecken‘. Heute scheint die Sonne (Regen = falsch). Was passiert?",
-              "Nur der ‚sonst‘-Zweig (Sonnenbrille einstecken) wird ausgeführt",
+              "Bei ‚wenn Regen dann Schirm mitnehmen sonst Sonnenbrille einstecken‘ scheint die Sonne (Regen = falsch). Was passiert?",
+              "Nur der ‚sonst‘-Zweig (Sonnenbrille) läuft",
               [
-                "Beide Zweige werden nacheinander ausgeführt",
-                "Bei falscher Bedingung wird die Alternative ganz übersprungen",
+                "Beide Zweige werden hintereinander von links nach rechts im Struktogramm abgearbeitet",
+                "Der Entscheidungskasten wird ganz übersprungen",
               ],
               "Weil die Bedingung ‚Regen‘ falsch ist, springt der Ablauf direkt in den rechten ‚sonst‘-Zweig.",
               "Welcher Zweig gehört zur Antwort ‚falsch‘?",
@@ -1568,31 +1580,31 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           ],
           [
             cc(
-              "Ein Schüler schreibt zwei getrennte einseitige Alternativen hintereinander: (1) wenn Temp < 18 dann Heizung an; (2) wenn Temp ≥ 18 dann Heizung aus. Wie lässt sich das kürzer und sauberer in einer einzigen Struktur ausdrücken?",
-              "Als eine zweiseitige Alternative: wenn Temp < 18 dann Heizung an sonst Heizung aus",
+              "Zwei einseitige Alternativen stehen hintereinander: (1) wenn Temp < 18 dann Heizung an; (2) wenn Temp ≥ 18 dann Heizung aus. Wie geht es kürzer?",
+              "Zweiseitig: wenn Temp < 18 dann an sonst aus",
               [
-                "Als reine Sequenz aus ‚Heizung an‘ und direkt danach ‚Heizung aus‘",
+                "Als reine Sequenz aus ‚Heizung an‘ und direkt im nächsten Schritt ‚Heizung aus‘",
                 "Als Wiederholung, die dreimal ‚Heizung an‘ prüft",
               ],
               "Da ‚Temp ≥ 18‘ genau das Gegenteil von ‚Temp < 18‘ ist, fasst eine einzige zweiseitige Alternative beide Fälle elegant zusammen.",
               "Prüfe, ob die zweite Bedingung genau der ‚falsch‘-Fall der ersten Bedingung ist.",
             ),
             cc(
-              "Ein Roboter prüft ‚wenn auf Stern dann Stern einsammeln‘ und direkt danach ohne ‚sonst‘ immer ‚vor gehen‘. Was passiert, wenn er NICHT auf einem Stern steht?",
-              "Er überspringt das Einsammeln und geht anschließend ‚vor‘",
+              "Karo prüft ‚wenn auf Stern dann einsammeln‘ (einseitig) und danach immer ‚vor‘. Was passiert ohne Stern?",
+              "Sie überspringt das Einsammeln und geht danach normal ‚vor‘",
               [
-                "Er bleibt vor dem Entscheidungskasten stehen, bis ein Stern auftaucht",
-                "Das Programm bricht ab, weil der ‚sonst‘-Zweig fehlt",
+                "Sie bleibt stehen, bis ein Stern auftaucht",
+                "Das Programm bricht ohne ‚sonst‘ ab",
               ],
               "Nach einer einseitigen Alternative läuft das Programm unterhalb des Entscheidungskastens ganz normal in der Sequenz weiter.",
               "Was geschieht im Struktogramm nach dem Ende des Entscheidungskastens?",
             ),
             cc(
-              "Auf einem Plakat prüft ein Getränkeautomat ‚wenn Münze ≥ 2 € dann Getränk ausgeben sonst Anzeige: Zu wenig‘. Was passiert bei genau 2 €?",
-              "2 ≥ 2 ist wahr → das Getränk wird ausgegeben",
+              "Ein Automat prüft ‚wenn Münze ≥ 2 € dann Getränk ausgeben sonst Anzeige: Zu wenig‘. Was passiert bei genau 2 €?",
+              "2 ≥ 2 ist wahr → Getränk wird ausgegeben",
               [
+                "Bei genau 2 € laufen nacheinander sowohl die Getränkeausgabe als auch die Fehlermeldung",
                 "2 ≥ 2 ist falsch → Anzeige ‚Zu wenig‘",
-                "Bei Gleichstand laufen sowohl Ausgabe als auch Meldung",
               ],
               "Das Zeichen ‚≥‘ schließt die Gleichheit (2 = 2) mit ein, daher greift der ‚dann‘-Zweig.",
               "Beachte ‚≥‘ beim Grenzwert 2 €!",
@@ -1617,7 +1629,7 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
 </ul>
 <div class="example"><strong>Beispiel:</strong> <code>solange vorne frei: vor gehen</code>. Stehen <code>3</code> freie Felder vor Karo, geht sie <code>3</code>-mal vor und stoppt sicher vor dem Stein. Steht der Stein sofort vor Karo, stoppt die Schleife bereits nach <code>0</code> Durchläufen!</div>
 <div class="merke"><strong>Merke:</strong> Eine <strong>bedingte Wiederholung</strong> prüft ihre Bedingung <strong>vor jedem Durchlauf</strong>. Im Körper muss sich etwas verändern, sonst entsteht eine <strong>Endlosschleife</strong>.</div>`,
-      rule: "solange <Bedingung> (kopfgesteuert): erst prüfen, dann laufen (0-mal möglich) · Änderung im Körper nötig!",
+      rule: "solange &lt;Bedingung&gt; (kopfgesteuert): erst prüfen, dann laufen (0-mal möglich) · Änderung im Körper nötig!",
       terms: [
         ["Bedingte Wiederholung (solange …)", "Wiederholt den Körper, solange die Bedingung vor dem Lauf wahr ist", "Kann bei falscher Startbedingung 0-mal laufen"],
         ["Endlosschleife", "Schleife, deren Bedingung niemals falsch wird", "Entsteht, wenn im Körper keine Veränderung Richtung Ziel erfolgt"],
@@ -1625,9 +1637,9 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       ],
       quiz: [
         "Karo steht direkt vor einer Mauer (‚vorne frei‘ ist sofort falsch). Wie oft läuft der Körper von ‚solange vorne frei: vor gehen‘?",
-        "0-mal – die Bedingung prüft vorab und ist sofort falsch",
-        "1-mal – die Schleife prüft erst nach dem ersten Schritt",
-        "Endlos oft, solange die Wand auf demselben Feld bleibt",
+        "0-mal (prüft zuerst vorab)",
+        "1-mal – die Schleife prüft erst am Ende des ersten Schritts",
+        "Endlos oft, solange die Wand dort steht",
         "Bei der kopfgesteuerten bedingten Wiederholung wird die Bedingung immer zuerst geprüft; ist sie falsch, wird der Körper kein einziges Mal ausgeführt.",
       ],
       lab: schleifeLab,
@@ -1638,30 +1650,30 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           [
             cc(
               "Für welche Aufgabe brauchst du eine bedingte Wiederholung statt ‚wiederhole n-mal‘?",
-              "Bis zur nächsten Wand laufen, obwohl du vorher nicht weißt, wie viele Felder sie entfernt ist",
+              "Bis zur Wand fahren bei unbekanntem Abstand",
               [
-                "Genau 4-mal ein Quadrat mit fester Seitenlänge von 2 Feldern umrunden",
+                "Genau 4-mal eine feste Seitenlänge von 2 Feldern für ein Quadrat ablaufen",
                 "Genau einmal ‚rechts drehen‘ ausführen",
               ],
               "Immer wenn die genaue Anzahl der Schritte vorab unbekannt ist, entscheidet eine Bedingung zur Laufzeit.",
               "Wann kennst du die Schrittzahl schon vor dem Start und wann erst unterwegs?",
             ),
             cc(
-              "Warum gerät ‚solange vorne frei: links drehen · rechts drehen‘ bei freiem Weg vor der Figur in eine Endlosschleife?",
-              "Weil sich weder Feld noch Blickrichtung dauerhaft ändern – ‚vorne frei‘ bleibt bei jeder Prüfung wahr",
+              "Warum führt ‚solange vorne frei: links · rechts‘ bei freiem Weg in eine Endlosschleife?",
+              "Feld und Blickrichtung ändern sich nie – ‚vorne frei‘ bleibt immer wahr",
               [
-                "Weil zwei entgegengesetzte Drehungen in einer Schleife doppelt zählen",
-                "Weil ein Schleifenkörper mindestens einmal ‚vor‘ vor einer Drehung braucht",
+                "Weil zwei entgegengesetzte Drehungen doppelt zählen",
+                "Weil vor Drehungen zwingend ‚vor‘ stehen muss",
               ],
               "Jede sinnvolle bedingte Schleife muss in ihrem Körper auf das Falsch-Werden der Bedingung hinarbeiten.",
               "Verändert sich nach ‚links · rechts‘ die Situation vor der Figur?",
             ),
             cc(
               "Woran erkennst du im Struktogramm eine Wiederholung?",
-              "An einem L-förmigen Rahmen mit Bedingung oben und eingerücktem Wiederholungsteil innen",
+              "Am L-förmigen Rahmen mit Bedingung oben",
               [
-                "An einem Dreieck oben in der Mitte mit ‚wahr‘ und ‚falsch‘",
-                "An zwei geschweiften Pfeilen neben einer normalen Sequenz",
+                "An einem geteilten Dreieck ganz oben in der Mitte mit ‚wahr‘ links und ‚falsch‘ rechts",
+                "An zwei geschweiften Pfeilen neben Kästen",
               ],
               "Der L-Rahmen umschließt im Nassi-Shneiderman-Struktogramm alle Schritte des Schleifenkörpers.",
               "Wie unterscheidet sich das Schleifen-Symbol optisch vom Alternative-Dreieck?",
@@ -1669,31 +1681,31 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           ],
           [
             cc(
-              "Ein Programm nutzt ‚solange noch Wasser im Tank: Blume gießen‘. Der Tank ist zu Beginn völlig leer. Was passiert?",
-              "Die Schleife endet nach 0 Durchläufen sofort, ohne dass gegossen wird",
+              "Bei ‚solange noch Wasser im Tank: Blume gießen‘ ist der Tank von Anfang an leer. Was passiert?",
+              "0 Durchläufe – die Schleife endet sofort",
               [
-                "Sie führt erst einmal einen Gieß-Schritt aus und prüft danach",
-                "Sie startet mit einem Fehler, weil ‚solange‘ mindestens 1 Durchlauf braucht",
+                "Sie führt erst einen kompletten Gieß-Schritt aus und prüft den Tank erst danach",
+                "Es entsteht ein Fehler, weil 1 Durchlauf Pflicht ist",
               ],
               "Kopfgesteuerte Prüfung vor dem ersten Durchlauf verhindert Fehler bei leeren Startbedingungen.",
               "Prüft ‚solange‘ vor oder nach dem ersten Gieß-Durchlauf?",
             ),
             cc(
-              "Ein Schüler möchte von A6 bis direkt vor einen Stein laufen und schreibt ‚solange vorne Hindernis: vor‘. Warum läuft Karo gar nicht los, wenn der Weg eigentlich frei ist?",
-              "Weil die Bedingung verdreht wurde: solange der Weg frei ist, ist ‚vorne Hindernis‘ falsch, also startet die Schleife 0-mal",
+              "Karo soll bis zum Stein fahren, im Code steht ‚solange vorne Hindernis: vor‘. Warum fährt sie bei freiem Weg nicht los?",
+              "Bedingung verdreht: bei freiem Weg ist sie falsch (0-mal)",
               [
-                "Weil eine Schleife ‚solange‘ nur in Richtung Osten und Süden prüfen darf",
-                "Weil eine bedingte Wiederholung nach jedem ‚vor‘-Befehl automatisch anhält",
+                "Weil eine bedingte Schleife ‚solange‘ auf dem Spielfeld nur Richtung Osten und Süden prüfen darf",
+                "Weil ‚solange‘ nach jedem ‚vor‘-Befehl anhält",
               ],
               "Die Schleifenbedingung nennt immer den Zustand, unter dem WEITERGEMACHT werden soll (‚solange vorne frei‘), nicht die Abbruchursache.",
               "Prüfe, ob die Bedingung ‚vorne Hindernis‘ bei freiem Weg wahr oder falsch ist!",
             ),
             cc(
-              "Ein Download-Fortschritt prüft ‚solange geladene_MB < Gesamt_MB: nächstes Paket laden‘. Warum ist dies keine Endlosschleife?",
-              "Weil jedes geladene Paket die geladenen MB erhöht, bis der Gesamtwert erreicht ist und die Bedingung falsch wird",
+              "Ein Download nutzt ‚solange geladen < gesamt: Paket laden‘. Warum ist dies keine Endlosschleife?",
+              "Jedes geladene Paket erhöht ‚geladen‘, bis ‚gesamt‘ erreicht ist",
               [
-                "Weil jedes ‚solange‘ nach zehn Durchläufen selbständig beendet wird",
-                "Weil man in der Bedingung zwei Zahlengrößen höchstens einmal prüft",
+                "Weil ‚solange‘ nach zehn Durchläufen selbst endet",
+                "Weil Zahlenvergleiche nur einmal geprüft werden",
               ],
               "Fortschritt im Schleifenkörper sorgt dafür, dass die Abbruchgrenze verlässlich erreicht wird.",
               "Verändert der Körper den Wert in Richtung Abbruch?",
@@ -1725,9 +1737,9 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       ],
       quiz: [
         "In welcher Reihenfolge liest und verfolgst du ein Struktogramm, in dem eine Alternative in einer bedingten Wiederholung liegt?",
-        "Von außen nach innen: zuerst äußere Schleife, dann innere Verzweigung",
-        "Von innen nach außen: zuerst den ‚sonst‘-Zweig, danach einmal den Kopf",
-        "Alle Kästen nacheinander von unten nach oben, ganz ohne Schleifenprüfung",
+        "Von außen nach innen",
+        "Von innen nach außen: erst ‚sonst‘, dann einmal oben",
+        "Von unten nach oben ohne wiederholte Schleifenprüfung",
         "Wie bei Klammern entscheidet zuerst die äußere Struktur, ob der innere Bereich überhaupt durchlaufen wird.",
       ],
       lab: schachtelLab,
@@ -1737,31 +1749,31 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           "ms6-schachtel-struktur",
           [
             cc(
-              "In einem Programm liegt ‚wenn vorne frei dann vor sonst rechts drehen‘ innerhalb von ‚solange nicht auf Stern‘. Wann endet das gesamte Programm?",
-              "Sobald die Figur auf einem Stern steht und ‚nicht auf Stern‘ vor dem nächsten Durchlauf falsch wird",
+              "In ‚solange nicht auf Stern‘ liegt ‚wenn vorne frei dann vor sonst rechts‘. Wann endet das Programm?",
+              "Sobald die Figur auf dem Stern steht",
               [
-                "Sofort nach der allerersten Rechtsdrehung an einer Ecke",
-                "Nach genau einem Schritt vorwärts im ersten Zweig",
+                "Sofort nach der allerersten Rechtsdrehung an einer beliebigen Ecke des Parcours",
+                "Nach genau einem Schritt vorwärts im Zweig",
               ],
               "Die äußere Schleifenbedingung steuert, wann das gesamte Konstrukt beendet wird.",
               "Welche Bedingung bestimmt das Ende der Wiederholung?",
             ),
             cc(
-              "Was passiert in ‚solange nicht auf Stern: wenn vorne frei dann vor sonst nichts tun‘, sobald die Figur gegen eine Wand vor einer Kurve trifft?",
-              "Sie bleibt stehen und verharrt in einer Endlosschleife, weil sie weder dreht noch den Stern erreicht",
+              "Was passiert in ‚solange nicht auf Stern: wenn vorne frei dann vor sonst nichts tun‘ vor einer Kurve?",
+              "Endlosschleife – sie steht still und erreicht nie den Stern",
               [
-                "Die Schleife bricht automatisch ab, sobald ‚nichts tun‘ ausgeführt wird",
-                "Sie dreht automatisch um 180 Grad zurück und sucht den Startpunkt",
+                "Sie dreht sich automatisch um 180 Grad herum und sucht danach den Startpunkt wieder auf",
+                "Die Schleife bricht bei ‚nichts tun‘ ab",
               ],
               "Ohne Drehung im sonst-Zweig verändert sich der Zustand nicht mehr.",
               "Wie kommt die Figur nach dem ‚nichts tun‘ um die Ecke?",
             ),
             cc(
-              "Warum ist eine geschachtelte Kombination aus Schleife und Alternative einer langen starren Sequenz bei mehreren Parcours überlegen?",
-              "Dasselbe kurze Programm meistert unterschiedlich lange Gänge und beliebig viele passende Kurven",
+              "Warum ist eine geschachtelte Schleife mit Alternative einer langen starren Sequenz überlegen?",
+              "Dasselbe kurze Programm meistert unterschiedlich lange Gänge und Kurven",
               [
-                "Weil eine reine Sequenz im Struktogramm gar nicht mehr als zwei Bausteine erlaubt",
-                "Weil geschachtelte Programme im Struktogramm ohne Bedingung auskommen",
+                "Weil Sequenzen höchstens zwei Bausteine erlauben",
+                "Weil Schachtelung ohne jede Bedingung auskommt",
               ],
               "Schachtelung macht Programme allgemein und anpassungsfähig für verschiedene Weglängen.",
               "Funktioniert eine starre Schrittfolge auch in einem anders gebauten Gang?",
@@ -1769,31 +1781,31 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           ],
           [
             cc(
-              "Zwei Strukturen werden vertauscht: Jemand schreibt AUßEN ‚wenn vorne frei‘ und INNEN im dann-Zweig ‚solange nicht auf Stern: vor‘. Welcher Fehler entsteht vor einer Kurve?",
-              "Die innere Schleife ‚vor‘ prüft unterwegs gar nicht mehr, ob die Wand kommt, und fährt in die Wand hinein",
+              "Jemand schreibt AUSSEN ‚wenn vorne frei‘ und INNEN ‚solange nicht auf Stern: vor‘. Welcher Fehler entsteht vor einer Kurve?",
+              "‚vorne frei‘ wird unterwegs nicht mehr geprüft – Karo stößt an",
               [
-                "Die äußere Bedingung prüft bei jedem einzelnen Feld vor der Kurve erneut",
-                "Das Programm bricht schon vor dem ersten Schritt ab, obwohl Weg frei ist",
+                "Die äußere Bedingung prüft bei jedem einzelnen Schritt vor der Kurve erneut, ob ein Stein kommt",
+                "Das Programm bricht schon vor dem ersten Schritt ab",
               ],
               "Weil die Prüfung auf Hindernisse nicht mehr in jedem Schritt läuft, knallt die Figur bei der Kurve gegen die Wand.",
               "Wird ‚vorne frei‘ bei jedem Einzelschritt geprüft, wenn es ganz außen nur einmal am Start steht?",
             ),
             cc(
-              "Ein Kassenprogramm läuft ‚solange noch Artikel auf dem Band: wenn Artikel hat Rabatt dann 10 % abziehen sonst vollen Preis addieren‘. Wann wird ‚10 % abziehen‘ ausgeführt?",
-              "Nur bei Artikeln auf dem Band, für die ‚hat Rabatt‘ wahr ist",
+              "An einer Kasse läuft ‚solange Artikel auf Band: wenn Rabatt dann 10 % abziehen sonst vollen Preis‘. Wann greift ‚10 % abziehen‘?",
+              "Nur bei Artikeln auf dem Band, für die ‚Rabatt‘ wahr ist",
               [
-                "Nur am Ende nach dem letzten Artikel für alle zusammen einmal",
-                "Auch dann, wenn gar kein Artikel auf dem Band liegt",
+                "Einmal am Ende für alle Artikel zusammen",
+                "Auch dann, wenn kein Artikel auf dem Band liegt",
               ],
               "Die äußere Schleife sorgt dafür, dass jeder Artikel durchlaufen wird; die innere Alternative prüft für genau diesen einen Artikel den Rabatt.",
               "Was prüft die innere Alternative bei jedem einzelnen Schleifendurchlauf?",
             ),
             cc(
-              "Wie viele Anweisungen führt der Körper pro Durchlauf aus in: ‚solange nicht am Ziel: wenn vorne frei dann vor sonst (rechts drehen · vor)‘ an einer offenen Ecke?",
-              "Entweder 1 Anweisung (vor) bei freiem Weg oder die 2-schrittige Sequenz (rechts drehen · vor) bei blockiertem Weg",
+              "Wie viele Schritte laufen pro Durchlauf in ‚solange nicht Ziel: wenn frei dann vor sonst (rechts · vor)‘?",
+              "1 Schritt (vor) oder die 2 Schritte (rechts · vor)",
               [
-                "Immer alle drei Anweisungen gleichzeitig bei jedem einzelnen Durchlauf",
-                "Keine, weil ein Zweig im Struktogramm höchstens eine Anweisung enthalten darf",
+                "Immer alle drei Anweisungen gemeinsam bei jedem einzelnen Durchlauf der äußeren Schleife",
+                "Höchstens 1 – ein Zweig erlaubt keine Sequenz",
               ],
               "Jeder Zweig einer Alternative darf selbst wieder aus einer ganzen Sequenz bestehen.",
               "Können in einem Zweig einer Alternative mehrere Schritte nacheinander stehen?",
@@ -1825,8 +1837,8 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       quiz: [
         "Warum genügt ein einzelner erfolgreicher Testlauf bei Ganglänge 3 in der Entwicklungsumgebung nicht?",
         "Randfälle wie Länge 0 decken Fehler starrer Abläufe auf",
-        "Ganglänge 3 zeigt bei jedem Aufbau alle Fehler anderer Wege",
-        "Erst mehrere identische Läufe bei Länge 3 schließen Lücken aus",
+        "Ganglänge 3 zeigt automatisch alle anderen Fehler",
+        "Erst drei gleiche Läufe bei Länge 3 schließen alle Lücken aus",
         "Erst Tests mit unterschiedlichen Ausgangslagen und Randfällen zeigen, ob die Logik wirklich allgemein stimmt.",
       ],
       lab: debugLab,
@@ -1835,31 +1847,31 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           "ms6-debug-fehlerfinden",
           [
             cc(
-              "Ein Programm dreht eine Figur zuerst ‚links‘, direkt danach ‚rechts‘ und fährt dann zwei Felder vor. Wie optimierst du es ohne Änderung des Ergebnisses?",
-              "Die beiden gegenläufigen Drehungen ‚links · rechts‘ komplett streichen, sodass nur ‚vor · vor‘ bleibt",
+              "Ein Programm dreht Karo ‚links‘, direkt danach ‚rechts‘ und geht zweimal ‚vor‘. Wie optimierst du es?",
+              "‚links · rechts‘ streichen, nur ‚vor · vor‘ behalten",
               [
-                "Am Ende noch ein passendes Paar ‚links · rechts‘ ergänzen",
+                "Am Ende des Programms zusätzlich noch ein zweites Paar ‚links · rechts‘ zum Ausgleich anhängen",
                 "Beide Drehungen durch ‚wiederhole 2-mal: rechts‘ ersetzen",
               ],
               "‚links drehen‘ und ‚rechts drehen‘ heben sich exakt auf – ihr Entfernen macht das Programm kürzer und klarer.",
               "Welche zwei aufeinanderfolgenden Befehle heben ihre Wirkung gegenseitig auf?",
             ),
             cc(
-              "Du testest ein Fahr-Programm für einen 4-Felder-Gang und es klappt prima. Was solltest du trotzdem mindestens noch testen?",
-              "Einen Randfall wie Ganglänge 0 (Wand direkt voraus) und eine andere Länge wie 6 Felder",
+              "Dein Programm landet auf dem falschen Zielfeld, du weißt aber noch nicht, welcher Baustein schuld ist. Wie findest du den Fehler?",
+              "Schritt für Schritt verfolgen, ab welchem Baustein Plan und Ist abweichen",
               [
-                "Denselben 4-Felder-Gang noch mehrfach nacheinander ohne Änderung testen",
-                "Gar nichts weiter, da ein bestandener Standardtest die allgemeine Logik beweist",
+                "Das ganze Programm sofort löschen und neu schreiben",
+                "Denselben Lauf ohne Änderung dreimal starten",
               ],
-              "Randfälle prüfen die kleinstmögliche (0) und veränderte Größen – genau dort scheitern zu starre Programme.",
-              "Welche Testfälle fordern ein Programm neben dem Normalfall heraus?",
+              "Im Einzelschritt-Modus (Debugging) siehst du nach jedem Baustein sofort, an welcher Stelle der Fehler auftritt.",
+              "Wie erkennst du genau den Baustein, ab dem die Figur falsch abbiegt?",
             ),
             cc(
-              "Eine Figur dreht in einem Testlauf viermal hintereinander nach rechts, bevor sie losfährt. Wie optimierst du diese vier Drehungen?",
-              "Alle vier Rechtsdrehungen komplett entfernen, weil 4 · 90 Grad genau wieder die Ausgangsrichtung ergibt",
+              "Karo dreht viermal hintereinander nach rechts, bevor sie losfährt. Wie optimierst du diese vier Drehungen?",
+              "Alle vier Drehungen ersatzlos streichen",
               [
-                "Die vier Rechtsdrehungen durch zwei Linksdrehungen ersetzen",
-                "Sie in ‚wiederhole 4-mal: rechts drehen‘ umbauen und stehen lassen",
+                "Sie als Schleife ‚wiederhole 4-mal: rechts drehen‘ zusammenfassen und am Anfang stehen lassen",
+                "Durch zwei Linksdrehungen ersetzen",
               ],
               "Eine volle 360-Grad-Drehung am Ort leistet gar nichts – Weglassen spart alle 4 Befehle ein.",
               "Wohin schaut eine Figur nach vier 90-Grad-Drehungen in dieselbe Richtung?",
@@ -1867,31 +1879,31 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
           ],
           [
             cc(
-              "Für einen Parkplatz-Zähler lautet der Tarif: ‚Ab 60 Minuten wird bezahlt‘. Im Code steht ‚wenn minuten > 60 dann bezahlen‘. Welcher Testfall deckt den versteckten Fehler auf?",
-              "Der exakte Grenzwert minuten = 60 (fälschlich gratis statt bezahlt)",
+              "Ein Parkplatz-Tarif gilt ‚ab 60 Minuten‘. Im Code steht ‚wenn minuten > 60 dann bezahlen‘. Welcher Testfall deckt den Fehler auf?",
+              "Genau der Grenzwert minuten = 60",
               [
-                "minuten = 15 (unter einer Stunde)",
-                "minuten = 120 (zwei volle Stunden)",
+                "minuten = 15 (eine Viertelstunde unter der Grenze)",
+                "minuten = 120 (zwei Stunden)",
               ],
               "Bei 15 und 120 stimmen beide Operatoren; genau der Randfall 60 entlarvt den Fehler zwischen ‚>‘ und ‚≥‘.",
               "An welchem exakten Zahlenwert unterscheiden sich ‚> 60‘ und ‚≥ 60‘?",
             ),
             cc(
-              "Ein Programm in einer Entwicklungsumgebung schickt Karo auf dem Rückweg viermal im Kreis, weil eine Schleife nie endet. Wie gehst du beim gezielten Fehlersuchen vor?",
-              "Das Programm Schritt für Schritt (Einzelschritt-Modus oder Verfolgung) beobachten und prüfen, warum die Schleifenbedingung nie falsch wird",
+              "Karo dreht sich auf dem Rückweg endlos im Kreis. Wie gehst du beim gezielten Fehlersuchen vor?",
+              "Im Einzelschritt prüfen, warum die Bedingung wahr bleibt",
               [
-                "Die äußere Schleife streichen und alle Wege nur als lange starre Sequenz neu schreiben",
-                "Die Schleifenbedingung löschen, damit das Programm garantiert weiterläuft",
+                "Die äußere Schleife streichen und alle Wege nur noch als lange starre Sequenz neu zusammenbauen",
+                "Die Schleifenbedingung einfach komplett löschen",
               ],
               "Schrittweises Beobachten in der Entwicklungsumgebung macht genau die Stelle sichtbar, an der sich der Zustand nicht wie geplant ändert.",
               "Wie findest du heraus, welche Zeile oder Bedingung bei der Schleife hakt?",
             ),
             cc(
-              "Ein Mitschüler hat ‚vor · vor · vor · vor · vor · vor‘ programmiert. Eine Schülerin baut denselben Ablauf mit ‚wiederhole 6-mal: vor‘ – und eine dritte ersetzt es für beliebige Wände durch ‚solange vorne frei: vor‘. Wann wählst du ‚solange vorne frei: vor‘?",
-              "Immer dann, wenn die Wandentfernung wechseln kann und dieselbe Lösung allgemein für alle Gänge gelten soll",
+              "Vergleiche ‚6× vor‘, ‚wiederhole 6-mal: vor‘ und ‚solange vorne frei: vor‘. Wann wählst du ‚solange vorne frei: vor‘?",
+              "Wenn die Wandentfernung wechseln kann und die Lösung allgemein gelten soll",
               [
-                "Nur dann, wenn die Ganglänge garantiert dauerhaft bei sechs Feldern bleibt",
-                "Nur dann, wenn sechs feste ‚vor‘-Blöcke in der Entwicklungsumgebung zu langsam laufen",
+                "Nur wenn sechs ‚vor‘-Blöcke zu langsam laufen",
+                "Nur bei dauerhaft genau sechs freien Feldern",
               ],
               "Die bedingte Schleife löst das Problem nicht nur kürzer, sondern auch für unbekannte und wechselnde Ganglängen.",
               "Welche Lösung übersteht auch eine verschobene Wand ohne Umprogrammieren?",

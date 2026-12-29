@@ -235,13 +235,13 @@ export function wrongAnswerHint(task: ExerciseTask, result: TaskResult): string 
   for (const [index, field] of task.fields.entries()) {
     if (result.fields[index].status !== "wrong") continue;
     if (field.kind === "choice")
-      return `Prüfe die Auswahl bei „${plain(field.label)}“. Vergleiche sie mit dem Merksatz der Lektion.`;
+      return task.feedbackHint ?? `Prüfe die Auswahl bei „${plain(field.label)}“. Vergleiche sie mit dem Merksatz der Lektion.`;
     if (field.kind === "text") {
       const typed = result.fields[index].typed ?? "";
       for (const slip of field.slips ?? []) {
         if (normalizeText(slip.value, field.caseSensitive) === typed) return slip.hint;
       }
-      return `Prüfe deine Eingabe bei „${plain(field.label)}“ Zeichen für Zeichen.`;
+      return task.feedbackHint ?? `Prüfe deine Eingabe bei „${plain(field.label)}“ Zeichen für Zeichen.`;
     }
     const value = result.fields[index].parsed;
     for (const slip of field.slips ?? []) {
@@ -252,6 +252,7 @@ export function wrongAnswerHint(task: ExerciseTask, result: TaskResult): string 
         return slip.hint;
     }
   }
+  if (task.feedbackHint) return task.feedbackHint;
   const correct = result.fields.filter((field) => field.status === "correct").length;
   return correct
     ? "Ein Teil stimmt schon. Prüfe die übrigen Felder und die Einheiten."

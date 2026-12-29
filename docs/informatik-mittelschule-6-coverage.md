@@ -35,3 +35,9 @@ Alle 6 Kompetenzerwartungen und 7 Inhaltsspiegelstriche aus `Inf6 Lernbereich 1`
 In `zam-os/zam` (Stand `source_commit`: `1ff016cfd7a0765c5338eb4248d0c14f3b92261c`) existieren in `bundled-cells.ts` und `tests/fixtures/curriculum/` keine `de-by`-Zellen zur Mittelschule Informatik. Die vorhandenen Informatik-Zellen gehören zum Gymnasium bzw. den Realschul-Paketen (`informatik-realschule-8`, `informatik-realschule-10`, `informatik-gymnasium-6`) und bleiben unberührt.
 
 [`informatik-mittelschule-6/replaces-de-by.json`](../informatik-mittelschule-6/replaces-de-by.json) ist als `proposal-only` (`approved: null`, leere `sources` und `rows`) hinterlegt; [`informatik-mittelschule-6/cell.json`](../informatik-mittelschule-6/cell.json) deklariert weder `replaces` noch `retired_items`.
+
+## Aufwertung auf Version 0.1 (Dezember 2026)
+
+- **Lernwelt & fünf Schritte:** Alle 12 Lektionen wurden in die gezeichnete Lernwelt *Deine Code-Werkstatt* (mit Mila, Tarik, Roboter Karo, 12 freischaltbaren Modulen und dem *Werkstatt-Ordner*) mit fünf kurzen Schritten (*Entdecken*, *Verstehen*, *Werkstatt*, *Üben*, *Zeigen*) überführt.
+- **Eine Aufgabenreihe statt Level-2-Wahl:** Schnellcheck + 3 Pflichtaufgaben mit Tipp + 2 schwerere, freiwillige Bonusaufgaben ohne Tipp (Hilfe nach falscher Antwort). Der Lektionsabschluss hängt nie vom Bonus ab. Alte v0.0-Lernstände unter `informatik_ms6_academy_progress_v1` sowie Links mit `&level=1`/`&level=2` bleiben kompatibel; ein Bonus vollendet nie eine halb fertige Lektion.
+- **Unveränderte Verträge:** `cell.json` (12 Atome, 36 Karten, 48 ULIDs), `replaces-de-by.json`, `coverage.json`, alle 12 Lektions-IDs und `STORAGE_KEY` blieben unverändert. Alle 36 Kartenkonzepte sind in den sichtbaren Schritten der 12 Lektionen abgedeckt (`tests/studio.test.ts`).

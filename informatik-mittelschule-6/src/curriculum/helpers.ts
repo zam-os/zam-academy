@@ -117,7 +117,8 @@ export function cases(id: string, guided: ChoiceCase[], transfer: ChoiceCase[]):
       return {
         prompt: level === 1 ? `${item.prompt} Wähle die passende Antwort.` : item.prompt,
         given: [],
-        formulaHint: item.hint,
+        ...(level === 1 ? { formulaHint: item.hint } : {}),
+        feedbackHint: item.hint,
         fields: [choiceField(rng, "Deine Entscheidung", item.answer, item.others)],
         steps: [item.hint, item.why, `<strong>${item.answer}</strong>`],
       };

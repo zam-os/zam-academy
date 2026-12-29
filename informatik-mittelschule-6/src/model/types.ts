@@ -187,6 +187,8 @@ export interface ExerciseTask {
   given: string[];
   /** Shown in Level 1 only, as HTML. */
   formulaHint?: string;
+  /** Shown only after a wrong answer (including on bonus tasks). */
+  feedbackHint?: string;
   fields: AnswerField[];
   /** Indices of number fields that may be filled in any order. */
   anyOrder?: number[];

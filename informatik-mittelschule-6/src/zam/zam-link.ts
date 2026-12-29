@@ -15,6 +15,11 @@ export function lessonLink(lessonId: string): string {
   return `${ZAM_ACADEMY_APP_URL}#lesson=${encodeURIComponent(lessonId)}`;
 }
 
+/** Keeps the current path and query parameters when updating the hash. */
+export function trainingBaseUrl(pathname: string, search = ""): string {
+  return `${pathname}${search}`;
+}
+
 /** What the learner says to their agent in ZAM to take the cell. */
 export function zamEnrolRequest(): string {
   return `Nimm mich in die Zelle „${ZAM_CELL_TITLE}“ auf.`;
