@@ -320,6 +320,17 @@ function exercise(l) {
 
 async function pointerTest(kind) {
 	const touch = kind === "touch";
+	// Check the effect of one gesture. Never send a second tap on timeout.
+	const expectState = async (selector, label) => {
+		for (let i = 0; i < 80; i++) {
+			if (
+				await evaluate(`!!document.querySelector(${JSON.stringify(selector)})`)
+			)
+				return;
+			await pause(25);
+		}
+		assert.fail(`${kind} ${label}: missing ${selector}`);
+	};
 	const point = (selector) =>
 		evaluate(
 			`(()=>{const b=document.querySelector('${selector}').getBoundingClientRect();return {x:Math.round(b.left+b.width/2),y:Math.round(b.top+b.height/2)}})()`,
@@ -351,29 +362,36 @@ async function pointerTest(kind) {
 		await emit("Move", b);
 		await pause(45);
 		await emit("End", b);
-		await pause(80);
+		await expectState(
+			n === z ? `[data-zone="${z}"].filled` : "#say.hint",
+			n === z ? "correct drop" : "wrong drop",
+		);
+		// The drag handler removes its click guard on the next browser task.
+		// Let that task run before dispatching a separate gesture or reset.
+		await evaluate("new Promise(resolve => setTimeout(resolve, 0))");
 	};
 	await send("Emulation.setTouchEmulationEnabled", { enabled: touch });
 	await evaluate(
-		`document.querySelector('button[data-step="workshop"]').click();document.querySelector('[data-page="0"]').click()`,
+		`document.querySelector('button[data-step="workshop"]').click();document.querySelector('[data-page="0"]').click();
+		new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))`,
 	);
 	await drag(0, 1);
-	assert.equal(
-		await evaluate('!!document.querySelector("#say.hint")'),
-		true,
-		kind + " wrong drop",
+	await expectState(
+		'[data-card="0"][aria-pressed="false"]',
+		"after wrong drop",
 	);
 	const tap = await point('[data-card="0"]');
-	await emit("Start", tap);
-	await emit("End", tap);
-	await pause(80);
 	assert.equal(
 		await evaluate(
-			`document.querySelector('[data-card="0"]').getAttribute('aria-pressed')`,
+			`document.elementFromPoint(${tap.x},${tap.y})?.closest("[data-card]")?.dataset.card`,
 		),
-		"true",
-		kind + " next tap",
+		"0",
+		kind + " tap target",
 	);
+	await emit("Start", tap);
+	await pause(45);
+	await emit("End", tap);
+	await expectState('[data-card="0"][aria-pressed="true"]', "next tap");
 	await drag(0, 0);
 	assert.equal(
 		await evaluate('document.querySelectorAll("[data-card]").length'),
@@ -575,11 +593,24 @@ async function checkLessons() {
 			await shot(theme + "-" + width + "-list");
 		}
 	}
-	for (const [i, kind] of ["mouse", "touch"].entries()) {
+	const desktop = {
+		width: 1280,
+		height: 900,
+		deviceScaleFactor: 1,
+		mobile: false,
+	};
+	const gestures = [
+		["mouse", desktop],
+		["touch", desktop],
+		["touch", { ...desktop, width: 390, mobile: true }],
+	];
+	for (const [i, [kind, viewport]] of gestures.entries()) {
 		const l = lessons[i];
+		await send("Emulation.setDeviceMetricsOverride", viewport);
 		await go(base + "#lesson=" + l.id, l.title);
 		await pointerTest(kind);
 	}
+	await send("Emulation.setDeviceMetricsOverride", desktop);
 	// Start each functional run without marks from sibling audits.
 	await evaluate(
 		'document.querySelector("#reset").click();document.querySelector("#confirm-reset").click()',
@@ -710,7 +741,7 @@ async function checkLessons() {
 		rounds: lessons.length * 3,
 		writers: lessons.length * 2,
 		legacyLinks: lessons.length * 2,
-		drag: ["mouse", "touch"],
+		drag: gestures.map(([kind, viewport]) => `${kind} ${viewport.width}px`),
 	});
 }
 
