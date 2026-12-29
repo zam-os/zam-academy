@@ -50,10 +50,14 @@
         "answer": "trockene Hornschuppen",
         "wrong": [
           "feuchte nackte Haut",
-          "geschlossenes Federkleid"
+          "Schuppen mit Schleimschicht"
         ],
         "tip": "Sie gehört zu den Reptilien.",
-        "explain": "Sie gehört zu den Reptilien."
+        "explain": "Die trockenen Hornschuppen der Eidechse bremsen den Wasserverlust an Land.",
+        "hints": [
+          "Ein Frosch kann über seine feuchte Haut atmen. Gilt das auch für die Eidechse?",
+          "Fischschuppen liegen unter einer Schleimschicht. Wie fühlt sich die Haut eines Reptils an?"
+        ]
       },
       {
         "kind": "order",
@@ -74,10 +78,14 @@
         "answer": "Amphibien",
         "wrong": [
           "Reptilien",
-          "Säugetiere"
+          "Fische"
         ],
         "tip": "Vergleiche Larve und erwachsenes Tier.",
-        "explain": "Vergleiche Larve und erwachsenes Tier."
+        "explain": "Der Grasfrosch gehört zu den Amphibien. Seine Larven atmen mit Kiemen, später nutzt er Lungen und Haut.",
+        "hints": [
+          "Die nackte, feuchte Haut unterscheidet ihn von einer Eidechse.",
+          "Die Kaulquappe atmet mit Kiemen. Welche Organe nutzt das erwachsene Tier?"
+        ]
       },
       {
         "kind": "choice",
@@ -155,11 +163,15 @@
         "question": "Was bedeutet Variation?",
         "answer": "Unterschiede innerhalb der Gruppe",
         "wrong": [
-          "alle Tiere gleichen sich genau",
-          "eine geplante Veränderung"
+          "Wechsel der Jahreszeiten",
+          "Wachstum eines einzelnen Tieres"
         ],
         "tip": "Vergleiche die Fellfarben.",
-        "explain": "Vergleiche die Fellfarben."
+        "explain": "Variation bedeutet, dass Tiere derselben Gruppe unterschiedliche Merkmale besitzen. Hier gibt es mehrere Fellfarben.",
+        "hints": [
+          "Ein Wechsel der Jahreszeit betrifft die Umgebung. Was unterscheidet die Tiere zur selben Zeit?",
+          "Ein Tier wächst im Lauf seines Lebens. Vergleiche stattdessen mehrere gleich alte Tiere."
+        ]
       },
       {
         "kind": "order",
@@ -179,11 +191,15 @@
         "question": "Was beschreibt man bei Evolution über viele Generationen?",
         "answer": "Merkmale einer Population",
         "wrong": [
-          "Entschluss einer einzelnen Maus",
+          "Lernen einer einzelnen Maus",
           "tägliche Körpertemperatur"
         ],
         "tip": "Betrachte die ganze Gruppe über lange Zeit.",
-        "explain": "Betrachte die ganze Gruppe über lange Zeit."
+        "explain": "Bei der Evolution ändert sich über Generationen, wie häufig erbliche Merkmale in der Population vorkommen.",
+        "hints": [
+          "Eine einzelne Maus lebt keine Generationen lang. Was kannst du bei ihren Nachkommen vergleichen?",
+          "Die Körpertemperatur kann sich schon heute ändern. Gefragt ist eine erbliche Veränderung."
+        ]
       },
       {
         "kind": "choice",
@@ -203,8 +219,8 @@
         "question": "Nur angeklebte helle Flecken schützen vor Feinden. Warum breiten sie sich nicht durch Vererbung aus?",
         "answer": "Die Aufkleber werden nicht vererbt.",
         "wrong": [
-          "Die Tiere sind unfruchtbar.",
-          "Keine einzige Fellfarbe ist erblich."
+          "Die Tiere finden keine Partner.",
+          "Der Tarnvorteil geht beim Fellwechsel auf die Jungen über."
         ],
         "tip": "Wie entstand dieses Merkmal?",
         "explain": "Aufkleber verändern die Erbanlagen der Tiere nicht."
@@ -258,14 +274,18 @@
       {
         "kind": "choice",
         "id": "apply",
-        "question": "Welche Eigenschaft hilft einem Hütehund?",
+        "question": "Welches Zuchtziel passt direkt zur Arbeit eines Hütehunds an Schafen?",
         "answer": "gutes Lenken einer Herde",
         "wrong": [
-          "eingeschränkte Atmung",
-          "möglichst schlechte Beweglichkeit"
+          "Verfolgen einer Duftspur",
+          "Zurückbringen von Wild"
         ],
         "tip": "Denke an die Aufgabe des Hundes.",
-        "explain": "Denke an die Aufgabe des Hundes."
+        "explain": "Ein Hütehund muss die Tiere zusammenhalten und ihre Laufrichtung lenken. Dabei reagiert er auf Signale des Menschen.",
+        "hints": [
+          "Eine besonders feine Nase ist beim Aufspüren wichtig. Was muss der Hund mit einer Herde tun?",
+          "Beim Apportieren bringt ein Hund Gegenstände zurück. Welche Aufgabe hat er auf der Weide?"
+        ]
       },
       {
         "kind": "order",
@@ -289,7 +309,11 @@
           "freie Beweglichkeit"
         ],
         "tip": "Kann das Tier gesund leben?",
-        "explain": "Kann das Tier gesund leben?"
+        "explain": "Erschwerte Atmung belastet ein Tier schon bei geringer Anstrengung. Ein solches Merkmal gefährdet seine Gesundheit.",
+        "hints": [
+          "Gesunde Gelenke erleichtern Bewegung. Wonach fragt die Aufgabe genau?",
+          "Ein Tier soll laufen und spielen können. Welche Eigenschaft würde es dabei behindern?"
+        ]
       },
       {
         "kind": "choice",
@@ -297,8 +321,8 @@
         "question": "Eine kurze Schnauze gefällt vielen, behindert aber die Atmung. Was ist tiergerecht?",
         "answer": "auf freie Atmung achten",
         "wrong": [
-          "kürzer züchten",
-          "nur die Nachfrage beachten"
+          "kürzere Nase züchten",
+          "Atemprobleme erst nach der Zucht behandeln"
         ],
         "tip": "Das Wohl des Tieres hat Vorrang.",
         "explain": "Freie Atmung ist für die Gesundheit wichtiger als eine bestimmte Kopfform."
@@ -306,11 +330,11 @@
       {
         "kind": "choice",
         "id": "transfer",
-        "question": "Ein gezüchtetes Tier fällt im Wald besonders auf. Welche Aussage passt?",
+        "question": "Ein auf auffällige Farbe gezüchtetes Tier ist im Wald leicht zu sehen. Was folgt für seine Tarnung?",
         "answer": "Ein Zuchtvorteil kann draußen schaden.",
         "wrong": [
-          "Beliebtheit schützt.",
-          "Auffälligkeit entsteht nur durch natürliche Auslese."
+          "Die Farbe tarnt es im Wald.",
+          "Das Tier kann seine Fellfarbe beim Aussetzen gezielt ändern."
         ],
         "tip": "Menschen und Umwelt begünstigen unterschiedliche Merkmale.",
         "explain": "Was Menschen schön finden, kann ein Tier für Feinde leichter sichtbar machen."
@@ -367,11 +391,15 @@
         "question": "Wozu dienen Rückzugsorte?",
         "answer": "ungestörte Ruhe",
         "wrong": [
-          "Dauerlauf",
-          "Ersatz für jedes Futter"
+          "ausgiebiges Rennen",
+          "Abnutzung der Zähne"
         ],
         "tip": "Ein Tier muss sich entziehen können.",
-        "explain": "Ein Tier muss sich entziehen können."
+        "explain": "In einem Rückzugsort kann das Kaninchen Abstand zu anderen Tieren nehmen und ungestört ruhen.",
+        "hints": [
+          "Zum ausgiebigen Laufen braucht es offene Fläche. Wofür eignet sich ein geschützter Winkel?",
+          "Zum Nagen braucht das Tier geeignetes Material. Was ermöglicht schon ein stilles Versteck?"
+        ]
       },
       {
         "kind": "order",
@@ -394,17 +422,21 @@
           "0",
           "3"
         ],
-        "tip": "Die Null steht für ökologische Erzeugung.",
-        "explain": "Die Null steht für ökologische Erzeugung."
+        "tip": "Suche in der Ziffernfolge die Haltung zwischen Freiland und Käfig.",
+        "explain": "Die 2 kennzeichnet Bodenhaltung. Die Hennen bewegen sich im Stall frei, ein Auslauf im Freien ist nicht vorgeschrieben.",
+        "hints": [
+          "Diese Ziffer steht für Biohaltung. Gesucht ist ein Haltungssystem ohne vorgeschriebenen Auslauf ins Freie.",
+          "Diese Ziffer steht für Käfighaltung. Wie unterscheiden sich die Möglichkeiten zur Bewegung im Stall?"
+        ]
       },
       {
         "kind": "choice",
         "id": "infer",
-        "question": "Ein Gehege ist groß, aber leer und ohne Versteck. Was verbessert es für Kaninchen?",
+        "question": "Ein Kaninchengehege ist groß, aber leer. Was hilft gegen Langeweile und ermöglicht Verstecken?",
         "answer": "Rückzugsorte und Beschäftigung",
         "wrong": [
-          "nur eine höhere Außenwand",
-          "dauernde Beleuchtung ohne Schatten"
+          "mehr Fläche ohne Deckung",
+          "helle Beleuchtung rund um die Uhr"
         ],
         "tip": "Fläche erfüllt nur einen Teil der Bedürfnisse.",
         "explain": "Ein Versteck gibt Sicherheit, Material zum Nagen ermöglicht typisches Verhalten."
@@ -412,14 +444,14 @@
       {
         "kind": "choice",
         "id": "transfer",
-        "question": "Ein Ei trägt die erste Ziffer 0. Was bleibt trotz dieser Information offen?",
+        "question": "Der vollständige Eiercode beginnt mit 0-DE. Was kannst du ihm nicht entnehmen?",
         "answer": "Gesundheit der einzelnen Henne",
         "wrong": [
           "Art der Erzeugung",
-          "angegebene Haltungsform"
+          "Herkunftsland des Betriebs"
         ],
-        "tip": "Das Kennzeichen beschreibt ein System.",
-        "explain": "Die 0 steht für ökologische Erzeugung. Wie es der einzelnen Henne geht, zeigt der Code nicht."
+        "tip": "Ziffer und Länderkürzel beschreiben die Herkunft des Eis.",
+        "explain": "Die 0 steht für ökologische Erzeugung, DE für Deutschland. Wie es der einzelnen Henne geht, zeigt der Code nicht."
       }
     ]
   }

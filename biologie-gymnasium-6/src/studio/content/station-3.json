@@ -53,7 +53,11 @@
           "äußere Samenschale"
         ],
         "tip": "Folge dem Blattstiel.",
-        "explain": "Folge dem Blattstiel."
+        "explain": "Die Sprossachse trägt die Blätter und richtet sie zum Licht aus.",
+        "hints": [
+          "Dieses Organ verankert die Pflanze im Boden. Wo setzt der Blattstiel an?",
+          "Die Samenhülle schützt den Keimling vor dem Austreiben."
+        ]
       },
       {
         "kind": "order",
@@ -77,7 +81,11 @@
           "nur zur Blattoberfläche"
         ],
         "tip": "Wo können Vorräte liegen?",
-        "explain": "Wo können Vorräte liegen?"
+        "explain": "Die Pflanze transportiert Zucker in eine Speicherwurzel und kann dort Vorräte anlegen.",
+        "hints": [
+          "Durch die Spaltöffnungen treten Gase aus. In welcher Form wird Zucker transportiert?",
+          "Auf der Blattoberfläche liegt eine Schutzschicht. Wo lagert die Pflanze Vorräte ein?"
+        ]
       },
       {
         "kind": "choice",
@@ -85,8 +93,8 @@
         "question": "Nach dem Umpflanzen mit Wurzelschäden welkt die Pflanze trotz feuchter Erde. Warum?",
         "answer": "Die Aufnahme bleibt hinter dem Verlust zurück.",
         "wrong": [
-          "Die Blätter haben sofort jede Verdunstung beendet.",
-          "Wurzeln stellen nun zu viel Wasser her."
+          "Die verletzten Wurzeln steigern die Wasseraufnahme.",
+          "Das Umpflanzen hat die Verdunstung verringert."
         ],
         "tip": "Vergleiche Zufluss und Abgabe.",
         "explain": "Beschädigte Wurzeln liefern zu wenig Wasser für die verdunstenden Blätter."
@@ -97,8 +105,8 @@
         "question": "Bei Trockenheit schließen sich Spaltöffnungen. Welche zwei Folgen passen?",
         "answer": "weniger Wasserverlust und weniger Gasaustausch",
         "wrong": [
-          "mehr Verdunstung und mehr Zucker aus dem Boden",
-          "unveränderte Verdunstung und schnellerer Gasaustausch"
+          "weniger Wasserverlust und mehr Aufnahme von Kohlenstoffdioxid",
+          "mehr Wasserverlust und weniger Gasaustausch"
         ],
         "tip": "Beide Vorgänge nutzen dieselbe Öffnung.",
         "explain": "Durch geschlossene Spaltöffnungen geht weniger Wasser hinaus und weniger Kohlenstoffdioxid hinein."
@@ -159,7 +167,11 @@
           "Wasser"
         ],
         "tip": "Denke an Blattgrün.",
-        "explain": "Denke an Blattgrün."
+        "explain": "Chlorophyll ist der grüne Farbstoff im Blatt. Er nimmt Lichtenergie für die Photosynthese auf.",
+        "hints": [
+          "Stärke ist ein Vorrat aus Zuckerbausteinen. Was macht das Blatt grün?",
+          "Wasser liefert Bausteine für die Reaktion. Was gibt dem Blatt seine Farbe?"
+        ]
       },
       {
         "kind": "order",
@@ -183,7 +195,11 @@
           "Art der beteiligten Stoffe"
         ],
         "tip": "Zähle vor und nach der Umordnung.",
-        "explain": "Zähle vor und nach der Umordnung."
+        "explain": "Die Bausteine werden neu kombiniert. Zählst du jede Sorte einzeln, findest du vorher und nachher gleich viele.",
+        "hints": [
+          "Wasser liefert Bausteine für neue Stoffe. Bleibt es dabei als Wasser erhalten?",
+          "Ausgangsstoffe und Produkte haben verschiedene Eigenschaften. Was steckt in beiden?"
+        ]
       },
       {
         "kind": "choice",
@@ -203,8 +219,8 @@
         "question": "Bei gleichem Licht zeigt Wasserpest weniger, aber größere Bläschen. Was lässt sich über die Gasmenge sagen?",
         "answer": "Die Anzahl allein genügt nicht.",
         "wrong": [
-          "Es entstand sicher weniger Gas.",
-          "Das Gasvolumen blieb zwangsläufig gleich."
+          "Größere Blasen gleichen das aus.",
+          "Die Größe gleicht die geringere Anzahl genau aus."
         ],
         "tip": "Achte auch auf das Volumen je Blase.",
         "explain": "Vergleiche das gesamte Gasvolumen, denn große Blasen enthalten mehr Gas als kleine."
@@ -265,7 +281,11 @@
           "Chlorophyll als Brennstoff"
         ],
         "tip": "Denke an deine eigene Atmung.",
-        "explain": "Denke an deine eigene Atmung."
+        "explain": "Mit Sauerstoff bauen Zellen Zucker ab und machen dabei Energie für ihre Aufgaben verfügbar.",
+        "hints": [
+          "Auch im Dunkeln brauchen deine Zellen Energie.",
+          "Blattgrün fängt Licht ein. Was nimmt dein Körper beim Einatmen auf?"
+        ]
       },
       {
         "kind": "order",
@@ -289,7 +309,11 @@
           "nur nachts"
         ],
         "tip": "Lebende Zellen brauchen laufend Energie.",
-        "explain": "Lebende Zellen brauchen laufend Energie."
+        "explain": "Zellen brauchen Tag und Nacht Energie. Die Zellatmung läuft daher auch bei Licht weiter.",
+        "hints": [
+          "Wovon leben die Zellen in der Zeit vor dem Sonnenaufgang?",
+          "Auch am Tag brauchen die Zellen Energie zum Wachsen und Stofftransport."
+        ]
       },
       {
         "kind": "choice",
@@ -297,7 +321,7 @@
         "question": "Eine Pflanze gibt im Licht insgesamt Sauerstoff ab. Was folgt im einfachen Modell?",
         "answer": "Die Bildung übersteigt den Verbrauch.",
         "wrong": [
-          "Die Pflanze atmet nie.",
+          "Im Licht setzt die Zellatmung aus.",
           "Der Verbrauch überwiegt."
         ],
         "tip": "Betrachte die Bilanz zweier Vorgänge.",
@@ -309,8 +333,8 @@
         "question": "Im Modell werden alle Stoffbausteine wiederverwendet. Warum braucht es trotzdem Sonne?",
         "answer": "Wärme geht an die Umgebung.",
         "wrong": [
-          "Stoffe verschwinden.",
-          "Licht liefert neue Kohlenstoffteilchen."
+          "Kohlenstoff geht verloren.",
+          "Licht ersetzt verbrauchte Wasserteilchen."
         ],
         "tip": "Unterscheide Stoffe und Energie.",
         "explain": "Stoffe können im Kreis laufen. Abgegebene Wärme ersetzt keine Lichtenergie."
@@ -368,10 +392,14 @@
         "answer": "Sauerstoff",
         "wrong": [
           "Wärme",
-          "gasförmigen Zucker"
+          "Kohlenstoffdioxid"
         ],
         "tip": "Gesucht ist ein Gas.",
-        "explain": "Gesucht ist ein Gas."
+        "explain": "Die Pflanze gibt bei der Photosynthese Sauerstoff ab. Beim Einatmen gelangt er in unsere Lunge.",
+        "hints": [
+          "Wärme ist Energie. Was gelangt als Stoff in deine Lunge?",
+          "Überlege, welches Gas du ausatmest und welches die Pflanze beim Aufbau von Zucker verbraucht."
+        ]
       },
       {
         "kind": "order",
@@ -396,7 +424,11 @@
           "abgelagerte Kohle"
         ],
         "tip": "Suche einen direkt nutzbaren Pflanzenteil.",
-        "explain": "Suche einen direkt nutzbaren Pflanzenteil."
+        "explain": "Holz wächst im Stamm und in Ästen. Daraus kannst du Bretter und Balken herstellen.",
+        "hints": [
+          "Erdgas wird aus Lagerstätten gefördert. Was kannst du direkt aus einem Stamm gewinnen?",
+          "Kohle entsteht über sehr lange Zeit. Was erhältst du schon beim Sägen?"
+        ]
       },
       {
         "kind": "choice",
@@ -417,7 +449,7 @@
         "answer": "Lange gebundener Kohlenstoff wird frei.",
         "wrong": [
           "Sauerstoff wird zu Kohlenstoff.",
-          "Licht liefert zusätzliche Kohlenstoffatome."
+          "Die Wärme beschleunigt die Kohlenstoffbildung in der Luft."
         ],
         "tip": "Verfolge den Stoff aus dem Lager in die Luft.",
         "explain": "Durch Verbrennen kommt lange gespeicherter Kohlenstoff als Kohlenstoffdioxid in die Luft."
@@ -478,7 +510,11 @@
           "zur hellsten Lampe"
         ],
         "tip": "Beachte die Schwerkraft.",
-        "explain": "Beachte die Schwerkraft."
+        "explain": "Die junge Hauptwurzel wächst meist mit der Schwerkraft nach unten. So erreicht sie Wasser im Boden.",
+        "hints": [
+          "Vergleichst du gerade das Wachstum der Wurzel oder des Sprosses?",
+          "Auch in dunkler Erde findet eine Wurzel ihre Richtung. Welche Kraft wirkt dort?"
+        ]
       },
       {
         "kind": "order",
@@ -499,19 +535,23 @@
         "answer": "bessere Lichtaufnahme",
         "wrong": [
           "mehr Halt im Boden",
-          "Schutz vor jedem Fressfeind"
+          "weniger Fraß an den Blättern"
         ],
         "tip": "Wozu brauchen Blätter Licht?",
-        "explain": "Wozu brauchen Blätter Licht?"
+        "explain": "Ein zum Licht wachsender Spross bringt die Blätter in eine hellere Lage. Dort können sie mehr Licht aufnehmen.",
+        "hints": [
+          "Für die Verankerung sind vor allem die Teile im Boden zuständig.",
+          "Auch im Hellen können Tiere Blätter fressen. Was ändert sich für die Photosynthese?"
+        ]
       },
       {
         "kind": "choice",
         "id": "infer",
-        "question": "Ein Topf kippt seitlich. Die Wurzel wächst wieder abwärts. Was zeigt das?",
+        "question": "Du kippst einen Topf seitlich und lässt ihn im Dunkeln stehen. Die Wurzel wächst wieder abwärts. Was zeigt das?",
         "answer": "Sie reagiert auf die Schwerkraft.",
         "wrong": [
-          "Die Wurzel braucht für jede Bewegung Licht.",
-          "Sie folgt dem Topf."
+          "Sie folgt der Richtung der Topfwand.",
+          "Sie weicht dem Licht aus."
         ],
         "tip": "Was bleibt beim Drehen gleich?",
         "explain": "Auch nach dem Kippen richtet sich das Wachstum der Wurzel nach unten."
@@ -522,8 +562,8 @@
         "question": "Der Löwenzahn öffnet sich, der Spross krümmt sich. Was haben beide gemeinsam?",
         "answer": "Licht kann beide Bewegungen auslösen.",
         "wrong": [
-          "Beide dienen der Bestäubung.",
-          "Beide erfolgen durch schnelle Muskelarbeit."
+          "Beide helfen bei der Bestäubung.",
+          "Beide beruhen auf einem schnell wechselnden Wasserdruck."
         ],
         "tip": "Vergleiche Auslöser und Nutzen getrennt.",
         "explain": "Licht kann sowohl das Öffnen als auch gerichtetes Wachstum auslösen."
@@ -584,7 +624,11 @@
           "Zellatmung im Blatt"
         ],
         "tip": "Der Wortteil Photo bezieht sich auf Licht.",
-        "explain": "Der Wortteil Photo bezieht sich auf Licht."
+        "explain": "Beim positiven Phototropismus wächst ein Pflanzenteil auf die Lichtquelle zu. „Positiv“ bezeichnet hier die Richtung zum Reiz.",
+        "hints": [
+          "Beim Keimen beginnt die Entwicklung. Gefragt ist die Richtung des weiteren Wachstums.",
+          "Bei der Zellatmung wird Energie verfügbar. Welcher Vorgang richtet den Spross aus?"
+        ]
       },
       {
         "kind": "order",
@@ -608,7 +652,11 @@
           "beide Seiten gleichzeitig"
         ],
         "tip": "Vergleiche zwei gebogene Streifen.",
-        "explain": "Vergleiche zwei gebogene Streifen."
+        "explain": "Außen ist der Weg um den Bogen länger. Dort haben sich die Zellen stärker gestreckt.",
+        "hints": [
+          "Lege zwei Streifen zu einem Bogen. Welcher muss innen weniger Strecke zurücklegen?",
+          "Zeichne zwei Kreisbögen um denselben Mittelpunkt. Sind beide Wege gleich lang?"
+        ]
       },
       {
         "kind": "choice",
@@ -628,8 +676,8 @@
         "question": "Die Lampe steht genau über der Spitze. Was erwartest du bei sonst gleichen Bedingungen?",
         "answer": "beide Seiten wachsen gleich stark",
         "wrong": [
-          "nur die linke Seite verlängert sich",
-          "das Wachstum hört sofort auf"
+          "die linke Seite wächst stärker",
+          "der Spross stellt das Längenwachstum ein"
         ],
         "tip": "Gibt es einen seitlichen Lichtunterschied?",
         "explain": "Bei Licht von oben gibt es keine bevorzugte Seite."

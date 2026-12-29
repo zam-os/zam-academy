@@ -276,6 +276,8 @@ function play({ id, rounds, row, tasks }) {
 	const expect = (value, message) => {
 		if (!value) throw Error(id + " " + message);
 	};
+	const feedback = () => get("#say p").textContent.replace(/\s+/g, " ").trim();
+	const expected = (s) => s.replace(/\*/g, "").replace(/\s+/g, " ").trim();
 	const tab = (name) => click('[data-step="' + name + '"]');
 	const page = (n) => click('#step [data-page="' + n + '"]');
 	const marked = (n) =>
@@ -336,13 +338,22 @@ function play({ id, rounds, row, tasks }) {
 				[...document.querySelectorAll(".answer")]
 					.find((el) => el.dataset.answer === s)
 					.click();
-			for (const w of task.wrong) {
+			for (const [index, w] of task.wrong.entries()) {
 				answer(w);
 				wrong();
 				expect(!marked(n), "wrong mark " + n);
 				checkFeedback("wrong " + n);
-				if (n >= 4)
-					expect(get("#say").innerText.length > 12, "missing bonus help");
+				if (n < 4) {
+					expect(
+						feedback() === expected(task.hints[index]),
+						"wrong hint for " + w,
+					);
+					expect(
+						!feedback().includes(expected(task.explain)),
+						"premature solution " + n,
+					);
+				} else
+					expect(feedback().includes(expected(task.tip)), "missing bonus help");
 			}
 			answer(task.answer);
 		} else {
@@ -357,6 +368,10 @@ function play({ id, rounds, row, tasks }) {
 			sequence(indices);
 		}
 		right();
+		expect(
+			feedback().endsWith(expected(task.explain)),
+			"wrong explanation " + n,
+		);
 		expect(marked(n), "correct unmarked " + n);
 		checkFeedback("correct " + n);
 		if (n === 3)

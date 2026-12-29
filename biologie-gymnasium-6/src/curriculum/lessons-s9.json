@@ -25,7 +25,11 @@
         "2,5 m pro Sekunde",
         "250 m pro Sekunde"
       ],
-      "explanation": "Fließgeschwindigkeit = Strecke : Zeit = 10 m : 25 s = 0,4 m pro Sekunde. Wer Zeit durch Strecke teilt, erhält 2,5; wer multipliziert, 250."
+      "explanation": "Fließgeschwindigkeit = Strecke : Zeit = 10 m : 25 s = 0,4 m pro Sekunde. Wer Zeit durch Strecke teilt, erhält 2,5; wer multipliziert, 250.",
+      "hints": [
+        "Damit hast du Sekunden pro Meter berechnet. Welche Einheit ist gefragt?",
+        "Beim Multiplizieren wächst das Ergebnis mit der Dauer. Wird ein langsamerer Korken wirklich schneller?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -151,9 +155,13 @@
       "answer": "Man entscheidet bei jedem Schritt zwischen zwei Merkmalsbeschreibungen, bis der Name erreicht ist.",
       "wrong": [
         "Man vergleicht das Tier mit allen Bildern des Buches gleichzeitig.",
-        "Man rät den Namen und prüft ihn danach im Internet."
+        "Man beginnt mit dem vermuteten Artnamen und sucht danach die Merkmale heraus, die zu dieser Vermutung passen."
       ],
-      "explanation": "Dichotom bedeutet zweigeteilt. Jede Entscheidung grenzt die Auswahl weiter ein."
+      "explanation": "Dichotom bedeutet zweigeteilt. Jede Entscheidung grenzt die Auswahl weiter ein.",
+      "hints": [
+        "Achte auf die Verzweigungen. Wie viele Beschreibungen musst du an einer Stelle prüfen?",
+        "Du brauchst zuerst beobachtbare Merkmale. Was könntest du schon ohne einen vermuteten Namen prüfen?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -259,7 +267,11 @@
         "Vom Fresser zum Gefressenen",
         "Vom größten zum kleinsten Tier"
       ],
-      "explanation": "Der Pfeil zeigt, wohin die Nahrung und damit Stoffe und Energie gelangen: von der Alge zum Wasserfloh, vom Wasserfloh zum Rotauge."
+      "explanation": "Der Pfeil zeigt, wohin die Nahrung und damit Stoffe und Energie gelangen: von der Alge zum Wasserfloh, vom Wasserfloh zum Rotauge.",
+      "hints": [
+        "Du folgst der Jagdrichtung. In welche Richtung wandert ein Bissen nach dem Fressen?",
+        "Auch kleine Tiere können von großen Pflanzen fressen. Was zeigt der Pfeil über den Stofffluss?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -364,9 +376,13 @@
       "answer": "Algen wachsen stark, sterben ab, und Zersetzer verbrauchen beim Abbau viel Sauerstoff.",
       "wrong": [
         "Dünger ist für Fische direkt giftig wie ein Pflanzenschutzmittel.",
-        "Dünger entzieht dem Teich schon beim Einlaufen den gesamten Sauerstoff, ganz ohne Zutun von Lebewesen."
+        "Die Nährstoffe binden den Sauerstoff direkt beim Lösen im Wasser, noch vor der Algenblüte."
       ],
-      "explanation": "Zersetzer verbrauchen beim Abbau abgestorbener Algen Sauerstoff. Den Fischen fehlt er dann."
+      "explanation": "Zersetzer verbrauchen beim Abbau abgestorbener Algen Sauerstoff. Den Fischen fehlt er dann.",
+      "hints": [
+        "Im Beispiel sterben die Fische erst nach der Algenblüte. Welcher Vorgang setzt dann ein?",
+        "Wird das Wasser schon beim Eintrag sauerstoffarm oder erst beim Abbau der Algen?"
+      ]
     },
     "workshop": {
       "kind": "timeline",

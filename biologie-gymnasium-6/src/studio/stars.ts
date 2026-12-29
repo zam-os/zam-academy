@@ -35,7 +35,7 @@ export function requiredTasks(lesson: Lesson): PracticeTask[] {
 					: "") + held(lesson.quiz.question),
 		answer: held(lesson.quiz.answer),
 		wrong: lesson.quiz.wrong.map(held),
-		hints: studio.slips.map(held),
+		hints: lesson.quiz.hints.map(held),
 		explain: held(lesson.quiz.explanation),
 		tip: held(studio.tip),
 	};

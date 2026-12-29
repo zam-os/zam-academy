@@ -55,7 +55,7 @@ function sortRound({ workshop: w, id }: Lesson): PlaceRound {
 	};
 }
 function build(lesson: Lesson): StudioLesson {
-	const { id, quiz } = lesson;
+	const { id } = lesson;
 	const guide = guides.find((g) => g.id === id);
 	if (!guide) throw new Error("Missing field notes for " + id);
 	const { panels, mark, tip, note, hook } = guide;
@@ -121,7 +121,6 @@ function build(lesson: Lesson): StudioLesson {
 			},
 		],
 		tip,
-		slips: quiz.wrong.map(() => quiz.explanation) as [string, string],
 		practice: [tasks[0], tasks[1], tasks[2]],
 		bonus: [tasks[3], tasks[4]],
 		jobs: [lesson.tasks[1].prompt, lesson.tasks[2].prompt],

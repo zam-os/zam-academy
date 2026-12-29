@@ -53,7 +53,11 @@
           "Fließgeschwindigkeit"
         ],
         "tip": "Wann verschwindet die Scheibe?",
-        "explain": "Wann verschwindet die Scheibe?"
+        "explain": "Die Sichttiefe ist die Tiefe, in der die abgesenkte Scheibe gerade verschwindet. Trübes Wasser verringert sie.",
+        "hints": [
+          "Welche Anzeige würde dir sagen, wie warm das Wasser ist?",
+          "Für eine Geschwindigkeit brauchst du eine Zeit. Was liest du hier an der Leine ab?"
+        ]
       },
       {
         "kind": "order",
@@ -77,7 +81,11 @@
           "s"
         ],
         "tip": "Lies die Skala des Thermometers.",
-        "explain": "Lies die Skala des Thermometers."
+        "explain": "Grad Celsius ist eine Einheit für die Temperatur. Du findest das Zeichen °C auf vielen Thermometern.",
+        "hints": [
+          "Damit misst du eine Länge. Welche Größe zeigt das Thermometer an?",
+          "Damit misst du die Dauer. Was verändert sich am Thermometer beim Erwärmen?"
+        ]
       },
       {
         "kind": "choice",
@@ -97,8 +105,8 @@
         "question": "Am flachen Ufer erreicht die Scheibe sichtbar den Grund. Was weißt du?",
         "answer": "Die Sicht reicht mindestens bis zum Grund.",
         "wrong": [
-          "Die Sichttiefe beträgt genau 0 m.",
-          "Die Sicht endet genau an der Wasseroberfläche."
+          "Die Sichttiefe endet genau am Grund.",
+          "Der gesamte Teich ist klar bis zum Grund."
         ],
         "tip": "Gab es überhaupt einen Punkt des Verschwindens?",
         "explain": "Tiefer kannst du dort nicht messen. Die Scheibe ist am Grund noch sichtbar."
@@ -152,14 +160,18 @@
       {
         "kind": "choice",
         "id": "apply",
-        "question": "Welche Pflanze wächst ganz untergetaucht?",
+        "question": "Welche Pflanze hat ihre Laubblätter ganz unter Wasser?",
         "answer": "Wasserpest",
         "wrong": [
           "Schilf",
-          "Weide am Ufer"
+          "Seerose"
         ],
         "tip": "Suche die Tauchblattzone.",
-        "explain": "Suche die Tauchblattzone."
+        "explain": "Die beblätterten Triebe der Wasserpest wachsen unter Wasser. Schilf ragt darüber hinaus.",
+        "hints": [
+          "Schau, wo die langen Halme im Verhältnis zur Wasseroberfläche enden.",
+          "Bei einer Seerose schwimmen die großen Blätter oben auf. Welcher Bereich bleibt bedeckt?"
+        ]
       },
       {
         "kind": "order",
@@ -176,14 +188,18 @@
       {
         "kind": "choice",
         "id": "classify",
-        "question": "Wo liegt der Schlamm?",
+        "question": "In welcher Zone sammeln sich abgesunkene Reste als Schlamm?",
         "answer": "Bodenzone",
         "wrong": [
-          "oben",
-          "am Ufer"
+          "Oberflächenzone",
+          "Freiwasserzone"
         ],
         "tip": "Denke an absinkende Reste.",
-        "explain": "Denke an absinkende Reste."
+        "explain": "Abgestorbene Reste sinken nach unten. Zusammen mit feinen Teilchen bilden sie in der Bodenzone Schlamm.",
+        "hints": [
+          "Leichte Teile können oben treiben. Wohin gelangen die schwereren Reste?",
+          "Schwebstoffe bleiben eine Weile im Wasser. Wo sammeln sie sich nach dem Absinken?"
+        ]
       },
       {
         "kind": "choice",
@@ -191,8 +207,8 @@
         "question": "Eine Pflanze wurzelt im Boden und trägt breite Blätter auf der Oberfläche. Was passt?",
         "answer": "Seerose",
         "wrong": [
-          "Alge",
-          "vollständig untergetauchte Wasserpest"
+          "frei treibende Wasserlinse",
+          "untergetauchte Wasserpest"
         ],
         "tip": "Beide Merkmale müssen stimmen.",
         "explain": "Die Seerose wurzelt unten und trägt ihre Schwimmblätter an der Oberfläche."
@@ -265,7 +281,11 @@
           "Zersetzer"
         ],
         "tip": "Sie stellt Zucker her.",
-        "explain": "Sie stellt Zucker her."
+        "explain": "Durch Photosynthese stellt die Pflanze selbst Zucker her. Als Produzent liefert sie Nahrung für weitere Lebewesen.",
+        "hints": [
+          "Ein Konsument nimmt Nahrung von anderen Lebewesen auf. Was kann ein grünes Blatt selbst herstellen?",
+          "Ein Zersetzer baut tote Reste ab. Woher nimmt die Pflanze die Energie zum Aufbau von Zucker?"
+        ]
       },
       {
         "kind": "order",
@@ -286,20 +306,24 @@
         "question": "Was nehmen Wurzeln aus zersetzten Resten auf?",
         "answer": "Mineralstoffe",
         "wrong": [
-          "Licht",
-          "fertige Eiweiße als Hauptnahrung"
+          "fertigen Traubenzucker",
+          "Blattgrün"
         ],
         "tip": "Denke an den Stoffkreislauf.",
-        "explain": "Denke an den Stoffkreislauf."
+        "explain": "Zersetzer setzen Mineralstoffe frei. Wurzeln nehmen sie gelöst im Wasser auf und die Pflanze kann sie wieder nutzen.",
+        "hints": [
+          "Die Pflanze baut Zucker in ihren grünen Teilen selbst auf. Was gelangt aus dem Boden hinein?",
+          "Blattgrün bildet die Pflanze selbst. Was lösen die Zersetzer aus abgestorbenen Resten?"
+        ]
       },
       {
         "kind": "choice",
         "id": "infer",
-        "question": "Im Modell fressen weniger Kleinfische die Wasserflöhe. Was könnte zunächst folgen?",
+        "question": "Im Modell fressen Kleinfische Wasserflöhe und diese fressen Algen. Was kann geschehen, wenn die Zahl der Kleinfische sinkt?",
         "answer": "Mehr Wasserflöhe fressen mehr Algen.",
         "wrong": [
-          "Wasserflöhe verschwinden mangels Fischbeute.",
-          "Algen jagen jetzt die Kleinfische."
+          "Wasserflöhe verlieren ihre Beute.",
+          "Weniger Kleinfische lassen die Zahl der Algen direkt steigen."
         ],
         "tip": "Verfolge die Wirkung über zwei Beziehungen.",
         "explain": "Weniger Fressfeinde lassen mehr Wasserflöhe überleben. Diese fressen mehr Algen."
@@ -310,8 +334,8 @@
         "question": "Dichte Beschattung mindert die Photosynthese. Warum kann das einem Räuber schaden?",
         "answer": "Am Anfang der Kette entsteht weniger Nahrung.",
         "wrong": [
-          "Er muss jetzt selbst Photosynthese betreiben.",
-          "Alle Wasserflöhe werden zu Produzenten."
+          "Der Räuber braucht Sonnenlicht zur eigenen Zuckerbildung.",
+          "Mit weniger Algen gibt es mehr Nahrung für seine Beute."
         ],
         "tip": "Folge der Nahrung bis zur Beute des Räubers.",
         "explain": "Weniger pflanzliche Nahrung kann über mehrere Stufen auch die Beute des Räubers verringern."
@@ -365,14 +389,18 @@
       {
         "kind": "choice",
         "id": "apply",
-        "question": "Was liefern Dünger im Übermaß?",
+        "question": "Was gelangt mit Dünger im Übermaß in den Teich?",
         "answer": "Nährstoffe",
         "wrong": [
-          "Licht",
-          "Wärme"
+          "gelöster Sauerstoff",
+          "Kohlenstoffdioxid"
         ],
         "tip": "Was brauchen Algen zum Wachsen?",
-        "explain": "Was brauchen Algen zum Wachsen?"
+        "explain": "Dünger bringt zusätzliche Nährstoffe wie Phosphat in den Teich. Dadurch können sich Algen stark vermehren.",
+        "hints": [
+          "Dieses Gas brauchen die Fische zum Atmen. Was nutzt die Landwirtschaft, damit Pflanzen besser wachsen?",
+          "Dieses Gas brauchen Algen für die Photosynthese. Was bringt ein Dünger mit Phosphat zusätzlich ins Wasser?"
+        ]
       },
       {
         "kind": "order",
@@ -389,14 +417,18 @@
       {
         "kind": "choice",
         "id": "classify",
-        "question": "Wofür ist eine Fischtreppe da?",
+        "question": "Was ermöglicht eine Fischtreppe wandernden Fischen am Wehr?",
         "answer": "Hindernisse überwinden",
         "wrong": [
-          "Wasser stärker düngen",
-          "Algen aus dem Wasser sieben"
+          "Sauerstoff eintragen",
+          "Schwebstoffe ausfiltern"
         ],
         "tip": "Ein Wehr kann Wanderwege sperren.",
-        "explain": "Ein Wehr kann Wanderwege sperren."
+        "explain": "Eine Fischtreppe teilt einen großen Höhenunterschied in kleine Stufen. So kommen Fische am Wehr vorbei.",
+        "hints": [
+          "Für einen besseren Sauerstoffgehalt hilft bewegtes Wasser. Wer soll die Stufen nutzen?",
+          "Beim Sieben würden Teilchen hängen bleiben. Welchen Weg brauchen wandernde Tiere?"
+        ]
       },
       {
         "kind": "choice",
@@ -404,8 +436,8 @@
         "question": "Eine Pumpe führt Sauerstoff zu, doch weiter fließt Dünger ein. Warum bleibt die Gefahr?",
         "answer": "Neue Algenmassen können wieder absterben.",
         "wrong": [
-          "Neue Nährstoffe fehlen nun.",
-          "Die Pumpe entfernt sämtliche Nährstoffe aus dem Teich."
+          "Die Pumpe liefert Nährstoffe.",
+          "Der zusätzliche Sauerstoff verhindert den Abbau der Algen."
         ],
         "tip": "Unterscheide Ursache und kurzfristige Hilfe.",
         "explain": "Neue Nährstoffe fördern weiteres Algenwachstum. Beim Abbau wird wieder Sauerstoff verbraucht."

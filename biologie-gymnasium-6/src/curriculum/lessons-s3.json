@@ -23,9 +23,13 @@
       "answer": "Sie vergrößern die Oberfläche der Wurzel und nehmen Wasser und Mineralstoffe auf.",
       "wrong": [
         "Sie bilden mithilfe von Licht Zucker.",
-        "Sie bringen den Zucker aus dem Boden in die Blätter und geben dafür Wasser an die Erde ab."
+        "Sie bilden die feste Stütze, die das Gewicht von Blättern, Blüten und Früchten trägt."
       ],
-      "explanation": "Wurzelhaare sind feine Ausstülpungen der Wurzel. Ihre große Oberfläche nimmt Wasser und Mineralstoffe auf. Zucker bilden die grünen Blätter."
+      "explanation": "Wurzelhaare sind feine Ausstülpungen der Wurzel. Ihre große Oberfläche nimmt Wasser und Mineralstoffe auf. Zucker bilden die grünen Blätter.",
+      "hints": [
+        "Wie viel Licht erreicht die feinen Härchen unter der Erde?",
+        "Die Hauptwurzel gibt Halt. Was bewirken die vielen feinen Ausstülpungen an ihrer Oberfläche?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -127,7 +131,11 @@
         "Traubenzucker und Sauerstoff",
         "Sauerstoff und Mineralstoffe"
       ],
-      "explanation": "Die Pflanze nimmt Kohlenstoffdioxid aus der Luft und Wasser aus dem Boden auf. Traubenzucker und Sauerstoff sind die Produkte."
+      "explanation": "Die Pflanze nimmt Kohlenstoffdioxid aus der Luft und Wasser aus dem Boden auf. Traubenzucker und Sauerstoff sind die Produkte.",
+      "hints": [
+        "Diese Stoffe findest du nach dem Aufbau von Zucker. Wonach ist gefragt?",
+        "Auch Mineralstoffe kommen aus dem Boden. Aus welchem Ausgangsstoff stammt der Kohlenstoff?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -230,7 +238,11 @@
         "Sauerstoff aus der Photosynthese",
         "Gar keine Gase, weil sie nachts ruht"
       ],
-      "explanation": "Ohne Licht findet keine Photosynthese statt. Die Zellatmung läuft aber weiter: Die Pflanze nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab."
+      "explanation": "Ohne Licht findet keine Photosynthese statt. Die Zellatmung läuft aber weiter: Die Pflanze nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab.",
+      "hints": [
+        "Welche Energiequelle fehlt der Pflanze in völliger Dunkelheit?",
+        "Auch im Dunkeln brauchen die Zellen Energie. Welcher Vorgang läuft dafür weiter?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -331,9 +343,13 @@
       "answer": "Es entstand vor Millionen Jahren aus Lebewesen und bildet sich in menschlichen Zeiträumen nicht neu.",
       "wrong": [
         "Weil es nichts mit der Photosynthese zu tun hat.",
-        "Weil es jedes Jahr auf Feldern angebaut wird."
+        "Sein hoher Energiegehalt macht es zu einem fossilen Brennstoff, unabhängig davon, aus welchen Stoffen es entstanden ist."
       ],
-      "explanation": "Erdöl bildet sich über sehr lange Zeiträume. Holz dagegen kann in Jahrzehnten nachwachsen."
+      "explanation": "Erdöl bildet sich über sehr lange Zeiträume. Holz dagegen kann in Jahrzehnten nachwachsen.",
+      "hints": [
+        "Auch Lebewesen der Vorzeit nutzten Sonnenenergie. Was geschah nach ihrem Tod?",
+        "Auch Rapsöl ist energiereich und brennbar. Wie unterscheidet sich die Entstehungsdauer?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -435,7 +451,11 @@
         "So kann die Blüte nachts mehr Photosynthese betreiben.",
         "So locken die Blüten nachts mehr Bienen an."
       ],
-      "explanation": "Geschlossene Blüten schützen den Pollen. Tagsüber können Insekten die offenen Blüten bestäuben."
+      "explanation": "Geschlossene Blüten schützen den Pollen. Tagsüber können Insekten die offenen Blüten bestäuben.",
+      "hints": [
+        "Welche Energiequelle bräuchte die Blüte dafür in der Nacht?",
+        "Wann sind die meisten Bienen auf Nahrungssuche?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -534,9 +554,13 @@
       "answer": "Die Spitze nimmt das Licht wahr.",
       "wrong": [
         "Die Kappe hält den Keimling mechanisch gerade.",
-        "Keimlinge brauchen zum Wachsen kein Licht."
+        "Die Blätter bestimmen die Richtung der Krümmung unabhängig von der Spitze."
       ],
-      "explanation": "Nur ohne Licht an der Spitze bleibt die Krümmung aus. Deckt man weiter unten ab, krümmt er sich normal; also ist die Spitze der Ort der Lichtwahrnehmung."
+      "explanation": "Nur ohne Licht an der Spitze bleibt die Krümmung aus. Deckt man weiter unten ab, krümmt er sich normal; also ist die Spitze der Ort der Lichtwahrnehmung.",
+      "hints": [
+        "Die durchsichtige Kappe ist gleich schwer. Wie wächst der Keimling damit?",
+        "Auch die Blätter bekommen Seitenlicht. Welcher Teil wird bei den beiden Kappen unterschiedlich beleuchtet?"
+      ]
     },
     "workshop": {
       "kind": "timeline",

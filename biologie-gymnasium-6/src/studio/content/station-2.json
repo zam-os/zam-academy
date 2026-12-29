@@ -53,7 +53,11 @@
           "Staubbeutel"
         ],
         "tip": "Sie liegt im Fruchtknoten.",
-        "explain": "Sie liegt im Fruchtknoten."
+        "explain": "Nach der Befruchtung entwickelt sich die Samenanlage im Fruchtknoten zum Samen.",
+        "hints": [
+          "Die farbigen Blätter locken Bestäuber an. Wo reift später die Frucht?",
+          "Hier bildet sich der Pollen. Wohin gelangt er bei der Bestäubung?"
+        ]
       },
       {
         "kind": "order",
@@ -77,16 +81,20 @@
           "Haut des Laubblatts"
         ],
         "tip": "Denke an die einzelne Bohne.",
-        "explain": "Denke an die einzelne Bohne."
+        "explain": "Jede Bohne hat eine eigene Samenschale. Sie umschließt den Keimling und seine Vorräte.",
+        "hints": [
+          "Die Hülse umgibt mehrere Bohnen zusammen.",
+          "Das Laubblatt gehört zur späteren Pflanze. Was bleibt um eine einzelne Bohne?"
+        ]
       },
       {
         "kind": "choice",
         "id": "infer",
-        "question": "Eine Tomate enthält viele Samen. Was war schon im Fruchtknoten mehrfach vorhanden?",
+        "question": "Eine Tomate enthält viele Samen. Was war in ihrem einzelnen Fruchtknoten schon vor der Befruchtung mehrfach angelegt?",
         "answer": "Samenanlagen",
         "wrong": [
-          "Kronen",
-          "je ein Kelch pro Samen"
+          "Pollenkörner",
+          "fertige Samenschalen"
         ],
         "tip": "Ein Fruchtknoten kann viele Anlagen enthalten.",
         "explain": "Aus jeder befruchteten Samenanlage kann ein Samen entstehen."
@@ -94,11 +102,11 @@
       {
         "kind": "choice",
         "id": "transfer",
-        "question": "Im Bohnenkeimling schrumpfen die dicken Keimblätter. Gleichzeitig wächst die Wurzel. Was erklärt beides?",
-        "answer": "Vorräte werden verbraucht.",
+        "question": "Im Dunkeln wächst die Bohnenwurzel. Dabei nimmt die Trockenmasse der Keimblätter ab. Wie hängen beide Beobachtungen zusammen?",
+        "answer": "Vorräte werden verbraucht und ermöglichen Wachstum.",
         "wrong": [
-          "Die Schale bildet mehr Zucker.",
-          "Der Vorrat nimmt zu."
+          "Die Wurzel füllt die Vorräte auf.",
+          "Die Keimblätter schrumpfen wegen der Verdunstung."
         ],
         "tip": "Wo lagerten die Nährstoffe vor der Keimung?",
         "explain": "Der Keimling nutzt zunächst Stoffe aus seinen Keimblättern."
@@ -156,10 +164,14 @@
         "answer": "mit Haken",
         "wrong": [
           "mit Saft",
-          "mit Kleber"
+          "durch Ansaugen"
         ],
         "tip": "Betrachte die Fruchtoberfläche.",
-        "explain": "Betrachte die Fruchtoberfläche."
+        "explain": "Die Haken greifen zwischen die Haare im Fell. So reist die Frucht am Tier mit.",
+        "hints": [
+          "Eine Klette haftet auch trocken. Schau auf die Spitzen.",
+          "Für Unterdruck müsste die Frucht dicht abschließen. Ist das zwischen Haaren möglich?"
+        ]
       },
       {
         "kind": "order",
@@ -179,11 +191,15 @@
         "question": "Was wird mit Abstand zur Mutterpflanze oft geringer?",
         "answer": "Konkurrenz um Licht",
         "wrong": [
-          "Schalenmasse",
+          "Dicke der Samenschale",
           "Bedarf an Mineralstoffen"
         ],
         "tip": "Beide Pflanzen brauchen Platz.",
-        "explain": "Beide Pflanzen brauchen Platz."
+        "explain": "Weiter entfernt beschatten sich Mutterpflanze und Jungpflanze weniger. Beide kommen leichter an Licht.",
+        "hints": [
+          "Die Hülle ist bei der Verbreitung schon ausgebildet.",
+          "Der eigene Bedarf der jungen Pflanze bleibt. Was muss sie sich mit der Mutter teilen?"
+        ]
       },
       {
         "kind": "choice",
@@ -191,8 +207,8 @@
         "question": "Die Wiese wird vor der Fruchtreife gemäht. Warum kommen trotz starken Winds weniger Löwenzahnfrüchte an?",
         "answer": "Reife Flugfrüchte fehlen.",
         "wrong": [
-          "Die Schirme werden beim Mähen größer.",
-          "Samen werden schwerer."
+          "Schirmchen verkleben.",
+          "Der Wind drückt die Früchte in den Boden."
         ],
         "tip": "Transport setzt eine fertige Ausbreitungseinheit voraus.",
         "explain": "Ohne reife Früchte kann der Wind kaum etwas forttragen."
@@ -200,11 +216,11 @@
       {
         "kind": "choice",
         "id": "transfer",
-        "question": "Ein Tier zerbeißt jeden Kern. Was bedeutet das für eine Lockfrucht?",
-        "answer": "Der Embryo geht verloren.",
+        "question": "Ein Tier zermahlt den ganzen Kirschkern samt Samen. Was bedeutet das für die Ausbreitung?",
+        "answer": "Der Embryo geht verloren und der Samen kann nicht keimen.",
         "wrong": [
-          "Neue Samen entstehen.",
-          "Der zerkleinerte Kern keimt zuverlässiger."
+          "Die Bruchstücke keimen leichter.",
+          "Der Kern kann nach der Verdauung weiterkeimen."
         ],
         "tip": "Entscheidend ist der Zustand des Samens nach dem Fressen.",
         "explain": "Ein zerstörter Pflanzenkeim kann nicht mehr keimen."
@@ -261,11 +277,15 @@
         "question": "Was nimmt ein rollender Tropfen am Lotusblatt mit?",
         "answer": "lockeren Schmutz",
         "wrong": [
-          "den ganzen Blattstiel",
-          "die Blattadern"
+          "die Wachsschicht",
+          "grünen Blattfarbstoff"
         ],
         "tip": "Denke an die Selbstreinigung.",
-        "explain": "Denke an die Selbstreinigung."
+        "explain": "Der Tropfen rollt ab und trägt lose Staubteilchen von der Blattoberfläche fort.",
+        "hints": [
+          "Die Wachsschicht sorgt dafür, dass der nächste Tropfen ebenfalls abperlt.",
+          "Das Blattgrün liegt geschützt in den Zellen im Inneren."
+        ]
       },
       {
         "kind": "order",
@@ -289,7 +309,11 @@
           "Schwerkraft"
         ],
         "tip": "Woher kommt die Energie?",
-        "explain": "Woher kommt die Energie?"
+        "explain": "Im Steigflug liefert der Motor die Energie, um die Rotorblätter zu drehen.",
+        "hints": [
+          "Der Hubschrauber kann auch aus dem Stand senkrecht starten.",
+          "Die Gewichtskraft wirkt nach unten. Was setzt die Blätter in Drehung?"
+        ]
       },
       {
         "kind": "choice",
@@ -371,7 +395,11 @@
           "Knollen an der Mutterpflanze"
         ],
         "tip": "Was kann Wind forttragen?",
-        "explain": "Was kann Wind forttragen?"
+        "explain": "Flugfähige Früchte können vom Wind weit über den Standort der Mutterpflanze hinausgetragen werden.",
+        "hints": [
+          "Wie weit reicht ein kurzer Trieb von der Mutterpflanze weg?",
+          "Eine Knolle bleibt zunächst am Ort der Mutterpflanze im Boden."
+        ]
       },
       {
         "kind": "order",
@@ -392,19 +420,23 @@
         "answer": "Befruchtung",
         "wrong": [
           "Abtrennen eines Ausläufers",
-          "Teilung"
+          "Teilung einer Knolle"
         ],
         "tip": "Wann kommen Erbanlagen zusammen?",
-        "explain": "Wann kommen Erbanlagen zusammen?"
+        "explain": "Bei der Befruchtung kommen Erbanlagen aus zwei Keimzellen zusammen. So entstehen neue Kombinationen.",
+        "hints": [
+          "Das Abtrennen ändert die Erbanlagen im Trieb nicht.",
+          "Beim Teilen einer Knolle wachsen vorhandene Zellen weiter. Woher käme neues Erbgut?"
+        ]
       },
       {
         "kind": "choice",
         "id": "infer",
         "question": "Eine Gärtnerei will eine besondere Erdbeersorte sortenecht vermehren. Welche Strategie passt?",
-        "answer": "Ausläufer nutzen",
+        "answer": "Ausläufer nutzen und einpflanzen",
         "wrong": [
-          "Samen aus Kreuzungen säen",
-          "fremd bestäuben"
+          "Samen aus Früchten aussäen",
+          "mit Pollen einer zweiten Sorte bestäuben"
         ],
         "tip": "Die Kombination soll erhalten bleiben.",
         "explain": "Ausläufer geben die Erbanlagen der Mutterpflanze weiter."
@@ -413,10 +445,10 @@
         "kind": "choice",
         "id": "transfer",
         "question": "Alle Pflanzen eines Bestands stammen von derselben Knolle. Warum könnte eine Krankheit viele treffen?",
-        "answer": "Sie teilen eine Anfälligkeit.",
+        "answer": "Sie teilen eine Anfälligkeit durch gleiche Erbanlagen.",
         "wrong": [
-          "Sie sind alle verschieden.",
-          "Ihre Blüten werden zu früh bestäubt."
+          "Sie bilden zu wenig Pollen.",
+          "Die einzelnen Pflanzen sind genetisch sehr verschieden."
         ],
         "tip": "Denke an die gemeinsame Herkunft.",
         "explain": "Ähnliche Erbanlagen können viele Pflanzen für denselben Erreger anfällig machen."
@@ -477,7 +509,11 @@
           "Laubblatt"
         ],
         "tip": "Die Verankerung kommt früh.",
-        "explain": "Die Verankerung kommt früh."
+        "explain": "Zuerst tritt die Keimwurzel aus. Sie verankert die Bohne und nimmt Wasser auf.",
+        "hints": [
+          "Blüten entstehen erst, wenn die Pflanze schon gewachsen ist.",
+          "Vor dem ersten Laubblatt muss sich der Keimling versorgen. Woher kommt das Wasser?"
+        ]
       },
       {
         "kind": "order",
@@ -497,20 +533,24 @@
         "question": "Was versorgt die Bohne vor der Photosynthese?",
         "answer": "Vorrat im Samen",
         "wrong": [
-          "Erde als Zuckerquelle",
-          "Licht im dunklen Boden"
+          "Zucker aus der Erde",
+          "Photosynthese im Spross"
         ],
         "tip": "Denke an die Keimblätter.",
-        "explain": "Denke an die Keimblätter."
+        "explain": "Die dicken Keimblätter enthalten Vorräte, die der Keimling beim Wachsen verbraucht.",
+        "hints": [
+          "Eine Bohne keimt auch auf feuchtem Papier. Was bringt sie selbst mit?",
+          "Vor dem ersten grünen Blatt fehlt noch die Fläche zur Photosynthese. Wo steckt schon Energie?"
+        ]
       },
       {
         "kind": "choice",
         "id": "infer",
         "question": "Im Dunkeln keimen Bohnen, wachsen später aber kaum weiter. Was erklärt beides?",
-        "answer": "Vorräte reichen nur anfangs.",
+        "answer": "Vorräte reichen nur anfangs für das Wachstum.",
         "wrong": [
-          "Licht stoppt Keimung.",
-          "Dunkelheit liefert dauerhaft Energie."
+          "Dunkelheit regt die Zuckerbildung an.",
+          "Die Wurzel nimmt im Dunkeln keinen Sauerstoff auf."
         ],
         "tip": "Trenne Keimung von weiterem Wachstum.",
         "explain": "Nach dem Keimen fehlt Licht für die Photosynthese. Die Vorräte gehen zur Neige."

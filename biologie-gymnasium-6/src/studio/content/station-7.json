@@ -53,7 +53,11 @@
           "Ultraschallechos"
         ],
         "tip": "Wie unterscheidet sich die Maus vom kühlen Boden?",
-        "explain": "Wie unterscheidet sich die Maus vom kühlen Boden?"
+        "explain": "Eine warme Maus sendet mehr Wärmestrahlung aus als der kühle Boden. Die Grubenotter spürt diesen Unterschied.",
+        "hints": [
+          "Eine ruhende Maus bewegt die Luft kaum. Was unterscheidet sie trotzdem vom Boden?",
+          "Für ein Echo müsste das Tier vorher rufen. Welcher Reiz geht von der Beute selbst aus?"
+        ]
       },
       {
         "kind": "order",
@@ -77,7 +81,11 @@
           "lauschende Eule"
         ],
         "tip": "Ein Echo braucht zuerst einen Ruf.",
-        "explain": "Die Fledermaus ruft und wertet die Echos aus."
+        "explain": "Eine Fledermaus sendet Rufe aus und ortet die Beute an den zurückkehrenden Echos.",
+        "hints": [
+          "Der Hecht wartet auf Bewegungen der Beute. Wer erzeugt hier den Reiz?",
+          "Die Eule hört die Maus rascheln. Wer verursacht das Geräusch?"
+        ]
       },
       {
         "kind": "choice",
@@ -98,7 +106,7 @@
         "answer": "Grubenorgan",
         "wrong": [
           "Innenohr",
-          "Facettenauge"
+          "Seitenlinienorgan"
         ],
         "tip": "Prüfe, welcher Reiz sich kaum noch abhebt.",
         "explain": "Ohne Wärmeunterschied hebt sich die Beute für das Grubenorgan kaum ab."
@@ -155,11 +163,15 @@
         "question": "Was erleichtert räumliches Sehen mit zwei Augen?",
         "answer": "überlappende Gesichtsfelder",
         "wrong": [
-          "nur ein geöffnetes Auge",
+          "große Pupillen",
           "völlig getrennte Blickrichtungen"
         ],
         "tip": "Beide Augen müssen dasselbe Ziel sehen.",
-        "explain": "Beide Augen müssen dasselbe Ziel sehen."
+        "explain": "Wo sich beide Gesichtsfelder überlappen, sieht jedes Auge das Ziel aus einem etwas anderen Winkel. Das hilft beim Schätzen der Entfernung.",
+        "hints": [
+          "Eine große Pupille lässt viel Licht durch. Wie viele Ansichten vom selben Ziel brauchst du?",
+          "Welcher Teil des Bildes wäre dann für beide Augen gemeinsam sichtbar?"
+        ]
       },
       {
         "kind": "order",
@@ -180,10 +192,14 @@
         "answer": "Gehör",
         "wrong": [
           "Tastsinn",
-          "Geschmack"
+          "Geruchssinn"
         ],
         "tip": "Ein Geräusch besteht aus Schall.",
-        "explain": "Ein Geräusch besteht aus Schall."
+        "explain": "Beim Rascheln entstehen Schallwellen. Die Eule nutzt kleine Unterschiede zwischen beiden Ohren, um die Richtung zu erkennen.",
+        "hints": [
+          "Zum Tasten bräuchte die Eule Kontakt mit der Maus. Wie findet sie diese aus der Ferne?",
+          "Ein Geruch kann eine Spur liefern. Welcher Reiz entsteht unmittelbar beim Rascheln?"
+        ]
       },
       {
         "kind": "choice",
@@ -192,7 +208,7 @@
         "answer": "Überblick über viele Richtungen",
         "wrong": [
           "räumliche Sicht nach vorn",
-          "besseres Gehör"
+          "hohe Lichtempfindlichkeit bei Dämmerung"
         ],
         "tip": "Betrachte die Vereinigung der Flächen.",
         "explain": "Jedes Auge erfasst einen anderen Bereich. Zusammen überblicken sie fast die ganze Umgebung."
@@ -201,10 +217,10 @@
         "kind": "choice",
         "id": "transfer",
         "question": "Ein Tier jagt in völlig lichtlosen Höhlen. Was würde ihm für die Orientierung am meisten helfen?",
-        "answer": "Echoortung",
+        "answer": "Echoortung mit eigenen Rufen",
         "wrong": [
-          "Farbsehen",
-          "mehr Farbrezeptoren"
+          "große Pupillen",
+          "mehr lichtempfindliche Zellen"
         ],
         "tip": "Welches Signal funktioniert ohne einfallendes Licht?",
         "explain": "Zur Echoortung braucht ein Tier Schall und kein Licht."

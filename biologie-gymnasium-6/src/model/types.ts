@@ -25,6 +25,8 @@ export interface Check {
   question: string;
   answer: string;
   wrong: [string, string];
+  /** One clue per distractor, in the same order as wrong. */
+  hints: [string, string];
   explanation: string;
 }
 

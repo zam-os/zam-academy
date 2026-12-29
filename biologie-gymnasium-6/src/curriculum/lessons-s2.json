@@ -22,9 +22,13 @@
       "answer": "Es versorgt den Keimling mit Nährstoffen, bis er selbst Zucker bilden kann.",
       "wrong": [
         "Es schützt den Samen vor dem Austrocknen.",
-        "Es bleibt beim Keimen ungenutzt und schützt den Samen nur vor dem Austrocknen."
+        "Aus ihm entstehen beim Keimen die erste Wurzel und der junge Spross der Pflanze."
       ],
-      "explanation": "Das Nährgewebe ist der Vorrat des Keimlings. Den Schutz übernimmt die Samenschale, Tiere lockt das Fruchtfleisch der Frucht an."
+      "explanation": "Das Nährgewebe ist der Vorrat des Keimlings. Den Schutz übernimmt die Samenschale, Tiere lockt das Fruchtfleisch der Frucht an.",
+      "hints": [
+        "Schutz ist eine Aufgabe der äußeren Hülle. Was steckt im Inneren?",
+        "Aus der Keimanlage wachsen die ersten Organe. Woher bekommt sie die Baustoffe?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -127,7 +131,11 @@
         "Die Kirsche kann dadurch viel mehr Samen bilden als der Löwenzahn.",
         "Die reife Frucht fliegt mit ihrem schweren Kern weiter im Wind als ein leichter Schirm."
       ],
-      "explanation": "Fruchtfleisch kostet Baustoffe und Energie. Dafür können Vögel die Samen zu geeigneten Wuchsorten bringen."
+      "explanation": "Fruchtfleisch kostet Baustoffe und Energie. Dafür können Vögel die Samen zu geeigneten Wuchsorten bringen.",
+      "hints": [
+        "Zähle die Kerne in einer Kirsche. Wie viele Schirmchen trägt ein Löwenzahn?",
+        "Welcher Teil einer Kirsche könnte ihren Fall wie ein Schirm abbremsen?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -228,9 +236,13 @@
       "answer": "Viele kleine Haken greifen in Schlaufen oder Haare und halten so fest.",
       "wrong": [
         "Ein klebriger Saft verbindet die beiden Seiten.",
-        "Wie beim Ahornflügel hält strömende Luft die beiden Teile zusammen."
+        "Eine glatte Fläche saugt sich durch Unterdruck an der Gegenseite fest."
       ],
-      "explanation": "Haken greifen beim Klettverschluss in Schlaufen, bei der Klette ins Fell."
+      "explanation": "Haken greifen beim Klettverschluss in Schlaufen, bei der Klette ins Fell.",
+      "hints": [
+        "Öffne einen trockenen Klettverschluss. Findest du dort eine Flüssigkeit?",
+        "Ein Saugnapf braucht einen dichten Rand. Ist der im lockeren Fell vorhanden?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -330,9 +342,13 @@
       "answer": "Sie haben dieselben Erbanlagen wie die Mutterpflanze.",
       "wrong": [
         "Sie sind durch Bestäubung entstanden.",
-        "Sie erben ihre Merkmale vom Pollen einer zweiten Pflanze."
+        "Jede Jungpflanze erhält nur die Hälfte der Erbanlagen der Mutterpflanze."
       ],
-      "explanation": "Ausläufer sind ungeschlechtliche Fortpflanzung: Ohne Befruchtung entstehen erbgleiche Tochterpflanzen. Erbanlagen von zwei Eltern gibt es nur bei Samen."
+      "explanation": "Ausläufer sind ungeschlechtliche Fortpflanzung: Ohne Befruchtung entstehen erbgleiche Tochterpflanzen. Erbanlagen von zwei Eltern gibt es nur bei Samen.",
+      "hints": [
+        "Wo wären bei einem Ausläufer Blüte und Pollen nötig?",
+        "Wächst die Tochter aus einem Teil der Mutter, oder werden ihre Erbanlagen neu gemischt?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -432,7 +448,11 @@
         "Wasser",
         "Licht"
       ],
-      "explanation": "Die Samen liegen im Wasser, Wasser fehlt also nicht. Abkochen entfernt gelöste Luft, und das Öl verhindert, dass neuer Sauerstoff hineingelangt. Licht braucht Kresse zum Keimen nicht."
+      "explanation": "Die Samen liegen im Wasser, Wasser fehlt also nicht. Abkochen entfernt gelöste Luft, und das Öl verhindert, dass neuer Sauerstoff hineingelangt. Licht braucht Kresse zum Keimen nicht.",
+      "hints": [
+        "Die Samen liegen bereits unter einer Flüssigkeit. Was treibt das Abkochen aus ihr aus?",
+        "Eine Ölschicht kann durchsichtig sein. Was hindert sie am Austausch mit der Luft?"
+      ]
     },
     "workshop": {
       "kind": "timeline",

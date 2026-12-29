@@ -117,7 +117,7 @@ describe("one row of tasks", () => {
 it.each(LESSONS)(
 	"accepts exactly one solution for each task in $id",
 	(lesson) => {
-		for (const [page, task] of taskRow(lesson).entries()) {
+		for (const task of taskRow(lesson)) {
 			expect(task.tip.trim()).toBeTruthy();
 			if (task.kind === "order") {
 				expect(new Set(task.parts).size).toBe(task.parts.length);
@@ -134,8 +134,50 @@ it.each(LESSONS)(
 				const options = optionsOf(lesson.id + task.id, task.answer, task.wrong);
 				expect(new Set(options).size).toBe(3);
 				expect(options.filter((a) => solves(task, a))).toEqual([task.answer]);
-				if (page >= 4) expect(task.explain).not.toBe(task.tip);
 			} else throw Error("Unexpected exercise");
+		}
+	},
+);
+
+const normalized = (text: string) =>
+	text
+		.normalize("NFC")
+		.toLowerCase()
+		.replace(/[\s\u00ad]+/g, " ")
+		.trim();
+it.each(LESSONS)(
+	"gives a reason after success and separate clues before success in $id",
+	(lesson) => {
+		for (const [page, t] of taskRow(lesson).entries()) {
+			const explanation = normalized(t.explain);
+			expect(explanation, t.question).not.toBe(normalized(t.tip));
+			expect(explanation, t.question).not.toMatch(/\?$/);
+			expect(explanation.length).toBeGreaterThan(10);
+			if (t.kind !== "choice") continue;
+			const options = [t.answer, ...t.wrong].map(normalized);
+			expect(new Set(options).size, t.question).toBe(3);
+			// Catch an option expanded with a qualifier, e.g. Schuppen / Schuppen am Rücken.
+			const [first, second] = t.wrong.map(
+				(s): string[] => normalized(s).match(/[\p{L}\d]+/gu) ?? [],
+			);
+			expect(
+				first.some((w) => !second.includes(w)),
+				t.question,
+			).toBe(true);
+			expect(
+				second.some((w) => !first.includes(w)),
+				t.question,
+			).toBe(true);
+			if (isBonus(lesson, page)) continue;
+			const clues = (t.hints ?? []).map(normalized);
+			expect(clues, t.question).toHaveLength(t.wrong.length);
+			expect(new Set(clues).size, t.question).toBe(t.wrong.length);
+			for (const clue of clues) {
+				expect(clue.length, t.question).toBeGreaterThan(10);
+				expect(clue, t.question).not.toBe(normalized(t.tip));
+				expect(clue, t.question).not.toContain(explanation);
+				expect(clue, t.question).not.toContain(normalized(t.answer));
+			}
 		}
 	},
 );
@@ -163,7 +205,7 @@ const evidence = [
 	["Drehen bremst", "Reststaub"],
 	["Ausläufer", "teilen eine Anfälligkeit"],
 	["Vorräte reichen", "gleiche Feuchtigkeit"],
-	["hinter dem Verlust", "weniger Gasaustausch"],
+	["hinter dem Verlust", "weniger Wasserverlust und weniger Gasaustausch"],
 	["aus der Luft", "allein genügt nicht"],
 	["Bildung übersteigt", "Wärme geht"],
 	["Holzvorrat sinkt", "Kohlenstoff wird frei"],
@@ -176,7 +218,7 @@ const evidence = [
 	["grasendes Rind", "längerer Darm"],
 	["verschiedene Nahrungsquellen", "mehrere Nutzungen"],
 	["verdrängt", "mehr Nahrungsenergie"],
-	["Aufwärmen", "fehlt oft die Beute"],
+	["Aufwärmen kostet viel Energie", "fehlt oft die Beute"],
 	["mehr Austauschfläche", "Luft für die Lunge"],
 	["vor Wasserverlust", "Embryo braucht Sauerstoff"],
 	["Übergangsphase", "verschiedene Nahrung"],

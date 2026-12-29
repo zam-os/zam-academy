@@ -24,7 +24,11 @@
         "Sie zermahlen Gras mit seitlichen Kaubewegungen.",
         "Sie dienen zum Abreißen von Gras an einer Hornplatte."
       ],
-      "explanation": "Reißzähne sind große Backenzähne mit scharfen Kanten, die aneinander vorbeigleiten. Mahlen und Rupfen gegen eine Hornplatte gehören zum Gebiss des Rindes."
+      "explanation": "Reißzähne sind große Backenzähne mit scharfen Kanten, die aneinander vorbeigleiten. Mahlen und Rupfen gegen eine Hornplatte gehören zum Gebiss des Rindes.",
+      "hints": [
+        "Zum Zermahlen brauchst du breite Flächen. Wie passen die Schneiden beim Hund aneinander?",
+        "Die Hornplatte ist typisch für ein Rind. An welcher Stelle greifen die Reißzähne des Hundes ineinander?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -122,9 +126,13 @@
       "answer": "Sie seiht kleine Tiere und Pflanzenteile mit Hornleisten aus dem Wasser.",
       "wrong": [
         "Sie hackt Insektenlarven aus der Baumrinde.",
-        "Sie packt große Fische mit einer langen, spitzen Schnabelspitze wie mit einer Pinzette."
+        "Sie stößt mit einem langen, spitzen Schnabel zu und spießt Fische unter Wasser auf."
       ],
-      "explanation": "Der breite Seihschnabel wirkt wie ein Sieb. Hacken ist die Technik des Spechts, ein Hakenschnabel gehört zu Greifvögeln."
+      "explanation": "Der breite Seihschnabel wirkt wie ein Sieb. Hacken ist die Technik des Spechts, ein Hakenschnabel gehört zu Greifvögeln.",
+      "hints": [
+        "Zum Aufhacken brauchst du eine harte, schmale Spitze. Wie sieht der Entenschnabel aus?",
+        "Welche Form hätte ein Werkzeug, das einen flinken Fisch aufspießt?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -226,9 +234,13 @@
       "answer": "Sie hält ihre Körpertemperatur konstant und verliert bei Kälte mehr Wärme, die sie durch Zellatmung ersetzen muss.",
       "wrong": [
         "Weil ihre Körpertemperatur im Winter sinkt und sie langsamer wird.",
-        "Weil sie im Winter größer wächst."
+        "Weil ihr Winterfell zusätzliche Nahrung verbraucht, sobald es eine dickere Schicht Luft zwischen den Haaren festhält."
       ],
-      "explanation": "Je kälter die Umgebung, desto mehr Nahrungsenergie braucht die Maus, um warm zu bleiben."
+      "explanation": "Je kälter die Umgebung, desto mehr Nahrungsenergie braucht die Maus, um warm zu bleiben.",
+      "hints": [
+        "Vergleiche die Temperatur im Körper der Maus an einem kalten und einem warmen Tag.",
+        "Die Luft zwischen den Haaren isoliert. In welcher Jahreszeit ist der Wärmeverlust trotzdem höher?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -329,9 +341,13 @@
       "answer": "Beim Eichhörnchen sinkt die Körpertemperatur nur wenig, und es wacht oft auf, um von Vorräten zu fressen.",
       "wrong": [
         "Das Eichhörnchen ist wechselwarm und fällt in Kältestarre.",
-        "Das Eichhörnchen fliegt im Winter nach Süden."
+        "Das Eichhörnchen senkt seine Körpertemperatur stärker als der Igel und zehrt länger von seinen Fettreserven."
       ],
-      "explanation": "Das Eichhörnchen wacht häufig auf und frisst. Beim Igel sinkt die Körpertemperatur stark."
+      "explanation": "Beim Eichhörnchen sinkt die Körpertemperatur kaum. Es wacht zum Fressen auf. Der Igel kühlt stark ab und zehrt vom Körperfett.",
+      "hints": [
+        "Die Kältestarre hängt stark von der Außentemperatur ab. Wie viel eigene Wärme erzeugt ein Säugetier?",
+        "Wer legt im Herbst Futterverstecke an und sucht sie im Winter wieder auf?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -434,7 +450,11 @@
         "Weil Fische keinen Sauerstoff brauchen, sondern nur Wasser.",
         "Weil der Fisch an Land seine Schwimmblase nicht füllen kann."
       ],
-      "explanation": "Außerhalb des Wassers verkleben die Blättchen. Zum Gasaustausch bleibt zu wenig Fläche."
+      "explanation": "Außerhalb des Wassers verkleben die Blättchen. Zum Gasaustausch bleibt zu wenig Fläche.",
+      "hints": [
+        "Auch ein Fisch braucht ein Gas für die Zellatmung. Was nimmt er aus dem Wasser auf?",
+        "Die Schwimmblase hilft beim Schweben. Wo tritt der Atemstoff ins Blut über?"
+      ]
     },
     "workshop": {
       "kind": "classify",

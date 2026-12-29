@@ -151,8 +151,6 @@ export interface StudioLesson {
 	rounds: [SpotRound, PlaceRound, MarkRound];
 	/** Help for the quick check, whose text stays in the lesson file. */
 	tip: string;
-	/** What each wrong answer of the quick check mixes up. */
-	slips: [string, string];
 	/** Tasks 1 to 3 of the row, after the quick check. */
 	practice: [PracticeTask, PracticeTask, PracticeTask];
 	/** Tasks 4 and 5: harder, voluntary and without a tip. */

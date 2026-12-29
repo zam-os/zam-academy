@@ -53,7 +53,11 @@
           "Seitenlinienorgan"
         ],
         "tip": "Denke an eine senkrechte Fläche.",
-        "explain": "Denke an eine senkrechte Fläche."
+        "explain": "Die Rückenflosse wirkt wie ein Kiel. Ihre seitliche Fläche bremst das Rollen um die Längsachse.",
+        "hints": [
+          "Der Deckel schützt die Atemorgane am Kopf. Welche Fläche ragt oben aus dem Körper?",
+          "Das Organ nimmt Strömungen wahr. Was setzt dem Kippen selbst Widerstand entgegen?"
+        ]
       },
       {
         "kind": "order",
@@ -70,14 +74,18 @@
       {
         "kind": "choice",
         "id": "classify",
-        "question": "Welche Flossen helfen beim Steuern?",
+        "question": "Welches Flossenpaar direkt hinter dem Kopf hilft beim Steuern?",
         "answer": "Brustflossen",
         "wrong": [
-          "Schuppen",
-          "Schuppen am Rücken"
+          "Bauchflossen",
+          "Rückenflossen"
         ],
         "tip": "Suche die seitlichen Flossen.",
-        "explain": "Suche die seitlichen Flossen."
+        "explain": "Mit den paarigen Brustflossen kann der Fisch auf beiden Seiten unterschiedlich stark bremsen und so wenden.",
+        "hints": [
+          "Die gesuchten Flossen liegen seitlich an den Kiemendeckeln. Wo liegen sie im Verhältnis zum Bauch?",
+          "Diese Flossen liegen oben in der Mitte. Gesucht ist ein Paar an den Körperseiten."
+        ]
       },
       {
         "kind": "choice",
@@ -159,7 +167,11 @@
           "Fahne der Schwungfeder"
         ],
         "tip": "Suche eine feste Ansatzstelle.",
-        "explain": "Suche eine feste Ansatzstelle."
+        "explain": "Am Brustbeinkamm haben die kräftigen Flugmuskeln eine große knöcherne Ansatzfläche.",
+        "hints": [
+          "Eine Kralle greift nach Beute. Wo am Rumpf sitzt die Kraft für den Flügelschlag?",
+          "Die Federfahne besteht aus feinen Ästen. Suche eine feste Verbindung zum Skelett."
+        ]
       },
       {
         "kind": "order",
@@ -180,10 +192,14 @@
         "answer": "Federn",
         "wrong": [
           "Segelflug",
-          "Rüttelflug"
+          "Schwimmhäute"
         ],
         "tip": "Suche ein Vogelmerkmal.",
-        "explain": "Suche ein Vogelmerkmal."
+        "explain": "Das Federkleid gehört zu den gemeinsamen Merkmalen der Vögel. Beim Pinguin isoliert es auch im kalten Wasser.",
+        "hints": [
+          "Der Pinguin kann seine Flügel unter Wasser einsetzen. Steigt er damit auch im Aufwind auf?",
+          "Die Schwimmhäute des Pinguins helfen im Wasser. Wie sehen die Füße eines Greifvogels aus?"
+        ]
       },
       {
         "kind": "choice",
@@ -191,8 +207,8 @@
         "question": "Ein Vogel verliert ohne Flügelschlag in ruhiger Luft Höhe. Welche Beobachtung würde stattdessen für Ruderflug sprechen?",
         "answer": "regelmäßiger Flügelschlag",
         "wrong": [
-          "starre Flügel",
-          "gleitendes Sinken"
+          "Kreisen im Aufwind",
+          "Sinken mit ausgebreiteten Flügeln"
         ],
         "tip": "Achte auf aktive Muskelarbeit.",
         "explain": "Beim Ruderflug bewegt der Vogel die Flügel aktiv auf und ab."
@@ -265,7 +281,11 @@
           "nur Ferse"
         ],
         "tip": "Denk an deinen Fuß im Stand.",
-        "explain": "Denk an deinen Fuß im Stand."
+        "explain": "Beim Bären reicht der Abdruck des Hinterfußes von den Zehen bis zur Ferse. Er ist ein Sohlengänger.",
+        "hints": [
+          "Beim Hund bleibt die Ferse oben. Vergleiche seinen Abdruck mit einer Bärenspur.",
+          "Auch vorn siehst du Zehenabdrücke. Welcher Teil liegt dazwischen auf?"
+        ]
       },
       {
         "kind": "order",
@@ -285,11 +305,15 @@
         "question": "Was hilft beim Festhalten an Baumrinde?",
         "answer": "gebogene Krallen",
         "wrong": [
-          "glatte Flossen",
-          "breite Mahlzähne"
+          "breite Pfotenballen",
+          "harte Hufspitzen"
         ],
         "tip": "Was findet Halt an Unebenheiten?",
-        "explain": "Was findet Halt an Unebenheiten?"
+        "explain": "Die gebogenen Krallen greifen in kleine Ritzen der Rinde und geben Halt beim Klettern.",
+        "hints": [
+          "Eine breite Fläche verteilt das Gewicht auf weichem Boden. Was greift in eine Ritze?",
+          "Eine harte Hufspitze trägt Gewicht beim Laufen. Wie könnte sie sich an senkrechter Rinde einhaken?"
+        ]
       },
       {
         "kind": "choice",
@@ -306,11 +330,11 @@
       {
         "kind": "choice",
         "id": "transfer",
-        "question": "Ein Tier lebt in engen Erdgängen. Welcher Bau passt besser als lange Laufbeine?",
+        "question": "Ein Tier gräbt enge Erdgänge. Welche Gliedmaßen helfen ihm beim Lockern und Wegschieben der Erde?",
         "answer": "kurze kräftige Grabbeine",
         "wrong": [
-          "lange Laufbeine",
-          "breite Flügel"
+          "lange, schlanke Sprungbeine",
+          "schmale Beine mit Hufen"
         ],
         "tip": "Beachte Platz und Kraftbedarf im Boden.",
         "explain": "Kräftige kurze Vorderbeine passen in enge Gänge und schieben Erde weg."
@@ -364,14 +388,18 @@
       {
         "kind": "choice",
         "id": "apply",
-        "question": "Was soll eine Tragfläche erzeugen?",
+        "question": "Welche Kraft soll die Tragfläche beim Fliegen nach oben erzeugen?",
         "answer": "Auftrieb",
         "wrong": [
-          "Wärme",
-          "Speicherwärme"
+          "Vortrieb",
+          "Luftwiderstand"
         ],
         "tip": "Welche Kraft trägt das Flugzeug?",
-        "explain": "Welche Kraft trägt das Flugzeug?"
+        "explain": "Die Luft strömt um die Tragfläche. Dabei entsteht eine nach oben gerichtete Kraft, die das Flugzeug trägt.",
+        "hints": [
+          "Die Triebwerke bewegen das Flugzeug vorwärts. In welche Richtung wirkt die tragende Kraft?",
+          "Der Luftwiderstand bremst das Flugzeug. Welche Kraft wirkt der Gewichtskraft entgegen?"
+        ]
       },
       {
         "kind": "order",
@@ -391,11 +419,15 @@
         "question": "Welches Vorbild hat eine fein gerillte Schwimmoberfläche?",
         "answer": "Haihaut",
         "wrong": [
-          "Fell",
-          "Hufe"
+          "Otterfell",
+          "Schleimschicht"
         ],
         "tip": "Suche ein Muster auf der Haut eines Fisches.",
-        "explain": "Suche ein Muster auf der Haut eines Fisches."
+        "explain": "Auf der Haihaut verlaufen feine Rillen in Strömungsrichtung. Nach diesem Vorbild können Oberflächen den Widerstand im Wasser senken.",
+        "hints": [
+          "Im Fell kann Luft eingeschlossen sein. Wo findest du feste, längs verlaufende Rillen?",
+          "Eine glatte Schicht macht einen Fisch glitschig. Gesucht ist eine feste Struktur mit Rillen."
+        ]
       },
       {
         "kind": "choice",
@@ -412,10 +444,10 @@
       {
         "kind": "choice",
         "id": "transfer",
-        "question": "Ein Bootsmodell wird schneller gezogen als ein anderes. Was fehlt zum Vergleich des Widerstands der Formen?",
+        "question": "Zwei gleich tief eingetauchte Bootsmodelle haben verschiedene Formen. Eines wird schneller gezogen. Was fehlt zum fairen Vergleich des Widerstands?",
         "answer": "gleiche Geschwindigkeit",
         "wrong": [
-          "andere Wasserart",
+          "gleiche Farbe",
           "unterschiedliche Eintauchtiefen"
         ],
         "tip": "Ändere nur die Form.",

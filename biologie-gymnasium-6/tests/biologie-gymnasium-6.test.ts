@@ -50,6 +50,7 @@ function learnerText(l: (typeof LESSONS)[number]): string {
     l.quiz.question,
     l.quiz.answer,
     ...l.quiz.wrong,
+    ...l.quiz.hints,
     l.quiz.explanation,
     work.title,
     work.instruction,
@@ -193,6 +194,11 @@ describe("figures, workshops and feedback", () => {
     }
     expect(renderQuizFeedback(l.quiz, 0)).toContain("Richtig");
     expect(renderQuizFeedback(l.quiz, 1)).not.toContain("Richtig");
+    for (const [i, hint] of l.quiz.hints.entries()) {
+      const feedback = renderQuizFeedback(l.quiz, i + 1);
+      expect(feedback).toContain(hint);
+      expect(feedback).not.toContain(l.quiz.explanation);
+    }
     expect(canReviewDraft("")).toBe(false);
     expect(canAcceptSelfAssessment(l.tasks[1].model, [true, true, true])).toBe(true);
   });
