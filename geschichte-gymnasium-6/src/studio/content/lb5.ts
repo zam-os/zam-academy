@@ -1001,8 +1001,8 @@ export const LB5: StudioLesson[] = [
 				[
 					"Fenster (von fenestra)",
 					"Mauer (von murus)",
-					"Computer",
-					"Bumerang",
+					"Hütte (germanisches Erbwort)",
+					"Wald (germanisches Erbwort)",
 				],
 				[0, 1],
 				"Weil die Römer den Steinbau mit Ziegeln, Kellern und Glasfenstern nach Bayern brachten, übernahmen die Menschen auch die Wörter.",

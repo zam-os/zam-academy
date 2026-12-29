@@ -200,11 +200,32 @@ function stats(): void {
 	element("#progress-strip").innerHTML =
 		`<label for="path-progress">${count.completed} von ${count.total} Lektionen geschafft</label><progress id="path-progress" value="${count.completed}" max="${count.total}">${count.percent}%</progress>`;
 }
+function lessonProgressSignature(lesson: Lesson | undefined): string {
+	if (!lesson) return "";
+	return JSON.stringify({
+		resetAt: progress.resetAt,
+		stars: starsOf(progress, lesson),
+		goals: progress.goals.filter((g) => g.startsWith(`${lesson.id}:`)),
+		solved: progress.solved.filter((s) => s.startsWith(`${lesson.id}:`)),
+		quiz: progress.quizDone.includes(lesson.id),
+		workshop: progress.workshopDone.includes(lesson.id),
+	});
+}
+function refreshLessonStars(): void {
+	if (view !== "lesson") return;
+	const lesson = findLesson(progress.activeLessonId);
+	const starBox = main.querySelector("#stars");
+	if (lesson && starBox) starBox.innerHTML = starsHtml(starsOf(progress, lesson));
+}
 function persist(): void {
-	const saved = saveProgress(progress, baseline);
-	if (saved) baseline = structuredClone(progress);
-	element<HTMLElement>("#storage-warning").hidden = saved;
-	syncSavedState();
+	void saveProgress(progress, baseline, (saved) => {
+		baseline = structuredClone(saved);
+	}).then((saved) => {
+		element<HTMLElement>("#storage-warning").hidden = saved;
+		syncSavedState();
+		refreshLessonStars();
+		stats();
+	});
 	stats();
 }
 /** Update a draft without replacing an open form. */
@@ -461,13 +482,41 @@ element("#reset").addEventListener("click", () => {
 });
 window.addEventListener("hashchange", applyRoute);
 window.addEventListener("storage", (event) => {
-	if (event.key !== STORAGE_KEY) return;
+	if (event.key !== STORAGE_KEY && event.key !== null) return;
 	// Read the current value: an older queued event must not undo a newer save.
+	const previousResetAt = progress.resetAt;
+	const lesson =
+		view === "lesson" ? findLesson(progress.activeLessonId) : undefined;
+	const before = lessonProgressSignature(lesson);
 	const stored = loadProgress();
-	progress = mergeProgress(stored, progress, baseline);
+	const wasReset =
+		stored.resetAt > previousResetAt ||
+		(event.key === null && stored.resetAt === 0 && hasBegun(progress));
+	progress = wasReset
+		? { ...stored, activeLessonId: progress.activeLessonId }
+		: mergeProgress(stored, progress, baseline);
 	baseline = structuredClone(stored);
-	if (view === "path") render();
-	else syncSavedState();
+	if (wasReset) {
+		const openStep =
+			view === "lesson"
+				? (main
+						.querySelector<HTMLElement>('.stepper [aria-current="step"]')
+						?.dataset.step ?? null)
+				: null;
+		forgetPlace();
+		wantedStep = openStep;
+		render();
+	} else if (view === "path") {
+		render();
+	} else if (view === "lesson") {
+		const after = lessonProgressSignature(lesson);
+		const draft = main.querySelector<HTMLTextAreaElement>("#draft");
+		if (before !== after && !draft) render();
+		else {
+			if (before !== after) refreshLessonStars();
+			syncSavedState();
+		}
+	}
 	stats();
 });
 applyRoute();

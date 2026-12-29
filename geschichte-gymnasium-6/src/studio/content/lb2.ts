@@ -597,7 +597,7 @@ export const LB2: StudioLesson[] = [
 				"aus den Stängeln der am Nil wachsenden Papyruspflanze",
 				[
 					["aus gepresstem Wüstensand und Kalkstein", "Stein diente für Inschriften an Wänden, nicht als leichtes Blatt."],
-					["aus gedrucktem Recyclingpapier aus Holzfasern", "Papier aus Holzfasern ist eine viel spätere Erfindung."],
+					["aus gegerbtem Pergament aus Schafshaut", "Pergament verbreitete sich erst viel später; Ägypten nutzte Nil-Papyrus."],
 				],
 				"Gepresste Streifen der Papyruspflanze ergaben haltbare Schriftrollen – daher stammt unser Wort „Papier“.",
 				"Denk an eine Schilfpflanze am Nil, deren Name fast wie „Papier“ klingt.",

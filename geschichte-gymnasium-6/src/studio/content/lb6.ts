@@ -531,7 +531,7 @@ export const LB6: StudioLesson[] = [
 						"Und wie verwaltest du die alten Städte und Gesetze in Gallien weiter?",
 						[
 							["Wir nutzen weiter Latein, römische Straßen und die Hilfe gebildeter Bischöfe.", "Genau diese Kontinuität machte das Frankenreich so langlebig!", true],
-							["Wir schaffen jede Schrift wieder ab und regieren nur noch über Rauchzeichen.", "Ohne lateinische Urkunden hätte das Großreich nicht funktioniert."],
+							["Wir verbieten Latein und verwalten das Großreich nur noch mündlich.", "Ohne lateinische Urkunden hätte das Großreich nicht funktioniert."],
 							["Wir verlegen das Frankenreich komplett in die Wüste Arabiens.", "Das Kernland blieb zwischen Rhein und Gallien."],
 						],
 					],

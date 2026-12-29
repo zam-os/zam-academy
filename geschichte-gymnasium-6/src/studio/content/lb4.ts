@@ -462,22 +462,22 @@ export const LB4: StudioLesson[] = [
 				"*336 v. Chr.*: Mit 20 Jahren wird *Alexander* König von Makedonien und plant den Zug gegen Persien.",
 				"*333–331 v. Chr.*: Er schlägt die Perser bei *Issos*, erobert Ägypten und gründet *Alexandria*.",
 				"*330 v. Chr.*: Nach dem Sieg über Dareios III. brennt der persische Königspalast *Persepolis* nieder.",
-				"*326 v. Chr.*: Nach *7600 km* Marsch verweigern seine erschöpften Soldaten am *Indus* den Weiterzug!",
+				"*326 v. Chr.*: Nach jahrelangem Marsch über tausende Kilometer verweigern seine erschöpften Soldaten am *Hyphasis* (im Indus-Gebiet) den Weiterzug!",
 				"*323 v. Chr.*: Alexander stirbt mit 32 Jahren in *Babylon* – ohne klaren Nachfolger zerfällt sein Riesenreich!",
 			],
 		},
 		finalLook: "4 staedte",
 		hook: "Verfolge *Alexanders Feldzug* auf der Weltkarte! Wo stößt selbst der größte Eroberer an Grenzen?",
-		found: "Riesige Entfernungen, die *Meuterei am Indus* (326 v. Chr.) und sein früher Tod (323 v. Chr.) begrenzten Alexanders Macht!",
+		found: "Riesige Entfernungen, die *Meuterei am Hyphasis* im Indus-Gebiet (326 v. Chr.) und sein früher Tod (323 v. Chr.) begrenzten Alexanders Macht!",
 		pieces: [
 			{
 				title: "Kartenanalyse: Ein Weltreich in zehn Jahren",
 				look: "3",
-				text: "In nur einem Jahrzehnt eroberte *Alexander* (336–323 v. Chr.) das gesamte Perserreich bis nach Ägypten und an den *Indus*. Über *7600 km* Marsch zeigten extreme Kühnheit – aber auch gewaltige Nachschubprobleme.",
+				text: "In nur einem Jahrzehnt eroberte *Alexander* (336–323 v. Chr.) das gesamte Perserreich bis nach Ägypten und ins *Indus-Gebiet*. Tausende Kilometer Marsch zeigten extreme Kühnheit – aber auch gewaltige Nachschubprobleme.",
 				chips: [
 					[
 						c("fire", "336–323 v. Chr.", "Eroberung Persiens"),
-						c("earth", "7600 km Marsch", "Makedonien bis Indus"),
+						c("earth", "Tausende km", "Makedonien bis Indus-Gebiet"),
 					],
 				],
 			},
@@ -485,7 +485,7 @@ export const LB4: StudioLesson[] = [
 				title: "Grenzen der Macht und Zerfall des Reichs",
 				picture: successors,
 				look: "0",
-				text: "Selbst ein siegreicher Eroberer stößt an Grenzen: *326 v. Chr.* zwangen seine erschöpften Soldaten ihn am Indus zur Umkehr. Als er *323 v. Chr.* jung in Babylon starb, kämpften seine Generäle gegeneinander – das Reich zerfiel in Nachfolgereiche (u. a. Ägypten, Asien, Makedonien).",
+				text: "Selbst ein siegreicher Eroberer stößt an Grenzen: *326 v. Chr.* zwangen seine erschöpften Soldaten ihn am *Hyphasis* (östlich des Indus) zur Umkehr. Als er *323 v. Chr.* jung in Babylon starb, kämpften seine Generäle gegeneinander – das Reich zerfiel in Nachfolgereiche (u. a. Ägypten, Asien, Makedonien).",
 				chips: [
 					[
 						c("fire", "326: Meuterei", "Heer verweigert Weiterzug"),
@@ -522,7 +522,7 @@ export const LB4: StudioLesson[] = [
 					["336 v. Chr.: Alexander wird König von Makedonien.", "s1", "Mit dem Thronantritt begann sein Aufstieg."],
 					["333 v. Chr.: Sieg gegen das Perserheer bei Issos.", "s2", "Der Weg nach Ägypten und ins Perserreich war frei."],
 					["331 v. Chr.: Gründung von Alexandria in Ägypten.", "s3", "Alexandria wurde ein weltberühmtes Wissenszentrum."],
-					["326 v. Chr.: Erschöpfte Soldaten erzwingen am Indus die Umkehr.", "s4", "Die geografische und menschliche Grenze war erreicht."],
+					["326 v. Chr.: Erschöpfte Soldaten erzwingen am Hyphasis (Indus-Gebiet) die Umkehr.", "s4", "Die geografische und menschliche Grenze war erreicht."],
 					["323 v. Chr.: Alexander stirbt in Babylon, das Reich zerfällt.", "s5", "Sein früher Tod beendete die Einheit des Weltreichs."],
 				],
 				"Perfekt geordnet! Alle fünf Daten sitzen.",
@@ -554,7 +554,7 @@ export const LB4: StudioLesson[] = [
 				"Grenzen von Alexanders Macht prüfen",
 				"Tippe die zwei *Grenzen* an, an denen Alexanders Macht spürbar scheiterte.",
 				[
-					["Nach tausenden Kilometern verweigerte das erschöpfte Heer 326 v. Chr. am Indus den Weitermarsch.", "Richtig: Ohne die Soldaten war selbst der König machtlos.", true],
+					["Nach tausenden Kilometern verweigerte das erschöpfte Heer 326 v. Chr. im Indus-Gebiet den Weitermarsch.", "Richtig: Ohne die Soldaten war selbst der König machtlos.", true],
 					["Die Entfernung und fehlende Nachfolge ließen das Reich nach 323 v. Chr. rasch zerfallen.", "Genau: Ein persönliches Eroberungsreich ohne stabile Ordnung zerbrach.", true],
 					["Die Demokratie in Athen verbot Alexander 326 v. Chr. schriftlich den Sieg.", "Athen stand selbst unter makedonischer Vorherrschaft."],
 					["Alexander verlor jede einzelne Schlacht gegen die Perser.", "Militärisch gewann er seine großen Schlachten – die Grenzen lagen woanders."],
@@ -562,7 +562,7 @@ export const LB4: StudioLesson[] = [
 				"Genau erkannt!",
 			),
 		],
-		tip: "Denke an den langen Marsch über 7600 km und die Stimmung in seinem eigenen Lager.",
+		tip: "Denke an den jahrelangen Marsch über tausende Kilometer und die Stimmung in seinem eigenen Lager.",
 		slips: [
 			"Athen war längst unter makedonischer Herrschaft und konnte Alexander nichts befehlen.",
 			"Ägypten hatte Alexander schon 332/331 v. Chr. kampflos übernommen.",
@@ -607,11 +607,11 @@ export const LB4: StudioLesson[] = [
 		bonus: [
 			choice(
 				"b1",
-				"Alexanders Zug bis zum Indus maß rund 7600 km.\nWarum war so ein Riesenreich ohne moderne Technik kaum dauerhaft regierbar?",
+				"Alexanders Heer zog tausende Kilometer von Makedonien bis ins Indus-Gebiet.\nWarum war so ein Riesenreich ohne moderne Technik kaum dauerhaft regierbar?",
 				"Nachrichten und Heere brauchten Monate – Statthalter entzogen sich leicht.",
 				[
 					["Weil es in Asien keine Flüsse oder Wege gab, die Schiffe oder Pferde nutzen konnten.", "Es gab berühmte persische Königsstraßen, aber Botschaften dauerten trotzdem Monate."],
-					["Weil Soldaten im 4. Jh. v. Chr. überhaupt nicht marschieren konnten.", "Sie marschierten ja 7600 km – aber Verwaltung aus der Ferne blieb extrem schwer."],
+					["Weil die eroberten Gebiete gar keine eigenen Städte oder Verwaltungen kannten.", "Persien hatte Städte und Straßen – doch die Steuerung aus der Ferne blieb extrem schwer."],
 				],
 				"Ohne schnelle Kommunikation und gewachsene Verwaltung überforderte ein Riesenreich die Möglichkeiten eines einzelnen Königs.",
 				"Überlege, wie lange ein Bote von Babylon bis zum Indus oder nach Makedonien ritt.",
@@ -637,7 +637,7 @@ export const LB4: StudioLesson[] = [
 			"Aus Sicht von Alexandria wirkt Alexander …, aus Sicht der Besiegten dagegen …",
 		],
 		topic: "Alexander der Große, Grenzen des Weltreichs und Hellenismus",
-		note: "7600 km bis zum Indus – und 323 v. Chr. zerfällt das Reich.",
+		note: "Bis ins Indus-Gebiet (Hyphasis) – und 323 v. Chr. zerfällt das Reich.",
 	},
 
 	/* ---------- 4.4 „Machen“ Menschen Geschichte? ---------- */
@@ -732,7 +732,7 @@ export const LB4: StudioLesson[] = [
 					["Themistokles schlägt den Bau einer Flotte statt Geldauszahlung vor.", "person", "Das war seine eigene politische Initiative."],
 					["In Laurion wird zufällig eine riesige Silberader gefunden.", "bed", "Das Silbervorkommen war eine äußere Voraussetzung."],
 					["Hatschepsut schickt eine große Handelsexpedition nach Punt.", "person", "Eine gezielte Entscheidung ihrer Regierung."],
-					["Soldaten am Indus sind nach 7600 km völlig erschöpft.", "bed", "Körperliche Grenzen und Entfernungen setzten Schranken."],
+					["Soldaten im Indus-Gebiet sind nach jahrelangem Marsch erschöpft.", "bed", "Körperliche Grenzen und Entfernungen setzten Schranken."],
 					["Athen besitzt eine demokratische Verfassung mit Volksversammlung.", "bed", "Die Verfassung gab den politischen Rahmen vor."],
 				],
 				"Genau! Erst beides zusammen erklärt geschichtliche Entwicklungen.",

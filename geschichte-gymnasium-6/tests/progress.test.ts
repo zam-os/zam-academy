@@ -27,9 +27,12 @@ function openTab() {
 	let baseline = structuredClone(progress);
 	return {
 		progress,
-		save() {
-			expect(saveProgress(progress, baseline)).toBe(true);
-			baseline = structuredClone(progress);
+		async save() {
+			expect(
+				await saveProgress(progress, baseline, (saved) => {
+					baseline = structuredClone(saved);
+				}),
+			).toBe(true);
 		},
 	};
 }
@@ -50,62 +53,62 @@ describe("the place of the stored progress", () => {
 });
 
 describe("two open tabs", () => {
-	it("preserves another tab's draft, assessment and completed checks on navigation", () => {
+	it("preserves another tab's draft, assessment and completed checks on navigation", async () => {
 		const first = openTab();
 		const stale = openTab();
 		updateDraft(first.progress, id, 1, firstText);
 		first.progress.writingDone.push(key);
 		first.progress.quizDone.push(id);
 		first.progress.workshopDone.push(id);
-		first.save();
+		await first.save();
 		stale.progress.activeLessonId = plainId;
-		stale.save();
+		await stale.save();
 		expect(loadProgress().drafts[key]).toBe(firstText);
 		expect(loadProgress().writingDone).toEqual([key]);
 		expect(loadProgress().workshopDone).toEqual([id]);
 		expect(stale.progress.activeLessonId).toBe(plainId);
 	});
 
-	it("joins work on different drafts without treating stale drafts as edits", () => {
+	it("joins work on different drafts without treating stale drafts as edits", async () => {
 		const first = openTab();
 		const second = openTab();
 		updateDraft(first.progress, id, 1, firstText);
-		first.save();
+		await first.save();
 		updateDraft(second.progress, plainId, 2, changedText);
-		second.save();
+		await second.save();
 		first.progress.quizDone.push(id);
-		first.save();
+		await first.save();
 		expect(loadProgress().drafts).toEqual({
 			[key]: firstText,
 			[`${plainId}:2`]: changedText,
 		});
 	});
 
-	it("does not restore an assessment belonging to the old text", () => {
+	it("does not restore an assessment belonging to the old text", async () => {
 		const seed = openTab();
 		updateDraft(seed.progress, id, 1, firstText);
 		seed.progress.writingDone.push(key);
-		seed.save();
+		await seed.save();
 		const editor = openTab();
 		const stale = openTab();
 		updateDraft(editor.progress, id, 1, changedText);
-		editor.save();
+		await editor.save();
 		stale.progress.quizDone.push(plainId);
-		stale.save();
+		await stale.save();
 		expect(loadProgress().drafts[key]).toBe(changedText);
 		expect(loadProgress().writingDone).not.toContain(key);
 	});
 
-	it("saves an actual new edit, including clearing a draft, while keeping unrelated work", () => {
+	it("saves an actual new edit, including clearing a draft, while keeping unrelated work", async () => {
 		const first = openTab();
 		const second = openTab();
 		updateDraft(first.progress, id, 1, firstText);
 		first.progress.quizDone.push(plainId);
-		first.save();
+		await first.save();
 		updateDraft(second.progress, id, 1, changedText);
-		second.save();
+		await second.save();
 		updateDraft(first.progress, id, 1, "");
-		first.save();
+		await first.save();
 		expect(loadProgress().drafts[key]).toBe("");
 		expect(loadProgress().quizDone).toContain(plainId);
 	});
@@ -134,21 +137,21 @@ describe("two open tabs", () => {
 		expect(merged.quizDone).toContain(plainId);
 	});
 
-	it("propagates a confirmed reset and prevents a stale tab from resurrecting progress", () => {
+	it("propagates a confirmed reset and prevents a stale tab from resurrecting progress", async () => {
 		const first = openTab();
 		updateDraft(first.progress, id, 1, firstText);
 		first.progress.quizDone.push(id);
-		first.save();
+		await first.save();
 		const stale = openTab();
 		Object.assign(first.progress, resetProgress(first.progress));
-		first.save();
-		stale.save();
+		await first.save();
+		await stale.save();
 		expect(loadProgress().drafts).toEqual({});
 		expect(loadProgress().quizDone).toEqual([]);
 		expect(loadProgress().resetAt).toBeGreaterThan(0);
 	});
 
-	it("keeps unsaved edits for a retry when the storage is full", () => {
+	it("keeps unsaved edits for a retry when the storage is full", async () => {
 		const tab = openTab();
 		updateDraft(tab.progress, id, 1, firstText);
 		const working = localStorage;
@@ -158,9 +161,73 @@ describe("two open tabs", () => {
 				throw Error("full");
 			},
 		});
-		expect(saveProgress(tab.progress, freshProgress())).toBe(false);
+		expect(await saveProgress(tab.progress, freshProgress())).toBe(false);
 		vi.stubGlobal("localStorage", working);
-		tab.save();
+		await tab.save();
+		expect(loadProgress().drafts[key]).toBe(firstText);
+	});
+
+	it("serializes concurrent saves across tabs through Web Locks without losing either write", async () => {
+		const order: string[] = [];
+		let tail = Promise.resolve();
+		vi.stubGlobal("navigator", {
+			locks: {
+				request<T>(name: string, task: () => T | Promise<T>): Promise<T> {
+					expect(name).toBe(STORAGE_KEY);
+					const next = tail.then(async () => {
+						order.push("enter");
+						await Promise.resolve();
+						const result = await task();
+						order.push("leave");
+						return result;
+					});
+					tail = next.then(
+						() => undefined,
+						() => undefined,
+					);
+					return next;
+				},
+			},
+		});
+		const first = openTab();
+		const second = openTab();
+		updateDraft(first.progress, id, 1, firstText);
+		first.progress.goals.push(`${id}:1`);
+		updateDraft(second.progress, plainId, 2, changedText);
+		second.progress.goals.push(`${plainId}:2`);
+		const p1 = first.save();
+		const p2 = second.save();
+		// A newer local keystroke while waiting for the lock stays intact.
+		const newer = `${firstText} Ergänzung nach dem Speichern.`;
+		updateDraft(first.progress, id, 1, newer);
+		await Promise.all([p1, p2]);
+		expect(order).toEqual(["enter", "leave", "enter", "leave"]);
+		expect(loadProgress().drafts).toEqual({
+			[key]: firstText,
+			[`${plainId}:2`]: changedText,
+		});
+		expect(loadProgress().goals).toEqual([`${id}:1`, `${plainId}:2`]);
+		expect(first.progress.drafts[key]).toBe(newer);
+		await first.save();
+		expect(loadProgress().drafts).toEqual({
+			[key]: newer,
+			[`${plainId}:2`]: changedText,
+		});
+	});
+
+	it("falls back to direct merge/write when Web Locks rejects on opaque origins", async () => {
+		vi.stubGlobal("navigator", {
+			locks: {
+				request() {
+					return Promise.reject(
+						new DOMException("Opaque origin", "SecurityError"),
+					);
+				},
+			},
+		});
+		const tab = openTab();
+		updateDraft(tab.progress, id, 1, firstText);
+		await tab.save();
 		expect(loadProgress().drafts[key]).toBe(firstText);
 	});
 

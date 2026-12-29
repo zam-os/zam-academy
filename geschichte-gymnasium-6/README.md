@@ -43,7 +43,7 @@ All 40 verbatim Kompetenzerwartungen from the official Fachlehrplan map to these
 npm ci
 npm run dev           # http://localhost:5259/geschichte-gymnasium-6/
 npx tsc --noEmit
-npm test              # 842 Vitest tests across 6 files
+npm test              # 846 Vitest tests across 6 files
 node scripts/check-curriculum.mjs
 node scripts/validate-migration.mjs   # requires ZAM_CORE pointing to zam-core
 npm run package:zip   # builds dist/index.html & release/ZAM-Academy-Geschichte-6-Gymnasium-offline.zip

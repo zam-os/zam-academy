@@ -694,7 +694,7 @@ describe("stars and stored progress", () => {
 		expect(progress.solved).toEqual([`${id}:1:p1`, `${id}:bonus:b1`]);
 	});
 
-	it("merges goals and tasks from two open tabs", () => {
+	it("merges goals and tasks from two open tabs", async () => {
 		const stored = new Map<string, string>();
 		vi.stubGlobal("localStorage", {
 			getItem: (key: string) => stored.get(key) ?? null,
@@ -704,10 +704,10 @@ describe("stars and stored progress", () => {
 		const two = loadProgress();
 		const start = freshProgress();
 		recordGoal(one, story.id, 1);
-		saveProgress(one, start);
+		await saveProgress(one, start);
 		recordGoal(two, story.id, 2);
 		recordTask(two, story.id, "bonus", "b1");
-		saveProgress(two, start);
+		await saveProgress(two, start);
 		const merged = parseProgress(stored.get(STORAGE_KEY) ?? null);
 		expect([...merged.goals].sort()).toEqual([`${story.id}:1`, `${story.id}:2`]);
 		expect(merged.solved).toEqual([`${story.id}:bonus:b1`]);

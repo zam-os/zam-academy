@@ -311,6 +311,50 @@ describe("Actual page event handlers", () => {
 			resetAt: expect.any(Number),
 		});
 	});
+
+	it("resets an open workshop cleanly when another tab clears progress", async () => {
+		const lesson = LESSONS[0];
+		const round = studioLesson(lesson.id).rounds[0];
+		const app = await openApp(at(lesson, "workshop"));
+		solveRound(app, round);
+		await app.settled();
+		expect(app.read().goals).toContain(`${lesson.id}:1`);
+		// Another tab triggers a confirmed reset.
+		const wiped = {
+			...freshProgress(),
+			resetAt: Date.now() + 1000,
+		};
+		app.stored.set(STORAGE_KEY, JSON.stringify(wiped));
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		await app.settled();
+		expect(app.read().goals).toEqual([]);
+		// Workshop round 1 must be playable again without leaving the lesson.
+		solveRound(app, round);
+		await app.settled();
+		expect(app.read().goals).toContain(`${lesson.id}:1`);
+	});
+
+	it("refreshes stars and task row when another tab solves goals or tasks", async () => {
+		const lesson = LESSONS[0];
+		const app = await openApp(at(lesson, "practice"));
+		expect(app.all("#stars .star.on").length).toBe(0);
+		const remote = app.read();
+		remote.goals.push(`${lesson.id}:1`, `${lesson.id}:2`, `${lesson.id}:3`);
+		remote.workshopDone.push(lesson.id);
+		remote.quizDone.push(lesson.id);
+		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		await app.settled();
+		expect(app.all("#stars .star.on").length).toBe(1);
+		expect(app.get('[data-page="0"]').classList.contains("on")).toBe(true);
+		expect(app.get('[data-page="0"]').getAttribute("aria-label")).toContain(
+			"geschafft",
+		);
+	});
 });
 
 const settings = (controls: Control[]): number[][] =>

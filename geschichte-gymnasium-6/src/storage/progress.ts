@@ -136,6 +136,19 @@ export function loadProgress(): Progress {
 		return freshProgress();
 	}
 }
+// Track explicit draft edits per in-memory tab object so concurrent locked
+// saves never overwrite newer local keystrokes or unrelated remote drafts.
+let editRevision = 0;
+const pendingDraftEdits = new WeakMap<Progress, Map<string, number>>();
+function draftEditsFor(progress: Progress): Map<string, number> {
+	let edits = pendingDraftEdits.get(progress);
+	if (!edits) {
+		edits = new Map();
+		pendingDraftEdits.set(progress, edits);
+	}
+	return edits;
+}
+
 /**
  * Finished checks grow across tabs. Only a text edited since this tab's last
  * saved baseline may replace a newer stored draft; an assessment belongs to
@@ -145,6 +158,7 @@ export function mergeProgress(
 	stored: Progress,
 	own: Progress,
 	baseline: Progress,
+	editedKeys?: ReadonlySet<string>,
 ): Progress {
 	if (stored.resetAt > own.resetAt)
 		return { ...stored, activeLessonId: own.activeLessonId };
@@ -155,7 +169,9 @@ export function mergeProgress(
 		...Object.keys(stored.drafts),
 		...Object.keys(own.drafts),
 	])) {
-		const edited = (own.drafts[key] ?? "") !== (baseline.drafts[key] ?? "");
+		const edited = editedKeys
+			? editedKeys.has(key)
+			: (own.drafts[key] ?? "") !== (baseline.drafts[key] ?? "");
 		drafts[key] = edited
 			? (own.drafts[key] ?? "")
 			: (stored.drafts[key] ?? own.drafts[key] ?? "");
@@ -175,22 +191,73 @@ export function mergeProgress(
 	};
 }
 
-/** Read immediately before writing: navigation in a stale tab must not erase work. */
-export function saveProgress(progress: Progress, baseline: Progress): boolean {
+function writeProgress(
+	progress: Progress,
+	own: Progress,
+	baseline: Progress,
+	submitted: Map<string, number>,
+	onSaved?: (saved: Progress) => void,
+): boolean {
 	try {
-		Object.assign(
-			progress,
-			mergeProgress(
-				parseProgress(localStorage.getItem(STORAGE_KEY)),
-				progress,
-				baseline,
-			),
-		);
-		localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+		const current = draftEditsFor(progress);
+		const editedKeys = new Set<string>(submitted.keys());
+		for (const key of new Set([
+			...Object.keys(own.drafts),
+			...Object.keys(baseline.drafts),
+		])) {
+			if ((own.drafts[key] ?? "") !== (baseline.drafts[key] ?? ""))
+				editedKeys.add(key);
+		}
+		const latest = parseProgress(localStorage.getItem(STORAGE_KEY));
+		const merged = mergeProgress(latest, own, baseline, editedKeys);
+		localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
+		for (const [key, rev] of submitted) {
+			if (current.get(key) === rev) current.delete(key);
+		}
+		// Adopt remote work while keeping any newer edits made while waiting for the lock.
+		const stillEdited = new Set<string>(current.keys());
+		for (const key of new Set([
+			...Object.keys(progress.drafts),
+			...Object.keys(own.drafts),
+		])) {
+			if ((progress.drafts[key] ?? "") !== (own.drafts[key] ?? ""))
+				stillEdited.add(key);
+		}
+		Object.assign(progress, mergeProgress(merged, progress, own, stillEdited));
+		onSaved?.(merged);
 		return true;
 	} catch {
 		return false;
 	}
+}
+
+/**
+ * Coordinate the full read/merge/write across tabs with Web Locks when available.
+ * Falls back to direct merge/write when Web Locks is unsupported or unavailable
+ * on opaque origins (for example offline file:// bundles).
+ */
+export function saveProgress(
+	progress: Progress,
+	baseline: Progress,
+	onSaved?: (saved: Progress) => void,
+): Promise<boolean> {
+	const own = structuredClone(progress);
+	const base = structuredClone(baseline);
+	const submitted = new Map(draftEditsFor(progress));
+	const commit = () => writeProgress(progress, own, base, submitted, onSaved);
+	const locks =
+		typeof navigator === "undefined" ? undefined : navigator.locks;
+	if (!locks?.request) return Promise.resolve(commit());
+	return Promise.resolve()
+		.then(() => locks.request(STORAGE_KEY, commit))
+		.catch((error: unknown) => {
+			if (
+				error instanceof DOMException &&
+				(error.name === "SecurityError" || error.name === "NotSupportedError")
+			)
+				return commit();
+			return false;
+		});
 }
 
 export function resetProgress(previous: Progress): Progress {
@@ -210,6 +277,7 @@ export function updateDraft(
 	const key = writingKey(id, number);
 	const trimmed = text.slice(0, 8000);
 	if (progress.drafts[key] !== trimmed) {
+		draftEditsFor(progress).set(key, ++editRevision);
 		progress.drafts[key] = trimmed;
 		progress.writingDone = progress.writingDone.filter(
 			(entry) => entry !== key,

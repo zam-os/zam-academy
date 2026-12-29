@@ -207,7 +207,7 @@ export const LB3: StudioLesson[] = [
 				"Steile Pässe machten den Landtransport schwer und langsam.",
 				[
 					["Weil die griechischen Städte überhaupt keine Tiere oder Wege kannten.", "Es gab Saumpfade, aber schwere Fracht war per Schiff weit günstiger."],
-					["Weil zwischen den Städten im Sommer unpassierbare Gletscher lagen.", "Nicht Gletscher, sondern schroffe Kalkgebirge hemmten den Landweg."],
+					["Weil ein Gesetz der Poleis jede Reise über Land streng verbot.", "Kein Verbot, sondern schroffe Gebirge machten Landwege mühsam."],
 				],
 				"Über die vielen geschützten Buchten der Ägäis reisten Menschen und schwere Waren schneller als über Gebirgspässe.",
 				"Vergleiche das Tragen schwerer Ölamphoren über steile Berge mit einem Segelboot.",
@@ -467,8 +467,8 @@ export const LB3: StudioLesson[] = [
 					y: 330,
 					r: 55,
 					label: "Abgrenzung am Rand",
-					ask: "Wer durfte in Olympia nicht teilnehmen oder zusehen?",
-					answer: "Verheiratete *Frauen*, Sklaven und Nichtgriechen blieben ausgeschlossen.",
+					ask: "Wer war in Olympia von den Wettkämpfen – oder sogar vom Zuschauen – ausgeschlossen?",
+					answer: "Sklaven und Nichtgriechen durften nicht antreten; verheiratete *Frauen* durften nicht einmal zusehen.",
 				},
 			],
 		},
@@ -766,9 +766,9 @@ export const LB3: StudioLesson[] = [
 						],
 					],
 					[
-						"Wie hat man bei den Scherben geschummelt, was Archäologen später sogar gefunden haben?",
+						"Was fanden Archäologen in einem Brunnen in Athen über die Scherben?",
 						[
-							["Man fand ganze Stapel vorbereiteter Scherben von derselben Handschrift!", "Genau – ein echter archäologischer Beleg für gezielte Stimmungsmache!", true],
+							["190 vorbeschriftete Scherben von wenigen Schreibern – sie deuten auf Kampagnen oder Schreibhilfe hin.", "Genau – der Fund zeigt Vorbereitung, die Forschende verschieden deuten!", true],
 							["Alle Bürger mussten ihren Namen heimlich beim Pharao abgeben.", "Athen stimmte selbst auf der Agora ab, ganz ohne Pharao."],
 						],
 					],
@@ -822,14 +822,14 @@ export const LB3: StudioLesson[] = [
 		bonus: [
 			choice(
 				"b1",
-				"Archäologen gruben in Athen 190 Tonscherben mit dem Namen „Themistokles“ aus einem Brunnen aus, die von nur wenigen Schreibern vorbereitet worden waren.\nWas beweist dieser Fund über das Scherbengericht?",
-				"Gegner bereiteten Scherben vor, um Abstimmungen zu lenken.",
+				"Archäologen fanden in Athen 190 Tonscherben mit dem Namen „Themistokles“, geschrieben von nur wenigen Händen.\nWas legt dieser Fund über das Scherbengericht nahe?",
+				"Scherben wurden vorab gefertigt – etwa für Kampagnen oder Schreibhilfe.",
 				[
-					["Dass Themistokles niemals wirklich gelebt hat und eine Erfindung ist.", "Die Scherben belegen gerade seine echte politische Rolle."],
-					["Dass beim Scherbengericht stets vollkommen faire, unbeeinflusste Urteile fielen.", "Massenhaft vorbeschriftete Scherben zeigen gezielte Manipulation."],
+					["Dass Themistokles niemals wirklich gelebt hat und eine Erfindung ist.", "Die Scherben belegen gerade seine echte politische Rolle in Athen."],
+					["Dass beim Scherbengericht stets jede Stimme spontan und ohne Einfluss entstand.", "Massenhaft vorbeschriftete Scherben zeigen zumindest organisierte Vorbereitung."],
 				],
-				"Die vorbeschrifteten Ostraka belegen, dass der Ostrakismos auch als Waffe im politischen Machtkampf genutzt wurde.",
-				"Überlege, warum mehrere hundert Scherben von derselben Hand beschriftet wurden.",
+				"Der Fund belegt vorab beschriftete Scherben; ob Gegner damit Abstimmungen lenkten oder Schreibunkundigen halfen, bleibt historische Deutung.",
+				"Unterscheide genau zwischen dem, was der Fund direkt zeigt, und möglichen Deutungen.",
 			),
 			choice(
 				"b2",
@@ -1074,7 +1074,7 @@ export const LB3: StudioLesson[] = [
 				"Kinder und Jugendliche haben noch kein Stimmrecht.",
 				"*Frauen* sind politisch ausgeschlossen – sie dürfen auf der Pnyx nicht abstimmen.",
 				"Auch *Sklaven* und zugezogene Fremde (*Metöken*) bleiben draußen.",
-				"Nur erwachsene männliche *Vollbürger* heben die Hand – etwa ein Fünftel der Bevölkerung!",
+				"Nur erwachsene männliche *Vollbürger* heben die Hand – gut ein Achtel der Bevölkerung!",
 			],
 		},
 		finalLook: "4",
@@ -1250,7 +1250,7 @@ export const LB3: StudioLesson[] = [
 				"Damit niemand wegen seiner Stimme unter Druck gerät.",
 				[
 					["Damit niemand jemals erfährt, welche Partei die meisten Stimmen gewonnen hat.", "Das Gesamtergebnis ist öffentlich – nur die einzelne Stimme bleibt geheim."],
-					["Weil man heute in einem Parlament nicht mehr bis hundert zählen kann.", "Es geht um die Freiheit der Wahlentscheidung, nicht ums Zählen."],
+					["Weil geheime Stimmzettel schneller ausgezählt werden als erhobene Hände.", "Es geht um die Freiheit der Wahlentscheidung, nicht ums Tempo beim Zählen."],
 				],
 				"Bei offener Abstimmung können mächtige Nachbarn oder Arbeitgeber Druck ausüben; geheime Wahlen sichern freie Entscheidungen.",
 				"Stell dir vor, dein Chef oder ein mächtiger Nachbar sieht sofort, wofür du stimmst.",
