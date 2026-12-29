@@ -1,586 +1,522 @@
+import "./styles.css";
+import "./studio/studio.css";
+import { findLesson, LESSONS, SOURCES, STAGES } from "./curriculum";
+import type { CriteriaCatalog, Lesson } from "./model/types";
+import { MOTION_KEY } from "./motion";
+import { canReview, esc } from "./practice";
 import {
-  CURRICULUM_URL,
-  findLesson,
-  LESSONS,
-  SOURCES,
-  STAGES,
-} from "./curriculum";
-import { renderQuizFeedback, renderWorkshopFeedback } from "./feedback";
-import {
-  FIGURES,
-  gesamtZeitleiste,
-  heroPanorama,
-  renderFigure,
-} from "./figures";
-import { fmtDe } from "./labs/core";
-import { freshLab, type LabState, mountLab, renderLab } from "./labs/index";
-import type { CriteriaCatalog, LabKind, Lesson, Level } from "./model/types";
-import {
-  completion,
-  confirmWriting,
-  invalidateWriting,
-  recordQuizAnswer,
-  recordWorkshopAnswer,
-  updateDraft,
-  freshProgress,
-  isComplete,
-  loadProgress,
-  saveProgress,
-  writingKey,
+	completion,
+	hasBegun,
+	isComplete,
+	loadProgress,
+	mergeProgress,
+	resetProgress,
+	STORAGE_KEY,
+	saveProgress,
 } from "./storage/progress";
-import { showToast } from "./ui/toast";
+import { studioLesson } from "./studio/content";
+import { bindDig, digHtml } from "./studio/dig";
+import { forgetPlace, renderStudioLesson, starsHtml } from "./studio/lesson";
+import { starsOf } from "./studio/stars";
+import { stripHtml } from "./timeline";
 import {
-  canAcceptSelfAssessment,
-  canReviewDraft,
-  checkWorkshop,
-  esc,
-  initialOrder,
-  moveEntry,
-  shuffle,
-} from "./workshop";
-import { parseTrainingDeepLink, zamEnrolRequest } from "./zam/zam-link";
+	parseTrainingDeepLink,
+	trainingBaseUrl,
+	ZAM_CELL_ID,
+} from "./zam/zam-link";
 
-let progress = loadProgress();
-let view: "path" | "lesson" | "reference" = "path";
-const main = document.querySelector<HTMLElement>("#main")!;
-const orders = new Map<string, number[]>();
-const assignments = new Map<string, number[]>();
-const workshopFeedback = new Set<string>();
-const quizSelections = new Map<string, number>();
-const comparisons = new Map<string, string>();
-const rubricChecks = new Map<string, boolean[]>();
-const labStates = new Map<string, LabState>();
-const labStateFor = (id: string, kind: LabKind): LabState => {
-  let state = labStates.get(id);
-  if (!state) {
-    state = freshLab(kind);
-    labStates.set(id, state);
-  }
-  return state;
-};
-let storageWarningShown = false;
+const THEME_STORAGE_KEY = "geschichte_gy6_theme";
 
 const REFERENCE_KRITERIEN: CriteriaCatalog[] = [
-  {
-    title: "1. Geschichtskarte erschließen",
-    steps: [
-      "Thema, Raum und Zeitraum der Karte nennen.",
-      "Farben, Flächen, Linien und Pfeile mithilfe der Legende entschlüsseln.",
-      "Einfluss von Flüssen, Meeren und Gebirgen auf Siedlung oder Macht deuten.",
-      "Unterschied zwischen historischen Räumen und heutigen Staatsgrenzen beachten.",
-    ],
-  },
-  {
-    title: "2. Bau- und Kunstwerk untersuchen",
-    steps: [
-      "Gattung, Standort, Entstehungszeit und Material bestimmen.",
-      "Aufbau, Größe, Formensprache (z. B. Säulen) und Symbole genau beschreiben.",
-      "Auftraggeber und Zweck in Religion, Alltag oder Politik klären.",
-      "Rückschlüsse auf Technik, Gesellschaftsordnung und Werte ziehen.",
-    ],
-  },
-  {
-    title: "3. Verfassungsschaubild lesen",
-    steps: [
-      "Thema und Staat/Epoche an der Überschrift festmachen.",
-      "Alle Organe, Ämter und Gruppen sowie ihre Besetzung (Wahl, Los, Erbe) ablesen.",
-      "Pfeile für Kontrolle, Mitwirkung oder Gesetzgebung verfolgen.",
-      "Prüfen, welche Bevölkerungsgruppen beteiligt oder ausgeschlossen sind.",
-    ],
-  },
-  {
-    title: "4. Herrscherbildnis auswerten",
-    steps: [
-      "Dargestellte Person, Entstehungszeit und Auftraggeber klären.",
-      "Körperhaltung, Kleidung und Gesichtsausdruck (Ideal vs. Alltag) beschreiben.",
-      "Herrschaftszeichen (Krone, Bart, Zepter, Inschrift) deuten.",
-      "Politische Aussageabsicht gegenüber Untertanen oder Rivalen beurteilen.",
-    ],
-  },
+	{
+		title: "1. Geschichtskarte erschließen",
+		steps: [
+			"Thema, Raum und Zeitraum der Karte nennen.",
+			"Farben, Flächen, Linien und Pfeile mithilfe der Legende entschlüsseln.",
+			"Einfluss von Flüssen, Meeren und Gebirgen auf Siedlung oder Macht deuten.",
+			"Unterschied zwischen historischen Räumen und heutigen Staatsgrenzen beachten.",
+		],
+	},
+	{
+		title: "2. Bau- und Kunstwerk untersuchen",
+		steps: [
+			"Gattung, Standort, Entstehungszeit und Material bestimmen.",
+			"Aufbau, Größe, Formensprache (z. B. Säulen) und Symbole genau beschreiben.",
+			"Auftraggeber und Zweck in Religion, Alltag oder Politik klären.",
+			"Rückschlüsse auf Technik, Gesellschaftsordnung und Werte ziehen.",
+		],
+	},
+	{
+		title: "3. Verfassungsschaubild lesen",
+		steps: [
+			"Thema und Staat/Epoche an der Überschrift festmachen.",
+			"Alle Organe, Ämter und Gruppen sowie ihre Besetzung (Wahl, Los, Erbe) ablesen.",
+			"Pfeile für Kontrolle, Mitwirkung oder Gesetzgebung verfolgen.",
+			"Prüfen, welche Bevölkerungsgruppen beteiligt oder ausgeschlossen sind.",
+		],
+	},
+	{
+		title: "4. Herrscherbildnis auswerten",
+		steps: [
+			"Dargestellte Person, Entstehungszeit und Auftraggeber klären.",
+			"Körperhaltung, Kleidung und Gesichtsausdruck (Ideal vs. Alltag) beschreiben.",
+			"Herrschaftszeichen (Krone, Bart, Zepter, Inschrift) deuten.",
+			"Politische Aussageabsicht gegenüber Untertanen oder Rivalen beurteilen.",
+		],
+	},
 ];
 
-function pageUrl(fragment = ""): string {
-  const params = new URLSearchParams(location.search);
-  params.delete("lesson");
-  params.delete("level");
-  const search = params.toString();
-  return `${location.pathname}${search ? `?${search}` : ""}${fragment}`;
+const IMPORTANT_DATES: Array<{
+	year: number;
+	label: string;
+	lessonId: string;
+	text: string;
+}> = [
+	{
+		year: -3000,
+		label: "ab ca. 3000 v. Chr. · Hochkultur in Ägypten",
+		lessonId: "gg6-merkmale-hochkultur",
+		text: "Hieroglyphen, Bewässerung, Staat und Großbauten am Nil.",
+	},
+	{
+		year: -1479,
+		label: "ca. 1479–1458 v. Chr. · Hatschepsut",
+		lessonId: "gg6-hatschepsut-herrscherin",
+		text: "Pharaonin zwischen traditionellen Königssymbolen und eigenem Spielraum.",
+	},
+	{
+		year: -776,
+		label: "776 v. Chr. · Erste Olympische Spiele",
+		lessonId: "gg6-kultur-olympia-theater",
+		text: "Heiliger Gottesfriede und gemeinsamer Kulturraum der griechischen Poleis.",
+	},
+	{
+		year: -753,
+		label: "753 v. Chr. · Mythische Gründung Roms",
+		lessonId: "gg6-rom-gruendung-mythos",
+		text: "Sage von Romulus und Remus gegenüber frühen Hügeldörfern an der Tiberfurt.",
+	},
+	{
+		year: -508,
+		label: "508/507 v. Chr. · Reformen des Kleisthenes",
+		lessonId: "gg6-weg-zur-demokratie-solon",
+		text: "Neue Bezirke, Rat der 500 und Scherbengericht (Ostrakismos) in Athen.",
+	},
+	{
+		year: -480,
+		label: "480 v. Chr. · Seeschlacht bei Salamis",
+		lessonId: "gg6-perserkriege-demokratie",
+		text: "Sieg der Trieren-Flotte stärkt das Gewicht der Ruderer (Theten) in Athen.",
+	},
+	{
+		year: -450,
+		label: "5. Jh. v. Chr. · Blütezeit Athens",
+		lessonId: "gg6-attische-demokratie-perikles",
+		text: "Attische Demokratie mit Volksversammlung, Los und Tagegeldern – ohne Frauen, Metöken und Sklaven.",
+	},
+	{
+		year: -336,
+		label: "336–323 v. Chr. · Alexander der Große",
+		lessonId: "gg6-alexander-weltreich",
+		text: "Feldzug bis an den Indus, Hellenismus und Zerfall nach frühem Tod.",
+	},
+	{
+		year: -27,
+		label: "27 v. Chr. · Prinzipat des Augustus",
+		lessonId: "gg6-caesar-augustus-prinzipat",
+		text: "Übergang von der Römischen Republik zur Kaiserzeit um Christi Geburt.",
+	},
+	{
+		year: 70,
+		label: "70 n. Chr. · Tempelzerstörung in Jerusalem",
+		lessonId: "gg6-juden-im-reich-diaspora",
+		text: "Jüdische Diaspora rund um das Mittelmeer, zusammengehalten durch Synagoge und Tora.",
+	},
+	{
+		year: 179,
+		label: "179 n. Chr. · Castra Regina (Regensburg)",
+		lessonId: "gg6-provinzen-bayern-limes",
+		text: "Römisches Legionslager in Raetien; Romanisierung und Limes in Bayern.",
+	},
+	{
+		year: 313,
+		label: "313 n. Chr. · Mailänder Vereinbarung",
+		lessonId: "gg6-christen-staatsreligion",
+		text: "Kaiser Konstantin beendet die Christenverfolgungen; 380/391 Staatsreligion.",
+	},
+	{
+		year: 476,
+		label: "476 n. Chr. · Ende des Weströmischen Reichs",
+		lessonId: "gg6-voelkerwanderung-zerfall",
+		text: "Absetzung des letzten weströmischen Kaisers; Ostrom (Byzanz) besteht fort.",
+	},
+	{
+		year: 500,
+		label: "um 500 n. Chr. · Reichsbildung der Franken",
+		lessonId: "gg6-frankenreich-traditionen",
+		text: "Verbindung von germanischer, römischer und christlicher Tradition.",
+	},
+	{
+		year: 632,
+		label: "ab 632 n. Chr. · Ausbreitung des Islam",
+		lessonId: "gg6-ausbreitung-islam-dreiteilung",
+		text: "Dreiteilung der Mittelmeerwelt in Frankenreich, Byzanz und islamische Welt.",
+	},
+	{
+		year: 800,
+		label: "800 n. Chr. · Kaiserkrönung Karls des Großen",
+		lessonId: "gg6-karl-der-grosse-kaisertum",
+		text: "Mittelalterliches Kaisertum und Reisekönigtum über Pfalzen wie Aachen.",
+	},
+];
+
+function element<T extends Element = HTMLElement>(selector: string): T {
+	const found = document.querySelector<T>(selector);
+	if (!found) throw new Error(`Missing page element: ${selector}`);
+	return found;
+}
+const main = element<HTMLElement>("#main");
+const dialog = element<HTMLDialogElement>("#dialog");
+let progress = loadProgress();
+let baseline = structuredClone(progress);
+let view: "path" | "lesson" | "reference" = "path";
+let routeNotice = "";
+/** The lesson the learner has just come back from, shown once on the dig. */
+let arrival: Lesson | undefined;
+/** The layer whose lessons the start page lists. */
+let openStop = "";
+/** A step named in the address, used once when the lesson opens. */
+let wantedStep: string | null = null;
+
+/** A lesson starts with its card at the top edge, so the first step fits. */
+function toTop(): void {
+	const card = view === "lesson" ? main.querySelector(".studio") : null;
+	const top = card ? card.getBoundingClientRect().top + scrollY - 4 : 0;
+	window.scrollTo({ top, behavior: "instant" });
 }
 
-function switchView(next: typeof view): void {
-  view = next;
-  const fragment =
-    next === "lesson"
-      ? `#lesson=${progress.activeLessonId}&level=${progress.level}`
-      : next === "reference"
-        ? "#view=reference"
-        : "";
-  history.pushState(null, "", pageUrl(fragment));
-  render();
-  window.scrollTo({ top: 0, behavior: "instant" });
-  main.focus({ preventScroll: true });
+function stats(): void {
+	const count = completion(progress);
+	element("#progress-strip").innerHTML =
+		`<label for="path-progress">${count.completed} von ${count.total} Lektionen geschafft</label><progress id="path-progress" value="${count.completed}" max="${count.total}">${count.percent}%</progress>`;
 }
-
-async function persist(): Promise<void> {
-  const active = progress;
-  const saved = await saveProgress(active);
-  if (active !== progress) return;
-  if (!saved) {
-    document.getElementById("storage-note")!.textContent =
-      "Speichern ist in diesem Browser gerade nicht möglich. Dein Fortschritt bleibt nur bis zum Schließen der Seite erhalten.";
-    if (!storageWarningShown)
-      showToast(
-        "Fortschritt kann gerade nur für diese Sitzung behalten werden.",
-        "warning",
-      );
-    storageWarningShown = true;
-  }
-  if (view === "path") render();
-  const draft = main.querySelector<HTMLTextAreaElement>("#draft");
-  if (view === "lesson" && draft) {
-    const key = writingKey(progress.activeLessonId, progress.level);
-    const current = progress.drafts[key] ?? "";
-    if (draft.value !== current) {
-      draft.value = current;
-      comparisons.delete(key);
-      rubricChecks.delete(key);
-      main.querySelector(".model-answer")?.remove();
-      (main.querySelector("#compare") as HTMLButtonElement).disabled =
-        !canReviewDraft(current);
-      main.querySelector("#draft-note")!.textContent =
-        "Der Entwurf wurde in einem anderen Tab geändert. Bitte erneut vergleichen.";
-    }
-    main.querySelector("#writing-done")!.textContent =
-      progress.writingDone.includes(key) ? "✓ Selbst eingeschätzt" : "";
-    main.querySelector("#aside-writing")!.textContent =
-      progress.writingDone.includes(writingKey(progress.activeLessonId, 1))
-        ? "✓ Level 1 selbst eingeschätzt"
-        : "○ Level 1 selbst eingeschätzt";
-  }
-  const stats = completion(progress);
-  document.getElementById("progress-label")!.textContent =
-    `${stats.completed} / ${stats.total} Lektionen`;
-  (document.getElementById("progress") as HTMLProgressElement).value =
-    stats.percent;
+function lessonProgressSignature(lesson: Lesson | undefined): string {
+	if (!lesson) return "";
+	return JSON.stringify({
+		resetAt: progress.resetAt,
+		stars: starsOf(progress, lesson),
+		goals: progress.goals.filter((g) => g.startsWith(`${lesson.id}:`)),
+		solved: progress.solved.filter((s) => s.startsWith(`${lesson.id}:`)),
+		quiz: progress.quizDone.includes(lesson.id),
+		workshop: progress.workshopDone.includes(lesson.id),
+	});
 }
-
-function openLesson(id: string): void {
-  const lesson = findLesson(id);
-  if (!lesson) return;
-  progress.activeLessonId = id;
-  view = "lesson";
-  history.pushState(null, "", `#lesson=${encodeURIComponent(id)}`);
-  void persist();
-  render();
-  window.scrollTo({ top: 0, behavior: "instant" });
-  main.focus({ preventScroll: true });
+function refreshLessonStars(): void {
+	if (view !== "lesson") return;
+	const lesson = findLesson(progress.activeLessonId);
+	const starBox = main.querySelector("#stars");
+	if (lesson && starBox) starBox.innerHTML = starsHtml(starsOf(progress, lesson));
 }
-
-function status(lesson: Lesson): string {
-  if (isComplete(progress, lesson.id)) return "Abgeschlossen";
-  if (
-    progress.quizDone.includes(lesson.id) ||
-    progress.workshopDone.includes(lesson.id) ||
-    progress.drafts[writingKey(lesson.id, 1)]
-  )
-    return "Begonnen";
-  return "Starten";
+function persist(): void {
+	void saveProgress(progress, baseline, (saved) => {
+		baseline = structuredClone(saved);
+	}).then((saved) => {
+		element<HTMLElement>("#storage-warning").hidden = saved;
+		syncSavedState();
+		refreshLessonStars();
+		stats();
+	});
+	stats();
 }
-
-function renderPath(): string {
-  const stats = completion(progress);
-  const labCount = LESSONS.filter((lesson) => lesson.lab).length;
-  const figCount = Object.keys(FIGURES).length;
-  return `<section class="hero"><div><span class="eyebrow">GYMNASIUM · JAHRGANGSSTUFE 6 · GESCHICHTE</span><h1>Erkunden.<br>Hinterfragen.<br>Einordnen.</h1><p>Von den Jägern und Sammlern der Altsteinzeit über das Alte Ägypten, die griechische Polis und Demokratie, das Imperium Romanum in Europa und Bayern bis zu Karl dem Großen und dem Leben in der Familie: Arbeite mit interaktiven Geschichtskarten, Querschnitten, Modellen und Kriterienkatalogen.</p><button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button><div class="hero-strip" aria-hidden="true">${STAGES.map((stage) => `<span data-lb="${stage.lb}">${stage.icon} ${esc(stage.shortTitle)}</span>`).join("")}</div></div><aside class="hero-note"><span class="eyebrow">SO LERNST DU HIER</span><strong>Verstehen → Prüfen → Urteilen</strong><p>${LESSONS.length} Lektionen in ${STAGES.length} Lernbereichen<br>${labCount} interaktive Modelle & Geschichtskarten · ${figCount} Zeichnungen & Karten</p><p class="small">Eine Lektion ist geschafft, wenn du den Schnellcheck richtig hast, die Werkstatt löst und deine eigene Antwort auf Level 1 mit der Musterantwort vergleichst. Level 2 fordert ein eigenes Transfer- oder Werturteil.</p></aside></section>
-  <figure class="hero-visual">${heroPanorama()}<figcaption><strong>Zeitreise der 6. Klasse</strong> · Von der Altsteinzeit über Ägypten, Athen und Rom (Limes in Bayern) bis zum Frankenreich unter Karl dem Großen (800).</figcaption></figure>
-  <div class="path-heading"><div><h2>Dein Lernpfad</h2><p>Alle sieben Lernbereiche sind frei zugänglich – du kannst auch jederzeit über „Nachschlagen“ die Gesamt-Zeitleiste öffnen.</p></div></div>
-  <div class="stages">${STAGES.map((stage) => {
-      const lessons = LESSONS.filter((lesson) => lesson.lb === stage.lb);
-      const complete = lessons.filter((lesson) =>
-        isComplete(progress, lesson.id),
-      ).length;
-      return `<section class="stage" data-lb="${stage.lb}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${stage.icon}</span><div><span class="eyebrow">${esc(stage.code)} · ${esc(stage.hours)}</span><h3>${esc(stage.title)}</h3></div><span class="stage-count">${complete} / ${lessons.length}</span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? "✓" : "·"}</span><span><strong>${esc(lesson.title)}${lesson.lab ? '<span class="lab-badge">Interaktiv</span>' : ""}</strong><small>${esc(lesson.period)}</small></span><span class="lesson-status">${status(lesson)}</span></button></li>`).join("")}</ol></section>`;
-    })
-    .join(
-      "",
-    )}</div><aside class="notice"><strong>Unterricht, Geschichtsbuch und Exkursion ergänzen die App</strong><p>Die App bereitet Methoden und Zusammenhänge Schritt für Schritt vor. Das Nachschlagen im eigenen gedruckten Schulgeschichtsbuch, Exkursionen zu Römermuseen oder an den Limes in Bayern sowie freie Präsentationen und Diskussionen in der Klasse gehören in den Unterricht.</p><a href="${CURRICULUM_URL}" target="_blank" rel="noopener">Zum offiziellen Lehrplan</a></aside><button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>`;
+/** Update a draft without replacing an open form. */
+function syncSavedState(): void {
+	const draft = main.querySelector<HTMLTextAreaElement>("#draft");
+	if (view !== "lesson" || !draft) return;
+	const saved = progress.drafts[draft.dataset.key ?? ""] ?? "";
+	if (draft.value === saved) return;
+	draft.value = saved;
+	element<HTMLButtonElement>("#compare").disabled = !canReview(saved);
+	element("#comparison").innerHTML = "";
+	element("#writing-status").textContent =
+		"Der Entwurf wurde in einem anderen Tab geändert. Bitte erneut vergleichen.";
 }
+const pageUrl = (): string =>
+	trainingBaseUrl(location.pathname, location.search);
 
-function renderWorkshop(lesson: Lesson): string {
-  const work = lesson.workshop;
-  let order = orders.get(lesson.id);
-  if (!order) {
-    order = initialOrder(work, lesson.id);
-    orders.set(lesson.id, order);
-  }
-  const answer =
-    work.kind === "timeline"
-      ? order
-      : (assignments.get(lesson.id) ?? work.entries.map(() => -1));
-  const feedback = workshopFeedback.has(lesson.id);
-  return `<section class="panel workshop" aria-labelledby="workshop-heading"><div class="panel-heading"><span class="eyebrow">02 · WERKSTATT</span><span class="done-mark">${progress.workshopDone.includes(lesson.id) ? "✓ Einmal gelöst" : ""}</span></div><h2 id="workshop-heading">${esc(work.title)}</h2><p>${esc(work.instruction)}</p>
-  ${work.material ? `<div class="document"><span class="small">${esc(work.materialLabel ?? "Darstellungstext für diese Übung")}</span><p>${esc(work.material)}</p></div>` : ""}
-  ${work.dataTable ? `<div class="document"><table class="data-table"><caption>${esc(work.dataTable.title)}</caption><thead><tr><th scope="col">Messung</th><th scope="col">${esc(work.dataTable.unit)}</th></tr></thead><tbody>${work.dataTable.rows.map((row) => `<tr><th scope="row">${esc(row.label)}</th><td>${esc(fmtDe(row.value))}</td></tr>`).join("")}</tbody></table><p class="small">${esc(work.dataTable.note)}</p></div>` : ""}
-  ${work.kind === "timeline" ? `<ol class="timeline">${order.map((entryIndex, position) => `<li><span class="position">${position + 1}</span><span class="event-text">${esc(work.entries[entryIndex].text)}</span><div class="move-buttons"><button type="button" data-move="${position}" data-delta="-1" aria-label="${esc(work.entries[entryIndex].text)} nach oben" ${position === 0 ? "disabled" : ""}>↑</button><button type="button" data-move="${position}" data-delta="1" aria-label="${esc(work.entries[entryIndex].text)} nach unten" ${position === order.length - 1 ? "disabled" : ""}>↓</button></div></li>`).join("")}</ol>` : work.categories.length <= 4 ? `<div class="classification">${work.entries.map((entry, index) => `<div class="entry" role="group" aria-label="${esc(entry.text)}"><span>${esc(entry.text)}</span><div class="chip-row">${work.categories.map((category, value) => `<button type="button" class="chip cat-${value}" data-assign="${index}" data-value="${value}" aria-pressed="${answer[index] === value}">${esc(category)}</button>`).join("")}</div></div>`).join("")}</div>` : `<div class="classification">${work.entries.map((entry, index) => `<label><span>${esc(entry.text)}</span><select data-assign="${index}"><option value="-1">Bitte zuordnen</option>${work.categories.map((category, value) => `<option value="${value}" ${answer[index] === value ? "selected" : ""}>${esc(category)}</option>`).join("")}</select></label>`).join("")}</div>`}
-  <button type="button" id="check-workshop" class="button secondary">Zuordnung prüfen</button>
-  ${feedback ? renderWorkshopFeedback(work, answer) : ""}</section>`;
-}
-
-function renderWriting(lesson: Lesson): string {
-  const key = writingKey(lesson.id, progress.level);
-  const task = lesson.tasks[progress.level];
-  const draft = progress.drafts[key] ?? "";
-  const comparing = comparisons.get(key) === draft;
-  const checks = rubricChecks.get(key) ?? [false, false, false];
-  return `<section class="panel writing" aria-labelledby="writing-heading"><div class="panel-heading"><span class="eyebrow">03 · SELBST BEGRÜNDEN</span><span class="done-mark" id="writing-done">${progress.writingDone.includes(key) ? "✓ Selbst eingeschätzt" : ""}</span></div><h2 id="writing-heading">${progress.level === 1 ? "Mit Leitfragen arbeiten" : "Auf einen neuen Fall übertragen oder urteilen"}</h2><p class="task-prompt">${esc(task.prompt)}</p>
-  ${progress.level === 1 ? `<details><summary>Leitfragen anzeigen</summary><ul>${task.hints.map((hint) => `<li>${esc(hint)}</li>`).join("")}</ul></details>` : `<p class="small">Formuliere erst deinen eigenen Gedankengang. Die Vergleichsantwort folgt danach.</p>`}
-  <label class="answer-label" for="draft">Deine Antwort</label><textarea id="draft" rows="5" maxlength="8000" placeholder="Schreibe zwei bis vier begründete Sätze …">${esc(draft)}</textarea><p class="small">Dein Text bleibt in diesem Browser. Er wird nicht automatisch bewertet.</p><button type="button" id="compare" class="button secondary" ${canReviewDraft(draft) ? "" : "disabled"}>Mit einer möglichen Antwort vergleichen</button><span class="small" id="draft-note">${canReviewDraft(draft) ? "" : "Schreibe zunächst mindestens 20 Zeichen."}</span>
-  ${comparing ? `<div class="model-answer"><h3>Eine mögliche Antwort</h3><p>${esc(task.model)}</p><p>Andere Formulierungen und begründete Urteile sind möglich. Vergleiche deinen Text anhand dieser Kriterien:</p><div class="rubric">${task.criteria.map((criterion, i) => `<label><input type="checkbox" data-rubric="${i}" ${checks[i] ? "checked" : ""}>${esc(criterion)}</label>`).join("")}</div><div class="self-actions"><button type="button" class="button accent" id="accept-writing" ${canAcceptSelfAssessment(draft, checks) ? "" : "disabled"}>Meine Antwort erfüllt die Kriterien</button><button type="button" class="text-button" id="revise-writing">Ich überarbeite noch</button></div><p class="small">Diese Einschätzung gibst du selbst ab. Sie ist keine automatische Prüfung und verändert keine ZAM-Karten.</p></div>` : ""}</section>`;
-}
-
-function renderKriterien(k: CriteriaCatalog): string {
-  return `<aside class="kriterien-box" aria-label="${esc(k.title)}"><strong>${esc(k.title)}</strong><ol>${k.steps.map((step) => `<li>${esc(step)}</li>`).join("")}</ol></aside>`;
-}
-
-function renderLesson(): string {
-  const lesson = findLesson(progress.activeLessonId)!;
-  const stage = STAGES.find((entry) => entry.lb === lesson.lb)!;
-  const options = shuffle([0, 1, 2], `${lesson.id}:quiz`);
-  const labels = [lesson.quiz.answer, ...lesson.quiz.wrong];
-  const selected = quizSelections.get(lesson.id);
-  const visible = LESSONS;
-  const index = visible.indexOf(lesson);
-  return `<article lang="de" data-lb="${lesson.lb}"><div class="lesson-top"><button type="button" class="text-button" data-view="path">← Zum Lernpfad</button><label class="level-select">Arbeitsweise <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · mit Leitfragen</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · Transfer</option></select></label></div>
-  <header class="lesson-heading"><span class="eyebrow">${stage.icon} ${esc(stage.code)} · ${esc(stage.shortTitle)}</span><h1>${esc(lesson.title)}</h1><p class="period">${esc(lesson.period)}</p><p class="intro">${esc(lesson.intro)}</p>${lesson.review ? `<p class="review-note">↺ ${esc(lesson.review)}</p>` : ""}${lesson.grundwissen?.length ? `<div class="grundwissen-tags" aria-label="Grundlegende Daten und Begriffe">${lesson.grundwissen.map((tag) => `<span class="grundwissen-tag">${esc(tag)}</span>`).join("")}</div>` : ""}</header>
-  <div class="lesson-columns"><div class="lesson-content"><section class="panel reading"><span class="eyebrow">01 · VERSTEHEN</span><p>${esc(lesson.paragraphs[0])}</p>${lesson.lab ? renderLab(lesson.lab, labStateFor(lesson.id, lesson.lab)) : ""}${lesson.figures.map(renderFigure).join("")}${lesson.kriterien ? renderKriterien(lesson.kriterien) : ""}${lesson.sourceExcerpt ? `<blockquote class="source-excerpt"><span class="eyebrow">QUELLENAUSZUG · ${esc(lesson.sourceExcerpt.label)}</span><p>„${esc(lesson.sourceExcerpt.quote)}“</p><footer>— ${esc(lesson.sourceExcerpt.attribution)}</footer></blockquote>` : ""}${lesson.paragraphs
-    .slice(1)
-    .map((paragraph) => `<p>${esc(paragraph)}</p>`)
-    .join("")}<p class="takeaway"><strong>Merke</strong>${esc(lesson.takeaway)}</p></section>
-  <section class="panel quiz"><div class="panel-heading"><h2>Schnellcheck</h2><span class="done-mark">${progress.quizDone.includes(lesson.id) ? "✓ Einmal richtig" : ""}</span></div><p>${esc(lesson.quiz.question)}</p><div class="quiz-options">${options.map((i) => `<button type="button" data-choice="${i}" class="quiz-choice ${selected === i ? "selected" : ""}" aria-pressed="${selected === i}">${esc(labels[i])}</button>`).join("")}</div>${renderQuizFeedback(lesson.quiz, selected)}</section>
-  ${renderWorkshop(lesson)}${renderWriting(lesson)}</div><aside class="lesson-aside"><section class="aside-card"><h2>Dein Lernschritt</h2><ul class="checklist"><li>${progress.quizDone.includes(lesson.id) ? "✓" : "○"} Schnellcheck</li><li>${progress.workshopDone.includes(lesson.id) ? "✓" : "○"} Werkstatt gelöst</li><li id="aside-writing">${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "✓" : "○"} Level 1 selbst eingeschätzt</li></ul><p class="small">Level 2 ist eine zusätzliche Vertiefung. Der Kernfortschritt zählt Level 1.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
-    .map((id) => SOURCES.find((source) => source.id === id)!)
-    .map(
-      (source) =>
-        `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)} ↗</a></li>`,
-    )
-    .join(
-      "",
-    )}</ul><p class="small">Die Erklärungen und Übungssätze sind eigens verfasste Darstellungen. Originalquellen werden gesondert eingeordnet.</p></section><section class="aside-card"><h2>Damit es bleibt</h2><p class="small">ZAM hält das Wissen mit kurzen Wiederholungen fest. Jede Karte führt hierher zurück.</p><button type="button" class="button secondary" data-zam>In ZAM festigen</button></section></aside></div>
-  <nav class="lesson-navigation" aria-label="Lektionen">${index > 0 ? `<button type="button" data-open="${visible[index - 1].id}" class="button secondary">← Vorherige Lektion</button>` : "<span></span>"}${index >= 0 && index < visible.length - 1 ? `<button type="button" data-open="${visible[index + 1].id}" class="button accent">Nächste Lektion →</button>` : `<button type="button" data-view="path" class="button accent">Zum Lernpfad</button>`}</nav></article>`;
-}
-
-function renderReference(): string {
-  return `<section class="reference"><span class="eyebrow">NACHSCHLAGEN</span><h1>Orientierung behalten</h1><p>Die Gesamt-Zeitleiste, vier Kriterienkataloge und alle Merksätze auf einen Blick. Für interaktive Karten und Übungen öffnest du die passende Lektion.</p>
-  <section class="panel"><h2>Gesamt-Zeitleiste: Grundlegende Daten</h2><figure class="lesson-figure">${gesamtZeitleiste()}<figcaption><strong>Zeitreise</strong> · Von ca. 10 000 v. Chr. bis zur Kaiserkrönung Karls des Großen 800.</figcaption></figure></section>
-  <section class="panel"><h2>Vier Methoden-Kriterienkataloge</h2><div class="ref-kriterien">${REFERENCE_KRITERIEN.map((cat) => `<section><h3>${esc(cat.title)}</h3><ol>${cat.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol></section>`).join("")}</div></section>
-  ${STAGES.map(
-    (stage) =>
-      `<section class="panel" data-lb="${stage.lb}"><h2>${stage.icon} ${esc(stage.code)} · ${esc(stage.title)}</h2><dl>${LESSONS.filter(
-        (lesson) => lesson.lb === stage.lb,
-      )
-        .map(
-          (lesson) =>
-            `<dt><button type="button" data-open="${lesson.id}" class="text-button">${esc(lesson.title)}</button></dt><dd>${esc(lesson.takeaway)}</dd>`,
-        )
-        .join("")}</dl></section>`,
-  ).join(
-    "",
-  )}<section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich und Quellenprüfung: 18. November 2026. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung; alle Karten und Grafiken sind in der App gespeichert.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section></section>`;
+function navigate(id?: string): void {
+	routeNotice = "";
+	const lesson = id ? findLesson(id) : undefined;
+	if (lesson) {
+		progress.activeLessonId = lesson.id;
+		openStop = String(lesson.lb);
+		view = "lesson";
+	} else view = id === "reference" ? "reference" : "path";
+	const hash =
+		view === "lesson"
+			? `#lesson=${id}`
+			: view === "reference"
+				? "#view=reference"
+				: "";
+	history.replaceState(null, "", `${pageUrl()}${hash}`);
+	persist();
+	render();
+	main.focus({ preventScroll: true });
+	toTop();
 }
 
 function render(): void {
-  main.innerHTML =
-    view === "path"
-      ? renderPath()
-      : view === "lesson"
-        ? renderLesson()
-        : renderReference();
-  document
-    .querySelectorAll<HTMLButtonElement>("header nav [data-view]")
-    .forEach((button) => {
-      button.setAttribute(
-        "aria-current",
-        button.dataset.view === view ? "page" : "false",
-      );
-    });
-  main.querySelectorAll<HTMLButtonElement>("[data-open]").forEach((button) => {
-    button.addEventListener("click", () => openLesson(button.dataset.open!));
-  });
-  main.querySelectorAll<HTMLButtonElement>("[data-view]").forEach((button) => {
-    button.addEventListener("click", () => {
-      switchView(button.dataset.view as typeof view);
-    });
-  });
-  main.querySelector("#reset")?.addEventListener("click", showReset);
-  if (view === "lesson") bindLesson(findLesson(progress.activeLessonId)!);
+	document
+		.querySelectorAll<HTMLButtonElement>("[data-view]")
+		.forEach((button) => {
+			if (
+				button.dataset.view === view ||
+				(view === "lesson" && button.dataset.view === "path")
+			)
+				button.setAttribute("aria-current", "page");
+			else button.removeAttribute("aria-current");
+		});
+	const lesson = findLesson(progress.activeLessonId);
+	main.dataset.stage = view === "lesson" && lesson ? String(lesson.lb) : "";
+	if (view === "lesson" && lesson) renderLesson(lesson);
+	else if (view === "reference") renderReference();
+	else renderPath();
+	stats();
+	main
+		.querySelectorAll<HTMLButtonElement>("[data-lesson]")
+		.forEach(
+			(button) =>
+				void button.addEventListener("click", () =>
+					navigate(button.dataset.lesson),
+				),
+		);
+	main.querySelector("#back")?.addEventListener("click", () => navigate());
 }
 
-function bindLesson(lesson: Lesson): void {
-  const labHost = main.querySelector<HTMLElement>("[data-lab]");
-  if (lesson.lab && labHost) mountLab(labHost, lesson.lab, labStateFor(lesson.id, lesson.lab));
-  const level = progress.level;
-  const key = writingKey(lesson.id, level);
-  const work = lesson.workshop;
-  main.querySelector("#level")?.addEventListener("change", (event) => {
-    progress.level = Number((event.target as HTMLSelectElement).value) as Level;
-    history.replaceState(
-      null,
-      "",
-      pageUrl(`#lesson=${lesson.id}&level=${progress.level}`),
-    );
-    void persist();
-    render();
-    main
-      .querySelector<HTMLSelectElement>("#level")
-      ?.focus({ preventScroll: true });
-  });
-  main
-    .querySelectorAll<HTMLButtonElement>("[data-choice]")
-    .forEach((button) => {
-      button.addEventListener("click", () => {
-        const choice = Number(button.dataset.choice);
-        quizSelections.set(lesson.id, choice);
-        if (choice === 0) recordQuizAnswer(progress, lesson.id, true);
-        void persist();
-        render();
-        main
-          .querySelector<HTMLButtonElement>(`[data-choice="${choice}"]`)
-          ?.focus({ preventScroll: true });
-      });
-    });
-  main.querySelectorAll<HTMLButtonElement>("[data-move]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const index = Number(button.dataset.move),
-        delta = Number(button.dataset.delta) as -1 | 1;
-      orders.set(lesson.id, moveEntry(orders.get(lesson.id)!, index, delta));
-      workshopFeedback.delete(lesson.id);
-      render();
-      main
-        .querySelector<HTMLButtonElement>(
-          `[data-move="${index + delta}"][data-delta="${-delta}"]`,
-        )
-        ?.focus({ preventScroll: true });
-    });
-  });
-  main
-    .querySelectorAll<HTMLButtonElement>("button[data-assign]")
-    .forEach((chip) => {
-      chip.addEventListener("click", () => {
-        const answer = assignments.get(lesson.id) ?? work.entries.map(() => -1);
-        const entry = Number(chip.dataset.assign);
-        answer[entry] = Number(chip.dataset.value);
-        assignments.set(lesson.id, answer);
-        workshopFeedback.delete(lesson.id);
-        render();
-        main
-          .querySelector<HTMLButtonElement>(
-            `button[data-assign="${entry}"][data-value="${chip.dataset.value}"]`,
-          )
-          ?.focus({ preventScroll: true });
-      });
-    });
-  main
-    .querySelectorAll<HTMLSelectElement>("select[data-assign]")
-    .forEach((select) => {
-      select.addEventListener("change", () => {
-        const answer = assignments.get(lesson.id) ?? work.entries.map(() => -1);
-        answer[Number(select.dataset.assign)] = Number(select.value);
-        assignments.set(lesson.id, answer);
-        workshopFeedback.delete(lesson.id);
-        main.querySelector(".workshop .feedback")?.remove();
-      });
-    });
-  main.querySelector("#check-workshop")?.addEventListener("click", () => {
-    const answer =
-      work.kind === "timeline"
-        ? orders.get(lesson.id)!
-        : (assignments.get(lesson.id) ?? []);
-    if (checkWorkshop(work, answer).every(Boolean))
-      recordWorkshopAnswer(progress, lesson.id, true);
-    workshopFeedback.add(lesson.id);
-    void persist();
-    render();
-  });
-  main.querySelector("#draft")?.addEventListener("input", (event) => {
-    const text = (event.target as HTMLTextAreaElement).value;
-    updateDraft(progress, lesson.id, level, text);
-    rubricChecks.delete(key);
-    comparisons.delete(key);
-    main.querySelector(".model-answer")?.remove();
-    (main.querySelector("#compare") as HTMLButtonElement).disabled =
-      !canReviewDraft(text);
-    main.querySelector("#draft-note")!.textContent = canReviewDraft(text)
-      ? ""
-      : "Schreibe zunächst mindestens 20 Zeichen.";
-    main.querySelector("#writing-done")!.textContent = "";
-    if (progress.level === 1)
-      main.querySelector("#aside-writing")!.textContent =
-        "○ Level 1 selbst eingeschätzt";
-    void persist();
-  });
-  main.querySelector("#compare")?.addEventListener("click", () => {
-    if (!canReviewDraft(progress.drafts[key] ?? "")) return;
-    comparisons.set(key, progress.drafts[key] ?? "");
-    render();
-    main.querySelector(".model-answer")?.scrollIntoView({
-      block: "nearest",
-      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "instant"
-        : "smooth",
-    });
-  });
-  main
-    .querySelectorAll<HTMLInputElement>("[data-rubric]")
-    .forEach((checkbox) => {
-      checkbox.addEventListener("change", () => {
-        const checks = rubricChecks.get(key) ?? [false, false, false];
-        checks[Number(checkbox.dataset.rubric)] = checkbox.checked;
-        rubricChecks.set(key, checks);
-        (main.querySelector("#accept-writing") as HTMLButtonElement).disabled =
-          !canAcceptSelfAssessment(progress.drafts[key] ?? "", checks);
-      });
-    });
-  main.querySelector("#accept-writing")?.addEventListener("click", () => {
-    if (
-      !comparisons.has(key) ||
-      !canAcceptSelfAssessment(
-        progress.drafts[key] ?? "",
-        rubricChecks.get(key) ?? [],
-      )
-    )
-      return;
-    if (
-      !confirmWriting(progress, lesson.id, level, comparisons.get(key) ?? "")
-    ) {
-      comparisons.delete(key);
-      rubricChecks.delete(key);
-      render();
-      showToast(
-        "Der Entwurf wurde geändert. Bitte erneut vergleichen.",
-        "info",
-      );
-      return;
-    }
-    void persist();
-    render();
-    showToast(
-      isComplete(progress, lesson.id)
-        ? "Lektion abgeschlossen. Du kannst weiterlernen oder Level 2 vertiefen."
-        : "Deine Selbsteinschätzung wurde gespeichert.",
-      "info",
-    );
-  });
-  main.querySelector("#revise-writing")?.addEventListener("click", () => {
-    comparisons.delete(key);
-    rubricChecks.delete(key);
-    invalidateWriting(progress, lesson.id, level);
-    void persist();
-    render();
-    main.querySelector<HTMLTextAreaElement>("#draft")?.focus();
-  });
-  main.querySelectorAll("[data-zam]").forEach((button) => {
-    button.addEventListener("click", showZam);
-  });
+function renderPath(): void {
+	const next = LESSONS.find((lesson) => !isComplete(progress, lesson.id));
+	main.innerHTML = `${digHtml({
+		stages: STAGES,
+		lessons: LESSONS,
+		done: (id) => isComplete(progress, id),
+		stars: (lesson) => starsHtml(starsOf(progress, lesson)),
+		next,
+		begun: hasBegun(progress),
+		arrival,
+		open: openStop || String(next?.lb ?? STAGES[0].lb),
+		notice: routeNotice
+			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
+			: "",
+	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Die App bewertet eigene Texte nicht. Die Arbeit am gedruckten Schulgeschichtsbuch, Exkursionen oder Filme zu den Römern in Bayern und ein eigenes Familienprojekt gehören zusätzlich in den Unterricht. Ein Fund im Museum zeigt bearbeitete Aufgaben, kein geprüftes Wissen. Teilen sich mehrere ein Benutzerkonto, löscht am Ende den Lernstand und die Texte: ganz unten auf der Seite.</p><button type="button" class="text-button" id="practice-info">Kriterienkataloge, Quellen und Praxis ansehen →</button></details>`;
+	bindDig(main, (stage) => {
+		openStop = stage;
+	});
+	arrival = undefined;
+	element("#continue").addEventListener("click", () =>
+		navigate(next?.id ?? LESSONS[0].id),
+	);
+	element("#practice-info").addEventListener("click", () =>
+		navigate("reference"),
+	);
 }
 
-function dialog(title: string, body: string): HTMLDialogElement {
-  document.querySelector("dialog")?.remove();
-  const element = document.createElement("dialog");
-  element.innerHTML = `<div class="dialog-heading"><h2>${esc(title)}</h2><button type="button" class="icon-button" data-close aria-label="Schließen">×</button></div>${body}`;
-  document.body.append(element);
-  element.querySelectorAll("[data-close]").forEach((button) => {
-    button.addEventListener("click", () => element.close());
-  });
-  element.addEventListener("close", () => element.remove(), { once: true });
-  element.showModal();
-  return element;
+/** Next to every text field: where the text stays, and who can see it. */
+const privacyNote = (): string =>
+	`<details class="privacy"><summary>Wo bleibt mein Text?</summary><p>Nur in diesem Browser. Hast du dein eigenes Benutzerkonto oder teilst du es mit anderen? Falls du es teilst, lösche am Ende den Lernstand und die Texte. Das geht ganz unten auf der Seite.</p></details>`;
+
+function renderLesson(lesson: Lesson): void {
+	const step = wantedStep;
+	wantedStep = null;
+	renderStudioLesson(
+		{
+			main,
+			progress: () => progress,
+			persist,
+			navigate,
+			privacyNote,
+			address: (open) =>
+				history.replaceState(
+					null,
+					"",
+					`${pageUrl()}#lesson=${lesson.id}&step=${open}`,
+				),
+			arrive: () => {
+				if (isComplete(progress, lesson.id)) arrival = lesson;
+				openStop = "";
+				navigate();
+			},
+		},
+		lesson,
+		studioLesson(lesson.id),
+		step,
+	);
 }
 
-function showZam(): void {
-  const request = zamEnrolRequest();
-  const element = dialog(
-    "Geschichte 6 mit ZAM behalten",
-    `<p>Hier erarbeitest du Zusammenhänge. ZAM erinnert dich später mit kurzen Fragen daran. Jede Karte führt zur passenden Lektion zurück. Die Zelle enthält ${LESSONS.length * 2} Karten, zwei zu jeder Lektion.</p><p>Die Karten bekommst du über den Academy-Katalog in ZAM Desktop. Suche unter „Aus der ZAM Academy“ nach „Geschichte 6 Gymnasium (ZAM Academy)“. Ist das Paket noch nicht gelistet, kannst du bis zur Veröffentlichung hier weiterlernen.</p><p>Du kannst deinem Agenten auch sagen:</p><div class="request"><code>${esc(request)}</code><button type="button" class="button secondary" id="copy">Kopieren</button></div><p class="small" id="copy-status" role="status">Dein App-Fortschritt und deine Texte werden dabei nicht übertragen.</p><button type="button" class="button accent" data-close>Weiterlernen</button>`,
-  );
-  element.querySelector("#copy")!.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(request);
-      element.querySelector("#copy-status")!.textContent = "Kopiert.";
-    } catch {
-      element.querySelector("#copy-status")!.textContent =
-        "Bitte markiere und kopiere den Satz selbst.";
-    }
-  });
+function renderReference(): void {
+	main.innerHTML = `<div class="reference"><button type="button" class="text-button" id="back">← Zurück zur Grabung</button>
+		<h1>Nachschlagen</h1>
+		<p class="intro">Hier findest du die vier Kriterienkataloge, wichtige Daten, Grundwissen und alle Merksätze.</p>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Beim Üben löst du den Schnellcheck und drei Aufgaben mit Tipp. Danach kommen zwei Bonusaufgaben: Sie sind schwerer und freiwillig.</p><p>In jeder Lektion kannst du drei Sterne sammeln: für die Werkstatt, für die Aufgaben und für den Bonus.</p><p>Sind die Werkstatt und die Aufgaben geschafft, kommt ein Fund in dein Museum. Den Bonus brauchst du dafür nicht.</p></section>
+		<section class="panel"><h2>Mit anderen und außerhalb der App</h2><ul>
+			<li>Schlag im gedruckten Schulgeschichtsbuch eine Doppelseite auf und trenne Quellen vom Darstellungstext.</li>
+			<li>Besucht ein Römermuseum, ein Limes-Kastell (z. B. Weißenburg) oder das römische Regensburg oder schaut dazu einen kurzen Film.</li>
+			<li>Frag in deiner Familie nach einem alten Foto oder Gegenstand und vergleiche das Familienleben früher und heute.</li>
+			<li>Spielt eine athenische Volksversammlung nach: Wer darf auf der Pnyx abstimmen, wer bleibt ausgeschlossen?</li>
+		</ul></section>
+		<section class="panel"><h2>Vier Kriterienkataloge</h2>${REFERENCE_KRITERIEN.map(
+			(cat) =>
+				`<details><summary>${esc(cat.title)}</summary><ol>${cat.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol></details>`,
+		).join("")}</section>
+		<section class="panel"><h2>Wichtige Daten</h2><ol class="dates">${IMPORTANT_DATES.map(
+			(item) =>
+				`<li>${stripHtml([item.year, item.year])}<button type="button" class="text-button" data-lesson="${item.lessonId}">${esc(item.label)}</button><p>${esc(item.text)}</p></li>`,
+		).join("")}</ol></section>
+		<section class="panel"><h2>Grundwissen und Merksätze</h2>${STAGES.map(
+			(stage) =>
+				`<details><summary>${esc(stage.title)}</summary><ul class="source-list">${LESSONS.filter(
+					(lesson) => lesson.lb === stage.lb,
+				)
+					.map(
+						(lesson) =>
+							`<li><button type="button" class="text-button" data-lesson="${lesson.id}">${esc(lesson.title)}</button><p>${esc(lesson.takeaway)}</p>${lesson.grundwissen?.length ? `<p class="small">${esc(lesson.grundwissen.join(" · "))}</p>` : ""}</li>`,
+					)
+					.join("")}</ul></details>`,
+		).join("")}</section>
+		<section class="panel"><h2>Quellen</h2><p class="small">Alle Bilder sind vereinfachte Zeichnungen, nicht maßstabsgetreu und keine Fotos. Die Karten beruhen auf freien Daten von Natural Earth; historische Grenzen und Wege sind grob eingezeichnet. Lehrplanabgleich am 18. November 2026. Die Quellen öffnen erst auf deinen Klick.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></li>`).join("")}</ul></section>
+	</div>`;
 }
 
-function showReset(): void {
-  const element = dialog(
-    "Fortschritt zurücksetzen?",
-    `<p>Die Schnellchecks, Werkstattabschlüsse, Selbsteinschätzungen und eigenen Texte dieser App werden gelöscht. Das lässt sich nicht rückgängig machen.</p><div class="self-actions"><button type="button" class="button secondary" data-close>Abbrechen</button><button type="button" class="button danger" id="confirm-reset">Zurücksetzen</button></div>`,
-  );
-  element.querySelector("#confirm-reset")!.addEventListener("click", () => {
-    progress = freshProgress();
-    orders.clear();
-    assignments.clear();
-    workshopFeedback.clear();
-    quizSelections.clear();
-    comparisons.clear();
-    rubricChecks.clear();
-    labStates.clear();
-    history.replaceState(null, "", pageUrl());
-    void persist();
-    render();
-    element.close();
-  });
+function showDialog(title: string, html: string): void {
+	dialog.innerHTML = `<div class="dialog-heading"><h2 id="dialog-title">${esc(title)}</h2><button type="button" class="icon-button" id="close-dialog" aria-label="Schließen">×</button></div>${html}`;
+	element("#close-dialog").addEventListener("click", () => dialog.close());
+	dialog.showModal();
 }
 
-function applyDeepLink(): void {
-  const link = parseTrainingDeepLink(location.hash, location.search);
-  if (link.level) progress.level = link.level;
-  if (link.lessonId) {
-    const lesson = findLesson(link.lessonId);
-    if (lesson) {
-      progress.activeLessonId = lesson.id;
-      view = "lesson";
-    } else {
-      view = "path";
-      showToast(
-        "Diese Lektion ist nicht vorhanden. Wähle eine Lektion aus dem Lernpfad.",
-        "warning",
-      );
-    }
-  } else
-    view =
-      new URLSearchParams(location.hash.slice(1)).get("view") === "reference"
-        ? "reference"
-        : "path";
-  void persist();
-  render();
+function applyRoute(): void {
+	const link = parseTrainingDeepLink(location.hash, location.search);
+	const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
+	const lesson = link.lessonId ? findLesson(link.lessonId) : undefined;
+	routeNotice = "";
+	if (lesson) {
+		progress.activeLessonId = lesson.id;
+		openStop = String(lesson.lb);
+		wantedStep = hash.get("step");
+		view = "lesson";
+	} else if (
+		hash.has("lesson") ||
+		new URLSearchParams(location.search).has("lesson")
+	) {
+		view = "path";
+		routeNotice =
+			"Diese Lektion ist nicht vorhanden. Wähle eine Lektion in der Grabung.";
+	} else view = hash.get("view") === "reference" ? "reference" : "path";
+	persist();
+	render();
+	main.focus({ preventScroll: true });
+	toTop();
 }
 
+element("#home").addEventListener("click", (event) => {
+	event.preventDefault();
+	navigate();
+});
+element(".skip-link").addEventListener("click", (event) => {
+	event.preventDefault();
+	main.focus();
+	main.scrollIntoView();
+});
 document
-  .querySelectorAll<HTMLButtonElement>(".header [data-view]")
-  .forEach((button) => {
-    button.addEventListener("click", () => {
-      switchView(button.dataset.view as typeof view);
-    });
-  });
-document.getElementById("home")!.addEventListener("click", (event) => {
-  event.preventDefault();
-  switchView("path");
+	.querySelectorAll<HTMLButtonElement>("[data-view]")
+	.forEach(
+		(button) =>
+			void button.addEventListener("click", () =>
+				navigate(button.dataset.view === "reference" ? "reference" : undefined),
+			),
+	);
+element("#theme").addEventListener("click", () => {
+	const current =
+		document.documentElement.dataset.theme ??
+		(matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+	const theme = current === "dark" ? "light" : "dark";
+	document.documentElement.dataset.theme = theme;
+	try {
+		localStorage.setItem(THEME_STORAGE_KEY, theme);
+	} catch {
+		/* Theme still changes for this visit. */
+	}
 });
-document.getElementById("zam")!.addEventListener("click", showZam);
-document.getElementById("theme")!.addEventListener("click", () => {
-  const current =
-    document.documentElement.dataset.theme ??
-    (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-  const theme = current === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = theme;
-  try {
-    localStorage.setItem("geschichte_gy6_theme", theme);
-  } catch {
-    /* The current page still changes theme. */
-  }
+const motionButton = element<HTMLButtonElement>("#motion");
+const showMotion = (): void =>
+	motionButton.setAttribute(
+		"aria-pressed",
+		String(document.documentElement.dataset.motion === "calm"),
+	);
+motionButton.addEventListener("click", () => {
+	const root = document.documentElement;
+	if (root.dataset.motion === "calm") delete root.dataset.motion;
+	else root.dataset.motion = "calm";
+	showMotion();
+	try {
+		localStorage.setItem(MOTION_KEY, root.dataset.motion ?? "");
+	} catch {
+		/* The calm view works for this visit. */
+	}
 });
-window.addEventListener("hashchange", applyDeepLink);
-applyDeepLink();
+showMotion();
+element("#zam").addEventListener("click", () =>
+	showDialog(
+		"Mit ZAM behalten",
+		`<p>Zu jeder Lektion gehören zwei Wiederholungsfragen für ZAM, zusammen ${LESSONS.length * 2}. Jede führt zurück zu ihrer Lektion.</p><p>Sie stehen im Academy-Katalog. In ZAM findest du sie unter „Aus der ZAM Academy“, sobald ZAM die Academy-Zelle übernommen hat. Die Zelle heißt <strong>${esc(ZAM_CELL_ID)}</strong>.</p><p>Hier kannst du ohne Konto weiterüben.</p>`,
+	),
+);
+element("#reset").addEventListener("click", () => {
+	showDialog(
+		"Fortschritt zurücksetzen?",
+		'<p>Deine Texte, Sterne und Funde in diesem Geschichtspaket werden gelöscht. Das lässt sich nicht rückgängig machen.</p><button type="button" class="button danger" id="confirm-reset">Fortschritt löschen</button>',
+	);
+	element("#confirm-reset").addEventListener("click", () => {
+		progress = resetProgress(progress);
+		forgetPlace();
+		dialog.close();
+		navigate();
+	});
+});
+window.addEventListener("hashchange", applyRoute);
+window.addEventListener("storage", (event) => {
+	if (event.key !== STORAGE_KEY && event.key !== null) return;
+	// Read the current value: an older queued event must not undo a newer save.
+	const previousResetAt = progress.resetAt;
+	const lesson =
+		view === "lesson" ? findLesson(progress.activeLessonId) : undefined;
+	const before = lessonProgressSignature(lesson);
+	const stored = loadProgress();
+	const wasReset =
+		stored.resetAt > previousResetAt ||
+		(event.key === null && stored.resetAt === 0 && hasBegun(progress));
+	progress = wasReset
+		? { ...stored, activeLessonId: progress.activeLessonId }
+		: mergeProgress(stored, progress, baseline);
+	baseline = structuredClone(stored);
+	if (wasReset) {
+		const openStep =
+			view === "lesson"
+				? (main
+						.querySelector<HTMLElement>('.stepper [aria-current="step"]')
+						?.dataset.step ?? null)
+				: null;
+		forgetPlace();
+		wantedStep = openStep;
+		render();
+	} else if (view === "path") {
+		render();
+	} else if (view === "lesson") {
+		const after = lessonProgressSignature(lesson);
+		const draft = main.querySelector<HTMLTextAreaElement>("#draft");
+		if (before !== after && !draft) render();
+		else {
+			if (before !== after) refreshLessonStars();
+			syncSavedState();
+		}
+	}
+	stats();
+});
+applyRoute();

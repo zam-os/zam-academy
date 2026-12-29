@@ -5,7 +5,7 @@
 - **Checked on**: 2026-11-18
 - **Fixture SHA-256 (`tests/fixtures/curriculum.html`)**: `8783baf2fb7616069c7ded0533c1f0badc05fe05f700d4dd0a01d9ae59c1cef1`
 - **Verification**: `node geschichte-gymnasium-6/scripts/check-curriculum.mjs` → `40 verbatim competence rows, 0 not found; curriculum SHA-256 matches.`
-- **Package version**: `0.0` (ready for review; teacher review and optional explainer videos remain separate subsequent steps per `AGENTS.md`).
+- **Package version**: `0.1` (drawn learning world, five-step lessons, and single task row with voluntary bonus; teacher review and optional explainer videos remain separate subsequent steps per `AGENTS.md`).
 
 ## Why Geschichte 6 instead of Geographie 6 (`kein_unterricht`)
 
@@ -15,23 +15,23 @@ Checking the official Bavarian G9 timetable ([BayGSO Anlage 1](https://www.geset
 
 ## Curriculum Coverage Summary (40 Verbatim Competences → 36 Lessons)
 
-| Lernbereich | Hours | Competences | Lessons | Labs & Visualizations |
+| Lernbereich | Hours | Competences | Lessons | Reactive Scenes & Kriterienkataloge (`v0.1`) |
 | --- | --- | --- | --- | --- |
-| LB 1 · Der Mensch und seine Geschichte | ca. 6 Std. | 5 | 5 | `timelineExplorer`, `excavationStratigraphy`, 7 SVG figures |
-| LB 2 · Ägypten – eine frühe Hochkultur | ca. 6 Std. | 5 | 5 | Natural-Earth Nile map + Kriterienkatalog, `nileCycle`, `pyramidCutaway`, 7 SVG figures |
-| LB 3 · Die griechische Antike | ca. 10 Std. | 8 | 6 | Natural-Earth Greece map, `colonizationMap`, `persianWars`, `athensDemocracy`, 8 SVG figures |
-| LB 4 · Menschen machen Geschichte (Längsschnitt) | ca. 6 Std. | 5 | 4 | Rulers' portrait Kriterienkatalog, `alexanderCampaign`, `powerComparison`, 5 SVG figures |
-| LB 5 · Das Imperium Romanum | ca. 12 Std. | 8 | 7 | `romanRepublic`, `romanExpansionMap`, `romanBavariaLimes`, Natural-Earth Judea/Diaspora map, 7 SVG figures |
-| LB 6 · Von der Antike zum Mittelalter | ca. 8 Std. | 5 | 5 | `mediterraneanTransformation`, Natural-Earth AD 800 Frankish map, `imperialContinuity`, 6 SVG figures |
-| LB 7 · Leben in der Familie (Längsschnitt) | ca. 6 Std. | 4 | 4 | `familyLongitudinal`, 4 SVG figures |
-| **Total** | **ca. 54 Std.** | **40** | **36** | **15 interactive labs, 47 SVG figures (+ Hero & Timeline), 4 Kriterienkataloge** |
+| LB 1 · Der Mensch und seine Geschichte | ca. 6 Std. | 5 | 5 | `timeCompass`, `timeline`, `sourceCheck`, `digLayers`, `iceAge`, `neolithic` |
+| LB 2 · Ägypten – eine frühe Hochkultur | ca. 6 Std. | 5 | 5 | Natural-Earth `nileMap` + map Kriterienkatalog, `nileYear`, `statehood`, `building`/`tomb` + architecture Kriterienkatalog, `society` |
+| LB 3 · Die griechische Antike | ca. 10 Std. | 8 | 6 | Natural-Earth `greekMap` & `polis`, `colonies`/`leaving`, `games`/`vaseSource` + object Kriterienkatalog, `athensWay`, `persianWars`/`fighters`, `assembly`/`deciders` + diagram Kriterienkatalog |
+| LB 4 · Menschen machen Geschichte (Längsschnitt) | ca. 6 Std. | 5 | 4 | `reign`/`imageMaker` + rulers' portrait Kriterienkatalog, `themistokles`, Natural-Earth `march`/`successors`, `powerStage` |
+| LB 5 · Das Imperium Romanum | ca. 12 Std. | 8 | 7 | `founding`, `senate`, Natural-Earth `empire` + map Kriterienkatalog, `augustus`, `limesMap`, Natural-Earth `diaspora`, `crosses` |
+| LB 6 · Von der Antike zum Mittelalter | ca. 8 Std. | 5 | 5 | Natural-Earth `migrations`/`collapse`, `islam`, `franks`/`realm`, `coronation`/`fame`, `epochDial` |
+| LB 7 · Leben in der Familie (Längsschnitt) | ca. 6 Std. | 4 | 4 | `athensOikos`, `familia`, `modernFamily`, `familyMirror` |
+| **Total** | **ca. 54 Std.** | **40** | **36** | **Drawn dig cross-section, 36 museum finds, reactive scenes & Natural-Earth maps, 3-round workshops, single task row + voluntary bonus, 6 Kriterienkataloge** |
 
 ### Rows marked `"supported"` (3 of 40)
 
 In accordance with `AGENTS.md` §1, activities that cannot occur strictly inside an offline browser app are marked `"supported"` in [`coverage.json`](../geschichte-gymnasium-6/coverage.json) with their classroom component documented in `in_class`:
-1. **LB 1.2** (`gg6-quellen-und-darstellung`): Comparing elements of a history textbook (*Quellen* vs. *Darstellungstext*) — the app demonstrates a model double page (`geschichtsbuchAufbau`) and trains six source-vs-account examples, while working with the learner's own printed school textbook stays in class.
-2. **LB 5.5** (`gg6-provinzen-bayern-limes`): Investigating Roman life in Bavaria via films or real museum/site excursions — the app provides interactive Bavarian site/Limes maps (`romanBavariaLimes`) and archaeological evidence (Castra Regina, Augsburg, Weißenburg, Passau, Via Claudia Augusta), while museum visits and films remain classroom/excursion work.
-3. **LB 7.2** (`gg6-familie-laengsschnitt` / family tasks): Optional personal family/living-environment project work (`"Fakultative Erweiterung"`) is scaffolded as a structured self-check task while personal interviews and family albums remain outside the app.
+1. **LB 1.2** (`gg6-quellen-und-darstellung`): Comparing elements of a history textbook (*Quellen* vs. *Darstellungstext*) — the app distinguishes source types and accounts in `sourceCheck`, three explanation cards, and the workshop, while working with the learner's own printed school textbook stays in class.
+2. **LB 5.5** (`gg6-provinzen-bayern-limes`): Investigating Roman life in Bavaria via films or real museum/site excursions — the app provides interactive Bavarian site/Limes maps (`limesMap`) and archaeological evidence (Castra Regina, Augsburg, Weißenburg, Passau, Via Claudia Augusta), while museum visits and films remain classroom/excursion work.
+3. **LB 7.2** (`gg6-familie-athen`, `gg6-familie-laengsschnitt`): Creative writing and presentation outlines are scaffolded in the free writing step and voluntary *Extra*, while delivering presentations and peer feedback stay in class.
 
 ## Legacy ZAM Card Mapping (`approved`: 2026-11-19)
 

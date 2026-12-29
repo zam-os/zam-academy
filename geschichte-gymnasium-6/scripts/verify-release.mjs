@@ -9,7 +9,9 @@ const name = "ZAM-Academy-Geschichte-6-Gymnasium";
 const zip = join(root, "release", `${name}-offline.zip`);
 const html = readFileSync(join(root, "dist/index.html"));
 assert.deepEqual(
-  execFileSync("unzip", ["-p", zip, `${name}/${name}.html`]),
+  execFileSync("unzip", ["-p", zip, `${name}/${name}.html`], {
+    maxBuffer: 16 * 1024 * 1024,
+  }),
   html,
 );
 assert.doesNotMatch(
@@ -33,12 +35,12 @@ const instructions = execFileSync(
   { encoding: "utf8" },
 );
 assert.match(instructions, /GESCHICHTE 6 GYMNASIUM/);
-assert.match(instructions, /In einer Lektion.*Arbeitsweise/);
-assert.ok(instructions.includes("Level 1 · mit Leitfragen"));
-assert.ok(instructions.includes("Level 2 · Transfer"));
+assert.match(instructions, /fünf kurzen Schritten/);
+assert.ok(instructions.includes("1. Entdecken"));
+assert.ok(instructions.includes("freiwilligem Bonus"));
 assert.doesNotMatch(
   instructions,
-  /BIOLOGIE|GPG|REALSCHULE|MITTELSCHULE|NATUR UND TECHNIK|Oben in der App/,
+  /BIOLOGIE|GPG|REALSCHULE|MITTELSCHULE|NATUR UND TECHNIK|Oben in der App|Level 1|Level 2/,
 );
 for (const starter of ["Start-Mac.command", "start-linux.sh"])
   execFileSync("sh", ["-n", join(root, "release", name, starter)]);

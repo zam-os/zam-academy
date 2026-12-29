@@ -2,31 +2,25 @@
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <script>
-      try {
-        const theme = localStorage.getItem("geschichte_gy6_theme");
-        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
-      } catch {}
-    </script>
+    <meta name="description" content="Geschichte 6 Gymnasium Bayern: eine Grabung durch die Zeit mit Frida und Levent, von der Altsteinzeit bis zu Karl dem Großen und dem Leben in der Familie. 36 interaktive Lektionen mit Bildern und Karten, die reagieren. ZAM Academy." />
     <title>Geschichte 6 Gymnasium · ZAM Academy</title>
-    <meta name="description" content="Geschichte 6 Gymnasium Bayern (LehrplanPLUS): 36 Lektionen von den ersten Menschen bis zu Karl dem Großen – Altsteinzeit und Jungsteinzeit, Ägypten, griechische Antike, Persönlichkeiten der Antike, Imperium Romanum, Übergang zum Mittelalter und Leben in der Familie." />
-    <link rel="stylesheet" href="/src/styles.css" />
+    <script>try { const theme = localStorage.getItem('geschichte_gy6_theme'); if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme; if (localStorage.getItem('geschichte_gy6_motion') === 'calm') document.documentElement.dataset.motion = 'calm'; } catch {}</script>
   </head>
   <body>
-    <div class="app-shell">
-      <header class="header">
-        <a href="#" id="home" class="brand"><span class="brand-mark" aria-hidden="true">G6</span><span>Geschichte 6 <small>ZAM Academy · Gymnasium Bayern</small></span></a>
-        <nav aria-label="Hauptnavigation"><button type="button" data-view="path">Lernpfad</button><button type="button" data-view="lesson">Lektion</button><button type="button" data-view="reference">Nachschlagen</button></nav>
-        <div class="header-actions"><button type="button" id="zam" class="button accent">In ZAM festigen</button><button type="button" id="theme" class="icon-button" aria-label="Farbschema umschalten">◐</button></div>
-      </header>
-      <div class="progress-strip"><span id="progress-label"></span><progress id="progress" max="100" value="0" aria-label="Fortschritt der Lektionen"></progress></div>
-      <main id="main" tabindex="-1"></main>
-      <footer><span>Nach <a href="https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/geschichte" target="_blank" rel="noopener">LehrplanPLUS Bayern</a> · Geschichte 6 Gymnasium</span><span>Keine Konten und kein Tracking. Fortschritt und eigene Texte bleiben in diesem Browser. <a href="https://github.com/zam-os/zam-academy" target="_blank" rel="noopener">Quelltext</a></span><span id="storage-note" role="status"></span></footer>
-    </div>
-    <div id="toast-stack" aria-live="polite"></div>
+    <a class="skip-link" href="#main">Zum Inhalt</a>
+    <header class="header">
+      <a class="brand" href="#" id="home"><span class="brand-mark" aria-hidden="true">G6</span><span>Geschichte 6<small>Gymnasium Bayern · ZAM Academy</small></span></a>
+      <nav aria-label="Hauptnavigation"><button type="button" data-view="path">Grabung</button><button type="button" data-view="reference">Nachschlagen</button></nav>
+      <div class="header-actions"><button type="button" class="button secondary" id="zam">ZAM-Karten</button><button type="button" class="icon-button" id="motion" aria-label="Ruhige Ansicht ohne Bewegung" title="Ruhige Ansicht ohne Bewegung">❚❚</button><button type="button" class="icon-button" id="theme" aria-label="Farbschema wechseln">◐</button></div>
+    </header>
+    <div class="progress-strip" id="progress-strip"></div>
+    <main id="main" tabindex="-1"></main>
+    <a href="https://academy.zam-os.org/" class="zam-home-link">← ZAM Academy <span class="zam-version" title="Noch nicht von einer Lehrkraft geprüft">· Version&nbsp;0.1 · Lehrkraftprüfung&nbsp;offen</span></a>
+    <footer><span>Lehrplanabgleich: 18. November 2026 · ohne Konto</span><span>Deine Texte und dein Fortschritt bleiben in diesem Browser. Schulbuch, Exkursion und Museumsbesuch gehören in den Unterricht.</span><a href="https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/geschichte" target="_blank" rel="noopener noreferrer">LehrplanPLUS Bayern · Geschichte 6 Gymnasium</a><button type="button" class="text-button" id="reset">Lokalen Fortschritt zurücksetzen</button></footer>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <div class="toast" id="storage-warning" role="status" hidden>Speichern ist in diesem Browser gerade nicht möglich. Du kannst weiterüben; Änderungen gehen beim Schließen verloren.</div>
     <script type="module" src="/src/main.ts"></script>
-    <a href="https://academy.zam-os.org/" class="zam-home-link">← ZAM Academy <span class="zam-version" title="Noch nicht von einer Lehrkraft geprüft">· Version&nbsp;0.0 · Lehrkraftprüfung&nbsp;offen</span></a>
   </body>
 </html>
