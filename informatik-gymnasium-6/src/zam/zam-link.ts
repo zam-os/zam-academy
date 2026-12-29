@@ -3,6 +3,16 @@ import type { DifficultyLevel } from "../model/types";
 /** Where this app is served; every ZAM card about it cites a lesson here. */
 export const ZAM_ACADEMY_APP_URL = "https://academy.zam-os.org/informatik-gymnasium-6/";
 
+/** Canonical HTTPS URL or current app pathname with lesson/level params removed. */
+export function trainingBaseUrl(pathname?: string, search = ""): string {
+  if (pathname === undefined) return ZAM_ACADEMY_APP_URL;
+  const params = new URLSearchParams(search);
+  params.delete("lesson");
+  params.delete("level");
+  const query = params.toString();
+  return query ? `${pathname}?${query}` : pathname;
+}
+
 /** The ZAM cell that keeps what this app teaches (cell.json in this folder). */
 export const ZAM_CELL_ID = "zam-academy:informatik-gymnasium-6";
 export const ZAM_CELL_TITLE = "Informatik 6 Gymnasium (ZAM Academy)";

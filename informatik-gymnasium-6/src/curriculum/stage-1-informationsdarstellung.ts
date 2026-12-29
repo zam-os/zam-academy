@@ -989,7 +989,7 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
       quiz: [
         "Welche Darstellungsform zeigt den Temperaturverlauf über eine Woche am übersichtlichsten auf einen Blick?",
         "Ein Diagramm",
-        "Eine Pantomime",
+        "Eine Pantomime ohne Zahlenangabe",
         "Eine reine Audioaufnahme ohne Tabelle",
         "Ein Diagramm macht Steigen, Fallen und Höhepunkte von Messwerten sofort vergleichbar.",
       ],
@@ -1023,22 +1023,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Ein Gast fragt am Schulhof schnell nach dem Weg ins Sekretariat im zweiten Stock. Warum ist eine kleine Hand-Skizze oft besser als zehn geschriebene Sätze?",
-              "Räumliche Abzweigungen und Stockwerke sind in einer Skizze sofort erfassbar.",
-              ["Weil eine Skizze immer schöner klingt als Text.", "Weil man eine Skizze nur am Computer zeichnen darf."],
+              "Abzweigungen und Stockwerke sind sofort sichtbar.",
+              ["Eine Skizze enthält automatisch gesprochene Hinweise zu jeder einzelnen Etage.", "Man darf eine Skizze nur am Computer zeichnen."],
               "Die Skizze reduziert auf wesentliche Wegpunkte und Richtungspfeile.",
               "Was leistet eine räumliche Skizze besser als Fließtext?",
             ),
             cc(
               "Wann ist eine maßstabsgetreue Konstruktionszeichnung besser als eine flüchtige Skizze?",
-              "Wenn genaue Maße und Bauteile exakt gebaut oder gefertigt werden müssen.",
-              ["Wenn man nur grob zeigen will, wo der Fußballplatz liegt.", "Wenn ein Gefühl vorgespielt werden soll."],
+              "Wenn exakte Maße zum Bauen nötig sind.",
+              ["Wenn man nur grob zeigen will, wo der Fußballplatz auf dem Schulgelände liegt.", "Wenn ein Gefühl vorgespielt werden soll."],
               "Zeichnungen enthalten genaue Längen und Verhältnisse; Skizzen halten grobe Ideen fest.",
               "Vergleiche Genauigkeit zwischen Zeichnung und Skizze.",
             ),
             cc(
               "Auf dem Schulhof soll das Ende der Pause gemeldet werden, während alle im Gespräch sind. Warum wählt die Schule einen kurzen Ton (Schulglocke) statt eines Plakats?",
-              "Ein akustisches Signal erreicht auch Personen, die gerade nicht auf eine Tafel schauen.",
-              ["Weil ein Ton immer leiser als ein Bild ist.", "Weil Plakate keine Buchstaben haben dürfen."],
+              "Ein Ton erreicht auch Personen mit abgewendetem Blick.",
+              ["Weil ein kurzes Tonsignal grundsätzlich viel leiser bleibt als ein großes Plakat.", "Weil Plakate keine Buchstaben haben dürfen."],
               "Ton wirkt rundum unabhängig von der Blickrichtung.",
               "Achte auf die Umgebungssituation im Schulhof.",
             ),
@@ -1049,22 +1049,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Welche Aussage beschreibt eine Skizze im Vergleich zu einer genauen Zeichnung treffend?",
-              "Sie hält wesentliche Merkmale schnell und vereinfacht fest, ohne jedes exakte Maß.",
-              ["Sie enthält zwingend Geräusche und Musik.", "Sie besteht ausschließlich aus Tabellen."],
+              "Sie hält Kernmerkmale rasch und vereinfacht fest.",
+              ["Sie enthält zwingend Geräusche, Musik und eine ausführliche Tonspur.", "Sie besteht ausschließlich aus Zahlentabellen."],
               "Eine Skizze konzentriert sich auf groben Aufbau und schnelle Verständlichkeit.",
               "Denke an eine schnelle Handskizze im Heft.",
             ),
             cc(
               "Was eignet sich am besten, um den Aufbau einer Pflanzenzelle mit allen Schichten genau zu beschriften?",
-              "Eine beschriftete Zeichnung (oder Abbildung)",
-              ["Eine reine Pantomime", "Ein Pfeifton"],
+              "Beschriftete Zeichnung",
+              ["Eine stumme Pantomime ohne Beschriftung", "Ein kurzer Pfeifton als Signal"],
               "Zeichnung und Beschriftung zeigen Lage und Namen der Zellbestandteile klar.",
               "Kombiniere Bild mit gezielten Begriffen.",
             ),
             cc(
               "Warum ist ein reiner Warnton für eine detaillierte Bastelanleitung ungeeignet?",
-              "Ein Ton vermittelt keine einzelnen Arbeitsschritte und Abmessungen.",
-              ["Weil Töne in Deutschland verboten sind.", "Weil Menschen Töne grundsätzlich nicht unterscheiden können."],
+              "Er vermittelt keine Arbeitsschritte oder Maße.",
+              ["Weil Warntöne in Schulgebäuden grundsätzlich komplett verboten sind.", "Weil Menschen Töne kaum unterscheiden."],
               "Warntöne melden ein Ereignis, ersetzen aber keine schrittweise Anleitung.",
               "Überlege, wie viel Detail ein Signalton trägt.",
             ),
@@ -1072,22 +1072,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Für ein Natur-und-Technik-Plakat liegt derselbe Datensatz als 20-zeiliger Text und als Balkendiagramm vor. Welche Bewertung trifft für ein Publikum im Vorbeigehen zu?",
-              "Das Balkendiagramm erlaubt den direkten Größenvergleich in Sekunden, der Text liefert Details erst beim Nachlesen.",
-              ["Der Text lässt sich im Vorbeigehen immer schneller erfassen als Balken.", "Das Diagramm hat denselben Nachteil wie Pantomime."],
+              "Balken zeigen Größenvergleiche sofort; Text liefert Details.",
+              ["Ein langer Fließtext lässt sich im Vorbeigehen immer deutlich schneller erfassen als Balken.", "Das Diagramm hat denselben Nachteil wie Pantomime."],
               "Diagramme gewinnen beim schnellen Größenvergleich; Text gewinnt bei genauen Begründungen.",
               "Unterscheide schnellen Überblick und genaue Einzelerklärung.",
             ),
             cc(
               "Eine Klasse vergleicht zwei Anleitungen für ein Vogelhäuschen: nur Text vs. Zeichnung mit Maßen und kurzem Begleittext. Warum gewinnt die Kombination?",
-              "Räumliche Lage und Maße sieht man in der Zeichnung sofort, während der Text die Reihenfolge klärt.",
-              ["Weil doppelte Informationen immer falsch sind.", "Weil man Text nie lesen sollte."],
+              "Zeichnung zeigt Lage und Maße, Text die Reihenfolge.",
+              ["Weil alle Informationen immer genau doppelt im selben Format stehen müssen.", "Weil man Text nie lesen sollte."],
               "Verschiedene Darstellungsformen ergänzen sich gezielt nach ihren Stärken.",
               "Was kann die Zeichnung, was kann der Text?",
             ),
             cc(
               "In einer sehr ruhigen Bibliothek möchte eine Lehrkraft auf „Ruhe bitte“ hinweisen. Welche Darstellungsform passt besser als lautes Rufen?",
-              "Ein sichtbares Piktogramm-Schild oder eine ruhige Geste (Pantomime)",
-              ["Eine laute Sirene", "Ein Balkendiagramm über Lautstärke"],
+              "Piktogramm-Schild oder Geste",
+              ["Eine laute Pausensirene über alle Lautsprecher", "Ein Balkendiagramm über Lautstärke"],
               "Bild oder Geste stört die Ruhe in der Bibliothek nicht.",
               "Welche Form stört die Bibliothek nicht?",
             ),
@@ -1113,8 +1113,8 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
       ],
       quiz: [
         "Was beschreibt der Ausdruck „banner.farbe = ‚blau‘“ in der Punktnotation?",
-        "Das Attribut farbe des Objekts banner bekommt den Attributwert „blau“",
-        "Das Programm erzeugt eine völlig neue Klasse namens farbe",
+        "Das Attribut farbe von banner erhält den Wert „blau“",
+        "Das Programm erzeugt eine völlig neue abstrakte Klasse namens farbe",
         "Das Objekt banner wird aus dem Dokument gelöscht",
         "Links vom Punkt steht der Objektname, rechts das Attribut; hinter dem Gleichheitszeichen folgt der neue Attributwert.",
       ],
@@ -1131,23 +1131,32 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
                 { obj: "rahmen", attr: "höhe", val: String(rng.pick([50, 75, 90, 110])), raw: true },
               ];
               const pick = rng.pick(items);
+              const altAttr = pick.attr
+                .replace("ö", "oe")
+                .replace("ß", "ss");
+              const altVal = pick.val.replace("ü", "ue");
+              const baseAttrs = [...new Set([pick.attr, altAttr])];
+              const baseVals = [...new Set([pick.val, altVal])];
               const accepted = pick.raw
-                ? [`${pick.obj}.${pick.attr}=${pick.val}`]
-                : [
-                    `${pick.obj}.${pick.attr}=${pick.val}`,
-                    `${pick.obj}.${pick.attr}="${pick.val}"`,
-                    `${pick.obj}.${pick.attr}='${pick.val}'`,
-                    `${pick.obj}.${pick.attr}=„${pick.val}“`,
-                  ];
+                ? baseAttrs.map((a) => `${pick.obj}.${a}=${pick.val}`)
+                : baseAttrs.flatMap((a) =>
+                    baseVals.flatMap((v) => [
+                      `${pick.obj}.${a}=${v}`,
+                      `${pick.obj}.${a}="${v}"`,
+                      `${pick.obj}.${a}='${v}'`,
+                      `${pick.obj}.${a}=„${v}“`,
+                    ]),
+                  );
               return {
                 prompt: `Formuliere in Punktnotation: Das Objekt <code>${pick.obj}</code> soll für das Attribut <code>${pick.attr}</code> den Wert <code>${pick.raw ? pick.val : `„${pick.val}“`}</code> erhalten.`,
                 given: [`Objekt: ${pick.obj}`, `Attribut: ${pick.attr}`, `Wert: ${pick.val}`],
                 formulaHint: "objekt.attribut = wert",
+                feedbackHint: "Notiere zuerst den Objektnamen, dann einen Punkt, den Attributnamen, ein = und den Wert.",
                 fields: [
                   textField(
                     "Punktnotation =",
                     accepted,
-                    `${pick.obj}.${pick.attr} = ${pick.val}`,
+                    "z. B. objekt.attribut = wert",
                     [[`${pick.attr}=${pick.val}`, "Vergiss nicht, vor dem Punkt den Objektnamen zu nennen."]],
                   ),
                 ],
@@ -1183,17 +1192,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             ];
             const pick = rng.pick(mItems);
             const argComma = pick.args.join(",");
+            const altMethods = pick.method === "setzeGroesse" ? ["setzeGroesse", "setzeGröße"] : [pick.method];
             const accepted = pick.rawArgs
-              ? [`${pick.obj}.${pick.method}(${argComma})`, `${pick.obj}.${pick.method}(${pick.args.join(";")})`]
-              : [
-                  `${pick.obj}.${pick.method}(${pick.args[0]})`,
-                  `${pick.obj}.${pick.method}("${pick.args[0]}")`,
-                  `${pick.obj}.${pick.method}('${pick.args[0]}')`,
-                  `${pick.obj}.${pick.method}(„${pick.args[0]}“)`,
-                ];
+              ? altMethods.flatMap((m) => [
+                  `${pick.obj}.${m}(${argComma})`,
+                  `${pick.obj}.${m}(${pick.args.join(";")})`,
+                ])
+              : altMethods.flatMap((m) => [
+                  `${pick.obj}.${m}(${pick.args[0]})`,
+                  `${pick.obj}.${m}("${pick.args[0]}")`,
+                  `${pick.obj}.${m}('${pick.args[0]}')`,
+                  `${pick.obj}.${m}(„${pick.args[0]}“)`,
+                ]);
             return {
               prompt: `Du sollst am Objekt <code>${pick.obj}</code> die Aktion „${pick.desc}“ über die Methode <code>${pick.method}</code> ausführen. Wie lautet der Aufruf in Punktnotation?`,
               given: [],
+              feedbackHint: "Schreibe objekt.methode(...) mit runden Klammern und den passenden Übergabewerten.",
               fields: [
                 textField(
                   "Methodenaufruf =",
@@ -1220,22 +1234,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Was nennt man in der Informatik den „Zustand“ eines Objekts?",
-              "Die Gesamtheit aller aktuellen Attributwerte zu einem bestimmten Zeitpunkt",
-              ["Den Namen der Software, in der man arbeitet", "Den Preis des Computers"],
+              "Alle aktuellen Attributwerte zusammen",
+              ["Den Namen und die Versionsnummer der Software, in der man arbeitet", "Den Preis des Computers"],
               "Ändert man auch nur einen Attributwert, geht das Objekt in einen neuen Zustand über.",
               "Denke an alle Werte auf der aktuellen Objektkarte.",
             ),
             cc(
               "Wofür steht beim Objekt rechteck1 der Eintrag „farbe“?",
               "Für ein Attribut (eine Eigenschaft)",
-              ["Für eine Methode (eine Aktion)", "Für eine Dateierweiterung"],
+              ["Für eine ausführbare Methode, die das Objekt bewegt", "Für eine Dateierweiterung"],
               "farbe ist der Name einer Eigenschaft; ein konkreter Wert wäre z. B. „rot“.",
               "Unterscheide Eigenschaft, Wert und Aktion.",
             ),
             cc(
               "Welche Standardfunktion behält das ursprüngliche Objekt an seinem Platz und legt eine zweite Kopie ab?",
               "Kopieren und Einfügen",
-              ["Schließen ohne Speichern", "Umbenennen"],
+              ["Schließen der Datei ohne vorheriges Speichern", "Umbenennen"],
               "Beim Kopieren wird ein Duplikat im Zwischenspeicher abgelegt und beim Einfügen platziert.",
               "Das Original bleibt genau wo es war.",
             ),
@@ -1243,22 +1257,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Warum hilft dir das Denken in Objekten und Attributen beim Wechsel auf ein neues Zeichenprogramm?",
-              "Weil Objekte wie Rechtecke und deren Attribute (Farbe, Größe, Position) in fast jedem Programm gleich aufgebaut sind.",
-              ["Weil alle Programme exakt denselben Dateinamen erzwingen.", "Weil man in neuen Programmen keine Attribute ändern kann."],
+              "Objekte und Attribute sind dort gleich aufgebaut.",
+              ["Weil alle Zeichenprogramme weltweit exakt denselben Dateinamen und dasselbe Menü erzwingen.", "Weil man dort keine Attribute ändert."],
               "Obwohl Menüs anders aussehen, bleibt die Grundstruktur aus Objekten, Attributen und Methoden identisch.",
               "Warum ist das Verständnis produktunabhängig?",
             ),
             cc(
               "Auf der Objektkarte eines Textes steht zuvor „schriftgröße = 12“, danach „schriftgröße = 18“. Wodurch ist dieser neue Zustand entstanden?",
-              "Durch Ändern eines Attributwerts mithilfe einer passenden Methode",
-              ["Durch Löschen des gesamten Dokuments", "Durch Schließen des Programms ohne Speichern"],
+              "Durch eine Methode, die den Attributwert ändert",
+              ["Durch komplettes Löschen des Textdokuments aus dem Ordner", "Durch Schließen ohne Speichern"],
               "Methoden modifizieren Attributwerte und verbessern damit gezielt die Informationsdarstellung.",
               "Wie ändern Programme gezielt Eigenschaften eines Objekts?",
             ),
             cc(
               "Ein Schüler möchte das unfertige Plakat am nächsten Tag weiterbearbeiten. Welche Grundfunktion von Standardsoftware muss er zwingend vor dem Schließen ausführen?",
               "Speichern",
-              ["Kopieren in die Zwischenablage", "Schriftgröße verringern"],
+              ["Kopieren in die Zwischenablage des Rechners", "Schriftgröße verringern"],
               "Nur durch Speichern werden die aktuellen Objektzustände dauerhaft auf dem Datenträger gesichert.",
               "Ohne welche Aktion geht die aktuelle Arbeit nach dem Schließen verloren?",
             ),
@@ -1283,9 +1297,9 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
       ],
       quiz: [
         "Worin unterscheidet sich eine Klassenkarte von einer Objektkarte?",
-        "Die Klassenkarte nennt nur den Klassennamen und Attributnamen ohne konkrete Attributwerte",
-        "Die Klassenkarte steht immer für eine einzelne, benannte Instanz mit Werten",
-        "Die Klassenkarte darf niemals Methoden enthalten",
+        "Nur Klassen- und Attributnamen ohne konkrete Werte",
+        "Sie beschreibt immer eine einzelne, konkret benannte Instanz mit Werten",
+        "Sie darf niemals Methoden enthalten",
         "Eine Klasse ist der allgemeine Bauplan für viele Objekte und legt deshalb noch keine einzelnen Werte wie „rot“ oder „14“ fest.",
       ],
       lab: diagrammLab,
@@ -1302,15 +1316,15 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             ),
             cc(
               "Woran erkennst du auf einen Blick eine Objektkarte statt einer Klassenkarte?",
-              "An konkreten Attributwerten (z. B. breite = 120) und dem Bezeichner vor dem Doppelpunkt.",
-              ["Daran, dass gar keine Attribute notiert sind.", "Daran, dass sie grün gefärbt sein muss."],
+              "An konkreten Werten und Doppelpunkt",
+              ["Daran, dass gar keine Attribute oder Methoden notiert sind.", "Daran, dass sie grün gefärbt sein muss."],
               "Nur konkrete Objekte besitzen bereits konkrete Attributwerte.",
               "Schau auf Doppelpunkt und Gleichheitszeichen.",
             ),
             cc(
               "Wie verläuft die Enthält-Beziehung zwischen plakat : GRAFIKDOKUMENT und kreis1 : KREIS richtig?",
               "plakat enthält kreis1",
-              ["kreis1 enthält plakat", "Beide enthalten sich nie gegenseitig in einem Dokument"],
+              ["kreis1 enthält das gesamte plakat", "Beide enthalten sich nie in einem Dokument"],
               "Das übergeordnete Grafikdokument enthält die einzelnen Zeichenobjekte.",
               "Was steckt worin?",
             ),
@@ -1318,22 +1332,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "In einem Klassendiagramm steht bei der Klasse RECHTECK der Eintrag „farbe = grün“. Welcher Modellierungsfehler liegt vor?",
-              "In eine Klassenkarte gehören nur Attributnamen wie „farbe“, keine konkreten Werte eines Einzelobjekts.",
-              ["Rechtecke dürfen grundsätzlich keine Farbe haben.", "RECHTECK darf nicht großgeschrieben werden."],
+              "Einzelwerte gehören nicht in eine Klassenkarte.",
+              ["Rechtecke dürfen in Grafikprogrammen grundsätzlich überhaupt keine Füllfarbe besitzen.", "RECHTECK darf nicht großgeschrieben werden."],
               "Erst beim konkreten Objekt (im Objektdiagramm) erhält „farbe“ einen Wert.",
               "Unterscheide Bauplan und konkretes Exemplar.",
             ),
             cc(
               "Warum zeichnet man für ein großes Buch lieber ein Klassendiagramm (TEXTDOKUMENT — enthält → ABSATZ) statt ein Objektdiagramm aller 400 Absätze?",
-              "Das Klassendiagramm beschreibt kompakt den gemeinsamen Aufbau aller Dokumente ohne jedes Einzelobjekt aufzulisten.",
-              ["Weil man im Klassendiagramm überhaupt keine Pfeile zeichnen muss.", "Weil ein Objektdiagramm für Textdokumente verboten ist."],
+              "Es zeigt kompakt den gemeinsamen Bauplan aller Absätze.",
+              ["Weil man im Klassendiagramm überhaupt keine Pfeile oder Beziehungen mehr zeichnen muss.", "Weil ein Objektdiagramm für Text verboten ist."],
               "Abstraktion zu Klassen macht komplexe Strukturen mit wenigen Karten übersichtlich.",
               "Was leistet Abstraktion bei Hunderten ähnlicher Bausteine?",
             ),
             cc(
               "Eine Schülerin beschreibt zwei unterschiedliche Formen: kreis1 : KREIS (radius = 12) und kreis2 : KREIS (radius = 25). Was teilen beide Objekte miteinander?",
-              "Sie stammen vom selben Bauplan (Klasse KREIS) ab und besitzen dieselben Attribute und Methoden, aber unterschiedliche Attributwerte.",
-              ["Sie haben automatisch immer denselben Radius 12.", "Sie dürfen nicht im selben Grafikdokument vorkommen."],
+              "Denselben Bauplan (Klasse KREIS), aber eigene Werte",
+              ["Sie haben automatisch immer genau denselben Radius 12 und dieselbe Position auf der Fläche.", "Sie dürfen nicht im selben Dokument liegen."],
               "Verschiedene Instanzen derselben Klasse können verschiedene Zustände haben.",
               "Gleich im Bauplan, unterschiedlich im Zustand.",
             ),
@@ -1345,21 +1359,21 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             cc(
               "Welche Schreibweise bezeichnet ein konkretes Objekt der Klasse TEXTFELD im Objektdiagramm?",
               "titel : TEXTFELD",
-              ["TEXTFELD", "schriftfarbe = blau"],
+              ["TEXTFELD (nur Klassenname)", "schriftfarbe = blau"],
               "Vor dem Doppelpunkt steht der Objektname klein, dahinter die Klasse groß.",
               "Objektname : KLASSENNAME.",
             ),
             cc(
               "Was bedeutet ein Pfeil mit der Beschriftung „enthält“ im Klassendiagramm?",
-              "Objekte der Startklasse fassen Objekte der Zielklasse als Teilbausteine zusammen.",
-              ["Das Startobjekt wird beim Speichern gelöscht.", "Die Zielklasse ist größer als die Startklasse."],
+              "Die Startklasse umfasst Objekte der Zielklasse.",
+              ["Das Startobjekt wird beim Speichern des Dokuments sofort gelöscht.", "Die Zielklasse ist größer als die Startklasse."],
               "Die Enthält-Beziehung zeigt die Schachtelung von Dokumenten und Informationseinheiten.",
               "Lies die Pfeilrichtung wie einen deutschen Satz.",
             ),
             cc(
               "Welche Angabe gehört in eine Klassenkarte der Klasse LINIE?",
-              "Attributnamen wie startX, startY, endX, endY, strichstärke",
-              ["Konkrete Werte wie „startX = 45, endX = 210“", "Das Passwort des Benutzers"],
+              "Attributnamen wie startX, endX, strichstärke",
+              ["Konkrete Einzelwerte wie „startX = 45, endX = 210“", "Das Passwort des Benutzers"],
               "Klassenkarten benennen die möglichen Eigenschaften aller Objekte dieser Klasse.",
               "Attribute ja, feste Zahlenwerte nein.",
             ),
@@ -1367,22 +1381,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "In einem Klassendiagramm zeigt der Pfeil „enthält“ vom ZEICHEN zum TEXTDOKUMENT. Wie korrigierst du das Modell?",
-              "Drehe den Pfeil um: TEXTDOKUMENT → ABSATZ → ZEICHEN.",
-              ["Lösche die Klasse ZEICHEN komplett aus der Informatik.", "Ersetze TEXTDOKUMENT durch BILD."],
+              "TEXTDOKUMENT → ABSATZ → ZEICHEN",
+              ["Lösche die Klasse ZEICHEN komplett aus dem gesamten Klassendiagramm.", "Ersetze TEXTDOKUMENT durch BILD."],
               "Das Gesamtdokument enthält Absätze, und Absätze enthalten Zeichen – niemals umgekehrt.",
               "Wer ist der übergeordnete Baustein?",
             ),
             cc(
               "Auf einer Klassenkarte stehen sowohl „radius“ als auch „vergrößern(faktor)“. Wo gehört was hin?",
-              "radius steht im Attributbereich, vergrößern(faktor) im Methodenbereich darunter.",
-              ["Beides gehört in den Titelbalken.", "radius ist eine Methode und vergrößern ein Attribut."],
+              "radius bei Attributen, vergrößern(faktor) bei Methoden",
+              ["Beides gehört gemeinsam als Überschrift ganz oben in den Titelbalken der Karte.", "radius ist eine Methode und vergrößern ein Attribut."],
               "Attribute beschreiben Eigenschaften, Methoden (mit Klammern) beschreiben Operationen.",
               "Achte auf die runden Klammern.",
             ),
             cc(
               "Welcher Übergang beschreibt das Abstrahieren korrekt?",
-              "Von konkreten Karten wie dreieck1 : DREIECK und dreieck2 : DREIECK zur gemeinsamen Klassenkarte DREIECK",
-              ["Von der Klasse DREIECK zum Löschen aller Koordinaten", "Von einem Foto zu einem einzelnen Pixel"],
+              "Von dreieck1 und dreieck2 zur Klasse DREIECK",
+              ["Von der allgemeinen Klasse DREIECK zum Löschen aller einzelnen Koordinaten", "Von einem Foto zu einem einzelnen Pixel"],
               "Abstrahieren bedeutet, gemeinsame Bauplan-Merkmale mehrerer Objekte in einer Klasse zu bündeln.",
               "Von den Einzelbeispielen zum Bauplan.",
             ),
@@ -1433,8 +1447,8 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             ),
             cc(
               "Ein Verein druckt sein Wappen auf Briefpapier (2 cm) und auf eine Turnhallen-Fahne (3 m). Warum ist hier eine Vektorgrafik überlegen?",
-              "Sie lässt sich ohne Unschärfe oder Treppeneffekte beliebig vergrößern.",
-              ["Weil Pixelgrafiken nicht gedruckt werden dürfen.", "Weil Vektorgrafiken immer automatisch blinken."],
+              "Sie skaliert scharf ohne Treppeneffekte.",
+              ["Weil Pixelgrafiken aus technischen Gründen niemals gedruckt werden dürfen.", "Weil Vektorgrafiken immer blinken."],
               "Mathematische Formen skalieren verlustfrei von ganz klein bis riesig.",
               "Denke an den Größenunterschied von 2 cm zu 3 m.",
             ),
@@ -1442,22 +1456,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Auf dem Schulplakat ist das Logo an schrägen Kanten treppenförmig ausgefranst. Was ist wahrscheinlich passiert?",
-              "Das Logo wurde als kleine Pixelgrafik eingefügt und stark vergrößert.",
-              ["Man hat versehentlich Vektorgrafik statt Pixelgrafik verwendet.", "Das Papier war falsch herum eingelegt."],
+              "Kleine Pixelgrafik wurde stark vergrößert.",
+              ["Man hat versehentlich eine Vektorgrafik statt einer hochauflösenden Pixelgrafik verwendet.", "Das Papier war falsch herum eingelegt."],
               "Treppeneffekte beim Vergrößern sind das typische Zeichen eines zu grob gewählten Pixelrasters.",
               "Welches Grafikformat bekommt beim Zoomen Treppeneffekte?",
             ),
             cc(
               "Warum ist es nicht sinnvoll, ein echtes Porträtfoto Punkt für Punkt mit Vektor-Kreisen und Rechtecken nachbauen zu wollen?",
-              "Millionen feinste Farbnuancen von Haut und Haaren lassen sich viel natürlicher im Pixelraster als in einzelnen Geometrieformen beschreiben.",
-              ["Weil man Kreise in keinem Programm färben kann.", "Weil Vektorgrafiken niemals Rechtecke enthalten."],
+              "Feine Farbverläufe passen besser ins Pixelraster.",
+              ["Weil man geometrische Kreise in keinem Grafikprogramm farbig ausfüllen kann.", "Weil Vektorgrafiken nie Rechtecke haben."],
               "Jedes Verfahren hat seinen Bereich: Vektoren für klare Formen, Pixel für komplexe reale Aufnahmen.",
               "Vergleiche Aufwand und Bildwirkung bei einem echten Foto.",
             ),
             cc(
               "Du möchtest in einem schulischen Lageplan einzelne Klassenzimmer nachträglich breiter ziehen, ohne dass Nachbarräume verschwimmen. Warum hilft dir eine Vektorgrafik?",
-              "Jeder Raum ist ein eigenes bearbeitbares Objekt mit Koordinaten und Breite.",
-              ["Weil in einer Vektorgrafik nur die Farben, aber keine Formen gespeichert werden.", "Weil man nur ein einzelnes Pixel verschieben muss."],
+              "Jeder Raum ist ein eigenes bearbeitbares Objekt.",
+              ["Weil in einer Vektorgrafik ausschließlich die Farben, aber gar keine Formen gespeichert werden.", "Weil man nur ein einzelnes Pixel verschiebt."],
               "Objektorientierung erlaubt es, gezeichnete Formen jederzeit exakt nachzujustieren.",
               "Sind Objekte unabhängig oder zu einem festen Bild verschmolzen?",
             ),
@@ -1474,6 +1488,7 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
                 prompt: `Ein kleines Symbol liegt als Pixelgrafik vor. Das Raster ist <strong>${w} Pixel</strong> breit und <strong>${h} Pixel</strong> hoch. Aus wie vielen Bildpunkten (Pixeln) besteht das gesamte Bild?`,
                 given: [`Breite = ${w} Pixel`, `Höhe = ${h} Pixel`],
                 formulaHint: "Pixelanzahl = Breite · Höhe",
+                feedbackHint: "Multipliziere Breite und Höhe miteinander, um alle Bildpunkte im Raster zu zählen.",
                 fields: [
                   withSlips(
                     numberField("Pixelanzahl =", px, "Pixel"),
@@ -1494,6 +1509,7 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             return {
               prompt: `Eine Pixelgrafik mit <strong>${w} × ${h} Pixeln</strong> wird für einen größeren Ausdruck in der Breite verdoppelt und in der Höhe verdoppelt. Wie viele Bildpunkte muss das neue Raster insgesamt speichern?`,
               given: [],
+              feedbackHint: "Verdopple zuerst sowohl die Breite als auch die Höhe und multipliziere dann beide neuen Werte.",
               fields: [
                 withSlips(
                   numberField("Neue Pixelanzahl =", neuPx, "Pixel"),
@@ -1547,15 +1563,15 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             ),
             cc(
               "Was legt die Ebenenreihenfolge in einem Vektorgrafikdokument fest?",
-              "Welches Objekt im Vordergrund und welches dahinter liegt, wenn sie sich überschneiden",
-              ["Wie viele Wörter das Textfeld enthalten darf", "Mit welchem Programm die Datei geöffnet wird"],
+              "Welches Objekt im Vorder- oder Hintergrund liegt",
+              ["Wie viele Wörter und Zeichen jedes einzelne Textfeld maximal enthalten darf", "Mit welchem Programm man es öffnet"],
               "Objekte auf vorderen Ebenen überdecken Objekte auf hinteren Ebenen.",
               "Wie gestapelte Folien übereinander.",
             ),
             cc(
               "Kann man eine Gruppierung in Vektorgrafiksoftware auch wieder rückgängig machen, um ein Einzelteil zu färben?",
               "Ja, über „Gruppierung aufheben“",
-              ["Nein, gruppierte Objekte verschmelzen dauerhaft zu einem Foto", "Nur indem man das gesamte Grafikdokument neu anlegt"],
+              ["Nein, gruppierte Objekte verschmelzen dauerhaft zu einem Foto", "Nur durch ein komplett neues Grafikdokument"],
               "Vektorobjekte behalten ihre Selbstständigkeit innerhalb der Gruppe.",
               "Bleiben die einzelnen Objekte im Vektordokument erhalten?",
             ),
@@ -1563,22 +1579,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "In einem Verkehrszeichen-Entwurf siehst du den weißen Querbalken nicht, obwohl er in der Objektliste steht. Der rote Kreis hat „füllfarbe = rot“. Was ist die Ursache?",
-              "Der ausgefüllte rote Kreis liegt auf einer vorderen Ebene vor dem weißen Querbalken.",
-              ["Der weiße Querbalken hat keine Ebenen-Eigenschaft.", "Weil Kreis und Rechteck sich gegenseitig löschen."],
+              "Der rote Kreis liegt auf einer vorderen Ebene.",
+              ["Der weiße Querbalken besitzt als Rechteck überhaupt keine eigene Ebenen-Eigenschaft.", "Kreis und Rechteck löschen sich gegenseitig."],
               "Liegt eine deckende Fläche darüber, verschwindet das dahinter liegende Objekt optisch.",
               "Prüfe Überdeckung und Ebenenreihenfolge.",
             ),
             cc(
               "Warum verschiebt man vor dem Gruppieren zwei kleine Augen-Kreise auf einem Comicgesicht besser zuerst genau an die richtige Stelle – oder hebt danach noch einmal auf?",
-              "Weil man in einer bestehenden Gruppe sonst meist alle Objekte gemeinsam verschiebt statt nur ein einzelnes.",
-              ["Weil Kreise nie zu einer Gruppe gehören dürfen.", "Weil beim Gruppieren automatisch ein Textfeld gelöscht wird."],
+              "In einer Gruppe bewegen sich alle Teile gemeinsam.",
+              ["Weil Kreise in Vektorgrafikprogrammen grundsätzlich nicht zu einer Gruppe gehören dürfen.", "Weil beim Gruppieren Textfelder verschwinden."],
               "Gruppieren bündelt Aktionen auf alle Elemente der Gruppe.",
               "Wie verhalten sich Elemente innerhalb einer aktiven Gruppe?",
             ),
             cc(
               "Ein Freund meint: „Mein Plakat ist fertig – jetzt füge ich noch eine unsichtbare Linie über alle Objekte in Ebene 1 ein, damit alles verdeckt bleibt.“ Warum ändert das die Sichtbarkeit nicht?",
-              "Nur ausgefüllte Flächen verdecken andere Objekte; eine dünne Linie lässt den Bereich daneben sichtbar.",
-              ["Weil Linien in der Informatik gar keine Objekte sind.", "Weil Linien automatisch hinter jedem Rechteck liegen."],
+              "Nur gefüllte Flächen verdecken andere Objekte.",
+              ["Weil Linien in der Informatik überhaupt keine eigenständigen geometrischen Objekte sind.", "Weil Linien stets hinter Rechtecken liegen."],
               "Entscheidend für das Verdecken sind Position, Größe und ob ein Objekt deckend gefüllt ist.",
               "Wann verdeckt ein Objekt ein anderes?",
             ),
@@ -1590,7 +1606,7 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             cc(
               "Welche Klasse bildet im Klassendiagramm die gesamte Zeichenfläche ab, in der Rechtecke, Ellipsen und Linien liegen?",
               "GRAFIKDOKUMENT",
-              ["ZEICHEN", "FOLIE"],
+              ["ZEICHEN (aus Textdokumenten)", "FOLIE"],
               "GRAFIKDOKUMENT ist die umfassende Dokumentklasse der Vektorgrafik.",
               "Suche die Klasse für das Gesamtdokument.",
             ),
@@ -1603,8 +1619,8 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             ),
             cc(
               "Wie hängen die Klassen QUADRAT und RECHTECK geometrisch zusammen?",
-              "Ein QUADRAT ist eine Sonderform des RECHTECKs mit gleich langen Seiten.",
-              ["Ein RECHTECK hat fünf Ecken, ein QUADRAT vier.", "Sie haben nichts miteinander zu tun."],
+              "QUADRAT ist ein RECHTECK mit gleichen Seiten.",
+              ["Ein RECHTECK hat immer fünf Ecken und ein QUADRAT nur vier Ecken.", "Sie haben nichts miteinander zu tun."],
               "Ist bei einem Rechteck breite = höhe, entsteht ein Quadrat.",
               "Vergleiche Seitenlängen.",
             ),
@@ -1612,22 +1628,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Modellierst du ein Stoppschild mit weißem Text in einem roten KREIS auf einer GRAFIKDOKUMENT-Fläche: Welche Objekte brauchst du mindestens?",
-              "Ein GRAFIKDOKUMENT, darin mindestens einen KREIS (oder ELLIPSE) und ein TEXTFELD",
-              ["Nur ein TEXTDOKUMENT mit Absätzen", "Nur ein AUDIO-Objekt"],
+              "GRAFIKDOKUMENT, KREIS und TEXTFELD",
+              ["Ausschließlich ein TEXTDOKUMENT mit Absätzen und Zeichen ohne Zeichenfläche", "Nur ein AUDIO-Objekt"],
               "Die grafische Fläche und die Beschriftung werden als KREIS und TEXTFELD im GRAFIKDOKUMENT zusammengefasst.",
               "Welche Klassen stammen aus der Vektorgrafik-Welt?",
             ),
             cc(
               "Welchen Unterschied hat ein TEXTFELD im Grafikdokument gegenüber einer einfachen LINIE?",
-              "Ein TEXTFELD besitzt Textinhalt und Schriftattribute wie schriftart und schriftgröße.",
-              ["Ein TEXTFELD hat keine Position x und y.", "Eine LINIE kann nicht auf einer Ebene verschoben werden."],
+              "Es trägt Text und Schriftattribute.",
+              ["Ein TEXTFELD besitzt im Grafikdokument keine eigene Position über x und y.", "Eine LINIE lässt sich nicht verschieben."],
               "Textfelder kombinieren einen positionierten Rahmen mit Text- und Zeichenattributen.",
               "Was steckt zusätzlich in einem Textfeld?",
             ),
             cc(
               "Auf dem Klassenmodell einer Gruppenarbeit fehlt die Verbindung von GRAFIKDOKUMENT zu ELLIPSE. Welche Beziehung ergänzt du?",
               "enthält (GRAFIKDOKUMENT → ELLIPSE)",
-              ["ist gleich (ELLIPSE → TEXTFELD)", "löscht (ELLIPSE → GRAFIKDOKUMENT)"],
+              ["ist gleich (ELLIPSE → TEXTFELD im Dokument)", "löscht (ELLIPSE → GRAFIKDOKUMENT)"],
               "Alle platzierten Formen stehen in einer Enthält-Beziehung zum Grafikdokument.",
               "Welche Beziehung verbindet Dokument und Formen?",
             ),
@@ -1664,23 +1680,23 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           "text-attribute-klassen",
           [
             cc(
-              "Zu welcher Objektebene in der Textverarbeitung gehört das Attribut „Zeilenabstand“ (z. B. 1,5-fach) bzw. „Ausrichtung“ (z. B. Blocksatz)?",
-              "Zur Klasse ABSATZ",
-              ["Zur Klasse ZEICHEN", "Zur Klasse GRAFIKDOKUMENT"],
-              "Zeilenabstand und Ausrichtung sind typische Eigenschaften eines gesamten Absatzes.",
-              "Kann ein einzelner Buchstabe mitten im Satz zentriert werden?",
+              "Du rückst ein Zitat im Textdokument sauber über das Attribut „Einzug links“ um 2 cm ein. Welche Klasse verwaltet dieses Attribut?",
+              "ABSATZ (gilt für den ganzen Block)",
+              ["ZEICHEN (für jeden einzelnen Buchstaben)", "GRAFIKDOKUMENT"],
+              "Einzüge wirken wie Ausrichtung und Zeilenabstand immer auf den gesamten Absatz.",
+              "Gilt ein linker Einzug für einzelne Buchstaben oder für den ganzen Block?",
             ),
             cc(
               "Welches Attribut veränderst du auf Ebene der Klasse ZEICHEN?",
-              "Schriftfarbe oder Schriftschnitt (fett / kursiv)",
-              ["Papierformat A4", "Seitenränder links und rechts"],
+              "Schriftfarbe oder Schriftschnitt",
+              ["Papierformat A4 für alle Seiten des Dokuments", "Seitenränder links und rechts"],
               "Schriftart, Schriftgröße, Farbe und Schnitt betreffen einzelne Zeichen.",
               "Was lässt sich schon für ein einziges Wort verändern?",
             ),
             cc(
               "Welche Enthält-Kette beschreibt ein einfaches Textdokument richtig?",
-              "TEXTDOKUMENT → enthält → ABSATZ → enthält → ZEICHEN",
-              ["ZEICHEN → enthält → ABSATZ → enthält → TEXTDOKUMENT", "ABSATZ → enthält → TEXTDOKUMENT → enthält → FOLIE"],
+              "TEXTDOKUMENT → ABSATZ → ZEICHEN",
+              ["ZEICHEN → enthält → ABSATZ → enthält → TEXTDOKUMENT", "ABSATZ → TEXTDOKUMENT → FOLIE"],
               "Das Dokument gliedert sich in Absätze, und jeder Absatz besteht aus Zeichen.",
               "Sortiere vom größten Baustein zum kleinsten.",
             ),
@@ -1688,22 +1704,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Du klickst nur an den Anfang eines dreizeiligen Absatzes, ohne etwas zu markieren, und wählst „zentriert“. Warum rückt der gesamte Block in die Mitte?",
-              "Weil die Ausrichtung ein Attribut der Klasse ABSATZ ist und automatisch auf den aktuellen Absatz wirkt.",
-              ["Weil immer das ganze Dokument zentriert wird.", "Weil dein Computer alle Leerzeichen gelöscht hat."],
+              "Ausrichtung ist ein ABSATZ-Attribut.",
+              ["Weil beim Klicken automatisch immer das gesamte Textdokument zentriert wird.", "Weil alle Leerzeichen gelöscht wurden."],
               "Für Absatzattribute genügt der Cursor im gewünschten Absatz.",
               "Welche Klasse speichert die Ausrichtung?",
             ),
             cc(
               "Tim möchte 10 Zeilen Text um 2 cm einrücken und drückt dafür am Anfang jeder Zeile zehnmal die Leertaste. Warum zerfällt dieses Layout bei kleineren Schriftgrößen?",
-              "Leerzeichen sind ZEICHEN fester Breite statt eines sauberen ABSATZ-Einzugs; ändert sich der Umbruch, wandern die Leerzeichen mitten in den Text.",
-              ["Weil die Leertaste in Textdokumenten überhaupt nicht gespeichert wird.", "Weil man Textdokumente nie kleiner drucken darf."],
+              "Leerzeichen wandern beim neuen Zeilenumbruch mitten in den Text.",
+              ["Weil die Leertaste in modernen Textdokumenten überhaupt nicht als Zeichen gespeichert wird.", "Weil Textdokumente nicht kleiner drucken."],
               "Für Einrückungen ändert man das ABSATZ-Attribut „einzug“.",
               "Vergleiche das Einfügen von Zeichen mit dem Setzen eines Absatz-Attributs.",
             ),
             cc(
               "Wie verbesserst du in einem Referat einen unübersichtlichen Vergleich von drei Säugetier-Merkmalen sauber?",
-              "Durch Ändern von Überschrift-Attributen (fett, größere Schrift) und das Einfügen einer echten Tabelle",
-              ["Durch Hinzufügen von fünfzig Leerzeilen hintereinander", "Durch Färben jedes zweiten Buchstabens in grellem Gelb"],
+              "Mit klarer Überschrift und echter Tabelle",
+              ["Durch Hinzufügen von fünfzig Leerzeilen hintereinander zwischen den Zeilen", "Durch gelb gefärbte Einzelbuchstaben"],
               "Klare Schrift-Hierarchie und echte Tabellen ordnen Informationen verlässlich.",
               "Welches Objekt ordnet Zeilen und Spalten sauber?",
             ),
@@ -1715,21 +1731,21 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
             cc(
               "Welches Attribut gehört eindeutig zum gesamten TEXTDOKUMENT (und nicht zu einem einzelnen Zeichen)?",
               "Seitenränder",
-              ["Schriftfarbe eines Wortes", "Kursivdruck einer Zahl"],
+              ["Schriftfarbe eines einzelnen Wortes", "Kursivdruck einer Zahl"],
               "Seitenränder bestimmen den freien Rand auf den Seiten des Textdokuments.",
               "Was gilt für die Seiten des Dokuments?",
             ),
             cc(
               "Wann endet in der Textverarbeitung ein Objekt der Klasse ABSATZ?",
-              "Bei einer Absatzschaltung (Drücken der Eingabetaste / Enter)",
-              ["Nach jedem einzelnen Leerzeichen", "Sobald ein fettgedrucktes Wort folgt"],
+              "Mit der Enter-Taste (Absatzschaltung)",
+              ["Nach jedem einzelnen getippten Leerzeichen im Satz", "Sobald ein fettgedrucktes Wort folgt"],
               "Auch wenn sich Zeichenformate ändern, bleibt derselbe Absatz bis zur Enter-Taste erhalten.",
               "Welche Taste schließt einen Absatz ab?",
             ),
             cc(
               "Was verbessert die Lesbarkeit längerer Texte im Sinne von „Ändern von Attributwerten“ sinnvoll?",
-              "Angemessene Schriftgröße, übersichtlicher Zeilenabstand und klare Hervorhebungen wichtiger Begriffe",
-              ["Zehn verschiedene bunte Schriftarten in einem einzigen Absatz", "Sehr kleine Schrift 6 pt bei grellem Hintergrund"],
+              "Klare Schriftgröße und guter Zeilenabstand",
+              ["Zehn verschiedene bunte Schriftarten gemischt in einem einzigen Absatz", "Winzige Schrift 6 pt auf grellem Grund"],
               "Gezieltes Ändern von Attributwerten soll Übersicht und Lesbarkeit steigern.",
               "Was erleichtert dem Leser die Orientierung?",
             ),
@@ -1737,22 +1753,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "In einem Textdokument steckt ein Stundenplan aus Wochentagen und Fächern. Warum ist eine echte TABELLE dem Ausrichten mit Leerzeichen oder Tabstops deutlich überlegen?",
-              "Zellen halten Spalten auch dann ausgerichtet, wenn Fachnamen länger werden oder die Schriftgröße geändert wird.",
-              ["Weil eine Tabelle nur aus Grafiken ohne Buchstaben besteht.", "Weil man Text in einer Tabelle nicht mehr speichern kann."],
+              "Spalten bleiben auch bei längerem Text ausgerichtet.",
+              ["Weil eine Tabelle in Textdokumenten grundsätzlich nur aus Grafiken ohne Buchstaben besteht.", "Weil man Text sonst nicht speichern kann."],
               "Tabellenobjekte speichern Struktur in Zeilen und Spalten unabhängig vom genauen Textinhalt.",
               "Was passiert beim Einfügen eines längeren Fachnamens?",
             ),
             cc(
               "Ein Foto wird in einen Bericht eingefügt und verdeckt dort wichtigen Text. Welches Objekt-Attribut des eingefügten Bildes passt du an?",
-              "Textumfluss (Textumbruch) und Position/Größe des Bildobjekts",
-              ["Die Schriftfarbe aller Überschriften", "Die Dateierweiterung von .docx in .txt"],
+              "Textumfluss und Position des Bildes",
+              ["Die Schriftfarbe und Schriftart aller Überschriften im Dokument", "Die Dateiendung von .docx in .txt"],
               "Der Textumfluss legt fest, wie Absätze um das eingefügte Bild herumfließen.",
               "Welches Layoutmerkmal regelt das Zusammenspiel von Bild und Fließtext?",
             ),
             cc(
               "Auf der Objektkarte von absatz2 stehen „ausrichtung = linksbündig“, „zeilenabstand = 1,5“. Welcher Aufruf in Punktnotation wechselt ihn auf Blocksatz?",
               "absatz2.ausrichtung = „Blocksatz“",
-              ["zeichen.ausrichtung = „Blocksatz“", "TEXTDOKUMENT.fett = wahr"],
+              ["zeichen.ausrichtung = „Blocksatz“ (für alle Zeichen)", "TEXTDOKUMENT.fett = wahr"],
               "Objektname absatz2, Punkt, Attribut ausrichtung, neuer Wert „Blocksatz“.",
               "Nutze Punktnotation am Objekt absatz2.",
             ),
@@ -1812,22 +1828,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Bei der Probe im Klassenzimmer startet die Schülerin ihren Vortrag direkt im Bearbeitungsmodus. Welche zwei Nachteile fallen dem Publikum sofort auf?",
-              "Man sieht ablenkende Werkzeugleisten sowie die kommenden Folien am Rand, und Klick-Animationen laufen nicht ab.",
-              ["Die Datei wird automatisch gelöscht.", "Alle Bilder verwandeln sich sofort in reine Zahlen."],
+              "Werkzeugleisten bleiben sichtbar und Animationen starten nicht.",
+              ["Die geöffnete Präsentationsdatei wird direkt nach dem Start des Vortrags automatisch gelöscht.", "Alle Bilder werden zu reinen Zahlen."],
               "Darum wechselt man zu Beginn jedes Vortrags gezielt in den Vorführmodus.",
               "Was stört das Publikum im Bearbeitungsmodus?",
             ),
             cc(
               "Ein Referat über das Sonnensystem zeigt zuerst eine Frage im TEXTFELD und erst nach dem Klick des Redners das dazugehörige BILD. Welche Aussage stimmt?",
-              "Das schrittweise Einblenden des BILD-Objekts ist eine gezielte Animation per Methode im Vorführmodus.",
-              ["Animationen funktionieren nur ohne Textfelder.", "Dazu braucht man zehn identische Folien mit demselben Inhalt."],
+              "Gezielte Animation per Methode im Vorführmodus",
+              ["Animationen funktionieren nur ohne Textfelder auf komplett leeren Folien.", "Man braucht zehn identische Folien."],
               "Durch Animationen auf derselben Folie deckt man Informationen passend zum Vortrag auf.",
               "Wie blendet man Objekte auf einer Folie nacheinander ein?",
             ),
             cc(
               "Vergleiche ein reines TEXTDOKUMENT mit einem MULTIMEDIADOKUMENT aus objektorientierter Sicht.",
-              "Das Textdokument gliedert fortlaufenden Text in ABSÄTZE und ZEICHEN, das Multimediadokument ordnet Text, Bild und Ton seitenweise auf FOLIEn an.",
-              ["Ein Textdokument darf grundsätzlich niemals Bilder enthalten.", "Ein Multimediadokument hat niemals Textfelder."],
+              "Absätze und Zeichen vs. Medien auf einzelnen Folien",
+              ["Ein Textdokument darf im Unterschied zum Multimediadokument grundsätzlich gar keine Bilder enthalten.", "Ein Multimediadokument kennt keine Textfelder."],
               "Jeder Dokumenttyp hat die zu seinem Einsatz passende Klassenhierarchie.",
               "Schau auf die typischen Containerklassen beider Dokumentarten.",
             ),
@@ -1838,22 +1854,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Was macht in Punktnotation der Aufruf „hinweisBox.einblenden()“ im Vorführmodus?",
-              "Er ruft eine Methode auf, die das Objekt hinweisBox sichtbar werden lässt.",
-              ["Er speichert die gesamte Festplatte.", "Er ändert das Papierformat des Druckers."],
+              "Er macht hinweisBox als Methode sichtbar.",
+              ["Er speichert sofort alle offenen Dateien auf der gesamten Festplatte.", "Er ändert das Papierformat des Druckers."],
               "Methoden steuern unter anderem das Animieren einzelner Folienobjekte.",
               "einblenden() hat runde Klammern — worum handelt es sich?",
             ),
             cc(
               "Warum spricht man beim Zusammenspiel von Text, Foto und Tonspuren von einem „Multi“-mediadokument?",
-              "Weil mehrere Medienarten (Text, Bild, Ton) gemeinsam in einem Dokument kombiniert werden.",
-              ["Weil jede Präsentation exakt zehn Folien haben muss.", "Weil man nur ein einziges Programm benutzen darf."],
+              "Es verbindet mehrere Medienarten.",
+              ["Weil jede Präsentation aus mindestens zehn Folien bestehen muss.", "Weil man nur ein Programm nutzt."],
               "Multi-Media bedeutet das Verbinden mehrerer medialer Darstellungsformen.",
               "Zerlege das Wort „Multimedia“.",
             ),
             cc(
               "Auf FOLIE 2 liegen „diagramm1 : BILD“ und „ton1 : AUDIO“. Wer gehört im Klassendiagramm als enthaltendes Element davor?",
-              "FOLIE (und darüber MULTIMEDIADOKUMENT)",
-              ["ABSATZ (und darunter ZEICHEN)", "KREIS (und darunter LINIE)"],
+              "FOLIE (darüber MULTIMEDIADOKUMENT)",
+              ["ABSATZ (und darunter einzelne ZEICHEN im Fließtext)", "KREIS (und darunter LINIE)"],
               "MULTIMEDIADOKUMENT enthält FOLIE, und FOLIE enthält BILD sowie AUDIO.",
               "Ergänze die Enthält-Kette nach oben.",
             ),
@@ -1861,22 +1877,22 @@ export const STAGE_INFORMATIONSDARSTELLUNG: Stage = {
           [
             cc(
               "Während eines Vortrags soll eine kurze Tieraufnahme abgespielt werden, aber erst nachdem zwei Stichpunkte besprochen wurden. Was legst du auf der Folie fest?",
-              "Eine sinnvolle Reihenfolge der Animationen: zuerst die Stichpunkte einblenden, danach das AUDIO-Objekt abspielen.",
-              ["Den Ton direkt beim Öffnen des Programms im Bearbeitungsmodus starten.", "Die Stichpunkte in winziger 8-pt-Schrift verstecken."],
+              "Reihenfolge: erst Stichpunkte, dann AUDIO abspielen",
+              ["Den Ton direkt beim Öffnen des Programms automatisch schon im Bearbeitungsmodus starten.", "Stichpunkte in 8-pt-Schrift verstecken."],
               "Gezielte Methodenaufrufe und eine klare Animationsreihenfolge halten das Publikum bei der Sache.",
               "In welcher Reihenfolge soll was sichtbar oder hörbar sein?",
             ),
             cc(
               "Was passiert beim Drücken der Escape-Taste (Esc) während des Vorführmodus in den meisten Präsentationsprogrammen?",
-              "Man kehrt aus dem Vollbild in den Bearbeitungsmodus zurück.",
-              ["Die Folie wird um 180 Grad gedreht.", "Die Schriftfarbe wechselt auf unsichtbar."],
+              "Rückkehr in den Bearbeitungsmodus",
+              ["Die angezeigte Folie wird um genau 180 Grad auf den Kopf gedreht.", "Die Schriftfarbe wird unsichtbar."],
               "Zwischen Vorführen und Bearbeiten lässt sich jederzeit schnell hin- und herschalten.",
               "Wie verlässt man die laufende Bildschirmpräsentation?",
             ),
             cc(
               "Warum ist es praktisch, vor dem Vortrag auf dem Klassenrechner einmal kurz vom Bearbeitungs- in den Vorführmodus zu wechseln und wieder zurück?",
-              "Um zu prüfen, ob alle Bilder, Schriften, Animationen und Audioobjekte im Vollbild richtig laufen.",
-              ["Weil das Programm sonst gar nicht gespeichert werden darf.", "Weil die Maus nur im Vorführmodus angeschlossen wird."],
+              "Testet Bilder, Schrift, Animation und Ton im Vollbild",
+              ["Weil das Präsentationsprogramm die Datei sonst aus Sicherheitsgründen nicht speichern darf.", "Weil die Maus sonst ausfällt."],
               "Ein kurzer Probelauf deckt abgeschnittene Ränder oder fehlende Mediendateien frühzeitig auf.",
               "Was testest du damit vor den Augen der Klasse?",
             ),

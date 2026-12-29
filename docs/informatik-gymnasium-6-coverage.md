@@ -1,6 +1,6 @@
 # Informatik 6 Gymnasium · Lehrplanabgleich und Bestandsabgleich
 
-Stand: 15. November 2026. Paket: [`informatik-gymnasium-6/`](../informatik-gymnasium-6/), 12 Lektionen in 3 Etappen, 36 Abrufkarten in der Zelle `zam-academy:informatik-gymnasium-6` (Version `2026.11.1`).
+Stand: 29. Dezember 2026 (Paketversion `0.1`, fünfstufige Objekt-Werkstatt). Paket: [`informatik-gymnasium-6/`](../informatik-gymnasium-6/), 12 Lektionen in 3 Etappen, 36 Abrufkarten in der Zelle `zam-academy:informatik-gymnasium-6` (Version `2026.11.2`, unverändert).
 
 ## Lehrplanbasis (LehrplanPLUS Bayern)
 
