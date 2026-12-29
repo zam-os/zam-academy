@@ -33,11 +33,13 @@ The Grade 5 map skills recur in the first lesson. Grade 7 moves on to Asia and A
 
 [Map paths](../politik-mittelschule-6/src/figures/maps.json) derive from [Natural Earth v5.1.1, 1:110m countries](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.1/geojson/ne_110m_admin_0_countries.geojson) (public domain). The SVGs use present-day outlines. The Europe window maps longitude and latitude to `((lon + 16) × 11.5, (60 − lat) × 16)`, the Americas to `((lon + 119) × 7.3, (26 − lat) × 7.3)`. The river, mountain and land-bridge overlays are schematic. The medieval street plan is fictional.
 
-## Illustration
+## Illustrations (v0.3)
 
-[The home illustration](../politik-mittelschule-6/src/assets/burg-und-kloster.jpg) was generated with the built-in ImageGen tool using the following prompt.
+Version 0.3 replaces the former static raster home image (`burg-und-kloster.jpg`) with a drawn inline SVG journey map (`src/studio/trail.ts`, continuing Samira and Toni from Grade 5 GPG across four Grade 6 landscape bands) and 19 reactive inline SVG lesson scenes (`src/studio/scenes/{earth,history,society,community}.ts`), plus two comparison scenes (`ferriesCompare`, `colonialViews`) and 19 drawn find icons (`src/studio/icons.ts`). All drawings are offline inline SVGs without third-party requests or external fonts.
 
-> Historical scene, 3:2 landscape editorial illustration for a German grade-six history learning package. Show an imagined late-medieval Bavarian river valley seen from a slightly raised viewpoint. On the left, a credible small fortified stone castle on a wooded ridge, with a square keep, curtain wall and gate; down in the valley on the right, a distinct modest abbey with a Romanesque church, pitched roofs and a quadrangular cloister beside fields. A dirt path and a narrow stream connect the landscape visually. Both complexes must be easily distinguishable even at 400 pixels wide, with a clear sky line and no objects cut off. Rich moss greens, soft slate blue and warm terracotta, restrained warm late-summer light, believable stone textures, friendly hand-painted gouache texture for 11–12-year-olds. This is a fictional composite, not a reconstruction of named sites. No fantasy, fairy-tale towers, weapons, battles, modern objects, text, labels, frame, logos or watermark.
+## Grade 6 five-step upgrade (v0.3)
+
+All 19 lessons use five short steps (*Entdecken*, *Verstehen*, *Werkstatt*, *Üben*, *Zeigen*) and a single task row (quick check + 3 required tasks with tip + 2 harder voluntary bonus tasks without tip, removing Level 2 selection while preserving the former Level 2 writing task as voluntary *Extra* Text 2). The 14 verbatim expectations, `coverage.json`, `cell.json` (19 atoms, 38 cards), `replaces-de-by.json`, and storage key (`politik_ms6_academy_progress_v1`) remain unchanged; v0.2 completed lessons stay completed via migration.
 
 ## Existing cards and integration
 
