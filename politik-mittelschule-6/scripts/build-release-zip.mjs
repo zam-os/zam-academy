@@ -80,9 +80,9 @@ Hinweis für Eltern und Lehrkräfte
 Fortschritt und eigene Texte bleiben im Browserprofil. Bei geteiltem Konto
 löscht „Lokalen Fortschritt zurücksetzen“ im Lernpfad auch alle Texte.
 
-In einer Lektion wählst du unter „Arbeitsweise“ zwischen
-- „Level 1 · mit Leitfragen“ und
-- „Level 2 · Transfer“.
+In jeder Lektion arbeitest du in fünf kurzen Schritten:
+1. Entdecken · 2. Verstehen · 3. Werkstatt · 4. Üben (mit freiwilligem Bonus) · 5. Zeigen (mit freiwilligem Extra-Text).
+Für das Fundstück auf deiner Zeitleiste reichen die Werkstatt und die Aufgaben mit Tipp – der Bonus ist freiwillig.
 
 Behalten mit ZAM: Die Zelle "Geschichte/Politik/Geographie 6 Mittelschule (ZAM Academy)"
 hält, was du hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

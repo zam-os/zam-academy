@@ -79,11 +79,10 @@ SOFORT-START OHNE INSTALLATION
    - Linux:   "${appFile}" oder "./start-linux.sh"
 
 Keine Installation, kein Server und kein Internet erforderlich.
-Dein Fortschritt bleibt im Browser gespeichert.
+Dein Fortschritt und deine eigenen Texte bleiben im Browser gespeichert.
 
-In einer Lektion wählst du unter „Arbeitsweise“ zwischen
-- „Level 1 · mit Leitfragen“ und
-- „Level 2 · Transfer“.
+Jede Lektion führt dich in fünf kurzen Schritten durch das Thema:
+1. Entdecken  2. Verstehen  3. Werkstatt  4. Üben (mit freiwilligem Bonus)  5. Zeigen.
 
 Behalten mit ZAM: Die Zelle "Geschichte 6 Gymnasium (ZAM Academy)"
 hält, was du hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.
