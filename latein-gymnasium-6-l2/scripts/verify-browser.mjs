@@ -1,3 +1,8 @@
+// Opens the built single file in an own headless Chrome with an empty profile.
+// Parts can run at the same time: BROWSER_QA_PART=lessons|studio|positions,
+// BROWSER_QA_VIEWS=light-1280,dark-320 and BROWSER_QA_SLICE=1/3 split the
+// studio part.
+import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import {
 	mkdirSync,
@@ -6,16 +11,18 @@ import {
 	rmSync,
 	writeFileSync,
 } from "node:fs";
-import assert from "node:assert/strict";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { auditPositions, auditStudio } from "./audit-studio.mjs";
 
-const root = fileURLToPath(new URL("../", import.meta.url));
-const output = process.env.BROWSER_QA_DIR ?? "/private/tmp/zam-l6-browser";
-mkdirSync(output, { recursive: true });
-const lessons = JSON.parse(readFileSync(`${root}/src/curriculum/lessons.json`));
-const profile = mkdtempSync(join(tmpdir(), "zam-latin6-browser-"));
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const STORE = "latein_gym6_l2_academy_progress_v1";
+const ALOUD_LESSON = "l6-aussprache";
+const out =
+	process.env.BROWSER_QA_DIR ?? mkdtempSync(join(tmpdir(), "zam-la-gym6-l2-qa-"));
+mkdirSync(out, { recursive: true });
+const profile = mkdtempSync(join(tmpdir(), "zam-la-gym6-l2-profile-"));
 const chrome = spawn(
 	process.env.CHROME_BIN ??
 		"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -28,350 +35,382 @@ const chrome = spawn(
 		"--disable-sync",
 		"--disable-default-apps",
 		"--no-default-browser-check",
+		"--disable-ipc-flooding-protection",
 		`--user-data-dir=${profile}`,
 		"about:blank",
 	],
-	{ stdio: ["ignore", "ignore", "pipe", "pipe", "pipe"] },
+	{ stdio: ["ignore", "ignore", "ignore", "pipe", "pipe"] },
 );
-
-let seq = 0,
-	buffer = "";
+const closed = new Promise((done) => chrome.once("close", done));
 const pending = new Map();
-const closed = new Promise((resolve) => chrome.once("close", resolve));
+const exceptions = [];
+const external = [];
+let nextId = 0;
+let buffer = "";
+let sessionId;
 chrome.on("error", (error) => {
 	for (const job of pending.values()) job.reject(error);
 });
-const errors = [];
-const requests = [];
 chrome.stdio[4].on("data", (chunk) => {
-	buffer += chunk.toString();
-	let index;
-	while ((index = buffer.indexOf("\0")) >= 0) {
-		const line = buffer.slice(0, index);
-		buffer = buffer.slice(index + 1);
-		if (!line) continue;
-		const msg = JSON.parse(line);
-		if (msg.id) {
-			const job = pending.get(msg.id);
-			pending.delete(msg.id);
-			if (!job) continue;
-			if (msg.error) job.reject(Error(JSON.stringify(msg.error)));
-			else job.resolve(msg.result);
-		} else {
-			if (msg.method === "Runtime.exceptionThrown")
-				errors.push(msg.params.exceptionDetails);
-			if (msg.method === "Network.requestWillBeSent")
-				requests.push(msg.params.request.url);
-		}
+	buffer += chunk;
+	const lines = buffer.split("\0");
+	buffer = lines.pop();
+	for (const line of lines) {
+		const m = JSON.parse(line);
+		if (m.id) {
+			const job = pending.get(m.id);
+			pending.delete(m.id);
+			if (m.error) job?.reject(new Error(JSON.stringify(m.error)));
+			else job?.resolve(m.result);
+		} else if (m.method === "Runtime.exceptionThrown")
+			exceptions.push(m.params.exceptionDetails);
+		else if (
+			m.method === "Network.requestWillBeSent" &&
+			/^https?:/.test(m.params.request.url)
+		)
+			external.push(m.params.request.url);
 	}
 });
-
-function send(method, params = {}, sessionId) {
+function send(method, params = {}) {
 	return new Promise((resolve, reject) => {
-		const id = ++seq;
-		const timer = setTimeout(() => {
-			pending.delete(id);
-			reject(Error(`Chrome timed out: ${method}`));
-		}, 15000);
-		pending.set(id, {
-			resolve: (value) => {
-				clearTimeout(timer);
-				resolve(value);
-			},
-			reject: (error) => {
-				clearTimeout(timer);
-				reject(error);
-			},
-		});
+		const id = ++nextId;
+		pending.set(id, { resolve, reject });
 		chrome.stdio[3].write(
-			JSON.stringify({
-				id,
-				method,
-				params,
-				...(sessionId ? { sessionId } : {}),
-			}) + "\0",
+			`${JSON.stringify({ id, method, params, ...(sessionId ? { sessionId } : {}) })}\0`,
 		);
 	});
 }
-
-let session;
-let currentTargetId;
-const page = (method, params) => send(method, params, session);
-const evaluate = async (expression) => {
-	const value = await page("Runtime.evaluate", {
+async function evaluate(expression) {
+	const r = await send("Runtime.evaluate", {
 		expression,
-		returnByValue: true,
 		awaitPromise: true,
+		returnByValue: true,
 	});
-	if (value.exceptionDetails)
-		throw Error(JSON.stringify(value.exceptionDetails));
-	return value.result.value;
-};
-const screenshot = async (name) => {
-	const result = await page("Page.captureScreenshot", {
-		format: "png",
-		captureBeyondViewport: true,
-	});
-	writeFileSync(`${output}/${name}.png`, Buffer.from(result.data, "base64"));
-};
-const openTab = async ({ width, height, mobile, theme }) => {
-	if (currentTargetId) {
-		await send("Target.closeTarget", { targetId: currentTargetId });
+	if (r.exceptionDetails) throw new Error(JSON.stringify(r.exceptionDetails));
+	return r.result.value;
+}
+const plain = (text) => text.replaceAll("\u00a0", " ").trim();
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+async function go(url, title) {
+	await send("Page.navigate", { url });
+	for (let i = 0; i < 100; i++) {
+		if (
+			await evaluate(
+				`document.querySelector('main h1')?.textContent.replaceAll('\u00a0',' ').trim()===${JSON.stringify(title)}`,
+			)
+		) {
+			await evaluate(
+				"new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))",
+			);
+			return;
+		}
+		await pause(20);
 	}
+	throw new Error(`Page did not render: ${url}`);
+}
+async function shot(name) {
+	const metrics = await send("Page.getLayoutMetrics");
+	const height = Math.ceil(metrics.cssContentSize.height);
+	const { data } = await send("Page.captureScreenshot", {
+		format: "jpeg",
+		quality: 60,
+		captureBeyondViewport: true,
+		clip: { x: 0, y: 0, width: await evaluate("innerWidth"), height, scale: 1 },
+	});
+	writeFileSync(`${out}/${name}.jpg`, Buffer.from(data, "base64"));
+}
+function contrast(foreground, background) {
+	const rgb = (value) =>
+		value.startsWith("#")
+			? [1, 3, 5].map((i) => parseInt(value.slice(i, i + 2), 16))
+			: value
+					.match(/[\d.]+/g)
+					.slice(0, 3)
+					.map(Number);
+	const luminance = (value) =>
+		rgb(value)
+			.map((n) => n / 255)
+			.map((n) => (n <= 0.04045 ? n / 12.92 : ((n + 0.055) / 1.055) ** 2.4))
+			.reduce((sum, n, i) => sum + n * [0.2126, 0.7152, 0.0722][i], 0);
+	const a = luminance(foreground),
+		b = luminance(background);
+	return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+}
+async function stageColours() {
+	return evaluate(
+		`Array.from(document.querySelectorAll('.stage')).map(stage => ({id:stage.dataset.stage,icon:getComputedStyle(stage.querySelector('h3')).color,border:getComputedStyle(stage).borderTopColor,surface:getComputedStyle(stage).getPropertyValue('--surface').trim()}))`,
+	);
+}
+
+const part = process.env.BROWSER_QA_PART ?? "all";
+const lessons = JSON.parse(readFileSync(`${root}/src/curriculum/lessons.json`));
+const base = pathToFileURL(join(root, "dist/index.html")).href;
+const report = [];
+async function qa() {
 	const { targetId } = await send("Target.createTarget", {
 		url: "about:blank",
 	});
-	currentTargetId = targetId;
-	session = (await send("Target.attachToTarget", { targetId, flatten: true }))
-		.sessionId;
-	await page("Page.enable");
-	await page("Runtime.enable");
-	await page("Network.enable");
-	await page("Emulation.setDeviceMetricsOverride", {
-		width,
-		height,
+	({ sessionId } = await send("Target.attachToTarget", {
+		targetId,
+		flatten: true,
+	}));
+	await send("Page.enable");
+	await send("Runtime.enable");
+	await send("Network.enable");
+	await send("Emulation.setDeviceMetricsOverride", {
+		width: 1280,
+		height: 1000,
 		deviceScaleFactor: 1,
-		mobile,
+		mobile: false,
 	});
-	await page("Page.navigate", {
-		url: pathToFileURL(join(root, "dist/index.html")).href,
-	});
-	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector(".hero")')) break;
-		await new Promise((r) => setTimeout(r, 25));
+	if (part === "all" || part === "positions") {
+		await send("Page.navigate", { url: base });
+		await pause(300);
+		const audit = await auditPositions({
+			send,
+			evaluate,
+			ids: lessons.map((l) => l.id),
+		});
+		console.log(JSON.stringify(audit, null, 1));
+		report.push({ positions: audit.summary });
+		assert.deepEqual(audit.problems, []);
 	}
-	await evaluate(
-		`document.documentElement.dataset.theme=${JSON.stringify(theme)};document.querySelector('meta[name="color-scheme"]').content=${JSON.stringify(theme)}`,
-	);
-};
-const route = async (hash) => {
-	await evaluate(`new Promise((resolve) => {
-		const target = ${JSON.stringify(hash)};
-		const nextUrl = location.pathname + location.search + (target || "");
-		if (location.hash !== target) {
-			history.replaceState(null, "", nextUrl);
-		}
-		window.dispatchEvent(new HashChangeEvent("hashchange"));
-		setTimeout(resolve, 15);
-	})`);
-};
-
-const CAPTURE_SET = new Set([
-	"l6-aussprache",
-	"l6-a-o-deklination",
-	"l6-numeralia",
-	"l6-perfekt",
-	"l6-plusquamperfekt-futur",
-	"l6-aci-zeitverhaeltnisse",
-	"l6-rom-topografie",
-	"l6-vesuv-pompeji",
-	"l6-gruendung-koenigszeit",
-	"l6-schule-kalender",
-	"l6-olympier",
-	"l6-herakles-aeneas",
-]);
-
-try {
-	let states = 0;
-	for (const theme of ["light", "dark"]) {
-		await openTab({ width: 1280, height: 1100, mobile: false, theme });
-		assert.equal(
-			await evaluate('document.querySelectorAll(".lesson-link").length'),
-			40,
-		);
-		await screenshot(`path-${theme}`);
-		for (const lesson of lessons)
-			for (const level of [1, 2]) {
-				await route(`#lesson=${lesson.id}&level=${level}`);
-				const result = await evaluate(
-					`({title:document.querySelector('main h1')?.textContent,prompt:document.querySelector('.task-prompt')?.textContent,body:document.querySelector('main')?.innerText,quiz:document.querySelectorAll('.quiz-choice').length,practice:document.querySelectorAll('.practice-input').length,goals:document.querySelectorAll('[data-workshop]').length,svgs:document.querySelectorAll('.workshop svg').length,over:document.documentElement.scrollWidth>innerWidth,initial:document.querySelector('#workshop-status')?.textContent,svgOverflow:Array.from(document.querySelectorAll('.workshop svg [data-diagram-focus]')).flatMap(g=>{const rect=g.querySelector('rect');if(!rect)return[];const rb=rect.getBBox();return Array.from(g.querySelectorAll('text')).filter(t=>{const tb=t.getBBox();return tb.x<rb.x+2||tb.x+tb.width>rb.x+rb.width-2;}).map(t=>t.textContent);})})`,
-				);
-				assert.equal(result.title, lesson.title);
-				assert.equal(result.prompt, lesson.tasks[level].prompt);
-				assert.equal(result.quiz, 3);
-				assert.equal(result.practice, 2);
-				assert.equal(result.goals, 3);
-				assert.ok(result.svgs >= 2, `${lesson.id} missing workshop SVGs`);
-				assert.ok(result.initial.startsWith("0 von 3"));
-				assert.equal(result.over, false, lesson.id);
-				assert.deepEqual(result.svgOverflow, [], `${lesson.id} SVG overflow`);
-				assert.ok(!/NaN|undefined/.test(result.body), `${lesson.id} NaN/undefined`);
-				if (level === 1 && CAPTURE_SET.has(lesson.id)) {
-					await screenshot(`${lesson.id}-level${level}-${theme}`);
-				}
-				states++;
-			}
-		await route("#view=reference");
-		assert.ok(
-			(await evaluate('document.querySelector("main").innerText')).includes(
-				"Formen- und Satzlehre",
-			),
-		);
-		await screenshot(`reference-${theme}`);
+	if (part === "all" || part === "studio") {
+		await send("Page.navigate", { url: base });
+		await pause(150);
+		const audit = await auditStudio({ send, evaluate, go, shot, base, root });
+		console.log(JSON.stringify(audit, null, 1));
+		report.push({ studio: audit.summary });
+		assert.deepEqual(audit.problems, []);
 	}
-	await openTab({ width: 1280, height: 1100, mobile: false, theme: "light" });
-	// Every workshop is reached through its real change handlers.
-	for (const lesson of lessons) {
-		await route(`#lesson=${lesson.id}&level=1`);
-		assert.equal(
-			await evaluate("document.querySelector('main h1')?.textContent"),
-			lesson.title,
-		);
-		await evaluate(
-			`var answers=${JSON.stringify(lesson.workshop.goals.map((g) => g.answer))};document.querySelectorAll('[data-workshop]').forEach((el,i)=>{el.value=answers[i];el.dispatchEvent(new Event('change',{bubbles:true}));});`,
-		);
-		assert.ok(
-			(
-				await evaluate('document.querySelector("#workshop-status").textContent')
-			).startsWith("3 von 3"),
-			lesson.id,
-		);
-	}
-	// Check persistence, quiz, macron-insensitive short answers, rubric gate, and aloud checkbox.
-	const first = lessons[0];
-	await route(`#lesson=${first.id}&level=1`);
-	await evaluate(
-		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.wrong[0])}).click()`,
-	);
-	assert.ok(
-		!(
-			await evaluate('document.querySelector("#quiz-feedback").innerText')
-		).includes(first.quiz.explanation),
-	);
-	await evaluate(
-		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.answer)}).click()`,
-	);
-	await evaluate(
-		`document.querySelectorAll('.practice-input')[0].value='mi';document.querySelectorAll('.practice-input')[1].value='w';document.querySelector('#practice-form').requestSubmit()`,
-	);
-	assert.ok(
-		(await evaluate('document.querySelector("#practice-feedback").innerText')).includes("2 von 2 richtig"),
-	);
-	await evaluate('document.querySelector("#aloud-done").click()');
-	await evaluate(
-		`var draft=document.querySelector('#draft');draft.value='amīce: vorletzte Silbe -mī- lang; dominus: drittletzte do-; rēgīna: vorletzte -gī- lang.';draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click()`,
-	);
-	assert.equal(await evaluate('document.querySelector("#accept").disabled'), true);
-	await evaluate(
-		`document.querySelectorAll('.criterion').forEach(el=>{el.checked=true;el.dispatchEvent(new Event('change',{bubbles:true}));});document.querySelector('#accept').click()`,
-	);
-	assert.ok(
-		(await evaluate('document.querySelector("#progress-strip").innerText')).includes("1 von 40"),
-	);
-	await page("Page.reload");
-	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector("#draft")')) break;
-		await new Promise((r) => setTimeout(r, 20));
-	}
-	assert.ok(
-		(await evaluate('document.querySelector("#draft").value')).includes("dominus"),
-	);
-	assert.ok(
-		(await evaluate('document.querySelector("#progress-strip").innerText')).includes("1 von 40"),
-	);
-	await evaluate(
-		`var draft=document.querySelector('#draft');draft.value='Geänderter Entwurf mit mehr als zwanzig Zeichen.';draft.dispatchEvent(new Event('input',{bubbles:true}));`,
-	);
-	assert.ok(
-		(await evaluate('document.querySelector("#progress-strip").innerText')).includes("0 von 40"),
-	);
-	// Check interactive labs
-	await route("#lesson=l6-numeralia&level=1");
-	await evaluate(
-		`var s=document.querySelector('#numeral-slider');s.value='9';s.dispatchEvent(new Event('input'));`,
-	);
-	assert.ok(
-		(await evaluate('document.querySelector("#numeral-readout").textContent')).includes("9 = IX"),
-	);
-	await route("#lesson=l6-plusquamperfekt-futur&level=1");
-	await evaluate(
-		`var v=document.querySelector('#verb-id'),t=document.querySelector('#verb-tense');v.value='ducere';t.value='futur1';t.dispatchEvent(new Event('change'));`,
-	);
-	assert.ok(
-		(await evaluate('document.querySelector("#verb-readout").textContent')).includes("dūcet"),
-	);
-	await route("#lesson=l6-aci-zeitverhaeltnisse&level=1");
-	await evaluate(
-		`var h=document.querySelector('#aci-head'),inf=document.querySelector('#aci-inf');h.value='perfekt';inf.value='perfekt';inf.dispatchEvent(new Event('change'));`,
-	);
-	assert.ok(
-		(await evaluate('document.querySelector("#aci-readout").textContent')).includes("gekommen war"),
-	);
-	await route("#lesson=l6-rom-topografie&level=1");
-	await evaluate('document.querySelector("[data-map-focus=bauten]").click()');
-	assert.equal(
-		await evaluate('document.querySelector("[data-map-layer=zentrum]").style.opacity'),
-		"0.18",
-	);
-	await route("#lesson=l6-italien-magna-graecia&level=1");
-	await evaluate('document.querySelector("[data-map-focus=vesuv]").click()');
-	assert.equal(
-		await evaluate('document.querySelector("[data-map-layer=staedte]").style.opacity'),
-		"0.18",
-	);
-	await route("#lesson=l6-olympier&level=1");
-	await evaluate('document.querySelector("[data-olympier-btn=\'2\']").click()');
-	assert.ok(
-		(await evaluate('document.querySelector("[data-olympier-readout]").textContent')).includes("Vulcānus"),
-	);
-	// Modal dialog open & close
-	await evaluate('document.querySelector("#zam").click()');
-	assert.equal(await evaluate('document.querySelector("#dialog").open'), true);
-	await evaluate('document.querySelector("#close-dialog").click()');
-	assert.equal(await evaluate('document.querySelector("#dialog").open'), false);
-	// Responsive checks at 390 and 720 px
-	for (const width of [390, 720]) {
+	if (part === "all" || part === "lessons") {
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 1280,
+			height: 1000,
+			deviceScaleFactor: 1,
+			mobile: false,
+		});
+		let states = 0;
+		const themeColours = {};
 		for (const theme of ["light", "dark"]) {
-			await openTab({
-				width,
-				height: 844,
-				mobile: width === 390,
-				theme,
-			});
-			for (const id of ["", ...lessons.map((l) => l.id), "reference"]) {
-				await route(
-					id === "reference"
-						? "#view=reference"
-						: id
-							? `#lesson=${id}&level=2`
-							: "",
+			await send("Page.navigate", { url: base });
+			await pause(100);
+			await evaluate(
+				`document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
+			);
+			assert.equal(
+				await evaluate(`document.querySelectorAll('.lesson-link').length`),
+				lessons.length,
+			);
+
+			const colours = await stageColours();
+			assert.equal(new Set(colours.map((c) => c.icon)).size, 8);
+			for (const colour of colours) {
+				assert.equal(colour.icon, colour.border);
+				assert.ok(
+					contrast(colour.icon, colour.surface) >= 4.5,
+					`Stage ${colour.id} has insufficient contrast in ${theme}`,
+				);
+			}
+			themeColours[theme] = colours.map((c) => c.icon);
+			await shot(`${theme}-path`);
+			for (const lesson of lessons) {
+				await go(`${base}#lesson=${lesson.id}&step=show`, lesson.title);
+				const content = await evaluate(
+					`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,hasLevel:Boolean(document.querySelector('#level')),text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
+				);
+				assert.equal(plain(content.title), lesson.title);
+				assert.equal(plain(content.task), lesson.tasks[1].prompt);
+				assert.equal(content.hasLevel, false);
+				assert.equal(content.theme, theme);
+				assert.ok(!/NaN|undefined/.test(content.text));
+				assert.equal(content.overflow, false);
+
+				await evaluate(
+					`{const draft=document.querySelector('#draft');draft.value=${JSON.stringify(lesson.tasks[1].model)};draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelector('#second-text').open=true;const draft2=document.querySelector('#draft-2');draft2.value=${JSON.stringify(lesson.tasks[2].model)};draft2.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare-2').click();}`,
+				);
+				assert.equal(
+					await evaluate(
+						"document.querySelector('#comparison .model-answer .material')?.textContent",
+					),
+					lesson.tasks[1].model,
+				);
+				assert.equal(
+					await evaluate(
+						"document.querySelector('#comparison-2 .model-answer .material')?.textContent",
+					),
+					lesson.tasks[2].model,
+				);
+				assert.equal(
+					await evaluate("document.querySelectorAll('#comparison .criterion').length"),
+					lesson.tasks[1].criteria.length,
+				);
+				assert.equal(
+					await evaluate("document.querySelectorAll('#comparison-2 .criterion').length"),
+					lesson.tasks[2].criteria.length,
 				);
 				assert.equal(
 					await evaluate("document.documentElement.scrollWidth>innerWidth"),
 					false,
-					`overflow ${width} ${id}`,
 				);
-				if (width === 390 && ["", "l6-rom-topografie", "l6-numeralia", "reference"].includes(id)) {
-					await screenshot(`mobile-390-${id || "path"}-${theme}`);
-				}
+				await shot(`${theme}-${lesson.id}`);
+				states++;
 			}
+			console.log(`${theme}, ${lessons.length} rendered lessons checked`);
+			await go(`${base}#view=reference`, "Merksätze & Praxis");
+			assert.equal(
+				await evaluate(`document.querySelectorAll('main details').length`),
+				// 16 form tables and the key rules of eight stages.
+				24,
+			);
+			await evaluate(
+				`document.querySelectorAll('details').forEach(x=>x.open=true)`,
+			);
+			await shot(`${theme}-reference`);
 		}
-	}
-	assert.deepEqual(errors, []);
-	assert.deepEqual(
-		requests.filter((url) => /^https?:/.test(url)),
-		[],
-	);
-	writeFileSync(
-		`${output}/report.json`,
-		JSON.stringify(
-			{
-				states,
-				lessons: 40,
-				workshopGoals: 120,
-				themes: ["light", "dark"],
-				levels: [1, 2],
-				responsiveWidths: [390, 720, 1280],
-				runtimeErrors: 0,
-				externalRequests: 0,
-			},
-			null,
+
+		assert.notDeepEqual(themeColours.light, themeColours.dark);
+		await send("Page.navigate", { url: base });
+		await pause(100);
+		await send("Emulation.setEmulatedMedia", {
+			features: [{ name: "prefers-color-scheme", value: "dark" }],
+		});
+		await evaluate("delete document.documentElement.dataset.theme");
+		assert.deepEqual(
+			(await stageColours()).map((c) => c.icon),
+			themeColours.dark,
+		);
+		await evaluate("document.documentElement.dataset.theme='light'");
+		assert.deepEqual(
+			(await stageColours()).map((c) => c.icon),
+			themeColours.light,
+		);
+		await send("Emulation.setEmulatedMedia", { features: [] });
+
+		// Legacy &level= deep link opens the lesson and strips &level=.
+		const lesson = lessons[0];
+		await go(`${base}#lesson=${lesson.id}&level=2`, lesson.title);
+		assert.equal(
+			await evaluate(`location.hash.includes('level=')`),
+			false,
+		);
+
+		// Exercise actual UI completion and reload persistence on practice & both writing fields.
+		await go(`${base}#lesson=${lesson.id}&step=practice`, lesson.title);
+		const answer = (text) =>
+			evaluate(
+				`{const b=[...document.querySelectorAll('.answer')].find(b=>b.textContent.trim()===${JSON.stringify(text)});b.click();document.querySelector('#say p').textContent}`,
+			);
+		const quizDone = () =>
+			evaluate(
+				`JSON.parse(localStorage.getItem('${STORE}')).quizDone.includes('${lesson.id}')`,
+			);
+		const { quiz } = lesson;
+		const slip = await answer(quiz.wrong[0]);
+		assert.ok(slip.length > 10 && !slip.startsWith("Richtig"));
+		assert.ok(!slip.includes(quiz.explanation));
+		assert.equal(await quizDone(), false);
+		assert.equal(await answer(quiz.answer), `Richtig! ${quiz.explanation}`);
+		await pause(20);
+		assert.equal(await quizDone(), true);
+
+		// Bonus tasks appear on pages 5 & 6 with no upfront tip; help arrives after wrong try.
+		await evaluate(`document.querySelectorAll('#step [data-page]')[4].click()`);
+		assert.equal(await evaluate(`Boolean(document.querySelector('#step .tip'))`), false);
+		assert.equal(await evaluate(`Boolean(document.querySelector('#bonus-note'))`), true);
+
+		await go(`${base}#lesson=${lesson.id}&step=show`, lesson.title);
+		for (const slot of [1, 2]) {
+			const suffix = slot === 1 ? "" : "-2";
+			if (slot === 2)
+				await evaluate(`document.querySelector('#second-text').open=true`);
+			assert.equal(
+				await evaluate(
+					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${slot}')`,
+				),
+				false,
+			);
+			await evaluate(
+				`{const d=document.querySelector('#draft${suffix}');d.value=${JSON.stringify(lesson.tasks[slot].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare${suffix}').click();document.querySelectorAll('#comparison${suffix} .criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept${suffix}').click();}`,
+			);
+			await pause(20);
+			assert.equal(
+				await evaluate(
+					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${slot}')`,
+				),
+				true,
+			);
+		}
+		await send("Page.reload");
+		await pause(150);
+		assert.equal(
+			await evaluate(
+				`JSON.parse(localStorage.getItem('${STORE}')).writingDone.length`,
+			),
 			2,
-		),
+		);
+		await go(
+			`${base}#lesson=${ALOUD_LESSON}&step=understand`,
+			lessons.find((l) => l.id === ALOUD_LESSON).title,
+		);
+		await evaluate(
+			`{const dots=[...document.querySelectorAll('#step [data-page]')];for(const d of dots){d.click();if(document.querySelector('#listen'))break;}document.querySelector('#listen').click()}`,
+		);
+		await pause(2500);
+		const voice = await evaluate(
+			"document.querySelector('#voice-status').textContent",
+		);
+		assert.match(voice, /Lies laut mit|keine passende Stimme|wird geladen|unterbrochen|liest/);
+		await evaluate("document.querySelector('#partner-listened').click()");
+		assert.equal(
+			await evaluate(
+				`JSON.parse(localStorage.getItem('${STORE}')).aloudDone.includes('${ALOUD_LESSON}')`,
+			),
+			true,
+		);
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 390,
+			height: 844,
+			deviceScaleFactor: 1,
+			mobile: true,
+		});
+		await shot("mobile-lesson");
+		assert.equal(
+			await evaluate(`document.documentElement.scrollWidth>innerWidth`),
+			false,
+		);
+		await evaluate(`document.querySelector('#zam').click()`);
+		assert.equal(await evaluate(`document.querySelector('#dialog').open`), true);
+		await shot("mobile-dialog");
+		await evaluate(`document.querySelector('#dialog').close()`);
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 1280,
+			height: 1000,
+			deviceScaleFactor: 1,
+			mobile: false,
+		});
+		report.push({
+			lessons: lessons.length,
+			states,
+			voice,
+			bonusRowAndReload: true,
+			legacyLevelLinkStripped: true,
+			mobileOverflow: false,
+			themeAccentsVerified: true,
+			helpAfterWrongAnswer: true,
+			modelComparisonVerified: true,
+		});
+	}
+}
+try {
+	await qa();
+	assert.deepEqual(exceptions, []);
+	assert.deepEqual(external, []);
+	writeFileSync(
+		`${out}/report.json`,
+		JSON.stringify({ report, exceptions, external }, null, 2),
 	);
-	console.log(
-		`ok: ${states} lesson/level/theme views; 120 goals; responsive checks at 390/720 px; interaction and persistence checks; no runtime errors or network requests.`,
-	);
+	console.log(JSON.stringify({ report, exceptions, external, artifacts: out }));
 } finally {
 	chrome.kill();
 	await closed;

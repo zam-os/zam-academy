@@ -79,8 +79,11 @@ Fortschritt und Textentwürfe bleiben lokal in diesem Browser. Manche Browser
 schränken localStorage bei file:// ein; die App weist darauf hin, falls
 Speichern nicht möglich ist.
 
-Level 1 zählt für den Kernpfad; Level 2 bietet weiterführende Transferaufgaben.
-Die interaktive Werkstatt und Level 1 zählen zum Kernfortschritt.
+Jede Lektion führt in fünf Schritten durch das Thema: Entdecken, Verstehen,
+Werkstatt, Üben (vier Pflichtaufgaben mit Tipp und zwei freiwillige Bonusaufgaben)
+und Zeigen (freier Text mit freiwilligem Extra). Die Werkstatt und die Aufgaben
+mit Tipp schließen die Lektion ab (bei zwei Vorleselektionen gehört das laute
+Lesen dazu); der Bonus ist freiwillig.
 Quellenlinks öffnen erst auf Klick (benötigen Internet).
 
 Die 120 verknüpften ZAM-Karten stehen im Academy-Katalog.
