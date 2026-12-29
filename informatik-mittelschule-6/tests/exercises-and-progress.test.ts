@@ -164,6 +164,47 @@ describe("All exercise generators across varied seeds and both levels", () => {
     }
   });
 
+  it("rejects misplaced spaces in search queries while accepting tokens in any order", () => {
+    const such = findLessonById("ms6-suchstrategien")?.lesson;
+    const builder = such!.exercises.find((g) => g.id === "ms6-suche-anfrage-bauen")!;
+    // Find the "altstadt regensburg" L1 task and "solarenergie schule" L2 task.
+    const l1 = Array.from({ length: 30 }, (_, s) =>
+      builder.make(createRng(seedFrom(`q-l1:${s}`)), 1),
+    ).find((t) => t.fields[0].kind === "text" && t.fields[0].answers[0].includes("altstadt regensburg"));
+    const l2 = Array.from({ length: 30 }, (_, s) =>
+      builder.make(createRng(seedFrom(`q-l2:${s}`)), 2),
+    ).find((t) => t.fields[0].kind === "text" && t.fields[0].answers[0].includes("solarenergie schule"));
+    expect(l1).toBeDefined();
+    expect(l2).toBeDefined();
+
+    // 1. Space after minus must be rejected and return the targeted spacing hint.
+    const resMinusSpace = checkTask(l1!, ['"altstadt regensburg" - hotel']);
+    expect(resMinusSpace.status).toBe("wrong");
+    expect(wrongAnswerHint(l1!, resMinusSpace)).toBe(
+      "Zwischen - und dem Wort darf kein Leerzeichen stehen.",
+    );
+
+    // 2. Missing space inside quoted phrase must be rejected.
+    expect(checkTask(l1!, ['"altstadtregensburg" -hotel']).status).toBe("wrong");
+
+    // 3. Space after site: must be rejected with spacing hint.
+    const resSiteSpace = checkTask(l2!, [
+      '"solarenergie schule" site: bildung.de filetype:pdf',
+    ]);
+    expect(resSiteSpace.status).toBe("wrong");
+    expect(wrongAnswerHint(l2!, resSiteSpace)).toBe(
+      "Nach site: bzw. filetype: darf kein Leerzeichen stehen.",
+    );
+
+    // 4. Any valid order of search operators must be accepted.
+    expect(
+      checkTask(l2!, ['filetype:pdf site:bildung.de "solarenergie schule"']).status,
+    ).toBe("correct");
+    expect(
+      checkTask(l1!, ['-hotel "altstadt regensburg"']).status,
+    ).toBe("correct");
+  });
+
   it("reads German numbers and normalises typed codes", () => {
     expect(parseNumber("2,5")).toBe(2.5);
     expect(parseNumber("1.234,5")).toBe(1234.5);

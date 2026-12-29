@@ -584,28 +584,39 @@ const altAuswerten = {
         ],
       };
     }
-    const dist = rng.pick([10, 12, 15, 20]);
-    const limit = rng.pick([10, 15]);
-    const inclusive = rng.next() < 0.5;
-    const cond = inclusive ? dist >= limit : dist > limit;
-    const speed = cond ? 60 : 25;
+    const start = rng.pick([40, 50, 60]);
+    const sonne = rng.pick([50, 60, 70]);
+    const sonneInclusive = rng.next() < 0.5;
+    const plus = rng.pick([12, 15, 18]);
+    const minus = rng.pick([6, 8, 10]);
+    const wind = rng.pick([15, 20, 25]);
+    const windInclusive = rng.next() < 0.5;
+    const abzug = rng.pick([4, 5, 7]);
+    const cond1 = sonneInclusive ? sonne >= 60 : sonne > 60;
+    const cond2 = windInclusive ? wind >= 20 : wind > 20;
+    const nach1 = cond1 ? start + plus : start - minus;
+    const endWert = cond2 ? nach1 - abzug : nach1;
+    const wrong1 = (cond1 ? start - minus : start + plus) - (cond2 ? abzug : 0);
+    const wrong2 = cond2 ? nach1 : nach1 - abzug;
     return {
-      prompt: `Ein autonomer Rollwagen nutzt eine zweiseitige Alternative für die Geschwindigkeit. Welche Geschwindigkeit stellt er bei einem Abstand von ${dist} cm ein?`,
+      prompt: `Ein Solar-Roboter startet mit ${start} Energiepunkten und durchläuft nacheinander eine zweiseitige und eine einseitige Alternative. Wie viele Energiepunkte hat er am Ende?`,
       given: [
-        `Gemessener Abstand: ${dist} cm`,
-        `Regel: wenn Abstand ${inclusive ? "≥" : ">"} ${limit} cm dann Tempo 60 sonst Tempo 25`,
+        `Messwerte: Sonne = ${sonne}, Wind = ${wind}`,
+        `1. Zweiseitig: wenn Sonne ${sonneInclusive ? "≥" : ">"} 60 dann +${plus} sonst −${minus}`,
+        `2. Einseitig: wenn Wind ${windInclusive ? "≥" : ">"} 20 dann −${abzug}`,
       ],
-      feedbackHint: "Prüfe den Vergleich am Grenzwert genau: ‚≥‘ schließt Gleichheit ein, ‚>‘ nicht.",
+      feedbackHint: "Werte beide Alternativen nacheinander aus: ‚≥‘ schließt Gleichheit ein, ‚>‘ nicht, und die einseitige Alternative ändert bei ‚falsch‘ nichts.",
       fields: [
         withSlips(
-          numberField("Tempo =", speed),
-          [cond ? 25 : 60, `Achte auf den Vergleich: ${inclusive ? "≥ schließt den Grenzwert ein" : "> verlangt echt größer"}.`],
+          numberField("Energiepunkte =", endWert),
+          [wrong1, `Prüfe Regel 1 am Grenzwert genau: Ist ${sonne} ${sonneInclusive ? "≥" : ">"} 60 wahr oder falsch?`],
+          [wrong2, `Prüfe Regel 2 (einseitig): Ist ${wind} ${windInclusive ? "≥" : ">"} 20 wahr oder falsch? Bei ‚falsch‘ bleibt der Wert unverändert.`],
         ),
       ],
       steps: [
-        `Prüfe ${dist} ${inclusive ? "≥" : ">"} ${limit}: ${cond ? "wahr" : "falsch"}.`,
-        cond ? "Der dann-Zweig gilt → Tempo 60." : "Der sonst-Zweig gilt → Tempo 25.",
-        `<strong>Tempo ${speed}</strong>`,
+        `Regel 1 (${sonne} ${sonneInclusive ? "≥" : ">"} 60 ist ${cond1 ? "wahr" : "falsch"}): ${start} ${cond1 ? `+ ${plus}` : `− ${minus}`} = ${nach1}.`,
+        `Regel 2 (${wind} ${windInclusive ? "≥" : ">"} 20 ist ${cond2 ? "wahr" : "falsch"}): ${cond2 ? `${nach1} − ${abzug} = ${endWert}` : `unverändert → ${endWert}`}.`,
+        `<strong>${endWert} Energiepunkte</strong>`,
       ],
     };
   },
@@ -1037,7 +1048,7 @@ const schachtelVerfolgen = {
           "Innen: wenn vorne frei dann vor gehen sonst rechts drehen",
           "Hinweis: Eine Drehung verbraucht bereits einen Schleifendurchlauf.",
         ],
-        formulaHint: "Zähle genau ab: 2-mal ‚vor‘ bis A3, der 3. Durchlauf trifft auf A2-Stein und dreht rechts.",
+        formulaHint: "Prüfe je Durchlauf ‚vorne frei‘: frei → vor, sonst rechts drehen.",
         feedbackHint: "Verfolge jeden Durchlauf einzeln: Nach 2 Schritten nach Norden blockiert A2, also dreht Karo dort rechts.",
         fields: [choiceField(rng, "Endfeld und Drehungen", answer, [wrong1, wrong2])],
         steps: [

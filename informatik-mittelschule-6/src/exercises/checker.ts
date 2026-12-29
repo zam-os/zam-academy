@@ -166,10 +166,41 @@ export function normalizeText(raw: string, caseSensitive = false): string {
   return caseSensitive ? text : text.toUpperCase();
 }
 
+/**
+ * Normalises a search query while keeping meaningful spaces intact:
+ * - multiple spaces collapse to one, typographic quotes become `"`, and
+ *   Unicode minus becomes `-`;
+ * - spaces inside `"..."` phrases are preserved (`"altstadt regensburg"` !=
+ *   `"altstadtregensburg"`);
+ * - spaces after `-`, `site:` or `filetype:` split into separate tokens, so
+ *   `- hotel` and `site: bildung.de` are rejected;
+ * - valid tokens are sorted so any order of operators is accepted.
+ */
+export function normalizeSearchQuery(raw: string, caseSensitive = false): string {
+  const cleaned = raw
+    .normalize("NFKC")
+    .replace(/[„“”»«]/g, '"')
+    .replace(/[−–]/g, "-")
+    .trim()
+    .replace(/\s+/g, " ");
+  if (!cleaned) return "";
+  const cased = caseSensitive ? cleaned : cleaned.toLowerCase();
+  const quoteCount = (cased.match(/"/g) ?? []).length;
+  if (quoteCount % 2 !== 0) return `UNBALANCED:${cased}`;
+  const tokens = cased.match(/"[^"]*"|\S+/g) ?? [];
+  return tokens.sort().join("\u001f");
+}
+
+function normalizeFieldText(raw: string, field: TextField): string {
+  return field.searchQuery
+    ? normalizeSearchQuery(raw, field.caseSensitive)
+    : normalizeText(raw, field.caseSensitive);
+}
+
 function checkText(field: TextField, raw: string): FieldResult {
-  const typed = normalizeText(raw, field.caseSensitive);
+  const typed = normalizeFieldText(raw, field);
   if (!typed) return { status: "invalid", parsed: null };
-  const hit = field.answers.some((answer) => normalizeText(answer, field.caseSensitive) === typed);
+  const hit = field.answers.some((answer) => normalizeFieldText(answer, field) === typed);
   return { status: hit ? "correct" : "wrong", parsed: null, typed };
 }
 
@@ -239,7 +270,14 @@ export function wrongAnswerHint(task: ExerciseTask, result: TaskResult): string 
     if (field.kind === "text") {
       const typed = result.fields[index].typed ?? "";
       for (const slip of field.slips ?? []) {
-        if (normalizeText(slip.value, field.caseSensitive) === typed) return slip.hint;
+        if (normalizeFieldText(slip.value, field) === typed) return slip.hint;
+      }
+      if (field.searchQuery) {
+        const tokens = typed.split("\u001f");
+        if (tokens.includes("-"))
+          return "Zwischen - und dem Wort darf kein Leerzeichen stehen.";
+        if (tokens.some((t) => /^(?:site|filetype):$/i.test(t)))
+          return "Nach site: bzw. filetype: darf kein Leerzeichen stehen.";
       }
       return task.feedbackHint ?? `Prüfe deine Eingabe bei „${plain(field.label)}“ Zeichen für Zeichen.`;
     }

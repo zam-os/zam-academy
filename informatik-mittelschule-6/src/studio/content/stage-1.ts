@@ -413,7 +413,7 @@ export const STUDIO_STAGE_1: StudioLesson[] = [
         ],
       },
     ],
-    read: (_v, r) => `Aktueller Stand: ${String(r.score)} Fälle richtig eingeordnet.`,
+    read: (_v, r) => `Aktueller Stand: ${String(r.score)} Fällen richtig eingeordnet.`,
     orders: [
       {
         hint: "Wähle Fall 1 und Fall 5 aus und ordne beide den personenbezogenen Daten zu.",
@@ -502,7 +502,10 @@ export const STUDIO_STAGE_1: StudioLesson[] = [
         ],
       },
     ],
-    read: (v, r) => `${v.laenge} Zeichen (${String(r.kombis)}): ${String(r.status)}.`,
+    read: (v, r) => {
+      const status = String(r.status).replace(/[.!]+$/, "");
+      return `${v.laenge} Zeichen (${String(r.kombis)}): ${status}.`;
+    },
     orders: [
       {
         hint: "Stelle mind. 20 Zeichen, Groß+Klein (52) und ‚Unerratbar & 1 Dienst‘ ein.",

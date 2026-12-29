@@ -79,11 +79,16 @@ const SOLVE_NUMERIC_OR_STRUCTURAL: Record<string, Solve> = {
     return [hits[0]];
   },
   "ms6-alternative/ms6-alt-auswerten": (text, task) => {
-    const [dist] = numbers(text);
-    const rule = task.given[1] ?? "";
-    const inclusive = rule.includes("≥");
-    const [limit] = numbers(rule);
-    return [(inclusive ? dist >= limit : dist > limit) ? 60 : 25];
+    const [start] = numbers(text);
+    const [sonne, wind] = numbers(task.given[0]);
+    const rule1 = task.given[1] ?? "";
+    const [, limit1, plus, minus] = numbers(rule1);
+    const cond1 = rule1.includes("≥") ? sonne >= limit1 : sonne > limit1;
+    const rule2 = task.given[2] ?? "";
+    const [, limit2, abzug] = numbers(rule2);
+    const cond2 = rule2.includes("≥") ? wind >= limit2 : wind > limit2;
+    const after1 = cond1 ? start + plus : start - minus;
+    return [cond2 ? after1 - abzug : after1];
   },
   "ms6-bedingte-wiederholung/ms6-schleife-durchlaeufe": (text, task) => {
     const [start] = numbers(task.given[0]);

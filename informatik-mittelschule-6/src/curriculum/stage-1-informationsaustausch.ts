@@ -1091,6 +1091,8 @@ export const STAGE_INFORMATIONSAUSTAUSCH: Stage = {
                       [`${item.phrase} ${item.exclude}`, `Setze direkt vor „${item.exclude}“ ein - ohne Leerzeichen.`],
                       [`${item.phrase} - ${item.exclude}`, "Zwischen - und dem Wort darf kein Leerzeichen stehen."],
                     ],
+                    false,
+                    true,
                   ),
                 ],
                 steps: [
@@ -1134,7 +1136,13 @@ export const STAGE_INFORMATIONSAUSTAUSCH: Stage = {
                     [item.noSite, "Ergänze den Domain-Filter site:... laut Aufgabe."],
                     [item.noPdf, "Vergiss den Dateityp-Filter filetype:pdf nicht."],
                     [item.noExclude, "Prüfe, ob noch ein Ausschluss mit - oder exakte Anführungszeichen fehlen."],
+                    [
+                      item.a1.replace("site:", "site: "),
+                      "Nach site: bzw. filetype: darf kein Leerzeichen stehen.",
+                    ],
                   ],
+                  false,
+                  true,
                 ),
               ],
               steps: [
@@ -1791,7 +1799,9 @@ export const STAGE_INFORMATIONSAUSTAUSCH: Stage = {
                 ],
                 steps: [
                   "Jede weitere Ziffernstelle verzehnfacht alle bisherigen Kombinationen.",
-                  `Bei ${extra} weiteren Stelle${extra === 1 ? "" : "n"}: ${Array.from({ length: extra }, () => "10").join(" · ")} = ${fmt(factor, 0)}`,
+                  extra === 1
+                    ? "Für 1 zusätzliche Ziffernstelle (0–9) gibt es genau 10 Möglichkeiten → Faktor 10."
+                    : `Bei ${extra} weiteren Stellen: ${Array.from({ length: extra }, () => "10").join(" · ")} = ${fmt(factor, 0)}`,
                   `<strong>Faktor ${fmt(factor, 0)}</strong>`,
                 ],
               };

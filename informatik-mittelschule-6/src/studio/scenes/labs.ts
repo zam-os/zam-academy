@@ -579,7 +579,7 @@ const COND_FIELD: Field = {
   obstacles: [{ x: 1, y: 2 }, { x: 2, y: 1 }, { x: 3, y: 3 }],
   stars: [{ x: 2, y: 2 }],
 };
-const COND_LABELS = ["vorne frei", "vorne Stein", "auf Stern", "nicht am Rand"] as const;
+const COND_LABELS = ["vorne frei", "vorne Hindernis", "auf Stern", "nicht am Rand"] as const;
 
 const bedingungView: LabView = {
   handles: {
@@ -619,7 +619,7 @@ const bedingungView: LabView = {
     out += text(204, 404, `${fieldLabel(v.x, v.y)} · ${HEADING_NAMES[v.blick]}`, 36, INDIGO);
 
     out += card(404, 34, 368, 342, stoneHere ? RED_SOFT : ok ? GREEN_SOFT : PAPER, stoneHere ? RED : ok ? GREEN : INDIGO);
-    out += text(588, 96, COND_LABELS[v.bedingung] ?? "?", 40, INDIGO);
+    out += text(588, 96, COND_LABELS[v.bedingung] ?? "?", 38, INDIGO);
     out += plate(
       588,
       208,
