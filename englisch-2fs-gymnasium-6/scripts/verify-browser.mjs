@@ -318,8 +318,19 @@ function exercise(l) {
 	return tasks.length;
 }
 
-async function pointerTest(kind) {
+async function pointerTest(kind, width) {
 	const touch = kind === "touch";
+	// Record only event types and card indices to diagnose missed input in CI.
+	await evaluate(`(() => {
+		window.gestures = [];
+		const log = e => window.gestures.push([e.type, e.pointerType, e.target.closest?.("[data-card]")?.dataset.card]);
+		for (const type of ["pointerdown", "pointerup", "pointercancel", "click"])
+			window.addEventListener(type, log, true);
+		window.stopLogging = () => {
+			for (const type of ["pointerdown", "pointerup", "pointercancel", "click"])
+				window.removeEventListener(type, log, true);
+		};
+	})()`);
 	// Check the effect of one gesture. Never send a second tap on timeout.
 	const expectState = async (selector, label) => {
 		for (let i = 0; i < 80; i++) {
@@ -329,7 +340,10 @@ async function pointerTest(kind) {
 				return;
 			await pause(25);
 		}
-		assert.fail(`${kind} ${label}: missing ${selector}`);
+		const events = await evaluate("JSON.stringify(window.gestures)");
+		assert.fail(
+			`${kind} ${width}px ${label}: missing ${selector}, events ${events}`,
+		);
 	};
 	const point = (selector) =>
 		evaluate(
@@ -358,9 +372,15 @@ async function pointerTest(kind) {
 		const a = await point('[data-card="' + n + '"]'),
 			b = await point('[data-zone="' + z + '"]');
 		await emit("Start", a);
-		await emit("Move", { x: a.x, y: a.y - 12 });
-		await emit("Move", b);
-		await pause(45);
+		// Move to the target in steps and come to rest before releasing.
+		for (let step = 1; step <= 6; step++) {
+			await emit("Move", {
+				x: Math.round(a.x + ((b.x - a.x) * step) / 6),
+				y: Math.round(a.y + ((b.y - a.y) * step) / 6),
+			});
+			await pause(25);
+		}
+		await pause(180);
 		await emit("End", b);
 		await expectState(
 			n === z ? `[data-zone="${z}"].filled` : "#say.hint",
@@ -375,6 +395,7 @@ async function pointerTest(kind) {
 		`document.querySelector('button[data-step="workshop"]').click();document.querySelector('[data-page="0"]').click();
 		new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))`,
 	);
+	await evaluate("window.gestures.length = 0");
 	await drag(0, 1);
 	await expectState(
 		'[data-card="0"][aria-pressed="false"]',
@@ -399,6 +420,7 @@ async function pointerTest(kind) {
 		kind + " correct drop",
 	);
 	await send("Emulation.setTouchEmulationEnabled", { enabled: false });
+	await evaluate("window.stopLogging()");
 }
 // Exercise each of the retained diagrams independently of the three rounds.
 // Use the rendered controls, including every legal position of both dials.
@@ -608,7 +630,7 @@ async function checkLessons() {
 		const l = lessons[i];
 		await send("Emulation.setDeviceMetricsOverride", viewport);
 		await go(base + "#lesson=" + l.id, l.title);
-		await pointerTest(kind);
+		await pointerTest(kind, viewport.width);
 	}
 	await send("Emulation.setDeviceMetricsOverride", desktop);
 	// Start each functional run without marks from sibling audits.
@@ -754,6 +776,7 @@ async function qa() {
 		flatten: true,
 	}));
 	await send("Page.enable");
+	await send("Page.bringToFront");
 	await send("Runtime.enable");
 	await send("Network.enable");
 	await send("Emulation.setDeviceMetricsOverride", {
