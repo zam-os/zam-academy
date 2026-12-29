@@ -7,7 +7,7 @@ import {
 	reformationTimeline,
 } from "../scenes/history";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, order, place, talk, tap, type } from "./make";
+import { c, choice, mark, order, place, talk, tap } from "./make";
 
 export const LB2: StudioLesson[] = [
 	/* ---------- 2.1 Vom Korn zum Brot damals und heute ---------- */
@@ -124,10 +124,10 @@ export const LB2: StudioLesson[] = [
 			choice(
 				"p1",
 				"Wer kontrollierte im Auftrag *Karls des Großen* die Grafen in entfernten Gegenden?",
-				"die Königsboten Karls",
+				"Königsboten",
 				[
-					["die Gemeinderäte", "Gewählte Gemeinderäte gehören zur heutigen Demokratie."],
-					["Zunftmeister der Bäcker", "Zünfte entstanden später im städtischen Handwerk."],
+					["gewählte Gemeinderäte", "Gewählte Gemeinderäte gehören zur heutigen Demokratie."],
+					["die Zunftmeister der Stadt", "Zünfte entstanden später im städtischen Handwerk."],
 				],
 				"Grafen setzten Befehle vor Ort um, und Königsboten reisten umher, um sie im Auftrag Karls zu prüfen.",
 				"Im Wort steckt schon „König“ und „Bote“.",
@@ -137,8 +137,8 @@ export const LB2: StudioLesson[] = [
 				"Wie unterscheidet sich eine heutige *duale Ausbildung* von der Lehre in einer mittelalterlichen Zunft?",
 				"Auszubildende lernen im Betrieb und in der Berufsschule.",
 				[
-					["Es gibt gar keine Praxis mehr im Betrieb.", "Gerade das Zusammenspiel aus Praxis im Betrieb und Berufsschule heißt „dual“."],
-					["Früher wählten die Lehrlinge selbst die Zunftregeln frei aus.", "Die Meister in der Zunft bestimmten die strengen Regeln der Lehre."],
+					["Sie findet heute nur im Betrieb statt.", "Gerade das Zusammenspiel aus Praxis im Betrieb und Berufsschule heißt „dual“."],
+					["Früher wählten Lehrlinge ihre Regeln und Vergütung selbst im Vertrag aus.", "Die Meister in der Zunft bestimmten die strengen Regeln der Lehre."],
 				],
 				"Die duale Ausbildung verbindet Betrieb und Berufsschule auf Grundlage eines Vertrags mit Vergütung.",
 				"Wofür steht „dual“ (zweiteilig) in der heutigen Ausbildung?",
@@ -163,8 +163,8 @@ export const LB2: StudioLesson[] = [
 				"Im Jahr 800 ließ sich Karl der Große vom Papst zum Kaiser krönen.\nWarum war das Bündnis mit der Kirche für seine Herrschaft wichtig?",
 				"Kirche und Herrscher stützten einander und stärkten sein Ansehen.",
 				[
-					["Der Papst überwachte persönlich alle Bauernhöfe im gesamten Frankenreich.", "Die Kirche stützte Herrschaft geistlich und durch Schriftkundige, nicht durch Erntearbeit."],
-					["Weil Karl dadurch keine Grafen mehr in den Provinzen brauchte.", "Grafen und Königsboten blieben weiter für die Verwaltung nötig."],
+					["Der Papst übernahm die Verwaltung aller Grafen.", "Die Kirche stützte Herrschaft geistlich und durch Schriftkundige, nicht als Grafenverwaltung."],
+					["Dadurch brauchte Karl keine Königsboten mehr zur Prüfung entfernter Regionen.", "Grafen und Königsboten blieben weiter für die Verwaltung nötig."],
 				],
 				"Die Kaiserkrönung verband weltliche Macht und kirchlichen Rückhalt – beide Seiten stärkten einander.",
 				"Denk daran, wie weltliche Herrscher und Kirche um 800 zusammenwirkten.",
@@ -172,10 +172,10 @@ export const LB2: StudioLesson[] = [
 			choice(
 				"b2",
 				"Warum traf eine *Missernte* eine abhängige Bauernfamilie im Mittelalter besonders hart?",
-				"Nach den schuldigen Abgaben an den Grundherrn blieb kaum genug zum Essen und Säen.",
+				"Nach Abgaben blieb kaum genug zum Essen und Säen.",
 				[
-					["Weil die Familie ihr Korn einfach günstig im nächsten Supermarkt nachkaufen konnte.", "Große Vorräte oder günstige Käufe waren für arme Höfe kaum erreichbar."],
-					["Weil Grundherren bei schlechtem Wetter immer alle Höfe an die Bauern verschenkten.", "Die Abhängigkeit vom Grundherrn blieb bestehen."],
+					["Die Grundherren überließen den Bauern bei Missernten sofort das Land.", "Die Abhängigkeit vom Grundherrn und die Abgaben blieben bestehen."],
+					["Bauernfamilien konnten fehlendes Getreide ohne Mühe aus Übersee bestellen.", "Große Vorräte oder günstiger Zukauf von auswärts waren für arme Höfe kaum erreichbar."],
 				],
 				"Abgaben und fehlende Rücklagen machten Missernten schnell existenzbedrohend.",
 				"Bedenke, wer zuerst seinen Anteil an der Ernte bekam.",
@@ -346,10 +346,10 @@ export const LB2: StudioLesson[] = [
 			choice(
 				"p1",
 				"Wie prüfst du am sichersten, ob eine Straße namens *„Am Graben“* wirklich einem früheren Stadtgraben folgt?",
-				"mit einem historischen Plan des Ortes",
+				"mit einem historischen Stadtplan",
 				[
-					["indem du schätzt, wie breit die heutige Straße ist", "Die heutige Breite beweist keinen früheren Graben."],
-					["indem du zählst, wie viele Cafés heute in der Straße liegen", "Heutige Geschäfte zeigen nicht die mittelalterliche Anlage."],
+					["anhand der heutigen Breite der Straße im Wohnviertel", "Die heutige Breite beweist keinen früheren Graben."],
+					["anhand eines neuen Geschäftsnamens neben der Straße", "Heutige Geschäfte zeigen nicht die mittelalterliche Anlage."],
 				],
 				"Ein datierter alter Stadtplan oder das Stadtarchiv belegen die frühere Lage verlässlich.",
 				"Welcher Prüfschritt verbindet Ort und Geschichte sicher?",
@@ -357,10 +357,10 @@ export const LB2: StudioLesson[] = [
 			choice(
 				"p2",
 				"Wie hat sich die *Bedeutung eines Stadttors* vom Mittelalter bis heute verändert?",
-				"Früher Zugangskontrolle, heute Orientierung.",
+				"Früher kontrollierte es den Zugang zur Stadt, heute erinnert es an den alten Stadtrand.",
 				[
-					["Früher diente es nur als Dekoration, heute bewachen Soldaten den Zoll.", "Zoll- und Zugangskontrolle gehörten ins Mittelalter, nicht in den Alltag heute."],
-					["Früher im Wald, heute an Autobahnen.", "Stadttore lagen im Mauerring am damaligen Stadtrand."],
+					["Früher war es Treffpunkt des Markts, heute dient es dem Zoll.", "Zoll- und Zugangskontrolle gehörten ins Mittelalter, nicht in den Alltag heute."],
+					["Früher lag es in der Altstadtmitte, heute außerhalb am Fluss.", "Stadttore lagen im Mauerring am damaligen Stadtrand."],
 				],
 				"Ein erhaltenes Tor erinnert an die frühere Befestigung und macht die alte Stadtgrenze sichtbar.",
 				"Vergleiche die frühere Schutzfunktion mit dem heutigen Stadtbild.",
@@ -384,8 +384,8 @@ export const LB2: StudioLesson[] = [
 				"In einer Altstadt stehen Fachwerkhäuser mit der Jahreszahl „1954“ über der Tür neben einem alten Stadttor.\nWas zeigt das über mittelalterliche Stadtbilder heute?",
 				"Einzelne Häuser wurden später um- oder wiederaufgebaut.",
 				[
-					["Dass es im Mittelalter gar keine echten Städte gab.", "Der Grundriss und das Tor stammen aus dem Mittelalter; nur einzelne Häuser sind jünger."],
-					["Dass die Jahreszahl 1954 im Mittelalter geschrieben wurde.", "1954 liegt im 20. Jahrhundert, nach dem Zweiten Weltkrieg."],
+					["Das Stadttor ist ebenso jung wie das Haus.", "Grundriss und Tor können viel älter sein als einzelne wiederaufgebaute Häuser."],
+					["Mittelalterliche Altstädte wurden alle erst nach 1950 neu angelegt.", "Der Grundriss und das Tor stammen aus dem Mittelalter; nur einzelne Häuser sind jünger."],
 				],
 				"Ein heutiges Stadtbild mischt oft alte Grundrisse mit jüngeren Um- und Wiederaufbauten – genau hinsehen lohnt sich.",
 				"Überlege, warum ein Haus in einer alten Stadt aus dem Jahr 1954 stammen kann.",
@@ -393,10 +393,10 @@ export const LB2: StudioLesson[] = [
 			choice(
 				"b2",
 				"Warum reicht es für eine Ausstellungstafel über den Marktplatz *nicht*, nur zu schreiben „Hier ist heute ein Festplatz“?",
-				"Erst der Vergleich mit früher zeigt Wandel und Kontinuität.",
+				"Erst der Vergleich mit früher zeigt, welche Aufgaben der Markt über Jahrhunderte erfüllte.",
 				[
-					["Weil man heute auf Marktplätzen überhaupt keine Feste mehr feiern darf.", "Gerade heute sind Marktplätze beliebte Treffpunkte für Feste."],
-					["Marktplätze waren im Mittelalter verboten.", "Der Markt war das wirtschaftliche und gesellschaftliche Zentrum der Stadt."],
+					["Weil auf heutigen Marktplätzen kaum noch Menschen zusammenkommen.", "Gerade heute sind Marktplätze beliebte Treffpunkte für Wochenmärkte und Feste."],
+					["Weil mittelalterliche Märkte ausschließlich am Abend stattfanden.", "Der Markt war tagsüber das wirtschaftliche und gesellschaftliche Zentrum der Stadt."],
 				],
 				"Gute historische Erklärungen verbinden frühere Aufgaben (Handel, Nachrichten) mit der heutigen Nutzung.",
 				"Was gehört zu einer vollständigen Erklärung von Wandel und Kontinuität?",
@@ -552,7 +552,7 @@ export const LB2: StudioLesson[] = [
 				"der „Kanon der Medizin“",
 				[
 					["der „Augsburger Religionsfrieden“", "Das war ein politischer Vertrag von 1555, kein Medizinbuch."],
-					["die „95 Thesen“ von 1517", "Die 95 Thesen waren Martin Luthers Kritik am Ablasshandel."],
+					["die Sammlung der „95 Thesen“", "Die 95 Thesen waren Martin Luthers Kritik am Ablasshandel."],
 				],
 				"Ibn Sina sammelte und ordnete medizinisches Wissen im „Kanon der Medizin“, der ins Lateinische übersetzt wurde.",
 				"In welchem Buch ordnete Ibn Sina Krankheiten und Behandlungen?",
@@ -562,8 +562,8 @@ export const LB2: StudioLesson[] = [
 				"Warum half *Papier* so stark dabei, Wissen weiterzugeben?",
 				"Es war günstiger herzustellen als Pergament aus Tierhaut.",
 				[
-					["Es wuchs fertig beschriftet an Bäumen rund um Toledo.", "Papier wurde aufwendig aus Fasern und Wasser geschöpft, aber billiger als Pergament."],
-					["Nur auf Papier durften arabische Texte ins Lateinische übersetzt werden.", "Übersetzungen gab es auch auf Pergament – Papier machte sie aber viel erschwinglicher."],
+					["Es hielt doppelt so lange wie Pergament.", "Pergament war sehr haltbar, aber teuer – Papier war vor allem günstiger."],
+					["Nur auf geschöpftem Papier ließen sich arabische Schriften übersetzen.", "Übersetzungen gab es auch auf Pergament – Papier machte sie aber erschwinglicher."],
 				],
 				"Weil für Bücher keine teuren Tierhäute nötig waren, entstanden viel mehr Abschriften – und später Drucke.",
 				"Vergleiche die Kosten von geschöpften Fasern mit denen von Tierhäuten.",
@@ -586,10 +586,10 @@ export const LB2: StudioLesson[] = [
 			choice(
 				"b1",
 				"Ein Museumsschild behauptet: „Wissen wanderte wie ein Paket – Europa übernahm alles unverändert.“\nWelcher Einwand trifft am besten?",
-				"Gelehrte und Handwerker prüften, übersetzten und entwickelten Technik und Musik weiter.",
+				"Gelehrte prüften und entwickelten Ideen weiter.",
 				[
-					["Wissen wanderte überhaupt nicht, weil es zwischen Bagdad und Spanien keine Händler gab.", "Gerade Handel, Reisen und Übersetzungsschulen verbanden die Regionen."],
-					["In Europa wurden ausschließlich Musikinstrumente übernommen, niemals Fachbücher.", "Gerade medizinische und naturwissenschaftliche Bücher wie der Kanon wurden übersetzt."],
+					["Europa übernahm nur Musikinstrumente, aber keine medizinischen Schriften.", "Gerade medizinische und naturwissenschaftliche Bücher wie der Kanon wurden übersetzt."],
+					["Zwischen Bagdad und Spanien gab es im Mittelalter keinerlei Handelswege.", "Gerade Handel, Reisen und Übersetzungsschulen verbanden die Regionen."],
 				],
 				"Vom geschöpften Papier bis zur Laute zeigt sich: Austausch bedeutet immer auch Weiterentwicklung.",
 				"Denk an den Weg von China über die islamische Welt und von der Oud zur Laute.",
@@ -599,8 +599,8 @@ export const LB2: StudioLesson[] = [
 				"Warum brauchte es für die Verbreitung von Ibn Sinas Werk in Europa *sowohl* Übersetzer *als auch* günstiges Papier?",
 				"Übersetzung öffnete den Text; Papier schuf Exemplare.",
 				[
-					["Weil lateinische Buchstaben auf Pergament sofort wieder verblassten.", "Pergament war sehr haltbar, aber extrem teuer."],
-					["Nur Übersetzer bauten damals Papiermühlen.", "Übersetzen und Papiermachen waren verschiedene Berufe, die einander ergänzten."],
+					["Pergament ließ sich nicht mit Latein beschreiben.", "Pergament war sehr haltbar und wurde oft auf Latein beschrieben, war aber extrem teuer."],
+					["Nur wer übersetzen konnte, besaß damals eine eigene Papiermühle.", "Übersetzen und Papiermachen waren verschiedene Berufe, die einander ergänzten."],
 				],
 				"Sprachlicher Zugang (Latein) und günstiges Material (Papier) wirkten zusammen.",
 				"Trenne die Frage „Wer versteht den Text?“ von „Wie viele Kopien entstehen?“.",
@@ -778,10 +778,10 @@ export const LB2: StudioLesson[] = [
 			choice(
 				"p1",
 				"Wozu nutzten Seeleute um 1500 das *Astrolabium*?",
-				"um aus der Sonnenhöhe die Breite zu schätzen",
+				"um aus dem Sonnenwinkel über dem Horizont und Tabellen die Breite zu schätzen",
 				[
-					["um gegen starken Wind zu kreuzen", "Gegen den Wind kreuzte die Karavelle mit schrägen Segeln."],
-					["um Reiseberichte mit beweglichen Metalllettern zu drucken", "Das war Gutenbergs Buchdruck, kein Navigationsgerät."],
+					["um mit schrägen Segeln gegen starken Wind zu kreuzen", "Gegen den Wind kreuzte die Karavelle mit schrägen Segeln."],
+					["um Reiseberichte rasch mit Metalllettern zu drucken", "Das war Gutenbergs Buchdruck, kein Navigationsgerät."],
 				],
 				"Mit dem Astrolabium maß man den Winkel der Sonne über dem Horizont und bestimmte die Breite.",
 				"Unterscheide Kompass (Richtung) und Astrolabium (Winkel/Breite).",
@@ -791,8 +791,8 @@ export const LB2: StudioLesson[] = [
 				"Wie hängen die *Atlantikfahrten um 1500* mit dem *Kartoffelanbau in Bayern* zusammen?",
 				"Sie gelangte aus den Anden über den Atlantik nach Europa.",
 				[
-					["Bauern aus Bayern schickten Kartoffeln in die Anden.", "Die Pflanze stammte umgekehrt aus den Anden Südamerikas."],
-					["Die Kartoffel wurde von Gutenberg zusammen mit Metalllettern erfunden.", "Kartoffeln sind Nutzpflanzen aus den Anden, keine Drucktechnik."],
+					["Bauern aus Bayern brachten sie nach Peru.", "Die Pflanze stammte umgekehrt aus den Anden Südamerikas."],
+					["Kaufleute holten die Pflanze über Bagdad und Toledo aus Zentralasien.", "Kartoffeln stammten aus den Anden Südamerikas, nicht aus Zentralasien."],
 				],
 				"Durch die neuen Seewege wurden Pflanzen zwischen den Kontinenten ausgetauscht – so kam die Kartoffel nach Europa.",
 				"Wo bauten Menschen schon vor 1492 Kartoffeln auf Terrassen an?",
@@ -812,23 +812,28 @@ export const LB2: StudioLesson[] = [
 			),
 		],
 		bonus: [
-			type(
+			tap(
 				"b1",
-				"Gutenbergs Buchdruck mit beweglichen Lettern entstand um 1450; Kolumbus erreichte 1492 die Karibik.\nWie viele Jahre lagen zwischen 1450 und 1492?",
-				["42", "42 Jahre"],
-				"1492 − 1450 = 42 Jahre: Als Kolumbus zurückkehrte, konnten Druckereien seinen Bericht rasch in Europa verbreiten.",
-				"Rechne 1492 minus 1450.",
-				"Anzahl Jahre",
+				"Ein Schiff um 1500 hat nur einen Magnetkompass an Bord – weder Astrolabium noch schräge Segel.\nWelche zwei *Probleme* bleiben auf dem offenen Atlantik ungelöst?",
+				[
+					"Gegenwind bremst das Schiff, weil schräge Segel zum Kreuzen fehlen.",
+					"Ohne Astrolabium fehlt der Sonnenwinkel zum Schätzen der Breite.",
+					"Die Magnetnadel kann nicht einmal mehr die Nordrichtung anzeigen.",
+					"Ohne Buchdruck lassen sich die Segel nicht am Mast befestigen.",
+				],
+				[0, 1],
+				"Der Kompass löst nur die Himmelsrichtung; gegen Wind helfen schräge Segel und für die Breite das Astrolabium.",
+				"Überlege, was der Kompass schon leistet – und welche zwei Aufgaben offenbleiben.",
 			),
 			choice(
 				"b2",
 				"Warum problematisieren Historikerinnen heute die einfache Überschrift „Entdeckung Amerikas 1492“?",
-				"Dort lebten längst Menschen, und bald folgte Eroberung.",
+				"Sie übernimmt allein die europäische Sicht.",
 				[
-					["Kolumbus nutzte 1492 noch gar keine Segelschiffe.", "Er überquerte den Atlantik mit Segelschiffen."],
-					["Weil es zwischen Europa und Amerika danach keinen Pflanzenaustausch gab.", "Im Gegenteil: Pflanzen wie die Kartoffel veränderten beide Kontinente."],
+					["Sie verschweigt, dass Kolumbus eigentlich den Seeweg nach Afrika suchte.", "Kolumbus suchte einen westlichen Seeweg zu den Gewürzmärkten Asiens."],
+					["Sie behauptet, dass danach kein Pflanzenaustausch über den Atlantik erfolgte.", "Es geht um den einseitigen Blickwinkel: Dort lebten längst Menschen, und bald folgte Eroberung."],
 				],
-				"Ein Begriff wie „Entdeckung“ blickt nur aus europäischer Sicht und übersieht die indigene Bevölkerung.",
+				"Ein Begriff wie „Entdeckung“ blickt nur aus europäischer Sicht und blendet aus, dass dort längst Menschen lebten und bald Eroberung folgte.",
 				"Frag dich: Aus wessen Blickwinkel war das Land „neu entdeckt“?",
 			),
 		],
@@ -963,8 +968,8 @@ export const LB2: StudioLesson[] = [
 				"Wogegen wandte sich *Martin Luther 1517* in seinen 95 Thesen vor allem?",
 				"gegen die damalige Ablasspraxis",
 				[
-					["gegen den Bau von Schulen aus Klostergütern", "Schulen wurden später teils gerade aus ehemaligem Klosterbesitz finanziert."],
-					["gegen den Westfälischen Frieden im Reich", "Der Westfälische Friede wurde erst 1648, lange nach Luthers Tod, geschlossen."],
+					["gegen die Finanzierung von Schulen aus Klostergütern", "Schulen wurden später teils gerade aus ehemaligem Klosterbesitz finanziert."],
+					["gegen den Abschluss des Westfälischen Friedens", "Der Westfälische Friede wurde erst 1648, lange nach Luthers Tod, geschlossen."],
 				],
 				"Luther kritisierte den Eindruck, man könne sich mit Geld das Seelenheil kaufen; entscheidend sei Gottes Gnade.",
 				"Worum ging es bei dem Streit um Geld und Sündenstrafen 1517?",
@@ -974,8 +979,8 @@ export const LB2: StudioLesson[] = [
 				"Warum bedeutete der *Augsburger Religionsfrieden (1555)* noch keine allgemeine persönliche Religionsfreiheit?",
 				"Meist legten die Landesherren das Bekenntnis fest.",
 				[
-					["1555 wurden alle evangelischen Kirchen verboten.", "Luthers Bekenntnis wurde neben dem katholischen anerkannt – aber über den Landesherrn."],
-					["Weil nur Kinder unter zwölf Jahren das Bekenntnis wählen durften.", "Die Entscheidung lag bei den Landesherren, nicht bei einzelnen Familien."],
+					["1555 blieb nur das katholische Bekenntnis.", "Luthers Bekenntnis wurde neben dem katholischen anerkannt – aber über den Landesherrn."],
+					["Untertanen mussten jährlich vor dem Stadtrat ihr Bekenntnis prüfen lassen.", "Die Entscheidung über das Bekenntnis lag bei den Landesherren, nicht bei Stadträten."],
 				],
 				"1555 stärkte die Fürsten: Wer ein anderes Bekenntnis hatte, konnte nicht einfach frei vor Ort bleiben.",
 				"Vergleiche das Wahlrecht der Fürsten 1555 mit Art. 4 Grundgesetz heute.",
@@ -995,21 +1000,29 @@ export const LB2: StudioLesson[] = [
 			),
 		],
 		bonus: [
-			type(
+			choice(
 				"b1",
-				"Luthers Thesen erschienen 1517; der Augsburger Religionsfrieden folgte 1555.\nWie viele Jahre lagen zwischen 1517 und 1555?",
-				["38", "38 Jahre"],
-				"1555 − 1517 = 38 Jahre lagen zwischen dem Beginn der Kritik und dem Religionsfrieden.",
-				"Rechne 1555 minus 1517.",
-				"Anzahl Jahre",
+				"In einem Dorf im Jahr 1556 wechselt plötzlich das Bekenntnis von katholisch zu evangelisch, obwohl viele Familien bleiben wollten.\nWelche Regel des Augsburger Religionsfriedens erklärt das?",
+				"Der neue Landesherr durfte das Bekenntnis für sein Gebiet und die Untertanen festlegen.",
+				[
+					["Die Dorfbewohner hatten im Bürgerentscheid knapp dafür gestimmt.", "Bürgerentscheide gehören zur modernen Demokratie, nicht ins Jahr 1556."],
+					["Die Nachbarstadt schrieb den umliegenden Dörfern den Glauben vor.", "Nach 1555 entschieden die jeweiligen Landesherren, nicht Nachbarstädte."],
+				],
+				"Ab 1555 legten vielfach die weltlichen Landesherren das Bekenntnis fest; persönliche Religionsfreiheit gab es noch nicht.",
+				"Erinnere dich, wem der Augsburger Religionsfrieden die Wahl des Bekenntnisses gab.",
 			),
-			type(
+			tap(
 				"b2",
-				"Der Dreißigjährige Krieg begann 1618 und endete mit dem Westfälischen Frieden 1648.\nWie viele Jahre lagen zwischen dem Beginn der Reformation (1517) und dem Westfälischen Frieden (1648)?",
-				["131", "131 Jahre"],
-				"1648 − 1517 = 131 Jahre prägten Glaubensstreit und Machtkonflikte das Reich.",
-				"Rechne 1648 minus 1517.",
-				"Anzahl Jahre",
+				"Im Dreißigjährigen Krieg (1618–1648) kämpften Fürsten und fremde Mächte jahrzehntelang im Reich.\nWelche zwei Aussagen treffen auf *Ursachen und Folgen* dieses Krieges zu?",
+				[
+					"Neben Glaubensfragen ging es Herrschern auch um politischen Einfluss im Reich.",
+					"Plünderungen und zerstörte Ernten brachten vielen Bauernfamilien Hunger.",
+					"Erst der Westfälische Friede von 1648 löste die ersten Kämpfe im Reich aus.",
+					"Der Krieg blieb auf eine einzige Stadt beschränkt und verschonte das Land.",
+				],
+				[0, 1],
+				"Der Krieg verband Konfessions- und Machtkonflikte und traf besonders die Landbevölkerung bis zum Frieden 1648.",
+				"Prüfe Motive der Herrscher und Folgen für die Familien vor Ort.",
 			),
 		],
 		jobs: [

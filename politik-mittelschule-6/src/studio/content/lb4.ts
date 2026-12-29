@@ -136,8 +136,8 @@ export const LB4: StudioLesson[] = [
 				"Warum können zwei Familien *dieselbe Wohnung* ganz unterschiedlich bewerten?",
 				"Eine gewichtet kurze Wege höher, die andere Familiennähe.",
 				[
-					["Eine Familie kennt keine Minuten.", "Beide kennen die Fahrzeit, setzen aber verschiedene Schwerpunkte."],
-					["Weil Gesetze vorschreiben, dass alle Familien im Dorf wohnen müssen.", "Wohnortwahl ist frei, hängt aber von Bedürfnissen und Möglichkeiten ab."],
+					["Beide kennen die Fahrzeit nicht genau.", "Beide kennen die Fahrzeit, setzen aber verschiedene Schwerpunkte."],
+					["Für die eine Familie gilt das Dorfgesetz, für die andere das Stadtrecht.", "Wohnortwahl ist frei, hängt aber von Bedürfnissen und Möglichkeiten ab."],
 				],
 				"Was als Vorteil zählt, hängt von der Lebenslage ab – etwa Arbeit, Kinderbetreuung oder Freizeit.",
 				"Vergleiche kurze Wege mit täglicher Hilfe durch Großeltern.",
@@ -145,10 +145,10 @@ export const LB4: StudioLesson[] = [
 			choice(
 				"p2",
 				"Was solltest du bei der Auswertung eines freiwilligen *Familiengesprächs* beachten?",
-				"Allgemeine Gründe notieren – ohne private Daten.",
+				"allgemeine Gründe ohne private Daten",
 				[
-					["Volle Anschrift und Kontodaten eintippen.", "Persönliche Daten bleiben privat und gehören nicht in die Auswertung."],
-					["Nur deine eigene Meinung notieren und die Gründe der Eltern weglassen.", "Trenne die berichteten Gründe sauber von deinem eigenen Urteil."],
+					["die genaue Adresse und die monatliche Miete", "Persönliche Daten bleiben privat und gehören nicht in die Auswertung."],
+					["nur die eigene Bewertung ohne die Gründe der Eltern", "Trenne die berichteten Gründe sauber von deinem eigenen Urteil."],
 				],
 				"Allgemeine Motive wie „Arbeitsweg“ oder „Familiennähe“ genügen völlig und schützen die Privatsphäre.",
 				"Denk an den Schutz privater Daten.",
@@ -181,8 +181,8 @@ export const LB4: StudioLesson[] = [
 				"Ein Kind sagt nach dem Gespräch: „Meine Eltern wählten das Dorf, weil die Miete günstiger war – ich hätte aber lieber die Stadt gewählt.“\nWas gelingt ihm in diesem Satz besonders gut?",
 				"Es trennt den berichteten Grund der Eltern sauber vom eigenen Urteil.",
 				[
-					["Es beweist damit, dass die Eltern überhaupt keinen Grund für das Dorf hatten.", "Der Satz nennt gerade die günstigere Miete als klares Motiv der Eltern."],
-					["Es stellt eine offene Frage an den Gemeinderat.", "Der Satz fasst ein Gespräch zusammen und bewertet es, stellt aber keine Frage."],
+					["Es nennt nur die eigene Meinung.", "Der Satz nennt gerade zuerst das Motiv der Eltern (günstigere Miete) und dann das eigene Urteil."],
+					["Es beweist, dass die Eltern überhaupt keinen vernünftigen Grund für das Dorf hatten.", "Die günstigere Miete ist ein sachlicher, nachvollziehbarer Grund."],
 				],
 				"Genau diese Trennung von Beleg (Motiv der Befragten) und eigener Bewertung zeichnet eine gute Auswertung aus.",
 				"Achte auf die zwei Satzteile vor und nach dem Gedankenstrich.",
@@ -210,8 +210,8 @@ export const LB4: StudioLesson[] = [
 			spots: [
 				{
 					id: "buerger",
-					x: 138,
-					y: 290,
+					x: 132,
+					y: 256,
 					r: 72,
 					label: "Bevölkerung, Wahlen und Jugendforum",
 					ask: "Wie wirkt die Bevölkerung in einer bayerischen Gemeinde mit?",
@@ -219,17 +219,17 @@ export const LB4: StudioLesson[] = [
 				},
 				{
 					id: "rat",
-					x: 400,
-					y: 190,
-					r: 80,
+					x: 382,
+					y: 196,
+					r: 78,
 					label: "Gemeinderat im Rathaus",
 					ask: "Wofür ist der Gemeinderat zuständig?",
 					answer: "Der *Gemeinderat* berät über wichtige örtliche Fragen (z. B. Spielplatz, Haushalt) und fasst die *Beschlüsse*.",
 				},
 				{
 					id: "buergermeister",
-					x: 648,
-					y: 290,
+					x: 654,
+					y: 256,
 					r: 72,
 					label: "Erste Bürgermeisterin und Verwaltung",
 					ask: "Welche Aufgaben hat die erste Bürgermeisterin in Bayern?",
@@ -237,9 +237,9 @@ export const LB4: StudioLesson[] = [
 				},
 				{
 					id: "entscheid",
-					x: 604,
-					y: 120,
-					r: 68,
+					x: 634,
+					y: 66,
+					r: 58,
 					label: "Bürgerbegehren und Bürgerentscheid",
 					ask: "Was unterscheidet Bürgerbegehren und Bürgerentscheid?",
 					answer: "Mit einem *Bürgerbegehren* beantragen Bürger per Unterschriften eine Abstimmung; beim *Bürgerentscheid* stimmen alle Stimmberechtigten über die Sachfrage ab!",
@@ -331,8 +331,8 @@ export const LB4: StudioLesson[] = [
 					[
 						"Wenn wir genug Unterschriften gegen die Schließung des Freibads sammeln, ist der Erhalt doch sofort beschlossen, oder?",
 						[
-							["Nein – die Liste ist erst das Bürgerbegehren als Antrag; entschieden wird erst beim Bürgerentscheid.", "Genau richtig! Erst die Abstimmung aller Stimmberechtigten entscheidet.", true],
-							["Ja, sobald zehn Personen unterschreiben, muss die Bürgermeisterin sofort gehorchen.", "Es gelten Regeln zur Zahl gültiger Unterschriften, und es folgt erst der Entscheid."],
+							["Nein – die Liste ist erst das Bürgerbegehren als Antrag; übernimmt der Rat die Forderung nicht selbst, entscheidet der Bürgerentscheid.", "Genau richtig! Beschließt der Rat nicht selbst im Sinne des Begehrens, stimmen alle Stimmberechtigten ab.", true],
+							["Ja, sobald zehn Personen unterschreiben, muss die Bürgermeisterin sofort gehorchen.", "Es gelten Regeln zur Zahl gültiger Unterschriften, und es folgt zunächst die Prüfung."],
 						],
 					],
 					[
@@ -359,7 +359,7 @@ export const LB4: StudioLesson[] = [
 				"die erste Bürgermeisterin / der erste Bürgermeister",
 				[
 					["ein Ausschuss des Jugendforums", "Das Jugendforum bringt Ideen ein, leitet aber nicht den Gemeinderat."],
-					["der Leiter des örtlichen Bauamts zusammen mit der Landesregierung", "Das Bauamt gehört zur Verwaltung, die Ratsbeschlüsse umsetzt."],
+					["die Leitung des Bauamts gemeinsam mit dem Landratsamt", "Das Bauamt gehört zur Verwaltung, die Ratsbeschlüsse umsetzt."],
 				],
 				"In Bayern gehört die erste Bürgermeisterin oder der erste Bürgermeister zum Gemeinderat, leitet die Sitzungen und vollzieht Beschlüsse.",
 				"Denk an die Doppelrolle aus Vorsitz und Vollzug in Bayern.",
@@ -367,10 +367,10 @@ export const LB4: StudioLesson[] = [
 			choice(
 				"p2",
 				"Welche Aufgabe übernimmt der *Gemeinderat* beim Bau eines neuen Spielplatzes?",
-				"Er berät und beschließt den Haushalt dafür.",
+				"Er berät über den Standort und beschließt, Geld im Haushalt einzuplanen.",
 				[
-					["Er baggert den Platz selbst aus.", "Die Ausführung organisiert die Verwaltung mit dem Bauamt."],
-					["Er verbietet dem Jugendforum, vorab Ideen zu sammeln.", "Vorschläge aus dem Jugendforum sind ein erwünschter Beitrag."],
+					["Er führt die Bauarbeiten mit dem Bauhof aus.", "Die Ausführung organisiert die Verwaltung mit dem Bauamt."],
+					["Er sammelt die ersten Ideen statt des Jugendforums.", "Vorschläge kommen oft aus der Bevölkerung oder dem Jugendforum; der Rat berät und beschließt."],
 				],
 				"Der Gemeinderat ist das gewählte Beschlussorgan der Gemeinde (z. B. Haushalt und größere Vorhaben).",
 				"Trenne Vorschlag, Beschluss und Umsetzung.",
@@ -393,10 +393,10 @@ export const LB4: StudioLesson[] = [
 			choice(
 				"b1",
 				"Warum darf die erste Bürgermeisterin über *kleine laufende Angelegenheiten* selbst entscheiden, über einen *großen Spielplatzneubau* aber der Gemeinderat?",
-				"Alltag läuft flink, Großes berät der Rat demokratisch.",
+				"So bleibt die Verwaltung im Alltag handlungsfähig, während Großes demokratisch beraten wird.",
 				[
-					["Weil die Bürgermeisterin sich für große Spielplätze gar nicht interessiert.", "Sie leitet sogar die Beratung und stimmt im Rat mit ab."],
-					["Der Rat tagt nur alle zehn Jahre.", "Der Gemeinderat tagt regelmäßig und entscheidet über größere Vorhaben."],
+					["Weil der Gemeinderat sich nur mit Bundesgesetzen beschäftigt.", "Der Gemeinderat entscheidet gerade über wichtige örtliche Aufgaben der Gemeinde."],
+					["Weil die Bürgermeisterin über größere Spielplätze nicht mitberaten darf.", "Sie gehört zum Rat, leitet die Sitzung und stimmt mit ab."],
 				],
 				"Aufgabenteilung verbindet schnelle Alltagsarbeit mit demokratischer Kontrolle bei wichtigen Entscheidungen.",
 				"Überlege, was passieren würde, wenn der Rat über jeden kleinen Brief abstimmen müsste.",
@@ -464,8 +464,8 @@ export const LB4: StudioLesson[] = [
 				{
 					id: "rat",
 					x: 424,
-					y: 120,
-					r: 72,
+					y: 148,
+					r: 62,
 					label: "Tagesordnung und Sitzungsbericht",
 					ask: "Reicht ein Blick auf die Tagesordnung, um das Ergebnis zu kennen?",
 					answer: "Nein! Die *Tagesordnung* kündigt nur die Beratung an – das echte Ergebnis prüfst du später im *Sitzungsbericht* und vor Ort!",
@@ -576,10 +576,10 @@ export const LB4: StudioLesson[] = [
 			choice(
 				"p1",
 				"Warum wählte der Gemeinderat im Bücherei-Fall das *befestigte Pflaster* statt der Wiese?",
-				"So blieb der Eingang frei und die Wiese grün.",
+				"So blieb der Eingang auch für Rollstühle frei und die Grünfläche wurde geschützt.",
 				[
-					["Fahrräder gehen auf Gras kaputt.", "Es ging um den Ausgleich zweier berechtigter Interessen: Zugang und Wiese."],
-					["Weil der Bauhof gar keine Ständer auf Wiesen montieren kann.", "Die Entscheidung war ein bewusster Kompromiss nach Abwägung."],
+					["Weil Fahrradständer nur auf Asphalt halten.", "Es ging um den Ausgleich zweier berechtigter Interessen: Zugang und Wiese."],
+					["Weil der Nachbar dort parken wollte.", "Der Nachbar setzte sich gerade für den Erhalt der Grünfläche ein."],
 				],
 				"Der kleinere Stellplatz auf Pflaster berücksichtigt den freien Zugang (auch für Rollstühle) UND den Wunsch des Nachbarn.",
 				"Welche zwei Interessen wurden hier zusammengebracht?",
@@ -589,8 +589,8 @@ export const LB4: StudioLesson[] = [
 				"Wie können Kinder einen sicheren Fahrradstellplatz *anregen* und später das *Ergebnis prüfen*?",
 				"Im Jugendforum anregen und im Sitzungsbericht prüfen.",
 				[
-					["Einfach ohne Rücksprache eigene Metallständer vor der Bücherei einbetonieren.", "Auf öffentlichem Grund entscheidet die Gemeinde nach Prüfung."],
 					["Nur die Tagesordnung lesen und abwarten.", "Erst der Sitzungsbericht und ein Blick vor Ort zeigen das Ergebnis."],
+					["Ohne Beschluss der Gemeinde eigene Ständer direkt vor der Tür anbringen.", "Auf öffentlichem Grund entscheidet die Gemeinde nach Prüfung."],
 				],
 				"Vorschlag mit Belegen im Jugendforum einbringen, Beschluss nachlesen und nach dem Einbau vor Ort prüfen!",
 				"Denk an Anfang und Ende des Beteiligungswegs.",
@@ -612,10 +612,10 @@ export const LB4: StudioLesson[] = [
 			choice(
 				"b1",
 				"Nach dem Einbau der kleineren Ständerreihe auf dem Pflaster stehen immer noch fünf Räder vor dem Eingang.\nWas wäre der sinnvollste nächste Schritt der Klasse?",
-				"Neu zählen und im Jugendforum Nachbesserung anregen.",
+				"Neu zählen und Nachbesserung anregen.",
 				[
-					["Aufgeben und schließen, dass Beteiligung im Gemeinderat nie etwas bringt.", "Die Nachprüfung zeigt gerade genau, wo nachgesteuert werden kann."],
-					["Fremde Räder heimlich auf die Wiese tragen.", "Eigenmächtiges Handeln löst den Konflikt nicht fair."],
+					["Das Ergebnis hinnehmen, weil nach dem ersten Einbau nichts mehr geändert wird.", "Die Nachprüfung zeigt gerade genau, wo sachlich nachgesteuert werden kann."],
+					["Ohne Absprache selbst zusätzliche Metallbügel auf der Wiese verankern.", "Eigenmächtiges Handeln auf öffentlichem Grund löst den Konflikt nicht fair."],
 				],
 				"Erfolgskontrolle ist kein Scheitern, sondern liefert neue Belege für sachliche Verbesserungen.",
 				"Wozu dient die Kontrolle nach dem Einbau?",
@@ -625,8 +625,8 @@ export const LB4: StudioLesson[] = [
 				"Ein Freund liest „Tagesordnung 8. Mai: Bücherei-Umbau“ und jubelt: „Super, die Ständer sind genehmigt!“\nWie korrigierst du ihn genau?",
 				"Sie kündigt Beratung an; der Bericht nennt den Beschluss.",
 				[
-					["Auf der Tagesordnung steht Fertiggebautes.", "Vor der Sitzung ist noch nichts beschlossen."],
-					["Eine Tagesordnung darf von Bürgerinnen und Bürgern überhaupt nicht gelesen werden.", "Öffentliche Tagesordnungen sind gerade für alle zugänglich."],
+					["Die Tagesordnung ist schon der fertige Beschluss.", "Vor der Sitzung ist noch nichts beschlossen."],
+					["Auf der Tagesordnung stehen nur bereits ausgeführte Projekte des Vorjahres.", "Auf der Tagesordnung stehen geplante Beratungspunkte für die kommende Sitzung."],
 				],
 				"Zwischen Ankündigung (Tagesordnung), Beratung, Beschluss und Ausführung liegen getrennte Schritte.",
 				"Vergleiche Tagesordnung vor der Sitzung mit Sitzungsbericht nach der Sitzung.",

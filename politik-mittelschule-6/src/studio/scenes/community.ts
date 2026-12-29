@@ -38,20 +38,20 @@ export const homeChoice: Picture = {
 export const townHall: Picture = {
 	label: "Aufbau der Gemeinde in Bayern: Bevölkerung wählt und bringt Ideen ein, der Gemeinderat beschließt im Rathaus, die Bürgermeisterin leitet Sitzungen und setzt Beschlüsse mit dem Bauamt um",
 	art: `${outdoor("#b2dcf0", "#f4f2e2", "#9ec47c", "#82ad60")}${sun(74, 48, 22)}
-	<rect x="256" y="142" width="288" height="196" rx="8" fill="#f7eed6" stroke="#8a7254" stroke-width="5"/>
-	<path d="M236 142L400 76 564 142Z" fill="#b84a36"/>
-	<rect x="366" y="248" width="68" height="90" rx="6" fill="#6b4a2e"/>
-	<rect x="286" y="176" width="46" height="44" rx="4" fill="#9bc9e6"/><rect x="468" y="176" width="46" height="44" rx="4" fill="#9bc9e6"/>
-	${person("samira", 92, 376, 0.86)}${person("neighbor", 184, 376, 0.86)}${person("mayor", 648, 376, 0.94)}
-	${when("buerger", label(176, 356, "Wahl & Jugendforum", "#fffdf6", GREEN, 36))}
-	${when("rat", label(370, 44, "Gemeinderat beschließt", "#fffdf6", BLUE, 36))}
-	${when("buergermeister", label(612, 356, "Vollzug & Bauamt", "#fffdf6", BROWN, 36))}
-	${when("entscheid", label(592, 124, "Begehren → Entscheid", "#fffdf6", RED, 36))}`,
+	<rect x="248" y="142" width="268" height="176" rx="8" fill="#f7eed6" stroke="#8a7254" stroke-width="5"/>
+	<path d="M228 142L382 82 536 142Z" fill="#b84a36"/>
+	<rect x="350" y="232" width="64" height="86" rx="6" fill="#6b4a2e"/>
+	<rect x="276" y="172" width="44" height="40" rx="4" fill="#9bc9e6"/><rect x="444" y="172" width="44" height="40" rx="4" fill="#9bc9e6"/>
+	${person("samira", 88, 316, 0.74)}${person("neighbor", 174, 316, 0.74)}${person("mayor", 654, 316, 0.78)}
+	${when("buerger", label(192, 358, "Wahl & Jugendforum", "#fffdf6", GREEN, 36))}
+	${when("rat", label(326, 44, "Gemeinderat", "#fffdf6", BLUE, 36))}
+	${when("buergermeister", label(618, 358, "Vollzug & Bauamt", "#fffdf6", BROWN, 36))}
+	${when("entscheid", label(634, 44, "Bürgerentscheid", "#fffdf6", RED, 36))}`,
 };
 
 /* ---------- 4.3 Wie kommt unser Vorschlag in den Rat? ---------- */
 export const cycleProposal: Picture = {
-	label: "Erfundener Fall Bücherei: links der durch Fahrräder versperrte Eingang, in der Mitte befestigtes Pflaster für neue Ständer, rechts die Grünfläche",
+	label: "Erfundener Fall Bücherei: links der durch Fahrräder versperrte Eingang, in der Mitte befestigtes Pflaster für neue Ständer, oben der Sitzungsbericht des Rates, rechts die Grünfläche",
 	art: `${outdoor("#b8dcf0", "#f4f2e2", "#92be6c", "#7ba658")}${sun(736, 48, 20)}
 	<rect x="44" y="128" width="248" height="200" rx="8" fill="#f5ecd6" stroke="#8a7254" stroke-width="5"/>
 	<path d="M32 128L168 78 304 128Z" fill="#2f5fa8"/>
@@ -60,9 +60,10 @@ export const cycleProposal: Picture = {
 	<path d="M348 310V272Q348 260 364 260H380Q396 260 396 272V310M436 310V272Q436 260 452 260H468Q484 260 484 272V310" fill="none" stroke="#2f5fa8" stroke-width="8"/>
 	<rect x="560" y="236" width="210" height="92" rx="14" fill="#5fa24c"/>
 	${at(666, 250, tree("#3f7a32", 0.72))}
+	${at(424, 152, '<rect x="-44" y="-34" width="88" height="68" rx="8" fill="#fffdf6" stroke="#8a7254" stroke-width="4"/><path d="M-24-14H24M-24 2H24M-24 18H10" stroke="#5c4632" stroke-width="5" stroke-linecap="round"/>')}
 	${at(168, 312, '<circle cx="-30" cy="0" r="18" fill="none" stroke="#c23a2b" stroke-width="6"/><circle cx="30" cy="0" r="18" fill="none" stroke="#c23a2b" stroke-width="6"/><path d="M-30 0L0-24H22L30 0H-30Z" fill="none" stroke="#c23a2b" stroke-width="5"/>')}
 	${when("eingang", label(176, 48, "Eingang versperrt", "#fffdf6", RED, 36))}
-	${when("pflaster", label(186, 356, "Pflaster-Platz", "#fffdf6", BLUE, 36))}
-	${when("wiese", label(632, 48, "Wiese bleibt grün", "#fffdf6", GREEN, 36))}
-	${when("rat", label(598, 356, "Beschluss prüfen", "#fffdf6", BROWN, 36))}`,
+	${when("pflaster", label(424, 358, "Pflaster-Platz", "#fffdf6", BLUE, 36))}
+	${when("wiese", label(636, 48, "Wiese bleibt grün", "#fffdf6", GREEN, 36))}
+	${when("rat", label(424, 128, "Rat & Bericht", "#fffdf6", BROWN, 36))}`,
 };

@@ -233,3 +233,15 @@ export function optionsOf(id: string, answer: string, wrong: string[]): string[]
 	const offset = hash(id) % options.length;
 	return [...options.slice(offset), ...options.slice(0, offset)];
 }
+
+/** A stable display order of discrete segments so true statements are not always first. */
+export function segmentOrder(seed: string, texts: string[]): number[] {
+	const order = texts.map((_, i) => i);
+	let state = hash(`${seed}|${texts.join("|")}`);
+	for (let i = order.length - 1; i > 0; i--) {
+		state = Math.imul(state ^ (state >>> 15), 2246822519) >>> 0;
+		const j = state % (i + 1);
+		[order[i], order[j]] = [order[j], order[i]];
+	}
+	return order;
+}

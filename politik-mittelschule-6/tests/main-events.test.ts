@@ -236,7 +236,7 @@ describe("Actual page event handlers", () => {
 		await app.write("Rhein");
 		expect(app.say()).toContain("Noch nicht.");
 		expect(app.read().solved).toEqual([]);
-		await app.write("Bosporus");
+		await app.write("Anatolien");
 		expect(app.read().solved).toEqual([`${lesson.id}:bonus:b2`]);
 	});
 
@@ -347,6 +347,116 @@ describe("Actual page event handlers", () => {
 		expect(app.get('[data-page="0"]').getAttribute("aria-label")).toContain(
 			"geschafft",
 		);
+	});
+
+	it("updates find card, stars, next button and text dots in an open show step without losing the draft", async () => {
+		const lesson = LESSONS[0];
+		const initial = freshProgress();
+		initial.goals.push(`${lesson.id}:1`, `${lesson.id}:2`, `${lesson.id}:3`);
+		initial.workshopDone.push(lesson.id);
+		initial.quizDone.push(lesson.id);
+		initial.solved.push(`${lesson.id}:1:p1`, `${lesson.id}:1:p2`);
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(shown(app.get("#card"))).toContain("Für dein Fundstück fehlt noch");
+		const unsaved = "Mein noch nicht gespeicherter Text zu Europa.";
+		app.get("#draft").enter(unsaved);
+		// Another tab finishes the last required task and confirms Extra Text 2.
+		const remote = app.read();
+		remote.solved.push(`${lesson.id}:1:p3`);
+		remote.drafts[writingKey(lesson.id, 2)] = "Zweiter Text aus dem anderen Tab.";
+		remote.writingDone.push(writingKey(lesson.id, 2));
+		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		await app.settled();
+		expect(app.get("#draft").value).toBe(unsaved);
+		expect(app.stars()).toEqual([true, true, false]);
+		expect(shown(app.get("#card"))).toContain(FINDS[lesson.id].name);
+		expect(app.all("#to-bonus")).toHaveLength(1);
+		expect(app.get("#step-next").textContent).toBe(
+			"Fundstück auf die Zeitleiste →",
+		);
+		expect(app.all("[data-page]").map((dot) => dot.textContent)).toEqual([
+			"1",
+			"★",
+		]);
+	});
+
+	it("reflects remote writingDone confirmation in an open show step when the draft matches", async () => {
+		const lesson = LESSONS[0];
+		const key = writingKey(lesson.id, 1);
+		const initial = freshProgress();
+		initial.drafts[key] = "In Lissabon queren Fähren die Tejomündung.";
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(app.get("#writing-status").textContent).toBe("");
+		const remote = app.read();
+		remote.writingDone.push(key);
+		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
+		window.dispatchEvent(
+			Object.assign(new Event("storage"), { key: STORAGE_KEY }),
+		);
+		await app.settled();
+		expect(app.get("#draft").value).toBe(initial.drafts[key]);
+		expect(app.get("#writing-status").textContent).toBe(
+			"Verglichen und selbst eingeschätzt ✓",
+		);
+		expect(app.all("[data-page]").map((dot) => dot.textContent)).toEqual([
+			"★",
+			"2",
+		]);
+	});
+
+	it("mixes the rendered DOM positions of true answers in mark rounds and tap tasks", async () => {
+		let markCount = 0;
+		let markFirstTwo = 0;
+		const markSlots = new Set<number>();
+		let tapCount = 0;
+		let tapFirstTwo = 0;
+		const tapSlots = new Set<number>();
+
+		for (const lesson of LESSONS) {
+			const studio = studioLesson(lesson.id);
+			const markIdx = studio.rounds.findIndex((r) => r.kind === "mark");
+			if (markIdx >= 0) {
+				const round = studio.rounds[markIdx];
+				if (round.kind === "mark") {
+					const app = await openApp(at(lesson, "workshop"));
+					await app.click(`[data-page="${markIdx}"]`);
+					const domIds = app
+						.all("[data-segment]")
+						.map((el) => Number(el.dataset.segment));
+					const hitPos = domIds
+						.map((segId, pos) => (round.segments[segId].target ? pos : -1))
+						.filter((pos) => pos >= 0);
+					markCount++;
+					if (hitPos.join(",") === "0,1") markFirstTwo++;
+					for (const p of hitPos) markSlots.add(p);
+				}
+			}
+			const row = taskRow(lesson);
+			for (let page = 0; page < row.length; page++) {
+				const task = row[page];
+				if (task.kind !== "tap") continue;
+				const app = await openApp(at(lesson, "practice"));
+				await app.click(`[data-page="${page}"]`);
+				const domIds = app
+					.all("[data-segment]")
+					.map((el) => Number(el.dataset.segment));
+				const hitPos = domIds
+					.map((segId, pos) => (task.answers.includes(segId) ? pos : -1))
+					.filter((pos) => pos >= 0);
+				tapCount++;
+				if (hitPos.join(",") === "0,1") tapFirstTwo++;
+				for (const p of hitPos) tapSlots.add(p);
+			}
+		}
+		expect(markCount).toBe(18);
+		expect(markFirstTwo).toBeLessThan(markCount / 3);
+		expect([...markSlots].sort()).toEqual([0, 1, 2, 3]);
+		expect(tapCount).toBeGreaterThanOrEqual(17);
+		expect(tapFirstTwo).toBeLessThan(tapCount / 3);
+		expect([...tapSlots].sort()).toEqual([0, 1, 2, 3]);
 	});
 });
 

@@ -145,14 +145,25 @@ describe("one row of tasks", () => {
 			const shortest = choices.filter(({ task }) =>
 				task.wrong.every((wrong) => wrong.length > task.answer.length),
 			);
+			const middle = choices.length - longest.length - shortest.length;
 			expect(
 				longest.length,
 				`too many longest answers: ${longest.map((c) => c.key).join(", ")}`,
-			).toBeLessThan(choices.length / 3);
+			).toBeLessThan(choices.length * 0.45);
 			expect(
 				shortest.length,
 				`too many shortest answers: ${shortest.map((c) => c.key).join(", ")}`,
-			).toBeLessThan(choices.length / 3);
+			).toBeLessThan(choices.length * 0.45);
+			expect(
+				middle,
+				`too many middle-length answers (${middle}/${choices.length})`,
+			).toBeLessThan(choices.length * 0.45);
+			expect(longest.length, "too few longest answers").toBeGreaterThanOrEqual(
+				Math.floor(choices.length / 5),
+			);
+			expect(shortest.length, "too few shortest answers").toBeGreaterThanOrEqual(
+				Math.floor(choices.length / 5),
+			);
 			for (const place of [0, 1, 2])
 				expect(
 					choices.filter(
@@ -202,29 +213,15 @@ describe("answers that are typed or put in order", () => {
 	});
 });
 
-// Independent second check of every arithmetic bonus task from its words.
+// Independent second check of calculation and transfer bonus tasks from their words.
 describe("the answers, worked out again from the words", () => {
 	const type = (key: string) => task<TypeTask>(key, "type");
 
-	it("amerika/b1: 1492 to 1532", () => {
-		const t = type("amerika/b1");
-		const [from, to] = numbers(t.question);
-		expect(t.answers[0]).toBe(String(to - from));
-	});
-	it("seefahrt/b1: 1450 to 1492", () => {
-		const t = type("seefahrt/b1");
-		const [from, to] = numbers(t.question);
-		expect(t.answers[0]).toBe(String(to - from));
-	});
-	it("reformation/b1: 1517 to 1555", () => {
-		const t = type("reformation/b1");
-		const [from, to] = numbers(t.question);
-		expect(t.answers[0]).toBe(String(to - from));
-	});
-	it("reformation/b2: 1517 to 1648", () => {
-		const t = type("reformation/b2");
-		const [, , from, to] = numbers(t.question);
-		expect(t.answers[0]).toBe(String(to - from));
+	it("europa/b2: answer does not appear in the lesson title", () => {
+		const t = type("europa/b2");
+		const title = lessonOf("europa").title.toLowerCase();
+		for (const answer of t.answers)
+			expect(title).not.toContain(answer.toLowerCase());
 	});
 	it("wohnort/b1: round-trip saving 2 * (35 - 10) = 50 min", () => {
 		const t = type("wohnort/b1");

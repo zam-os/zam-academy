@@ -147,10 +147,10 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"p1",
 				"Welches Gewässer überqueren die Fähren in *Lissabon*?",
-				"die breite Mündung des Tejo am Atlantik",
+				"die Mündung des Tejo",
 				[
-					["die Meerenge des Bosporus zum Schwarzen Meer", "Der Bosporus liegt bei Istanbul, nicht in Portugal."],
-					["die Ostseeküste im Norden", "Die Ostsee liegt im Norden Deutschlands."],
+					["die Meerenge des Bosporus am Schwarzen Meer", "Der Bosporus liegt bei Istanbul, nicht in Portugal."],
+					["die flache Ostseeküste nördlich der Alpen", "Die Ostsee liegt im Norden Deutschlands."],
 				],
 				"In Lissabon setzen Fähren über die breite Mündung des Flusses Tejo über.",
 				"Unterscheide genau zwischen Lissabon (Portugal) und Istanbul (Türkei).",
@@ -158,10 +158,10 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"p2",
 				"Welches Beispiel gehört zum *Naturraum* eines Landes?",
-				"Küste, Hochland und Verlauf großer Flüsse",
+				"Geländeformen wie Küsten, Gebirge und der Verlauf großer Flüsse",
 				[
-					["Sprachen auf Schildern und im Alltag der Stadt", "Sprachen zählen zur Kultur der Menschen."],
-					["Fahrpläne von Fähren und Bahnstrecken", "Verkehrsnetze schaffen Menschen, sie gehören nicht zum Naturraum."],
+					["Sprachen auf Straßenschildern im Alltag", "Sprachen zählen zur Kultur der Menschen."],
+					["Fahrpläne von Fähren und Bahnlinien", "Verkehrsnetze schaffen Menschen, sie gehören nicht zum Naturraum."],
 				],
 				"Zum Naturraum gehören Geländeformen, Gewässer und Klima – Sprache und Verkehr zur Kultur.",
 				"Frage dich: Was war schon da, bevor Menschen bauten?",
@@ -185,21 +185,21 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"b1",
 				"Ein Mitschüler behauptet: „Wenn ich eine Grenze auf der Karte überschreite, ändert sich sofort die Landschaft.“\nWelches Beispiel widerlegt das am besten?",
-				"Der Rhein durchfließt mehrere Staaten mit ähnlicher Landschaft.",
+				"Der Rhein fließt durch mehrere Staaten.",
 				[
-					["Alle europäischen Länder liegen auf einer eigenen Insel im Atlantik.", "Fast alle Länder liegen auf dem Festland nebeneinander."],
-					["In Europa gibt es innerhalb eines Staates überall genau dasselbe Klima.", "Schon innerhalb Deutschlands reicht das Land von der Küste bis in die Alpen."],
+					["Jedes europäische Land bildet eine eigene Klimazone ohne Nachbarn.", "Naturräume und Klimazonen reichen weit über Landesgrenzen hinaus."],
+					["Innerhalb eines Staates herrschen überall genau dieselben Geländeformen.", "Schon innerhalb Deutschlands reicht das Land von der Küste bis in die Alpen."],
 				],
 				"Staatsgrenzen sind politische Linien; Naturräume wie Flusstäler oder Gebirge reichen oft über Grenzen hinweg.",
 				"Denk an den Verlauf des Rheins auf der Europakarte.",
 			),
 			type(
 				"b2",
-				"Wie heißt die Meerenge in Istanbul, die den europäischen und den asiatischen Teil der Türkei trennt?",
-				["Bosporus", "der Bosporus"],
-				"Der Bosporus verbindet das Schwarze Meer mit dem Marmarameer und trennt Europa und Asien.",
-				"Das gesuchte Wort steht schon in der Überschrift dieser Lektion.",
-				"Name der Meerenge",
+				"Ein kleiner Teil der Türkei liegt westlich des Bosporus in Europa.\nWie heißt das trockenere Hochland im größeren, asiatischen Teil der Türkei?",
+				["Anatolien", "Hochland Anatoliens", "Hochland von Anatolien"],
+				"Das trockenere Hochland Anatoliens bildet den größeren, asiatischen Teil der Türkei.",
+				"Der Name des Hochlands steht im ersten Abschnitt von Verstehen.",
+				"Name des Hochlands",
 			),
 		],
 		jobs: [
@@ -349,7 +349,7 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"p1",
 				"Welcher Blickwinkel fragt nach den *Einnahmen* eines Hotels und neuen Arbeitsplätzen?",
-				"der ökonomische Blickwinkel",
+				"der ökonomische",
 				[
 					["der ökologische Blickwinkel", "Ökologisch fragt nach Natur, Wald, Boden und Wasser."],
 					["der soziale Blickwinkel", "Sozial fragt nach Wohnen, Treffpunkten und Alltag der Menschen."],
@@ -375,8 +375,8 @@ export const LB1: StudioLesson[] = [
 				"Warum geraten Einheimische in beliebten Badeorten oft in *Wohnungsnot*?",
 				"Viele Wohnungen werden lukrativer an Feriengäste vermietet.",
 				[
-					["Gäste sperren alle Straßen für den Winter.", "Staus betreffen den Verkehr, nicht das Angebot an Mietwohnungen."],
-					["Weil im Sommer alle Hotels gesetzlich geschlossen bleiben müssen.", "Gerade in der Sommersaison sind Hotels und Ferienwohnungen voll belegt."],
+					["Viele Häuser am Meer bleiben im Sommer leer.", "Gerade in der Sommersaison sind Hotels und Ferienwohnungen voll belegt."],
+					["Gemeinden bauen neue Hotels ausschließlich für Einheimische vor Ort.", "Neue Anlagen entstehen meist für Feriengäste und verdrängen Dauerwohnraum."],
 				],
 				"Wenn Eigentümer Wohnungen lieber kurzfristig an Touristen vermieten, fehlen bezahlbare Dauerwohnungen.",
 				"Überlege, wem Wohnungen fehlen, wenn fast alles an Urlauber vermietet wird.",
@@ -386,21 +386,21 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"b1",
 				"Im erfundenen Skidorf schlägt jemand vor: „Wir verdoppeln die Zahl der Schneekanonen, damit die Saison länger dauert.“\nWelche zwei Blickwinkel geraten dabei am ehesten in Konflikt?",
-				"ökonomischer Nutzen gegen höhere Wasser- und Stromkosten",
+				"ökonomische Einnahmen gegen ökologische Belastung",
 				[
-					["höherer Wasserverbrauch gegen weniger Einnahmen bei den Skiliften", "Die Idee zielt auf höhere Einnahmen, belastet aber Naturressourcen."],
-					["kürzere Anreise gegen weniger Betten", "Schneekanonen verändern weder die Anreise noch die Hotelbetten."],
+					["soziale Treffpunkte gegen längere Winter", "Im Kern stehen wirtschaftliche Einnahmen gegen Wasser- und Energiebedarf in der Natur."],
+					["höherer Wasserverbrauch gegen niedrigere Liftpreise für Familien", "Schneekanonen sollen die Saison verlängern, belasten dabei aber Wasser und Energie."],
 				],
-				"Längere Saison verspricht wirtschaftliche Einnahmen, erhöht aber zugleich den Bedarf an Wasser und Energie.",
-				"Stelle Geld/Saison dem Bedarf an Wasser und Strom gegenüber.",
+				"Eine längere Saison zielt auf ökonomische Einnahmen, erhöht aber zugleich die ökologische Belastung durch Wasser- und Stromverbrauch.",
+				"Stelle wirtschaftliche Einnahmen dem Bedarf an Wasser und Energie in der Natur gegenüber.",
 			),
 			choice(
 				"b2",
 				"Warum reicht es für einen guten Vergleich von Skidorf und Badeort *nicht*, nur über einen der beiden Orte zu sprechen?",
-				"Nur gleiche Fragen zeigen Unterschiede beider Orte.",
+				"Erst dieselben drei Fragen an beide Orte machen Gemeinsamkeiten und Unterschiede sichtbar.",
 				[
-					["In den Alpen gibt es keinen Tourismus.", "Die Tiroler Alpen sind eine der wichtigsten Tourismusregionen Europas."],
-					["Weil am Mittelmeer alle Gäste ausschließlich mit dem Skibus anreisen.", "Der Skibus gehört ins Skidorf, am Meer geht es um Strand-Shuttle oder Bahn."],
+					["Weil ein Skidorf allein gar keine wirtschaftlichen Folgen hat.", "Auch ein Skidorf hat starke ökonomische, ökologische und soziale Folgen."],
+					["Weil man am Mittelmeer nur die Sommersaison betrachten darf.", "Ein fairer Vergleich betrachtet für beide Orte alle drei Blickwinkel."],
 				],
 				"Ein Vergleich gelingt erst, wenn du dieselben Kriterien (ökologisch, ökonomisch, sozial) auf beide Orte anwendest.",
 				"Was macht einen echten Vergleich aus?",
@@ -558,10 +558,10 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"p1",
 				"An welchem Ozean ziehen sich die *Anden* entlang der Westseite Südamerikas hin?",
-				"am Pazifik im Westen",
+				"am Pazifik",
 				[
-					["am Atlantik", "In den Atlantik mündet der Amazonas im Osten."],
-					["am Karibischen Meer nördlich von Panama", "Die Karibik liegt östlich der mittelamerikanischen Landbrücke."],
+					["am Atlantik im Osten", "In den Atlantik mündet der Amazonas im Osten."],
+					["an der Karibik im Norden", "Die Karibik liegt östlich der mittelamerikanischen Landbrücke."],
 				],
 				"Die Anden verlaufen direkt entlang der Pazifikküste im Westen Südamerikas.",
 				"Schau auf der Karte an die linke (westliche) Küste Südamerikas.",
@@ -571,10 +571,10 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"p2",
 				"Warum bauten Menschen im Inkareich *Terrassen* an den steilen Hängen der Anden?",
-				"um flache Stufen für den Anbau wie Kartoffeln zu schaffen",
+				"um an steilen Hängen flache Stufen für den Anbau von Kartoffeln zu schaffen",
 				[
-					["um große Segelschiffe direkt vom Pazifik bis nach Cusco fahren zu lassen", "Cusco liegt hoch im Gebirge, nicht am Meer."],
-					["um alle Bäume des Amazonastieflands schnell nach Spanien zu schaffen", "Terrassen lagen in den Anden, nicht im Tiefland."],
+					["um Regenwasser direkt in den Atlantik zu leiten", "Terrassen sollten Boden und Wasser am Hang halten, nicht ableiten."],
+					["um die Straßen zwischen Cusco und Panama zu verbreitern", "Das Inkareich hatte zwar Straßen, Terrassen dienten aber dem Ackerbau."],
 				],
 				"Terrassen hielten Boden und Wasser am steilen Hang fest und ermöglichten Ackerbau im Hochgebirge.",
 				"Überlege, was passiert, wenn Regen auf einen steilen, ungestuften Hang fällt.",
@@ -594,21 +594,27 @@ export const LB1: StudioLesson[] = [
 			),
 		],
 		bonus: [
-			type(
+			order(
 				"b1",
-				"Kolumbus erreichte 1492 die Karibik; 1532 nahm Pizarro den Inka-Herrscher Atahualpa gefangen.\nWie viele Jahre lagen zwischen 1492 und 1532?",
-				["40", "40 Jahre"],
-				"1532 − 1492 = 40 Jahre: In wenigen Jahrzehnten griffen europäische Eroberer tief bis in die Anden aus.",
-				"Rechne 1532 minus 1492.",
-				"Anzahl Jahre",
+				"Ein Forscherteam reist quer durch Südamerika – von der Westküste bis zur Mündung des Amazonas.\nOrdne die vier Naturräume auf der Karte von *West nach Ost*!",
+				[
+					"Pazifikküste vor Peru",
+					"Hochgebirge der Anden mit Terrassen",
+					"feuchtes Amazonastiefland in Brasilien",
+					"Atlantikküste im Osten Südamerikas",
+				],
+				"Von West nach Ost liegen Pazifik, Anden, Amazonastiefland und Atlantik hintereinander.",
+				"Beginne links am Pazifik und folge dann dem Flusslauf des Amazonas nach Osten.",
+				americasMap,
+				"anden amazonas",
 			),
 			choice(
 				"b2",
 				"Warum kann man auf einer heutigen politischen Karte Südamerikas das *Inkareich* nicht einfach an einer einzigen Landesgrenze ablesen?",
 				"Das Inkareich reichte über mehrere heutige Staatsgrenzen hinweg.",
 				[
-					["Weil die heutigen Staaten Südamerikas älter sind als das Inkareich.", "Die heutigen Staaten entstanden erst Jahrhunderte nach der Kolonialzeit."],
-					["Weil die Anden früher mitten im Atlantik lagen.", "Das Gebirge liegt unverändert am Pazifik; nur politische Grenzen änderten sich."],
+					["Die heutigen Staaten sind älter als die Inka.", "Die heutigen Staaten entstanden erst Jahrhunderte nach der Kolonialzeit."],
+					["Das historische Inkareich lag ausschließlich im Regenwald am Amazonas.", "Das Zentrum lag im Hochgebirge der Anden um Cusco, über mehrere heutige Staaten hinweg."],
 				],
 				"Heutige Staatsgrenzen entstanden viel später; historische Reiche müssen von modernen Grenzen unterschieden werden.",
 				"Vergleiche das historische Reich mit modernen Grenzen wie Peru, Ecuador oder Bolivien.",
@@ -749,8 +755,8 @@ export const LB1: StudioLesson[] = [
 				"Wodurch entsteht an der Küste *Perus* ein starkes Erdbeben?",
 				"eine ruckartige Bewegung verhakter Erdplatten",
 				[
-					["das Zusammentreffen von Donau, Inn und Ilz", "Diese drei Flüsse treffen in Passau zusammen und bringen Hochwasser."],
-					["tagelanger Dauerregen auf bereits gesättigte Wiesen", "Dauerregen löst Hochwasser aus, keine Bewegung von Erdplatten."],
+					["starker Dauerregen auf nassen Böden", "Dauerregen löst Hochwasser aus, keine Bewegung von Erdplatten."],
+					["das gleichzeitige Zusammentreffen dreier großer Flüsse", "Diese drei Flüsse treffen in Passau zusammen und bringen Hochwasser."],
 				],
 				"Dort schiebt sich die Nazca-Platte unter die Südamerikanische Platte; lösen sich verhakte Stellen plötzlich, bebt der Boden.",
 				"Denk an die beiden Erdplatten vor der Westküste Südamerikas.",
@@ -760,10 +766,10 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"p2",
 				"Wann wird aus einer *Naturgefahr* eine *Naturkatastrophe*?",
-				"wenn die Schäden Menschen vor Ort allein überfordern",
+				"wenn Schäden Menschen vor Ort so stark treffen, dass sie allein überfordert sind",
 				[
-					["sobald ein Fluss eine unbewohnte Wiese leicht überschwemmt", "Auf einer leeren Aue entsteht meist kein katastrophaler Schaden."],
-					["immer dann, wenn ein Wetterbericht starken Regen ankündigt", "Eine Warnung hilft gerade, Katastrophen zu verhindern."],
+					["sobald ein Fluss eine unbewohnte Aue leicht überschwemmt", "Auf einer leeren Aue entsteht meist kein katastrophaler Schaden."],
+					["immer dann, wenn eine Hochwasserwarnung ausgegeben wird", "Eine Warnung hilft gerade, Katastrophen zu verhindern."],
 				],
 				"Erst wenn Menschen, Gebäude oder Natur so schwer getroffen sind, dass Hilfe von außen nötig wird, spricht man von einer Katastrophe.",
 				"Vergleiche eine überflutete leere Wiese mit einem überfluteten Stadtteil.",
@@ -786,10 +792,10 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"b1",
 				"Nach demselben Erdbeben in Peru bleibt Dorf A bewohnbar, während Dorf B rasch Hilfe von außen braucht.\nWelche Kombination erklärt diesen Unterschied am besten?",
-				"Stabile Häuser in A hielten; ein Hangrutsch traf B.",
+				"Verstärkte Häuser in Dorf A hielten stand; in Dorf B versperrte zudem ein Hangrutsch die Zufahrt.",
 				[
-					["Dorf A baute mobile Hochwasserwände am Dorfrand, Dorf B dagegen nicht.", "Hochwasserwände schützen nicht vor Bodenerschütterungen."],
-					["In A treffen drei Flüsse zusammen.", "Flusszusammenflüsse betreffen Hochwasser, nicht die Stärke von Erdbebenschäden."],
+					["Dorf A stellte mobile Hochwasserwände auf, Dorf B dagegen nicht.", "Hochwasserwände schützen nicht vor Bodenerschütterungen."],
+					["In Dorf A fielen weniger Niederschläge auf die umliegenden Felder.", "Niederschläge betreffen Hochwasser, nicht die Stärke von Erdbebenschäden."],
 				],
 				"Gleiche Naturgefahr führt je nach Bauweise, Hanglage und Erreichbarkeit zu völlig unterschiedlichen Folgen.",
 				"Achte auf Bauweise und Steilhang nach einem Beben.",
@@ -797,10 +803,10 @@ export const LB1: StudioLesson[] = [
 			choice(
 				"b2",
 				"Warum reicht es bei einem Hochwasser nicht, nur die Schäden an *Häusern* zu betrachten?",
-				"Wasser kann Ufer abtragen und Heizöl aus Kellern in Wiesen spülen.",
+				"Heizöl aus Kellern kann Böden und Wiesen verschmutzen.",
 				[
-					["Weil Hochwasser nur auf unbewohnten Feldern und nie in Kellern auftritt.", "Gerade überflutete Keller bergen Risiken für Menschen und Umwelt."],
-					["Weil Hochwasser sofort alle Erdplatten unter der Stadt verschiebt.", "Hochwasser wirkt an der Oberfläche, nicht auf Erdplatten."],
+					["Hochwasser betrifft ausschließlich unbebaute Auen außerhalb der Städte.", "Gerade überflutete Stadtteile und Keller bergen Risiken für Menschen und Umwelt."],
+					["Überschwemmungen lösen unter den Häusern sofort Verschiebungen der Erdplatten aus.", "Hochwasser wirkt an der Oberfläche, nicht auf Erdplatten."],
 				],
 				"Naturkatastrophen treffen Mensch und Umwelt zugleich – etwa wenn ausgelaufenes Heizöl Böden und Gewässer belastet.",
 				"Denk an die Umweltfolgen im Passau-Beispiel.",

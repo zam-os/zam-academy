@@ -18,6 +18,7 @@ import {
 	laidOut,
 	optionsOf,
 	type RoundState,
+	segmentOrder,
 	solves,
 	startRound,
 } from "./engine";
@@ -83,8 +84,14 @@ interface Place {
 	found: string[];
 }
 let place: Place = freshPlace("");
+let activeApp: LessonApp | null = null;
 export function forgetPlace(): void {
 	place = freshPlace("");
+	activeApp = null;
+}
+/** Refresh stars, text dots, status, and find card in an open Show step without touching the draft textarea. */
+export function syncStudioShow(keepStatus = false): void {
+	activeApp?.syncShow(keepStatus);
 }
 function freshPlace(lesson: string, step: StepId = "discover"): Place {
 	return {
@@ -143,6 +150,7 @@ export function renderStudioLesson(
 		)
 		.join("")}</ul></details>`;
 	const app = new LessonApp(host, lesson, studio);
+	activeApp = app;
 	for (const button of main.querySelectorAll<HTMLElement>("[data-step]"))
 		button.addEventListener("click", () => {
 			if (isStep(button.dataset.step ?? null))
@@ -626,7 +634,8 @@ class LessonApp {
 						`<button type="button" class="segment" data-segment="${part}" aria-pressed="false"><b class="rank"></b>${rich(task.parts[part])}</button>`,
 				)
 				.join("")}</div>${check}`;
-		return `<div class="sheet text pick">${task.segments.map((s, i) => `<button type="button" class="${segmentClass(s)}" data-segment="${i}" aria-pressed="false">${rich(s)}</button>`).join(" ")}</div>${task.answers.length > 1 ? check : ""}`;
+		const order = segmentOrder(this.lesson.id + task.id, task.segments);
+		return `<div class="sheet text pick">${order.map((i) => `<button type="button" class="${segmentClass(task.segments[i])}" data-segment="${i}" aria-pressed="false">${rich(task.segments[i])}</button>`).join(" ")}</div>${task.answers.length > 1 ? check : ""}`;
 	}
 	private practice(): void {
 		const { lesson } = this;
@@ -800,6 +809,24 @@ class LessonApp {
 			});
 		});
 		this.card(false);
+	}
+	/** Refresh the Show step chrome, dots, status and find card after a remote tab update without disturbing #draft. */
+	syncShow(keepStatus = false): void {
+		if (place.step !== "show") return;
+		this.frame();
+		this.drawTexts();
+		this.card(false);
+		if (keepStatus) return;
+		const text = this.root.querySelector<HTMLTextAreaElement>("#draft");
+		const status = this.root.querySelector<HTMLElement>("#writing-status");
+		const number: TextNumber = place.text ? 2 : 1;
+		const key = writingKey(this.lesson.id, number);
+		const saved = this.progress.drafts[key] ?? "";
+		if (text && status && text.value === saved) {
+			status.textContent = this.progress.writingDone.includes(key)
+				? "Verglichen und selbst eingeschätzt ✓"
+				: "";
+		}
 	}
 	/** The card this lesson adds to the time strip, or what it still needs. */
 	private card(fresh: boolean): void {

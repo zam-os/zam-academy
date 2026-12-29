@@ -14,6 +14,7 @@ import {
 	placeCard,
 	type RoundState,
 	roundDone,
+	segmentOrder,
 	type SpotState,
 	type TalkState,
 	tapTarget,
@@ -147,7 +148,11 @@ function drawMark(host: RoundHost, round: MarkRound, state: MarkState): void {
 		const on = state.marked.includes(i);
 		return `<button type="button" class="${segmentClass(text, on)}" data-segment="${i}" ${on ? `aria-label="Gefunden: ${rich(text.trim())}"` : ""}>${rich(text.trim())}</button>`;
 	};
-	const inside = round.segments.map((_, i) => button(i)).join(" ");
+	const order = segmentOrder(
+		round.title,
+		round.segments.map((s) => s.text),
+	);
+	const inside = order.map((i) => button(i)).join(" ");
 	const sheet = `<div class="sheet ${round.layout}">${inside}</div><p class="tally" aria-hidden="true">${Array.from({ length: round.need }, (_, i) => `<i class="${i < state.marked.length ? "on" : ""}"></i>`).join("")}</p>`;
 	body.innerHTML = round.picture
 		? `<div class="beside"><div class="frame">${pictureHtml(round.picture, round.look ?? "0")}</div><div>${sheet}</div></div>`

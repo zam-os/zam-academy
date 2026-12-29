@@ -15,7 +15,12 @@ import {
 	saveProgress,
 } from "./storage/progress";
 import { studioLesson } from "./studio/content";
-import { forgetPlace, renderStudioLesson, starsHtml } from "./studio/lesson";
+import {
+	forgetPlace,
+	renderStudioLesson,
+	starsHtml,
+	syncStudioShow,
+} from "./studio/lesson";
 import { starsOf } from "./studio/stars";
 import { bindTrail, trailHtml } from "./studio/trail";
 import {
@@ -66,6 +71,7 @@ function lessonProgressSignature(lesson: Lesson | undefined): string {
 		solved: progress.solved.filter((s) => s.startsWith(`${lesson.id}:`)),
 		quiz: progress.quizDone.includes(lesson.id),
 		workshop: progress.workshopDone.includes(lesson.id),
+		writing: progress.writingDone.filter((w) => w.startsWith(`${lesson.id}:`)),
 	});
 }
 
@@ -82,24 +88,27 @@ function persist(): void {
 		baseline = structuredClone(saved);
 	}).then((saved) => {
 		element<HTMLElement>("#storage-warning").hidden = saved;
-		syncSavedState();
-		refreshLessonStars();
+		const draftChanged = syncSavedState();
+		if (view === "lesson" && main.querySelector("#draft"))
+			syncStudioShow(draftChanged);
+		else refreshLessonStars();
 		stats();
 	});
 	stats();
 }
 
-/** Update a draft without replacing an open form. */
-function syncSavedState(): void {
+/** Update a draft without replacing an open form. Returns true if the textarea changed. */
+function syncSavedState(): boolean {
 	const draft = main.querySelector<HTMLTextAreaElement>("#draft");
-	if (view !== "lesson" || !draft) return;
+	if (view !== "lesson" || !draft) return false;
 	const saved = progress.drafts[draft.dataset.key ?? ""] ?? "";
-	if (draft.value === saved) return;
+	if (draft.value === saved) return false;
 	draft.value = saved;
 	element<HTMLButtonElement>("#compare").disabled = !canReview(saved);
 	element("#comparison").innerHTML = "";
 	element("#writing-status").textContent =
 		"Der Entwurf wurde in einem anderen Tab geändert. Bitte erneut vergleichen.";
+	return true;
 }
 
 const pageUrl = (): string =>
@@ -373,8 +382,11 @@ window.addEventListener("storage", (event) => {
 		const draft = main.querySelector<HTMLTextAreaElement>("#draft");
 		if (before !== after && !draft) render();
 		else {
-			if (before !== after) refreshLessonStars();
-			syncSavedState();
+			const draftChanged = syncSavedState();
+			if (before !== after) {
+				if (draft) syncStudioShow(draftChanged);
+				else refreshLessonStars();
+			}
 		}
 	}
 	stats();

@@ -156,7 +156,7 @@ export const LB3: StudioLesson[] = [
 				"das bewachte Tor",
 				[
 					["die Schreibstube mit Büchern", "Schreibstuben (Skriptorien) gehörten typischerweise zu Klöstern."],
-					["der Gemüsegarten vor der Mauer", "Ein Garten diente der Versorgung, nicht der Zugangskontrolle."],
+					["der Vorratskeller neben der Küche", "Vorratskeller dienten der Versorgung, nicht der Zugangskontrolle."],
 				],
 				"Am Tor prüften Wachen, wer ein- und ausging, und verschlossen den Zugang bei Dunkelheit.",
 				"Wo mussten Besucher und Händler zuerst vorbei?",
@@ -164,10 +164,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"p2",
 				"Wofür ist *Burg Burghausen* in dieser Lektion ein Beispiel?",
-				"einen Herrschaftssitz der bayerischen Herzöge",
+				"einen zeitweisen Wohnsitz und Herrschaftssitz der bayerischen Herzöge",
 				[
-					["ein Frauenkloster mit Skriptorium", "Tegernsee ist das Klosterbeispiel; Burghausen war eine Herzogsburg."],
-					["eine moderne Gemeinde mit direkt gewähltem Gemeinderat", "Burghausen zeigt weltliche Herrschaft im Mittelalter."],
+					["ein Frauenkloster mit großem Skriptorium", "Tegernsee ist das Klosterbeispiel; Burghausen war eine Herzogsburg."],
+					["eine freie Reichsstadt mit eigenem Rat", "Burghausen zeigt herzogliche Herrschaft auf einer Burg."],
 				],
 				"In Burghausen zeigen Fürstenbau, Mauern und Säle das Zusammenspiel von Wohnen, Schutz und Herrschaft.",
 				"Wer wohnte zeitweise im Fürstenbau von Burghausen?",
@@ -190,10 +190,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"b1",
 				"Warum arbeiteten auf einer größeren Burg weit *mehr* Menschen als nur die Adelsfamilie?",
-				"Schutz, Essen, Brennstoff, Pferde und Botendienste erforderten viele Hände.",
+				"Schutz, Versorgung und Botendienste brauchten viele Hände.",
 				[
-					["Weil die Adelsfamilie gesetzlich jede Woche alle Dorfbewohner einladen musste.", "Bedienstete und Wachen arbeiteten dauerhaft für den Betrieb des Hofs."],
-					["Weil auf Burgen alle Waren einer gesamten Stadt hergestellt wurden.", "Handwerksbetriebe lagen vor allem in den Städten."],
+					["Die Adelsfamilie musste laut Gesetz alle Dorfbewohner dauerhaft aufnehmen.", "Bedienstete und Wachen arbeiteten dauerhaft für den Betrieb des Hofs."],
+					["Auf Burgen wurden sämtliche Handwerkswaren der umliegenden Städte gefertigt.", "Handwerksbetriebe lagen vor allem in den Städten."],
 				],
 				"Ohne Wachen, Köchinnen, Knechte und Boten wäre der Alltag einer Burg gar nicht möglich gewesen.",
 				"Überlege, was jeden Tag auf einer Burg beschafft und erledigt werden musste.",
@@ -203,8 +203,8 @@ export const LB3: StudioLesson[] = [
 				"In einer Ruine findest du dicke Mauern und ein enges Tor, aber keine schriftliche Urkunde.\nWelche Aussage geht *zu weit*?",
 				"„Hier empfing Herzog Heinrich jedes Jahr genau zwölf Kaufleute.“",
 				[
-					["„Der enge Zugang spricht dafür, dass man Eintretende kontrollieren konnte.“", "Das ist eine vorsichtige, am Bauwerk begründete Vermutung."],
-					["„Über die Namen der Bewohner geben die Mauern allein keine Auskunft.“", "Das benennt die Grenze des Befunds sehr genau."],
+					["„Das enge Tor spricht für Zugangskontrolle.“", "Das ist eine vorsichtige, am Bauwerk begründete Vermutung."],
+					["„Über die genauen Namen der Bewohner sagen die bloßen Mauern nichts aus.“", "Das benennt die Grenze des Befunds sehr genau."],
 				],
 				"Namen, Jahreszahlen und genaue Gästezahlen lassen sich aus bloßen Mauern nicht ablesen.",
 				"Suche nach der Aussage, die Fakten behauptet, die Steine gar nicht zeigen können.",
@@ -365,8 +365,8 @@ export const LB3: StudioLesson[] = [
 				"Wie wurden Bücher in einem mittelalterlichen Kloster wie *Tegernsee* bewahrt und weitergegeben?",
 				"Schreiber kopierten Handschriften von Hand für die Bibliothek.",
 				[
-					["Sie ließen Bücher in großen Fabriken mit Dampfmaschinen drucken.", "Der Buchdruck entstand erst um 1450, Dampfmaschinen noch viel später."],
-					["Sie verboten jedem anderen Kloster, geliehene Bücher zu lesen.", "Gerade das Ausleihen und Abschreiben sicherte Texte über Jahrhunderte."],
+					["Klöster druckten Bücher mit Metalllettern.", "Der Buchdruck mit Metalllettern entstand erst Jahrhunderte später um 1450."],
+					["Mönche und Nonnen schickten geliehene Werke ungelesen an andere Klöster zurück.", "Gerade das Ausleihen und Abschreiben sicherte Texte über Jahrhunderte."],
 				],
 				"Durch sorgfältiges Abschreiben und Aufbewahren in Bibliotheken blieben alte Texte erhalten.",
 				"Denk an die Aufgabe von Froumund und Ellinger im Skriptorium.",
@@ -400,10 +400,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"b1",
 				"Warum waren mittelalterliche *Handschriften* so selten und kostbar?",
-				"Jedes Buch entstand mühsam von Hand auf teurem Material.",
+				"Jedes einzelne Buch musste mühsam von Hand auf kostbarem Material abgeschrieben werden.",
 				[
-					["Weil im Mittelalter überhaupt niemand in Europa lesen oder schreiben konnte.", "In Klöstern wie Tegernsee gab es sehr geübte Schreiber und Gelehrte."],
-					["Klöster verbrannten fertige Bücher rasch.", "Bibliotheken bewahrten Handschriften im Gegenteil sorgfältig auf."],
+					["Weil im Mittelalter nur die Landesherren selbst Bücher lesen durften.", "In Klöstern wie Tegernsee arbeiteten geübte Schreiber und Gelehrte mit Büchern."],
+					["Weil Handschriften nach einmaligem Vorlesen nicht aufbewahrt wurden.", "Bibliotheken bewahrten Handschriften im Gegenteil sorgfältig auf."],
 				],
 				"Ohne Buchdruck kostete eine einzige Handschrift viele Wochen Arbeit und teures Pergament.",
 				"Überlege, wie lange man braucht, um ein ganzes Buch mit der Feder abzuschreiben.",
@@ -563,7 +563,7 @@ export const LB3: StudioLesson[] = [
 				"Welche Aufgabe gehört eindeutig zur *weltlichen Herrschaft* eines Herzogs?",
 				"Gebiete verwalten und Richter bestellen",
 				[
-					["Gebetszeiten im Kloster festlegen", "Das gehört zur geistlichen Leitung durch Abt oder Äbtissin."],
+					["Gebetszeiten im Kloster ordnen", "Das gehört zur geistlichen Leitung durch Abt oder Äbtissin."],
 					["neue Nonnen in eine Ordensgemeinschaft aufnehmen", "Die Leitung eines Ordens ist eine geistliche Aufgabe."],
 				],
 				"Ein Herzog übte weltliche Herrschaft aus: Er verwaltete ein Gebiet, bestellte Richter und konnte je nach Recht Abgaben fordern.",
@@ -572,10 +572,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"p2",
 				"Was war in Bayern eine mittelalterliche *Hofmark*?",
-				"ein Bezirk mit besonderen Gerichtsrechten",
+				"ein Bezirk, in dem ein Grundherr – auch ein Kloster – bestimmte Gerichtsrechte hatte",
 				[
-					["ein Marktplatz in einer Stadt", "Die Hofmark war ein ländlicher Gerichts- und Herrschaftsbezirk."],
-					["eine Versammlung aller Bürgerinnen und Bürger zur Wahl", "Eine Hofmark beruhte auf Grundherrschaft, nicht auf Wahlen."],
+					["ein ummauerter Marktplatz im Zentrum einer Stadt", "Die Hofmark war ein ländlicher Gerichts- und Herrschaftsbezirk."],
+					["eine Versammlung aller wahlberechtigten Bürger vor Ort", "Eine Hofmark beruhte auf Grundherrschaft, nicht auf Wahlen."],
 				],
 				"In einer Hofmark übten Adelige oder Klöster für bestimmte Streitfälle eigene Gerichtsrechte aus.",
 				"Denk an das Beispiel, wie ein Kloster zu weltlichen Gerichtsrechten kam.",
@@ -598,10 +598,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"b1",
 				"Warum reicht es im Mittelalter *nicht*, nur den Titel „Abt“ zu kennen, um zu wissen, ob er über einen Streit richten darf?",
-				"Gerichtsrechte hingen von Ort, Urkunde und Streitfall ab.",
+				"Rechte hingen von Ort, Urkunde und Streitfall ab.",
 				[
-					["Weil Äbte grundsätzlich niemals über irgendeinen Streit richten durften.", "In einer Hofmark konnten Äbte sehr wohl über bestimmte Fälle richten."],
-					["Weil jeder Abt zugleich der deutsche Kaiser war.", "Äbte waren Klostervorsteher, nicht Kaiser."],
+					["Ein Abt durfte im Mittelalter niemals über weltliche Streitfälle richten.", "In einer Hofmark konnten Äbte sehr wohl über bestimmte Fälle richten."],
+					["In jedem Dorf urteilte grundsätzlich immer der Herzog in eigener Person.", "Gerichtsrechte waren im Mittelalter auf verschiedene Herrschaftsträger verteilt."],
 				],
 				"Mittelalterliche Rechte waren örtlich sehr verschieden – man muss immer die konkreten Rechte vor Ort prüfen.",
 				"Welche zwei Informationen brauchst du über den bloßen Titel hinaus?",
@@ -611,8 +611,8 @@ export const LB3: StudioLesson[] = [
 				"Ein Kloster erhält von einem Dorf Getreideabgaben und verhängt im Dorfgericht eine Geldbuße.\nWelche Beschreibung trifft diese Rolle am genauesten?",
 				"Es handelt in weltlichen Grund- und Gerichtsrechten.",
 				[
-					["Es übt hier nur geistliche Seelsorge aus.", "Abgaben und Geldbußen sind weltliche Herrschaftsrechte."],
-					["Das Kloster handelt nach der heutigen bayerischen Gemeindeordnung.", "Die heutige Gemeindeordnung gilt erst in der modernen Demokratie."],
+					["Es übt hier reine Seelsorge aus.", "Abgaben und Geldbußen sind weltliche Herrschaftsrechte."],
+					["Das Kloster entscheidet hier nach der modernen bayerischen Gemeindeordnung.", "Die heutige Gemeindeordnung gilt erst in der modernen Demokratie."],
 				],
 				"Entscheidend für „geistlich“ oder „weltlich“ ist die ausgeübte Befugnis, nicht allein das Gewand der Person.",
 				"Frage dich: Beruhen Abgaben und Geldbuße auf dem Gebet oder auf Grund- und Gerichtsrechten?",
@@ -774,7 +774,7 @@ export const LB3: StudioLesson[] = [
 				"in einer Handwerkswerkstatt",
 				[
 					["beim Empfang von Gesandten am Adelshof", "Am Adelshof lernte man höfische Umgangsformen und Reiten."],
-					["bei der allgemeinen Pflichtschule für alle Dörfer", "Eine allgemeine Schulpflicht gab es im Mittelalter noch nicht."],
+					["in der allgemeinen Pflichtschule des Dorfes", "Eine allgemeine Schulpflicht gab es im Mittelalter noch nicht."],
 				],
 				"Handwerkliche Fertigkeiten lernten Lehrlinge direkt bei Meisterin oder Meister in der Werkstatt.",
 				"Wo wurden Schuhe hergestellt und genäht?",
@@ -784,8 +784,8 @@ export const LB3: StudioLesson[] = [
 				"Warum hatten Kinder im Mittelalter *sehr verschiedene Möglichkeiten* zu lernen?",
 				"Wohnort, Familie, Besitz und fehlende Schulpflicht prägten ihren Weg.",
 				[
-					["Weil die Kinder sich jedes Jahr selbst ein anderes Schulfach aussuchen durften.", "Es gab gar kein freies Schulsystem für alle Kinder."],
-					["Weil kein einziges Kloster oder keine einzige Stadt eine Schule kannte.", "Es gab durchaus Kloster- und Stadtschulen, aber nur für wenige Kinder erreichbar."],
+					["Jedes Kind wählte sein Schulfach selbst.", "Es gab gar kein freies Schulsystem für alle Kinder."],
+					["Es gab im ganzen Mittelalter noch keine einzige Kloster- oder Stadtschule.", "Es gab durchaus Kloster- und Stadtschulen, aber nur für wenige Kinder erreichbar."],
 				],
 				"Ohne allgemeine Schulpflicht entschieden Herkunft, Wohnort, Arbeitspflichten und Geschlecht über Lernchancen.",
 				"Nenne Gründe, warum ein Dorfkind anders lernte als ein Adels- oder Stadtkind.",
@@ -808,10 +808,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"b1",
 				"Was haben das Lernen in einer *Schusterwerkstatt* und das Lernen in einer *Schreibstube* trotz verschiedener Inhalte gemeinsam?",
-				"Man lernt durch Zuschauen, Üben und Rückmeldung.",
+				"An beiden Orten lernten junge Menschen durch Zuschauen, eigenes Üben und Rückmeldung.",
 				[
-					["Beide nähten Schuhe aus Leder.", "In der Schreibstube wurden Handschriften kopiert, keine Schuhe genäht."],
-					["Beide Orte standen automatisch jedem Dorfkind ab sechs Jahren offen.", "Der Zugang hing stark von Wohnort, Familie und freien Plätzen ab."],
+					["An beiden Orten wurde vor allem die lateinische Sprache geübt.", "Latein prägte Schreibstube und Klosterschule, nicht die Schusterwerkstatt."],
+					["Beide Orte standen jedem Dorfkind ab dem sechsten Lebensjahr offen.", "Der Zugang hing stark von Wohnort, Familie und freien Plätzen ab."],
 				],
 				"Ob Handgriff mit der Nadel oder Buchstaben mit der Feder: Übung unter erfahrener Anleitung prägte beide Orte.",
 				"Schau nicht auf das Produkt, sondern auf die Art des Lernens.",
@@ -821,8 +821,8 @@ export const LB3: StudioLesson[] = [
 				"Warum ist unsere heutige *allgemeine Schulpflicht* ein großer Schritt im Vergleich zum Mittelalter?",
 				"Alle Kinder erhalten Zugang zu Grundbildung.",
 				[
-					["Kein Kind lernt mehr im Handwerk.", "Im Gegenteil: Nach der Schule steht die duale Ausbildung im Handwerk offen."],
-					["Weil heute alle Kinder genau denselben Beruf wie ihre Eltern ergreifen müssen.", "Gerade heute gilt die freie Berufswahl nach dem Grundgesetz."],
+					["Weil Kinder heute überhaupt nicht mehr in Handwerksbetrieben lernen.", "Im Gegenteil: Nach der Schule steht die duale Ausbildung im Handwerk offen."],
+					["Weil heute alle Kinder verbindlich denselben Beruf wie ihre Eltern wählen.", "Gerade heute gilt die freie Berufswahl nach dem Grundgesetz."],
 				],
 				"Allgemeine Schulpflicht macht Lesen, Schreiben und Grundbildung zu einem Recht für alle Kinder.",
 				"Vergleiche die Chancen eines Dorfkinds damals und heute.",
@@ -991,10 +991,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"p1",
 				"Welche drei Gruppen unterscheidet das mittelalterliche *Drei-Stände-Modell*?",
-				"Klerus, Adel und arbeitende Menschen",
+				"Klerus, Adel und Arbeitende",
 				[
 					["Gemeinderat, Bürgermeisterin und Bauamt", "Das sind Organe einer heutigen bayerischen Gemeinde."],
-					["Pharao, Schreiber und Sklaven am Nil", "Das gehört zur ägyptischen Gesellschaft aus GPG 5, nicht ins europäische Mittelalter."],
+					["Pharao, Schreiber und abhängige Bauern", "Das gehört zur ägyptischen Gesellschaft aus GPG 5, nicht ins europäische Mittelalter."],
 				],
 				"Im europäischen Mittelalter ordnete das Modell Geistlichkeit (Klerus), Adel und Arbeitende (Bauern, Handwerker, Kaufleute).",
 				"Ordne den drei Aufgaben Beten – Schützen – Versorgen ihre Gruppen zu.",
@@ -1002,10 +1002,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"p2",
 				"Warum bezeichnet man die Ständegesellschaft als *hierarchisch*?",
-				"Rechte, Pflichten und Einfluss waren nach Rang ungleich verteilt.",
+				"weil Rechte, Pflichten und politischer Einfluss nach Rang ungleich verteilt waren",
 				[
-					["Weil alle drei Stände genau dieselben Gesetze und Abgaben hatten.", "Gerade Sonderrechte von Adel und Klerus machten die Ungleichheit aus."],
-					["Weil der Adel seine Aufgaben jedes Jahr an Bauern abgab.", "Die Stellung wurde meist vererbt, nicht regelmäßig getauscht."],
+					["weil alle drei Stände dieselben Rechte besaßen", "Gerade Sonderrechte von Adel und Klerus machten die Ungleichheit aus."],
+					["weil die Gruppen ihre Aufgaben regelmäßig tauschten", "Die Stellung wurde meist vererbt, nicht regelmäßig getauscht."],
 				],
 				"Oben standen Gruppen mit besonderen Rechten (wie Abgabenforderungen), unten Menschen mit vielen Pflichten.",
 				"Was bedeutet eine Rangordnung von oben nach unten?",
@@ -1028,10 +1028,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"b1",
 				"Aus GPG 5 kennst du schon die Gesellschaftspyramide im Alten Ägypten.\nWas hilft dir beim Lesen *beider* Modelle?",
-				"Zu prüfen, wer Rechte und Macht hat – und was das Modell vereinfacht.",
+				"Prüfen, wer Macht hat – und was das Modell vereinfacht.",
 				[
-					["Dass im Mittelalter genau wie in Ägypten ein Pharao über Bayern herrschte.", "Beide Zeiten hatten ganz verschiedene Herrscher – nur die Lesetechnik für Modelle ähnelt sich."],
-					["Dass beide Modelle die exakt gleichen Gruppen ohne Unterschied zeigen.", "Ägypten und europäisches Mittelalter unterscheiden sich stark in Religion und Aufbau."],
+					["Beide zeigen exakt dieselben Gruppen.", "Ägypten und europäisches Mittelalter unterscheiden sich stark in Religion und Aufbau."],
+					["Beide Modelle bilden die exakten Einwohnerzahlen jedes Standes maßstäblich ab.", "Historische Modelle ordnen Rechte und Aufgaben, liefern aber keine exakten Volkszählungen."],
 				],
 				"Ein historisches Modell ist immer ein Werkzeug zum Ordnen, kein genaues Abbild jedes einzelnen Lebens.",
 				"Überlege, welche Frage du an jedes Gesellschaftsmodell stellen solltest.",
@@ -1039,10 +1039,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"b2",
 				"Warum ist das Beispiel einer *wohlhabenden Kaufmannsfamilie* besonders nützlich, um das Ständemodell zu ergänzen?",
-				"Wirtschaftlicher Einfluss passte nicht ins einfache Modell.",
+				"Sie zeigt, dass wirtschaftlicher Einfluss und Vermögen das einfache Dreiermodell sprengten.",
 				[
-					["Kaufleute gehörten automatisch zum Klerus.", "Kaufleute waren weltliche Händler, keine Geistlichen."],
-					["Weil Kaufleute niemals auf Märkten oder in Städten arbeiteten.", "Gerade städtische Märkte und Fernhandel machten manche Kaufleute wohlhabend."],
+					["Weil wohlhabende Kaufleute im Mittelalter automatisch zum Klerus zählten.", "Kaufleute waren weltliche Händler, keine Geistlichen."],
+					["Weil Kaufleute in mittelalterlichen Städten keine Steuern zahlen mussten.", "Auch Stadtbürger zahlten Abgaben; entscheidend ist ihr wachsender Einfluss im dritten Stand."],
 				],
 				"Wer nur die drei Stufen sieht, übersieht die wachsende Bedeutung wohlhabender Stadtbürger.",
 				"Vergleiche Stellung und Einfluss eines reichen Kaufmanns mit einem abhängigen Bauern.",
@@ -1203,8 +1203,8 @@ export const LB3: StudioLesson[] = [
 				"Wie unterscheidet sich die Arbeit eines *Kaufmanns* von der Arbeit einer *Schusterin*?",
 				"Er handelt mit Waren, sie fertigt Schuhe selbst an.",
 				[
-					["Der Kaufmann baut das Leder auf eigenen Feldern an; die Schusterin verkauft nur Salz.", "Felder bestellten Bauern; die Schusterin verarbeitete Leder."],
-					["Beide bewachten nur das Stadttor.", "Wachen schützten die Stadt, Handwerk und Handel versorgten sie."],
+					["Beide stellen ihre Waren selbst her.", "Handwerk fertigt neue Produkte; Kaufleute handeln mit Waren."],
+					["Der Kaufmann baut Korn an, die Schusterin verkauft nur importiertes Salz.", "Felder bestellten Bauern; die Schusterin verarbeitete Leder."],
 				],
 				"Handwerk stellt neue Produkte her, Handel transportiert und verkauft Waren weiter.",
 				"Wer stellt ein neues Produkt her, und wer bewegt fertige Waren?",
@@ -1212,10 +1212,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"p2",
 				"Was stimmt über das *Bürgerrecht* in einer mittelalterlichen Stadt?",
-				"Es gab Rechte, aber nicht für alle Bewohner.",
+				"Es gab besondere Rechte in der Stadt, aber längst nicht alle Bewohner besaßen es.",
 				[
-					["Jeder Reisende erhielt es am Tor.", "Für das Bürgerrecht galten bestimmte Bedingungen."],
-					["Nur Bauern außerhalb der Stadtmauer durften das Bürgerrecht tragen.", "Es war gerade ein städtisches Recht."],
+					["Jeder Bewohner erhielt es beim Einzug sofort.", "Für das Bürgerrecht galten bestimmte Bedingungen."],
+					["Es galt ausschließlich für Bauern außerhalb der Mauer.", "Es war gerade ein städtisches Recht."],
 				],
 				"Auch innerhalb der Stadt waren Rechte ungleich verteilt – das Bürgerrecht hatten nicht alle Einwohner.",
 				"Lies den Unterschied zwischen „Stadtbewohner“ und „Bürger“ genau.",
@@ -1240,8 +1240,8 @@ export const LB3: StudioLesson[] = [
 				"Warum schützte eine *Zunft* ihre Meister – schränkte aber zugleich junge Handwerker ein?",
 				"Sie schützte Mitglieder, begrenzte aber Neulinge.",
 				[
-					["Sie verbot den Meistern, jemals Lehrlinge in der Werkstatt auszubilden.", "Gerade die Ausbildung von Lehrlingen regelte die Zunft."],
-					["Sie verlegte Werkstätten aufs Land.", "Zünfte waren typisch für das städtische Handwerk."],
+					["Sie verbot Meistern die Lehre.", "Gerade die Ausbildung von Lehrlingen regelte die Zunft."],
+					["Sie zwang alle Handwerksbetriebe dazu, ihre Werkstätten aufs Dorf zu verlegen.", "Zünfte waren typisch für das städtische Handwerk."],
 				],
 				"Zunftregeln gaben Sicherheit und Qualität, machten es Außenstehenden aber schwer, selbstständig zu werden.",
 				"Betrachte die Zunftregel aus zwei Blickwinkeln: Mitglied vs. Neuling.",
@@ -1251,8 +1251,8 @@ export const LB3: StudioLesson[] = [
 				"Warum ist der Satz „Alle Bauern im Mittelalter lebten genau gleich“ ungenau?",
 				"Es gab freie Höfe und unfreie mit Abgaben.",
 				[
-					["Weil die Hälfte aller Bauern damals als Königsboten im Ausland lebte.", "Bauern blieben im Dorf – doch ihre Eigentums- und Rechtsverhältnisse unterschieden sich."],
-					["Es gab damals gar keinen Getreideanbau.", "Getreideanbau war die Lebensgrundlage der Mehrheit."],
+					["Weil alle Bauernfamilien im Mittelalter eigenes Land ohne Abgaben besaßen.", "Viele Höfe nutzten Land eines Grundherrn und schuldeten Abgaben oder Dienste."],
+					["Weil die Hälfte aller Bauern damals als Kaufleute im Fernhandel arbeitete.", "Bauern blieben auf dem Land – doch ihre Eigentums- und Rechtsverhältnisse unterschieden sich."],
 				],
 				"Auch auf dem Land gab es große Unterschiede zwischen freien Bauern und persönlich unfreien Höfen.",
 				"Prüfe, wem das Land gehörte und welche Bindungen galten.",
@@ -1405,7 +1405,7 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"p1",
 				"Welches Grundrecht schützt die freie Entscheidung, ob und welcher *Religion* ein Mensch angehört?",
-				"die Glaubensfreiheit (Art. 4 GG)",
+				"Glaubensfreiheit (Art. 4 GG)",
 				[
 					["die Berufsfreiheit (Art. 12 GG)", "Art. 12 GG schützt die Wahl von Beruf und Ausbildungsstätte."],
 					["das Zunftrecht mittelalterlicher Städte", "Zunftrechte regelten Handwerksberufe im Mittelalter."],
@@ -1418,8 +1418,8 @@ export const LB3: StudioLesson[] = [
 				"Warum darf eine Behörde heute *keine Sonderrechte für Adelige* einführen?",
 				"weil Art. 3 GG Gleichheit vor dem Gesetz schützt",
 				[
-					["weil es im Mittelalter gar keinen Adel gab", "Im Mittelalter gab es sehr wohl Adel – heute gelten aber Grundrechte für alle gleich."],
-					["weil Behörden in Deutschland überhaupt keine Regeln anwenden dürfen", "Behörden wenden Gesetze an – und diese gelten ohne Rangvorrechte für alle."],
+					["weil es heute keinen Adel mehr gibt", "Entscheidend ist Art. 3 GG: Herkunft gibt vor dem Gesetz keine Sonderrechte mehr."],
+					["weil Behörden heute für jeden Ort eigene Sonderregeln erfinden dürfen", "Behörden wenden Gesetze an – und diese gelten ohne Rangvorrechte für alle."],
 				],
 				"Nach Art. 3 GG sind alle Menschen vor dem Gesetz gleich – Herkunft gibt keine Vorrechte.",
 				"Welches Grundrecht verbietet Vorrechte nach Herkunft?",
@@ -1442,10 +1442,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"b1",
 				"Warum ist es wichtig, zwischen einem *verbrieften Recht* und *praktischen Hindernissen* im Alltag zu unterscheiden?",
-				"So erkennt man, dass trotz gültigem Recht konkrete Hilfen wie Busse nötig sein können.",
+				"So erkennt man, dass trotz gültigem Recht konkrete Hilfen wie Busse nötig sind.",
 				[
-					["Weil praktische Hindernisse zeigen, dass wir wieder die Ständegesellschaft einführen sollten.", "Im Gegenteil: Man baut Hürden ab, damit alle ihre Grundrechte gut nutzen können."],
-					["Weil Grundrechte nur gelten, wenn niemand weiter als fünf Minuten zur Arbeit fährt.", "Grundrechte gelten überall; gute Infrastruktur erleichtert ihre Nutzung."],
+					["Rechte gelten nur mit eigenem Auto.", "Grundrechte gelten für alle; praktische Hürden lassen sich durch bessere Verbindungen abbauen."],
+					["Weil praktische Hürden beweisen, dass die Berufsfreiheit rechtlich nicht mehr gilt.", "Das Grundrecht besteht weiterhin – der fehlende Bus ist ein praktisches Problem."],
 				],
 				"Wer Recht und praktische Hürde trennt, kann gezielt Lösungen vorschlagen (z. B. bessere Busverbindungen).",
 				"Was hilft dem Jugendlichen ohne Busanschluss am meisten?",
@@ -1453,10 +1453,10 @@ export const LB3: StudioLesson[] = [
 			choice(
 				"b2",
 				"Vergleiche *1555* (Augsburger Religionsfrieden) mit *heute* (Art. 4 GG).\nWas hat sich bei der Religionswahl grundlegend verändert?",
-				"1555 wählten oft die Landesherren das Bekenntnis, heute jeder Mensch selbst.",
+				"1555 legten vielfach die Landesherren das Bekenntnis fest, heute entscheidet jeder Mensch selbst.",
 				[
-					["1555 durften alle frei wählen, heute entscheidet die Bürgermeisterin.", "Es ist genau umgekehrt: Heute schützt Art. 4 GG die persönliche Entscheidung."],
-					["Weder 1555 noch heute gibt es verschiedene Glaubensrichtungen in Deutschland.", "Gerade die Vielfalt von Glauben und Überzeugungen wird heute geschützt."],
+					["1555 wählten alle frei, heute entscheidet der Gemeinderat.", "Es ist genau umgekehrt: Heute schützt Art. 4 GG die persönliche Entscheidung."],
+					["Weder 1555 noch heute durften mehrere Bekenntnisse nebeneinander bestehen.", "Gerade die Vielfalt von Glauben und Überzeugungen wird heute geschützt."],
 				],
 				"Die persönliche Glaubensfreiheit ist eine große historische Errungenschaft gegenüber der frühen Neuzeit.",
 				"Erinnere dich an die Lektion zur Reformation: Wer entschied 1555?",
