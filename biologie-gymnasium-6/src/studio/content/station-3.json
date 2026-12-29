@@ -1,0 +1,687 @@
+[
+  {
+    "id": "bg6-pflanzenteile",
+    "hook": "Wie gelangt Wasser bis ins höchste Blatt?",
+    "note": "Wurzel, Sprossachse und Blatt arbeiten zusammen.",
+    "tip": "Wie wirkt sich eine größere Oberfläche aus?",
+    "panels": [
+      {
+        "art": "roots",
+        "detail": "drop",
+        "label": "Wurzel",
+        "ask": "Was verankert die Pflanze?",
+        "text": "Die Wurzel hält die Pflanze im Boden. Feine Wurzelhaare vergrößern die Fläche für die Aufnahme von Wasser und Mineralstoffen.",
+        "caption": "Feine Wurzelhaare nehmen Wasser aus dem Boden auf."
+      },
+      {
+        "art": "stem",
+        "detail": "drop",
+        "label": "Sprossachse",
+        "ask": "Was trägt die Blätter zum Licht?",
+        "text": "Die Sprossachse leitet Wasser nach oben und Zucker zu Verbrauchs- und Speicherorten. Auch die Wurzel kann Vorräte speichern.",
+        "caption": "Folge dem Wasserweg nach oben."
+      },
+      {
+        "art": "leaf",
+        "detail": "sun",
+        "label": "Blatt",
+        "ask": "Wo findet der Gasaustausch statt?",
+        "text": "Im Blatt entsteht Zucker. Über Spaltöffnungen tauscht es Gase aus. Verdunstung sorgt für den Sog, der Wasser nachzieht.",
+        "caption": "Hier trifft Licht auf die grüne Blattfläche."
+      }
+    ],
+    "mark": {
+      "question": "Was passiert im grünen Blatt?",
+      "right": [
+        "Zuckerbildung",
+        "Verdunstung"
+      ],
+      "wrong": [
+        "Verankerung im Boden",
+        "Aufnahme durch Wurzelhaare"
+      ],
+      "hint": "Denke an die große Blattfläche."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was trägt die Laubblätter?",
+        "answer": "Sprossachse",
+        "wrong": [
+          "Wurzel",
+          "äußere Samenschale"
+        ],
+        "tip": "Folge dem Blattstiel.",
+        "explain": "Die Sprossachse trägt die Blätter und richtet sie zum Licht aus.",
+        "hints": [
+          "Dieses Organ verankert die Pflanze im Boden. Wo setzt der Blattstiel an?",
+          "Die Samenhülle schützt den Keimling vor dem Austreiben."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne den Wasserweg von unten.",
+        "parts": [
+          "Boden",
+          "Sprossachse",
+          "Laubblatt"
+        ],
+        "tip": "Lies vom Standort zum Licht.",
+        "explain": "Boden → Sprossachse → Laubblatt"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Wohin kann Zucker aus dem Blatt gelangen?",
+        "answer": "zur Speicherwurzel",
+        "wrong": [
+          "in die Luft als Gas",
+          "nur zur Blattoberfläche"
+        ],
+        "tip": "Wo können Vorräte liegen?",
+        "explain": "Die Pflanze transportiert Zucker in eine Speicherwurzel und kann dort Vorräte anlegen.",
+        "hints": [
+          "Durch die Spaltöffnungen treten Gase aus. In welcher Form wird Zucker transportiert?",
+          "Auf der Blattoberfläche liegt eine Schutzschicht. Wo lagert die Pflanze Vorräte ein?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Nach dem Umpflanzen mit Wurzelschäden welkt die Pflanze trotz feuchter Erde. Warum?",
+        "answer": "Die Aufnahme bleibt hinter dem Verlust zurück.",
+        "wrong": [
+          "Die verletzten Wurzeln steigern die Wasseraufnahme.",
+          "Das Umpflanzen hat die Verdunstung verringert."
+        ],
+        "tip": "Vergleiche Zufluss und Abgabe.",
+        "explain": "Beschädigte Wurzeln liefern zu wenig Wasser für die verdunstenden Blätter."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Bei Trockenheit schließen sich Spaltöffnungen. Welche zwei Folgen passen?",
+        "answer": "weniger Wasserverlust und weniger Gasaustausch",
+        "wrong": [
+          "weniger Wasserverlust und mehr Aufnahme von Kohlenstoffdioxid",
+          "mehr Wasserverlust und weniger Gasaustausch"
+        ],
+        "tip": "Beide Vorgänge nutzen dieselbe Öffnung.",
+        "explain": "Durch geschlossene Spaltöffnungen geht weniger Wasser hinaus und weniger Kohlenstoffdioxid hinein."
+      }
+    ]
+  },
+  {
+    "id": "bg6-photosynthese",
+    "hook": "Was verändert Licht in einem grünen Blatt?",
+    "note": "Bei der Photosynthese werden Bausteine neu angeordnet.",
+    "tip": "Welche Stoffe gelangen ins Blatt?",
+    "panels": [
+      {
+        "art": "drop",
+        "detail": "roots",
+        "label": "Wasser",
+        "ask": "Was liefert die Wurzel?",
+        "text": "Wasser kommt über die Sprossachse. Kohlenstoffdioxid gelangt aus der Luft ins Blatt.",
+        "caption": "Vom Boden gelangt Wasser bis ins Blatt."
+      },
+      {
+        "art": "leaf",
+        "detail": "sun",
+        "label": "Blattgrün",
+        "ask": "Was fängt die Lichtenergie ein?",
+        "text": "Chlorophyll in den Chloroplasten nimmt Lichtenergie auf. Die Bausteine der Ausgangsstoffe werden neu verbunden.",
+        "caption": "Das Blatt nutzt Energie aus dem Licht."
+      },
+      {
+        "art": "sugar",
+        "detail": "leaf",
+        "label": "Zucker",
+        "ask": "Worin steckt danach chemische Energie?",
+        "text": "Es entstehen Traubenzucker und Sauerstoff. Im Zucker steckt chemische Energie. Aus Zucker bildet die Pflanze etwa Stärke.",
+        "caption": "Welche Stoffe liefern die Bausteine für den Zucker?"
+      }
+    ],
+    "mark": {
+      "question": "Welche zwei Produkte entstehen?",
+      "right": [
+        "Traubenzucker",
+        "Sauerstoff"
+      ],
+      "wrong": [
+        "Wasser als neues Endprodukt im einfachen Modell",
+        "Kohlenstoffdioxid als Endprodukt"
+      ],
+      "hint": "Frage nach dem Ergebnis der Photosynthese."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Welcher Farbstoff nimmt Licht auf?",
+        "answer": "Chlorophyll",
+        "wrong": [
+          "gespeicherte Stärke",
+          "Wasser"
+        ],
+        "tip": "Denke an Blattgrün.",
+        "explain": "Chlorophyll ist der grüne Farbstoff im Blatt. Er nimmt Lichtenergie für die Photosynthese auf.",
+        "hints": [
+          "Stärke ist ein Vorrat aus Zuckerbausteinen. Was macht das Blatt grün?",
+          "Wasser liefert Bausteine für die Reaktion. Was gibt dem Blatt seine Farbe?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Verfolge den Weg zur Stärke.",
+        "parts": [
+          "Lichtaufnahme",
+          "Bildung von Traubenzucker",
+          "Aufbau von Stärke"
+        ],
+        "tip": "Stärke besteht aus vielen Zuckerbausteinen.",
+        "explain": "Lichtaufnahme → Bildung von Traubenzucker → Aufbau von Stärke"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was bleibt im Teilchenmodell gleich?",
+        "answer": "Anzahl jeder Bausteinsorte",
+        "wrong": [
+          "Menge an Wasser",
+          "Art der beteiligten Stoffe"
+        ],
+        "tip": "Zähle vor und nach der Umordnung.",
+        "explain": "Die Bausteine werden neu kombiniert. Zählst du jede Sorte einzeln, findest du vorher und nachher gleich viele.",
+        "hints": [
+          "Wasser liefert Bausteine für neue Stoffe. Bleibt es dabei als Wasser erhalten?",
+          "Ausgangsstoffe und Produkte haben verschiedene Eigenschaften. Was steckt in beiden?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Weide wird schwerer, die trockene Erde kaum leichter. Woher stammt der Kohlenstoff im Holz?",
+        "answer": "aus der Luft",
+        "wrong": [
+          "aus Wasser",
+          "aus der Energie des Lichts"
+        ],
+        "tip": "Licht liefert Energie, aber keine Stoffbausteine.",
+        "explain": "Die Pflanze baut Kohlenstoff aus dem Kohlenstoffdioxid der Luft ins Holz ein."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Bei gleichem Licht zeigt Wasserpest weniger, aber größere Bläschen. Was lässt sich über die Gasmenge sagen?",
+        "answer": "Die Anzahl allein genügt nicht.",
+        "wrong": [
+          "Größere Blasen gleichen das aus.",
+          "Die Größe gleicht die geringere Anzahl genau aus."
+        ],
+        "tip": "Achte auch auf das Volumen je Blase.",
+        "explain": "Vergleiche das gesamte Gasvolumen, denn große Blasen enthalten mehr Gas als kleine."
+      }
+    ]
+  },
+  {
+    "id": "bg6-zellatmung-photosynthese",
+    "hook": "Was läuft im Blatt auch im Dunkeln weiter?",
+    "note": "Stoffe können kreisen, Energie fließt.",
+    "tip": "Welcher Vorgang braucht kein Licht?",
+    "panels": [
+      {
+        "art": "sun",
+        "detail": "leaf",
+        "label": "Licht",
+        "ask": "Was führt dem System Energie zu?",
+        "text": "Bei Licht werden Kohlenstoffdioxid und Wasser zu Zucker und Sauerstoff umgebaut. Der Zucker speichert chemische Energie.",
+        "caption": "Im Licht baut das Blatt Zucker auf."
+      },
+      {
+        "art": "sugar",
+        "detail": "heat",
+        "label": "Traubenzucker",
+        "ask": "Was baut die Zellatmung ab?",
+        "text": "Bei der Zellatmung entstehen aus Traubenzucker und Sauerstoff Wasser und Kohlenstoffdioxid. Die Bausteine verbinden sich neu, auch tagsüber.",
+        "caption": "Bei der Zellatmung wird Energie verfügbar."
+      },
+      {
+        "art": "heat",
+        "detail": "mouse",
+        "label": "Wärme",
+        "ask": "Was geht an die Umgebung über?",
+        "text": "Die Pflanze nutzt frei werdende Energie für Lebensvorgänge. Wärme verlässt das System. Für neue Photosynthese braucht es wieder Licht.",
+        "caption": "So kann eine Maus ihren Körper warm halten."
+      }
+    ],
+    "mark": {
+      "question": "Was entsteht bei der Zellatmung als Stoff?",
+      "right": [
+        "Wasser",
+        "Kohlenstoffdioxid"
+      ],
+      "wrong": [
+        "Traubenzucker",
+        "Sauerstoff"
+      ],
+      "hint": "Betrachte den Zuckerabbau."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was benötigt die Zellatmung zusätzlich zum Zucker?",
+        "answer": "Sauerstoff",
+        "wrong": [
+          "Licht",
+          "Chlorophyll als Brennstoff"
+        ],
+        "tip": "Denke an deine eigene Atmung.",
+        "explain": "Mit Sauerstoff bauen Zellen Zucker ab und machen dabei Energie für ihre Aufgaben verfügbar.",
+        "hints": [
+          "Auch im Dunkeln brauchen deine Zellen Energie.",
+          "Blattgrün fängt Licht ein. Was nimmt dein Körper beim Einatmen auf?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne den Energiefluss.",
+        "parts": [
+          "Sonnenlicht",
+          "chemische Energie im Zucker",
+          "abgegebene Wärme"
+        ],
+        "tip": "Beginne außerhalb der Pflanze.",
+        "explain": "Sonnenlicht → chemische Energie im Zucker → abgegebene Wärme"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Wann betreibt ein lebendes grünes Blatt Zellatmung?",
+        "answer": "tags und nachts",
+        "wrong": [
+          "erst nach Sonnenaufgang",
+          "nur nachts"
+        ],
+        "tip": "Lebende Zellen brauchen laufend Energie.",
+        "explain": "Zellen brauchen Tag und Nacht Energie. Die Zellatmung läuft daher auch bei Licht weiter.",
+        "hints": [
+          "Wovon leben die Zellen in der Zeit vor dem Sonnenaufgang?",
+          "Auch am Tag brauchen die Zellen Energie zum Wachsen und Stofftransport."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Pflanze gibt im Licht insgesamt Sauerstoff ab. Was folgt im einfachen Modell?",
+        "answer": "Die Bildung übersteigt den Verbrauch.",
+        "wrong": [
+          "Im Licht setzt die Zellatmung aus.",
+          "Der Verbrauch überwiegt."
+        ],
+        "tip": "Betrachte die Bilanz zweier Vorgänge.",
+        "explain": "Nur der Überschuss aus Photosynthese und Zellatmung verlässt das Blatt."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Im Modell werden alle Stoffbausteine wiederverwendet. Warum braucht es trotzdem Sonne?",
+        "answer": "Wärme geht an die Umgebung.",
+        "wrong": [
+          "Kohlenstoff geht verloren.",
+          "Licht ersetzt verbrauchte Wasserteilchen."
+        ],
+        "tip": "Unterscheide Stoffe und Energie.",
+        "explain": "Stoffe können im Kreis laufen. Abgegebene Wärme ersetzt keine Lichtenergie."
+      }
+    ]
+  },
+  {
+    "id": "bg6-bedeutung-photosynthese",
+    "hook": "Wo steckt Sonnenenergie in deinem Alltag?",
+    "note": "Photosynthese liefert Nahrung, Sauerstoff und Rohstoffe.",
+    "tip": "Wie lange dauert die Neubildung?",
+    "panels": [
+      {
+        "art": "leaf",
+        "detail": "chick",
+        "label": "Nahrung",
+        "ask": "Was steht am Anfang vieler Nahrungsketten?",
+        "text": "Pflanzen bauen mit Licht Biomasse auf. Davon leben auch Fleischfresser über ihre Beute. Bei der Photosynthese entsteht Sauerstoff.",
+        "caption": "Wie kommt die Energie aus Pflanzen zum Tier?"
+      },
+      {
+        "art": "wood",
+        "detail": "leaf",
+        "label": "Holz",
+        "ask": "Was kann im Wald nachwachsen?",
+        "text": "Holz, Baumwolle und Rapsöl sind nachwachsende Rohstoffe. Nachwachsen braucht Zeit, bei Bäumen oft viele Jahre.",
+        "caption": "Ein Baum lagert Stoffe im Stamm ein."
+      },
+      {
+        "art": "coal",
+        "detail": "sun",
+        "label": "Kohle",
+        "ask": "Was speichert Energie aus der Vorzeit?",
+        "text": "Kohle, Erdöl und Erdgas entstanden aus früheren Lebewesen. Ihre Bildung dauert viel länger als ein Menschenleben.",
+        "caption": "Kohle enthält Energie aus längst vergangenen Zeiten."
+      }
+    ],
+    "mark": {
+      "question": "Welche Rohstoffe können wir neu anbauen?",
+      "right": [
+        "Baumwolle",
+        "Raps für Öl"
+      ],
+      "wrong": [
+        "Erdgas",
+        "Steinkohle"
+      ],
+      "hint": "Suche heutige Nutzpflanzen."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was liefert die Photosynthese für unsere Atmung?",
+        "answer": "Sauerstoff",
+        "wrong": [
+          "Wärme",
+          "Kohlenstoffdioxid"
+        ],
+        "tip": "Gesucht ist ein Gas.",
+        "explain": "Die Pflanze gibt bei der Photosynthese Sauerstoff ab. Beim Einatmen gelangt er in unsere Lunge.",
+        "hints": [
+          "Wärme ist Energie. Was gelangt als Stoff in deine Lunge?",
+          "Überlege, welches Gas du ausatmest und welches die Pflanze beim Aufbau von Zucker verbraucht."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie kommt Energie ins Frühstücksei?",
+        "parts": [
+          "Sonnenlicht",
+          "Getreidekorn",
+          "Huhn",
+          "Ei"
+        ],
+        "tip": "Was frisst das Huhn?",
+        "explain": "Sonnenlicht → Getreidekorn → Huhn → Ei"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was liefert ein Baum als Baustoff?",
+        "answer": "Holz",
+        "wrong": [
+          "Erdgas",
+          "abgelagerte Kohle"
+        ],
+        "tip": "Suche einen direkt nutzbaren Pflanzenteil.",
+        "explain": "Holz wächst im Stamm und in Ästen. Daraus kannst du Bretter und Balken herstellen.",
+        "hints": [
+          "Erdgas wird aus Lagerstätten gefördert. Was kannst du direkt aus einem Stamm gewinnen?",
+          "Kohle entsteht über sehr lange Zeit. Was erhältst du schon beim Sägen?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Wald wächst langsamer nach, als Holz entnommen wird. Was folgt trotz Nachwachsens?",
+        "answer": "Der Holzvorrat sinkt.",
+        "wrong": [
+          "Der Vorrat steigt.",
+          "Er bleibt gleich."
+        ],
+        "tip": "Vergleiche Zuwachs und Entnahme.",
+        "explain": "Wenn mehr Holz verschwindet als nachwächst, nimmt der Bestand ab."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Warum erhöht Kohleverbrennung den Kohlenstoffgehalt der Luft ohne entsprechenden Ausgleich?",
+        "answer": "Lange gebundener Kohlenstoff wird frei.",
+        "wrong": [
+          "Sauerstoff wird zu Kohlenstoff.",
+          "Die Wärme beschleunigt die Kohlenstoffbildung in der Luft."
+        ],
+        "tip": "Verfolge den Stoff aus dem Lager in die Luft.",
+        "explain": "Durch Verbrennen kommt lange gespeicherter Kohlenstoff als Kohlenstoffdioxid in die Luft."
+      }
+    ]
+  },
+  {
+    "id": "bg6-pflanzen-reagieren",
+    "hook": "Wie bewegt sich eine Pflanze ohne Beine?",
+    "note": "Pflanzen reagieren auf Reize mit Bewegungen ihrer Organe.",
+    "tip": "Wann fliegen viele Bestäuber?",
+    "panels": [
+      {
+        "art": "bend",
+        "detail": "sun",
+        "label": "Lichtspross",
+        "ask": "Was wächst einer Lichtquelle entgegen?",
+        "text": "Der Spross wächst zum Licht, die Wurzel meist mit der Schwerkraft nach unten. So erreicht die Pflanze Licht und Wasser.",
+        "caption": "Am Fenster neigt sich die Spitze zum Licht."
+      },
+      {
+        "art": "flower",
+        "detail": "bee",
+        "label": "Blüte",
+        "ask": "Welche Bewegung hilft der Bestäubung?",
+        "text": "Die Blüten des Löwenzahns öffnen sich tagsüber bei günstigen Bedingungen und schließen sich zum Schutz des Pollens.",
+        "caption": "Eine offene Blüte ist für Bienen erreichbar."
+      },
+      {
+        "art": "mimosa",
+        "detail": "fold",
+        "label": "Mimose",
+        "ask": "Was reagiert auf Berührung?",
+        "text": "Bei Berührung klappen die Fiederblättchen zusammen. Das kann Tiere abschrecken und vor Fraß schützen.",
+        "caption": "Nach einer Berührung klappen die Blättchen ein."
+      }
+    ],
+    "mark": {
+      "question": "Welche Reize können Pflanzen aufnehmen?",
+      "right": [
+        "Licht",
+        "Berührung"
+      ],
+      "wrong": [
+        "bewusste Absicht eines Tiers",
+        "Gedanken eines Menschen"
+      ],
+      "hint": "Denke an messbare Umweltveränderungen."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "In welche Richtung wächst eine junge Hauptwurzel meist?",
+        "answer": "nach unten",
+        "wrong": [
+          "nach oben",
+          "zur hellsten Lampe"
+        ],
+        "tip": "Beachte die Schwerkraft.",
+        "explain": "Die junge Hauptwurzel wächst meist mit der Schwerkraft nach unten. So erreicht sie Wasser im Boden.",
+        "hints": [
+          "Vergleichst du gerade das Wachstum der Wurzel oder des Sprosses?",
+          "Auch in dunkler Erde findet eine Wurzel ihre Richtung. Welche Kraft wirkt dort?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie reagiert die Mimose?",
+        "parts": [
+          "Berührung",
+          "Blättchen klappen ein",
+          "später erneute Öffnung"
+        ],
+        "tip": "Der Reiz kommt zuerst.",
+        "explain": "Berührung → Blättchen klappen ein → später erneute Öffnung"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welchen Vorteil bringt ein Spross zum Licht?",
+        "answer": "bessere Lichtaufnahme",
+        "wrong": [
+          "mehr Halt im Boden",
+          "weniger Fraß an den Blättern"
+        ],
+        "tip": "Wozu brauchen Blätter Licht?",
+        "explain": "Ein zum Licht wachsender Spross bringt die Blätter in eine hellere Lage. Dort können sie mehr Licht aufnehmen.",
+        "hints": [
+          "Für die Verankerung sind vor allem die Teile im Boden zuständig.",
+          "Auch im Hellen können Tiere Blätter fressen. Was ändert sich für die Photosynthese?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Du kippst einen Topf seitlich und lässt ihn im Dunkeln stehen. Die Wurzel wächst wieder abwärts. Was zeigt das?",
+        "answer": "Sie reagiert auf die Schwerkraft.",
+        "wrong": [
+          "Sie folgt der Richtung der Topfwand.",
+          "Sie weicht dem Licht aus."
+        ],
+        "tip": "Was bleibt beim Drehen gleich?",
+        "explain": "Auch nach dem Kippen richtet sich das Wachstum der Wurzel nach unten."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Der Löwenzahn öffnet sich, der Spross krümmt sich. Was haben beide gemeinsam?",
+        "answer": "Licht kann beide Bewegungen auslösen.",
+        "wrong": [
+          "Beide helfen bei der Bestäubung.",
+          "Beide beruhen auf einem schnell wechselnden Wasserdruck."
+        ],
+        "tip": "Vergleiche Auslöser und Nutzen getrennt.",
+        "explain": "Licht kann sowohl das Öffnen als auch gerichtetes Wachstum auslösen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-phototropismus",
+    "hook": "Warum biegt sich der Spross zum Fenster?",
+    "note": "Die längere Schattenseite drückt den Spross zum Licht.",
+    "tip": "Vergleiche die Spitze mit und ohne Licht.",
+    "panels": [
+      {
+        "art": "sun",
+        "detail": "bend",
+        "label": "Seitenlicht",
+        "ask": "Woher kommt der Reiz?",
+        "text": "Die Sprossspitze nimmt einseitiges Licht wahr. Im vereinfachten Modell gelangt mehr Wuchsstoff auf die Schattenseite.",
+        "caption": "Das Licht trifft den Spross nur von einer Seite."
+      },
+      {
+        "art": "cells",
+        "detail": "bend",
+        "label": "Zellstreckung",
+        "ask": "Wo wird eine Seite länger?",
+        "text": "Die Zellen der Schattenseite strecken sich stärker. Die längere Seite bildet die Außenseite der Krümmung.",
+        "caption": "Auf welcher Seite werden die Zellen länger?"
+      },
+      {
+        "art": "bend",
+        "detail": "sun",
+        "label": "Krümmung",
+        "ask": "Was ist die sichtbare Reaktion?",
+        "text": "Der Spross neigt sich langsam zum Licht. Dein Auge reagiert auf Blendung über Sinneszellen, Nerven und Muskeln viel schneller.",
+        "caption": "Schau, wohin sich die Spitze neigt."
+      }
+    ],
+    "mark": {
+      "question": "Was gehört zur Reaktion des Sprosses?",
+      "right": [
+        "Wuchsstoff",
+        "ungleiches Wachstum"
+      ],
+      "wrong": [
+        "Nervenbahn",
+        "Muskelzug"
+      ],
+      "hint": "Pflanzen haben keine Muskeln."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wie heißt das gerichtete Wachstum zum Licht?",
+        "answer": "positiver Phototropismus",
+        "wrong": [
+          "Keimung ohne Licht",
+          "Zellatmung im Blatt"
+        ],
+        "tip": "Der Wortteil Photo bezieht sich auf Licht.",
+        "explain": "Beim positiven Phototropismus wächst ein Pflanzenteil auf die Lichtquelle zu. „Positiv“ bezeichnet hier die Richtung zum Reiz.",
+        "hints": [
+          "Beim Keimen beginnt die Entwicklung. Gefragt ist die Richtung des weiteren Wachstums.",
+          "Bei der Zellatmung wird Energie verfügbar. Welcher Vorgang richtet den Spross aus?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie schließt du bei Blendung die Augen?",
+        "parts": [
+          "Sinneszellen reagieren",
+          "Signal über Nerven",
+          "Muskel bewegt Lid"
+        ],
+        "tip": "Die Wahrnehmung beginnt im Auge.",
+        "explain": "Sinneszellen reagieren → Signal über Nerven → Muskel bewegt Lid"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welche Seite ist außen an der Krümmung?",
+        "answer": "die längere",
+        "wrong": [
+          "die kürzere",
+          "beide Seiten gleichzeitig"
+        ],
+        "tip": "Vergleiche zwei gebogene Streifen.",
+        "explain": "Außen ist der Weg um den Bogen länger. Dort haben sich die Zellen stärker gestreckt.",
+        "hints": [
+          "Lege zwei Streifen zu einem Bogen. Welcher muss innen weniger Strecke zurücklegen?",
+          "Zeichne zwei Kreisbögen um denselben Mittelpunkt. Sind beide Wege gleich lang?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Licht fällt von links ein. Welche Folge passt für einen jungen Spross?",
+        "answer": "Rechts wächst stärker, Spitze nach links.",
+        "wrong": [
+          "Links wächst stärker, Spitze nach links.",
+          "Rechts wächst stärker, Spitze nach rechts."
+        ],
+        "tip": "Bestimme zuerst die Schattenseite.",
+        "explain": "Die längere Schattenseite liegt außen an der Krümmung. Die Spitze biegt sich nach links."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Die Lampe steht genau über der Spitze. Was erwartest du bei sonst gleichen Bedingungen?",
+        "answer": "beide Seiten wachsen gleich stark",
+        "wrong": [
+          "die linke Seite wächst stärker",
+          "der Spross stellt das Längenwachstum ein"
+        ],
+        "tip": "Gibt es einen seitlichen Lichtunterschied?",
+        "explain": "Bei Licht von oben gibt es keine bevorzugte Seite."
+      }
+    ]
+  }
+]

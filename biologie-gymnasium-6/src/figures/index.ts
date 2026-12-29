@@ -48,7 +48,7 @@ export const FIGURES: Record<string, FigureDef> = {
   "pflanze-aufgaben": fig("Wurzel, Sprossachse, Blatt", "Die Teile arbeiten nur zusammen: Keiner kann ohne die anderen.", P.pflanzeAufgaben),
   "photosynthese-teilchen": fig("Photosynthese im Teilchenmodell", "Stark vereinfacht: Kein Teilchen sieht wirklich so aus.", P.photosyntheseTeilchen),
   stoffkreislauf: fig("Photosynthese und Zellatmung", "Was die Photosynthese aufbaut, baut die Zellatmung wieder ab.", P.stoffkreislauf),
-  "photosynthese-bedeutung": fig("Ohne Photosynthese kein Leben", "Auch Kohle und Erdöl speichern Sonnenenergie aus der Vorzeit.", P.photosyntheseBedeutung),
+  "photosynthese-bedeutung": fig("Photosynthese als Grundlage vieler Nahrungsketten", "Auch Kohle und Erdöl speichern Sonnenenergie aus der Vorzeit.", P.photosyntheseBedeutung),
   pflanzenreaktionen: fig("Pflanzen reagieren", "Pflanzen haben keine Nerven, reagieren aber trotzdem auf Reize.", P.pflanzenreaktionen),
   "reiz-reaktion-vergleich": fig("Reaktion bei Mensch und Pflanze", "Gleiches Prinzip, verschiedene Wege und Geschwindigkeiten.", P.reizReaktionVergleich),
   "fisch-bau": fig("Bau eines Knochenfisches", "Vereinfachte Seitenansicht; Schwimmblase und Kiemen liegen innen.", T.fischBau),
@@ -62,13 +62,13 @@ export const FIGURES: Record<string, FigureDef> = {
   isolation: fig("Warm halten", "Gleichwarme Tiere sparen so Energie.", T.isolation),
   ueberwinterung: fig("Durch den Winter", "Jede Strategie spart Energie, wenn Nahrung knapp ist.", T.ueberwinterung),
   atmungsorgane: fig("Atmungsorgane im Vergleich", "Alle nehmen Sauerstoff auf und geben Kohlenstoffdioxid ab.", T.atmungsorgane),
-  "wasser-land-reihe": fig("Vom Wasser an Land", "Je unabhängiger vom Wasser, desto besser geschützt ist der Nachwuchs.", T.wasserLandReihe),
+  "wasser-land-reihe": fig("Vom Wasser an Land", "An Land braucht der Embryo Schutz vor dem Austrocknen.", T.wasserLandReihe),
   "kaulquappe-frosch": fig("Zwei Leben in einem", "Larve und erwachsenes Tier nutzen verschiedene Lebensräume und Nahrung.", T.kaulquappeFrosch),
   vogelei: fig("Das Vogelei", "Längsschnitt durch ein Hühnerei, vereinfacht.", T.vogelei),
   "nesthocker-nestfluechter": fig("Nesthocker und Nestflüchter", "Beide Wege kommen bei Vögeln und Säugetieren vor.", T.nesthockerNestfluechter),
   elternaufwand: fig("Viele Junge oder viel Fürsorge", "Eizahlen nach Wikipedia (Atlantischer Kabeljau, Grasfrosch, Amsel); sie schwanken stark.", T.elternaufwand),
-  "balz-signale": fig("Signale an Artgenossen", "Nur Tiere derselben Art verstehen diese Signale richtig.", T.balzSignale),
-  "besondere-sinne": fig("Besondere Sinne", "Diese Reize können wir Menschen nicht wahrnehmen.", T.besondereSinne),
+  "balz-signale": fig("Signale an Artgenossen", "Bei der Balz helfen arttypische Signale, passende Partner zu finden.", T.balzSignale),
+  "besondere-sinne": fig("Besondere Sinne", "Diese Organe nehmen Reize anders wahr als unsere Sinne.", T.besondereSinne),
   "sinne-lebensraum": fig("Sinne und Lebensweise", "Die besten Sinne hat ein Tier dort, wo es sie braucht.", T.sinneLebensraum),
   "wirbeltier-tabelle": fig("Die fünf Wirbeltierklassen", "Typische Merkmale; einzelne Arten weichen ab.", T.wirbeltierTabelle),
   "variation-auslese": fig("Variation und Auslese", "Stark vereinfachtes Modell, keine echten Zählungen.", T.variationAuslese),
@@ -84,5 +84,5 @@ export const FIGURES: Record<string, FigureDef> = {
 export function renderFigure(id: string): string {
   const figure = FIGURES[id];
   if (!figure) return "";
-  return `<figure class="lesson-figure">${figure.draw()}<figcaption><strong>${esc(figure.title)}</strong> · ${esc(figure.caption)}</figcaption></figure>`;
+  return `<figure class="lesson-figure"><div class="pan" tabindex="0" role="region" aria-label="${esc(figure.title)} · ${esc(figure.caption)}">${figure.draw()}</div><figcaption><strong>${esc(figure.title)}</strong> · ${esc(figure.caption)}</figcaption></figure>`;
 }

@@ -1,0 +1,574 @@
+[
+  {
+    "id": "bg6-gebisse",
+    "hook": "Was verraten Zähne über die Nahrung?",
+    "note": "Gebiss und Verdauung passen zur Nahrung.",
+    "tip": "Vergleiche die Schneiden einer Schere.",
+    "panels": [
+      {
+        "art": "fang",
+        "detail": "dog",
+        "label": "Fangzahn",
+        "ask": "Was hält Beute fest?",
+        "text": "Lange spitze Fangzähne halten fest. Scharfkantige Reißzähne beim Hund schneiden Fleisch. Sein Darm ist relativ kurz.",
+        "caption": "Womit hält der Hund seine Beute fest?"
+      },
+      {
+        "art": "grass",
+        "detail": "molar",
+        "label": "Gras",
+        "ask": "Was rupft das Rind ab?",
+        "text": "Die unteren Schneidezähne drücken Gras gegen die obere Hornplatte. Eine lange Zunge hilft beim Aufnehmen.",
+        "caption": "Zähe Halme müssen gründlich zerkleinert werden."
+      },
+      {
+        "art": "molar",
+        "detail": "grass",
+        "label": "Mahlzahn",
+        "ask": "Was zerreibt zähe Pflanzenfasern?",
+        "text": "Breite Backenzähne zermahlen Pflanzen. Das Rind kaut wieder. Ein langer Verdauungsweg hilft, die Nahrung zu nutzen.",
+        "caption": "Eine breite Fläche zerreibt die Pflanzenfasern."
+      }
+    ],
+    "mark": {
+      "question": "Was passt zum Rind?",
+      "right": [
+        "Wiederkäuen",
+        "breite Kauflächen"
+      ],
+      "wrong": [
+        "ausgeprägte Reißzähne",
+        "Fangzähne zum Packen der Beute"
+      ],
+      "hint": "Wie wird Gras zerkleinert?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was hilft dem Hund beim Festhalten?",
+        "answer": "Fangzahn",
+        "wrong": [
+          "Hornplatte",
+          "breite Kaufläche"
+        ],
+        "tip": "Gesucht ist eine lange Spitze.",
+        "explain": "Der lange Fangzahn dringt in die Beute ein und hält sie beim Zupacken fest.",
+        "hints": [
+          "Die Hornplatte beim Rind bildet ein Widerlager. Womit kann ein Hund zupacken?",
+          "Eine breite Fläche zerdrückt Futter. Welche Form verhindert das Entgleiten?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie läuft Wiederkäuen ab?",
+        "parts": [
+          "Gras schlucken",
+          "hochbefördern",
+          "nochmals kauen",
+          "erneut schlucken"
+        ],
+        "tip": "Das Futter kehrt ins Maul zurück.",
+        "explain": "Gras schlucken → hochbefördern → nochmals kauen → erneut schlucken"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was ersetzt die oberen Schneidezähne des Rindes?",
+        "answer": "Hornplatte",
+        "wrong": [
+          "Reißzahn",
+          "zweite Zahnreihe"
+        ],
+        "tip": "Wogegen drückt das Gras?",
+        "explain": "Das Rind presst Gras mit den unteren Schneidezähnen gegen eine feste Hornplatte im Oberkiefer.",
+        "hints": [
+          "Reißzähne schneiden Fleisch. Wie trennt ein Rind Gras ab?",
+          "Schau auf das Vorderende des Oberkiefers. Siehst du dort einzelne Zahnkronen?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Schädel zeigt breite Mahlflächen und vorne oben keine Schneidezähne. Was passt am besten?",
+        "answer": "grasendes Rind",
+        "wrong": [
+          "Haushund",
+          "grasendes Pferd"
+        ],
+        "tip": "Nutze beide Hinweise zusammen.",
+        "explain": "Beim Rind drücken die unteren Schneidezähne das Gras gegen eine Hornplatte."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Zwei Säuger haben gleich große Körper. Einer verdaut faserreiche Pflanzen. Welche Kombination erwartest du bei ihm?",
+        "answer": "breite Kauflächen und längerer Darm",
+        "wrong": [
+          "breite Kauflächen und kurzer Darm",
+          "spitze Reißzähne und langer Darm"
+        ],
+        "tip": "Gras erfordert viel Zerkleinerung und Verdauungszeit.",
+        "explain": "Mahlflächen zerkleinern Fasern. Eine lange Verdauungsstrecke hilft beim Aufschließen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-schnaebel",
+    "hook": "Welches Werkzeug steckt in einem Schnabel?",
+    "note": "Die Schnabelform passt zur Art des Nahrungserwerbs.",
+    "tip": "Was bleibt beim Sieben zurück?",
+    "panels": [
+      {
+        "art": "hook",
+        "detail": "hawk",
+        "label": "Haken",
+        "ask": "Was reißt Stücke aus der Beute?",
+        "text": "Der Bussard hat einen gebogenen Hakenschnabel. Damit kann er Fleisch zerreißen.",
+        "caption": "Die gebogene Spitze kann Fleisch zerreißen."
+      },
+      {
+        "art": "cone",
+        "detail": "seed",
+        "label": "Kegel",
+        "ask": "Was knackt harte Samen?",
+        "text": "Der Buchfink übt mit seinem kurzen kräftigen Schnabel Druck auf Körner aus.",
+        "caption": "Eine harte Schale braucht einen kräftigen Schnabel."
+      },
+      {
+        "art": "bill",
+        "detail": "pond",
+        "label": "Sieb",
+        "ask": "Was filtert im flachen Wasser?",
+        "text": "Die Stockente siebt mit Hornleisten. Der Reiher stößt mit einem langen spitzen Schnabel nach Fischen.",
+        "caption": "Was bleibt hängen, wenn das Wasser abläuft?"
+      }
+    ],
+    "mark": {
+      "question": "Welche zwei Vögel nutzen einen langen spitzen oder meißelförmigen Schnabel?",
+      "right": [
+        "Graureiher",
+        "Specht"
+      ],
+      "wrong": [
+        "Buchfink",
+        "Stockente"
+      ],
+      "hint": "Denke an Stoßen und Hacken."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wie kommt ein Specht an Larven im Holz?",
+        "answer": "mit einem Meißelschnabel",
+        "wrong": [
+          "mit einem Seihschnabel",
+          "mit einem Körnerschnabel"
+        ],
+        "tip": "Welches Werkzeug öffnet Rinde?",
+        "explain": "Der harte, keilförmige Schnabel des Spechts löst Holzstücke und legt die Gänge der Larven frei.",
+        "hints": [
+          "Mit dieser Form lässt sich Nahrung aus Wasser filtern. Hält sie Schlägen auf Holz stand?",
+          "Ein kurzer, kräftiger Kegel knackt Samen. Welche Form dringt in Baumrinde ein?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie frisst der Fink einen harten Samen?",
+        "parts": [
+          "Korn greifen",
+          "Schale aufknacken",
+          "Kern schlucken"
+        ],
+        "tip": "Die harte Hülle muss auf.",
+        "explain": "Korn greifen → Schale aufknacken → Kern schlucken"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welche Form der Schnabelspitze hilft einem Greifvogel, Fleisch festzuhaken?",
+        "answer": "gebogene Spitze",
+        "wrong": [
+          "breites Sieb",
+          "gerade Kante"
+        ],
+        "tip": "Was kann einhaken?",
+        "explain": "Eine gebogene Spitze hakt sich in der Beute fest. Beim Ziehen löst der Vogel Stücke heraus.",
+        "hints": [
+          "Ein Sieb trennt kleine Nahrungsteilchen vom Wasser. Was muss der Schnabel hier festhalten?",
+          "Eine gerade Kante kann schneiden. Welche Form hält beim Ziehen besser fest?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Zwei Vögel jagen am selben Teich. Einer stößt nach Fischen, der andere filtert Kleintiere. Was folgt?",
+        "answer": "Sie nutzen verschiedene Nahrungsquellen.",
+        "wrong": [
+          "Beide fressen dasselbe.",
+          "Beide müssen einen breiten Seihschnabel haben."
+        ],
+        "tip": "Vergleiche die Handlungen am selben Ort.",
+        "explain": "Fische und kleine Schwebetiere sind unterschiedliche Nahrungsquellen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Vogel knackt Samen und füttert Küken mit weichen Insekten. Was zeigt das?",
+        "answer": "Die Form erlaubt mehrere Nutzungen.",
+        "wrong": [
+          "Der Schnabel ändert seine Form.",
+          "Am Schnabel lässt sich die einzige Nahrung genau ablesen."
+        ],
+        "tip": "Eine Anpassung ist keine ausschließliche Vorschrift.",
+        "explain": "Ein Schnabel kann verschiedene Aufgaben erfüllen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-koerpertemperatur",
+    "hook": "Wer bleibt im kalten Schatten warm?",
+    "note": "Eine stabile Körpertemperatur kostet Energie.",
+    "tip": "Wodurch wird verlorene Wärme ersetzt?",
+    "panels": [
+      {
+        "art": "lizard",
+        "detail": "sun",
+        "label": "Eidechse",
+        "ask": "Wessen Temperatur folgt stark der Umgebung?",
+        "text": "Wechselwarme Tiere nutzen äußere Wärme. Bei Kälte werden sie träge, brauchen aber wenig Nahrung.",
+        "caption": "Der Stein in der Sonne wärmt die Eidechse."
+      },
+      {
+        "art": "mouse",
+        "detail": "heat",
+        "label": "Maus",
+        "ask": "Wer erzeugt laufend eigene Wärme?",
+        "text": "Gleichwarme Tiere halten ihre Temperatur meist recht konstant. Bei Kälte brauchen aktive Tiere dafür viel Energie aus Nahrung.",
+        "caption": "Die Maus setzt Energie aus der Nahrung frei."
+      },
+      {
+        "art": "feather",
+        "detail": "bird",
+        "label": "Gefieder",
+        "ask": "Was hält eine Luftschicht fest?",
+        "text": "Fell und Federn halten isolierende Luft fest. Das bremst den Wärmeverlust und spart Energie.",
+        "caption": "Zwischen den Federn bleibt Luft eingeschlossen."
+      }
+    ],
+    "mark": {
+      "question": "Welche Tiere sind gleichwarm?",
+      "right": [
+        "Maus",
+        "Amsel"
+      ],
+      "wrong": [
+        "Eidechse",
+        "Grasfrosch"
+      ],
+      "hint": "Suche Vogel und Säugetier."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wie wird eine Eidechse morgens wärmer?",
+        "answer": "Sonnenbad",
+        "wrong": [
+          "Häutung",
+          "Rückzug in eine Felsspalte"
+        ],
+        "tip": "Nutze äußere Wärme.",
+        "explain": "Beim Sonnenbad nimmt die Eidechse Strahlungsenergie auf. Dadurch steigt ihre Körpertemperatur.",
+        "hints": [
+          "Das Ablegen alter Haut führt kaum Energie zu. Wo findet das Tier morgens eine Wärmequelle?",
+          "In einer tiefen Felsspalte bleibt es lange kühl. Welche Steine werden zuerst warm?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne für die Eidechse.",
+        "parts": [
+          "Sonne wärmt den Stein",
+          "Körper wärmt sich auf",
+          "Bewegungen werden schneller"
+        ],
+        "tip": "Wärme beeinflusst die Aktivität.",
+        "explain": "Sonne wärmt den Stein → Körper wärmt sich auf → Bewegungen werden schneller"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was leisten aufgestellte Federn?",
+        "answer": "Luft festhalten",
+        "wrong": [
+          "Wärme erzeugen",
+          "Wärme abgeben"
+        ],
+        "tip": "Luft isoliert.",
+        "explain": "Zwischen aufgestellten Federn bleibt eine dickere Schicht ruhender Luft. Sie bremst den Wärmeverlust.",
+        "hints": [
+          "Federn enthalten keine Muskeln. Wo im Körper wird Wärme erzeugt?",
+          "Das Tier plustert sich gerade bei Kälte auf. Sollte es dann schneller auskühlen?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein gleichwarmes Tier verliert nach Durchnässung rascher Wärme. Woran kann das liegen?",
+        "answer": "Wasser verdrängt isolierende Luft.",
+        "wrong": [
+          "Das Luftpolster wächst.",
+          "Durchnässte Haare leiten Wärme schlechter als trockene Luft."
+        ],
+        "tip": "Denke an die Zwischenräume im Fell.",
+        "explain": "Wasser drängt die isolierende Luft aus dem Fell oder Gefieder."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Tier bleibt bei Kälte aktiv, ein anderes wird starr. Welches Urteil ist begründet?",
+        "answer": "Aktivität kann mehr Nahrungsenergie kosten.",
+        "wrong": [
+          "Starre ist eine fehlende Anpassung.",
+          "Bei gleicher Kälte ist der Energiebedarf beider Tiere gleich."
+        ],
+        "tip": "Vergleiche Vorteile und Kosten.",
+        "explain": "Wärmebildung und Bewegung verbrauchen Energie aus der Nahrung."
+      }
+    ]
+  },
+  {
+    "id": "bg6-ueberwintern",
+    "hook": "Was tun Tiere, wenn das Futter knapp wird?",
+    "note": "Im Winter helfen Energiesparen, Vorräte oder Ortswechsel.",
+    "tip": "Wie stark sinkt die Körpertemperatur?",
+    "panels": [
+      {
+        "art": "hedgehog",
+        "detail": "heat",
+        "label": "Igel",
+        "ask": "Wer lebt im Winterschlaf von Fett?",
+        "text": "Im Winterschlaf sinken Körpertemperatur, Herzschlag und Energiebedarf stark. Fettreserven reichen so länger.",
+        "caption": "Im Winterschlaf gibt der Körper weniger Wärme ab."
+      },
+      {
+        "art": "squirrel",
+        "detail": "nut",
+        "label": "Eichhörnchen",
+        "ask": "Wer wacht oft zum Fressen auf?",
+        "text": "In der Winterruhe sinkt die Körpertemperatur wenig. Das Eichhörnchen sucht seine versteckten Vorräte.",
+        "caption": "Bei einer Wachpause sucht das Tier Vorräte."
+      },
+      {
+        "art": "frog",
+        "detail": "thermo",
+        "label": "Frosch",
+        "ask": "Wer wird bei starker Kälte starr?",
+        "text": "Wechselwarme Frösche fallen in Kältestarre. Manche Vögel entgehen dem Futtermangel durch Zug in andere Gebiete.",
+        "caption": "Was geschieht, wenn das Wasser immer kälter wird?"
+      }
+    ],
+    "mark": {
+      "question": "Was spart beim Igel Energie?",
+      "right": [
+        "langsamer Herzschlag",
+        "stark gesenkte Temperatur"
+      ],
+      "wrong": [
+        "ständige Futtersuche",
+        "schnelles Umherlaufen"
+      ],
+      "hint": "Was verringert den Stoffumsatz?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Welcher Weg führt in ein anderes Gebiet?",
+        "answer": "Vogelzug",
+        "wrong": [
+          "Kältestarre",
+          "Winterruhe"
+        ],
+        "tip": "Suche den Ortswechsel.",
+        "explain": "Beim Vogelzug wechseln Vögel zwischen Brutgebiet und Winterquartier. So erreichen sie andere Nahrungsgebiete.",
+        "hints": [
+          "Ein starres Tier bleibt am selben Ort. Wie beweglich ist es?",
+          "In der Winterruhe gibt es kurze Wachphasen. Wechselt das Tier dabei sein Verbreitungsgebiet?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne ein Igeljahr ab Herbst.",
+        "parts": [
+          "Fettpolster aufbauen",
+          "Winterschlaf halten",
+          "im Frühjahr aktiv werden"
+        ],
+        "tip": "Wann steht noch Futter bereit?",
+        "explain": "Fettpolster aufbauen → Winterschlaf halten → im Frühjahr aktiv werden"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was beendet die Kältestarre typischerweise?",
+        "answer": "Erwärmung der Umgebung",
+        "wrong": [
+          "ein größeres Futterangebot",
+          "längere Tage bei gleichem Frost"
+        ],
+        "tip": "Wer liefert die Wärme?",
+        "explain": "Erwärmt sich die Umgebung, steigt auch die Körpertemperatur des wechselwarmen Tieres. Es kann sich wieder bewegen.",
+        "hints": [
+          "Ein starres Tier kann nicht auf Nahrungssuche gehen. Was wirkt von außen auf seinen Körper?",
+          "Auch ein heller Wintertag kann frostig sein. Was verändert die Körpertemperatur?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Igel wird wiederholt geweckt. Warum kann sein Vorrat zu früh enden?",
+        "answer": "Aufwärmen kostet viel Energie.",
+        "wrong": [
+          "Wach spart der Igel Energie.",
+          "Die Wärmeabgabe sinkt beim Aufwärmen."
+        ],
+        "tip": "Vergleiche die Temperatur im Schlaf und beim Laufen.",
+        "explain": "Beim Erwachen braucht das Tier Energie, um wieder warm zu werden."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Warum ziehen viele Insektenfresser trotz isolierenden Gefieders fort?",
+        "answer": "Im Winter fehlt oft die Beute.",
+        "wrong": [
+          "Ihr Federkleid verliert bei Frost seine isolierende Wirkung.",
+          "Beim Fliegen verlieren Federn ihre isolierende Wirkung."
+        ],
+        "tip": "Denke an den Energiebedarf und die Nahrung.",
+        "explain": "Federn schützen vor Wärmeverlust, ersetzen aber kein Insektenfutter."
+      }
+    ]
+  },
+  {
+    "id": "bg6-atmungsorgane",
+    "hook": "Wie gelangt Sauerstoff aus der Umgebung ins Blut?",
+    "note": "Große dünne Austauschflächen erleichtern die Sauerstoffaufnahme.",
+    "tip": "Was passiert mit feinen Kiemenblättchen an Luft?",
+    "panels": [
+      {
+        "art": "gills",
+        "detail": "water",
+        "label": "Kiemen",
+        "ask": "Wo strömt Wasser vorbei?",
+        "text": "Viele Kiemenblättchen bieten eine große Fläche für den Gasaustausch. Im Wasser bleiben sie ausgebreitet.",
+        "caption": "Wasser umströmt die feinen Kiemenblättchen."
+      },
+      {
+        "art": "frog",
+        "detail": "drop",
+        "label": "Froschhaut",
+        "ask": "Was ergänzt die Lunge des Froschs?",
+        "text": "Ein erwachsener Frosch atmet über einfache Lungen und die dünne feuchte Haut.",
+        "caption": "Die Haut muss zum Gasaustausch feucht bleiben."
+      },
+      {
+        "art": "lung",
+        "detail": "bird",
+        "label": "Lunge",
+        "ask": "Wo vergrößern viele Bläschen die Fläche?",
+        "text": "Säugetiere haben Lungenbläschen. Bei Vögeln halten Luftsäcke den Luftstrom durch die Lunge aufrecht. Flug braucht viel Sauerstoff.",
+        "caption": "Auch ein Vogel braucht Luft zum Atmen."
+      }
+    ],
+    "mark": {
+      "question": "Welche Merkmale helfen beim Gasaustausch?",
+      "right": [
+        "große Oberfläche",
+        "kurzer Weg zum Blut"
+      ],
+      "wrong": [
+        "dicke undurchlässige Wand",
+        "verklebte Lamellen"
+      ],
+      "hint": "Achte auf Fläche und Weg."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was unterstützt die Belüftung der Vogellunge?",
+        "answer": "Luftsäcke",
+        "wrong": [
+          "Schwimmblase",
+          "Kiemen"
+        ],
+        "tip": "Denke an den Luftstrom.",
+        "explain": "Die Luftsäcke wirken wie Blasebälge und treiben die Luft durch die Lunge des Vogels.",
+        "hints": [
+          "Dieser gasgefüllte Hohlraum regelt den Auftrieb im Wasser. In welchem Tier findest du ihn?",
+          "Hier strömt Wasser an feinen Blättchen vorbei. In welchem Medium atmet ein Vogel?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne den Weg beim Säuger.",
+        "parts": [
+          "eingeatmete Luft",
+          "Lungenbläschen",
+          "Blut",
+          "Körperzellen"
+        ],
+        "tip": "Beginne außen.",
+        "explain": "eingeatmete Luft → Lungenbläschen → Blut → Körperzellen"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was muss auf der Haut eines Frosches für die Hautatmung erhalten bleiben?",
+        "answer": "Feuchtigkeit",
+        "wrong": [
+          "Hornpanzer",
+          "wasserabweisende Fettschicht"
+        ],
+        "tip": "Gase lösen sich im Wasserfilm.",
+        "explain": "Auf feuchter Haut lösen sich Atemgase im Wasserfilm. Dann können sie die dünne Haut passieren.",
+        "hints": [
+          "Ein dicker Schutzpanzer erschwert den Weg der Gase. Wie kurz sollte dieser Weg sein?",
+          "Eine Fettschicht weist Wasser ab. Was braucht ein Gas, bevor es durch die Haut gelangt?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Zwei gleich große Lungenmodelle sind innen glatt oder stark gefaltet. Was verändert die Faltung?",
+        "answer": "mehr Austauschfläche im selben Raum",
+        "wrong": [
+          "weniger Berührungsfläche mit Luft",
+          "automatisch mehr Sauerstoff in jedem Liter Luft"
+        ],
+        "tip": "Denke an ein gefaltetes Blatt Papier.",
+        "explain": "Falten vergrößern die Fläche für den Gasaustausch bei wenig Platz."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Wal lebt im Meer und taucht regelmäßig auf. Welche Erklärung passt?",
+        "answer": "Er holt Luft für die Lunge.",
+        "wrong": [
+          "Er füllt die Schwimmblase.",
+          "Er spült die Kiemen mit sauerstoffreichem Oberflächenwasser."
+        ],
+        "tip": "Die Tierklasse liefert einen Hinweis.",
+        "explain": "Der Wal ist ein Säugetier. Seine Lungen brauchen Luft."
+      }
+    ]
+  }
+]

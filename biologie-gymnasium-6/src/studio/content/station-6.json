@@ -1,0 +1,573 @@
+[
+  {
+    "id": "bg6-fortpflanzung-wasser-land",
+    "hook": "Wie bleibt ein Embryo an Land feucht?",
+    "note": "Auch im Landei entwickelt sich der Embryo in Flüssigkeit.",
+    "tip": "Denke an den Laich eines typischen Teichfisches.",
+    "panels": [
+      {
+        "art": "spawn",
+        "detail": "fish",
+        "label": "Laich",
+        "ask": "Was braucht hier Wasser als Umgebung?",
+        "text": "Viele Fische und Frösche geben Ei- und Samenzellen ins Wasser ab. Dort findet die äußere Befruchtung statt.",
+        "caption": "Die Gallerthülle um das Ei trocknet leicht aus."
+      },
+      {
+        "art": "egg",
+        "detail": "chick",
+        "label": "Schalenei",
+        "ask": "Was hält an Land Wasser zurück?",
+        "text": "Bei Vögeln und Reptilien erfolgt die Befruchtung im Körper. Eine kalkige oder ledrige Schale bremst den Wasserverlust.",
+        "caption": "Eine Schale bremst den Verlust von Wasser."
+      },
+      {
+        "art": "yolk",
+        "detail": "water",
+        "label": "Eihülle",
+        "ask": "Was umgibt den Embryo mit Flüssigkeit?",
+        "text": "Im Ei schützt eine flüssigkeitsgefüllte Hülle den Embryo. Bei den meisten Säugetieren wächst das Junge im Körper der Mutter.",
+        "caption": "Wie bleibt die Umgebung des Embryos feucht?"
+      }
+    ],
+    "mark": {
+      "question": "Was passt zum Hühnerei?",
+      "right": [
+        "Kalkschale",
+        "Dotter als Vorrat"
+      ],
+      "wrong": [
+        "äußere Befruchtung im Teich",
+        "freie Kaulquappe"
+      ],
+      "hint": "Wie entwickelt sich das Küken?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wo findet beim Huhn die Befruchtung statt?",
+        "answer": "im Körper der Henne",
+        "wrong": [
+          "im Nest nach der Eiablage",
+          "beim Schlüpfen"
+        ],
+        "tip": "Die Schale bildet sich später.",
+        "explain": "Die Keimzellen treffen im Eileiter der Henne zusammen, bevor Eiklar und Schale das Ei umgeben.",
+        "hints": [
+          "Nach der Ablage liegt schon eine feste Schale um das Ei. Wie kämen Keimzellen hindurch?",
+          "Beim Schlüpfen ist bereits ein Küken entwickelt. Wann beginnt diese Entwicklung?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie entsteht ein Küken?",
+        "parts": [
+          "innere Befruchtung",
+          "Schalenbildung",
+          "Eiablage",
+          "Schlüpfen"
+        ],
+        "tip": "Beginne vor der Ablage.",
+        "explain": "innere Befruchtung → Schalenbildung → Eiablage → Schlüpfen"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Wie fühlt sich die biegsame Eischale vieler Eidechsen an?",
+        "answer": "ledrig",
+        "wrong": [
+          "gallertartig wie Laich",
+          "spröde wie beim Huhn"
+        ],
+        "tip": "Sie gibt nach und schützt.",
+        "explain": "Eine ledrige Schale gibt etwas nach und verringert den Wasserverlust. Das schützt das Ei an Land.",
+        "hints": [
+          "Eine Gallerthülle trocknet an der Luft rasch aus. Wo findest du so eine Hülle?",
+          "Vergleiche die biegsame Eihülle einer Eidechse mit der eines Huhns."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Enten leben am Wasser, brüten aber an Land. Warum ist das möglich?",
+        "answer": "Die Schale am Ei schützt vor Wasserverlust.",
+        "wrong": [
+          "Die Mutter trägt bei jedem Brüten Wasser in die Eier.",
+          "Die Schale nimmt ständig Wasser aus dem Nest auf."
+        ],
+        "tip": "Vergleiche das Entenei mit Froschlaich.",
+        "explain": "Die Schale bremst die Verdunstung. So kann der Embryo an Land heranwachsen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Warum kann eine Eischale nicht völlig gasdicht sein?",
+        "answer": "Der Embryo braucht Sauerstoff.",
+        "wrong": [
+          "Das Ei nimmt Nahrung auf.",
+          "Der Dotter braucht Licht zum Wachsen."
+        ],
+        "tip": "Schutz und Austausch müssen zusammenpassen.",
+        "explain": "Durch Poren gelangt Sauerstoff hinein und Kohlenstoffdioxid hinaus."
+      }
+    ]
+  },
+  {
+    "id": "bg6-metamorphose",
+    "hook": "Wann wird aus der Larve ein Landbewohner?",
+    "note": "Bei der Metamorphose ändern sich Körperbau und Lebensweise.",
+    "tip": "Welche Beine sorgen später für den Sprung?",
+    "panels": [
+      {
+        "art": "spawn",
+        "detail": "tadpole",
+        "label": "Laich",
+        "ask": "Wo beginnt das Froschleben?",
+        "text": "In einer Gallerthülle entwickelt sich der Embryo. Aus dem Ei schlüpft eine Kaulquappe.",
+        "caption": "Im Ei entwickelt sich eine kleine Larve."
+      },
+      {
+        "art": "tadpole",
+        "detail": "larvalGills",
+        "label": "Kaulquappe",
+        "ask": "Wer schwimmt mit einem Ruderschwanz?",
+        "text": "Die Larve trägt zuerst äußere, dann innere Kiemen. Erst wachsen Hinterbeine, später sind auch die Vorderbeine sichtbar.",
+        "caption": "Die roten Büschel zeigen die äußeren Kiemen der jungen Larve."
+      },
+      {
+        "art": "frog",
+        "detail": "lung",
+        "label": "Jungfrosch",
+        "ask": "Wer kann das Wasser verlassen?",
+        "text": "Lungen übernehmen mit der Haut die Atmung. Der Schwanz bildet sich zurück. Der Jungfrosch geht an Land.",
+        "caption": "Mit Lungen kann der Frosch an Land atmen."
+      }
+    ],
+    "mark": {
+      "question": "Was passt zur jungen Kaulquappe?",
+      "right": [
+        "Kiemen",
+        "Ruderschwanz"
+      ],
+      "wrong": [
+        "Sprungbeine wie beim fertigen Frosch",
+        "ausschließliche Lungenatmung"
+      ],
+      "hint": "Betrachte die frühe Wasserphase."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wie heißt der Umbau von der Larve zum Frosch?",
+        "answer": "Metamorphose",
+        "wrong": [
+          "Befruchtung",
+          "Häutung"
+        ],
+        "tip": "Gesucht ist eine Verwandlung.",
+        "explain": "Bei der Metamorphose ändern sich Körperbau und Atmung. Aus der Kaulquappe wird ein Frosch.",
+        "hints": [
+          "Die Befruchtung liegt vor der Entwicklung im Ei. Welcher Vorgang spielt sich nach dem Schlüpfen ab?",
+          "Bei einer Häutung wird die äußere Haut erneuert. Hier verändern sich auch die Organe."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne den Wandel der Atmung.",
+        "parts": [
+          "äußere Kiemen",
+          "innere Kiemen",
+          "Lunge und Haut beim erwachsenen Frosch"
+        ],
+        "tip": "Beginne nach dem Schlüpfen.",
+        "explain": "äußere Kiemen → innere Kiemen → Lunge und Haut beim erwachsenen Frosch"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was geschieht mit dem Ruderschwanz?",
+        "answer": "Er bildet sich zurück.",
+        "wrong": [
+          "Er bleibt erhalten.",
+          "Er wird zu den Beinen."
+        ],
+        "tip": "Vergleiche beide Körperformen.",
+        "explain": "Der Ruderschwanz wird nach und nach abgebaut. Die kräftigen Beine übernehmen den Antrieb im Wasser.",
+        "hints": [
+          "Vergleiche die Körperenden von Kaulquappe und erwachsenem Frosch.",
+          "Du kannst vier Beine und einen Schwanz zur selben Zeit sehen. Was folgt daraus?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Larve hat vier Beine und noch einen Schwanz. Was passt?",
+        "answer": "Übergangsphase vor dem Jungfrosch",
+        "wrong": [
+          "frühe Larve",
+          "erwachsener Frosch"
+        ],
+        "tip": "Die Merkmale ändern sich zeitlich versetzt.",
+        "explain": "Die Beine sind schon da, der Schwanz ist noch nicht ganz zurückgebildet."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Warum konkurrieren Larve und Frosch oft wenig um Futter?",
+        "answer": "Sie nutzen verschiedene Nahrung.",
+        "wrong": [
+          "Die Kaulquappe lebt bis zur Verwandlung vom Dotter.",
+          "Beide fangen dieselben Insekten."
+        ],
+        "tip": "Vergleiche Algenbelag mit kleinen Beutetieren.",
+        "explain": "Viele Kaulquappen weiden Algen ab, während Frösche kleine Tiere fangen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-nesthocker-nestfluechter",
+    "hook": "Wer kann gleich nach dem Schlüpfen laufen?",
+    "note": "Der Entwicklungsstand bestimmt den Pflegebedarf.",
+    "tip": "Wer folgt der Mutter bald?",
+    "panels": [
+      {
+        "art": "hungryChicks",
+        "detail": "bird",
+        "label": "Amselnest",
+        "ask": "Wo bleiben die Jungen lange sitzen?",
+        "text": "Junge Amseln schlüpfen fast nackt und blind. Diese Nesthocker werden gewärmt und gefüttert.",
+        "caption": "Wer bringt den nackten Jungen Futter?"
+      },
+      {
+        "art": "chick",
+        "detail": "grass",
+        "label": "Küken",
+        "ask": "Wer hat schon offene Augen?",
+        "text": "Nestflüchter wie Entenküken haben Daunen und können bald laufen. Sie brauchen trotzdem Schutz.",
+        "caption": "Schon kurz nach dem Schlüpfen läuft das Küken umher."
+      },
+      {
+        "art": "egg",
+        "detail": "chick",
+        "label": "Vogelei",
+        "ask": "Wo liegen Vorräte für die Entwicklung?",
+        "text": "Der Dotter liefert Nährstoffe. Ein weit entwickeltes Küken benötigt vor dem Schlüpfen besonders viel davon.",
+        "caption": "Woher kommt die Energie für die Entwicklung?"
+      }
+    ],
+    "mark": {
+      "question": "Welche Merkmale hat ein frisch geschlüpfter Nesthocker wie die Amsel?",
+      "right": [
+        "geschlossene Augen",
+        "kaum Federn"
+      ],
+      "wrong": [
+        "dichtes Daunenkleid",
+        "sofortige Futtersuche außerhalb des Nests"
+      ],
+      "hint": "Wie hilflos ist das Junge?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Welcher Eiteil liefert Nährstoffe?",
+        "answer": "Dotter",
+        "wrong": [
+          "Schale",
+          "Luftkammer"
+        ],
+        "tip": "Suche den gelben Vorrat.",
+        "explain": "Im Dotter liegen große Vorräte an Fett und Eiweiß. Davon zehrt das wachsende Küken.",
+        "hints": [
+          "Die feste Hülle schützt von außen. Woher holt der Embryo Energie für das Wachstum?",
+          "In dieser Kammer sammelt sich Luft. Wo liegen Fette und Eiweiße?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne das Leben der Amsel.",
+        "parts": [
+          "Ei",
+          "hilfloses Küken",
+          "flügger Jungvogel"
+        ],
+        "tip": "Beginne im Ei.",
+        "explain": "Ei → hilfloses Küken → flügger Jungvogel"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Wie hilft eine Ente ihren laufenden Küken bei Gefahr?",
+        "answer": "Warnung vor Feinden",
+        "wrong": [
+          "Futter im Nest ablegen",
+          "Küken im Schnabel tragen"
+        ],
+        "tip": "Laufen allein schützt kaum.",
+        "explain": "Ein Warnruf der Mutter hilft mobilen Küken, rechtzeitig Deckung vor einem Feind zu suchen.",
+        "hints": [
+          "Futter sättigt. Woran merken die Jungen, dass sie Deckung suchen sollen?",
+          "Die Küken folgen der Mutter selbstständig. Wie erreicht sie die ganze Gruppe auf einmal?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Jungtier hat Fell und folgt der Mutter gleich nach der Geburt. Was folgt?",
+        "answer": "Es ist ein Nestflüchter.",
+        "wrong": [
+          "Es frisst schon allein.",
+          "Es ist ein Nesthocker."
+        ],
+        "tip": "Auch Säugetiere unterscheiden sich bei der Geburt.",
+        "explain": "Nestflüchter können ihrer Mutter schon kurz nach der Geburt folgen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Welches Küken erfordert voraussichtlich mehr Vorrat im Ei bei ähnlicher Größe?",
+        "answer": "eines, das schon laufen kann",
+        "wrong": [
+          "das blinde Küken",
+          "beide brauchen wegen der Größe gleich viel"
+        ],
+        "tip": "Entwicklung vor dem Schlüpfen benötigt Nahrung.",
+        "explain": "Das Küken entwickelt sich vor dem Schlüpfen weiter und benötigt dafür mehr Vorräte."
+      }
+    ]
+  },
+  {
+    "id": "bg6-elternaufwand",
+    "hook": "Was kostet es, ein Junges großzuziehen?",
+    "note": "Viele Nachkommen und intensive Pflege kosten beide Energie.",
+    "tip": "Wie viele Eier bleiben ohne Schutz erhalten?",
+    "panels": [
+      {
+        "art": "spawn",
+        "detail": "fish",
+        "label": "Eimenge",
+        "ask": "Wo verteilt sich der Aufwand auf viele Eier?",
+        "text": "Kabeljaue geben sehr viele Eier ab. Ohne Bewachung überlebt nur ein kleiner Teil.",
+        "caption": "Wie viele Jungtiere erreichen das Erwachsenenalter?"
+      },
+      {
+        "art": "stickle",
+        "detail": "spawn",
+        "label": "Wache",
+        "ask": "Welcher Fisch hütet sein Gelege?",
+        "text": "Das Stichlingsmännchen bewacht Eier und fächelt Wasser zu. Auch bei Fischen gibt es Brutpflege.",
+        "caption": "Der Stichling bewacht sein Nest."
+      },
+      {
+        "art": "hungryChicks",
+        "detail": "chick",
+        "label": "Nest",
+        "ask": "Was verlangt viele Futterflüge?",
+        "text": "Amseln versorgen wenige Junge intensiv. Mehr Aufwand pro Junges kann dessen Überlebenschance erhöhen, begrenzt aber oft die Zahl der Jungen.",
+        "caption": "Was kostet es, Junge immer wieder zu füttern?"
+      }
+    ],
+    "mark": {
+      "question": "Welche Handlungen sind Brutpflege?",
+      "right": [
+        "Eier bewachen",
+        "Jungtiere füttern"
+      ],
+      "wrong": [
+        "Partner anlocken",
+        "Beute nur für sich selbst fangen"
+      ],
+      "hint": "Wem kommt die Handlung unmittelbar zugute?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wie versorgen Amseleltern ihre frisch geschlüpften Jungen mit Energie?",
+        "answer": "Futtersuche für Junge",
+        "wrong": [
+          "Weiterbrüten auf dem leeren Nest",
+          "Füttern mit Resten der Eischale"
+        ],
+        "tip": "Suche eine Tätigkeit.",
+        "explain": "Eltern fliegen oft viele Male los, um ihre Jungen zu versorgen. Jeder Futterflug kostet Zeit und Energie.",
+        "hints": [
+          "Brutwärme unterstützt die Entwicklung im Ei. Was brauchen die geschlüpften Jungen zum Wachsen?",
+          "Die Schale ist reich an Kalk. Wo finden die Eltern energiereiche Insekten?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne bei einer Amselbrut.",
+        "parts": [
+          "Eiablage",
+          "Schlüpfen",
+          "Füttern der Küken"
+        ],
+        "tip": "Wann braucht das Junge Futter von außen?",
+        "explain": "Eiablage → Schlüpfen → Füttern der Küken"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was zeigt der Stichling?",
+        "answer": "Brutpflege bei Fischen",
+        "wrong": [
+          "Säugen der Jungen",
+          "Lebendgeburt"
+        ],
+        "tip": "Denke an das bewachte Nest.",
+        "explain": "Der Stichling bewacht und belüftet die Eier. Das ist Brutpflege, die schon vor dem Schlüpfen beginnt.",
+        "hints": [
+          "Milchdrüsen sind ein Kennzeichen der Säugetiere. Was macht der Fisch tatsächlich am Nest?",
+          "Im Nest liegt Laich. Welches Entwicklungsstadium ist das?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Erfundenes Modell A mit zwei Überlebenden aus zehn, B mit drei aus hundert. Wo ist der überlebende Anteil größer?",
+        "answer": "bei A",
+        "wrong": [
+          "bei B",
+          "bei beiden gleich"
+        ],
+        "tip": "Vergleiche auf jeweils hundert bezogen.",
+        "explain": "Zwei von zehn sind 20 Prozent, drei von hundert nur 3 Prozent."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Zwei Vogelpaare bringen gleich viel Futter. Eines hat doppelt so viele Junge. Was erhält dort jedes bei gleicher Verteilung?",
+        "answer": "die halbe Portion",
+        "wrong": [
+          "doppelt so viel",
+          "dieselbe Portion wie im kleinen Nest"
+        ],
+        "tip": "Teile dieselbe Gesamtmenge auf mehr Junge auf.",
+        "explain": "Bei doppelter Zahl an Jungen reicht das gleiche Futter nur für halbe Portionen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-kommunikation",
+    "hook": "Wer hört zu, wenn die Amsel singt?",
+    "note": "Ein Signal kann je nach Empfänger verschieden wirken.",
+    "tip": "Denke an Partner und Rivalen.",
+    "panels": [
+      {
+        "art": "bird",
+        "detail": "sound",
+        "label": "Gesang",
+        "ask": "Was ist auch hinter einer Hecke zu hören?",
+        "text": "Der Gesang kann einen Partner anlocken und Rivalen ein besetztes Revier anzeigen.",
+        "caption": "Auch hinter einer Hecke ist der Ruf zu hören."
+      },
+      {
+        "art": "stickle",
+        "detail": "fish",
+        "label": "Balzfarbe",
+        "ask": "Was fällt am Fischbauch auf?",
+        "text": "Beim männlichen Stichling signalisiert der rote Bauch in der Balzzeit Paarungsbereitschaft und kann Rivalen herausfordern.",
+        "caption": "Achte auf den roten Bauch des Männchens."
+      },
+      {
+        "art": "dance",
+        "detail": "nest",
+        "label": "Balzbewegung",
+        "ask": "Was führt die Partner zum Nest?",
+        "text": "Arttypische Bewegungen helfen beim Erkennen eines Partners der eigenen Art und stimmen die Fortpflanzung ab.",
+        "caption": "Wohin führt der Tanz das Weibchen?"
+      }
+    ],
+    "mark": {
+      "question": "Welche Signale sind sichtbar?",
+      "right": [
+        "rote Bauchfarbe",
+        "Balztanz"
+      ],
+      "wrong": [
+        "Amselgesang",
+        "Froschruf"
+      ],
+      "hint": "Was kannst du mit dem Auge wahrnehmen?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wer ist für ein Amselmännchen ein Rivale um den Brutplatz?",
+        "answer": "konkurrierender Artgenosse",
+        "wrong": [
+          "die Partnerin beim Nestbau",
+          "ein rastender Zugvogel"
+        ],
+        "tip": "Es geht um dieselbe Ressource.",
+        "explain": "Rivalen konkurrieren um dieselbe knappe Ressource. Hier wollen beide Amselmännchen denselben Brutplatz besetzen.",
+        "hints": [
+          "Ein Partner kann bei der Jungenpflege helfen. Beansprucht er den Platz für eine andere Brut?",
+          "Ein Vogel auf der Durchreise braucht hier keinen Platz für ein Nest."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne eine Signalfolge.",
+        "parts": [
+          "Ruf senden",
+          "Ruf hören",
+          "auf den Ruf antworten"
+        ],
+        "tip": "Beginne beim Sender.",
+        "explain": "Ruf senden → Ruf hören → auf den Ruf antworten"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was bedeutet „innerartlich“ bei der Verständigung?",
+        "answer": "innerhalb einer Art",
+        "wrong": [
+          "zwischen Tierarten",
+          "innerhalb einer Tierklasse"
+        ],
+        "tip": "Betrachte Sender und Empfänger.",
+        "explain": "Bei innerartlicher Kommunikation gehören Sender und Empfänger zur selben Art. Das gilt auch für zwei Rivalen.",
+        "hints": [
+          "Unterscheiden sich die Arten, überschreitet das Signal die Artgrenze.",
+          "Verschiedene Vogelarten gehören zur selben Klasse. Reicht das für diese Bezeichnung?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine dichte Hecke verdeckt das Männchen. Welches Signal erreicht das Weibchen trotzdem gut?",
+        "answer": "ein arttypischer Ruf",
+        "wrong": [
+          "die Federfarbe",
+          "ein lautloser Flügeltanz"
+        ],
+        "tip": "Welche Reize brauchen eine freie Sichtlinie?",
+        "explain": "Schall erreicht das Weibchen auch hinter der Hecke."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Auf dieselbe Balzfarbe nähert sich ein Weibchen, ein Rivale greift an. Was zeigt das?",
+        "answer": "Der Empfänger beeinflusst die Reaktion.",
+        "wrong": [
+          "Jedes Tier sieht eine andere Farbe.",
+          "Die beiden Tiere müssen verschiedenen Arten angehören."
+        ],
+        "tip": "Ein Reiz kann verschiedene Handlungen auslösen.",
+        "explain": "Dasselbe Signal löst bei verschiedenen Empfängern unterschiedliches Verhalten aus."
+      }
+    ]
+  }
+]

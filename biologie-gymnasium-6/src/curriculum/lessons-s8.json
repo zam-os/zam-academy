@@ -25,7 +25,11 @@
         "Federn, gleichwarm, Eier mit Kalkschale",
         "Hornschuppen, wechselwarm, Eier mit ledriger Schale an Land"
       ],
-      "explanation": "Haare und das Säugen mit Milch gibt es nur bei Säugetieren. Federn und Kalkeier kennzeichnen Vögel, Hornschuppen und Eier mit ledriger Schale Reptilien."
+      "explanation": "Haare und das Säugen mit Milch gibt es nur bei Säugetieren. Federn und Kalkeier kennzeichnen Vögel, Hornschuppen und Eier mit ledriger Schale Reptilien.",
+      "hints": [
+        "Auch Vögel sind gleichwarm. Welche Körperbedeckung gehört zu ihnen?",
+        "Hornschuppen und eine ledrige Eihülle passen zu einer anderen Klasse. Wie werden die Jungen versorgt?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -127,9 +131,13 @@
       "answer": "Dunkle Mäuse werden seltener gefressen, haben mehr Junge und vererben das dunkle Fell.",
       "wrong": [
         "Helle Mäuse färben ihr Fell absichtlich dunkler, um sich zu verstecken.",
-        "Der dunkle Boden färbt das Fell der Mäuse dunkel."
+        "Beim Leben auf dunklem Boden wird das Fell dunkler und die Eltern vererben die erworbene Färbung."
       ],
-      "explanation": "Evolution beruht auf Variation, Vererbung und Auslese. Kein Tier verändert sich absichtlich, und die Umgebung färbt das Fell nicht."
+      "explanation": "Die Fellfarbe ist erblich. Auf dunklem Boden überleben mehr gut getarnte Mäuse und bekommen Nachwuchs.",
+      "hints": [
+        "Schon vor der Jagd gibt es helle und dunkle Mäuse. Wer entkommt häufiger?",
+        "Eine äußere Färbung ändert die Erbanlagen nicht. Welche Unterschiede waren schon vorher vorhanden?"
+      ]
     },
     "workshop": {
       "kind": "timeline",
@@ -223,7 +231,11 @@
         "Bei der Züchtung gibt es keine Vererbung.",
         "Evolution geht viel schneller als Züchtung."
       ],
-      "explanation": "Beide beruhen auf Variation, Vererbung und Auswahl. Bei der Züchtung entscheidet der Mensch nach seinem Ziel, und sie verläuft meist viel schneller als die Evolution."
+      "explanation": "Beide beruhen auf Variation, Vererbung und Auswahl. Bei der Züchtung entscheidet der Mensch nach seinem Ziel, und sie verläuft meist viel schneller als die Evolution.",
+      "hints": [
+        "Wieso ähneln gezüchtete Jungtiere dann oft ihren Eltern?",
+        "Beide Vorgänge können verschieden lange dauern. Wie kommt es jeweils zur Auswahl?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -327,7 +339,11 @@
         "Das Ei ist ein Bio-Ei aus ökologischer Erzeugung.",
         "Das Ei stammt aus Käfighaltung."
       ],
-      "explanation": "0 steht für ökologische Erzeugung, 1 für Freilandhaltung, 2 für Bodenhaltung und 3 für Käfig- oder Kleingruppenhaltung."
+      "explanation": "0 steht für ökologische Erzeugung, 1 für Freilandhaltung, 2 für Bodenhaltung und 3 für Käfig- oder Kleingruppenhaltung.",
+      "hints": [
+        "Ökologische Erzeugung hat eine eigene Ziffer. Welche Haltungsart bietet ebenfalls Auslauf?",
+        "Käfighaltung steht am anderen Ende der Ziffernfolge. Was bedeutet die Ziffer gleich nach Bio?"
+      ]
     },
     "workshop": {
       "kind": "classify",

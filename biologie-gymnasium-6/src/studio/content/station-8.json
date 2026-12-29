@@ -1,0 +1,458 @@
+[
+  {
+    "id": "bg6-wirbeltierklassen",
+    "hook": "Wer schwimmt hier mit Federn statt Schuppen?",
+    "note": "Bestimme nach Körpermerkmalen, nicht nach dem Wohnort.",
+    "tip": "Was bekommen die Jungtiere zu trinken?",
+    "panels": [
+      {
+        "art": "fish",
+        "detail": "gills",
+        "label": "Fisch",
+        "ask": "Wer atmet sein Leben lang mit Kiemen?",
+        "text": "Typische Fische haben Schuppen und Kiemen. Amphibien haben als Erwachsene oft feuchte Haut und Lungen. Reptilien tragen trockene Hornschuppen.",
+        "caption": "Feine Blättchen nehmen Sauerstoff aus dem Wasser auf."
+      },
+      {
+        "art": "penguin",
+        "detail": "egg",
+        "label": "Pinguin",
+        "ask": "Wer hat Federn und legt Eier?",
+        "text": "Auch ein flugunfähiger Pinguin ist ein Vogel. Federn, Gleichwarmheit und Eier mit Kalkschale passen zu dieser Klasse.",
+        "caption": "Welches Vogelmerkmal entdeckst du am Pinguin?"
+      },
+      {
+        "art": "dolphin",
+        "detail": "lung",
+        "label": "Delfin",
+        "ask": "Wer säugt seine Jungen?",
+        "text": "Säugetiere atmen mit Lungen, sind gleichwarm und geben Milch. Haare können stark reduziert sein. Prüfe immer mehrere Merkmale im Schlüssel.",
+        "caption": "Warum muss der Delfin auftauchen?"
+      }
+    ],
+    "mark": {
+      "question": "Welche Angaben helfen, einen Wal von einem typischen Fisch zu unterscheiden?",
+      "right": [
+        "Atmung mit Lungen",
+        "Säugen der Jungen"
+      ],
+      "wrong": [
+        "Leben im Wasser",
+        "stromlinienförmiger Körper"
+      ],
+      "hint": "Suche Unterschiede trotz gleichem Lebensraum."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was kennzeichnet die Haut einer Eidechse?",
+        "answer": "trockene Hornschuppen",
+        "wrong": [
+          "feuchte nackte Haut",
+          "Schuppen mit Schleimschicht"
+        ],
+        "tip": "Sie gehört zu den Reptilien.",
+        "explain": "Die trockenen Hornschuppen der Eidechse bremsen den Wasserverlust an Land.",
+        "hints": [
+          "Ein Frosch kann über seine feuchte Haut atmen. Gilt das auch für die Eidechse?",
+          "Fischschuppen liegen unter einer Schleimschicht. Wie fühlt sich die Haut eines Reptils an?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie gehst du vom ersten Merkmal bis zur Bestätigung vor?",
+        "parts": [
+          "Federn finden",
+          "Zweig „Vogel“ nehmen",
+          "am Ende den Namen prüfen"
+        ],
+        "tip": "Jede Entscheidung braucht einen Befund.",
+        "explain": "Im Schlüssel führt jede passende Beschreibung zum nächsten Schritt."
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Zu welcher Klasse gehört der Grasfrosch?",
+        "answer": "Amphibien",
+        "wrong": [
+          "Reptilien",
+          "Fische"
+        ],
+        "tip": "Vergleiche Larve und erwachsenes Tier.",
+        "explain": "Der Grasfrosch gehört zu den Amphibien. Seine Larven atmen mit Kiemen, später nutzt er Lungen und Haut.",
+        "hints": [
+          "Die nackte, feuchte Haut unterscheidet ihn von einer Eidechse.",
+          "Die Kaulquappe atmet mit Kiemen. Welche Organe nutzt das erwachsene Tier?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Tier legt Eier und ist gleichwarm. Welche weitere Beobachtung belegt die Vogelklasse?",
+        "answer": "Es hat Federn.",
+        "wrong": [
+          "Es schwimmt.",
+          "Es atmet mit Lungen."
+        ],
+        "tip": "Suche ein eindeutiges Merkmal.",
+        "explain": "Unter den heutigen Wirbeltieren haben nur Vögel Federn."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein beinloses Wirbeltier hat Hornschuppen und Lungen. Was passt trotz fehlender Beine?",
+        "answer": "Reptil wie die Blindschleiche",
+        "wrong": [
+          "Amphibium wie ein Frosch",
+          "Knochenfisch wie der Hecht"
+        ],
+        "tip": "Die Haut ist aussagekräftiger als die Beinzahl.",
+        "explain": "Die Blindschleiche ist eine beinlose Echse mit Hornschuppen und Lungen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-evolution",
+    "hook": "Welche Maus fällt auf hellem Sand zuerst auf?",
+    "note": "Über Generationen können sich Merkmalsanteile verschieben.",
+    "tip": "Welche Tiere bekommen mehr Nachkommen?",
+    "panels": [
+      {
+        "art": "pair",
+        "detail": "owl",
+        "label": "Variation",
+        "ask": "Wo siehst du Unterschiede innerhalb einer Art?",
+        "text": "In einer Gruppe gibt es schon vor einer Umweltänderung unterschiedliche Fellfarben. Manche Unterschiede sind erblich.",
+        "caption": "Welche Fellfarbe fällt der Eule zuerst auf?"
+      },
+      {
+        "art": "owl",
+        "detail": "mouse",
+        "label": "Auslese",
+        "ask": "Wer kann auffällige Mäuse leichter erbeuten?",
+        "text": "Im Modell entdeckt die Eule auffällige Mäuse häufiger. Besser getarnte Tiere können mehr Nachkommen haben.",
+        "caption": "Eine gut getarnte Maus entkommt eher."
+      },
+      {
+        "art": "family",
+        "detail": "mouse",
+        "label": "Vererbung",
+        "ask": "Wo erscheint das Merkmal in der nächsten Generation?",
+        "text": "Wird die Fellfarbe vererbt, kann der Anteil gut getarnter Mäuse über Generationen steigen. Die Entwicklung hat kein vorgegebenes Ziel.",
+        "caption": "Welches Merkmal können die Jungen erben?"
+      }
+    ],
+    "mark": {
+      "question": "Welche Voraussetzungen braucht das Tarnungsmodell?",
+      "right": [
+        "erbliche Farbunterschiede",
+        "unterschiedlicher Fortpflanzungserfolg"
+      ],
+      "wrong": [
+        "bewusste Änderung der Fellfarbe",
+        "festes Ziel der Natur"
+      ],
+      "hint": "Was unterscheidet die Nachkommengruppen?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was bedeutet Variation?",
+        "answer": "Unterschiede innerhalb der Gruppe",
+        "wrong": [
+          "Wechsel der Jahreszeiten",
+          "Wachstum eines einzelnen Tieres"
+        ],
+        "tip": "Vergleiche die Fellfarben.",
+        "explain": "Variation bedeutet, dass Tiere derselben Gruppe unterschiedliche Merkmale besitzen. Hier gibt es mehrere Fellfarben.",
+        "hints": [
+          "Ein Wechsel der Jahreszeit betrifft die Umgebung. Was unterscheidet die Tiere zur selben Zeit?",
+          "Ein Tier wächst im Lauf seines Lebens. Vergleiche stattdessen mehrere gleich alte Tiere."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne die Erklärung.",
+        "parts": [
+          "erbliche Unterschiede",
+          "unterschiedlich viele überlebende Junge",
+          "veränderte Anteile in der Folgegeneration"
+        ],
+        "tip": "Was muss schon zu Beginn vorliegen?",
+        "explain": "erbliche Unterschiede → unterschiedliche Zahl an Jungen → veränderte Anteile in der Folgegeneration"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was beschreibt man bei Evolution über viele Generationen?",
+        "answer": "Merkmale einer Population",
+        "wrong": [
+          "Lernen einer einzelnen Maus",
+          "tägliche Körpertemperatur"
+        ],
+        "tip": "Betrachte die ganze Gruppe über lange Zeit.",
+        "explain": "Bei der Evolution ändert sich über Generationen, wie häufig erbliche Merkmale in der Population vorkommen.",
+        "hints": [
+          "Eine einzelne Maus lebt keine Generationen lang. Was kannst du bei ihren Nachkommen vergleichen?",
+          "Die Körpertemperatur kann sich schon heute ändern. Gefragt ist eine erbliche Veränderung."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Der Boden wird hell und die Eule jagt weiter nach Sicht. Was kann sich umkehren?",
+        "answer": "welche Fellfarbe besser tarnt",
+        "wrong": [
+          "dass Junge Merkmale erben",
+          "dass Eulen zum Sehen Licht benötigen"
+        ],
+        "tip": "Der Vorteil hängt von der Umgebung ab.",
+        "explain": "Auf hellem Boden fallen helle Tiere weniger auf. Der bisherige Vorteil kann wechseln."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Nur angeklebte helle Flecken schützen vor Feinden. Warum breiten sie sich nicht durch Vererbung aus?",
+        "answer": "Die Aufkleber werden nicht vererbt.",
+        "wrong": [
+          "Die Tiere finden keine Partner.",
+          "Der Tarnvorteil geht beim Fellwechsel auf die Jungen über."
+        ],
+        "tip": "Wie entstand dieses Merkmal?",
+        "explain": "Aufkleber verändern die Erbanlagen der Tiere nicht."
+      }
+    ]
+  },
+  {
+    "id": "bg6-zuechtung",
+    "hook": "Wer entscheidet, welche Merkmale häufiger werden?",
+    "note": "Zuchtziele können Nutzen und Nachteile verbinden.",
+    "tip": "Überlege, wer die Elterntiere auswählt.",
+    "panels": [
+      {
+        "art": "pair",
+        "detail": "family",
+        "label": "Unterschiede",
+        "ask": "Wo beginnt jede Auswahl?",
+        "text": "Tiere einer Art unterscheiden sich. Erbliche Unterschiede können in beiden Fällen an Junge weitergegeben werden.",
+        "caption": "Auch Geschwister unterscheiden sich voneinander."
+      },
+      {
+        "art": "dog",
+        "detail": "paw",
+        "label": "Zuchtziel",
+        "ask": "Wo wählen Menschen Eltern gezielt aus?",
+        "text": "Bei der Zucht wählen Menschen etwa nach Hüteverhalten. Gezielte Auswahl kann Merkmale in wenigen Generationen häufiger machen.",
+        "caption": "Welche Tiere wählen Menschen zur Zucht aus?"
+      },
+      {
+        "art": "hare",
+        "detail": "grass",
+        "label": "Wildtier",
+        "ask": "Wo zählt die jeweilige Umwelt?",
+        "text": "In der Natur haben manche Tiere unter den örtlichen Bedingungen mehr Nachkommen. Ein menschliches Zuchtziel spielt dabei keine Rolle.",
+        "caption": "Welche Merkmale helfen draußen im Gras?"
+      }
+    ],
+    "mark": {
+      "question": "Was haben Zucht und natürliche Auslese gemeinsam?",
+      "right": [
+        "Vererbung",
+        "Unterschiede innerhalb einer Art"
+      ],
+      "wrong": [
+        "festes menschliches Ziel",
+        "Auswahl nur nach Schönheit"
+      ],
+      "hint": "Was passiert in beiden Fällen?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Welches Zuchtziel passt direkt zur Arbeit eines Hütehunds an Schafen?",
+        "answer": "gutes Lenken einer Herde",
+        "wrong": [
+          "Verfolgen einer Duftspur",
+          "Zurückbringen von Wild"
+        ],
+        "tip": "Denke an die Aufgabe des Hundes.",
+        "explain": "Ein Hütehund muss die Tiere zusammenhalten und ihre Laufrichtung lenken. Dabei reagiert er auf Signale des Menschen.",
+        "hints": [
+          "Eine besonders feine Nase ist beim Aufspüren wichtig. Was muss der Hund mit einer Herde tun?",
+          "Beim Apportieren bringt ein Hund Gegenstände zurück. Welche Aufgabe hat er auf der Weide?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie läuft gezielte Zucht ab?",
+        "parts": [
+          "Ziel wählen",
+          "Elterntiere auswählen",
+          "Merkmale der Jungen prüfen"
+        ],
+        "tip": "Wozu wählst du aus?",
+        "explain": "Ziel wählen → Elterntiere auswählen → Merkmale der Jungen prüfen"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welches Merkmal spricht gegen ein Zuchtziel?",
+        "answer": "erschwerte Atmung",
+        "wrong": [
+          "gesunde Gelenke",
+          "freie Beweglichkeit"
+        ],
+        "tip": "Kann das Tier gesund leben?",
+        "explain": "Erschwerte Atmung belastet ein Tier schon bei geringer Anstrengung. Ein solches Merkmal gefährdet seine Gesundheit.",
+        "hints": [
+          "Gesunde Gelenke erleichtern Bewegung. Wonach fragt die Aufgabe genau?",
+          "Ein Tier soll laufen und spielen können. Welche Eigenschaft würde es dabei behindern?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine kurze Schnauze gefällt vielen, behindert aber die Atmung. Was ist tiergerecht?",
+        "answer": "auf freie Atmung achten",
+        "wrong": [
+          "kürzere Nase züchten",
+          "Atemprobleme erst nach der Zucht behandeln"
+        ],
+        "tip": "Das Wohl des Tieres hat Vorrang.",
+        "explain": "Freie Atmung ist für die Gesundheit wichtiger als eine bestimmte Kopfform."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein auf auffällige Farbe gezüchtetes Tier ist im Wald leicht zu sehen. Was folgt für seine Tarnung?",
+        "answer": "Ein Zuchtvorteil kann draußen schaden.",
+        "wrong": [
+          "Die Farbe tarnt es im Wald.",
+          "Das Tier kann seine Fellfarbe beim Aussetzen gezielt ändern."
+        ],
+        "tip": "Menschen und Umwelt begünstigen unterschiedliche Merkmale.",
+        "explain": "Was Menschen schön finden, kann ein Tier für Feinde leichter sichtbar machen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-heim-nutztiere",
+    "hook": "Was braucht ein Tier außer Futter?",
+    "note": "Prüfe Bedürfnisse vor dem Kauf und im Alltag.",
+    "tip": "Die erste Zahl beschreibt das Haltungssystem.",
+    "panels": [
+      {
+        "art": "hare",
+        "detail": "grass",
+        "label": "Kaninchen",
+        "ask": "Wer braucht Artgenossen und Verstecke?",
+        "text": "Kaninchen brauchen passende Artgenossen, Bewegung, Futter und Rückzug. Kläre vor der Anschaffung Zeit, Kosten und Urlaubsbetreuung.",
+        "caption": "Zum Fressen und Verstecken braucht das Tier Platz."
+      },
+      {
+        "art": "hen",
+        "detail": "stampedEgg",
+        "label": "Huhn",
+        "ask": "Wer braucht Platz zum Scharren?",
+        "text": "Auch Nutztiere haben arttypische Bedürfnisse. Vergleiche Bewegungsraum, Beschäftigung und Schutz.",
+        "caption": "Was erfährst du vom Ei über die Haltung?"
+      },
+      {
+        "art": "stampedEgg",
+        "detail": "hen",
+        "label": "Eiercode",
+        "ask": "Woran erkennst du die Haltungsform?",
+        "text": "Die erste Ziffer steht für die Haltung. 0 bedeutet ökologisch, 1 Freiland, 2 Bodenhaltung und 3 Käfighaltung.",
+        "caption": "Dieser erfundene Code beginnt mit 0. Wofür steht sie?"
+      }
+    ],
+    "mark": {
+      "question": "Was musst du vor einem Tierkauf klären?",
+      "right": [
+        "laufende Kosten",
+        "Versorgung im Urlaub"
+      ],
+      "wrong": [
+        "Farbe des Futternapfs als Hauptkriterium",
+        "Beliebtheit im Internet"
+      ],
+      "hint": "Was braucht das Tier langfristig?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wozu dienen Rückzugsorte?",
+        "answer": "ungestörte Ruhe",
+        "wrong": [
+          "ausgiebiges Rennen",
+          "Abnutzung der Zähne"
+        ],
+        "tip": "Ein Tier muss sich entziehen können.",
+        "explain": "In einem Rückzugsort kann das Kaninchen Abstand zu anderen Tieren nehmen und ungestört ruhen.",
+        "hints": [
+          "Zum ausgiebigen Laufen braucht es offene Fläche. Wofür eignet sich ein geschützter Winkel?",
+          "Zum Nagen braucht das Tier geeignetes Material. Was ermöglicht schon ein stilles Versteck?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Plane eine Anschaffung.",
+        "parts": [
+          "Bedürfnisse recherchieren",
+          "eigene Möglichkeiten prüfen",
+          "begründet entscheiden"
+        ],
+        "tip": "Erst informieren, dann kaufen.",
+        "explain": "Bedürfnisse recherchieren → eigene Möglichkeiten prüfen → begründet entscheiden"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welcher Codeanfang passt zu Bodenhaltung?",
+        "answer": "2",
+        "wrong": [
+          "0",
+          "3"
+        ],
+        "tip": "Suche in der Ziffernfolge die Haltung zwischen Freiland und Käfig.",
+        "explain": "Die 2 kennzeichnet Bodenhaltung. Die Hennen bewegen sich im Stall frei, ein Auslauf im Freien ist nicht vorgeschrieben.",
+        "hints": [
+          "Diese Ziffer steht für Biohaltung. Gesucht ist ein Haltungssystem ohne vorgeschriebenen Auslauf ins Freie.",
+          "Diese Ziffer steht für Käfighaltung. Wie unterscheiden sich die Möglichkeiten zur Bewegung im Stall?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Kaninchengehege ist groß, aber leer. Was hilft gegen Langeweile und ermöglicht Verstecken?",
+        "answer": "Rückzugsorte und Beschäftigung",
+        "wrong": [
+          "mehr Fläche ohne Deckung",
+          "helle Beleuchtung rund um die Uhr"
+        ],
+        "tip": "Fläche erfüllt nur einen Teil der Bedürfnisse.",
+        "explain": "Ein Versteck gibt Sicherheit, Material zum Nagen ermöglicht typisches Verhalten."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Der vollständige Eiercode beginnt mit 0-DE. Was kannst du ihm nicht entnehmen?",
+        "answer": "Gesundheit der einzelnen Henne",
+        "wrong": [
+          "Art der Erzeugung",
+          "Herkunftsland des Betriebs"
+        ],
+        "tip": "Ziffer und Länderkürzel beschreiben die Herkunft des Eis.",
+        "explain": "Die 0 steht für ökologische Erzeugung, DE für Deutschland. Wie es der einzelnen Henne geht, zeigt der Code nicht."
+      }
+    ]
+  }
+]

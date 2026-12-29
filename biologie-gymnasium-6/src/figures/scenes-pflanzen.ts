@@ -245,7 +245,7 @@ export const photosyntheseBedeutung = (): string =>
   cardGrid(
     "Bedeutung der Photosynthese: Nahrung, Sauerstoff, nachwachsende Rohstoffe und fossile Brennstoffe",
     [
-      { head: "Nahrung", body: "Alle Nahrungsketten\nbeginnen bei Pflanzen:\nGetreide, Gemüse, Futter.", colour: C.green, icon: "🌾" },
+      { head: "Nahrung", body: "Viele Nahrungsketten\nbeginnen bei Pflanzen:\nGetreide, Gemüse, Futter.", colour: C.green, icon: "🌾" },
       { head: "Sauerstoff", body: "Die Luft enthält Sauer-\nstoff, weil Pflanzen und\nAlgen ihn freisetzen.", colour: C.blue, icon: "💨" },
       { head: "Nachwachsend", body: "Holz, Baumwolle, Raps-\nöl, Biogas aus Mais:\nwachsen jedes Jahr nach.", colour: C.orange, icon: "🪵" },
       { head: "Fossil", body: "Kohle, Erdöl, Erdgas:\nReste von Lebewesen\nvor Millionen Jahren.", colour: C.stone, icon: "⛏" },

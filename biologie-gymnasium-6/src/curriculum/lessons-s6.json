@@ -22,9 +22,13 @@
       "answer": "Die Eier haben keine feste Schale und würden an der Luft austrocknen.",
       "wrong": [
         "Weil Fischeier nur mit Kalkschale befruchtet werden können.",
-        "Weil Fische ihre Eier ausbrüten müssen."
+        "Die Entwicklung des Laichs erfordert eine gleichmäßige Brutwärme wie im Vogelnest."
       ],
-      "explanation": "Laich hat nur eine dünne Hülle. Erst Eier mit ledriger oder kalkiger Schale und einer flüssigkeitsgefüllten Eihülle schützen den Embryo an Land vor dem Austrocknen."
+      "explanation": "Die dünne Hülle des Laichs schützt kaum vor Wasserverlust. Eine Eischale bremst die Verdunstung.",
+      "hints": [
+        "Auch im Teich haben die Eier keine Kalkschale. Was umgibt sie dort?",
+        "Die Wassertemperatur kann schwanken. Was verliert ein ungeschütztes Ei an trockener Luft?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -124,7 +128,11 @@
         "Die Vorderbeine",
         "Alle vier Beine gleichzeitig"
       ],
-      "explanation": "Zuerst wachsen die Hinterbeine, erst später brechen die Vorderbeine durch. Der Schwanz wird danach zurückgebildet."
+      "explanation": "Zuerst wachsen die Hinterbeine, erst später brechen die Vorderbeine durch. Der Schwanz wird danach zurückgebildet.",
+      "hints": [
+        "Die Beine nahe am Kopf erscheinen erst später. Schau zum Schwanzansatz.",
+        "Zwischen einer schwanztragenden Larve mit zwei und einer mit vier Beinen liegt ein Entwicklungsschritt."
+      ]
     },
     "workshop": {
       "kind": "timeline",
@@ -223,7 +231,11 @@
         "Die Amsel",
         "Das Kaninchen"
       ],
-      "explanation": "Junge Stockenten schlüpfen mit Daunen und offenen Augen und können bald schwimmen. Amseln und Kaninchen sind nackt und blind und bleiben lange im Nest."
+      "explanation": "Junge Stockenten schlüpfen mit Daunen und offenen Augen und können bald schwimmen. Amseln und Kaninchen sind nackt und blind und bleiben lange im Nest.",
+      "hints": [
+        "Junge Amseln werden nackt und hilflos gefüttert. Wie schnell könnten sie das Nest verlassen?",
+        "Junge Kaninchen werden mit geschlossenen Augen geboren. Verwechselst du sie mit Feldhasen?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -323,9 +335,13 @@
       "answer": "Ohne Brutpflege werden fast alle gefressen oder sterben; nur bei sehr vielen Eiern überleben genug.",
       "wrong": [
         "Weil seine Eier besonders groß und nährstoffreich sind.",
-        "Weil die Eltern jedes Ei einzeln bewachen."
+        "Weil eine große Zahl von Eiern im gemeinsamen Nest den Eltern das Bewachen der Brut erleichtert."
       ],
-      "explanation": "Der Kabeljau investiert wenig in jedes einzelne Ei. Die hohe Zahl gleicht die großen Verluste aus. Große Eier oder Bewachung wären viel Elternaufwand."
+      "explanation": "Der Kabeljau investiert wenig in jedes einzelne Ei. Die hohe Zahl gleicht die großen Verluste aus. Große Eier oder Bewachung wären viel Elternaufwand.",
+      "hints": [
+        "Wie viele große, nährstoffreiche Eier ließen sich mit einem begrenzten Vorrat bilden?",
+        "Wie viel Zeit könnte ein Elternteil bei so vielen Eiern für ein einzelnes aufwenden?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -423,9 +439,13 @@
       "answer": "Er zeigt anderen Männchen das besetzte Revier und lockt Weibchen an.",
       "wrong": [
         "Er warnt alle Tiere des Gartens vor Katzen.",
-        "Er hilft dem Männchen, Würmer im Boden zu finden."
+        "Der Gesang dient der Abstimmung der Eltern beim Füttern der Jungvögel."
       ],
-      "explanation": "Reviergesang ist ein Signal an Artgenossen: Rivalen sollen fernbleiben, Weibchen sollen kommen. Warnrufe klingen anders, und Würmer findet die Amsel mit Augen und Gehör."
+      "explanation": "Der Gesang wirbt um Weibchen und hält Rivalen fern. Warnrufe klingen anders.",
+      "hints": [
+        "Ein Alarmruf ist kurz und an eine Gefahr gebunden. Warum singt das Männchen auch ohne Katze?",
+        "Die Männchen singen schon vor dem Nestbau. Sind dann schon Junge zu versorgen?"
+      ]
     },
     "workshop": {
       "kind": "classify",

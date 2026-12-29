@@ -1,6 +1,6 @@
 /**
  * Registry and DOM wiring of the interactive models. Each lesson names at
- * most one lab (`lesson.lab`); main.ts keeps one state per lesson so a learner
+ * most one lab (`lesson.lab`); studio/library.ts keeps one state per lesson so a learner
  * can leave a lesson and come back to the same setting.
  */
 import type { LabKind } from "../model/types";
@@ -99,7 +99,7 @@ export function renderLab(kind: LabKind, state: LabState): string {
   return `<section class="lab" data-lab="${kind}" aria-label="Interaktives Modell: ${esc(def.title)}">
     <div class="panel-heading"><span class="eyebrow">INTERAKTIVES MODELL · ${esc(def.title.toUpperCase())}</span><span class="done-mark" data-lab-count>${counter(def, state)}</span></div>
     <p class="lab-prompt">${esc(def.prompt)}</p>
-    <div class="lab-stage" data-lab-stage>${def.draw(state)}</div>
+    <div class="lab-stage pan" tabindex="0" role="region" aria-label="Modellzeichnung" data-lab-stage>${def.draw(state)}</div>
     <p class="lab-readout" data-lab-readout role="status">${esc(def.readout(state))}</p>
     <div class="lab-controls" data-lab-controls>${def
       .controls(state)

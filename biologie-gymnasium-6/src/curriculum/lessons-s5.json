@@ -22,9 +22,13 @@
       "answer": "Sie zerschneiden Fleisch wie die Klingen einer Schere.",
       "wrong": [
         "Sie zermahlen Gras mit seitlichen Kaubewegungen.",
-        "Sie rupfen Grasbüschel gegen eine Hornplatte ab."
+        "Sie dienen zum Abreißen von Gras an einer Hornplatte."
       ],
-      "explanation": "Reißzähne sind große Backenzähne mit scharfen Kanten, die aneinander vorbeigleiten. Mahlen und Rupfen gegen eine Hornplatte gehören zum Gebiss des Rindes."
+      "explanation": "Reißzähne sind große Backenzähne mit scharfen Kanten, die aneinander vorbeigleiten. Mahlen und Rupfen gegen eine Hornplatte gehören zum Gebiss des Rindes.",
+      "hints": [
+        "Zum Zermahlen brauchst du breite Flächen. Wie passen die Schneiden beim Hund aneinander?",
+        "Die Hornplatte ist typisch für ein Rind. An welcher Stelle greifen die Reißzähne des Hundes ineinander?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -122,9 +126,13 @@
       "answer": "Sie seiht kleine Tiere und Pflanzenteile mit Hornleisten aus dem Wasser.",
       "wrong": [
         "Sie hackt Insektenlarven aus der Baumrinde.",
-        "Sie zerreißt größere Beute mit einem Haken."
+        "Sie stößt mit einem langen, spitzen Schnabel zu und spießt Fische unter Wasser auf."
       ],
-      "explanation": "Der breite Seihschnabel wirkt wie ein Sieb. Hacken ist die Technik des Spechts, ein Hakenschnabel gehört zu Greifvögeln."
+      "explanation": "Der breite Seihschnabel wirkt wie ein Sieb. Hacken ist die Technik des Spechts, ein Hakenschnabel gehört zu Greifvögeln.",
+      "hints": [
+        "Zum Aufhacken brauchst du eine harte, schmale Spitze. Wie sieht der Entenschnabel aus?",
+        "Welche Form hätte ein Werkzeug, das einen flinken Fisch aufspießt?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -213,7 +221,7 @@
       "Fische, Amphibien und Reptilien sind wechselwarm. Ihre Körpertemperatur folgt der Temperatur der Umgebung; man nennt sie auch thermokonform. Ist es kalt, laufen alle Lebensvorgänge langsam ab, und das Tier ist träge. Erst wenn es sich in der Sonne aufgewärmt hat, wird eine Eidechse flink. Sinkt die Temperatur stark, fallen wechselwarme Tiere in eine Kältestarre und bewegen sich gar nicht mehr. Ein Vorteil: Wechselwarme Tiere brauchen wenig Nahrung, weil sie keine Energie für Körperwärme aufwenden. Eine Eidechse kann lange ohne Futter auskommen.",
       "Vögel und Säugetiere sind gleichwarm. Sie halten ihre Körpertemperatur fast konstant, bei vielen Säugetieren um 37 °C, und heißen deshalb Thermoregulatoren. Die Wärme entsteht bei der Zellatmung. Gleichwarme Tiere sind auch bei Kälte aktiv und können kalte Lebensräume besiedeln. Das hat einen Preis: Je kälter es ist, desto mehr Energie geben sie als Wärme ab, und desto mehr Nahrung brauchen sie. Damit sie wenig Wärme verlieren, sind sie isoliert. Fell und Federn halten Luft fest, die schlecht Wärme leitet; im Winter wächst bei vielen Säugetieren ein dichteres Winterfell, und Vögel plustern sich auf. Wale und Robben haben eine dicke Speckschicht unter der Haut. Wird es zu warm, kühlen sich viele Säugetiere durch Schwitzen oder Hecheln."
     ],
-    "takeaway": "Wechselwarm (thermokonform): Fische, Amphibien, Reptilien; Körpertemperatur folgt der Umgebung, Aktivität hängt von der Außentemperatur ab, wenig Nahrungsbedarf. Gleichwarm (Thermoregulatoren): Vögel, Säugetiere; konstante Körpertemperatur, immer aktiv, hoher Nahrungsbedarf; Isolation durch Fell, Federn, Fett.",
+    "takeaway": "Wechselwarm (thermokonform): Fische, Amphibien, Reptilien; Körpertemperatur folgt der Umgebung, Aktivität hängt von der Außentemperatur ab, wenig Nahrungsbedarf. Gleichwarm (Thermoregulatoren): Vögel, Säugetiere; weitgehend konstante Körpertemperatur, können auch bei Kälte aktiv sein, hoher Nahrungsbedarf; Isolation durch Fell, Federn, Fett.",
     "sourceIds": [
       "lehrplan",
       "wp-wechselwarm",
@@ -226,9 +234,13 @@
       "answer": "Sie hält ihre Körpertemperatur konstant und verliert bei Kälte mehr Wärme, die sie durch Zellatmung ersetzen muss.",
       "wrong": [
         "Weil ihre Körpertemperatur im Winter sinkt und sie langsamer wird.",
-        "Weil sie im Winter größer wächst."
+        "Weil ihr Winterfell zusätzliche Nahrung verbraucht, sobald es eine dickere Schicht Luft zwischen den Haaren festhält."
       ],
-      "explanation": "Die Maus ist gleichwarm. Je größer der Unterschied zur Außentemperatur, desto mehr Wärme gibt sie ab, und desto mehr Nahrung braucht sie zum Heizen."
+      "explanation": "Je kälter die Umgebung, desto mehr Nahrungsenergie braucht die Maus, um warm zu bleiben.",
+      "hints": [
+        "Vergleiche die Temperatur im Körper der Maus an einem kalten und einem warmen Tag.",
+        "Die Luft zwischen den Haaren isoliert. In welcher Jahreszeit ist der Wärmeverlust trotzdem höher?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -329,9 +341,13 @@
       "answer": "Beim Eichhörnchen sinkt die Körpertemperatur nur wenig, und es wacht oft auf, um von Vorräten zu fressen.",
       "wrong": [
         "Das Eichhörnchen ist wechselwarm und fällt in Kältestarre.",
-        "Das Eichhörnchen fliegt im Winter nach Süden."
+        "Das Eichhörnchen senkt seine Körpertemperatur stärker als der Igel und zehrt länger von seinen Fettreserven."
       ],
-      "explanation": "Bei der Winterruhe bleibt die Körpertemperatur fast normal, das Tier wacht häufig auf und frisst. Im Winterschlaf sinkt sie stark, und das Tier lebt von seinem Fett."
+      "explanation": "Beim Eichhörnchen sinkt die Körpertemperatur kaum. Es wacht zum Fressen auf. Der Igel kühlt stark ab und zehrt vom Körperfett.",
+      "hints": [
+        "Die Kältestarre hängt stark von der Außentemperatur ab. Wie viel eigene Wärme erzeugt ein Säugetier?",
+        "Wer legt im Herbst Futterverstecke an und sucht sie im Winter wieder auf?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -434,7 +450,11 @@
         "Weil Fische keinen Sauerstoff brauchen, sondern nur Wasser.",
         "Weil der Fisch an Land seine Schwimmblase nicht füllen kann."
       ],
-      "explanation": "Kiemen funktionieren nur, wenn Wasser die feinen Blättchen auseinanderhält. An der Luft kleben sie zusammen, die große Oberfläche geht verloren."
+      "explanation": "Außerhalb des Wassers verkleben die Blättchen. Zum Gasaustausch bleibt zu wenig Fläche.",
+      "hints": [
+        "Auch ein Fisch braucht ein Gas für die Zellatmung. Was nimmt er aus dem Wasser auf?",
+        "Die Schwimmblase hilft beim Schweben. Wo tritt der Atemstoff ins Blut über?"
+      ]
     },
     "workshop": {
       "kind": "classify",

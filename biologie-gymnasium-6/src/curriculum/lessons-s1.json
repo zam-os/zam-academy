@@ -21,9 +21,13 @@
       "answer": "Wenn Kresse mehr Licht bekommt, dann wird sie in fünf Tagen größer als im Schatten.",
       "wrong": [
         "Kresse ist eine schöne Pflanze für die Fensterbank.",
-        "Wächst Kresse im Licht besser als im Schatten?"
+        "Ich möchte gern wissen, ob Kresse am sonnigen Fenster schneller wächst als im Schatten."
       ],
-      "explanation": "Eine Hypothese ist eine Vermutung, die eine Untersuchung bestätigen oder widerlegen kann. Eine Frage ist noch keine Hypothese, und ein Geschmacksurteil lässt sich nicht prüfen."
+      "explanation": "Eine Hypothese sagt ein prüfbares Ergebnis voraus. Eine Frage oder ein Geschmacksurteil leistet das nicht.",
+      "hints": [
+        "„Schön“ ist ein Urteil. Wie könntest du es messen?",
+        "Ein Wunsch zu forschen sagt noch kein Ergebnis voraus."
+      ]
     },
     "workshop": {
       "kind": "timeline",
@@ -32,37 +36,37 @@
       "categories": [],
       "entries": [
         {
-          "text": "Im Keller keimt die Kresse langsamer als auf der Fensterbank.",
+          "text": "Kellerkresse keimt später als Fensterkresse.",
           "target": 0,
           "feedback": "Am Anfang steht eine Beobachtung."
         },
         {
-          "text": "Keimt Kresse bei Kälte langsamer?",
+          "text": "Verzögert Kälte die Keimung?",
           "target": 1,
           "feedback": "Aus der Beobachtung wird eine Frage."
         },
         {
-          "text": "Wenn es kühler ist, dann keimen die Samen langsamer.",
+          "text": "Bei Kälte keimt Kresse später.",
           "target": 2,
           "feedback": "Die Hypothese ist eine prüfbare Vermutung."
         },
         {
-          "text": "Zwei gleiche Schalen mit je 20 Samen bei 20 °C und bei 10 °C ansetzen.",
+          "text": "Je 20 Samen bei 10 °C und 20 °C ansetzen.",
           "target": 3,
           "feedback": "Planung: nur die Temperatur unterscheidet die Ansätze."
         },
         {
-          "text": "Drei Tage lang jeden Morgen die gekeimten Samen zählen und notieren.",
+          "text": "Drei Tage lang morgens Keimlinge zählen.",
           "target": 4,
           "feedback": "Durchführung und Datenerfassung."
         },
         {
-          "text": "Die Zahlen in einer Tabelle und einem Diagramm vergleichen.",
+          "text": "Zahlen in einem Diagramm vergleichen.",
           "target": 5,
           "feedback": "Auswertung der Daten."
         },
         {
-          "text": "Die Hypothese ist bestätigt; neue Frage: Gibt es eine Temperatur, bei der gar nichts keimt?",
+          "text": "Folgerung ziehen und neue Frage stellen.",
           "target": 6,
           "feedback": "Folgerung und neue Frage."
         }
@@ -126,7 +130,11 @@
         "Die Zuckermenge in beiden Kolben",
         "Die Größe der Luftballons am Ende"
       ],
-      "explanation": "Die Variable ist der Faktor, den du gezielt veränderst: hier die Temperatur. Die Zuckermenge ist eine Konstante, die Ballongröße ist das Ergebnis, das du misst."
+      "explanation": "Die Variable ist der Faktor, den du gezielt veränderst: hier die Temperatur. Die Zuckermenge ist eine Konstante, die Ballongröße ist das Ergebnis, das du misst.",
+      "hints": [
+        "Wie viel Nahrung soll die Hefe in beiden Kolben bekommen?",
+        "Die Ballongröße liest du erst am Ende ab. Was stellst du vorher ein?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -225,9 +233,13 @@
       "answer": "Ein einzelner schlechter Samen verändert das Ergebnis stark; der Zufall wirkt zu sehr.",
       "wrong": [
         "Drei Samen keimen grundsätzlich langsamer als viele.",
-        "Mit drei Samen kann man keine Konstanten festlegen."
+        "Bei so wenigen Samen verändert ein zusätzlicher Keimling den gemessenen Anteil nur geringfügig."
       ],
-      "explanation": "Bei wenigen Proben kann ein Zufall, etwa ein beschädigter Samen, das Ergebnis verfälschen. Viele Samen und Wiederholungen machen das Ergebnis verlässlicher."
+      "explanation": "Ein einziger beschädigter Samen fällt stark ins Gewicht. Größere Stichproben und Wiederholungen helfen.",
+      "hints": [
+        "Mehr Nachbarn machen einen einzelnen Samen nicht schneller.",
+        "Vergleiche den Sprung von einem auf zwei Keimlinge bei drei und bei dreißig Samen."
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -329,7 +341,11 @@
         "Die Kohlmeise frisst, weil sie friert.",
         "Die Kohlmeise mag Meisenknödel lieber als Körner."
       ],
-      "explanation": "Eine Beobachtung beschreibt nur, was man sieht. Gründe wie Frieren oder Vorlieben sind Deutungen, die man erst prüfen müsste."
+      "explanation": "Eine Beobachtung beschreibt nur, was man sieht. Gründe wie Frieren oder Vorlieben sind Deutungen, die man erst prüfen müsste.",
+      "hints": [
+        "„Weil“ gibt einen Grund an. Kannst du den direkt sehen?",
+        "Eine Vorliebe müsstest du durch mehrere Vergleiche prüfen."
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -428,7 +444,11 @@
         "Mit dem Lichtmikroskop bei 400-facher Vergrößerung",
         "Mit bloßem Auge und einem Lineal"
       ],
-      "explanation": "Das Binokular zeigt ganze, undurchsichtige Objekte räumlich bei etwa 10- bis 40-facher Vergrößerung. Das Lichtmikroskop braucht dünne, durchscheinende Präparate."
+      "explanation": "Das Binokular zeigt ganze, undurchsichtige Objekte räumlich bei etwa 10- bis 40-facher Vergrößerung. Das Lichtmikroskop braucht dünne, durchscheinende Präparate.",
+      "hints": [
+        "Wie viel vom Kopf passt bei so starker Vergrößerung ins Bild?",
+        "Ein Lineal hilft beim Messen. Wodurch würdest du feine Einzelheiten größer sehen?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -524,9 +544,13 @@
       "answer": "Damit keine Luftblasen unter dem Glas eingeschlossen werden",
       "wrong": [
         "Damit sich das Präparat von selbst anfärbt",
-        "Damit das Licht schräg durch das Objekt fällt"
+        "Damit der Tropfen seitlich abfließt und der Schnitt auf dem Trockenen liegt"
       ],
-      "explanation": "Beim schrägen Absenken drückt das Glas die Luft zur Seite hinaus. Luftblasen sehen im Mikroskop wie dunkle Ringe aus und stören das Bild."
+      "explanation": "Beim schrägen Absenken drückt das Glas die Luft zur Seite hinaus. Luftblasen sehen im Mikroskop wie dunkle Ringe aus und stören das Bild.",
+      "hints": [
+        "Für Farbe brauchst du einen Farbstoff. Was bewegt sich unter dem Glas?",
+        "Dein Schnitt soll feucht bleiben. Beobachte die Kante des Tropfens."
+      ]
     },
     "workshop": {
       "kind": "timeline",
@@ -622,9 +646,13 @@
       "answer": "Ein Modell zeigt nur einen Ausschnitt der Wirklichkeit und weicht in anderen Punkten ab.",
       "wrong": [
         "Ein gutes Modell stimmt in allen Punkten mit dem Original überein.",
-        "Modelle sind nur Spielzeug und eignen sich nicht zur Erkenntnisgewinnung."
+        "Ein Modell des Blütenbaus erklärt durch die Lage der Teile auch den zeitlichen Ablauf der Blütenöffnung."
       ],
-      "explanation": "Ein Modell vereinfacht absichtlich. Genau deshalb muss man seine Abweichungen kennen; trotzdem hilft es, Vorgänge zu verstehen und Vermutungen zu prüfen."
+      "explanation": "Ein Modell vereinfacht gezielt. Kenne seine Grenzen, wenn du damit eine Vermutung prüfst.",
+      "hints": [
+        "Wozu wäre ein vergrößertes Blütenmodell gut, wenn auch die Größe genau stimmen müsste?",
+        "Kannst du am starren Bau einer Blüte untersuchen, wie sie sich öffnet?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -723,9 +751,13 @@
       "answer": "Ein Liniendiagramm mit den Tagen auf der waagerechten Achse",
       "wrong": [
         "Ein Säulendiagramm mit einer Säule für die ganze Woche",
-        "Ein Text ohne Zahlen"
+        "Ein Kreisdiagramm mit den sieben Höhen als Anteilen der Endhöhe"
       ],
-      "explanation": "Ein Verlauf über die Zeit wird mit einem Liniendiagramm dargestellt. Die Zeit steht auf der waagerechten Achse, die gemessene Höhe auf der senkrechten."
+      "explanation": "Verbinde die Messpunkte. Die Zeit steht waagerecht, die Pflanzenhöhe senkrecht.",
+      "hints": [
+        "Bei einer einzigen Säule gehen die Unterschiede zwischen den Tagen verloren.",
+        "Sind die sieben Messwerte wirklich Teile eines gemeinsamen Ganzen?"
+      ]
     },
     "workshop": {
       "kind": "classify",
@@ -826,7 +858,11 @@
         "Wölfe sind grausame Jäger.",
         "Der Wolf freut sich auf seine Beute."
       ],
-      "explanation": "Dass Wölfe im Rudel jagen, lässt sich beobachten. „Grausam“ ist ein Urteil, und „freut sich“ überträgt menschliche Gefühle auf das Tier."
+      "explanation": "Dass Wölfe im Rudel jagen, lässt sich beobachten. „Grausam“ ist ein Urteil, und „freut sich“ überträgt menschliche Gefühle auf das Tier.",
+      "hints": [
+        "„Grausam“ verrät, wie jemand die Jagd bewertet.",
+        "Wie könntest du die vermutete Freude direkt beobachten?"
+      ]
     },
     "workshop": {
       "kind": "classify",

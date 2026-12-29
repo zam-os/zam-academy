@@ -52,3 +52,11 @@ export function parseTrainingDeepLink(
   }
   return result;
 }
+
+export function trainingBaseUrl(pathname: string, search: string): string {
+	const params = new URLSearchParams(search);
+	params.delete("lesson");
+	params.delete("level");
+	const query = params.toString();
+	return `${pathname}${query ? `?${query}` : ""}`;
+}

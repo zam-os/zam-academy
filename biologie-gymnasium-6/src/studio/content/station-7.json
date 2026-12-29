@@ -1,0 +1,230 @@
+[
+  {
+    "id": "bg6-sinnesleistungen",
+    "hook": "Wie findest du Beute ohne gute Sicht?",
+    "note": "Besondere Organe erschließen unterschiedliche Reize.",
+    "tip": "Welcher Reiz entsteht, wenn ein Fisch vorbeischwimmt?",
+    "panels": [
+      {
+        "art": "bat",
+        "detail": "sound",
+        "label": "Fledermaus",
+        "ask": "Wer wertet ein zurückkehrendes Signal aus?",
+        "text": "Ein Ultraschallruf wird an der Beute zurückgeworfen. Aus der Zeit bis zum Echo schätzt die Fledermaus die Entfernung.",
+        "caption": "Vom Insekt kommt ein Echo zurück."
+      },
+      {
+        "art": "lateral",
+        "detail": "water",
+        "label": "Seitenlinie",
+        "ask": "Wer nimmt Wasserbewegungen entlang der Flanke wahr?",
+        "text": "Sinneszellen im Seitenlinienorgan eines Fisches registrieren Wasserbewegungen. Das hilft im trüben Wasser.",
+        "caption": "Eine Bewegung im Wasser verrät die Beute."
+      },
+      {
+        "art": "snake",
+        "detail": "mouse",
+        "label": "Grubenotter",
+        "ask": "Wer ortet warme Beute?",
+        "text": "Ein Grubenorgan nimmt Wärmestrahlung wahr. Diese besondere Fähigkeit haben nur bestimmte Schlangen.",
+        "caption": "Eine warme Maus hebt sich vom kühlen Boden ab."
+      }
+    ],
+    "mark": {
+      "question": "Was gehört zur Echoortung?",
+      "right": [
+        "eigener Ultraschallruf",
+        "zurückgeworfener Schall"
+      ],
+      "wrong": [
+        "Lichtblitz",
+        "Wärmestrahlung"
+      ],
+      "hint": "Welche Welle kehrt zum Sender zurück?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was nimmt die Grubenotter mit dem Grubenorgan wahr?",
+        "answer": "Wärmestrahlung",
+        "wrong": [
+          "Druckwellen",
+          "Ultraschallechos"
+        ],
+        "tip": "Wie unterscheidet sich die Maus vom kühlen Boden?",
+        "explain": "Eine warme Maus sendet mehr Wärmestrahlung aus als der kühle Boden. Die Grubenotter spürt diesen Unterschied.",
+        "hints": [
+          "Eine ruhende Maus bewegt die Luft kaum. Was unterscheidet sie trotzdem vom Boden?",
+          "Für ein Echo müsste das Tier vorher rufen. Welcher Reiz geht von der Beute selbst aus?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne den Schallweg.",
+        "parts": [
+          "Ruf",
+          "Reflexion am Insekt",
+          "Echo am Ohr"
+        ],
+        "tip": "Was geschieht an der Beute?",
+        "explain": "Ruf → Reflexion am Insekt → Echo am Ohr"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Wer sendet zur Ortung selbst ein Signal aus?",
+        "answer": "jagende Fledermaus",
+        "wrong": [
+          "lauernder Hecht",
+          "lauschende Eule"
+        ],
+        "tip": "Ein Echo braucht zuerst einen Ruf.",
+        "explain": "Eine Fledermaus sendet Rufe aus und ortet die Beute an den zurückkehrenden Echos.",
+        "hints": [
+          "Der Hecht wartet auf Bewegungen der Beute. Wer erzeugt hier den Reiz?",
+          "Die Eule hört die Maus rascheln. Wer verursacht das Geräusch?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Das Echo kommt in gleicher Luft nach der doppelten Zeit zurück. Was gilt für die Entfernung?",
+        "answer": "doppelt so groß",
+        "wrong": [
+          "viermal so groß",
+          "nur halb so groß"
+        ],
+        "tip": "Hin- und Rückweg verlängern sich im selben Verhältnis.",
+        "explain": "Bei gleicher Schallgeschwindigkeit entspricht die doppelte Laufzeit dem doppelten Abstand."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Eine Beute hat fast die Temperatur ihrer Umgebung. Welches Organ verliert dadurch am ehesten einen Hinweis?",
+        "answer": "Grubenorgan",
+        "wrong": [
+          "Innenohr",
+          "Seitenlinienorgan"
+        ],
+        "tip": "Prüfe, welcher Reiz sich kaum noch abhebt.",
+        "explain": "Ohne Wärmeunterschied hebt sich die Beute für das Grubenorgan kaum ab."
+      }
+    ]
+  },
+  {
+    "id": "bg6-sinne-lebensraum",
+    "hook": "Wer sieht besonders viel auf einmal?",
+    "note": "Die Stellung der Augen passt zur Lebensweise.",
+    "tip": "Wo könnte sich ein Feind nähern?",
+    "panels": [
+      {
+        "art": "hare",
+        "detail": "owl",
+        "label": "Hase",
+        "ask": "Wer überblickt einen großen Bereich?",
+        "text": "Seitliche Augen erweitern das Gesichtsfeld und helfen, herannahende Feinde früh zu entdecken.",
+        "caption": "Wie früh entdeckt der Hase die Eule?"
+      },
+      {
+        "art": "owl",
+        "detail": "mouse",
+        "label": "Eule",
+        "ask": "Wer schätzt die Entfernung zur Beute genau?",
+        "text": "Nach vorn gerichtete Augen haben ein großes gemeinsames Gesichtsfeld. Das unterstützt räumliches Sehen. Auch das Gehör hilft der Eule.",
+        "caption": "Beide Augen sehen die Maus vor dem Kopf."
+      },
+      {
+        "art": "mole",
+        "detail": "roots",
+        "label": "Maulwurf",
+        "ask": "Wer sucht im dunklen Boden?",
+        "text": "In Gängen fehlt Licht. Der Maulwurf nutzt besonders Tast- und Geruchssinn, um sich zu orientieren und Nahrung zu finden.",
+        "caption": "Im Boden ist es dunkel. Was hilft dort?"
+      }
+    ],
+    "mark": {
+      "question": "Welche Sinne helfen im dunklen Gang auch ohne Licht?",
+      "right": [
+        "Tasten",
+        "Riechen"
+      ],
+      "wrong": [
+        "Farbensehen",
+        "Erkennen eines Schattens"
+      ],
+      "hint": "Licht ist Voraussetzung für Sehen."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was erleichtert räumliches Sehen mit zwei Augen?",
+        "answer": "überlappende Gesichtsfelder",
+        "wrong": [
+          "große Pupillen",
+          "völlig getrennte Blickrichtungen"
+        ],
+        "tip": "Beide Augen müssen dasselbe Ziel sehen.",
+        "explain": "Wo sich beide Gesichtsfelder überlappen, sieht jedes Auge das Ziel aus einem etwas anderen Winkel. Das hilft beim Schätzen der Entfernung.",
+        "hints": [
+          "Eine große Pupille lässt viel Licht durch. Wie viele Ansichten vom selben Ziel brauchst du?",
+          "Welcher Teil des Bildes wäre dann für beide Augen gemeinsam sichtbar?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne die Jagd nach einem Geräusch.",
+        "parts": [
+          "Maus raschelt",
+          "Eule ortet die Richtung",
+          "Eule fliegt zum Ziel"
+        ],
+        "tip": "Was ist der auslösende Reiz?",
+        "explain": "Maus raschelt → Eule ortet die Richtung → Eule fliegt zum Ziel"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welcher Sinn hilft der Eule beim Orten raschelnder Mäuse?",
+        "answer": "Gehör",
+        "wrong": [
+          "Tastsinn",
+          "Geruchssinn"
+        ],
+        "tip": "Ein Geräusch besteht aus Schall.",
+        "explain": "Beim Rascheln entstehen Schallwellen. Die Eule nutzt kleine Unterschiede zwischen beiden Ohren, um die Richtung zu erkennen.",
+        "hints": [
+          "Zum Tasten bräuchte die Eule Kontakt mit der Maus. Wie findet sie diese aus der Ferne?",
+          "Ein Geruch kann eine Spur liefern. Welcher Reiz entsteht unmittelbar beim Rascheln?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Modell zeigt zwei kaum überlappende, seitlich gerichtete Blickfelder. Was ist der Vorteil?",
+        "answer": "Überblick über viele Richtungen",
+        "wrong": [
+          "räumliche Sicht nach vorn",
+          "hohe Lichtempfindlichkeit bei Dämmerung"
+        ],
+        "tip": "Betrachte die Vereinigung der Flächen.",
+        "explain": "Jedes Auge erfasst einen anderen Bereich. Zusammen überblicken sie fast die ganze Umgebung."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Tier jagt in völlig lichtlosen Höhlen. Was würde ihm für die Orientierung am meisten helfen?",
+        "answer": "Echoortung mit eigenen Rufen",
+        "wrong": [
+          "große Pupillen",
+          "mehr lichtempfindliche Zellen"
+        ],
+        "tip": "Welches Signal funktioniert ohne einfallendes Licht?",
+        "explain": "Zur Echoortung braucht ein Tier Schall und kein Licht."
+      }
+    ]
+  }
+]

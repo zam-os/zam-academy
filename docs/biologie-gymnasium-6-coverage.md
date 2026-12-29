@@ -7,13 +7,33 @@
 - NT6 has two Lernbereiche: **1 Schwerpunkt Biologie** (ca. 56 hours: 1.1 integrated, 1.2 ca. 16, 1.3 ca. 26, 1.4 ca. 8, 1.5 ca. 6) and **2 Schwerpunkt Informatik** (ca. 28 hours). This package covers Lernbereich 1; Lernbereich 2 is `informatik-gymnasium-6`.
 - One Fachlehrplan for all Ausbildungsrichtungen; no lesson carries a track.
 
+## Version 0.2
+
+The [camp map](biologie-gymnasium-6/camp.jpg) links nine stations. Compare [the old opening](biologie-gymnasium-6/before.jpg) with [the first step](biologie-gymnasium-6/after.jpg) and [the tadpole under a magnifier](biologie-gymnasium-6/frog.jpg). Each illustration has three selectable details. The other steps explain the observations, let the learner practise with the material and offer two writing prompts. The full reading, diagrams and interactive models remain available. On a narrow screen, large diagrams scroll inside a keyboard-focusable region.
+
+The 45 competence quotations also matched the live Fachlehrplan on 2026-12-29 (SHA-256 `20d719b72c1516701243c382f8583fcc5d2abb1864d8870171ac580ef836fa80`). Run `node scripts/check-curriculum.mjs /path/to/downloaded.html` inside the package to check a fresh copy. The script always checks the digest of the original fixture separately. All 153 lesson sources returned HTTP 200 on that date. Their page titles match the linked topics, including the abbreviated curriculum label.
+
+The [browser commands](../biologie-gymnasium-6/README.md#develop-and-verify) use the built file with a new profile for each run. The same 1280 × 800 measurement counts text in `main` on 44 former lesson pages and 704 new default views. It omits text inside SVG, selects, hidden panels and code. The before-action count starts at the top of `main` on lesson entry. Values show median and maximum.
+
+| Measure | 0.1 | 0.2 |
+| --- | ---: | ---: |
+| Words | 564 / 669 | 58 / 109 |
+| Words before the first action | 299.5 / 337 | 31 / 35 |
+| Share of text nodes under 14 px | 60% / 66% | 0% / 0% |
+| Lessons with drawings | 44 | 44 |
+| Lessons with interactive illustrations or models | 12 | 44 |
+
+The additional layout audit covers all 16 default views per lesson in both themes at 320 and 1280 px and the light theme at 768 px. Contrast checks apply to enabled text over solid backgrounds. Expanded reference material, a learner's own prose and the model answers are outside the default word count. The lesson replay checks task feedback separately and measures the SVG label size in opened diagrams and models at 320 px.
+
+The lesson earns a print for three workshop goals and four correct guided answers. The test suite also checks the previous two-level save format and the original storage key. The 88 published cards and the existing mapping are unchanged. The lesson uses qualified wording for food chains and animal activity, adds a control for the covered shoot tip and frames the fish question as an example of a pond fish.
+
 ## Competences and coverage
 
 `coverage.json` lists all 45 Kompetenzerwartungen of Lernbereich 1, extracted by script from the stored HTML (the `<li>` items after each "Kompetenzerwartungen" heading, `<dialog>` info boxes removed, whitespace normalised). Check:
 
 ```
 $ node scripts/check-curriculum.mjs
-45 verbatim competence rows, 0 not found; curriculum SHA-256 matches.
+45 verbatim competence rows, 0 not found; fixture SHA-256 matches.
 ```
 
 | Teilbereich | Hours | Competences | Supported | Station(s) | Lessons |

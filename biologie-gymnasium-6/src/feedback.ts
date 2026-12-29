@@ -6,7 +6,7 @@ export function renderQuizFeedback(quiz: Check, selected?: number): string {
   if (selected === undefined) return "";
   return selected === 0
     ? `<p class="feedback success" role="status"><strong>Richtig. </strong>${esc(quiz.explanation)}</p>`
-    : '<p class="feedback hint" role="status"><strong>Die Antwort stimmt noch nicht. </strong>Prüfe die Möglichkeiten noch einmal.</p>';
+    : `<p class="feedback hint" role="status"><strong>Die Antwort stimmt noch nicht. </strong>${esc(quiz.hints[selected - 1] ?? "Prüfe die Möglichkeiten noch einmal.")}</p>`;
 }
 
 /** Explain only entries that are correctly placed; the conclusion needs a full solution. */

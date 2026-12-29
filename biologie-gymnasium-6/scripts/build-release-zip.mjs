@@ -78,9 +78,10 @@ SOFORT-START OHNE INSTALLATION
 Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
-In einer Lektion wählst du unter „Arbeitsweise“ zwischen
-- „Level 1 · mit Leitfragen“ und
-- „Level 2 · Transfer“.
+Entdecken, Verstehen, Werkstatt, Üben und Zeigen sind frei wählbar.
+Löse alle drei Werkstattziele, den Schnellcheck und drei Aufgaben mit Tipp.
+Zwei Bonusaufgaben und beide Texte sind freiwillig.
+Teilst du ein Benutzerkonto, lösche am Ende den Lernstand und die Texte.
 
 Behalten mit ZAM: Die Zelle "Biologie 6 Gymnasium (ZAM Academy)"
 hält, was du hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

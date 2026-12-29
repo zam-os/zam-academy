@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "bg6-erkenntnisweg",
+    "hook": "Wie wird aus einer Idee ein Ergebnis?",
+    "note": "Dein Plan verbindet die Frage mit den Daten.",
+    "tip": "Kann ein Versuch die Aussage widerlegen?",
+    "panels": [
+      {
+        "art": "sprout",
+        "detail": "thermo",
+        "label": "Kresse",
+        "ask": "Was weckt die erste Frage?",
+        "text": "Am Fenster keimt Kresse früher als im Keller. Liegt das an der Wärme? Deine prüfbare Vermutung heißt Hypothese.",
+        "caption": "War es im Keller kühler als am Fenster?"
+      },
+      {
+        "art": "thermo",
+        "detail": "sprout",
+        "label": "Temperatur",
+        "ask": "Was veränderst du zum Prüfen?",
+        "text": "Plane zwei gleich feuchte Schalen bei verschiedenen Temperaturen. Lege fest, wann du zählst, und führe den Versuch durch.",
+        "caption": "Vergleiche gleich feuchte Schalen bei zwei Temperaturen."
+      },
+      {
+        "art": "bars",
+        "detail": "grid",
+        "label": "Messdaten",
+        "ask": "Wo vergleichst du die Ergebnisse?",
+        "text": "Werte deine Zahlen aus. Stützen sie die Vermutung oder widersprechen sie ihr? Aus deiner Folgerung kann eine neue Frage entstehen.",
+        "caption": "Aus Zählstrichen werden Säulen. Welche ist höher?"
+      }
+    ],
+    "mark": {
+      "question": "Welche zwei Angaben gehören vorab in den Messplan?",
+      "right": [
+        "Zeit der Zählung",
+        "Zahl der untersuchten Samen"
+      ],
+      "wrong": [
+        "tatsächliches Ergebnis",
+        "abschließendes Urteil"
+      ],
+      "hint": "Ergebnisse kennst du erst nach der Untersuchung."
+    },
+    "tasks": [
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Was folgt auf die Planung?",
+        "parts": [
+          "Durchführen",
+          "Daten deuten",
+          "Folgerung ziehen"
+        ],
+        "tip": "Du brauchst erst Messwerte.",
+        "explain": "Durchführen → Daten deuten → Folgerung ziehen"
+      },
+      {
+        "kind": "choice",
+        "id": "compare",
+        "question": "Zwei Schalen stehen verschieden warm. Was vergleichst du zur Keimdauer?",
+        "answer": "Zeit bis zur Keimung",
+        "wrong": [
+          "Farbe der Samenschale",
+          "Länge des Keimlings am Ende"
+        ],
+        "tip": "Dauer wird in Zeit gemessen.",
+        "explain": "Für die Keimdauer vergleichst du die Wartezeit bis zum Austritt der Keimwurzel.",
+        "hints": [
+          "Die Schale kann ihre Farbe schon beim Quellen ändern.",
+          "Die Länge zeigt das Wachstum. Wie schnell ist der Keimling erschienen?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was gehört zur Auswertung?",
+        "answer": "Anzahlen vergleichen",
+        "wrong": [
+          "Erwartungen aufschreiben",
+          "Schalen bereitstellen"
+        ],
+        "tip": "Die Daten liegen schon vor.",
+        "explain": "Erst der Vergleich der Keimzahlen zeigt, ob die Schalen unterschiedlich abschneiden.",
+        "hints": [
+          "Deine Erwartungen hältst du vor der Messung fest.",
+          "Die Schalen brauchst du schon für den Aufbau."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Beispiel mit je zehn Samen. Warm keimen acht, kühl drei bis Montag. Was folgt?",
+        "answer": "Warm keimten bis Montag mehr.",
+        "wrong": [
+          "Kühl keimt der Rest später.",
+          "Wärme verkürzt die Keimzeit um fünf Tage."
+        ],
+        "tip": "Eine Zählung sagt nichts über spätere Keimung.",
+        "explain": "Acht sind mehr als drei. Wie viele später noch keimen, weißt du nicht."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Auch im zweiten Versuch keimen beide Gruppen gleich schnell. Was tun bei der Vermutung „Wärme beschleunigt immer“?",
+        "answer": "Die Vermutung auf bestimmte Bedingungen einschränken.",
+        "wrong": [
+          "Die Vermutung bestätigen.",
+          "Die Beobachtung als Messfehler aussortieren."
+        ],
+        "tip": "Ein Gegenbeispiel genügt gegen „immer“.",
+        "explain": "Schon ein Gegenbeispiel widerlegt das Wort „immer“."
+      }
+    ]
+  },
+  {
+    "id": "bg6-variablen-kontrolle",
+    "hook": "Wie gelingt ein fairer Lichtvergleich?",
+    "note": "Die Kontrolle macht Unterschiede deutbar.",
+    "tip": "Welchen Faktor stellst du gezielt anders ein?",
+    "panels": [
+      {
+        "art": "sun",
+        "detail": "seeds",
+        "label": "Licht",
+        "ask": "Welchen Einfluss prüfst du?",
+        "text": "Die Variable änderst du gezielt. Nur eine Schale erhält Licht.",
+        "caption": "Wie keimt die gleiche Sorte im Dunkeln?"
+      },
+      {
+        "art": "drop",
+        "detail": "seeds",
+        "label": "Wasser",
+        "ask": "Was gibst du beiden gleich viel?",
+        "text": "Wassermenge, Samenanzahl und Temperatur bleiben gleich. Solche Größen heißen Konstanten.",
+        "caption": "Beide Schalen bekommen gleich viel Wasser."
+      },
+      {
+        "art": "seeds",
+        "detail": "sprout",
+        "label": "Vergleich",
+        "ask": "Womit vergleichst du die abgedunkelte Schale?",
+        "text": "Eine unveränderte Schale im Licht dient als Kontrolle. Vergleiche nach derselben Zeit die Zahl gekeimter Samen.",
+        "caption": "Vergleiche die Zahl der Keimlinge am selben Tag."
+      }
+    ],
+    "mark": {
+      "question": "Was bleibt beim Lichtvergleich gleich?",
+      "right": [
+        "Temperatur",
+        "Wassermenge"
+      ],
+      "wrong": [
+        "Helligkeit",
+        "Dauer der Beleuchtung"
+      ],
+      "hint": "Ändere nur die Beleuchtung."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wozu dient der Kontrollansatz?",
+        "answer": "als Vergleich",
+        "wrong": [
+          "zur Keimförderung",
+          "zur Keimzeitmessung"
+        ],
+        "tip": "Was passiert ohne Eingriff?",
+        "explain": "Der Kontrollansatz zeigt, wie die Keimung ohne die untersuchte Behandlung verläuft.",
+        "hints": [
+          "Ein zusätzlicher Anreiz würde das Ergebnis verändern.",
+          "In beiden Ansätzen kannst du die Zeit messen. Wozu brauchst du den zweiten Ansatz?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne vom Plan zum Befund.",
+        "parts": [
+          "Messgröße festlegen",
+          "Versuch durchführen",
+          "Messwerte vergleichen"
+        ],
+        "tip": "Lege vorab fest, was du erfasst.",
+        "explain": "Messgröße festlegen → Versuch durchführen → Messwerte vergleichen"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Du vergleichst die Höhe zweier Pflanzen. Was ist die Messgröße?",
+        "answer": "Sprosslänge",
+        "wrong": [
+          "Gießzeit",
+          "Größe des Pflanztopfs"
+        ],
+        "tip": "Was liest du am Lineal ab?",
+        "explain": "Die Länge des Sprosses zeigt, wie hoch die Pflanze über der Erde gewachsen ist.",
+        "hints": [
+          "Wann du gießt, ist eine Bedingung für das Wachstum.",
+          "Der Topf gehört zum Aufbau. An welcher Stelle endet die Pflanze?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Nur die Dunkelschale erhält einen dichten Deckel. Welches Problem entsteht?",
+        "answer": "Auch der Luftaustausch ändert sich.",
+        "wrong": [
+          "Beide bekommen gleich viel Licht.",
+          "Nur die Zahl der eingesetzten Samen ändert sich."
+        ],
+        "tip": "Ein Deckel kann mehrere Bedingungen beeinflussen.",
+        "explain": "Ein dichter Deckel beeinflusst neben dem Licht auch die Luftzufuhr."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Erfundene Zählung nach vier Tagen. Ohne Zusatz keimen neun von zehn, mit Zusatz acht von zehn. Welche Aussage passt?",
+        "answer": "Ein Vorteil ist hier nicht zu sehen.",
+        "wrong": [
+          "Der Zusatz verbessert die Keimquote.",
+          "Der Zusatz verzögert die Keimung um einen Tag."
+        ],
+        "tip": "Vergleiche gleich große Gruppen am selben Tag.",
+        "explain": "Acht sind weniger als neun. Das belegt hier keinen Vorteil des Zusatzes."
+      }
+    ]
+  },
+  {
+    "id": "bg6-fehlerquellen",
+    "hook": "Wo kann sich ein Messfehler einschleichen?",
+    "note": "Gute Planung und genaues Ablesen ergänzen sich.",
+    "tip": "Wie stark zählt ein einzelner Ausfall?",
+    "panels": [
+      {
+        "art": "seeds",
+        "detail": "seed",
+        "label": "Stichprobe",
+        "ask": "Wo fällt ein Ausfall besonders ins Gewicht?",
+        "text": "Bei wenigen Samen wirkt der Zufall stark. Plane mehr Proben, Wiederholungen und eine Kontrolle. Verändere nur einen Faktor.",
+        "caption": "Wie sehr fällt ein einziger schlechter Samen ins Gewicht?"
+      },
+      {
+        "art": "scale",
+        "detail": "glass",
+        "label": "Skala",
+        "ask": "Was liest du auf Augenhöhe ab?",
+        "text": "Schaust du schräg auf eine Skala, kann sich der abgelesene Wert verschieben. Halte auch die übrigen Bedingungen gleich.",
+        "caption": "Schau auf die Abstände der Teilstriche."
+      },
+      {
+        "art": "note",
+        "detail": "grid",
+        "label": "Notizen",
+        "ask": "Was schützt vor Erinnerungslücken?",
+        "text": "Notiere Werte sofort mit Einheit. Prüfe auffällige Werte und beschreibe mögliche Fehler, bevor du Folgerungen ziehst.",
+        "caption": "Notiere auch, was schiefging."
+      }
+    ],
+    "mark": {
+      "question": "Was verbessert die Durchführung?",
+      "right": [
+        "gleiche Messzeiten",
+        "sofortige Einträge"
+      ],
+      "wrong": [
+        "Werte abends aus dem Kopf",
+        "wechselnder Blickwinkel"
+      ],
+      "hint": "Halte Messweise und Zeitpunkt vergleichbar."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was fehlt bei nur einer behandelten Gruppe?",
+        "answer": "Kontrollgruppe",
+        "wrong": [
+          "zweite Variable",
+          "Schätzwert"
+        ],
+        "tip": "Womit vergleichst du?",
+        "explain": "Eine unbehandelte Gruppe zeigt, was auch ohne den untersuchten Einfluss passiert.",
+        "hints": [
+          "Ein weiterer veränderter Faktor erschwert die Deutung.",
+          "Eine Schätzung ersetzt die Messung unter anderen Bedingungen."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie löst du eine Unstimmigkeit?",
+        "parts": [
+          "Abweichung feststellen",
+          "Messweg prüfen",
+          "begründet urteilen"
+        ],
+        "tip": "Suche erst nach Ursachen.",
+        "explain": "Abweichung feststellen → Messweg prüfen → begründet urteilen"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Du liest eine senkrechte Messskala schräg von oben ab. Was änderst du?",
+        "answer": "Blickrichtung",
+        "wrong": [
+          "Licht",
+          "Abstände der Skalenstriche"
+        ],
+        "tip": "Die Skala bleibt unverändert.",
+        "explain": "Auf Augenhöhe kannst du den Wert ablesen, ohne dass dein Blick die Markierung scheinbar verschiebt.",
+        "hints": [
+          "Helleres Licht ändert den schrägen Blick auf den Strich nicht.",
+          "Die Einteilung gehört zum Messgerät. Wo stehen deine Augen?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Waage zeigt leer schon zwei Gramm. Was hilft vor einer neuen Serie?",
+        "answer": "Nullpunkt prüfen und einstellen",
+        "wrong": [
+          "Mehrmals wiegen und mitteln",
+          "Die Messwerte auf ganze Gramm runden"
+        ],
+        "tip": "Ein gleichbleibender Fehler verschwindet beim Wiederholen nicht.",
+        "explain": "Mit leerer Waage muss die Anzeige bei 0 beginnen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Nach einem Tag sind die sonnigen Töpfe trockener. Warum ist die Wirkung des Lichts unklar?",
+        "answer": "Auch Wassermangel wirkt auf die Pflanzen.",
+        "wrong": [
+          "Die Trockenheit beweist die Lichtwirkung.",
+          "Die Wassermenge beim Start genügt als Kontrolle."
+        ],
+        "tip": "Prüfe, was sich neben der Helligkeit geändert hat.",
+        "explain": "Auch trockenere Erde beeinflusst die Pflanzen. Es ändert sich mehr als das Licht."
+      }
+    ]
+  },
+  {
+    "id": "bg6-beobachten-protokoll",
+    "hook": "Was kannst du am Futterplatz wirklich sehen?",
+    "note": "Beobachtung und Deutung haben getrennte Plätze.",
+    "tip": "Könnte eine Kamera das festhalten?",
+    "panels": [
+      {
+        "art": "tit",
+        "detail": "note",
+        "label": "Kohlmeise",
+        "ask": "Wessen Besuche zählst du?",
+        "text": "Lege vorher fest, welche Art und welche Handlung du beobachtest. Schreibe Frage, Datum und Namen über das Protokoll.",
+        "caption": "Was hast du wirklich gesehen?"
+      },
+      {
+        "art": "clock",
+        "detail": "tit",
+        "label": "Zeitraum",
+        "ask": "Was begrenzt die Beobachtungsdauer?",
+        "text": "Skizziere den Aufbau, liste das Material und beschreibe das Vorgehen. Zähle zum Beispiel alle Anflüge während einer Viertelstunde.",
+        "caption": "Wie viele Besuche zählst du in zehn Minuten?"
+      },
+      {
+        "art": "note",
+        "detail": "grid",
+        "label": "Protokoll",
+        "ask": "Wohin kommen Messwerte und Deutung?",
+        "text": "Halte die Anflüge als Strichliste fest. Erst die Auswertung deutet sie und beantwortet die Frage.",
+        "caption": "Trenne Uhrzeit und Beobachtung in zwei Spalten."
+      }
+    ],
+    "mark": {
+      "question": "Was kannst du direkt zählen?",
+      "right": [
+        "Anflüge",
+        "aufgepickte Körner"
+      ],
+      "wrong": [
+        "Freude am Futter",
+        "Angst vor Rivalen"
+      ],
+      "hint": "Gefühle erkennst du nicht an einer Strichliste."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was hilft beim Nachvollziehen des Aufbaus?",
+        "answer": "beschriftete Skizze",
+        "wrong": [
+          "Ergebnis",
+          "Schluss zur Hypothese"
+        ],
+        "tip": "Zeige die Anordnung.",
+        "explain": "Eine beschriftete Skizze zeigt, wo die Geräte standen und wie sie verbunden waren.",
+        "hints": [
+          "Der Messwert sagt noch nichts über die Lage der Geräte.",
+          "Die Folgerung erklärt die Daten. Wie war der Versuch angeordnet?"
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne Teile eines Protokolls.",
+        "parts": [
+          "Fragestellung",
+          "Durchführung",
+          "Auswertung"
+        ],
+        "tip": "Stelle die Frage voran.",
+        "explain": "Fragestellung → Durchführung → Auswertung"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was macht aus „15“ eine verständliche Angabe zur Pflanzenhöhe?",
+        "answer": "Messgröße und Einheit",
+        "wrong": [
+          "Uhrzeit und Datum",
+          "erwarteter Endwert"
+        ],
+        "tip": "Was bedeutet eine einzelne 15?",
+        "explain": "Erst Messgröße und Einheit machen den Wert verständlich. Bei „Sprosshöhe 15 cm“ weißt du, was gemessen wurde.",
+        "hints": [
+          "Die Uhrzeit sagt, wann du gemessen hast. Was bedeuten die 15?",
+          "Eine Vorhersage erklärt die Zahl im Protokoll nicht."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Biene kann mehrfach kommen. Du zählst acht Besuche am Lavendel. Welche Zahl kannst du sicher angeben?",
+        "answer": "acht Anflüge am Lavendel",
+        "wrong": [
+          "acht Bienen",
+          "acht Bienenvölker"
+        ],
+        "tip": "Dasselbe Tier kann wiederkommen.",
+        "explain": "Eine Biene kann alle acht Besuche machen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Zehn Anflüge in zehn Minuten, zwölf in zwanzig. Wann kamen pro Minute mehr?",
+        "answer": "im ersten Zeitraum",
+        "wrong": [
+          "im zweiten Zeitraum",
+          "in beiden gleich viele pro Minute"
+        ],
+        "tip": "Vergleiche auf jeweils zehn Minuten bezogen.",
+        "explain": "Zuerst gab es einen Anflug pro Minute, später nur 0,6."
+      }
+    ]
+  },
+  {
+    "id": "bg6-mikroskop-binokular",
+    "hook": "Wie nah willst du heran?",
+    "note": "Wähle dein Gerät nach Größe und Tiefe des Objekts.",
+    "tip": "Welches Gerät zeigt räumliche Tiefe?",
+    "panels": [
+      {
+        "art": "glass",
+        "detail": "leaf",
+        "label": "Lupe",
+        "ask": "Was passt mit auf den Waldweg?",
+        "text": "Mit der Handlupe erkennst du feine Blattadern am ganzen Blatt.",
+        "caption": "Mit einer Linse erkennst du feine Blattadern."
+      },
+      {
+        "art": "binocular",
+        "detail": "seed",
+        "label": "Binokular",
+        "ask": "Wo schaust du mit beiden Augen räumlich?",
+        "text": "Ein Binokular zeigt ganze Objekte räumlich, hier etwa 10- bis 40-fach vergrößert.",
+        "caption": "Betrachte einen ganzen Samen von beiden Seiten."
+      },
+      {
+        "art": "scope",
+        "detail": "cells",
+        "label": "Mikroskop",
+        "ask": "Wo kommt Licht durch ein dünnes Objekt?",
+        "text": "Beim Durchlichtmikroskop vergrößern Objektiv und Okular nacheinander. Multipliziere beide Werte. Zeichne nur, was du siehst.",
+        "caption": "Hier kannst du einzelne Zellen unterscheiden."
+      }
+    ],
+    "mark": {
+      "question": "Was gehört zur biologischen Zeichnung?",
+      "right": [
+        "Vergrößerung",
+        "Beschriftung des Gesehenen"
+      ],
+      "wrong": [
+        "vermutete unsichtbare Teile",
+        "erfundene Schmuckmuster"
+      ],
+      "hint": "Dein Bild dokumentiert die Beobachtung."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Okular zehnfach, Objektiv vierfach. Wie stark vergrößert das Mikroskop insgesamt?",
+        "answer": "40-fach",
+        "wrong": [
+          "14-fach",
+          "400-fach"
+        ],
+        "tip": "Multipliziere beide Zahlen.",
+        "explain": "Das Objektiv vergrößert vierfach, das Okular dieses Bild nochmals zehnfach. Vier mal zehn ergibt 40.",
+        "hints": [
+          "Du hast beide Zahlen addiert. Das Okular vergrößert ein bereits vergrößertes Bild.",
+          "Prüfe, wie oft du den Faktor zehn eingesetzt hast."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne den Lichtweg von unten.",
+        "parts": [
+          "Präparat",
+          "Objektiv",
+          "Okular"
+        ],
+        "tip": "Das Okular ist am Auge.",
+        "explain": "Präparat → Objektiv → Okular"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Mit welcher Stufe beginnst du für den größtmöglichen Überblick?",
+        "answer": "kleinste Vergrößerung",
+        "wrong": [
+          "höchste Vergrößerung",
+          "mittlere Vergrößerung"
+        ],
+        "tip": "Suche ein großes Gesichtsfeld.",
+        "explain": "Bei der kleinsten Vergrößerung ist das Gesichtsfeld am größten. So findest du das Objekt leichter.",
+        "hints": [
+          "Bei starker Vergrößerung siehst du nur einen kleinen Ausschnitt.",
+          "Die mittlere Stufe zeigt mehr Details. Gesucht ist der größtmögliche Ausschnitt."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein 10-faches Okular bleibt. Das Objektiv wechselt von vierfach auf vierzigfach. Wie ändert sich die Gesamtvergrößerung?",
+        "answer": "Sie verzehnfacht sich.",
+        "wrong": [
+          "Sie bleibt gleich.",
+          "Sie halbiert sich."
+        ],
+        "tip": "Vergleiche die beiden Produkte als Verhältnis.",
+        "explain": "Aus 40-facher wird 400-fache Vergrößerung. Das ist der Faktor zehn."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Du zeichnest nur, was du am Mikroskop siehst. Im Gesichtsfeld liegt nur der Rand einer Blattzelle. Was gehört ins Bild?",
+        "answer": "der sichtbare Ausschnitt",
+        "wrong": [
+          "die vollständige Zelle",
+          "die vermutete Lage des Zellkerns"
+        ],
+        "tip": "Eine Zeichnung ist ein Beobachtungsbeleg.",
+        "explain": "Ergänze fehlende Teile nicht aus der Erinnerung."
+      }
+    ]
+  },
+  {
+    "id": "bg6-praeparieren",
+    "hook": "Warum braucht das Mikroskop dünne Schichten?",
+    "note": "Mehr Kontrast macht Grenzen leichter sichtbar.",
+    "tip": "Denke an die Luft zwischen Glas und Tropfen.",
+    "panels": [
+      {
+        "art": "slice",
+        "detail": "cells",
+        "label": "Querschnitt",
+        "ask": "Wodurch soll Licht hindurchgehen?",
+        "text": "Ein dünner Querschnitt lässt Licht hindurch. Schneide nur unter Anleitung der Lehrkraft.",
+        "caption": "In einer dünnen Scheibe erkennst du einzelne Zellen."
+      },
+      {
+        "art": "slide",
+        "detail": "slice",
+        "label": "Deckglas",
+        "ask": "Was schließt den Tropfen oben ab?",
+        "text": "Auf dem Objektträger liegt ein dünnes Objekt im Wassertropfen. Das schräge Deckglas lässt Luft entweichen.",
+        "caption": "Das Glas hält den Schnitt im Wassertropfen flach."
+      },
+      {
+        "art": "cells",
+        "detail": "glass",
+        "label": "Kontrast",
+        "ask": "Wo treten Strukturen deutlicher hervor?",
+        "text": "Ein Farbstoff macht bestimmte Teile leichter sichtbar. Er erzeugt keine neuen Zellteile.",
+        "caption": "Welche Grenzen werden nach dem Färben deutlicher?"
+      }
+    ],
+    "mark": {
+      "question": "Was braucht ein klares Durchlichtbild?",
+      "right": [
+        "dünnes Objekt",
+        "ausreichend Licht"
+      ],
+      "wrong": [
+        "mehrere dicke Lagen",
+        "Luftblasen über dem Objekt"
+      ],
+      "hint": "Denke an den Weg des Lichts."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Auf welche Glasplatte legst du das Objekt zuerst?",
+        "answer": "Objektträger",
+        "wrong": [
+          "Okular",
+          "Deckglas"
+        ],
+        "tip": "Suche die Unterlage.",
+        "explain": "Der Objektträger ist die feste Glasplatte unter der Probe. Das dünne Glas liegt darüber.",
+        "hints": [
+          "Durch diesen Teil schaust du in das Gerät.",
+          "Das dünne Glas senkst du zum Schluss von oben ab."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne vom ganzen Organ zum Detail.",
+        "parts": [
+          "Stängel",
+          "Gewebeschicht",
+          "Zelle"
+        ],
+        "tip": "Beginne mit dem größten Teil.",
+        "explain": "Stängel → Gewebeschicht → Zelle"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was verbessert das Anfärben eines farblosen Präparats?",
+        "answer": "Sichtbarkeit",
+        "wrong": [
+          "Zellzahl",
+          "Vergrößerung des Objektivs"
+        ],
+        "tip": "Denke an Farbunterschiede.",
+        "explain": "Der Farbstoff hebt bestimmte Strukturen hervor. Der stärkere Kontrast macht sie besser sichtbar.",
+        "hints": [
+          "Erkennst du mehr Zellen, oder sind neue entstanden?",
+          "Die Linse bleibt dieselbe, wenn du den Farbstoff zugibst."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein ungefärbter Schnitt wirkt genau an der Falte dunkler. Welche Erklärung passt zum Aufbau?",
+        "answer": "Dort liegen Schichten übereinander.",
+        "wrong": [
+          "Die Falte erhöht die Vergrößerung.",
+          "Die Zellen speichern dort mehr Farbstoff."
+        ],
+        "tip": "Vergleiche die Dicke des Objekts.",
+        "explain": "Mehr Material übereinander lässt weniger Licht durch."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Du zeichnest denselben Schnitt vor und nach dem Färben bei gleicher Vergrößerung. Die neue Zeichnung zeigt mehr Einzelheiten. Was folgt?",
+        "answer": "Mehr Details sind erkennbar.",
+        "wrong": [
+          "Neue Zellen entstanden.",
+          "Die Vergrößerung hat zugenommen."
+        ],
+        "tip": "Sichtbarkeit und Entstehung sind verschieden.",
+        "explain": "Zusätzliche sichtbare Strukturen müssen nicht neu entstanden sein."
+      }
+    ]
+  },
+  {
+    "id": "bg6-modelle",
+    "hook": "Was kann eine Frucht aus Papier?",
+    "note": "Ein Modell beantwortet eine bestimmte Frage.",
+    "tip": "Was lässt ein Modell weg?",
+    "panels": [
+      {
+        "art": "maple",
+        "detail": "seed",
+        "label": "Ahornfrucht",
+        "ask": "Was ist das natürliche Original?",
+        "text": "Die Ahornfrucht trägt einen Flügel. Vergleiche Form und Fallbewegung mit dem Modell.",
+        "caption": "Am dicken Ende steckt der Samen."
+      },
+      {
+        "art": "paper",
+        "detail": "maple",
+        "label": "Papierflügel",
+        "ask": "Woran prüfst du die Drehung beim Fallen?",
+        "text": "Ein anfassbares Funktionsmodell ahmt einen Vorgang nach. Der Papierflügel kann rotieren, aber keinen Keimling bilden.",
+        "caption": "Kann der Papierstreifen so kreisen wie die Frucht?"
+      },
+      {
+        "art": "flower",
+        "detail": "glass",
+        "label": "Blütenmodell",
+        "ask": "Was erklärt die Anordnung von Blütenteilen?",
+        "text": "Ein Strukturmodell zeigt den Bau. Auch ein gezeichnetes Schema ist ein Modell. Benenne jeweils die Unterschiede zum Original.",
+        "caption": "Welche Teile sind im Modell viel größer?"
+      }
+    ],
+    "mark": {
+      "question": "Was kann am Papierflügel untersucht werden?",
+      "right": [
+        "Fallzeit",
+        "Drehung"
+      ],
+      "wrong": [
+        "Keimfähigkeit des Samens",
+        "Nährstoffvorrat der Frucht"
+      ],
+      "hint": "Papier trägt keinen lebenden Embryo."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was zeigt ein Strukturmodell?",
+        "answer": "Anordnung der Teile",
+        "wrong": [
+          "Dauer eines Vorgangs",
+          "Geschwindigkeit einer Bewegung"
+        ],
+        "tip": "Struktur bedeutet Aufbau.",
+        "explain": "Ein Strukturmodell zeigt, wie Teile zueinander liegen, etwa Staubblätter um einen Stempel.",
+        "hints": [
+          "Eine Dauer gehört zu einem Vorgang. Was kannst du an einem ruhenden Modell ablesen?",
+          "Für eine Bewegung musst du einen Ablauf untersuchen."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie prüfst du ein Modell?",
+        "parts": [
+          "Zweck festlegen",
+          "mit Original vergleichen",
+          "Grenze benennen"
+        ],
+        "tip": "Was soll das Modell leisten?",
+        "explain": "Zweck festlegen → mit Original vergleichen → Grenze benennen"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welches Beispiel ist ein ideelles Modell?",
+        "answer": "Schemazeichnung",
+        "wrong": [
+          "Blüte aus Kunststoff",
+          "Papprotor"
+        ],
+        "tip": "Suche eine Darstellung auf dem Blatt.",
+        "explain": "Eine Schemazeichnung fasst die Idee mit Linien und Zeichen zusammen. Du kannst sie gedanklich ergänzen.",
+        "hints": [
+          "Die Kunststoffblüte ist ein Gegenstand, den du anfassen und drehen kannst.",
+          "Der Rotor ist ein gebautes Modell, das du fallen lassen kannst."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Modell dreht sich wie die Frucht, ist aber schwerer. Wofür taugt es trotzdem?",
+        "answer": "Drehbewegung vorführen",
+        "wrong": [
+          "Fallzeit vorhersagen",
+          "Masse der Frucht ablesen"
+        ],
+        "tip": "Prüfe, welche Eigenschaft übereinstimmt.",
+        "explain": "Die Drehung kannst du zeigen. Für den Vergleich der Fallzeit stört der Gewichtsunterschied."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Blütenmodell ist zehnmal so lang wie das Original. Ein Teil misst darin 30 mm. Wie lang ist es maßstäblich in echt?",
+        "answer": "3 mm",
+        "wrong": [
+          "20 mm",
+          "300 mm"
+        ],
+        "tip": "Kehre die Vergrößerung um.",
+        "explain": "Teile 30 mm durch zehn. Das Original misst 3 mm."
+      }
+    ]
+  },
+  {
+    "id": "bg6-darstellungsformen",
+    "hook": "Was erzählen dir dieselben Zahlen in verschiedenen Bildern?",
+    "note": "Die Frage entscheidet über die Darstellung.",
+    "tip": "Möchtest du einen Verlauf zeigen?",
+    "panels": [
+      {
+        "art": "grid",
+        "detail": "note",
+        "label": "Tabelle",
+        "ask": "Wo liest du Einzelwerte genau nach?",
+        "text": "In der Tabelle steht zu jedem Zeitpunkt ein Messwert. Benenne die Größe und die Einheit.",
+        "caption": "Lies den Messwert direkt ab."
+      },
+      {
+        "art": "bars",
+        "detail": "seeds",
+        "label": "Säulen",
+        "ask": "Wo vergleichst du getrennte Gruppen?",
+        "text": "Eine Säule pro Gruppe zeigt Unterschiede. Für einen fairen Höhenvergleich beginnt die Wertachse bei 0.",
+        "caption": "Vergleiche, wie viele Samen je Gruppe keimen."
+      },
+      {
+        "art": "line",
+        "detail": "sprout",
+        "label": "Linie",
+        "ask": "Wo verfolgst du Veränderungen?",
+        "text": "Verbinde Messpunkte eines Verlaufs. Beschreibe den Zusammenhang mit „je …, desto …“. Prüfe die Ursache gesondert.",
+        "caption": "Verfolge das Wachstum von Tag zu Tag."
+      }
+    ],
+    "mark": {
+      "question": "Welche Angaben beschriften eine Längenachse sinnvoll?",
+      "right": [
+        "Länge",
+        "Millimeter"
+      ],
+      "wrong": [
+        "Versuchsgruppe A",
+        "Montag"
+      ],
+      "hint": "Die Achse nennt Größe und Einheit."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wo findest du den exakten Wert ohne Schätzen zwischen Strichen?",
+        "answer": "Wertetabelle",
+        "wrong": [
+          "Foto der Pflanze",
+          "Kurve ohne Zahlen an den Punkten"
+        ],
+        "tip": "Suche geschriebene Zahlen.",
+        "explain": "In der Wertetabelle steht der Zahlenwert direkt neben dem Messtag.",
+        "hints": [
+          "Ein Foto zeigt die Pflanze. Wie genau könntest du daraus die Höhe ablesen?",
+          "Zwischen zwei Skalenstrichen musst du den Wert abschätzen."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne den Weg zum Diagramm.",
+        "parts": [
+          "Achsen einteilen",
+          "Messpunkte eintragen",
+          "Verlauf beschreiben"
+        ],
+        "tip": "Jeder Punkt braucht einen Maßstab.",
+        "explain": "Achsen einteilen → Messpunkte eintragen → Verlauf beschreiben"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Wie zeigst du die Anzahl der Bäume für jede von drei Arten am besten?",
+        "answer": "drei Säulen",
+        "wrong": [
+          "eine Verlaufslinie",
+          "eine Säule für die Gesamtzahl"
+        ],
+        "tip": "Die Baumarten sind getrennte Gruppen.",
+        "explain": "Eine Säule pro Art zeigt die Anzahl. An den Höhen erkennst du Unterschiede.",
+        "hints": [
+          "Eine Linie legt einen Verlauf nahe. Haben die Baumarten eine zeitliche Reihenfolge?",
+          "Bei einer gemeinsamen Säule ohne Unterteilung fehlt die Zuordnung zu den Arten."
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Modellhöhen an drei Tagen in mm sind 2, 8 und 15. Wann ist der Zuwachs größer?",
+        "answer": "vom zweiten zum dritten Tag",
+        "wrong": [
+          "vom ersten zum zweiten Tag",
+          "beide Zuwächse sind gleich"
+        ],
+        "tip": "Bilde die Unterschiede benachbarter Werte.",
+        "explain": "Erst wächst die Pflanze um 6 mm, dann um 7 mm."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Eine Lampe rückt näher, es steigen mehr Bläschen auf. Welche Aussage bleibt bei den Daten?",
+        "answer": "Je kleiner der Abstand, desto mehr Bläschen im Versuch.",
+        "wrong": [
+          "Die Bläschen entstehen durch die Lampenwärme.",
+          "Eine Halbierung des Abstands verdoppelt die Bläschenzahl."
+        ],
+        "tip": "Bleibe beim untersuchten Bereich und beachte, was verstellt wurde.",
+        "explain": "Die Beobachtung beschreibt einen Zusammenhang. Sie beweist noch keine Ursache."
+      }
+    ]
+  },
+  {
+    "id": "bg6-quellen-aussagen",
+    "hook": "Wem traust du bei einer Tierfrage?",
+    "note": "Ein Beleg zählt mehr als ein schönes Versprechen.",
+    "tip": "Suche eine prüfbare Tatsache ohne Urteil.",
+    "panels": [
+      {
+        "art": "book",
+        "detail": "note",
+        "label": "Fachbuch",
+        "ask": "Wo prüfst du Autor und Ausgabe?",
+        "text": "Prüfe Fachwissen, Erscheinungsdatum und Belege. Ein Kinderbuch kann richtig sein, auch wenn es vereinfacht.",
+        "caption": "Wer hat den Text geschrieben und wann?"
+      },
+      {
+        "art": "ad",
+        "detail": "book",
+        "label": "Werbung",
+        "ask": "Wo kann ein Verkaufsinteresse mitspielen?",
+        "text": "Werbung will etwas verkaufen. Prüfe Behauptungen an unabhängigen Quellen.",
+        "caption": "Finde einen unabhängigen Beleg für das Versprechen."
+      },
+      {
+        "art": "bird",
+        "detail": "sound",
+        "label": "Beobachtung",
+        "ask": "Was kannst du selbst überprüfen?",
+        "text": "„Die Amsel singt“ beschreibt. „Sie singt wunderbar“ bewertet. „Sie singt aus Stolz“ unterstellt ein menschliches Motiv.",
+        "caption": "Was hörst du wirklich und was vermutest du?"
+      }
+    ],
+    "mark": {
+      "question": "Was macht eine Behauptung nachprüfbar?",
+      "right": [
+        "genaue Fundstelle",
+        "beschriebene Beobachtung"
+      ],
+      "wrong": [
+        "viele Ausrufezeichen",
+        "beliebte Überschrift"
+      ],
+      "hint": "Kannst du dem Beleg nachgehen?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was verrät die Zielgruppe?",
+        "answer": "Erklärung von Fachwörtern für Kinder",
+        "wrong": [
+          "die Farbe des Einbands unabhängig vom Inhalt",
+          "die Anzahl der Seiten allein"
+        ],
+        "tip": "Für wen wurde geschrieben?",
+        "explain": "Wer Fachwörter kindgerecht erklärt, rechnet mit jungen Lesern ohne viel Vorwissen.",
+        "hints": [
+          "Dieselbe Farbe kann Bücher für ganz verschiedene Leser schmücken.",
+          "Auch kurze Texte können viel Fachwissen voraussetzen."
+        ]
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Prüfe eine Meldung.",
+        "parts": [
+          "Behauptung herauslesen",
+          "Belege vergleichen",
+          "Urteil begründen"
+        ],
+        "tip": "Urteile erst nach der Prüfung.",
+        "explain": "Behauptung herauslesen → Belege vergleichen → Urteil begründen"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welches Wort wertet im Satz „Die freche Elster ruft“?",
+        "answer": "freche",
+        "wrong": [
+          "Elster",
+          "ruft"
+        ],
+        "tip": "Welches Wort drückt eine Meinung aus?",
+        "explain": "„Freche“ beurteilt das Verhalten des Vogels. Auch ohne dieses Wort bleibt die Beobachtung verständlich.",
+        "hints": [
+          "Das ist der Name des Vogels. Welches Wort verrät eine Haltung dazu?",
+          "Den Ruf könntest du aufnehmen. Was fügt die Person als Urteil hinzu?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Drei Seiten kopieren dieselbe Werbung. Wie viele unabhängige Bestätigungen liefern diese Kopien?",
+        "answer": "keine",
+        "wrong": [
+          "drei",
+          "zwei voneinander unabhängige"
+        ],
+        "tip": "Prüfe den Ursprung aller Texte.",
+        "explain": "Viele Kopien bleiben eine einzige Informationsquelle."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein altes Fachbuch und eine neue anonyme Meldung widersprechen sich. Was hilft?",
+        "answer": "Eine aktuelle Fachquelle mit Belegen suchen.",
+        "wrong": [
+          "Die neue Meldung ungeprüft übernehmen.",
+          "Dem Buch allein wegen der gedruckten Form glauben."
+        ],
+        "tip": "Aktualität ist nur eines von mehreren Kriterien.",
+        "explain": "Überprüfbare Belege und aktuelles Fachwissen helfen beim Vergleich."
+      }
+    ]
+  }
+]
