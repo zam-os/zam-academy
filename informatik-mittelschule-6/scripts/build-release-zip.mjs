@@ -67,11 +67,10 @@ SOFORT-START OHNE INSTALLATION
    - Linux:   "${appFile}" oder "./start-linux.sh"
 
 Keine Installation, kein Server und kein Internet erforderlich.
-Dein Fortschritt bleibt im Browser gespeichert.
+Dein Fortschritt und deine eigenen Texte bleiben nur in diesem Browser.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: Hinweise und Zwischenschritte helfen) und
-- 🦅 Level 2 (Transfer: Aufgaben ohne Hilfe, wie im Leistungsnachweis).
+Jede der 12 Lektionen führt in fünf kurzen Schritten ans Ziel:
+1. Entdecken  2. Verstehen  3. Werkstatt  4. Üben (mit freiwilligem Bonus)  5. Zeigen.
 
 Behalten mit ZAM: Die Zelle "Informatik 6 Mittelschule (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

@@ -19,7 +19,15 @@ Interaktives Lernpaket für das Fach **Informatik in Jahrgangsstufe 6** an der b
   11. Grundstrukturen schachteln (`ms6-schachtelung`)
   12. Programme in Entwicklungsumgebungen testen und optimieren (`ms6-testen-optimieren`)
 
-Jede Lektion bietet eine verständliche Erklärung mit Beispiel und Merksatz, einen Schnellcheck, eine interaktive Werkstatt (u. a. Such-Filter, Quellen-Prüfer, CC-Lizenzprüfer, Passwort- und Datensicherungs-Labor sowie Figurenfelder mit synchronen Nassi-Shneiderman-Struktogrammen), zweistufige Aufgaben (Level 1 geführt, Level 2 Transfer) sowie drei verknüpfte ZAM-Abrufkarten in [`cell.json`](cell.json) (insgesamt **36 Karten**).
+Jede Lektion führt in fünf kurzen Schritten durch die gezeichnete **Code-Werkstatt** (mit Mila, Tarik und Roboter Karo):
+
+1. **Entdecken:** ein eigenes, sofort reagierendes Einstiegsbild.
+2. **Verstehen:** drei kurze Denkstücke mit Beispiel und Merksatz (vollständige Erklärung unter „Alles noch einmal lesen“).
+3. **Werkstatt:** drei Auftragsrunden im interaktiven Labor (u. a. Such-Filter, Quellen-Prüfer, CC-Lizenzprüfer, Datenschutz-Fälle, Passwort- und Datensicherungs-Labor sowie Figurenfelder mit synchronen Nassi-Shneiderman-Struktogrammen; Ziehpunkte für Maus, Finger und Tastatur).
+4. **Üben:** eine Aufgabenreihe mit Schnellcheck, drei Pflichtaufgaben mit Tipp und zwei schwereren, freiwilligen Bonusaufgaben ohne Tipp (Hilfe nach falscher Antwort).
+5. **Zeigen:** freie Begründung an der eigenen Werkstatt-Einstellung mit Mustervergleich und eigener Werkstattkarte im *Werkstatt-Ordner*.
+
+Dazu bleiben alle **36 verknüpften ZAM-Abrufkarten** in [`cell.json`](cell.json) unverändert.
 
 ## Entwicklung und Prüfung
 
@@ -32,8 +40,9 @@ npm run build        # Einzeldatei-Build in dist/index.html
 npm run package:zip  # Offline-Paket in release/ZAM-Academy-Informatik-6-Mittelschule-offline.zip
 node scripts/check-curriculum.mjs
 node scripts/verify-release.mjs
+node scripts/verify-browser.mjs
 ```
 
 ## Datenschutz und Offline-Einsatz
 
-Keine Konten, keine Cookies, kein Tracking, keine externen Anfragen. Der Lernstand bleibt lokal in `localStorage` unter `informatik_ms6_academy_progress_v1`. Die gebaute App läuft auch vollständig offline aus der Einzeldatei oder dem Release-ZIP.
+Keine Konten, keine Cookies, kein Tracking, keine externen Anfragen. Der Lernstand und eigene Texte bleiben lokal in `localStorage` unter `informatik_ms6_academy_progress_v1` (alte v0.0-Lernstände werden beim Laden übernommen; „Lokalen Fortschritt zurücksetzen“ löscht auch eigene Texte und Karten). Die gebaute App läuft auch vollständig offline aus der Einzeldatei oder dem Release-ZIP.

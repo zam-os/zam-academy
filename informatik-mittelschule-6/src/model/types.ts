@@ -166,6 +166,12 @@ export interface TextField {
   placeholder: string;
   /** Upper and lower case count, e.g. for a single letter. */
   caseSensitive?: boolean;
+  /**
+   * Search-query matching: preserves spaces inside quotes and between tokens
+   * (so `- hotel` and `site: bayern.de` stay wrong) while accepting tokens in
+   * any order.
+   */
+  searchQuery?: boolean;
   /** Typical wrong entries and what to say about them. */
   slips?: Array<{ value: string; hint: string }>;
 }
@@ -187,6 +193,8 @@ export interface ExerciseTask {
   given: string[];
   /** Shown in Level 1 only, as HTML. */
   formulaHint?: string;
+  /** Shown only after a wrong answer (including on bonus tasks). */
+  feedbackHint?: string;
   fields: AnswerField[];
   /** Indices of number fields that may be filled in any order. */
   anyOrder?: number[];
