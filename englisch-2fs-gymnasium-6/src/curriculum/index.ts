@@ -9,3 +9,4 @@ export const STAGES = outline.stages as Stage[];
 export const SOURCES = outline.sources as Source[];
 export const findLesson = (id: string): Lesson | undefined =>
 	LESSONS.find((lesson) => lesson.id === id);
+export const CARD_COUNT = 129;

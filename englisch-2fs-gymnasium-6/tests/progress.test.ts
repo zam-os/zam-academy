@@ -1,3 +1,5 @@
+import { findLesson } from "../src/curriculum";
+import { recordTask } from "../src/storage/progress";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
 	freshProgress,
@@ -45,6 +47,7 @@ describe("independent listening evidence", () => {
 		const p = freshProgress();
 		p.quizDone.push(id);
 		p.practiceDone.push(id);
+		recordTask(p, findLesson(id)!, 3);
 		p.workshopDone.push(id);
 		updateDraft(p, id, 1, firstText);
 		p.writingDone.push(key);
@@ -106,6 +109,7 @@ describe("two open tabs", () => {
 		first.progress.writingDone.push(key);
 		first.progress.quizDone.push(id);
 		first.progress.practiceDone.push(id);
+		recordTask(first.progress, findLesson(id)!, 3);
 		first.progress.workshopDone.push(id);
 		markSyntheticListening(first.progress, id);
 		first.save();
