@@ -30,14 +30,14 @@
     "workshop": {
       "kind": "classify",
       "title": "Faktor und Messgerät",
-      "instruction": "Ordne jede Tätigkeit dem abiotischen Faktor zu, den sie misst.",
+      "instruction": "Welche Größe untersuchst du?",
       "categories": [
         "Wassertemperatur",
         "Sichttiefe",
         "Fließgeschwindigkeit"
       ],
       "dataTable": {
-        "title": "Messprotokoll zweier Stellen (Beispielwerte)",
+        "title": "Zwei Messstellen",
         "unit": "Messwert",
         "rows": [
           {
@@ -61,37 +61,37 @@
       },
       "entries": [
         {
-          "text": "Thermometer im Schatten 10 cm tief eintauchen",
+          "text": "Thermometer eintauchen",
           "target": 0,
           "feedback": "So misst du die Wassertemperatur."
         },
         {
-          "text": "Werte von Bach und Teich vergleichen: 11 °C und 21 °C",
+          "text": "11 °C und 21 °C vergleichen",
           "target": 0,
           "feedback": "Der schattige Bach ist kühler."
         },
         {
-          "text": "Weiße Scheibe an der Leine absenken, bis sie verschwindet",
+          "text": "Weiße Scheibe absenken",
           "target": 1,
           "feedback": "Die Secchi-Scheibe."
         },
         {
-          "text": "Feststellen, dass viele Algen das Wasser trüben",
+          "text": "Trübung durch Algen bestimmen",
           "target": 1,
           "feedback": "Trübung verringert die Sichttiefe."
         },
         {
-          "text": "Zeit messen, die ein Korken für 10 m braucht",
+          "text": "Korken über 10 m stoppen",
           "target": 2,
           "feedback": "Strecke durch Zeit."
         },
         {
-          "text": "10 m : 20 s = 0,5 m pro Sekunde ausrechnen",
+          "text": "10 m durch 20 s teilen",
           "target": 2,
           "feedback": "Die Fließgeschwindigkeit des Bachs."
         }
       ],
-      "conclusion": "Erst der Vergleich zweier Messstellen zeigt, wie verschieden Lebensräume am Wasser sind."
+      "conclusion": "Der schattige Bach ist hier kühler als der Teich."
     },
     "tasks": {
       "1": {
@@ -153,7 +153,7 @@
         "Man vergleicht das Tier mit allen Bildern des Buches gleichzeitig.",
         "Man rät den Namen und prüft ihn danach im Internet."
       ],
-      "explanation": "Dichotom heißt zweigeteilt: Bei jedem Schritt gibt es genau zwei Möglichkeiten. So engt man die Auswahl Schritt für Schritt ein."
+      "explanation": "Dichotom bedeutet zweigeteilt. Jede Entscheidung grenzt die Auswahl weiter ein."
     },
     "workshop": {
       "kind": "classify",
@@ -364,9 +364,9 @@
       "answer": "Algen wachsen stark, sterben ab, und Zersetzer verbrauchen beim Abbau viel Sauerstoff.",
       "wrong": [
         "Dünger ist für Fische direkt giftig wie ein Pflanzenschutzmittel.",
-        "Dünger erwärmt das Wasser so stark, dass Fische überhitzen."
+        "Dünger entzieht dem Teich schon beim Einlaufen den gesamten Sauerstoff, ganz ohne Zutun von Lebewesen."
       ],
-      "explanation": "Die Kette lautet: mehr Nährstoffe, mehr Algen, mehr abgestorbene Algen, mehr Zersetzung, weniger Sauerstoff. Der Sauerstoffmangel ist die eigentliche Ursache."
+      "explanation": "Zersetzer verbrauchen beim Abbau abgestorbener Algen Sauerstoff. Den Fischen fehlt er dann."
     },
     "workshop": {
       "kind": "timeline",

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "bg6-gewaesser-untersuchen",
+    "hook": "Welche Messung verrät dir etwas über den Bach?",
+    "note": "Vergleiche Gewässer mit denselben Messverfahren.",
+    "tip": "Teile die Strecke durch die Zeit.",
+    "panels": [
+      {
+        "art": "thermo",
+        "detail": "pond",
+        "label": "Temperatur",
+        "ask": "Wo liest du Grad Celsius ab?",
+        "text": "Miss mit der Klasse am sicheren Ufer stets in gleicher Tiefe. Halte Messort und Zeitpunkt fest.",
+        "caption": "Vergleiche eine schattige mit einer sonnigen Stelle."
+      },
+      {
+        "art": "disc",
+        "detail": "pond",
+        "label": "Sichttiefe",
+        "ask": "Was verschwindet beim Absenken?",
+        "text": "Die Sichttiefe reicht bis dorthin, wo die helle Secchi-Scheibe gerade verschwindet. Trübung kann diese Strecke verkürzen.",
+        "caption": "Wie tief siehst du die helle Scheibe noch?"
+      },
+      {
+        "art": "clock",
+        "detail": "note",
+        "label": "Fließzeit",
+        "ask": "Was brauchst du zusätzlich zur Strecke?",
+        "text": "Teile den Weg eines Schwimmkörpers durch die Zeit. Für 10 m in 20 s ergibt das 0,5 m pro Sekunde an der Oberfläche.",
+        "caption": "Notiere Strecke und Zeit der Messung."
+      }
+    ],
+    "mark": {
+      "question": "Welche Größen sind abiotisch?",
+      "right": [
+        "Wassertemperatur",
+        "Strömung"
+      ],
+      "wrong": [
+        "Anzahl der Hechte",
+        "Zahl der Seerosen"
+      ],
+      "hint": "Abiotisch bedeutet unbelebt."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Welche Größe misst die Secchi-Scheibe?",
+        "answer": "Sichttiefe",
+        "wrong": [
+          "Temperatur",
+          "Fließgeschwindigkeit"
+        ],
+        "tip": "Wann verschwindet die Scheibe?",
+        "explain": "Wann verschwindet die Scheibe?"
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie vergleichst du zwei Stellen?",
+        "parts": [
+          "gleiches Verfahren festlegen",
+          "Messwerte notieren",
+          "Unterschiede beschreiben"
+        ],
+        "tip": "Plane vor der Messung.",
+        "explain": "gleiches Verfahren festlegen → Messwerte notieren → Unterschiede beschreiben"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welche Einheit passt zur Temperatur?",
+        "answer": "°C",
+        "wrong": [
+          "cm",
+          "s"
+        ],
+        "tip": "Lies die Skala des Thermometers.",
+        "explain": "Lies die Skala des Thermometers."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Erfundene Messung über dieselbe Strecke. A braucht 12 s, B nur 6 s. Wie schnell ist B im Vergleich?",
+        "answer": "doppelt so schnell",
+        "wrong": [
+          "halb so schnell",
+          "genauso schnell wie A"
+        ],
+        "tip": "Bei gleichem Weg bedeutet weniger Zeit mehr Tempo.",
+        "explain": "Für dieselbe Strecke braucht B nur halb so lange und ist damit doppelt so schnell."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Am flachen Ufer erreicht die Scheibe sichtbar den Grund. Was weißt du?",
+        "answer": "Die Sicht reicht mindestens bis zum Grund.",
+        "wrong": [
+          "Die Sichttiefe beträgt genau 0 m.",
+          "Die Sicht endet genau an der Wasseroberfläche."
+        ],
+        "tip": "Gab es überhaupt einen Punkt des Verschwindens?",
+        "explain": "Tiefer kannst du dort nicht messen. Die Scheibe ist am Grund noch sichtbar."
+      }
+    ]
+  },
+  {
+    "id": "bg6-gewaesser-lebewesen",
+    "hook": "Wo im Teich würdest du suchen?",
+    "note": "Wassertiefe und Licht prägen die Lebensräume.",
+    "tip": "Wie viele Alternativen prüfst du an einer Gabelung?",
+    "panels": [
+      {
+        "art": "reeds",
+        "detail": "pond",
+        "label": "Röhricht",
+        "ask": "Was ragt am Ufer aus dem Wasser?",
+        "text": "Schilf wurzelt im flachen Uferbereich. Die Halme bieten Tieren Deckung.",
+        "caption": "Die Halme ragen am Ufer aus dem Wasser."
+      },
+      {
+        "art": "lily",
+        "detail": "roots",
+        "label": "Schwimmblatt",
+        "ask": "Was liegt flach auf dem Wasser?",
+        "text": "Seerosen wurzeln am Grund, ihre Blätter liegen oben. Wasserpest wächst dagegen ganz untergetaucht in der Tauchblattzone.",
+        "caption": "Ein langer Stiel verbindet Blatt und Wurzelstock."
+      },
+      {
+        "art": "pond",
+        "detail": "algae",
+        "label": "Freiwasser",
+        "ask": "Wo schwimmen Fische zwischen den Pflanzenzonen?",
+        "text": "Im Freiwasser schweben auch winzige Algen. Unten liegt die Bodenzone mit Schlamm und Bodentieren. Bestimme Arten an sichtbaren Merkmalen.",
+        "caption": "Welche winzigen Lebewesen schweben im Wasser?"
+      }
+    ],
+    "mark": {
+      "question": "Welche Organismen wurzeln typischerweise im Teichboden?",
+      "right": [
+        "Schilf",
+        "Seerose"
+      ],
+      "wrong": [
+        "frei schwebende Alge",
+        "Hecht"
+      ],
+      "hint": "Verfolge den Weg bis zur Wurzel."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Welche Pflanze wächst ganz untergetaucht?",
+        "answer": "Wasserpest",
+        "wrong": [
+          "Schilf",
+          "Weide am Ufer"
+        ],
+        "tip": "Suche die Tauchblattzone.",
+        "explain": "Suche die Tauchblattzone."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne vom Land Richtung tiefes Wasser.",
+        "parts": [
+          "Ufer mit Schilf",
+          "Schwimmblattzone",
+          "offenes Freiwasser"
+        ],
+        "tip": "Beginne bei den Halmen.",
+        "explain": "Ufer mit Schilf → Schwimmblattzone → offenes Freiwasser"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Wo liegt der Schlamm?",
+        "answer": "Bodenzone",
+        "wrong": [
+          "oben",
+          "am Ufer"
+        ],
+        "tip": "Denke an absinkende Reste.",
+        "explain": "Denke an absinkende Reste."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Pflanze wurzelt im Boden und trägt breite Blätter auf der Oberfläche. Was passt?",
+        "answer": "Seerose",
+        "wrong": [
+          "Alge",
+          "vollständig untergetauchte Wasserpest"
+        ],
+        "tip": "Beide Merkmale müssen stimmen.",
+        "explain": "Die Seerose wurzelt unten und trägt ihre Schwimmblätter an der Oberfläche."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Schlüssel verlangt die Blattform, du siehst nur den Stängel. Was ist sinnvoll?",
+        "answer": "Blätter beobachten, dann entscheiden",
+        "wrong": [
+          "zufällig wählen",
+          "nur anhand der Temperatur entscheiden"
+        ],
+        "tip": "Nutze das tatsächlich geforderte Merkmal.",
+        "explain": "Ohne das gefragte Merkmal kannst du die Verzweigung nicht sicher wählen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-nahrungsnetz",
+    "hook": "Wer lebt im Teich von wem?",
+    "note": "Im Ökosystem wirken Lebewesen und Umwelt zusammen.",
+    "tip": "Wohin gelangen Nahrung und Energie?",
+    "panels": [
+      {
+        "art": "algae",
+        "detail": "sun",
+        "label": "Algen",
+        "ask": "Wer baut mit Licht Biomasse auf?",
+        "text": "Produzenten wie Grünalgen nutzen Licht. Licht und Temperatur sind unbelebte Faktoren des Ökosystems.",
+        "caption": "Algen nutzen Licht, um eigene Nahrung aufzubauen."
+      },
+      {
+        "art": "fish",
+        "detail": "algae",
+        "label": "Fische",
+        "ask": "Wer nimmt andere Lebewesen als Nahrung auf?",
+        "text": "Konsumenten fressen Pflanzen oder Tiere. Ein Kleinfisch kann Wasserflöhe fressen und selbst dem Hecht als Nahrung dienen.",
+        "caption": "Welches Tier vermittelt zwischen Alge und Fisch?"
+      },
+      {
+        "art": "decay",
+        "detail": "leaf",
+        "label": "Zersetzer",
+        "ask": "Wer baut tote Reste ab?",
+        "text": "Zersetzer bauen tote Reste ab. Frei werdende Mineralstoffe stehen Pflanzen wieder zur Verfügung. Mehrere Nahrungsketten bilden ein Netz.",
+        "caption": "Was geschieht mit einem abgestorbenen Blatt?"
+      }
+    ],
+    "mark": {
+      "question": "Was gehört zur Lebensgemeinschaft?",
+      "right": [
+        "Wasserfloh",
+        "Grünalge"
+      ],
+      "wrong": [
+        "Lichtstärke",
+        "Wassertemperatur"
+      ],
+      "hint": "Suche Lebewesen."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Welche Rolle hat eine grüne Wasserpflanze?",
+        "answer": "Produzent",
+        "wrong": [
+          "Konsument",
+          "Zersetzer"
+        ],
+        "tip": "Sie stellt Zucker her.",
+        "explain": "Sie stellt Zucker her."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne eine Nahrungskette.",
+        "parts": [
+          "Grünalge",
+          "Wasserfloh",
+          "Kleinfisch",
+          "Hecht"
+        ],
+        "tip": "Beginne bei der Photosynthese.",
+        "explain": "Grünalge → Wasserfloh → Kleinfisch → Hecht"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was nehmen Wurzeln aus zersetzten Resten auf?",
+        "answer": "Mineralstoffe",
+        "wrong": [
+          "Licht",
+          "fertige Eiweiße als Hauptnahrung"
+        ],
+        "tip": "Denke an den Stoffkreislauf.",
+        "explain": "Denke an den Stoffkreislauf."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Im Modell fressen weniger Kleinfische die Wasserflöhe. Was könnte zunächst folgen?",
+        "answer": "Mehr Wasserflöhe fressen mehr Algen.",
+        "wrong": [
+          "Wasserflöhe verschwinden mangels Fischbeute.",
+          "Algen jagen jetzt die Kleinfische."
+        ],
+        "tip": "Verfolge die Wirkung über zwei Beziehungen.",
+        "explain": "Weniger Fressfeinde lassen mehr Wasserflöhe überleben. Diese fressen mehr Algen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Dichte Beschattung mindert die Photosynthese. Warum kann das einem Räuber schaden?",
+        "answer": "Am Anfang der Kette entsteht weniger Nahrung.",
+        "wrong": [
+          "Er muss jetzt selbst Photosynthese betreiben.",
+          "Alle Wasserflöhe werden zu Produzenten."
+        ],
+        "tip": "Folge der Nahrung bis zur Beute des Räubers.",
+        "explain": "Weniger pflanzliche Nahrung kann über mehrere Stufen auch die Beute des Räubers verringern."
+      }
+    ]
+  },
+  {
+    "id": "bg6-gewaesser-schutz",
+    "hook": "Was geschieht nach einem Nährstoffschub im Teich?",
+    "note": "Gewässerschutz beginnt schon an Land.",
+    "tip": "Wer benötigt beim Abbau Sauerstoff?",
+    "panels": [
+      {
+        "art": "field",
+        "detail": "reeds",
+        "label": "Uferstreifen",
+        "ask": "Was kann Nährstoffe vor dem Teich zurückhalten?",
+        "text": "Regen kann Dünger ins Gewässer tragen. Ein bewachsener Randstreifen kann den Eintrag vermindern.",
+        "caption": "Ein bewachsener Rand hält einen Teil des Eintrags zurück."
+      },
+      {
+        "art": "algae",
+        "detail": "decay",
+        "label": "Algenblüte",
+        "ask": "Was nimmt bei Nährstoffüberschuss stark zu?",
+        "text": "Mehr Nährstoffe ermöglichen starkes Algenwachstum. Stirbt viel davon ab, fällt viel totes Material an.",
+        "caption": "Was geschieht, wenn viele Algen zugleich absterben?"
+      },
+      {
+        "art": "decay",
+        "detail": "water",
+        "label": "Abbau",
+        "ask": "Wo kann Sauerstoff knapp werden?",
+        "text": "Beim Abbau verbrauchen Zersetzer Sauerstoff. Fische können ersticken. Naturnahe Ufer bieten vielen Arten Schutz.",
+        "caption": "Beim Abbau sinkt der Sauerstoffgehalt im Wasser."
+      }
+    ],
+    "mark": {
+      "question": "Was schützt die Vielfalt am Gewässer?",
+      "right": [
+        "bewachsene Ufer erhalten",
+        "Düngereintrag begrenzen"
+      ],
+      "wrong": [
+        "Schilf vollständig entfernen",
+        "Abfälle ins Wasser werfen"
+      ],
+      "hint": "Was erhält Lebensräume und Wasserqualität?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was liefern Dünger im Übermaß?",
+        "answer": "Nährstoffe",
+        "wrong": [
+          "Licht",
+          "Wärme"
+        ],
+        "tip": "Was brauchen Algen zum Wachsen?",
+        "explain": "Was brauchen Algen zum Wachsen?"
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie gelangt Dünger vom Feld in den Bach?",
+        "parts": [
+          "starker Regen",
+          "Wasser fließt vom Feld",
+          "Eintrag ins Gewässer"
+        ],
+        "tip": "Folge dem Regenwasser.",
+        "explain": "starker Regen → Wasser fließt vom Feld → Eintrag ins Gewässer"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Wofür ist eine Fischtreppe da?",
+        "answer": "Hindernisse überwinden",
+        "wrong": [
+          "Wasser stärker düngen",
+          "Algen aus dem Wasser sieben"
+        ],
+        "tip": "Ein Wehr kann Wanderwege sperren.",
+        "explain": "Ein Wehr kann Wanderwege sperren."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Pumpe führt Sauerstoff zu, doch weiter fließt Dünger ein. Warum bleibt die Gefahr?",
+        "answer": "Neue Algenmassen können wieder absterben.",
+        "wrong": [
+          "Neue Nährstoffe fehlen nun.",
+          "Die Pumpe entfernt sämtliche Nährstoffe aus dem Teich."
+        ],
+        "tip": "Unterscheide Ursache und kurzfristige Hilfe.",
+        "explain": "Neue Nährstoffe fördern weiteres Algenwachstum. Beim Abbau wird wieder Sauerstoff verbraucht."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Ufer soll zugänglich bleiben und Brutplätze schützen. Welcher Plan vereint beides?",
+        "answer": "kleiner Steg neben einer geschützten Schilfzone",
+        "wrong": [
+          "gesamtes Schilf für einen breiten Weg roden",
+          "Ufer vollständig und dauerhaft absperren"
+        ],
+        "tip": "Beachte Zugang und ungestörte Rückzugsräume.",
+        "explain": "Der Steg bündelt den Zugang und lässt daneben Platz für ungestörte Brutplätze."
+      }
+    ]
+  }
+]

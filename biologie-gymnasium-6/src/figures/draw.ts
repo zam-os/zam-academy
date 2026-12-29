@@ -88,7 +88,7 @@ export function svg(
   body: string,
 ): string {
   // Narrow maps would otherwise grow to the full column with huge labels.
-  return `<svg class="figure-svg" viewBox="0 0 ${width} ${height}" style="max-width:${Math.round(width * 1.35)}px" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+  return `<svg class="figure-svg" viewBox="0 0 ${width} ${height}" style="min-width:${Math.ceil(width * 1.3)}px;max-width:${Math.ceil(width * 1.6)}px" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
 }
 
 /** A rounded panel for scenes that compare two or more parts. */
@@ -164,7 +164,7 @@ export function chain(
           i < steps.length - 1
             ? col < perRow - 1
               ? arrow(x + w + 3, y + h / 2, x + w + gap - 3, y + h / 2)
-              : arrow(x + w / 2, y + h + 2, x + w / 2, y + h + 20)
+              : `<path d="M${x+w/2} ${y+h}v10H${8+w/2}" stroke="var(--f-ink)" fill="none" stroke-width="2"/>${arrow(8+w/2,y+h+10,8+w/2,y+h+21)}`
             : "";
         return `${panel(x, y, w, h, "panel-bg")}<rect x="${f1(x)}" y="${f1(y)}" width="8" height="${f1(h)}" rx="4" fill="${step.colour}"/>${label(x + 16, y + 20, `${step.icon ? `${step.icon} ` : ""}${step.head}`, "lbl small strong", "start")}${labels(x + 16, y + 38, step.body, "lbl tiny", "start", 15)}${next}`;
       })

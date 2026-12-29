@@ -1,0 +1,426 @@
+[
+  {
+    "id": "bg6-schwimmen",
+    "hook": "Wie spart ein Fisch beim Schwimmen Kraft?",
+    "note": "Körperform, Flossen und Auftrieb wirken zusammen.",
+    "tip": "Denke an das Halten einer Tiefe.",
+    "panels": [
+      {
+        "art": "fish",
+        "detail": "water",
+        "label": "Körperform",
+        "ask": "Was gleitet mit geringem Widerstand durchs Wasser?",
+        "text": "Die Spindelform lässt Wasser gut vorbeiströmen. Glatt anliegende Schuppen und Schleim unterstützen das Gleiten.",
+        "caption": "Das Wasser strömt am schlanken Körper entlang."
+      },
+      {
+        "art": "tail",
+        "detail": "fish",
+        "label": "Schwanzflosse",
+        "ask": "Was erzeugt beim Vorwärtsschwimmen Schub?",
+        "text": "Seitliche Schläge treiben den Fisch an. Andere Flossen stabilisieren den Körper oder steuern.",
+        "caption": "Die Flosse drückt Wasser nach hinten."
+      },
+      {
+        "art": "bladder",
+        "detail": "fish",
+        "label": "Schwimmblase",
+        "ask": "Was hilft beim Schweben?",
+        "text": "Viele Knochenfische passen mit einer gasgefüllten Blase ihren Auftrieb an. So halten sie die Tiefe mit wenig Muskelarbeit.",
+        "caption": "Wie kann ein Fisch in einer Tiefe schweben?"
+      }
+    ],
+    "mark": {
+      "question": "Was verringert den Wasserwiderstand?",
+      "right": [
+        "glatte Oberfläche",
+        "spindelförmiger Körper"
+      ],
+      "wrong": [
+        "breite Platte quer zur Strömung",
+        "stark abstehende Schuppen"
+      ],
+      "hint": "Wo strömt Wasser leicht vorbei?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was stabilisiert den Fisch gegen seitliches Kippen?",
+        "answer": "Rückenflosse",
+        "wrong": [
+          "Kiemendeckel",
+          "Seitenlinienorgan"
+        ],
+        "tip": "Denke an eine senkrechte Fläche.",
+        "explain": "Denke an eine senkrechte Fläche."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie beschleunigt ein Fisch vorwärts?",
+        "parts": [
+          "Muskeln arbeiten",
+          "Schwanz drückt Wasser zurück",
+          "Fisch erhält Schub"
+        ],
+        "tip": "Beginne bei den Muskeln.",
+        "explain": "Muskeln arbeiten → Schwanz drückt Wasser zurück → Fisch erhält Schub"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welche Flossen helfen beim Steuern?",
+        "answer": "Brustflossen",
+        "wrong": [
+          "Schuppen",
+          "Schuppen am Rücken"
+        ],
+        "tip": "Suche die seitlichen Flossen.",
+        "explain": "Suche die seitlichen Flossen."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Zwei gleich schwere Modelle werden gleich schnell gezogen. Für A brauchst du mehr Kraft. Was folgt?",
+        "answer": "A hat mehr Wasserwiderstand.",
+        "wrong": [
+          "B hat einen höheren Widerstand.",
+          "A und B bremsen gleich."
+        ],
+        "tip": "Die Zugkraft gleicht die Bremswirkung aus.",
+        "explain": "Bei gleichem Tempo zeigt der höhere Kraftbedarf den größeren Widerstand."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Fisch steht im schnellen Bach über demselben Stein. Wie ist das möglich?",
+        "answer": "Er schwimmt gegen die Strömung.",
+        "wrong": [
+          "Er treibt passiv mit.",
+          "Die Schwimmblase liefert waagrechten Schub."
+        ],
+        "tip": "Beachte die Bewegung des Wassers relativ zum Stein.",
+        "explain": "Bei gleicher Geschwindigkeit in Gegenrichtung gleichen sich beide Bewegungen aus."
+      }
+    ]
+  },
+  {
+    "id": "bg6-fliegen",
+    "hook": "Wie kommt ein Vogel ohne schwere Flügel nach oben?",
+    "note": "Leichtbau spart Masse, breite Flächen tragen.",
+    "tip": "Achte auf den Aufwind.",
+    "panels": [
+      {
+        "art": "bone",
+        "detail": "feather",
+        "label": "Röhrenknochen",
+        "ask": "Was ist innen verstrebt?",
+        "text": "Viele Vogelknochen sind hohl und innen abgestützt. Ein zahnloser Hornschnabel spart ebenfalls Gewicht.",
+        "caption": "Ein leichter Knochen ist innen abgestützt."
+      },
+      {
+        "art": "feather",
+        "detail": "wing",
+        "label": "Schwungfeder",
+        "ask": "Was bildet eine geschlossene Tragfläche?",
+        "text": "Feine Äste greifen ineinander. Die Federn bilden eine Fläche. Kräftige Flugmuskeln setzen am Brustbeinkamm an.",
+        "caption": "Viele Federn bilden zusammen eine Tragfläche."
+      },
+      {
+        "art": "hawk",
+        "detail": "sun",
+        "label": "Greifvogel",
+        "ask": "Wer nutzt aufsteigende Warmluft?",
+        "text": "Beim Ruderflug schlagen die Flügel. Beim Gleiten sinkt der Vogel in ruhiger Luft. Im Aufwind kann er segelnd steigen.",
+        "caption": "Warme Luft steigt auf. Kann der Vogel sie nutzen?"
+      }
+    ],
+    "mark": {
+      "question": "Was gehört zum Leichtbau?",
+      "right": [
+        "hohle Röhrenknochen",
+        "zahnloser Schnabel"
+      ],
+      "wrong": [
+        "massive Knochenfüllung",
+        "schwerer Kiefer mit Zähnen"
+      ],
+      "hint": "Suche tragfähige und leichte Bauteile."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wo setzen kräftige Flugmuskeln an?",
+        "answer": "Brustbeinkamm",
+        "wrong": [
+          "Fußkralle",
+          "Fahne der Schwungfeder"
+        ],
+        "tip": "Suche eine feste Ansatzstelle.",
+        "explain": "Suche eine feste Ansatzstelle."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Was geschieht beim Ruderflug?",
+        "parts": [
+          "Muskeln ziehen sich zusammen",
+          "Flügel schlagen",
+          "Luft wird abwärts gedrückt"
+        ],
+        "tip": "Was bewegt den Flügel?",
+        "explain": "Muskeln ziehen sich zusammen → Flügel schlagen → Luft wird abwärts gedrückt"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was haben Pinguin und Bussard gemeinsam?",
+        "answer": "Federn",
+        "wrong": [
+          "Segelflug",
+          "Rüttelflug"
+        ],
+        "tip": "Suche ein Vogelmerkmal.",
+        "explain": "Suche ein Vogelmerkmal."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Vogel verliert ohne Flügelschlag in ruhiger Luft Höhe. Welche Beobachtung würde stattdessen für Ruderflug sprechen?",
+        "answer": "regelmäßiger Flügelschlag",
+        "wrong": [
+          "starre Flügel",
+          "gleitendes Sinken"
+        ],
+        "tip": "Achte auf aktive Muskelarbeit.",
+        "explain": "Beim Ruderflug bewegt der Vogel die Flügel aktiv auf und ab."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Papierrohr knickt leicht ein. Welcher Umbau folgt dem Vogelknochen bei wenig Mehrgewicht?",
+        "answer": "dünne Querstreben einbauen",
+        "wrong": [
+          "massiv ausfüllen",
+          "alle Wände noch dünner schneiden"
+        ],
+        "tip": "Stütze die hohlen Wände von innen.",
+        "explain": "Streben stützen die Wand des hohlen Rohrs mit wenig Material."
+      }
+    ]
+  },
+  {
+    "id": "bg6-laufen-graben-klettern",
+    "hook": "Welche Spur hinterlässt ein Fuß?",
+    "note": "Die Auflagefläche verrät die Fußhaltung.",
+    "tip": "Suche den Huf.",
+    "panels": [
+      {
+        "art": "sole",
+        "detail": "bear",
+        "label": "Sohle",
+        "ask": "Wo berührt auch die Ferse den Boden?",
+        "text": "Der Bär setzt als Sohlengänger die ganze Sohle auf. Das gibt eine breite Stütze.",
+        "caption": "Der Bär setzt auch die Ferse auf."
+      },
+      {
+        "art": "paw",
+        "detail": "dog",
+        "label": "Pfote",
+        "ask": "Wo tragen nur die Zehen das Gewicht?",
+        "text": "Der Hund ist Zehengänger. Seine Ferse liegt über dem Boden. Lange Laufbeine erlauben weite Schritte.",
+        "caption": "Wo liegt beim Hund die Ferse?"
+      },
+      {
+        "art": "hoof",
+        "detail": "horse",
+        "label": "Huf",
+        "ask": "Wo trägt die äußerste Zehenspitze?",
+        "text": "Das Pferd stützt sich auf eine Zehenspitze mit Huf. Andere Lebensweisen verlangen andere Werkzeuge, etwa Grabschaufeln beim Maulwurf.",
+        "caption": "Das Pferd läuft auf der Spitze einer Zehe."
+      }
+    ],
+    "mark": {
+      "question": "Was unterstützt das Graben beim Maulwurf?",
+      "right": [
+        "breite Vorderpfoten",
+        "kräftige Krallen"
+      ],
+      "wrong": [
+        "schmale Hufe",
+        "Schwimmhäute allein"
+      ],
+      "hint": "Was kann Erde lösen und wegschieben?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was setzt der Bär auf?",
+        "answer": "ganze Sohle",
+        "wrong": [
+          "nur Zehen",
+          "nur Ferse"
+        ],
+        "tip": "Denk an deinen Fuß im Stand.",
+        "explain": "Denk an deinen Fuß im Stand."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne nach zunehmend angehobener Ferse.",
+        "parts": [
+          "Bär",
+          "Hund",
+          "Pferd"
+        ],
+        "tip": "Beginne bei der ganzen Sohle.",
+        "explain": "Bär → Hund → Pferd"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was hilft beim Festhalten an Baumrinde?",
+        "answer": "gebogene Krallen",
+        "wrong": [
+          "glatte Flossen",
+          "breite Mahlzähne"
+        ],
+        "tip": "Was findet Halt an Unebenheiten?",
+        "explain": "Was findet Halt an Unebenheiten?"
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Abdruck zeigt Zehenballen und einen großen Mittelballen, keine Ferse und keinen Huf. Was passt?",
+        "answer": "Hundepfote",
+        "wrong": [
+          "Bärensohle",
+          "Pferdehuf"
+        ],
+        "tip": "Kombiniere fehlende Ferse und einzelne Ballen.",
+        "explain": "Ein Zehengänger wie der Hund setzt die Ferse beim Gehen nicht auf."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Tier lebt in engen Erdgängen. Welcher Bau passt besser als lange Laufbeine?",
+        "answer": "kurze kräftige Grabbeine",
+        "wrong": [
+          "lange Laufbeine",
+          "breite Flügel"
+        ],
+        "tip": "Beachte Platz und Kraftbedarf im Boden.",
+        "explain": "Kräftige kurze Vorderbeine passen in enge Gänge und schieben Erde weg."
+      }
+    ]
+  },
+  {
+    "id": "bg6-bionik-tiere",
+    "hook": "Wie hilft ein Tier beim Entwerfen eines Fahrzeugs?",
+    "note": "Übertrage das Wirkprinzip auf ein technisches Problem.",
+    "tip": "Was geschieht beim Auftreten und Abstoßen?",
+    "panels": [
+      {
+        "art": "dolphin",
+        "detail": "water",
+        "label": "Delfin",
+        "ask": "Wer gibt eine Idee für einen Schiffsrumpf?",
+        "text": "Delfin und Pinguin gehören verschiedenen Klassen an. Ihre stromlinienförmigen Körper verringern den Widerstand im Wasser.",
+        "caption": "Woran erinnert dich der Körper im Wasser?"
+      },
+      {
+        "art": "wing",
+        "detail": "hawk",
+        "label": "Flügel",
+        "ask": "Was dient einer Tragfläche als Vorbild?",
+        "text": "Form und Anstellung eines Vogelflügels helfen, Luft nach unten zu lenken. Dabei entsteht Auftrieb.",
+        "caption": "Vergleiche die Tragfläche mit einem Vogelflügel."
+      },
+      {
+        "art": "spring",
+        "detail": "paw",
+        "label": "Federbein",
+        "ask": "Was gibt beim Abstoßen Energie zurück?",
+        "text": "Sehnen schneller Läufer speichern elastische Energie. Ein gebogener Prothesenfuß kann ähnlich federn.",
+        "caption": "Beim Auftreten wird die Feder zusammengedrückt."
+      }
+    ],
+    "mark": {
+      "question": "Was hilft beim Entwurf eines widerstandsarmen Unterwasserkörpers?",
+      "right": [
+        "Delfinform",
+        "Pinguinform"
+      ],
+      "wrong": [
+        "breite Bremsklappe",
+        "große Fläche quer zur Strömung"
+      ],
+      "hint": "Betrachte den Wasserstrom."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was soll eine Tragfläche erzeugen?",
+        "answer": "Auftrieb",
+        "wrong": [
+          "Wärme",
+          "Speicherwärme"
+        ],
+        "tip": "Welche Kraft trägt das Flugzeug?",
+        "explain": "Welche Kraft trägt das Flugzeug?"
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie arbeitet eine elastische Feder?",
+        "parts": [
+          "belasten",
+          "verformen",
+          "entlasten und zurückfedern"
+        ],
+        "tip": "Die Form ändert sich unter Last.",
+        "explain": "belasten → verformen → entlasten und zurückfedern"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welches Vorbild hat eine fein gerillte Schwimmoberfläche?",
+        "answer": "Haihaut",
+        "wrong": [
+          "Fell",
+          "Hufe"
+        ],
+        "tip": "Suche ein Muster auf der Haut eines Fisches.",
+        "explain": "Suche ein Muster auf der Haut eines Fisches."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Pinguin und Delfin sehen sich im Wasser ähnlich. Was erklärt das am besten?",
+        "answer": "ähnliche Anforderungen beim Schwimmen",
+        "wrong": [
+          "Zugehörigkeit zur gleichen Klasse der Fische",
+          "gleiche Fortpflanzung durch Eier"
+        ],
+        "tip": "Form und Wirbeltierklasse sind verschiedene Kriterien.",
+        "explain": "Die stromlinienförmige Gestalt erleichtert beiden das Schwimmen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Bootsmodell wird schneller gezogen als ein anderes. Was fehlt zum Vergleich des Widerstands der Formen?",
+        "answer": "gleiche Geschwindigkeit",
+        "wrong": [
+          "andere Wasserart",
+          "unterschiedliche Eintauchtiefen"
+        ],
+        "tip": "Ändere nur die Form.",
+        "explain": "Auch das Tempo verändert den Wasserwiderstand. Halte es gleich."
+      }
+    ]
+  }
+]

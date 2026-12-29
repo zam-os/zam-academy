@@ -12,6 +12,7 @@ import {
   confirmWriting,
   freshProgress,
   isComplete,
+  parseProgress,
   recordQuizAnswer,
   recordWorkshopAnswer,
   updateDraft,
@@ -311,7 +312,10 @@ describe("ZAM cell and public contract", () => {
     updateDraft(p, id, 1, LESSONS[0].tasks[1].model);
     expect(isComplete(p, id)).toBe(false);
     expect(confirmWriting(p, id, 1, LESSONS[0].tasks[1].model)).toBe(true);
-    expect(isComplete(p, id)).toBe(true);
-    expect(completion(p)).toMatchObject({ completed: 1, total: 44 });
+    // Reconstruct the shape that the two-level release actually persisted.
+    const { goals, solved, earlier, ...legacy } = p;
+    const migrated = parseProgress(JSON.stringify(legacy));
+    expect(isComplete(migrated, id)).toBe(true);
+    expect(completion(migrated)).toMatchObject({ completed: 1, total: 44 });
   });
 });

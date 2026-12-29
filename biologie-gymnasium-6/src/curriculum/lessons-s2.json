@@ -22,7 +22,7 @@
       "answer": "Es versorgt den Keimling mit Nährstoffen, bis er selbst Zucker bilden kann.",
       "wrong": [
         "Es schützt den Samen vor dem Austrocknen.",
-        "Es lockt Tiere an, die den Samen verbreiten."
+        "Es bleibt beim Keimen ungenutzt und schützt den Samen nur vor dem Austrocknen."
       ],
       "explanation": "Das Nährgewebe ist der Vorrat des Keimlings. Den Schutz übernimmt die Samenschale, Tiere lockt das Fruchtfleisch der Frucht an."
     },
@@ -125,9 +125,9 @@
       "answer": "Vögel tragen die Samen gezielter fort, obwohl das Fruchtfleisch die Pflanze viel kostet.",
       "wrong": [
         "Die Kirsche kann dadurch viel mehr Samen bilden als der Löwenzahn.",
-        "Lockfrüchte brauchen keine Tiere zur Ausbreitung."
+        "Die reife Frucht fliegt mit ihrem schweren Kern weiter im Wind als ein leichter Schirm."
       ],
-      "explanation": "Fruchtfleisch ist teuer, deshalb bildet ein Kirschbaum weniger Samen als ein Löwenzahn Schirmchen. Dafür bringen Vögel die Samen oft an günstige Stellen."
+      "explanation": "Fruchtfleisch kostet Baustoffe und Energie. Dafür können Vögel die Samen zu geeigneten Wuchsorten bringen."
     },
     "workshop": {
       "kind": "classify",
@@ -228,9 +228,9 @@
       "answer": "Viele kleine Haken greifen in Schlaufen oder Haare und halten so fest.",
       "wrong": [
         "Ein klebriger Saft verbindet die beiden Seiten.",
-        "Ein drehender Flügel bremst den Fall."
+        "Wie beim Ahornflügel hält strömende Luft die beiden Teile zusammen."
       ],
-      "explanation": "Die Klettfrucht hat elastische Haken, die sich in Fell verhaken. Beim Klettverschluss greifen Kunststoffhaken in Schlaufen. Der drehende Flügel ist das Prinzip der Ahornfrucht."
+      "explanation": "Haken greifen beim Klettverschluss in Schlaufen, bei der Klette ins Fell."
     },
     "workshop": {
       "kind": "classify",
@@ -330,7 +330,7 @@
       "answer": "Sie haben dieselben Erbanlagen wie die Mutterpflanze.",
       "wrong": [
         "Sie sind durch Bestäubung entstanden.",
-        "Sie haben Erbanlagen von zwei verschiedenen Eltern."
+        "Sie erben ihre Merkmale vom Pollen einer zweiten Pflanze."
       ],
       "explanation": "Ausläufer sind ungeschlechtliche Fortpflanzung: Ohne Befruchtung entstehen erbgleiche Tochterpflanzen. Erbanlagen von zwei Eltern gibt es nur bei Samen."
     },

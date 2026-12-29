@@ -29,3 +29,10 @@ export const SOURCES: Source[] = outline.sources;
 export const CURRICULUM_URL = SOURCES[0].url;
 export const findLesson = (id: string) =>
   LESSONS.find((lesson) => lesson.id === id);
+
+/** The original titles identify the published atoms. Use precise headings in the app. */
+export function heading(lesson: Lesson): string {
+ if (lesson.id === "bg6-photosynthese") return "Photosynthese mit Lichtenergie";
+ if (lesson.id === "bg6-bedeutung-photosynthese") return "Wovon wir durch Photosynthese leben";
+ return lesson.title;
+}

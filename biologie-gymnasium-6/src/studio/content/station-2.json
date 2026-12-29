@@ -1,0 +1,532 @@
+[
+  {
+    "id": "bg6-samen-frucht",
+    "hook": "Was verbirgt sich in einer Bohne?",
+    "note": "Die Frucht trägt Samen mit einer jungen Pflanze.",
+    "tip": "Was braucht der Keimling vor dem ersten grünen Blatt?",
+    "panels": [
+      {
+        "art": "cherry",
+        "detail": "seed",
+        "label": "Frucht",
+        "ask": "Was entsteht aus dem Fruchtknoten?",
+        "text": "Nach der Befruchtung entsteht aus dem Fruchtknoten die Frucht, aus der Samenanlage ein Samen.",
+        "caption": "Öffne den Stein gedanklich. Was liegt darin?"
+      },
+      {
+        "art": "seed",
+        "detail": "embryo",
+        "label": "Samenschale",
+        "ask": "Was bildet die äußere Grenze des Samens?",
+        "text": "Die Schale schützt. Bei der Bohne liegen die Nährstoffvorräte in den beiden dicken Keimblättern.",
+        "caption": "Die feste Hülle schützt eine kleine Pflanze."
+      },
+      {
+        "art": "embryo",
+        "detail": "sprout",
+        "label": "Embryo",
+        "ask": "Woraus wächst die junge Pflanze?",
+        "text": "Im Samen stecken schon Keimwurzel, Keimstängel und Keimknospe. Sie gehören zum Embryo.",
+        "caption": "Erkennst du schon einen Ansatz der Wurzel?"
+      }
+    ],
+    "mark": {
+      "question": "Was gehört zum Pflanzenembryo?",
+      "right": [
+        "Keimknospe",
+        "Keimwurzel"
+      ],
+      "wrong": [
+        "Fruchtwand",
+        "äußere Samenschale"
+      ],
+      "hint": "Suche die Teile der jungen Pflanze."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Woraus entsteht ein Samen?",
+        "answer": "Samenanlage",
+        "wrong": [
+          "Blütenblatt",
+          "Staubbeutel"
+        ],
+        "tip": "Sie liegt im Fruchtknoten.",
+        "explain": "Sie liegt im Fruchtknoten."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Ordne zeitlich.",
+        "parts": [
+          "Bestäubung",
+          "Befruchtung",
+          "Fruchtreife"
+        ],
+        "tip": "Erst gelangt Pollen auf die Narbe.",
+        "explain": "Bestäubung → Befruchtung → Fruchtreife"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Welche Hülle schützt den Embryo direkt im Bohnensamen?",
+        "answer": "Samenschale",
+        "wrong": [
+          "Hülse",
+          "Haut des Laubblatts"
+        ],
+        "tip": "Denke an die einzelne Bohne.",
+        "explain": "Denke an die einzelne Bohne."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Tomate enthält viele Samen. Was war schon im Fruchtknoten mehrfach vorhanden?",
+        "answer": "Samenanlagen",
+        "wrong": [
+          "Kronen",
+          "je ein Kelch pro Samen"
+        ],
+        "tip": "Ein Fruchtknoten kann viele Anlagen enthalten.",
+        "explain": "Aus jeder befruchteten Samenanlage kann ein Samen entstehen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Im Bohnenkeimling schrumpfen die dicken Keimblätter. Gleichzeitig wächst die Wurzel. Was erklärt beides?",
+        "answer": "Vorräte werden verbraucht.",
+        "wrong": [
+          "Die Schale bildet mehr Zucker.",
+          "Der Vorrat nimmt zu."
+        ],
+        "tip": "Wo lagerten die Nährstoffe vor der Keimung?",
+        "explain": "Der Keimling nutzt zunächst Stoffe aus seinen Keimblättern."
+      }
+    ]
+  },
+  {
+    "id": "bg6-ausbreitung",
+    "hook": "Wie reist eine Frucht ohne Beine?",
+    "note": "Ausbreitung verringert Konkurrenz mit der Mutterpflanze.",
+    "tip": "Wer trägt den Kern nach dem Fressen?",
+    "panels": [
+      {
+        "art": "parachute",
+        "detail": "seed",
+        "label": "Schirmchen",
+        "ask": "Was lässt sich vom Wind tragen?",
+        "text": "Viele leichte Löwenzahnfrüchte kosten einzeln wenig. Der Wind verteilt sie weit, doch viele landen ungünstig.",
+        "caption": "Die Luft trägt den Schirm mit seiner Last."
+      },
+      {
+        "art": "burr",
+        "detail": "hare",
+        "label": "Klette",
+        "ask": "Was reist außen am Tier mit?",
+        "text": "Haken haften im Fell. So trägt ein Tier die Frucht weiter, ohne sie zu fressen.",
+        "caption": "Die kleinen Haken verfangen sich im Fell."
+      },
+      {
+        "art": "cherry",
+        "detail": "bird",
+        "label": "Kirsche",
+        "ask": "Was lockt mit saftigem Fruchtfleisch?",
+        "text": "Fruchtfleisch kostet Baustoffe. Vögel können Kerne an neue Orte tragen. Auch vergessene Vorräte wie Nüsse dienen der Ausbreitung.",
+        "caption": "Ein Vogel frisst die Frucht. Wohin gelangt der Kern?"
+      }
+    ],
+    "mark": {
+      "question": "Welche zwei Früchte nutzt der Wind besonders gut?",
+      "right": [
+        "Ahorn mit Flügel",
+        "Löwenzahn mit Schirm"
+      ],
+      "wrong": [
+        "saftige Kirsche",
+        "schwere Eichel"
+      ],
+      "hint": "Welche Teile bremsen den Fall?"
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Wie haftet eine Klette am Reh?",
+        "answer": "mit Haken",
+        "wrong": [
+          "mit Saft",
+          "mit Kleber"
+        ],
+        "tip": "Betrachte die Fruchtoberfläche.",
+        "explain": "Betrachte die Fruchtoberfläche."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie entsteht aus einem Vorrat ein Baum?",
+        "parts": [
+          "Nuss versteckt",
+          "Versteck vergessen",
+          "Nuss keimt"
+        ],
+        "tip": "Ein Tier legt zuerst einen Vorrat an.",
+        "explain": "Nuss versteckt → Versteck vergessen → Nuss keimt"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was wird mit Abstand zur Mutterpflanze oft geringer?",
+        "answer": "Konkurrenz um Licht",
+        "wrong": [
+          "Schalenmasse",
+          "Bedarf an Mineralstoffen"
+        ],
+        "tip": "Beide Pflanzen brauchen Platz.",
+        "explain": "Beide Pflanzen brauchen Platz."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Die Wiese wird vor der Fruchtreife gemäht. Warum kommen trotz starken Winds weniger Löwenzahnfrüchte an?",
+        "answer": "Reife Flugfrüchte fehlen.",
+        "wrong": [
+          "Die Schirme werden beim Mähen größer.",
+          "Samen werden schwerer."
+        ],
+        "tip": "Transport setzt eine fertige Ausbreitungseinheit voraus.",
+        "explain": "Ohne reife Früchte kann der Wind kaum etwas forttragen."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Ein Tier zerbeißt jeden Kern. Was bedeutet das für eine Lockfrucht?",
+        "answer": "Der Embryo geht verloren.",
+        "wrong": [
+          "Neue Samen entstehen.",
+          "Der zerkleinerte Kern keimt zuverlässiger."
+        ],
+        "tip": "Entscheidend ist der Zustand des Samens nach dem Fressen.",
+        "explain": "Ein zerstörter Pflanzenkeim kann nicht mehr keimen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-bionik-pflanzen",
+    "hook": "Welche Pflanze steckt hinter einer Erfindung?",
+    "note": "Bionik überträgt eine Funktion in die Technik.",
+    "tip": "Sieh dir die Oberfläche der Klette an.",
+    "panels": [
+      {
+        "art": "maple",
+        "detail": "wing",
+        "label": "Ahorn",
+        "ask": "Wer liefert eine Idee für Rotoren?",
+        "text": "Der Flügel dreht sich beim Fall und bremst ihn. Ein angetriebener Rotor nutzt ebenfalls drehende Flügel.",
+        "caption": "Beobachte den Flügel beim Fallen."
+      },
+      {
+        "art": "burr",
+        "detail": "loop",
+        "label": "Klette",
+        "ask": "Was hält im Tierfell?",
+        "text": "Kleine Haken greifen in Haare. Beim Klettverschluss greifen Haken in Schlaufen und lassen sich wieder lösen.",
+        "caption": "Greift ein Haken in eine Schlaufe, hält er fest."
+      },
+      {
+        "art": "lotus",
+        "detail": "drop",
+        "label": "Lotus",
+        "ask": "Wo perlen Tropfen ab?",
+        "text": "Auf einer fein strukturierten, wasserabweisenden Oberfläche rollen Tropfen ab und können Schmutz mitnehmen.",
+        "caption": "Was nimmt der abrollende Tropfen mit?"
+      }
+    ],
+    "mark": {
+      "question": "Welche Ideen übertragen eine Funktion?",
+      "right": [
+        "Farbe mit Abperleffekt",
+        "drehende Flügel als Fallbremse"
+      ],
+      "wrong": [
+        "Blattmuster auf Papier",
+        "grüne Verpackung"
+      ],
+      "hint": "Eine ähnliche Farbe oder Form allein genügt nicht."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was nimmt ein rollender Tropfen am Lotusblatt mit?",
+        "answer": "lockeren Schmutz",
+        "wrong": [
+          "den ganzen Blattstiel",
+          "die Blattadern"
+        ],
+        "tip": "Denke an die Selbstreinigung.",
+        "explain": "Denke an die Selbstreinigung."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie entsteht eine bionische Idee?",
+        "parts": [
+          "Vorbild beobachten",
+          "Prinzip erklären",
+          "technisch erproben"
+        ],
+        "tip": "Verstehe zuerst die Funktion.",
+        "explain": "Vorbild beobachten → Prinzip erklären → technisch erproben"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was treibt den Rotor eines Hubschraubers im normalen Steigflug an?",
+        "answer": "Motor",
+        "wrong": [
+          "Fahrtwind allein",
+          "Schwerkraft"
+        ],
+        "tip": "Woher kommt die Energie?",
+        "explain": "Woher kommt die Energie?"
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Ein Modell dreht sich, fällt aber schneller als ein gleich schweres Vergleichsstück. Welche Behauptung bleibt unbelegt?",
+        "answer": "Das Drehen bremst hier den Fall.",
+        "wrong": [
+          "Das Modell kann sich drehen.",
+          "Beide Stücke haben gleiche Masse."
+        ],
+        "tip": "Vergleiche die Fallzeiten.",
+        "explain": "Das drehende Modell war schneller am Boden. Ein Bremsvorteil ist damit nicht gezeigt."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Zwei Stoffe weisen Wasser ab. Nur auf A rollen Tropfen mit Staub ab. Welche Prüfung zeigt den Lotusnutzen?",
+        "answer": "Reststaub nach gleichem Regen",
+        "wrong": [
+          "Farbton der Stoffe",
+          "Stoffgewicht vor dem Bestäuben"
+        ],
+        "tip": "Gesucht ist die Reinigung durch Tropfen.",
+        "explain": "Weniger Staub nach demselben Regen zeigt die bessere Selbstreinigung."
+      }
+    ]
+  },
+  {
+    "id": "bg6-ungeschlechtlich",
+    "hook": "Wie besiedelt eine Erdbeere das Beet?",
+    "note": "Samen und Ausläufer bieten verschiedene Vorteile.",
+    "tip": "Entsteht dabei eine befruchtete Eizelle?",
+    "panels": [
+      {
+        "art": "runner",
+        "detail": "roots",
+        "label": "Ausläufer",
+        "ask": "Wo bleibt die Tochter zuerst verbunden?",
+        "text": "Ausläufer bilden schnell neue Pflanzen in der Nähe. Sie brauchen keinen Partner. Die Tochter besitzt in der Regel dieselben Erbanlagen.",
+        "caption": "Ein Trieb wächst am Boden und schlägt Wurzeln."
+      },
+      {
+        "art": "potato",
+        "detail": "sprout",
+        "label": "Knolle",
+        "ask": "Wo treibt eine Kartoffelpflanze aus?",
+        "text": "Auch Knollen und Stecklinge ermöglichen ungeschlechtliche Vermehrung. Erbgleiche Pflanzen können dieselbe Schwäche teilen.",
+        "caption": "Aus den Augen der Kartoffel treiben Sprosse."
+      },
+      {
+        "art": "flower",
+        "detail": "seed",
+        "label": "Blüte",
+        "ask": "Wo beginnt der Weg zum Samen?",
+        "text": "Geschlechtliche Fortpflanzung kostet mehr Aufwand. Sie mischt Erbanlagen neu. Samen können weit reisen und ungünstige Zeiten überdauern.",
+        "caption": "Was ändert sich, wenn ein Samen entsteht?"
+      }
+    ],
+    "mark": {
+      "question": "Was kann ohne Befruchtung eine neue Pflanze bilden?",
+      "right": [
+        "Steckling",
+        "Ausläufer"
+      ],
+      "wrong": [
+        "einzelnes Pollenkorn einer Erdbeere",
+        "abgefallenes Kronblatt der Kirsche"
+      ],
+      "hint": "Suche Teile, die selbst weiterwachsen."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was begünstigt weite Ausbreitung?",
+        "answer": "flugfähige Früchte",
+        "wrong": [
+          "kurze Triebe",
+          "Knollen an der Mutterpflanze"
+        ],
+        "tip": "Was kann Wind forttragen?",
+        "explain": "Was kann Wind forttragen?"
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie entsteht eine selbständige Tochter am Ausläufer?",
+        "parts": [
+          "Seitentrieb wächst",
+          "Tochter bewurzelt sich",
+          "Verbindung stirbt ab"
+        ],
+        "tip": "Die Tochter braucht eigene Wurzeln.",
+        "explain": "Seitentrieb wächst → Tochter bewurzelt sich → Verbindung stirbt ab"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was fördert neue Merkmalskombinationen?",
+        "answer": "Befruchtung",
+        "wrong": [
+          "Abtrennen eines Ausläufers",
+          "Teilung"
+        ],
+        "tip": "Wann kommen Erbanlagen zusammen?",
+        "explain": "Wann kommen Erbanlagen zusammen?"
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Eine Gärtnerei will eine besondere Erdbeersorte sortenecht vermehren. Welche Strategie passt?",
+        "answer": "Ausläufer nutzen",
+        "wrong": [
+          "Samen aus Kreuzungen säen",
+          "fremd bestäuben"
+        ],
+        "tip": "Die Kombination soll erhalten bleiben.",
+        "explain": "Ausläufer geben die Erbanlagen der Mutterpflanze weiter."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Alle Pflanzen eines Bestands stammen von derselben Knolle. Warum könnte eine Krankheit viele treffen?",
+        "answer": "Sie teilen eine Anfälligkeit.",
+        "wrong": [
+          "Sie sind alle verschieden.",
+          "Ihre Blüten werden zu früh bestäubt."
+        ],
+        "tip": "Denke an die gemeinsame Herkunft.",
+        "explain": "Ähnliche Erbanlagen können viele Pflanzen für denselben Erreger anfällig machen."
+      }
+    ]
+  },
+  {
+    "id": "bg6-keimung",
+    "hook": "Was braucht die Bohne, bevor sie grün wird?",
+    "note": "Keimung und späteres Wachstum brauchen unterschiedliche Bedingungen.",
+    "tip": "Welches Gas braucht die Zellatmung?",
+    "panels": [
+      {
+        "art": "drop",
+        "detail": "seed",
+        "label": "Quellen",
+        "ask": "Was lässt den Samen anschwellen?",
+        "text": "Wasser lässt den Samen quellen. Für die Zellatmung braucht er Sauerstoff, die Temperatur muss zur Art passen.",
+        "caption": "Ein trockener Samen saugt Wasser auf und wird größer."
+      },
+      {
+        "art": "rootseed",
+        "detail": "roots",
+        "label": "Keimwurzel",
+        "ask": "Was verankert den Keimling zuerst?",
+        "text": "Die Keimwurzel tritt aus. Viele Samen keimen auch im Dunkeln. Vergleiche mit einer Kontrolle und ändere nur einen Faktor.",
+        "caption": "Die junge Wurzel verankert den Keimling."
+      },
+      {
+        "art": "sprout",
+        "detail": "leaf",
+        "label": "Laubblätter",
+        "ask": "Was ermöglicht später die Zuckerbildung?",
+        "text": "Die Bohne zehrt zuerst von Vorräten. Für grünes Wachstum und Photosynthese braucht sie dann Licht.",
+        "caption": "Wann kann die Pflanze selbst Zucker bilden?"
+      }
+    ],
+    "mark": {
+      "question": "Welche zwei Stoffe braucht die keimende Bohne von außen?",
+      "right": [
+        "Wasser",
+        "Sauerstoff"
+      ],
+      "wrong": [
+        "fertigen Zucker",
+        "Stärke aus dem Boden"
+      ],
+      "hint": "Nährstoffe liegen schon im Samen."
+    },
+    "tasks": [
+      {
+        "kind": "choice",
+        "id": "apply",
+        "question": "Was tritt bei der Bohne zuerst heraus?",
+        "answer": "Keimwurzel",
+        "wrong": [
+          "Blüte",
+          "Laubblatt"
+        ],
+        "tip": "Die Verankerung kommt früh.",
+        "explain": "Die Verankerung kommt früh."
+      },
+      {
+        "kind": "order",
+        "id": "sequence",
+        "question": "Wie verändert sich die Bohne?",
+        "parts": [
+          "Samen quillt",
+          "Schale reißt auf",
+          "Wurzel tritt aus"
+        ],
+        "tip": "Wasser vergrößert das Volumen.",
+        "explain": "Samen quillt → Schale reißt auf → Wurzel tritt aus"
+      },
+      {
+        "kind": "choice",
+        "id": "classify",
+        "question": "Was versorgt die Bohne vor der Photosynthese?",
+        "answer": "Vorrat im Samen",
+        "wrong": [
+          "Erde als Zuckerquelle",
+          "Licht im dunklen Boden"
+        ],
+        "tip": "Denke an die Keimblätter.",
+        "explain": "Denke an die Keimblätter."
+      },
+      {
+        "kind": "choice",
+        "id": "infer",
+        "question": "Im Dunkeln keimen Bohnen, wachsen später aber kaum weiter. Was erklärt beides?",
+        "answer": "Vorräte reichen nur anfangs.",
+        "wrong": [
+          "Licht stoppt Keimung.",
+          "Dunkelheit liefert dauerhaft Energie."
+        ],
+        "tip": "Trenne Keimung von weiterem Wachstum.",
+        "explain": "Nach dem Keimen fehlt Licht für die Photosynthese. Die Vorräte gehen zur Neige."
+      },
+      {
+        "kind": "choice",
+        "id": "transfer",
+        "question": "Nur die warme Schale trocknet aus. Was wäre beim nächsten Vergleich wichtig?",
+        "answer": "gleiche Feuchtigkeit sicherstellen",
+        "wrong": [
+          "die warme Schale zusätzlich beleuchten",
+          "die Messdauer variieren"
+        ],
+        "tip": "Prüfe Wärme unabhängig von Wasser.",
+        "explain": "Mit gleich feuchter Erde vergleichst du den Einfluss der Temperatur."
+      }
+    ]
+  }
+]

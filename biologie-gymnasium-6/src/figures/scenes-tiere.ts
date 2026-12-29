@@ -223,7 +223,7 @@ export const atmungsorgane = (): string =>
 /* ---------- Fortpflanzung ---------- */
 
 export const wasserLandReihe = (): string =>
-  chain(
+  cardGrid(
     "Fortpflanzung von Wasser zu Land: von äußerer Befruchtung und Laich ohne Schale bis zu innerer Befruchtung, beschalten Eiern und Entwicklung im Mutterleib",
     [
       { head: "Fische", body: "äußere Befruchtung,\nLaich ohne Schale\nim Wasser", colour: C.blue, icon: "🐟" },
@@ -253,19 +253,23 @@ export const kaulquappeFrosch = (): string =>
 
 export const vogelei = (): string =>
   svg(
-    600,
-    260,
-    "Bau eines Hühnereis mit Kalkschale und Poren, Schalenhäuten, Luftkammer, Eiklar, Dotter, Keimscheibe und Hagelschnüren",
-    `${panel(8, 8, 584, 244, "panel-bg")}
-     <ellipse cx="200" cy="130" rx="150" ry="104" fill="#fff8e1" stroke="#bcaaa4" stroke-width="6"/>
-     <path d="M60 96 Q50 130 60 164 Q86 130 60 96 Z" fill="var(--f-sky)" stroke="var(--f-line)"/>
-     <circle cx="200" cy="130" r="44" fill="var(--f-yellow)" stroke="var(--f-orange)" stroke-width="2"/>
-     <circle cx="200" cy="92" r="7" fill="var(--f-white)" stroke="var(--f-red)" stroke-width="2"/>
-     <path d="M156 130 Q130 120 96 132 M244 130 Q270 140 310 128" fill="none" stroke="var(--f-white)" stroke-width="5"/>
-     <path d="M156 130 Q130 120 96 132 M244 130 Q270 140 310 128" fill="none" stroke="var(--f-line)" stroke-width="1" stroke-dasharray="3 3"/>
-     ${[[350, 120, "Kalkschale mit Poren für Luft", 40], [340, 160, "Schalenhäute", 70], [64, 130, "Luftkammer am stumpfen Ende", 100], [270, 190, "Eiklar: Wasser, Schutz, Eiweiß", 130], [230, 140, "Dotter: Vorrat an Nährstoffen", 160], [206, 92, "Keimscheibe: daraus wird das Küken", 190], [300, 130, "Hagelschnur hält den Dotter", 220]]
-       .map(([x, y, t, ly]) => pointer(Number(x), Number(y), 380, Number(ly), String(t)))
-       .join("")}`,
+    720,
+    282,
+    "Längsschnitt durch ein befruchtetes Hühnerei mit Kalkschale, Schalenhäuten, Luftkammer, Eiklar, Dotter, Keimscheibe und Hagelschnüren",
+    `${panel(8,8,704,266,"panel-bg")}
+    <ellipse cx="339" cy="142" rx="158" ry="104" fill="#fff8e1" stroke="#996c51" stroke-width="7"/>
+    <ellipse cx="339" cy="142" rx="151" ry="98" fill="none" stroke="#8f8277" stroke-width="1.5"/>
+    <path d="M197 110Q179 142 197 174Q231 142 197 110Z" fill="#ace1ef" stroke="#5b7876"/>
+    <circle cx="339" cy="142" r="48" fill="#ffd151" stroke="#e59932" stroke-width="2"/>
+    <ellipse cx="339" cy="98" rx="10" ry="5" fill="#fffbd6" stroke="#b75e4c" stroke-width="2"/>
+    <path d="M291 142q-15-10-30 0t-30 0M387 142q15-10 30 0t30 0" fill="none" stroke="#bfa88a" stroke-width="4"/>
+    ${pointer(199,142,163,142,"Luftkammer","end")}
+    ${pointer(235,65,163,48,"Kalkschale mit Poren","end")}
+    ${pointer(244,218,163,236,"Schalenhäute","end")}
+    ${pointer(343,98,510,37,"Keimscheibe")}
+    ${pointer(415,112,510,91,"Eiklar schützt")}
+    ${pointer(424,145,510,145,"Hagelschnur hält den Dotter")}
+    ${pointer(361,161,510,224,"Dotter mit Nährstoffen")}`,
   );
 
 export const nesthockerNestfluechter = (): string =>
@@ -287,7 +291,7 @@ export const elternaufwand = (): string => {
   const rows: Array<[string, string, string, number]> = [
     ["Kabeljau", "im Durchschnitt etwa 1 Million Eier", "keine Brutpflege", 0],
     ["Grasfrosch", "meist 1000 bis 2500 Eier", "keine Brutpflege", 0],
-    ["Dreistachliger Stichling", "Männchen baut ein Nest", "Männchen bewacht die Eier", 1],
+    ["Dreistachliger Stichling", "Eier im Nest", "Männchen bewacht die Eier", 1],
     ["Amsel", "meist 4 bis 5 Eier", "Weibchen brütet, beide füttern", 2],
     ["Mensch", "meist 1 Kind je Geburt", "viele Jahre Fürsorge", 3],
   ];
@@ -303,7 +307,7 @@ export const elternaufwand = (): string => {
            `<rect x="16" y="${42 + i * 38}" width="568" height="32" rx="8" fill="var(--f-white)" opacity="0.7"/>${label(24, 62 + i * 38, a, "lbl tiny strong", "start")}${label(200, 62 + i * 38, n, "lbl tiny", "start")}${label(400, 62 + i * 38, f, "lbl tiny", "start")}<rect x="16" y="${42 + i * 38}" width="${6 + care * 2}" height="32" fill="var(--f-green)"/>`,
        )
        .join("")}
-     ${label(300, 250, "Je mehr Aufwand die Eltern pro Junges treiben, desto weniger Nachkommen haben sie.", "lbl tiny strong", "middle")}`,
+     ${label(300, 250, "Oft gilt: Je mehr Fürsorge pro Junges, desto weniger Nachkommen.", "lbl tiny strong", "middle")}`,
   );
 };
 

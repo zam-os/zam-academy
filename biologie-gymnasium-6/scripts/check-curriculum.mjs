@@ -4,11 +4,14 @@ import { readFileSync } from "node:fs";
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url));
 const coverage = JSON.parse(read("coverage.json"));
-const raw = read("tests/fixtures/curriculum.html");
+const fixture = read("tests/fixtures/curriculum.html");
 assert.equal(
-	createHash("sha256").update(raw).digest("hex"),
+	createHash("sha256").update(fixture).digest("hex"),
 	coverage.curriculum_sha256,
 );
+// A fresh download may contain new navigation or page metadata. Check
+// its teaching text without replacing the evidence for the published cell.
+const raw = process.argv[2] ? readFileSync(process.argv[2]) : fixture;
 const entities = {
 	nbsp: " ",
 	hellip: "…",
@@ -49,6 +52,11 @@ assert.deepEqual(
 	missing.map((r) => r.competence),
 	[],
 );
+if (process.argv[2])
+	console.log(
+		"Compared curriculum SHA-256",
+		createHash("sha256").update(raw).digest("hex"),
+	);
 console.log(
-	`${coverage.rows.length} verbatim competence rows, ${missing.length} not found; curriculum SHA-256 matches.`,
+	`${coverage.rows.length} verbatim competence rows, ${missing.length} not found; fixture SHA-256 matches.`,
 );
