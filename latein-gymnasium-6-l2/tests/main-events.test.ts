@@ -3,6 +3,7 @@ import shell from "../index.html?raw";
 import { findLesson, LESSONS } from "../src/curriculum";
 import {
 	freshProgress,
+	isComplete,
 	STORAGE_KEY,
 	writingKey,
 } from "../src/storage/progress";
@@ -327,6 +328,95 @@ describe("Actual page event handlers", () => {
 			...freshProgress(),
 			resetAt: expect.any(Number),
 		});
+	});
+
+	it.each([
+		"l6-aussprache",
+		"l6-herakles-aeneas",
+	])("does not complete aloud lesson %s after TTS playback alone; requires partner confirmation", async (id) => {
+		const lesson = lessonOf(id);
+		const initial = {
+			...freshProgress(),
+			goals: [1, 2, 3].map((g) => `${lesson.id}:${g}`),
+			quizDone: [lesson.id],
+			practiceDone: [lesson.id],
+			solved: [`${lesson.id}:1:p3`],
+		};
+		expect(isComplete(initial, lesson.id)).toBe(false);
+
+		const app = await openApp(at(lesson, "understand"), initial);
+		const spoken: string[] = [];
+		class FakeUtterance {
+			voice: SpeechSynthesisVoice | null = null;
+			lang = "";
+			rate = 1;
+			onend: (() => void) | null = null;
+			onerror: (() => void) | null = null;
+			constructor(readonly text: string) {}
+		}
+		const voice = {
+			lang: "la",
+			localService: true,
+			name: "Test Latin",
+		} as SpeechSynthesisVoice;
+		const synthesis = {
+			getVoices: () => [voice],
+			addEventListener: () => {},
+			removeEventListener: () => {},
+			cancel: vi.fn(),
+			speak: (utterance: FakeUtterance) => {
+				spoken.push(utterance.text);
+				void Promise.resolve().then(() => utterance.onend?.());
+			},
+		};
+		vi.stubGlobal("SpeechSynthesisUtterance", FakeUtterance);
+		Object.assign(window, {
+			speechSynthesis: synthesis,
+			SpeechSynthesisUtterance: FakeUtterance,
+		});
+
+		const pages = app.all("#step [data-page]");
+		for (const dot of pages) {
+			dot.click();
+			await app.settled();
+			if (app.all("#listen").length) break;
+		}
+		expect(app.all("#listen")).toHaveLength(1);
+		expect(app.get("#partner-listened").checked).toBe(false);
+
+		await app.click("#listen");
+		for (let i = 0; i < 12; i++) await app.settled();
+
+		expect(spoken.length).toBeGreaterThan(0);
+		expect(shown(app.get("#voice-status"))).toContain("Wiedergabe fertig");
+		expect(app.get(".ears").classList.contains("playing")).toBe(false);
+		expect(app.get("#partner-listened").checked).toBe(false);
+		expect(shown(app.get("#listened-status"))).toBe("Noch nicht laut gelesen.");
+		expect(app.read().aloudDone).not.toContain(lesson.id);
+		expect(isComplete(app.read(), lesson.id)).toBe(false);
+
+		app.step("show");
+		await app.settled();
+		expect(app.all(".fresco")).toHaveLength(0);
+		expect(shown(app.get(".missing"))).toContain("laut lesen");
+
+		app.step("understand");
+		await app.settled();
+		for (const dot of app.all("#step [data-page]")) {
+			dot.click();
+			await app.settled();
+			if (app.all("#partner-listened").length) break;
+		}
+		app.get("#partner-listened").tick();
+		await app.settled();
+		expect(app.get("#partner-listened").checked).toBe(true);
+		expect(shown(app.get("#listened-status"))).toBe("Laut gelesen ✓");
+		expect(app.read().aloudDone).toContain(lesson.id);
+		expect(isComplete(app.read(), lesson.id)).toBe(true);
+
+		app.step("show");
+		await app.settled();
+		expect(app.all(".fresco")).toHaveLength(1);
 	});
 
 	it("walks all 40 lessons through all 5 steps and earns all 3 stars", async () => {

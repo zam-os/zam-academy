@@ -628,12 +628,10 @@ class LessonApp {
 				voice,
 				request.signal,
 				{
-					complete: () => {
-						setAloud(this.progress, lesson.id, true);
-						this.host.persist();
-						this.showRecited();
-						tell("Fertig! Lies den Text jetzt noch einem Menschen vor.");
-					},
+					complete: () =>
+						tell(
+							"Wiedergabe fertig. Lies den Text jetzt jemandem laut vor und hake unten ab.",
+						),
 					failed: () =>
 						tell(
 							"Die Stimme wurde unterbrochen. Starte noch einmal oder lies den Text jemandem vor.",
@@ -643,7 +641,9 @@ class LessonApp {
 		});
 		root.querySelector("#stop-listen")?.addEventListener("click", () => {
 			stopReciting();
-			tell("Gestoppt. Zum Zählen brauchst du den ganzen Text.");
+			tell(
+				"Gestoppt. Hake unten ab, sobald du den Text jemandem laut vorgelesen hast.",
+			);
 		});
 		root
 			.querySelector<HTMLInputElement>("#partner-listened")
