@@ -17,7 +17,7 @@ export const esc = (value: string): string =>
 export const normalise = (value: string): string =>
 	value
 		.normalize("NFD")
-		.replace(/\u0304/g, "")
+		.replace(/[\u0304\u0306]/g, "")
 		.normalize("NFC")
 		.replace(/[’‘]/g, "'")
 		.trim()

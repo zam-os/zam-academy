@@ -13,18 +13,20 @@ Geprüft am 25. November 2026 gegen den amtlichen [LehrplanPLUS Bayern, Gymnasiu
 
 Latein 7 (2. Fremdsprache) führt Passivformen (inkl. Passiv-AcI), Partizipien (PPA/PPP, *Participium Coniunctum*, *Ablativus Absolutus*), Konjunktiv samt *consecutio temporum*, 4. (u-) und 5. (e-)Deklination, die Demonstrativpronomina *hic, ille, iste, idem, ipse* sowie *ferre* ein. Alle diese Inhalte bleiben aus den Lernzielen und Übungsmaterialien von `latein-gymnasium-6-l2` ausgeschlossen.
 
-## Etappen & interaktive SVG-Visualisierungen
+## Etappen & interaktive Lernwelt (v0.1)
 
-| Etappe | Lektionen | Schwerpunkte & SVG-Labore |
-| --- | ---: | --- |
-| 1 · Salve! Lautung, Wortschatz & Brücken | 5 | Pänultima-Silben-Explorer, Sachfelder & Wortfamilien, Kontextweichen, Wortbildungs-Baukasten, Sprachbrücken |
-| 2 · Nomina, Kasus & Zahlen | 5 | Live-Deklinations-Baukasten (1.–3. Dekl. inkl. i-Stämmen), KNG-Klammer, Pronomina, Römischer Zahlen-Schieber (1–12) |
-| 3 · Verben & alle 6 Aktiv-Tempora | 5 | Live-Verb- & Tempus-Baukasten (Präsens, Imperfekt, 6 Perfektarten, Plusquamperfekt, Futur I/II, Sonderverben) |
-| 4 · Satzbau, Kasusfunktionen & Nebensätze | 5 | Satzglieder, Kasusfunktionen, Ablative & Präpositionen, Adverbialsätze, Relativsatz & relativer Satzanschluss |
-| 5 · AcI & Übersetzungsmethodik | 5 | Live-AcI-Transformationsbrücke (Gleich-/Vorzeitigkeit aktiv), Konstruktionsmethode, Fehleranalyse, Lernorganisation |
-| 6 · Rom, Italien & Pompeji | 5 | Interaktive Rom- und Italien-Karten (Ebenen-Schalter), Vesuv 79 n. Chr. & Plinius d. J., Kunst & Rezeption |
-| 7 · Geschichte, Politik & Alltag in Rom | 5 | Interaktive Zeitleiste (Aeneas, 753–509 v. Chr., frühe Republik), Organe & Ständekämpfe, *pietas*/*tria nomina*, Sklaven, Schule & Kalender |
-| 8 · Religion, Götter & Antike Mythen | 5 | Kult (*do ut des*, Auspizien), interaktive Olympier-Tafel, Unterwelt, Troja & Odysseus, Herakles & Aeneas |
+Seit Version 0.1 baut jede Lektion in fünf kurzen Schritten (*Entdecken*, *Verstehen*, *Werkstatt*, *Üben*, *Zeigen*) mit reagierenden Szenen, 16 aus getesteten Regeln erzeugten Formentabellen und einer einheitlichen Aufgabenreihe (4 Pflichtaufgaben mit Tipp + 2 freiwillige Bonusaufgaben ohne Tipp) ein neues Fresko in der Rom-Welt auf. Alte v0.0-Lernstände bleiben erhalten.
+
+| Etappe | Ort in Rom | Lektionen | Schwerpunkte & Szenen |
+| --- | --- | ---: | --- |
+| 1 · Salve! Lautung, Wortschatz & Brücken | Stadttor (*Porta Rōmāna*) | 5 | Pänultima-Silbensteine (Lautlesen), Sachfelder & Wortfamilien, Kontextweichen, Wortbildung, Sprachbrücken |
+| 2 · Nomina, Kasus & Zahlen | Forum (*Forum Rōmānum*) | 5 | Wortsteine & Deklination (1.–3. Dekl. inkl. i-Stämmen), KNG-Klammer, Pronomina, Zahlen 1–12 & römische Ziffern |
+| 3 · Verben & alle 6 Aktiv-Tempora | Circus (*Circus Maximus*) | 5 | Formenmaschinen für Präsens/Imperativ I, Imperfekt, 6 Perfektarten, Plusquamperfekt, Futur I/II und Sonderverben |
+| 4 · Satzbau, Kasusfunktionen & Nebensätze | Senatshalle (*Cūria*) | 5 | Satzglieder, Kasusfunktionen, Ablative & Präpositionen, Adverbialsätze im Indikativ, Relativsatz |
+| 5 · AcI & Übersetzungsmethodik | Bibliothek (*Bibliothēca*) | 5 | Aktiver AcI (Grundbau & Zeitmaschine mit `-isse`), Konstruktionsmethode, Fehleranalyse, Textaufbau & Lernen |
+| 6 · Rom, Italien & Pompeji | Aquädukt (*Aquaeductus*) | 5 | Suchkarten für Rom und Italien (*Magna Graecia*), Großbauten mit Rundbögen, Vesuv 79 n. Chr. (Plinius d. J.), Kunst |
+| 7 · Geschichte, Politik & Alltag in Rom | Schule (*Lūdus*) | 5 | Epochenachse (Aeneas, 753–509 v. Chr.), frühe Republik & Ständekämpfe, *pietās*/*tria nōmina*, Sklaven & Kleidung, Schule & Kalender |
+| 8 · Religion, Götter & Antike Mythen | Kapitol (*Capitōlium*) | 5 | Kult (*dō ut dēs*, Außenaltar, Auspizien), Olympier-Tafel, Unterwelt, Troja & Odysseus, Herkules & Aeneas (Lautlesen) |
 
 ## Was außerhalb der App bleibt (`status: supported`)
 

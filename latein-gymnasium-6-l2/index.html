@@ -11,21 +11,23 @@
           document.querySelector('meta[name="color-scheme"]').content = theme;
           document.documentElement.dataset.theme = theme;
         }
+        if (localStorage.getItem("latein_gym6_l2_motion") === "calm")
+          document.documentElement.dataset.motion = "calm";
       } catch {}
     </script>
-    <meta name="description" content="Latein 6 Gymnasium Bayern (2. Fremdsprache): Wortschatz, Formen- und Satzlehre, AcI, Topografie Roms, Geschichte und Mythos. ZAM Academy." />
+    <meta name="description" content="Latein 6 Gymnasium Bayern (2. Fremdsprache): 40 Lektionen in fünf Schritten mit reagierenden Bildern, wachsender Rom-Karte, einer Aufgabenreihe samt Bonus und Formentabellen. ZAM Academy." />
     <title>Latein 6 Gymnasium (2. Fremdsprache) · ZAM Academy</title>
   </head>
   <body>
-    <a href="https://academy.zam-os.org/" class="zam-home-link">← ZAM Academy <span class="zam-version" title="Noch nicht von einer Lehrkraft geprüft">· Version&nbsp;0.0 · Lehrkraftprüfung&nbsp;offen</span></a>
     <a class="skip-link" href="#main">Zum Inhalt</a>
     <header class="header">
-      <a class="brand" href="#" id="home"><span class="brand-mark" aria-hidden="true">LA</span><span>Latein 6<small>Gymnasium Bayern · 2. Fremdsprache · ZAM Academy</small></span></a>
-      <nav aria-label="Hauptnavigation"><button type="button" data-view="path">Lernpfad</button><button type="button" data-view="reference">Nachschlagen</button></nav>
-      <div class="header-actions"><button type="button" class="button secondary" id="zam">ZAM-Karten</button><button type="button" class="icon-button" id="theme" aria-label="Farbschema wechseln">◐</button></div>
+      <a class="brand" href="#" id="home"><span class="brand-mark" aria-hidden="true">La</span><span>Latein 6 (2. FS)<small>Gymnasium Bayern · 2. Fremdsprache · ZAM Academy</small></span></a>
+      <nav aria-label="Hauptnavigation"><button type="button" data-view="path">Rom</button><button type="button" data-view="reference">Merksätze &amp; Praxis</button></nav>
+      <div class="header-actions"><button type="button" class="button secondary" id="zam">ZAM-Karten</button><button type="button" class="icon-button" id="motion" aria-label="Animationen beruhigen" aria-pressed="false" title="Animationen beruhigen">❚❚</button><button type="button" class="icon-button" id="theme" aria-label="Farbschema wechseln">◐</button></div>
     </header>
     <div class="progress-strip" id="progress-strip"></div>
     <main id="main" tabindex="-1"></main>
+    <a href="https://academy.zam-os.org/" class="zam-home-link">← ZAM Academy <span class="zam-version" title="Noch nicht von einer Lehrkraft geprüft">· Version&nbsp;0.1 · Lehrkraftprüfung&nbsp;offen</span></a>
     <footer><span>Lehrplanabgleich: 25. November 2026 · ohne Konto</span><span>Deine Texte und dein Fortschritt bleiben in diesem Browser. Lateinisches Lautlesen, Wortschatzarbeit und Lehrkraftfeedback ergänzen die App.</span><a href="https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/latein/2-fremdsprache" target="_blank" rel="noopener noreferrer">LehrplanPLUS Bayern · Latein 6 Gymnasium (2. Fremdsprache)</a><button type="button" class="text-button" id="reset">Lokalen Fortschritt zurücksetzen</button></footer>
     <dialog id="dialog" closedby="any" aria-labelledby="dialog-title"></dialog>
     <div class="toast" id="storage-warning" role="status" hidden>Speichern ist in diesem Browser gerade nicht möglich. Du kannst weiterüben; Änderungen gehen beim Schließen verloren.</div>

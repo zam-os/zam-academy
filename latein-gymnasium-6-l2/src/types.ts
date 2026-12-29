@@ -1,4 +1,6 @@
 export type Level = 1 | 2;
+/** 1 = main writing/translation task, 2 = voluntary extra task (formerly Level 2). */
+export type TextSlot = 1 | 2;
 
 export interface Source {
 	id: string;
