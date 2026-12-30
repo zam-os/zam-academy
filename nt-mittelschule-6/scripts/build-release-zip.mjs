@@ -81,9 +81,8 @@ SOFORT-START OHNE INSTALLATION
 Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
-In einer Lektion wählst du unter „Arbeitsweise“ zwischen
-- „Level 1 · mit Leitfragen“ und
-- „Level 2 · Transfer“.
+Jede Lektion führt in fünf kurzen Schritten ans Ziel:
+Entdecken – Verstehen – Werkstatt – Üben (mit zwei freiwilligen Bonusaufgaben) – Zeigen.
 
 Behalten mit ZAM: Die Zelle "Natur und Technik 6 Mittelschule (ZAM Academy)"
 hält, was du hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

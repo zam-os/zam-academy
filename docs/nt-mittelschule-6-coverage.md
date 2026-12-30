@@ -177,3 +177,24 @@ decision. The expanded material needs review on its own merits; teacher
 review and the separate verified-video step remain open. Thomas's explicit
 publication instruction is recorded above. The separate review-history
 mapping remains unapproved.
+
+## Grade 6 upgrade (v0.1)
+
+In `v0.1`, the app UI is upgraded to the Grade 5/6 five-step studio format
+(**Versuchslabor** Grade 6 wing with Nele and Tarek, 8 thematic rooms, 38
+reactive 800×400 SVG scenes, 4 bonus diagrams, and 38 collectible exhibits)
+and a single row of 6 tasks per lesson (quick check, 3 required tasks with tip,
+2 voluntary harder bonus tasks without upfront tip). The former Level 2
+transfer writing task remains available in Step 5 (*Zeigen*) as voluntary
+„Extra-Text (freiwillig)“, and the complete original lesson text stays
+accessible under „Alles noch einmal lesen“.
+
+Curriculum coverage and published contracts remain unchanged:
+
+- `coverage.json` (40 verbatim expectations: 26 implemented, 14 supported),
+  `source-checks.json`, `cell.json` (38 atoms, 114 recall items, pinned ULIDs),
+  `replaces-de-by.json` (`approved: null`), and all 38 lesson ids are untouched.
+- Automated studio tests verify that every one of the 114 ZAM recall cards'
+  key facts remains visible in the upgraded five-step lesson content, and that
+  legacy `v0.0` progress, `chemie_ms6_academy_progress_v1` migration, reset
+  scrubbing, and `&level=1|2` deep links continue to work cleanly.
