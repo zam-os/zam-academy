@@ -37,6 +37,14 @@ export const Q = (
 export const ex = (body: string, example: string, merke: string): string =>
   `<p>${body}</p><div class="example">${example}</div><div class="merke"><strong>Merke:</strong> ${merke}</div>`;
 
+/** Compare the given numbers even when the question uses different wording. */
+const operands = (html: string) =>
+  html
+    .replace(/<\/span><span>/g, "/")
+    .replace(/<[^>]+>/g, " ")
+    .match(/−?\d+(?:,\d+)?/g)
+    ?.join("|");
+
 export function lesson(
   stage: number,
   step: number,
@@ -54,6 +62,7 @@ export function lesson(
   goals: GoalSpec[],
   exercises: Guided[],
 ): Lesson {
+  const quizNumbers = operands(quiz.question);
   return makeLesson(stage, step, section, {
     id,
     title,
@@ -66,8 +75,15 @@ export function lesson(
     exercises: exercises.map(
       ({ id, make }, index): ExerciseGenerator => ({
         id,
-        make: (rng, variant) =>
-          variant === 1 ? make(rng) : transfer(kind, index, rng),
+        make: (rng, variant) => {
+          if (variant !== 1) return transfer(kind, index, rng);
+          let task = make(rng);
+          if (!quizNumbers) return task;
+          // Draw from the same seed stream, so replaying the attempt stays deterministic.
+          for (let i = 0; i < 12 && operands(task.prompt) === quizNumbers; i++)
+            task = make(rng);
+          return task;
+        },
       }),
     ),
   });

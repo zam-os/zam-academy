@@ -116,7 +116,7 @@ export const stops: Record<string, Stop> = {
 		],
 		job: "Vergleiche 5/6 mit 3/4 über den Hauptnenner.",
 		start: "Ich teile die Strecke",
-		sample: "5/6 sind 10/12. 3/4 sind 9/12. Das erste Boot liegt ein Zwölftel vorn.",
+		sample: "5/6 sind 10/12. 3/4 sind 9/12. Also ist 5/6 um ein Zwölftel größer.",
 		points: ["Beide erweitert", "Vorsprung genannt"],
 		note: "Gleich große Teile lassen sich direkt zählen.",
 		hints: [
@@ -320,9 +320,9 @@ export const stops: Record<string, Stop> = {
 		points: ["Probe gerechnet", "Rundung erklärt"],
 		note: "Die Ziffer einer reinen einstelligen Periode zählt Neuntel.",
 		hints: [
-			"Gehe von 0 aus fünfzehn Zehntel nach links.",
-			"Zehn Zehntel ergeben ein Ganzes.",
-			"Der Ursprung liegt in der Mitte.",
+			"Erweitere −3/2 auf Zehntel. Auf welcher Seite der Null liegt die Zahl?",
+			"Die Periode 9 steht für neun Neuntel. Wie viele Ganze sind das?",
+			"Schreibe die Periode 3 als Neuntel und kürze. Vergleiche mit 1/3.",
 		],
 	},
 	"as-1-gleichnamig": {
@@ -560,7 +560,7 @@ export const stops: Record<string, Stop> = {
 		house: "Tuchladen",
 		topic: "Komma beim Rechnen",
 		hook: "Wie groß ist das blaue Stück Zelttuch?",
-		calls: ["Vier Zehntel abmessen", "Auf sechs Zehntel kürzen"],
+		calls: ["Vier Zehntel abmessen", "Auf 0,6 m Höhe abschneiden"],
 		captions: [
 			"Wir teilen den Quadratmeter in hundert gleich große Kästchen.",
 			"Der Streifen ist 0,4 m breit und 1 m hoch.",
@@ -715,7 +715,7 @@ export const stops: Record<string, Stop> = {
 			"Beim Ausmultiplizieren gehört der Faktor zu jedem Summanden. Beim Ausklammern ziehst du ihn wieder heraus. Vertausche Faktoren geschickt, etwa 0,25 · 7 · 4 = 1 · 7. Rechne zuerst Klammern, dann Punkt vor Strich.",
 		tip: "Zeichne sieben Reihen in zwei Farben.",
 		slips: [
-			"Auch die drei kommt in jeder Reihe vor.",
+			"Auch die Drei kommt in jeder Reihe vor.",
 			"Die Zahl sieben gibt an, wie oft die ganze Klammer vorkommt.",
 		],
 		job: "Zeige die zwei Rechenwege für das Feld.",

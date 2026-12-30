@@ -168,14 +168,72 @@ describe("Independent prompts", () => {
       const quiz = plain(l.quiz.question),
         operands = givens(quiz);
       const prompts = new Set<string>();
-      for (let seed = 1; seed <= 300; seed++)
+      for (let seed = 1; seed <= 600; seed++)
         for (const p of [1, 2, 3]) prompts.add(plain(makeTask(l, p, seed).prompt));
       for (const text of prompts) {
         if (text === quiz) throw Error(text);
-        if (operands?.includes("|") && givens(text) === operands) {
+        if (operands && givens(text) === operands) {
           throw Error(quiz + " repeated in " + text);
         }
       }
       expect(prompts.size).toBeGreaterThan(3);
     });
+});
+
+describe("Worked examples", () => {
+  it("writes the exact ninth and only adds a fraction when it simplifies", () => {
+    const lesson = ALL_LESSONS.find((l) => l.id === "dz-5-umwandeln")!;
+    const seen = new Set<number>();
+    for (let seed = 1; seed <= 100; seed++) {
+      const problem = makeTask(lesson, 2, seed);
+      const digit = Number(problem.prompt.match(/0,(\d)/)?.[1]);
+      const reduced: Record<number, string> = { 3: "1/3", 6: "2/3", 9: "1" };
+      const last = reduced[digit] ? " = " + reduced[digit] : "";
+      expect(problem.steps[0]).toBe(
+        `0,${String(digit).repeat(3)}… = ${digit}/9${last}.`,
+      );
+      seen.add(digit);
+    }
+    expect(seen).toEqual(new Set([1, 3, 4, 5, 6, 7, 8, 9]));
+  });
+
+  it("keeps euro units out of pure arithmetic", () => {
+    for (const lesson of ALL_LESSONS) {
+      for (const page of [1, 2, 3]) {
+        const problem = makeTask(lesson, page, page);
+        if (!/€|Euro/.test(problem.prompt)) {
+          expect(problem.steps.join(" "), lesson.id).not.toContain("€");
+          expect(
+            problem.fields.some((f) => f.kind === "number" && f.unit === "€"),
+            lesson.id,
+          ).toBe(false);
+        }
+      }
+    }
+  });
+
+  it("can solve all three cropped charts from their visible ticks and column heights", () => {
+    const lesson = ALL_LESSONS.find((l) => l.id === "da-3-manipulation")!;
+    for (let seed = 1; seed <= 60; seed++) {
+      for (const page of [1, 2, 3]) {
+        const { prompt, fields } = makeTask(lesson, page, seed);
+        const ticks = Array.from(prompt.matchAll(/<text [^>]+>(\d+)<\/text>/g), (m) =>
+          Number(m[1]),
+        );
+        expect(ticks[0]).toBeGreaterThan(0);
+        const [first, second] = Array.from(
+          prompt.matchAll(/<rect [^>]+height="(\d+)"/g),
+          (m) => Number(m[1]),
+        );
+        const ratio = second / first;
+        const a = ticks[1],
+          b = ticks[ratio];
+        expect(prompt).toContain(`A hat ${a} Stimmen, B hat ${b} Stimmen.`);
+        expect(ratio).toBeGreaterThan(b / a);
+        expect(fields.map((f) => f.kind === "number" && f.answer)).toEqual(
+          page === 2 ? [(100 * (b - a)) / a] : [ratio, b - a],
+        );
+      }
+    }
+  });
 });

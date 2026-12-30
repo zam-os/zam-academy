@@ -516,7 +516,9 @@ const scenes: Record<string, Scene> = {
 			) +
 			(s === 1 ? line(279, 64, 279, 207, INK, 4, dashed) : "") +
 			text(s === 2 ? 424 : 328, 246, "6") +
-			text(614, 133, "3"),
+			line(365, 64, 365, 205, PAPER, 5) +
+			stroke("M365 182h23v23", PAPER, 4) +
+			text(402, 125, "3", 40, PAPER),
 		["g = 6 und h = 3", "Ecke abtrennen", "6 · 3 = 18"],
 	),
 	"tri-herleitung": graphic(

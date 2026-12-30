@@ -281,6 +281,12 @@ element("#zam").addEventListener("click", () =>
 		`<p>Zu jeder Lektion gehören drei Wiederholungsfragen für ZAM, zusammen ${ALL_LESSONS.length * 3}. Jede führt zurück zu ihrer Lektion.</p><p>Sie stehen im Academy-Katalog. In ZAM findest du sie unter „Aus der ZAM Academy“, sobald ZAM die Academy-Zelle übernommen hat. Die Zelle heißt <strong>${esc(ZAM_CELL_ID)}</strong>.</p><p>Hier kannst du ohne Konto weiterüben.</p>`,
 	),
 );
+function clearOpenWork(): void {
+	forgetPlace();
+	forgetTasks();
+	arrival = undefined;
+	dialog.close();
+}
 element("#reset").addEventListener("click", () => {
 	showDialog(
 		"Fortschritt zurücksetzen?",
@@ -288,9 +294,7 @@ element("#reset").addEventListener("click", () => {
 	);
 	element("#confirm-reset").addEventListener("click", () => {
 		progress = resetProgress(progress);
-		forgetPlace();
-		forgetTasks();
-		dialog.close();
+		clearOpenWork();
 		navigate();
 	});
 });
@@ -299,10 +303,14 @@ window.addEventListener("storage", (event) => {
 	if (event.key !== STORAGE_KEY) return;
 	// Read the current value: an older queued event must not undo a newer save.
 	const stored = loadProgress();
+	const reset = stored.resetAt > progress.resetAt;
 	progress = mergeProgress(stored, progress, baseline);
 	baseline = structuredClone(stored);
-	if (view === "path") render();
-	else syncSavedState();
-	stats();
+	if (reset) clearOpenWork();
+	if (reset || view === "path") render();
+	else {
+		syncSavedState();
+		stats();
+	}
 });
 applyRoute();

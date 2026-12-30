@@ -122,9 +122,24 @@ export const rayBasic = (): GoalSpec[] => [
 ];
 
 export const tenthBasic = (): GoalSpec[] => [
-  goal("minus", "Stelle −1,5 ein.", { tick: -15 }, (v) => v.tick === -15),
-  goal("eins", "Stelle 1 ein.", { tick: 10 }, (v) => v.tick === 10),
-  goal("null", "Stelle 0 ein.", { tick: 0 }, (v) => v.tick === 0),
+  goal(
+    "minus",
+    "Stelle −3/2 als Dezimalzahl ein.",
+    { tick: -15 },
+    (v) => v.tick === -15,
+  ),
+  goal(
+    "eins",
+    "Wo liegt 0,999… mit unendlich vielen Neunen?",
+    { tick: 10 },
+    (v) => v.tick === 10,
+  ),
+  goal(
+    "null",
+    "Stelle die Differenz 0,333… − 1/3 ein. Die Drei wiederholt sich unendlich oft.",
+    { tick: 0 },
+    (v) => v.tick === 0,
+  ),
 ];
 
 /** Inputs are tenths. Compare integer products in hundredths and keep the original goal ids. */

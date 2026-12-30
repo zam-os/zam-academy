@@ -50,7 +50,7 @@ const solve: Record<string, Solve[]> = {
   "tenth2-vorteile": [(a, b, c, d, e) => e - (a + c / d) - b, (a, b, c) => b + c - a],
   "tenth2-terme": [
     (_a, _b, c, d) => 2 * c * d,
-    (a, b, c, d, e, f, g) => g * (a - (b - c) - (d - e - f)),
+    (a, b, c, d, e, f, g, h) => a * (b - (c - d)) - e * (f - g - h),
   ],
   "compare-mal": [
     (a, b, c, d, e) => ((a * b) / c) * (1 - d / e),

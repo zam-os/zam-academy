@@ -1,5 +1,5 @@
 // Opens the built single file in an own headless Chrome with an empty profile.
-// Parts can run at the same time: BROWSER_QA_PART=lessons|studio|positions|measure|play|drag,
+// Parts can run at the same time: BROWSER_QA_PART=lessons|studio|positions|measure|play|reset|drag,
 // BROWSER_QA_VIEWS=light-1280,dark-320 and BROWSER_QA_SLICE=1/3 split the
 // studio part.
 import assert from "node:assert/strict";
@@ -67,21 +67,25 @@ chrome.stdio[4].on("data", (chunk) => {
 			external.push(m.params.request.url);
 	}
 });
-function send(method, params = {}) {
+function send(method, params = {}, tab = sessionId) {
 	return new Promise((resolve, reject) => {
 		const id = ++nextId;
 		pending.set(id, { resolve, reject });
 		chrome.stdio[3].write(
-			`${JSON.stringify({ id, method, params, ...(sessionId ? { sessionId } : {}) })}\0`,
+			`${JSON.stringify({ id, method, params, sessionId: tab ?? undefined })}\0`,
 		);
 	});
 }
-async function evaluate(expression) {
-	const r = await send("Runtime.evaluate", {
-		expression,
-		awaitPromise: true,
-		returnByValue: true,
-	});
+async function evaluate(expression, tab) {
+	const r = await send(
+		"Runtime.evaluate",
+		{
+			expression,
+			awaitPromise: true,
+			returnByValue: true,
+		},
+		tab,
+	);
 	if (r.exceptionDetails) throw new Error(JSON.stringify(r.exceptionDetails));
 	return r.result.value;
 }
@@ -147,6 +151,67 @@ const base = pathToFileURL(
 		join(root, "dist/index.html"),
 ).href;
 const report = [];
+/** Keep a solved exercise open while another tab resets the same lesson. */
+async function resetAcrossTabs() {
+	const { id, title } = lessons[0];
+	const url = base + "#lesson=" + id + "&step=practice";
+	await go(url, title);
+	const click = (selector) => evaluate(`document.querySelector('${selector}').click()`);
+	await click('[data-step="practice"]');
+	await click('[data-page="1"]');
+	assert.equal(await evaluate("document.querySelectorAll('#stars .on').length"), 3);
+	assert(await evaluate("!!document.querySelector('#task-form #again')"));
+
+	const { targetId } = await send(
+		"Target.createTarget",
+		{ url, background: true },
+		null,
+	);
+	try {
+		const { sessionId: other } = await send(
+			"Target.attachToTarget",
+			{ targetId, flatten: true },
+			null,
+		);
+		const waitFor = async (expression, tab) => {
+			for (let i = 0; i < 100; i++) {
+				if (await evaluate(expression, tab)) return;
+				await pause(20);
+			}
+			assert.fail("Timed out waiting for " + expression);
+		};
+		await waitFor("document.querySelectorAll('#stars .on').length === 3", other);
+		await evaluate(
+			"document.querySelector('#reset').click(); document.querySelector('#confirm-reset').click()",
+			other,
+		);
+		await waitFor(
+			"document.querySelector('#stars') && !document.querySelector('#stars .on')",
+		);
+		assert.deepEqual(
+			await evaluate(`JSON.parse(localStorage.getItem('${STORE}')).places`),
+			[],
+		);
+		assert(await evaluate("!!document.querySelector('#beat')"));
+		await click('[data-step="workshop"]');
+		assert.equal(await evaluate("document.querySelectorAll('.dots .on').length"), 0);
+		await click('[data-step="practice"]');
+		assert.equal(await evaluate("document.querySelectorAll('.dots .on').length"), 0);
+		await click('[data-page="1"]');
+		assert.equal(
+			await evaluate(
+				"document.querySelector('#task-form [data-field]:enabled')?.value",
+			),
+			"",
+		);
+		await click('[data-step="show"]');
+		assert.equal(await evaluate("document.querySelector('#draft').value"), "");
+		report.push({ resetAcrossTabs: true });
+	} finally {
+		await send("Target.closeTarget", { targetId }, null);
+	}
+}
+
 /** Exercise the built UI, including correction of errors, in a fresh profile. */
 async function play() {
 	const click = (selector) =>
@@ -313,6 +378,7 @@ async function play() {
 		await click('[data-step="show"]');
 		assert.equal(await evaluate("document.querySelector('#draft').value"), draft);
 		surfaces.push(id);
+		if (part === "reset") return resetAcrossTabs();
 	}
 	await click("#back");
 	await pause(150);
@@ -360,6 +426,7 @@ async function play() {
 		workshop: surfaces.length * 3,
 		wrongAndCorrect: surfaces.length * 6,
 	});
+	await resetAcrossTabs();
 }
 
 /** Send actual pointer events, then a single tap, on the number rail. */
@@ -470,7 +537,7 @@ async function qa() {
 		mobile: false,
 	});
 	if (part === "drag") await dragCheck();
-	if (part === "play") await play();
+	if (part === "play" || part === "reset") await play();
 	if (part === "all" || part === "positions") {
 		await send("Page.navigate", { url: base });
 		await pause(300);

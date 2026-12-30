@@ -372,12 +372,12 @@ const problems: Record<string, Story[]> = {
       ),
     (n, m) =>
       problem(
-        `Ein Kind rechnet ${n} − (${m} − 0,5) wie ${n} − ${m} − 0,5. Welchen Wert muss es zum falschen Ergebnis addieren, wenn es denselben Fehler in ${m} gleichartigen Summanden macht?`,
-        "Betrachte das Vorzeichen der letzten Zahl nach dem Auflösen der Klammer.",
-        "Korrektur",
+        `Nora rechnet ${m} · (${n} − (${m} − 0,5)). Tariq rechnet ${m} · (${n} − ${m} − 0,5). Um wie viel ist Noras Ergebnis größer?`,
+        "Löse zuerst die innere Klammer bei Nora auf. Welches Vorzeichen hat die 0,5 dann?",
+        "Unterschied",
         "",
         m,
-        `Statt einen halben Punkt abzuziehen, musst du ihn addieren. Pro Summand fehlt ein ganzer Punkt.`,
+        `Noras Klammer ergibt ${n} − ${m} + 0,5 = ${fmt(n - m + 0.5)}. Tariqs Klammer ergibt ${fmt(n - m - 0.5)}. Der Unterschied von 1 wird mit ${m} multipliziert.`,
       ),
   ],
   "compare-mal": [
@@ -472,12 +472,12 @@ const problems: Record<string, Story[]> = {
       ),
     (n, m) =>
       problem(
-        `Ihr kauft ${n} Schachteln zu je ${m} Tütchen mit je 25 Perlen. Wie viele vollständige Hundertergruppen sind das, wenn du den Rest beiseitelegst?`,
+        `Ihr kauft ${n} Schachteln zu je ${m} Tütchen mit je 25 Perlen. Wie viele volle Gruppen zu je hundert Perlen könnt ihr bilden?`,
         "Vier Tütchen bilden einen Hunderter. Zähle nur volle Gruppen.",
         "Volle Gruppen",
         "",
         Math.floor((n * m) / 4),
-        `Du hast ${n * m} Tütchen. Teile durch vier und lasse den Rest weg.`,
+        `Du hast ${n * m} Tütchen. Zähle, wie viele Vierergruppen du daraus bilden kannst.`,
       ),
   ],
   "tenth2-struktur": [
@@ -752,11 +752,11 @@ const problems: Record<string, Story[]> = {
       ),
     (n, m) =>
       problem(
-        `Ein würfelförmiger Behälter mit ${fmt(n, 4)} dm Innenkante ist randvoll. Das Wasser wird in einen Tank mit ${fmt(n * m, 4)} dm² Grundfläche gegossen. Wie hoch steht das Wasser? Der Tank ist anfangs leer.`,
+        `Ein würfelförmiger Behälter mit ${fmt(n, 4)} dm Innenkante ist randvoll. Das Wasser wird in einen quaderförmigen Tank mit ${fmt((n * n * m) / 2, 4)} dm² Grundfläche gegossen. Wie hoch steht das Wasser? Der Tank ist anfangs leer.`,
         "Berechne das Würfelvolumen und verteile es auf die neue Grundfläche.",
         "Höhe",
         "dm",
-        (n * n) / m,
+        (2 * n) / m,
         `${fmt(n, 4)} · ${fmt(n, 4)} · ${fmt(n, 4)} ergibt ${fmt(n * n * n, 4)} dm³. Teile das durch die Fläche des Tankbodens.`,
       ),
   ],

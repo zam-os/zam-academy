@@ -236,7 +236,10 @@ export const STAGE_RATIONALE = makeStage(
         "Stelle 50 % ein, also die Hälfte.",
         "Stelle 75 % ein, also drei Viertel.",
       ),
-      [percentName("prozent-nenner"), percentOf("prozent-einfach")],
+      [
+        percentName("prozent-nenner", [10, 25, 40, 50, 75]),
+        percentOf("prozent-einfach"),
+      ],
     ),
     L(
       6,
@@ -398,8 +401,8 @@ export const STAGE_RATIONALE = makeStage(
         "Eine reine Periode aus der Ziffer 2 ist 2/9. 1/5 wäre der endliche Dezimalbruch 0,2.",
       ),
       "tenth-umwandeln",
-      "Zahl in Zehnteln",
-      "Jeder Schritt ist ein Zehntel. Lies die Zahl und ihren Ort.",
+      "Brüche und Perioden auf der Zahlengeraden",
+      "Jeder Schritt ist ein Zehntel. Wandle die Zahl um und prüfe ihren Ort.",
       tenthBasic(),
       [fracToDec("bruch-zu-dezimal"), decPeriod("periode-zu-bruch")],
     ),

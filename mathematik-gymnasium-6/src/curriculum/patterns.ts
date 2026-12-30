@@ -168,11 +168,11 @@ export function compareFrac(id: string): Guided {
   };
 }
 
-export function percentName(id: string): Guided {
+export function percentName(id: string, percentages: number[]): Guided {
   return {
     id,
     make: (rng) => {
-      const p = rng.pick([10, 20, 25, 50, 75]);
+      const p = rng.pick(percentages);
       const { n, d } = reduce(p, 100);
       const hint = "Prozent heißt Hundertstel. Kürze p/100.";
       return task(
@@ -183,7 +183,7 @@ export function percentName(id: string): Guided {
           }),
         ],
         hint,
-        `${fmt(p, 0)} % = ${fracText(p, 100)} = ${fracText(n, d)}.`,
+        `${fmt(p, 0)} % = ${rawFrac(p, 100)} = ${fracText(n, d)}.`,
         `Der Nenner ist ${fmt(d, 0)}.`,
         { p },
       );
@@ -316,7 +316,8 @@ export function decPeriod(id: string): Guided {
   return {
     id,
     make: (rng) => {
-      const digit = rng.int(1, 9);
+      // The quick check already asks for the fraction behind 0,222…
+      const digit = rng.pick([1, 3, 4, 5, 6, 7, 8, 9]);
       const { n, d } = periodOne(digit);
       const hint =
         "Eine reine Periode aus einer Ziffer ist diese Ziffer geteilt durch 9. Kürze danach.";
@@ -328,7 +329,7 @@ export function decPeriod(id: string): Guided {
           }),
         ],
         hint,
-        `0 Periode ${fmt(digit, 0)} = ${fracText(digit, 9)} = ${fracText(n, d)}.`,
+        `0,${String(digit).repeat(3)}… = ${rawFrac(digit, 9)}${d === 9 ? "" : " = " + fracText(n, d)}.`,
         `Der Nenner ist ${fmt(d, 0)}.`,
         { digit },
       );
@@ -446,7 +447,7 @@ export function addDecimal(id: string): Guided {
       return task(
         `Berechne schriftlich die Summe ${fmt(a / 10, 1)} + ${paren(b / 10, 1)}.`,
         [
-          num("Summe", answer, "€", 1, {
+          num("Summe", answer, "", 1, {
             slips: [
               {
                 value: a + b,
@@ -457,7 +458,7 @@ export function addDecimal(id: string): Guided {
         ],
         hint,
         `${fmt(a / 10, 1)} + ${paren(b / 10, 1)} = ${fmt(answer, 1)}.`,
-        `${fmt(answer, 1)} €.`,
+        fmt(answer, 1),
         { a, b },
       );
     },
@@ -623,13 +624,13 @@ export function mulDec(id: string): Guided {
       return task(
         `Berechne das Produkt der Zahlen ${fmt(a, 0)} · ${fmt(b / 10, 1)}.`,
         [
-          num("Produkt", answer, "€", 1, {
+          num("Produkt", answer, "", 1, {
             slips: [{ value: a * b, hint: "Im Produkt bleibt eine Nachkommastelle." }],
           }),
         ],
         hint,
         `${fmt(a, 0)} · ${fmt(b, 0)} = ${fmt(a * b, 0)}, eine Stelle nach dem Komma: ${fmt(answer, 1)}.`,
-        `${fmt(answer, 1)} €.`,
+        fmt(answer, 1),
         { a, b },
       );
     },
@@ -810,13 +811,13 @@ export function distributive(id: string): Guided {
       return task(
         `Berechne das Produkt ${fmt(a, 0)} · (${fmt(b, 0)} + ${fmt(c, 0)}).`,
         [
-          num("Wert", answer, "€", 0, {
+          num("Wert", answer, "", 0, {
             slips: [{ value: a * b + c, hint: "Der Faktor gilt für beide Summanden." }],
           }),
         ],
         hint,
         `${fmt(a, 0)} · ${fmt(b, 0)} + ${fmt(a, 0)} · ${fmt(c, 0)} = ${fmt(a * b, 0)} + ${fmt(a * c, 0)} = ${fmt(answer, 0)}.`,
-        `${fmt(answer, 0)} €.`,
+        fmt(answer, 0),
         { a, b, c },
       );
     },
@@ -1608,6 +1609,52 @@ export function barRead(id: string): Guided {
         `${fmt(a, 0)} + ${fmt(b, 0)} + ${fmt(c, 0)} = ${fmt(a + b + c, 0)}.`,
         fmt(a + b + c, 0),
         { a, b, c },
+      );
+    },
+  };
+}
+
+/** A and B have one and two to four visible intervals above the cut. */
+export function croppedBars(id: "achse-summe" | "anteil-trotz-bild"): Guided {
+  return {
+    id,
+    make: (rng) => {
+      const percent = id === "anteil-trotz-bild";
+      const step = rng.int(2, 8);
+      const cut = (percent ? 9 : rng.int(4, 8)) * step;
+      const factor = rng.int(2, 4);
+      const a = cut + step;
+      const b = cut + factor * step;
+      const ticks = Array.from({ length: 5 }, (_, i) => {
+        const y = 138 - 30 * i;
+        return `<path d="M47 ${y}H260" stroke="#607687"/><text x="38" y="${y + 6}" text-anchor="end">${cut + i * step}</text> `;
+      }).join("");
+      const chart = `<svg class="vote-chart" viewBox="0 0 270 172" role="img" aria-label="Stimmen für A und B. Die Achse beginnt bei ${cut}, der Abstand zwischen zwei Strichen entspricht ${step} Stimmen. A hat ${a} Stimmen, B hat ${b} Stimmen." fill="#153949">
+        ${ticks}<path d="M48 18V138H260" fill="none" stroke="#153949" stroke-width="2"/>
+        <rect x="76" y="108" width="56" height="30" fill="#2563a8"/>
+        <rect x="176" y="${138 - 30 * factor}" width="56" height="${30 * factor}" fill="#b64523"/>
+        <text x="104" y="162" text-anchor="middle">A</text>
+        <text x="204" y="162" text-anchor="middle">B</text>
+      </svg>`;
+      const meta = { cut, a, b };
+      if (percent) {
+        const increase = ((b - a) * 100) / a;
+        return task(
+          `B wirkt viel beliebter. Wie viel Prozent mehr Stimmen hat B tatsächlich als A?${chart}`,
+          [num("Zuwachs gegenüber A", increase, "%", 0)],
+          "Lies die Stimmenzahlen an der Achse ab. Der Grundwert ist die gesamte Stimmenzahl von A.",
+          `Die Achse beginnt bei ${cut}. B hat ${b} − ${a} = ${b - a} Stimmen mehr. Bezogen auf A ergibt das ${b - a} : ${a} · 100 = ${increase} %.`,
+          `B hat ${increase} % mehr Stimmen.`,
+          meta,
+        );
+      }
+      return task(
+        `Wie oft passt die sichtbare Höhe von A in die Höhe von B? Wie viele Stimmen hat B mehr als A?${chart}`,
+        [num("So oft", factor, "", 0), num("Vorsprung", b - a, "Stimmen", 0)],
+        "Für die sichtbaren Höhen ziehst du den Achsenanfang ab. Vergleiche dann die Stimmenzahlen.",
+        `Ab ${cut} siehst du bei A nur ${a} − ${cut} = ${step} und bei B nur ${b} − ${cut} = ${b - cut}. Die Säule B ist ${factor}-mal so hoch.`,
+        `B hat ${b} − ${a} = ${b - a} Stimmen mehr.`,
+        meta,
       );
     },
   };

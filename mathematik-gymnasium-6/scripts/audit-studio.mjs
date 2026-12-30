@@ -77,8 +77,9 @@ function look(width) {
 		overflow: document.documentElement.scrollWidth > width,
 		height: document.querySelector(".studio").offsetHeight,
 		broken: /NaN|undefined|Infinity|\[object|\bnull\b/.test(main.innerText),
-		pictures: step.querySelectorAll("svg.scene, svg.lab-svg, .memo, .build-site")
-			.length,
+		pictures: step.querySelectorAll(
+			"svg.scene, svg.lab-svg, svg.vote-chart, .memo, .build-site",
+		).length,
 		narrow: [],
 		cut: [],
 		split: [],
@@ -158,7 +159,9 @@ function look(width) {
 		}
 	}
 	// Words inside a picture: large enough and not cut off at its edge.
-	for (const e of main.querySelectorAll("svg.scene text, svg.lab-svg text")) {
+	for (const e of main.querySelectorAll(
+		"svg.scene text, svg.lab-svg text, svg.vote-chart text",
+	)) {
 		if (!visible(e) || !e.textContent.trim()) continue;
 		const text = e.textContent.trim().slice(0, 30);
 		const size =
@@ -167,7 +170,9 @@ function look(width) {
 		if (!turned && size < 13.95)
 			result.small.push(`picture ${size.toFixed(1)}px ${text}`);
 		const own = e.getBoundingClientRect();
-		const frame = e.closest("svg.scene, svg.lab-svg").getBoundingClientRect();
+		const frame = e
+			.closest("svg.scene, svg.lab-svg, svg.vote-chart")
+			.getBoundingClientRect();
 		// A part that waits outside the picture is not cut off.
 		const inside = own.right > frame.left && own.left < frame.right;
 		if (inside && (own.left < frame.left - 1 || own.right > frame.right + 1))

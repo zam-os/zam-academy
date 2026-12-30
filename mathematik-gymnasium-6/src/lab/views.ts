@@ -1,5 +1,5 @@
 import type { LabValues, ReadoutValues } from "../model/types";
-import { fmt } from "../exercises/format";
+import { fmt, fracText, rawFrac } from "../exercises/format";
 import { RANGES, type Family } from "../curriculum/labs";
 import {
   type HandleSpec,
@@ -166,14 +166,28 @@ function ray(values: LabValues): string {
 }
 
 function tenth(values: LabValues): string {
-  const value = n(values, "tick") / 10;
-  const x = 40 + ((value + 3) / 6) * 440;
+  const tick = n(values, "tick");
+  const x = (t: number) => 260 + (t * 220) / 30;
+  const fraction = fracText(tick, 10);
+  const decimal = fmt(tick / 10, 1);
   return (
     line(40, 90, 480, 90, "lab-axis") +
-    text(40, 70, "−3", "lab-text-small") +
-    text(450, 70, "3", "lab-text-small") +
-    circle(clamp(x, 40, 480), 90, 7, "lab-shape") +
-    text(40, 140, fmt(value, 1), "lab-text-big")
+    Array.from({ length: 61 }, (_, i) => {
+      const t = i - 30;
+      const whole = t % 10 === 0;
+      return (
+        line(x(t), whole ? 79 : 86, x(t), whole ? 101 : 94, "lab-axis") +
+        (whole ? text(x(t), 66, fmt(t / 10), "lab-text-small", "middle") : "")
+      );
+    }).join("") +
+    circle(x(tick), 90, 7, "lab-shape") +
+    text(
+      260,
+      145,
+      [...new Set([rawFrac(tick, 10), fraction, decimal])].join(" = "),
+      "lab-text-big",
+      "middle",
+    )
   );
 }
 

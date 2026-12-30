@@ -3,6 +3,7 @@ import { barsBasic, percentMarks, trickBasic } from "./goals";
 import { ex, F, lesson, Q } from "./make";
 import {
   barRead,
+  croppedBars,
   discountTask,
   everyKth,
   frequency,
@@ -193,7 +194,10 @@ export const STAGE_PROZENT = makeStage(
       "Säulen vergleichen",
       "Gleich hohe Säulen und eine größte Säule siehst du ohne Rechnung.",
       barsBasic(),
-      [pieAngle("mittelpunktswinkel"), percentName("viertel-prozent")],
+      [
+        pieAngle("mittelpunktswinkel"),
+        percentName("viertel-prozent", [10, 20, 40, 50, 75]),
+      ],
     ),
     L(
       7,
@@ -224,7 +228,7 @@ export const STAGE_PROZENT = makeStage(
       "Abgeschnittene Achse",
       "Liegt der Achsenanfang über 0, werden die Säulen kürzer gezeichnet. Die Zahlen bleiben.",
       trickBasic(),
-      [barRead("achse-summe"), frequency("anteil-trotz-bild")],
+      [croppedBars("achse-summe"), croppedBars("anteil-trotz-bild")],
     ),
     L(
       8,

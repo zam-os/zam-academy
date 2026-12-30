@@ -1161,6 +1161,16 @@ main:has(.studio) {
 	border-top: 1px solid var(--line);
 	padding-top: 0.7rem;
 }
+.vote-chart {
+	display: block;
+	width: min(100%, 19rem);
+	margin: 0.6rem 0;
+	background: #fffdf6;
+	border-radius: 0.6rem;
+	font:
+		600 18px system-ui,
+		sans-serif;
+}
 .question {
 	max-width: 46rem;
 }
