@@ -65,7 +65,7 @@ writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
 const readmeTxt = `========================================================================
-ZAM ACADEMY · MATHEMATIK 5 GYMNASIUM (LehrplanPLUS Bayern)
+ZAM ACADEMY · MATHEMATIK 6 GYMNASIUM (LehrplanPLUS Bayern)
 ========================================================================
 
 SOFORT-START OHNE INSTALLATION
@@ -78,9 +78,9 @@ SOFORT-START OHNE INSTALLATION
 Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: mit Hinweis) und
-- 🦅 Level 2 (Transfer: Textaufgaben ohne Hinweis).
+Baue mit Nora und Tariq eine Flussstadt. Für ein Gebäude löst du die
+drei Werkstattaufträge, den Schnellcheck und drei Aufgaben mit Tipp.
+Zwei Bonusaufgaben und der eigene Text mit Muster sind freiwillig.
 
 Behalten mit ZAM: Die Zelle "Mathematik 6 Gymnasium (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

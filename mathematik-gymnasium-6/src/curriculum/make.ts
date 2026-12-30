@@ -1,7 +1,20 @@
-import type { ExerciseGenerator, FormulaEntry, Lesson, QuizQuestion } from "../model/types";
+import type {
+  ExerciseGenerator,
+  ExerciseTask,
+  FormulaEntry,
+  Lesson,
+  QuizQuestion,
+} from "../model/types";
+import { transfer } from "./bonus";
+import type { Rng } from "../exercises/rng";
 import { makeLesson } from "./builders";
 import { familyLab, type GoalSpec, type LabKind } from "./labs";
 
+/** A required problem. The lesson pairs it with its transfer problem below. */
+export interface Guided {
+  id: string;
+  make: (rng: Rng) => ExerciseTask;
+}
 export const F = (name: string, html: string, quantities: string): FormulaEntry => ({
   name,
   html,
@@ -39,7 +52,7 @@ export function lesson(
   labTitle: string,
   intro: string,
   goals: GoalSpec[],
-  exercises: ExerciseGenerator[],
+  exercises: Guided[],
 ): Lesson {
   return makeLesson(stage, step, section, {
     id,
@@ -50,6 +63,12 @@ export function lesson(
     formulas,
     quiz,
     lab: familyLab(id, kind, labTitle, intro, goals),
-    exercises,
+    exercises: exercises.map(
+      ({ id, make }, index): ExerciseGenerator => ({
+        id,
+        make: (rng, variant) =>
+          variant === 1 ? make(rng) : transfer(kind, index, rng),
+      }),
+    ),
   });
 }
