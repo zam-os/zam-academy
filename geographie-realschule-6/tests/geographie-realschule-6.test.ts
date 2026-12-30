@@ -17,16 +17,13 @@ import {
 	recordExploration,
 } from "../src/models";
 import {
-	freshProgress,
 	isComplete,
 	parseProgress,
 	STORAGE_KEY,
 	writingKey,
 } from "../src/storage/progress";
-import { renderDiagram } from "../src/ui/diagrams";
-import { mapPoint, renderStateFinder } from "../src/ui/maps";
-import { initialModelState, renderModel } from "../src/ui/models";
-import { checkWorkshop } from "../src/workshop";
+import { studioLesson } from "../src/studio/content";
+import { BOUNDS, mapXY } from "../src/studio/scenes/map-bg";
 import {
 	lessonLink,
 	parseTrainingDeepLink,
@@ -70,9 +67,9 @@ describe("curriculum and usable lesson content", () => {
 				expect(SOURCES.some((source) => source.id === id)).toBe(true);
 	});
 	it.each(LESSONS)(
-		"supports an unsolved workshop and two distinct tasks in $id",
+		"provides full curriculum text, two writing tasks and a reactive studio lesson in $id",
 		(lesson) => {
-			const { quiz, tasks, workshop } = lesson;
+			const { quiz, tasks } = lesson;
 			expect(lesson.paragraphs.length).toBeGreaterThanOrEqual(2);
 			expect(new Set([quiz.answer, ...quiz.wrong]).size).toBe(3);
 			expect(quiz.explanation.length).toBeGreaterThan(25);
@@ -82,19 +79,9 @@ describe("curriculum and usable lesson content", () => {
 				expect(task.criteria).toHaveLength(3);
 				expect(task.model.length).toBeGreaterThan(90);
 			}
-			expect(
-				checkWorkshop(
-					workshop,
-					workshop.entries.map(() => -1),
-				),
-			).toEqual([false, false, false]);
-			expect(
-				checkWorkshop(
-					workshop,
-					workshop.entries.map((entry) => entry.target),
-				),
-			).toEqual([true, true, true]);
-			expect(lesson.model || renderDiagram(lesson.id)).toBeTruthy();
+			const studio = studioLesson(lesson.id);
+			expect(studio.picture.art.length).toBeGreaterThan(100);
+			expect(studio.rounds).toHaveLength(3);
 			expect(JSON.stringify(lesson)).not.toMatch(/\d\.\d|(?<!\w)-\d/);
 		},
 	);
@@ -102,20 +89,13 @@ describe("curriculum and usable lesson content", () => {
 
 describe("maps, scenarios and quantitative models", () => {
 	it.each(LESSONS.filter((lesson) => lesson.model))(
-		"visits every rendered scenario in $id",
+		"defines valid model scenario sets for v0.0 migration in $id",
 		(lesson) => {
 			const kind = lesson.model!;
 			let visited: string[] = [];
 			expect(modelReady(kind, visited)).toBe(false);
 			expect(recordExploration(kind, visited, "invented")).toEqual([]);
 			for (const { id, label } of MODEL_SCENARIOS[kind]) {
-				const html = renderModel(lesson, visited, {
-					...initialModelState(),
-					selected: id,
-				});
-				expect(html).toContain(`data-scenario="${id}" aria-pressed="true"`);
-				expect(html).toContain('role="img"');
-				expect(html).not.toMatch(/NaN|undefined/);
 				expect(label).not.toBe("");
 				visited = recordExploration(kind, visited, id);
 			}
@@ -145,24 +125,22 @@ describe("maps, scenarios and quantitative models", () => {
 		expect(energyKwh(60, 5) - energyKwh(10, 5)).toBeCloseTo(0.25);
 		expect(fmt(-4.5)).toBe("−4,5");
 	});
-	it("locates every state finder marker inside the mapping viewport", () => {
+	it("projects all 51 European states inside the 800x400 offline map viewport", () => {
 		expect(EUROPEAN_STATES).toHaveLength(51);
 		expect(new Set(EUROPEAN_STATES.map(([code]) => code)).size).toBe(51);
-		for (const [code, state, , lon, lat] of EUROPEAN_STATES) {
-			const [x, y] = mapPoint(lon, lat, [-25, 77, 32, 72]);
-			expect(x).toBeGreaterThan(10);
-			expect(x).toBeLessThan(690);
-			expect(y).toBeGreaterThan(10);
-			expect(y).toBeLessThan(340);
-			expect(renderStateFinder(code)).toContain(state);
+		for (const [, , , lon, lat] of EUROPEAN_STATES) {
+			const [x, y] = mapXY(lon, lat, BOUNDS.europe);
+			expect(x).toBeGreaterThanOrEqual(0);
+			expect(x).toBeLessThanOrEqual(800);
+			expect(y).toBeGreaterThanOrEqual(0);
+			expect(y).toBeLessThanOrEqual(400);
 		}
-		expect(renderStateFinder("TUR")).toContain("Ankara");
-		for (const code of ["DEU", "KOS"]) {
-			expect(renderStateFinder(code)).toContain(
-				`class="map-country selected-country" data-map-country="${code}"`,
-			);
-		}
-		expect(renderStateFinder("KOS")).toContain("Pristina");
+		expect(EUROPEAN_STATES.find(([code]) => code === "TUR")?.[2]).toBe(
+			"Ankara",
+		);
+		expect(EUROPEAN_STATES.find(([code]) => code === "KOS")?.[2]).toBe(
+			"Pristina",
+		);
 	});
 });
 
@@ -255,23 +233,34 @@ describe("ZAM cell contract and legacy review history", () => {
 	});
 });
 
-describe("local progress", () => {
-	it("isolates Grade 6 storage and requires the model, workshop, quiz and Level 1 comparison", () => {
+describe("local progress migration from v0.0", () => {
+	it("isolates Grade 6 storage and migrates completed v0.0 lessons via earlier", () => {
 		const lesson = LESSONS[0];
 		const id = lesson.id;
-		const data = freshProgress();
 		expect(STORAGE_KEY).toContain("rs6");
-		data.quizDone = [id, "geo-geographie"];
-		data.workshopDone = [id];
-		data.writingDone = [writingKey(id, 1)];
-		data.drafts[writingKey(id, 1)] = "Die Donau fließt vorwiegend nach Osten.";
-		expect(isComplete(data, id)).toBe(false);
-		data.explored[id] = MODEL_SCENARIOS.europa
-			.map((entry) => entry.id)
-			.concat(["invalid"]);
-		const restored = parseProgress(JSON.stringify(data));
-		expect(restored.quizDone).toEqual([id]);
-		expect(restored.explored[id]).not.toContain("invalid");
+		const partial = {
+			quizDone: [id, "geo-geographie"],
+			workshopDone: [id],
+			writingDone: [writingKey(id, 1)],
+			drafts: {
+				[writingKey(id, 1)]: "Die Donau fließt vorwiegend nach Osten.",
+			},
+			explored: { [id]: ["overview"] },
+		};
+		const half = parseProgress(JSON.stringify(partial));
+		expect(half.quizDone).toEqual([id]);
+		expect(isComplete(half, id)).toBe(false);
+
+		const completeV00 = {
+			...partial,
+			explored: {
+				[id]: MODEL_SCENARIOS.europa
+					.map((entry) => entry.id)
+					.concat(["invalid"]),
+			},
+		};
+		const restored = parseProgress(JSON.stringify(completeV00));
+		expect(restored.earlier).toEqual([id]);
 		expect(isComplete(restored, id)).toBe(true);
 	});
 });

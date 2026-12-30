@@ -1,568 +1,276 @@
+import "./styles.css";
+import "./studio/studio.css";
 import { findLesson, LESSONS, SOURCES, STAGES } from "./curriculum";
-import { renderDiagram } from "./ui/diagrams";
-import { renderHeroMap } from "./ui/maps";
-import type { Lesson, Level } from "./model/types";
-import { MODEL_SCENARIOS, modelReady, recordExploration } from "./models";
-import { PROJECT_FIELDS, type ProjectField, projectReady } from "./project";
+import type { Lesson } from "./model/types";
+import { MOTION_KEY } from "./motion";
+import { canReview, esc } from "./practice";
+import type { ProjectField } from "./project";
 import {
 	completion,
-	freshProgress,
+	hasBegun,
 	isComplete,
 	loadProgress,
+	mergeProgress,
+	resetProgress,
+	STORAGE_KEY,
 	saveProgress,
-	writingKey,
 } from "./storage/progress";
-import { initialModelState, type ModelState, renderModel } from "./ui/models";
-import { projectStatus, renderProject } from "./ui/project";
-import { showToast } from "./ui/toast";
-import {
-	canAcceptSelfAssessment,
-	canReviewDraft,
-	checkWorkshop,
-	esc,
-	initialOrder,
-	moveEntry,
-	shuffle,
-} from "./workshop";
+import { studioLesson } from "./studio/content";
+import { renderStudioLesson, starsHtml } from "./studio/lesson";
+import { starsOf } from "./studio/stars";
+import { bindWay, wayHtml } from "./studio/way";
 import {
 	parseTrainingDeepLink,
+	ZAM_CELL_ID,
 	ZAM_CELL_TITLE,
 	zamEnrolRequest,
 } from "./zam/zam-link";
 
 declare const __ZAM_CARD_COUNT__: number;
 
+function element<T extends Element = HTMLElement>(selector: string): T {
+	const found = document.querySelector<T>(selector);
+	if (!found) throw new Error(`Missing page element: ${selector}`);
+	return found;
+}
+const main = element<HTMLElement>("#main");
+const dialog = element<HTMLDialogElement>("#dialog");
 let progress = loadProgress();
+let baseline = structuredClone(progress);
 let view: "path" | "lesson" | "reference" = "path";
-const main = document.querySelector<HTMLElement>("#main")!;
-const orders = new Map<string, number[]>();
-const assignments = new Map<string, number[]>();
-const workshopFeedback = new Set<string>();
-const quizSelections = new Map<string, number>();
-const comparisons = new Set<string>();
-const rubricChecks = new Map<string, boolean[]>();
-let storageWarningShown = false;
-const modelStates = new Map<string, ModelState>();
-function visibleLessons(): Lesson[] {
-	return LESSONS;
+let routeNotice = "";
+let arrival: Lesson | undefined;
+let openStop = "";
+let wantedStep: string | null = null;
+
+function toTop(): void {
+	const card = view === "lesson" ? main.querySelector(".studio") : null;
+	const top = card ? card.getBoundingClientRect().top + scrollY - 4 : 0;
+	window.scrollTo({ top, behavior: "instant" });
 }
 
-function lessonModel(lesson: Lesson): string {
-	if (!lesson.model) return "";
-	if (!modelStates.has(lesson.id))
-		modelStates.set(lesson.id, initialModelState());
-	return renderModel(
-		lesson,
-		progress.explored[lesson.id] ?? [],
-		modelStates.get(lesson.id)!,
-	);
-}
-function refreshLessonStatus(lesson: Lesson): void {
-	const model = main.querySelector("#aside-model");
-	if (model && lesson.model)
-		model.textContent = `${modelReady(lesson.model, progress.explored[lesson.id] ?? []) ? "✓" : "○"} Vergleichssituationen geöffnet`;
-	const project = main.querySelector("#aside-project");
-	if (project && lesson.projectStep)
-		project.textContent = `${projectReady(progress.project, lesson.projectStep) ? "✓" : "○"} Eigener Recherchebogen ausgefüllt`;
-	const notice = main.querySelector("#lesson-status");
-	if (notice)
-		notice.textContent = isComplete(progress, lesson.id)
-			? "✓ Diese Lektion ist abgeschlossen."
-			: "Bearbeite die offenen Lernschritte. Deine Texte schätzt du selbst ein.";
-}
-
-function pageUrl(fragment = ""): string {
-	const params = new URLSearchParams(location.search);
-	params.delete("lesson");
-	params.delete("level");
-	const search = params.toString();
-	return `${location.pathname}${search ? `?${search}` : ""}${fragment}`;
-}
-
-function switchView(next: typeof view): void {
-	view = next;
-	const fragment =
-		next === "lesson"
-			? `#lesson=${progress.activeLessonId}&level=${progress.level}`
-			: next === "reference"
-				? "#view=reference"
-				: "";
-	history.pushState(null, "", pageUrl(fragment));
-	render();
-	window.scrollTo({ top: 0, behavior: "instant" });
-	main.focus({ preventScroll: true });
+function stats(): void {
+	const count = completion(progress);
+	element("#progress-strip").innerHTML =
+		`<label for="path-progress">${count.completed} von ${count.total} Lektionen geschafft</label><progress id="path-progress" value="${count.completed}" max="${count.total}">${count.percent}%</progress>`;
 }
 
 function persist(): void {
-	if (!saveProgress(progress)) {
-		document.getElementById("storage-note")!.textContent =
-			"Speichern ist in diesem Browser gerade nicht möglich. Dein Fortschritt bleibt nur bis zum Schließen der Seite erhalten.";
-		if (!storageWarningShown)
-			showToast(
-				"Fortschritt kann gerade nur für diese Sitzung behalten werden.",
-				"warning",
-			);
-		storageWarningShown = true;
-	}
-	const stats = completion(progress);
-	document.getElementById("progress-label")!.textContent =
-		`${stats.completed} / ${stats.total} Kernlektionen`;
-	(document.getElementById("progress") as HTMLProgressElement).value =
-		stats.percent;
+	const saved = saveProgress(progress, baseline);
+	if (saved) baseline = structuredClone(progress);
+	element<HTMLElement>("#storage-warning").hidden = saved;
+	syncSavedState();
+	stats();
 }
 
-function openLesson(id: string): void {
-	const lesson = findLesson(id);
-	if (!lesson) return;
-	progress.activeLessonId = id;
-	view = "lesson";
-	history.pushState(
-		null,
-		"",
-		pageUrl(`#lesson=${encodeURIComponent(id)}&level=${progress.level}`),
-	);
+/** Update open drafts or project fields after a cross-tab merge without blowing away the DOM. */
+function syncSavedState(): void {
+	const draft = main.querySelector<HTMLTextAreaElement>("#draft");
+	if (view !== "lesson" || !draft) return;
+	for (const field of main.querySelectorAll<
+		HTMLInputElement | HTMLTextAreaElement
+	>("[data-project]")) {
+		const saved = progress.project[field.dataset.project as ProjectField];
+		if (field.value !== saved) field.value = saved;
+	}
+	const key = draft.getAttribute("data-writing-key");
+	if (!key) return;
+	const saved = progress.drafts[key] ?? "";
+	if (draft.value === saved) return;
+	draft.value = saved;
+	element<HTMLButtonElement>("#compare").disabled = !canReview(saved);
+	element("#comparison").innerHTML = "";
+	element("#writing-status").textContent =
+		"Der Entwurf wurde in einem anderen Tab geändert. Bitte erneut vergleichen.";
+}
+
+const pageUrl = (): string => `${location.pathname}${location.search}`;
+
+function navigate(id?: string): void {
+	routeNotice = "";
+	const lesson = id ? findLesson(id) : undefined;
+	if (lesson) {
+		progress.activeLessonId = lesson.id;
+		openStop = String(lesson.lb);
+		view = "lesson";
+	} else view = id === "reference" ? "reference" : "path";
+	const hash =
+		view === "lesson"
+			? `#lesson=${id}`
+			: view === "reference"
+				? "#view=reference"
+				: "";
+	history.replaceState(null, "", `${pageUrl()}${hash}`);
 	persist();
 	render();
-	window.scrollTo({ top: 0, behavior: "instant" });
 	main.focus({ preventScroll: true });
-}
-
-function status(lesson: Lesson): string {
-	if (isComplete(progress, lesson.id)) return "Abgeschlossen";
-	if (
-		progress.quizDone.includes(lesson.id) ||
-		progress.workshopDone.includes(lesson.id) ||
-		progress.drafts[writingKey(lesson.id, 1)]
-	)
-		return "Begonnen";
-	return "Starten";
-}
-
-function renderPath(): string {
-	const stats = completion(progress);
-	return `<section class="hero"><div><span class="eyebrow">GEOGRAPHIE · KLASSE 6</span><h1>Entdecke <br>Europa.</h1><p>Verfolge Flüsse und Verkehrswege, vergleiche Klimadiagramme und finde heraus, wie Menschen Europas Landschaften nutzen.</p><button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button></div><aside class="hero-note">${renderHeroMap()}<p><strong>${LESSONS.length} Lektionen</strong> in sieben Lernbereichen</p></aside></section>
-  <div class="path-heading"><div><h2>Dein Lernpfad</h2><p>Jede Lektion ist frei zugänglich. Du kannst jederzeit zurückspringen.</p></div></div>
-  <div class="stages">${STAGES.map((stage) => {
-		const lessons = LESSONS.filter((lesson) => lesson.lb === stage.lb);
-		const complete = lessons.filter((lesson) =>
-			isComplete(progress, lesson.id),
-		).length;
-		return `<section class="stage" data-lb="${stage.lb}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${stage.icon}</span><div><h3>${esc(stage.shortTitle)}</h3></div><span class="stage-count">${complete} / ${lessons.length}</span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? "✓" : "·"}</span><span><strong>${esc(lesson.title)}</strong><small>${esc(lesson.period)}</small></span><span class="lesson-status">${status(lesson)}</span></button></li>`).join("")}</ol></section>`;
-	}).join(
-		"",
-	)}</div><aside class="notice"><strong>Dein Europaporträt</strong><p>Wähle ein Land und ergänze deine Befunde zu jedem Lernbereich. Dein Entwurf bleibt in diesem Browser.</p><button class="button secondary" type="button" data-open="europa-laenderprojekt">Zum Länderporträt</button></aside><button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>`;
-}
-
-function renderWorkshop(lesson: Lesson): string {
-	const work = lesson.workshop;
-	let order = orders.get(lesson.id);
-	if (!order) {
-		order = initialOrder(work, lesson.id);
-		orders.set(lesson.id, order);
-	}
-	const answer =
-		work.kind === "timeline"
-			? order
-			: (assignments.get(lesson.id) ?? work.entries.map(() => -1));
-	const feedback = workshopFeedback.has(lesson.id);
-	const results = checkWorkshop(work, answer);
-	return `<section class="panel workshop" aria-labelledby="workshop-heading"><div class="panel-heading"><span class="eyebrow">02 · WERKSTATT</span><span class="done-mark">${progress.workshopDone.includes(lesson.id) ? "✓ Einmal gelöst" : ""}</span></div><h2 id="workshop-heading">${esc(work.title)}</h2><p>${esc(work.instruction)}</p>
-  ${work.material ? `<div class="document"><span class="small">${esc(work.materialLabel ?? "Darstellungstext für diese Übung")}</span><p>${esc(work.material)}</p></div>` : ""}
-  ${
-		work.kind === "timeline"
-			? `<ol class="timeline">${order.map((entryIndex, position) => `<li><span class="position">${position + 1}</span><span class="event-text">${esc(work.entries[entryIndex].text)}</span><div class="move-buttons"><button type="button" data-move="${position}" data-delta="-1" aria-label="${esc(work.entries[entryIndex].text)} nach oben" ${position === 0 ? "disabled" : ""}>↑</button><button type="button" data-move="${position}" data-delta="1" aria-label="${esc(work.entries[entryIndex].text)} nach unten" ${position === order.length - 1 ? "disabled" : ""}>↓</button></div></li>`).join("")}</ol>`
-			: `<div class="classification">${order
-					.map((index) => {
-						const entry = work.entries[index];
-						return `<label><span>${esc(entry.text)}</span><select data-assign="${index}" aria-label="${esc(entry.text)}"><option value="-1">Bitte zuordnen</option>${work.categories.map((category, value) => `<option value="${value}" ${answer[index] === value ? "selected" : ""}>${esc(category)}</option>`).join("")}</select></label>`;
-					})
-					.join("")}</div>`
-	}
-  <button type="button" id="check-workshop" class="button secondary">Zuordnung prüfen</button>
-  ${feedback ? `<div class="feedback ${results.every(Boolean) ? "success" : "hint"}" role="status"><strong>${results.every(Boolean) ? "Die Zuordnung stimmt." : `${results.filter(Boolean).length} von ${results.length} stimmen. Prüfe die übrigen noch einmal.`}</strong><ul>${order.map((entryIndex, position) => `<li>${results[work.kind === "timeline" ? position : entryIndex] ? "✓" : "→"} ${esc(work.entries[entryIndex].feedback)}</li>`).join("")}</ul><p>${esc(work.conclusion)}</p></div>` : ""}</section>`;
-}
-
-function renderWriting(lesson: Lesson): string {
-	const key = writingKey(lesson.id, progress.level);
-	const task = lesson.tasks[progress.level];
-	const draft = progress.drafts[key] ?? "";
-	const comparing = comparisons.has(key);
-	const checks = rubricChecks.get(key) ?? [false, false, false];
-	return `<section class="panel writing" aria-labelledby="writing-heading"><div class="panel-heading"><span class="eyebrow">03 · SELBST BEGRÜNDEN</span><span class="done-mark" id="writing-done">${progress.writingDone.includes(key) ? "✓ Selbst eingeschätzt" : ""}</span></div><h2 id="writing-heading">${progress.level === 1 ? "Mit Leitfragen arbeiten" : "Auf einen neuen Fall übertragen"}</h2><p class="task-prompt" lang="${lesson.language ?? "de"}">${esc(task.prompt)}</p>
-  ${progress.level === 1 ? `<details><summary>Leitfragen anzeigen</summary><ul>${task.hints.map((hint) => `<li>${esc(hint)}</li>`).join("")}</ul></details>` : `<p class="small">Formuliere erst deinen eigenen Gedankengang. Die Vergleichsantwort folgt danach.</p>`}
-  <label class="answer-label" for="draft">Deine Antwort</label><textarea id="draft" rows="5" maxlength="8000" placeholder="Schreibe zwei bis vier begründete Sätze …">${esc(draft)}</textarea><p class="small">Dein Text bleibt in diesem Browser. Er wird nicht automatisch bewertet.</p><button type="button" id="compare" class="button secondary" ${canReviewDraft(draft) ? "" : "disabled"}>Mit einer möglichen Antwort vergleichen</button><span class="small" id="draft-note">${canReviewDraft(draft) ? "" : "Schreibe zunächst mindestens 20 Zeichen."}</span>
-  ${comparing ? `<div class="model-answer"><h3>Eine mögliche Antwort</h3><p lang="${lesson.language ?? "de"}">${esc(task.model)}</p><p>Andere Formulierungen und begründete Urteile sind möglich. Vergleiche deinen Text anhand dieser Kriterien:</p><div class="rubric">${task.criteria.map((criterion, i) => `<label><input type="checkbox" data-rubric="${i}" ${checks[i] ? "checked" : ""}>${esc(criterion)}</label>`).join("")}</div><div class="self-actions"><button type="button" class="button accent" id="accept-writing" ${canAcceptSelfAssessment(draft, checks) ? "" : "disabled"}>Meine Antwort erfüllt die Kriterien</button><button type="button" class="text-button" id="revise-writing">Ich überarbeite noch</button></div><p class="small">Diese Einschätzung gibst du selbst ab. Sie ist keine automatische Prüfung und verändert keine ZAM-Karten.</p></div>` : ""}</section>`;
-}
-
-function renderLesson(): string {
-	const lesson = findLesson(progress.activeLessonId)!;
-	const stage = STAGES.find((entry) => entry.lb === lesson.lb)!;
-	const options = shuffle([0, 1, 2], `${lesson.id}:quiz`);
-	const labels = [lesson.quiz.answer, ...lesson.quiz.wrong];
-	const selected = quizSelections.get(lesson.id);
-	const visible = visibleLessons();
-	const index = visible.indexOf(lesson);
-	return `<article lang="de" data-lb="${lesson.lb}"><div class="lesson-top"><button type="button" class="text-button" data-view="path">← Zum Lernpfad</button><label class="level-select">Arbeitsweise <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · mit Leitfragen</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · Transfer</option></select></label></div>
-  <header class="lesson-heading"><span class="eyebrow">${esc(stage.shortTitle)}</span><h1 lang="${lesson.language ?? "de"}">${esc(lesson.title)}</h1><p class="period">${esc(lesson.period)}</p><p class="intro">${esc(lesson.intro)}</p></header>
-  <div class="lesson-columns"><div class="lesson-content">${lessonModel(lesson)}<section class="panel reading" lang="${lesson.language ?? "de"}"><span class="eyebrow">01 · VERSTEHEN</span>${lesson.paragraphs.map((paragraph, i) => `<p>${esc(paragraph)}</p>${i === 0 ? renderDiagram(lesson.id) : ""}`).join("")}<p class="takeaway"><strong>Merke</strong>${esc(lesson.takeaway)}</p></section>
-  <section class="panel quiz" lang="${lesson.language ?? "de"}"><div class="panel-heading"><h2>Schnellcheck</h2><span class="done-mark">${progress.quizDone.includes(lesson.id) ? "✓ Einmal richtig" : ""}</span></div><p>${esc(lesson.quiz.question)}</p><div class="quiz-options">${options.map((i) => `<button type="button" data-choice="${i}" class="quiz-choice ${selected === i ? "selected" : ""}" aria-pressed="${selected === i}">${esc(labels[i])}</button>`).join("")}</div>${selected !== undefined ? `<p class="feedback ${selected === 0 ? "success" : "hint"}" role="status"><strong>${selected === 0 ? "Richtig. " : "Prüfe noch einmal. "}</strong>${esc(lesson.quiz.explanation)}</p>` : ""}</section>
-  ${renderWorkshop(lesson)}${lesson.projectStep ? renderProject(lesson, progress.project) : ""}${renderWriting(lesson)}</div><aside class="lesson-aside"><section class="aside-card"><h2>Dein Lernschritt</h2><ul class="checklist">${lesson.model ? `<li id="aside-model">${modelReady(lesson.model, progress.explored[lesson.id] ?? []) ? "✓" : "○"} Vergleichssituationen geöffnet</li>` : ""}${lesson.projectStep ? `<li id="aside-project">${projectReady(progress.project, lesson.projectStep) ? "✓" : "○"} Eigener Recherchebogen ausgefüllt</li>` : ""}<li>${progress.quizDone.includes(lesson.id) ? "✓" : "○"} Schnellcheck</li><li>${progress.workshopDone.includes(lesson.id) ? "✓" : "○"} Werkstatt gelöst</li><li id="aside-writing">${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "✓" : "○"} Level 1 selbst eingeschätzt</li></ul><p class="small" id="lesson-status">${isComplete(progress, lesson.id) ? "✓ Diese Lektion ist abgeschlossen." : "Bearbeite die offenen Lernschritte. Deine Texte schätzt du selbst ein."}</p><p class="small">Level 2 ist eine zusätzliche Vertiefung. Die Kernfortschritte zählen Level 1.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
-		.map((id) => SOURCES.find((source) => source.id === id)!)
-		.map(
-			(source) =>
-				`<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)} ↗</a></li>`,
-		)
-		.join(
-			"",
-		)}</ul><p class="small">Die Texte und Übungsdaten sind eigens verfasst. Die verlinkten Fachquellen ermöglichen eine weitere Prüfung.</p></section><section class="aside-card"><h2>Damit es bleibt</h2><p class="small">ZAM hält das Wissen mit kurzen Wiederholungen fest. Jede Karte führt hierher zurück.</p><button type="button" class="button secondary" data-zam>In ZAM festigen</button></section></aside></div>
-  <nav class="lesson-navigation" aria-label="Lektionen">${index > 0 ? `<button type="button" data-open="${visible[index - 1].id}" class="button secondary">← Vorherige Lektion</button>` : "<span></span>"}${index >= 0 && index < visible.length - 1 ? `<button type="button" data-open="${visible[index + 1].id}" class="button accent">Nächste Lektion →</button>` : `<button type="button" data-view="path" class="button accent">Zum Lernpfad</button>`}</nav></article>`;
-}
-
-function renderReference(): string {
-	return `<section class="reference"><span class="eyebrow">NACHSCHLAGEN</span><h1>Orientierung behalten</h1><p>Die Merksätze helfen beim Wiederholen. Für Zusammenhänge, Quellenkritik und Urteile öffnest du die jeweilige Lektion.</p>${STAGES.map(
-		(stage) =>
-			`<section class="panel"><h2>${esc(stage.shortTitle)}${stage.optional ? " · optional" : ""}</h2><dl>${LESSONS.filter(
-				(lesson) => lesson.lb === stage.lb,
-			)
-				.map(
-					(lesson) =>
-						`<dt><button type="button" data-open="${lesson.id}" class="text-button">${esc(lesson.title)}</button></dt><dd>${esc(lesson.takeaway)}</dd>`,
-				)
-				.join("")}</dl></section>`,
-	).join(
-		"",
-	)}<section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich und Quellenprüfung: 18. November 2026. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section></section>`;
+	toTop();
 }
 
 function render(): void {
-	main.innerHTML =
-		view === "path"
-			? renderPath()
-			: view === "lesson"
-				? renderLesson()
-				: renderReference();
 	document
-		.querySelectorAll<HTMLButtonElement>("header nav [data-view]")
+		.querySelectorAll<HTMLButtonElement>("[data-view]")
 		.forEach((button) => {
-			button.setAttribute(
-				"aria-current",
-				button.dataset.view === view ? "page" : "false",
-			);
-		});
-	main.querySelectorAll<HTMLButtonElement>("[data-open]").forEach((button) => {
-		button.addEventListener("click", () => openLesson(button.dataset.open!));
-	});
-	main.querySelectorAll<HTMLButtonElement>("[data-view]").forEach((button) => {
-		button.addEventListener("click", () => {
-			switchView(button.dataset.view as typeof view);
-		});
-	});
-	main.querySelector("#reset")?.addEventListener("click", showReset);
-	if (view === "lesson") bindLesson(findLesson(progress.activeLessonId)!);
-}
-
-function bindLesson(lesson: Lesson): void {
-	const key = writingKey(lesson.id, progress.level);
-	const work = lesson.workshop;
-	bindModel(lesson);
-	main
-		.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("[data-project]")
-		.forEach((input) => {
-			input.addEventListener("input", () => {
-				const field = input.dataset.project as ProjectField;
-				if (!Object.hasOwn(PROJECT_FIELDS, field)) return;
-				progress.project[field] = input.value.slice(0, 4000);
-				main.querySelector("#project-status")!.textContent = projectStatus(
-					lesson,
-					progress.project,
-				);
-				persist();
-				refreshLessonStatus(lesson);
-			});
-		});
-	main.querySelector("#level")?.addEventListener("change", (event) => {
-		progress.level = Number((event.target as HTMLSelectElement).value) as Level;
-		history.replaceState(
-			null,
-			"",
-			pageUrl(`#lesson=${lesson.id}&level=${progress.level}`),
-		);
-		persist();
-		render();
-		main
-			.querySelector<HTMLSelectElement>("#level")
-			?.focus({ preventScroll: true });
-	});
-	main
-		.querySelectorAll<HTMLButtonElement>("[data-choice]")
-		.forEach((button) => {
-			button.addEventListener("click", () => {
-				const choice = Number(button.dataset.choice);
-				quizSelections.set(lesson.id, choice);
-				if (choice === 0 && !progress.quizDone.includes(lesson.id))
-					progress.quizDone.push(lesson.id);
-				persist();
-				render();
-				main
-					.querySelector<HTMLButtonElement>(`[data-choice="${choice}"]`)
-					?.focus({ preventScroll: true });
-			});
-		});
-	main.querySelectorAll<HTMLButtonElement>("[data-move]").forEach((button) => {
-		button.addEventListener("click", () => {
-			const index = Number(button.dataset.move),
-				delta = Number(button.dataset.delta) as -1 | 1;
-			orders.set(lesson.id, moveEntry(orders.get(lesson.id)!, index, delta));
-			workshopFeedback.delete(lesson.id);
-			render();
-			main
-				.querySelector<HTMLButtonElement>(
-					`[data-move="${index + delta}"][data-delta="${-delta}"]`,
-				)
-				?.focus({ preventScroll: true });
-		});
-	});
-	main
-		.querySelectorAll<HTMLSelectElement>("[data-assign]")
-		.forEach((select) => {
-			select.addEventListener("change", () => {
-				const answer = assignments.get(lesson.id) ?? work.entries.map(() => -1);
-				answer[Number(select.dataset.assign)] = Number(select.value);
-				assignments.set(lesson.id, answer);
-				workshopFeedback.delete(lesson.id);
-				main.querySelector(".workshop .feedback")?.remove();
-			});
-		});
-	main.querySelector("#check-workshop")?.addEventListener("click", () => {
-		const answer =
-			work.kind === "timeline"
-				? orders.get(lesson.id)!
-				: (assignments.get(lesson.id) ?? []);
-		if (
-			checkWorkshop(work, answer).every(Boolean) &&
-			!progress.workshopDone.includes(lesson.id)
-		)
-			progress.workshopDone.push(lesson.id);
-		workshopFeedback.add(lesson.id);
-		persist();
-		render();
-	});
-	main.querySelector("#draft")?.addEventListener("input", (event) => {
-		const text = (event.target as HTMLTextAreaElement).value;
-		progress.drafts[key] = text;
-		progress.writingDone = progress.writingDone.filter(
-			(entry) => entry !== key,
-		);
-		rubricChecks.delete(key);
-		comparisons.delete(key);
-		main.querySelector(".model-answer")?.remove();
-		(main.querySelector("#compare") as HTMLButtonElement).disabled =
-			!canReviewDraft(text);
-		main.querySelector("#draft-note")!.textContent = canReviewDraft(text)
-			? ""
-			: "Schreibe zunächst mindestens 20 Zeichen.";
-		main.querySelector("#writing-done")!.textContent = "";
-		if (progress.level === 1)
-			main.querySelector("#aside-writing")!.textContent =
-				"○ Level 1 selbst eingeschätzt";
-		persist();
-		refreshLessonStatus(lesson);
-	});
-	main.querySelector("#compare")?.addEventListener("click", () => {
-		if (!canReviewDraft(progress.drafts[key] ?? "")) return;
-		comparisons.add(key);
-		render();
-		main.querySelector(".model-answer")?.scrollIntoView({
-			block: "nearest",
-			behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-				? "instant"
-				: "smooth",
-		});
-	});
-	main
-		.querySelectorAll<HTMLInputElement>("[data-rubric]")
-		.forEach((checkbox) => {
-			checkbox.addEventListener("change", () => {
-				const checks = rubricChecks.get(key) ?? [false, false, false];
-				checks[Number(checkbox.dataset.rubric)] = checkbox.checked;
-				rubricChecks.set(key, checks);
-				(main.querySelector("#accept-writing") as HTMLButtonElement).disabled =
-					!canAcceptSelfAssessment(progress.drafts[key] ?? "", checks);
-			});
-		});
-	main.querySelector("#accept-writing")?.addEventListener("click", () => {
-		if (
-			!comparisons.has(key) ||
-			!canAcceptSelfAssessment(
-				progress.drafts[key] ?? "",
-				rubricChecks.get(key) ?? [],
+			if (
+				button.dataset.view === view ||
+				(view === "lesson" && button.dataset.view === "path")
 			)
-		)
-			return;
-		if (!progress.writingDone.includes(key)) progress.writingDone.push(key);
-		persist();
-		render();
-		showToast(
-			isComplete(progress, lesson.id)
-				? "Lektion abgeschlossen. Du kannst weiterlernen oder Level 2 vertiefen."
-				: "Deine Selbsteinschätzung wurde gespeichert.",
-			"info",
-		);
-	});
-	main.querySelector("#revise-writing")?.addEventListener("click", () => {
-		comparisons.delete(key);
-		rubricChecks.delete(key);
-		progress.writingDone = progress.writingDone.filter(
-			(entry) => entry !== key,
-		);
-		persist();
-		render();
-		main.querySelector<HTMLTextAreaElement>("#draft")?.focus();
-	});
-	main.querySelectorAll("[data-zam]").forEach((button) => {
-		button.addEventListener("click", showZam);
-	});
-}
-
-function bindModel(lesson: Lesson): void {
-	if (!lesson.model) return;
-	const kind = lesson.model;
-	const update = (state: ModelState, focusSelector?: string) => {
-		modelStates.set(lesson.id, state);
-		const container = main.querySelector(".exploration");
-		if (container) container.outerHTML = lessonModel(lesson);
-		bindModel(lesson);
-		persist();
-		refreshLessonStatus(lesson);
-		if (focusSelector)
-			main
-				.querySelector<HTMLElement>(focusSelector)
-				?.focus({ preventScroll: true });
-	};
-	main
-		.querySelectorAll<HTMLButtonElement>("[data-scenario]")
-		.forEach((button) => {
-			button.addEventListener("click", () => {
-				const id = button.dataset.scenario!;
-				if (!MODEL_SCENARIOS[kind].some((s) => s.id === id)) return;
-				progress.explored[lesson.id] = recordExploration(
-					kind,
-					progress.explored[lesson.id] ?? [],
-					id,
-				);
-				update(
-					{ ...modelStates.get(lesson.id)!, selected: id },
-					`[data-scenario="${id}"]`,
-				);
-			});
+				button.setAttribute("aria-current", "page");
+			else button.removeAttribute("aria-current");
 		});
-	const country = main.querySelector<HTMLSelectElement>("[data-model-country]");
-	country?.addEventListener("change", () => {
-		update(
-			{ ...modelStates.get(lesson.id)!, country: country.value },
-			"[data-model-country]",
+	const lesson = findLesson(progress.activeLessonId);
+	main.dataset.stage = view === "lesson" && lesson ? String(lesson.lb) : "";
+	if (view === "lesson" && lesson) renderLesson(lesson);
+	else if (view === "reference") renderReference();
+	else renderPath();
+	stats();
+	main
+		.querySelectorAll<HTMLButtonElement>("[data-lesson]")
+		.forEach(
+			(button) =>
+				void button.addEventListener("click", () =>
+					navigate(button.dataset.lesson),
+				),
 		);
-	});
-	const hours = main.querySelector<HTMLInputElement>("[data-model-hours]");
-	hours?.addEventListener("change", () => {
-		const value = hours.valueAsNumber;
-		if (Number.isInteger(value) && value >= 1 && value <= 8) {
-			update(
-				{ ...modelStates.get(lesson.id)!, hours: value },
-				"[data-model-hours]",
-			);
-		}
-	});
+	main.querySelector("#back")?.addEventListener("click", () => navigate());
 }
 
-function dialog(title: string, body: string): HTMLDialogElement {
-	document.querySelector("dialog")?.remove();
-	const element = document.createElement("dialog");
-	element.innerHTML = `<div class="dialog-heading"><h2>${esc(title)}</h2><button type="button" class="icon-button" data-close aria-label="Schließen">×</button></div>${body}`;
-	document.body.append(element);
-	element.querySelectorAll("[data-close]").forEach((button) => {
-		button.addEventListener("click", () => element.close());
+function renderPath(): void {
+	const next = LESSONS.find((lesson) => !isComplete(progress, lesson.id));
+	main.innerHTML = `${wayHtml({
+		stages: STAGES,
+		lessons: LESSONS,
+		done: (id) => isComplete(progress, id),
+		stars: (lesson) => starsHtml(starsOf(progress, lesson)),
+		next,
+		begun: hasBegun(progress),
+		arrival,
+		open: openStop || String(next?.lb ?? STAGES[0].lb),
+		notice: routeNotice
+			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
+			: "",
+	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Drei Werkstattziele, der Schnellcheck und drei Aufgaben mit Tipp reichen für den Stempel. Zwei schwerere Bonusaufgaben und der Extra-Text sind freiwillig. Die App bewertet eigene Texte nicht. Echte Wettermessungen, der Bodenversuch, die Verkehrszählung, das Länderplakat sowie Quellenrecherche und Präsentation gehören in den Unterricht. Ein Stempel zeigt bearbeitete Aufgaben, kein geprüftes Wissen. Teilen sich mehrere ein Benutzerkonto, löscht am Ende den Lernstand und die Texte: ganz unten auf der Seite.</p><button type="button" class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></details>`;
+	bindWay(main, (stage) => {
+		openStop = stage;
 	});
-	element.addEventListener("close", () => element.remove(), { once: true });
-	element.showModal();
-	return element;
-}
-
-function showZam(): void {
-	const request = zamEnrolRequest();
-	const element = dialog(
-		"Geographie mit ZAM behalten",
-		`<p>Hier erarbeitest du Zusammenhänge. ZAM erinnert dich später mit kurzen Fragen daran. Jede Karte führt zur passenden Lektion zurück. Die Zelle enthält ${__ZAM_CARD_COUNT__} Karten und ist im Academy-Katalog verfügbar. Lehrkraftprüfung und Lehrvideos stehen noch aus.</p><ol><li>Öffne ZAM Studio → Lern-Karten → Importieren → „Aus der ZAM Academy“.</li><li>Wähle „${esc(ZAM_CELL_TITLE)}“ und „Aufnehmen“.</li></ol><p>Oder sage deinem Agenten in ZAM:</p><div class="request"><code>${esc(request)}</code><button type="button" class="button secondary" id="copy">Kopieren</button></div><p class="small" id="copy-status" role="status">Dein App-Fortschritt und deine Texte werden dabei nicht übertragen.</p><button type="button" class="button accent" data-close>Weiterlernen</button>`,
+	arrival = undefined;
+	element("#continue").addEventListener("click", () =>
+		navigate(next?.id ?? LESSONS[0].id),
 	);
-	element.querySelector("#copy")!.addEventListener("click", async () => {
-		try {
-			await navigator.clipboard.writeText(request);
-			element.querySelector("#copy-status")!.textContent = "Kopiert.";
-		} catch {
-			element.querySelector("#copy-status")!.textContent =
-				"Bitte markiere und kopiere den Satz selbst.";
-		}
-	});
-}
-
-function showReset(): void {
-	const element = dialog(
-		"Fortschritt zurücksetzen?",
-		`<p>Die Schnellchecks, Modellvergleiche, Werkstattabschlüsse, Selbsteinschätzungen, eigenen Texte und die Recherchebögen dieser App werden gelöscht. Das lässt sich nicht rückgängig machen.</p><div class="self-actions"><button type="button" class="button secondary" data-close>Abbrechen</button><button type="button" class="button danger" id="confirm-reset">Zurücksetzen</button></div>`,
+	element("#practice-info").addEventListener("click", () =>
+		navigate("reference"),
 	);
-	element.querySelector("#confirm-reset")!.addEventListener("click", () => {
-		progress = freshProgress();
-		modelStates.clear();
-		orders.clear();
-		assignments.clear();
-		workshopFeedback.clear();
-		quizSelections.clear();
-		comparisons.clear();
-		rubricChecks.clear();
-		history.replaceState(null, "", pageUrl());
-		persist();
-		render();
-		element.close();
-	});
 }
 
-function applyDeepLink(): void {
+/** Next to every free-text field: explains local browser storage on shared accounts. */
+const privacyNote = (): string =>
+	`<details class="privacy"><summary>Wo bleibt mein Text?</summary><p>Nur in diesem Browser. Hast du dein eigenes Benutzerkonto oder teilst du es mit anderen? Falls du es teilst, lösche am Ende den Lernstand und die Texte. Das geht ganz unten auf der Seite.</p></details>`;
+
+function renderLesson(lesson: Lesson): void {
+	const step = wantedStep;
+	wantedStep = null;
+	renderStudioLesson(
+		{
+			main,
+			progress: () => progress,
+			persist,
+			navigate,
+			privacyNote,
+			address: (open) =>
+				history.replaceState(
+					null,
+					"",
+					`${pageUrl()}#lesson=${lesson.id}&step=${open}`,
+				),
+			arrive: () => {
+				if (isComplete(progress, lesson.id)) arrival = lesson;
+				openStop = "";
+				navigate();
+			},
+		},
+		lesson,
+		studioLesson(lesson.id),
+		step,
+	);
+}
+
+function renderReference(): void {
+	main.innerHTML = `<div class="reference"><button type="button" class="text-button" id="back">← Zurück zur Expedition</button>
+		<h1>Merksätze &amp; Praxis</h1>
+		<p class="intro">Alle Merksätze für Europa, Klima, Landwirtschaft, Verkehr, Energie, Tourismus und aktuelle Fragen — plus Praxis-Aufträge für den Unterricht.</p>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Beim Üben startest du mit dem Schnellcheck, danach folgen drei Aufgaben mit Tipp.</p><p>Für die Werkstatt und fürs Üben bekommst du je einen Stern. Hast du alle drei Werkstattziele und die vier Pflichtaufgaben geschafft, ist die Lektion fertig und dein Stempel landet im Reisepass.</p><p>Für den dritten Stern gibt es zwei schwerere Bonusaufgaben ohne Tipp. Sie sind freiwillig. Bei „Zeigen“ kannst du zusätzlich den Extra-Text schreiben sowie dein Länderporträt und deinen Recherchebogen pflegen.</p></section>
+		<section class="panel"><h2>Im Unterricht und außerhalb der App</h2><ul>
+			<li>Führe über das Schuljahr dein eigenes Länderplakat zu einem europäischen Staat und zeige deine Befunde an der Karte.</li>
+			<li>Miss Temperatur im Schatten, Niederschlag im Regenmesser und Windrichtung über eine Schulwoche zu festen Zeiten.</li>
+			<li>Führe den Bodenversuch mit zwei gleich geneigten Schalen (bewachsen vs. unbedeckt) im Fachraum durch.</li>
+			<li>Prüfe Herkunftsschilder von Lebensmitteln im Alltag, führe eine sichere 15-Minuten-Verkehrszählung vom Gehweg aus durch und erkunde einen Betrieb vor Ort.</li>
+			<li>Untersuche die Wärme- und Stromversorgung deiner Schule (mit Erlaubnis), plane eine echte Reise mit Fahrplan und Luftbild und präsentiere ein selbst gewähltes aktuelles Ereignis aus zwei Quellen.</li>
+		</ul></section>
+		<section class="panel"><h2>Merksätze</h2>${STAGES.map(
+			(stage) =>
+				`<details><summary>LB ${stage.lb}: ${esc(stage.title)}</summary><ul class="source-list">${LESSONS.filter(
+					(lesson) => lesson.lb === stage.lb,
+				)
+					.map(
+						(lesson) =>
+							`<li><button type="button" class="text-button" data-lesson="${lesson.id}">${esc(lesson.title)}</button><p>${esc(lesson.takeaway)}</p></li>`,
+					)
+					.join("")}</ul></details>`,
+		).join("")}</section>
+		<section class="panel"><h2>Quellen</h2><p class="small">Bilder und Karten sind vereinfachte Zeichnungen, nicht maßstabsgetreu. Kartengrundlage: Natural Earth (gemeinfrei). Lehrplanabgleich am 18. November 2026. Externe Quellen öffnen erst auf deinen Klick.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></li>`).join("")}</ul></section>
+	</div>`;
+}
+
+function showDialog(title: string, html: string): void {
+	dialog.innerHTML = `<div class="dialog-heading"><h2 id="dialog-title">${esc(title)}</h2><button type="button" class="icon-button" id="close-dialog" aria-label="Schließen">×</button></div>${html}`;
+	element("#close-dialog").addEventListener("click", () => dialog.close());
+	dialog.showModal();
+}
+
+function applyRoute(): void {
 	const link = parseTrainingDeepLink(location.hash, location.search);
-	if (link.level) progress.level = link.level;
-	if (link.lessonId) {
-		const lesson = findLesson(link.lessonId);
-		if (lesson) {
-			progress.activeLessonId = lesson.id;
-			view = "lesson";
-		} else {
-			view = "path";
-			showToast(
-				"Diese Lektion ist nicht vorhanden. Wähle eine Lektion aus dem Lernpfad.",
-				"warning",
-			);
-		}
-	} else
-		view =
-			new URLSearchParams(location.hash.slice(1)).get("view") === "reference"
-				? "reference"
-				: "path";
+	const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
+	const query = new URLSearchParams(location.search);
+	const lesson = link.lessonId ? findLesson(link.lessonId) : undefined;
+	routeNotice = "";
+	if (lesson) {
+		progress.activeLessonId = lesson.id;
+		openStop = String(lesson.lb);
+		wantedStep = hash.get("step") ?? query.get("step");
+		view = "lesson";
+	} else if (hash.has("lesson") || query.has("lesson")) {
+		view = "path";
+		routeNotice =
+			"Diese Lektion ist nicht vorhanden. Wähle eine Station auf der Expedition.";
+	} else view = hash.get("view") === "reference" ? "reference" : "path";
+	if (view !== "lesson" && (hash.has("level") || query.has("level"))) {
+		hash.delete("level");
+		history.replaceState(null, "", pageUrl() + (hash.size ? `#${hash}` : ""));
+	}
 	persist();
 	render();
+	main.focus({ preventScroll: true });
+	toTop();
 }
 
-document
-	.querySelectorAll<HTMLButtonElement>(".header [data-view]")
-	.forEach((button) => {
-		button.addEventListener("click", () => {
-			switchView(button.dataset.view as typeof view);
-		});
-	});
-document.getElementById("home")!.addEventListener("click", (event) => {
+element("#home").addEventListener("click", (event) => {
 	event.preventDefault();
-	switchView("path");
+	navigate();
 });
-document.getElementById("zam")!.addEventListener("click", showZam);
-document.getElementById("theme")!.addEventListener("click", () => {
+element(".skip-link").addEventListener("click", (event) => {
+	event.preventDefault();
+	main.focus();
+	main.scrollIntoView();
+});
+document
+	.querySelectorAll<HTMLButtonElement>("[data-view]")
+	.forEach(
+		(button) =>
+			void button.addEventListener("click", () =>
+				navigate(button.dataset.view === "reference" ? "reference" : undefined),
+			),
+	);
+element("#theme").addEventListener("click", () => {
 	const current =
 		document.documentElement.dataset.theme ??
 		(matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -571,8 +279,55 @@ document.getElementById("theme")!.addEventListener("click", () => {
 	try {
 		localStorage.setItem("geographie_rs6_theme", theme);
 	} catch {
-		/* The current page still changes theme. */
+		/* Theme still changes for this visit. */
 	}
 });
-window.addEventListener("hashchange", applyDeepLink);
-applyDeepLink();
+const motionButton = element<HTMLButtonElement>("#motion");
+const showMotion = (): void =>
+	motionButton.setAttribute(
+		"aria-pressed",
+		String(document.documentElement.dataset.motion === "calm"),
+	);
+motionButton.addEventListener("click", () => {
+	const root = document.documentElement;
+	if (root.dataset.motion === "calm") delete root.dataset.motion;
+	else root.dataset.motion = "calm";
+	showMotion();
+	try {
+		localStorage.setItem(MOTION_KEY, root.dataset.motion ?? "");
+	} catch {
+		/* Calm view still works for this visit. */
+	}
+});
+showMotion();
+
+element("#zam").addEventListener("click", () =>
+	showDialog(
+		"Mit ZAM behalten",
+		`<p>Zu den ${LESSONS.length} Lektionen gehören zusammen ${__ZAM_CARD_COUNT__} Wiederholungskarten für ZAM. Jede Karte verlinkt direkt zurück zu ihrer Lektion.</p><p>Die Zelle heißt <strong>${esc(ZAM_CELL_ID)}</strong> („${esc(ZAM_CELL_TITLE)}“). In ZAM kannst du sagen: „${esc(zamEnrolRequest())}“</p><p>Hier kannst du ohne Konto und vollständig offline weiterüben. Die fachliche Lehrkraftprüfung ist noch offen.</p>`,
+	),
+);
+
+element("#reset").addEventListener("click", () => {
+	showDialog(
+		"Fortschritt zurücksetzen?",
+		'<p>Deine Texte, dein Länderporträt, dein Recherchebogen, Sterne und Stempel dieses Geographie-6-Pakets werden gelöscht. Das lässt sich nicht rückgängig machen.</p><button type="button" class="button danger" id="confirm-reset">Fortschritt löschen</button>',
+	);
+	element("#confirm-reset").addEventListener("click", () => {
+		progress = resetProgress(progress);
+		dialog.close();
+		navigate();
+	});
+});
+
+window.addEventListener("hashchange", applyRoute);
+window.addEventListener("storage", (event) => {
+	if (event.key !== STORAGE_KEY) return;
+	const stored = loadProgress();
+	progress = mergeProgress(stored, progress, baseline);
+	baseline = structuredClone(stored);
+	if (view === "path") render();
+	else syncSavedState();
+	stats();
+});
+applyRoute();

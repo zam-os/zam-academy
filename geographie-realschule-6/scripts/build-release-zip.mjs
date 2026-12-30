@@ -76,14 +76,17 @@ SOFORT-START OHNE INSTALLATION
    - Linux:   "${appFile}" oder "./start-linux.sh"
 
 Die App benötigt keine Installation, keinen Server und keine externe Verbindung.
-Für Beobachtungen und eigene Recherchen brauchst du geeignete Materialien.
+Alle Europakarten, Klimadiagramme und Werkstätten laufen vollständig offline.
 Externe Quellen öffnen auf Wunsch im Browser.
-Fortschritt und Recherchebögen bleiben in diesem Browser, sofern er lokales
-Speichern erlaubt. Bei gesperrtem Speicher zeigt die App einen Hinweis.
+Fortschritt, Entwürfe und Länder-/Recherchebögen bleiben lokal in diesem Browser
+und werden über „Fortschritt zurücksetzen“ vollständig gelöscht.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: Leitfragen helfen) und
-- 🦅 Level 2 (Transfer: selbständig begründen).
+SO LERNST DU IN DER APP
+Jede Lektion führt durch fünf kurze Schritte:
+Entdecken, Verstehen, Werkstatt, Üben und Zeigen.
+Zum Abschluss einer Lektion gehören die drei Werkstattrunden sowie
+Schnellcheck und drei Aufgaben mit Tipp. Zwei schwierigere Bonusaufgaben
+sind freiwillig und geben Hilfe erst nach einer falschen Antwort.
 
 Behalten mit ZAM: Die Zelle "Geographie 6 Realschule (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

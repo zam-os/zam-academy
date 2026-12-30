@@ -1,0 +1,46 @@
+{
+	"resetAt": 0,
+	"activeLessonId": "klimadiagramm",
+	"level": 2,
+	"quizDone": ["europa-natur", "europa-laenderprojekt", "klimadiagramm"],
+	"workshopDone": ["europa-natur", "europa-laenderprojekt", "klimadiagramm"],
+	"explored": {
+		"europa-natur": ["relief", "west", "central", "east", "states"],
+		"europa-laenderprojekt": ["relief", "west", "central", "east", "states"],
+		"klimadiagramm": ["atlantic"]
+	},
+	"writingDone": [
+		"europa-natur:1",
+		"europa-natur:2",
+		"europa-laenderprojekt:1"
+	],
+	"drafts": {
+		"europa-natur:1": "Die Alpen liegen im Süden Mitteleuropas, die Donau fließt ostwärts ins Schwarze Meer.",
+		"europa-natur:2": "Die Ostgrenze am Ural ist eine vereinbarte Orientierung auf der Landmasse Eurasien.",
+		"europa-laenderprojekt:1": "Ich untersuche Spanien mit Reliefkarte, Klimadiagramm und geprüften Quellen.",
+		"klimadiagramm:1": "Auf der waagerechten Achse stehen die zwölf Monate, links °C und rechts mm."
+	},
+	"project": {
+		"countryName": "Spanien",
+		"countryLocation": "Südeuropa auf der Iberischen Halbinsel, Hauptstadt Madrid, Nachbarn Portugal und Frankreich.",
+		"countryWeather": "Milde Winter und trockene, warme Sommer am Mittelmeer; feuchter am Atlantik.",
+		"countryFarming": "Bewässerungsgemüse im Süden; Quelle: Länderstatistik.",
+		"countryTransport": "Hafen Barcelona und Schnellbahnverbindungen nach Madrid.",
+		"countryEnergy": "Hohe Sonneneinstrahlung begünstigt Solarstromanlagen.",
+		"countryTourism": "Badeurlaub an der Mittelmeerküste und Städtetourismus in Barcelona.",
+		"countryPoster": "Karte der Iberischen Halbinsel, Klimadiagramm und offene Wasserfragen.",
+		"place": "Kreta (Iraklio)",
+		"event": "Starkregen im Oktober 2026 mit Straßenschäden.",
+		"eventDate": "2026-10-10",
+		"question": "Warum waren bestimmte Talstraßen nach dem Starkregen unterbrochen?",
+		"sourceA": "",
+		"sourceADate": "",
+		"sourceB": "",
+		"sourceBDate": "",
+		"map": "",
+		"findings": "",
+		"judgment": "",
+		"limits": "",
+		"presentation": ""
+	}
+}
