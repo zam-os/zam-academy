@@ -78,9 +78,8 @@ SOFORT-START OHNE INSTALLATION
 Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: Formel und Werte werden angezeigt) und
-- 🦅 Level 2 (Transfer: Textaufgaben ohne Formelhilfe).
+Zum Abschluss gehören alle drei Aufträge der Werkstatt, der Schnellcheck und drei Aufgaben mit Tipp. Der Bonus und deine Erklärung sind freiwillig.
+Teilst du dein Konto? Lösche am Ende den Lernstand und die Texte im Browser.
 
 Behalten mit ZAM: Die Zelle "Mathematik 6 Realschule (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

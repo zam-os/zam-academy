@@ -8,7 +8,7 @@ import {
   makeStage,
   output as o,
   range as r,
-  task,
+  twoVersions as task,
 } from "./builders";
 
 const L = (step: number, content: Parameters<typeof makeLesson>[2]) =>
@@ -29,10 +29,12 @@ const parallelogramm = L(1, {
     },
   ],
   quiz: {
-    question: "Ein Parallelogramm hat g = 8 cm, die schräge Seite s = 5 cm und die Höhe h = 4 cm auf g. Wie groß ist A?",
+    question:
+      "Ein Parallelogramm hat g = 8 cm, die schräge Seite s = 5 cm und die Höhe h = 4 cm auf g. Wie groß ist A?",
     options: ["32 cm²", "40 cm²", "26 cm²"],
     correctIndex: 0,
-    explanation: "A = g · h = 8 cm · 4 cm. Die schräge Seite gehört nicht in die Formel. 40 cm² wäre g · s, 26 cm der Umfang.",
+    explanation:
+      "A = g · h = 8 cm · 4 cm. Die schräge Seite gehört nicht in die Formel. 40 cm² wäre g · s, 26 cm der Umfang.",
   },
   lab: lab(
     "area-parallelogram",
@@ -81,7 +83,12 @@ const parallelogramm = L(1, {
             "",
             [
               num("A =", area, "cm²", 2, {
-                slips: [{ value: clean(g * s), hint: "Du hast mit der schrägen Seite gerechnet. Die Höhe steht senkrecht auf g." }],
+                slips: [
+                  {
+                    value: clean(g * s),
+                    hint: "Du hast mit der schrägen Seite gerechnet. Die Höhe steht senkrecht auf g.",
+                  },
+                ],
               }),
             ],
             "A = g · h, die schräge Seite wird nicht gebraucht.",
@@ -98,7 +105,10 @@ const parallelogramm = L(1, {
           level,
           "",
           `Ein Parallelogramm hat die Seite s = ${side} cm mit der zugehörigen Höhe ${heightOnSide} cm. Seine andere Seite ist ${longSide} cm lang. Berechne den Flächeninhalt und die Höhe auf die Seite mit ${longSide} cm. Runde auf zwei Stellen.`,
-          [num("A =", a, "cm²", 0), num("Höhe =", roundSchool(a / longSide, 2), "cm", 2)],
+          [
+            num("A =", a, "cm²", 0),
+            num("Höhe =", roundSchool(a / longSide, 2), "cm", 2),
+          ],
           "Jede Seite hat ihre eigene Höhe, aber der Flächeninhalt bleibt derselbe.",
           `A = ${side} · ${heightOnSide} = ${a}; ${a} : ${longSide} = ${fmt(a / longSide, 3)}.`,
           `A = ${a} cm², Höhe ≈ ${fmt(roundSchool(a / longSide, 2))} cm.`,
@@ -161,7 +171,8 @@ const dreieck = L(2, {
       "Die Höhe liegt immer in der Mitte.",
     ],
     correctIndex: 0,
-    explanation: "Das Parallelogramm hat die Fläche g · h, das Dreieck genau die Hälfte davon.",
+    explanation:
+      "Das Parallelogramm hat die Fläche g · h, das Dreieck genau die Hälfte davon.",
   },
   lab: lab(
     "area-triangle",
@@ -175,7 +186,11 @@ const dreieck = L(2, {
     [
       o("area", "Flächeninhalt", (v) => (v.g * v.h) / 2, "cm²", 1),
       o("type", "Die Höhe liegt", (v) =>
-        v.s < 0 || v.s > v.g ? "außerhalb des Dreiecks" : v.s === 0 || v.s === v.g ? "auf einer Seite: rechter Winkel" : "innerhalb des Dreiecks",
+        v.s < 0 || v.s > v.g
+          ? "außerhalb des Dreiecks"
+          : v.s === 0 || v.s === v.g
+            ? "auf einer Seite: rechter Winkel"
+            : "innerhalb des Dreiecks",
       ),
     ],
     [
@@ -210,7 +225,12 @@ const dreieck = L(2, {
             "",
             [
               num("A =", area, "cm²", 1, {
-                slips: [{ value: g * h, hint: "Das ist das ganze Parallelogramm. Das Dreieck ist die Hälfte." }],
+                slips: [
+                  {
+                    value: g * h,
+                    hint: "Das ist das ganze Parallelogramm. Das Dreieck ist die Hälfte.",
+                  },
+                ],
               }),
             ],
             "A = g · h : 2",
@@ -257,7 +277,10 @@ const dreieck = L(2, {
           level,
           "",
           `In einem Dreieck gehört zur Seite a = ${a} cm die Höhe ${ha} cm. Eine andere Seite ist b = ${b} cm lang. Berechne den Flächeninhalt und die zu b gehörige Höhe. Runde auf zwei Stellen.`,
-          [num("A =", area, "cm²", 1), num("Höhe auf b =", roundSchool((2 * area) / b, 2), "cm", 2)],
+          [
+            num("A =", area, "cm²", 1),
+            num("Höhe auf b =", roundSchool((2 * area) / b, 2), "cm", 2),
+          ],
           "Der Flächeninhalt bleibt gleich, egal welche Seite du als Grundseite nimmst.",
           `A = ${a} · ${ha} : 2 = ${fmt(area)}; 2 · ${fmt(area)} : ${b}.`,
           `${fmt(area)} cm² und ≈ ${fmt(roundSchool((2 * area) / b, 2))} cm.`,
@@ -290,7 +313,8 @@ const trapez = L(3, {
       "nur die beiden schrägen Seiten",
     ],
     correctIndex: 0,
-    explanation: "A = (a + c) · h : 2. Die schrägen Seiten bestimmen den Flächeninhalt nicht.",
+    explanation:
+      "A = (a + c) · h : 2. Die schrägen Seiten bestimmen den Flächeninhalt nicht.",
   },
   lab: lab(
     "area-trapezoid",
@@ -405,7 +429,8 @@ const drachen = L(4, {
     },
   ],
   quiz: {
-    question: "Eine Raute hat die Diagonalen 6 cm und 10 cm. Wie groß ist ihr Flächeninhalt?",
+    question:
+      "Eine Raute hat die Diagonalen 6 cm und 10 cm. Wie groß ist ihr Flächeninhalt?",
     options: ["30 cm²", "60 cm²", "16 cm²"],
     correctIndex: 0,
     explanation: "A = 6 cm · 10 cm : 2 = 30 cm². 60 cm² ist das umgebende Rechteck.",
@@ -423,7 +448,13 @@ const drachen = L(4, {
       o("area", "Flächeninhalt", (v) => (v.e * v.f) / 2, "cm²", 1),
       o("box", "Umgebendes Rechteck", (v) => v.e * v.f, "cm²", 0),
       o("name", "Figur", (v) =>
-        Math.abs(v.s) >= v.e / 2 ? "kein Drachenviereck: Der Versatz ist zu groß" : v.s !== 0 ? "Drachenviereck" : v.e === v.f ? "Quadrat" : "Raute",
+        Math.abs(v.s) >= v.e / 2
+          ? "kein Drachenviereck: Der Versatz ist zu groß"
+          : v.s !== 0
+            ? "Drachenviereck"
+            : v.e === v.f
+              ? "Quadrat"
+              : "Raute",
       ),
     ],
     [
@@ -449,7 +480,7 @@ const drachen = L(4, {
       id: "flaeche",
       make: (rng, level) => {
         const e = rng.int(3, 16);
-        const f = rng.int(3, 14);
+        const f = rng.int(3, e === 6 ? 9 : 14);
         const area = (e * f) / 2;
         if (level === 1)
           return task(
@@ -458,7 +489,12 @@ const drachen = L(4, {
             "",
             [
               num("A =", area, "cm²", 1, {
-                slips: [{ value: e * f, hint: "Das ist das umgebende Rechteck. Der Drachen füllt die Hälfte." }],
+                slips: [
+                  {
+                    value: e * f,
+                    hint: "Das ist das umgebende Rechteck. Der Drachen füllt die Hälfte.",
+                  },
+                ],
               }),
             ],
             "A = e · f : 2",
@@ -544,10 +580,12 @@ const vielecke = L(5, {
     },
   ],
   quiz: {
-    question: "Ein Rechteck von 10 m · 6 m hat eine rechteckige Aussparung von 2 m · 3 m. Wie groß ist die Restfläche?",
+    question:
+      "Ein Rechteck von 10 m · 6 m hat eine rechteckige Aussparung von 2 m · 3 m. Wie groß ist die Restfläche?",
     options: ["54 m²", "66 m²", "60 m²"],
     correctIndex: 0,
-    explanation: "10 m · 6 m − 2 m · 3 m = 60 m² − 6 m² = 54 m². Die Aussparung wird abgezogen, nicht addiert.",
+    explanation:
+      "10 m · 6 m − 2 m · 3 m = 60 m² − 6 m² = 54 m². Die Aussparung wird abgezogen, nicht addiert.",
   },
   lab: lab(
     "area-polygon",
@@ -593,7 +631,7 @@ const vielecke = L(5, {
         const a = rng.int(6, 14);
         const b = rng.int(5, 10);
         const notchW = rng.int(1, a - 3);
-        const notchH = rng.int(1, b - 3);
+        const notchH = rng.int(1, a === 10 && b === 6 && notchW === 2 ? 2 : b - 3);
         const area = a * b - notchW * notchH;
         if (level === 1)
           return task(
@@ -602,7 +640,12 @@ const vielecke = L(5, {
             "",
             [
               num("A =", area, "m²", 0, {
-                slips: [{ value: a * b + notchW * notchH, hint: "Die Aussparung wird abgezogen, nicht addiert." }],
+                slips: [
+                  {
+                    value: a * b + notchW * notchH,
+                    hint: "Die Aussparung wird abgezogen, nicht addiert.",
+                  },
+                ],
               }),
             ],
             "Große Fläche minus Aussparung.",
@@ -615,7 +658,10 @@ const vielecke = L(5, {
           level,
           "",
           `Ein Zimmer ist ${a} m breit und ${b} m lang, in einer Ecke fehlt wegen eines Schachts ein Stück von ${notchW} m · ${notchH} m. Der Boden kostet ${tile} € pro m². Dazu kommen 10 % Verschnitt auf die Fläche. Wie viele m² musst du kaufen, und was kostet das?`,
-          [num("Zu kaufen =", clean(area * 1.1), "m²", 1), num("Kosten =", clean(area * 1.1 * tile), "€", 2)],
+          [
+            num("Zu kaufen =", clean(area * 1.1), "m²", 1),
+            num("Kosten =", clean(area * 1.1 * tile), "€", 2),
+          ],
           "Fläche berechnen, 10 % davon dazurechnen, mit dem Preis malnehmen.",
           `A = ${area}; ${area} + ${fmt(area * 0.1)} = ${fmt(area * 1.1)}.`,
           `${fmt(area * 1.1)} m² für ${fmt(area * 1.1 * tile)} €.`,
@@ -648,7 +694,10 @@ const vielecke = L(5, {
           level,
           "",
           `Eine Hausfront besteht aus einem Rechteck (${w} m breit, ${wall} m hoch) und einem Giebeldreieck (Höhe ${roof} m). Tür und Fenster nehmen zusammen ${door} m² ein. Ein Liter Farbe reicht für ${paint} m². Wie groß ist die Fläche zum Streichen, und wie viele ganze Liter brauchst du?`,
-          [num("Fläche =", net, "m²", 1), num("Liter =", Math.ceil(net / paint - 1e-9), "l", 0)],
+          [
+            num("Fläche =", net, "m²", 1),
+            num("Liter =", Math.ceil(net / paint - 1e-9), "l", 0),
+          ],
           "Rechteck plus Dreieck minus Öffnungen. Farbe musst du aufrunden.",
           `${w} · ${wall} + ${w} · ${roof} : 2 − ${door} = ${fmt(net)}; ${fmt(net)} : ${paint} = ${fmt(net / paint)}.`,
           `${fmt(net)} m² und ${Math.ceil(net / paint - 1e-9)} l.`,
@@ -659,8 +708,7 @@ const vielecke = L(5, {
   ],
 });
 
-const surface = (v: Record<string, number>) =>
-  2 * (v.a * v.b + v.a * v.c + v.b * v.c);
+const surface = (v: Record<string, number>) => 2 * (v.a * v.b + v.a * v.c + v.b * v.c);
 
 const oberflaeche = L(6, {
   id: "fl-6-oberflaeche",
@@ -733,7 +781,12 @@ const oberflaeche = L(6, {
             "",
             [
               num("O =", O, "cm²", 0, {
-                slips: [{ value: O / 2, hint: "Jede Fläche kommt zweimal vor. Nimm die Summe mal 2." }],
+                slips: [
+                  {
+                    value: O / 2,
+                    hint: "Jede Fläche kommt zweimal vor. Nimm die Summe mal 2.",
+                  },
+                ],
               }),
             ],
             "O = 2 · (a · b + a · c + b · c)",
@@ -747,7 +800,12 @@ const oberflaeche = L(6, {
           `Ein Karton ohne Deckel hat die Grundfläche ${a} dm · ${b} dm und ist ${c0} dm hoch. Wie viel Pappe wird mindestens gebraucht?`,
           [
             num("Pappe =", O - a * b, "dm²", 0, {
-              slips: [{ value: O, hint: "Der Deckel fehlt. Ziehe ihn von der Oberfläche ab." }],
+              slips: [
+                {
+                  value: O,
+                  hint: "Der Deckel fehlt. Ziehe ihn von der Oberfläche ab.",
+                },
+              ],
             }),
           ],
           "Oberfläche minus Deckelfläche a · b.",
@@ -768,7 +826,12 @@ const oberflaeche = L(6, {
             "",
             [
               num("O =", 6 * a * a, "cm²", 0, {
-                slips: [{ value: a * a, hint: "Das ist nur eine Fläche. Der Würfel hat sechs." }],
+                slips: [
+                  {
+                    value: a * a,
+                    hint: "Das ist nur eine Fläche. Der Würfel hat sechs.",
+                  },
+                ],
               }),
             ],
             "O = 6 · a²",

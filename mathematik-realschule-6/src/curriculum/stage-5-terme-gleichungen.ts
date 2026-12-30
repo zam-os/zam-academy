@@ -1,6 +1,6 @@
 import { fmt, paren } from "../exercises/format";
 import { clean, reduce, roundSchool } from "../models";
-import { choiceField as pick, numberField as num, yesNo } from "./helpers";
+import { numberField as num, yesNo } from "./helpers";
 import {
   choice as c,
   lab,
@@ -47,17 +47,23 @@ const termeAufstellen = L(1, {
     },
   ],
   quiz: {
-    question: "Ein Paket kostet 4 €, der Versand einmalig 3 €. Welcher Term gibt den Preis für x Pakete an?",
+    question:
+      "Ein Paket kostet 4 €, der Versand einmalig 3 €. Welcher Term gibt den Preis für x Pakete an?",
     options: ["4 · x + 3", "(4 + 3) · x", "4 + 3 · x"],
     correctIndex: 0,
-    explanation: "Der Preis je Paket wird mit x multipliziert, der Versand kommt nur einmal dazu.",
+    explanation:
+      "Der Preis je Paket wird mit x multipliziert, der Versand kommt nur einmal dazu.",
   },
   lab: lab(
     "term-build",
     "Muster wachsen lassen",
     "Wähle ein Muster und erhöhe die Figurnummer. Erkennst du, was bei jedem Schritt dazukommt?",
     [
-      c("p", "Muster", ["Hölzchen: Quadratkette", "Hölzchen: Dreieckskette", "Kosten: Eintritt mit Grundpreis"]),
+      c("p", "Muster", [
+        "Hölzchen: Quadratkette",
+        "Hölzchen: Dreieckskette",
+        "Kosten: Eintritt mit Grundpreis",
+      ]),
       r("n", "Figurnummer n", 1, 10, 1),
     ],
     [
@@ -86,64 +92,39 @@ const termeAufstellen = L(1, {
   exercises: [
     {
       id: "term-lesen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 9);
         const b = rng.int(1, 12);
         const n = rng.int(3, 12);
-        if (level === 1)
-          return task(
-            level,
-            `Eine Fahrt kostet ${a} € pro Person und einmalig ${b} € Parkgebühr. Stelle den Term T(n) = a · n + b auf. Wie hoch sind die Kosten für ${n} Personen?`,
-            "",
-            [num("a =", a, "", 0), num("b =", b, "", 0), num(`T(${n}) =`, a * n + b, "€", 0)],
-            "a ist der Betrag je Person, b der einmalige Betrag.",
-            `T(n) = ${a} · n + ${b}.`,
-            `T(${n}) = ${a * n + b} €.`,
-            { a, b, n },
-          );
-        const extra = rng.int(1, 5);
         return task(
-          level,
-          "",
-          `Ein Handwerker berechnet ${b * 5} € Anfahrt und ${a * 5} € pro Stunde. Für Kleinteile kommen pro Stunde noch ${extra} € dazu. Stelle einen Term für x Stunden auf und berechne die Rechnung für ${n} Stunden.`,
+          `Eine Fahrt kostet ${a} € pro Person und einmalig ${b} € Parkgebühr. Stelle den Term T(n) = a · n + b auf. Wie hoch sind die Kosten für ${n} Personen?`,
           [
-            num("Betrag je Stunde =", a * 5 + extra, "€", 0),
-            num("Fester Betrag =", b * 5, "€", 0),
-            num("Rechnung =", (a * 5 + extra) * n + b * 5, "€", 0),
+            num("a =", a, "", 0),
+            num("b =", b, "", 0),
+            num(`T(${n}) =`, a * n + b, "€", 0),
           ],
-          "Alles, was pro Stunde anfällt, gehört zur Variablen.",
-          `T(x) = ${a * 5 + extra} · x + ${b * 5}.`,
-          `${(a * 5 + extra) * n + b * 5} €.`,
-          { a, b, n, extra },
+          "a ist der Betrag je Person, b der einmalige Betrag.",
+          `T(n) = ${a} · n + ${b}.`,
+          `T(${n}) = ${a * n + b} €.`,
+          { a, b, n },
         );
       },
     },
     {
       id: "muster",
-      make: (rng, level) => {
+      guided: (rng) => {
         const perStep = rng.pick([2, 3, 4, 5]);
         const start = rng.int(1, 6);
         const n = rng.int(5, 20);
-        if (level === 1)
-          return task(
-            level,
-            `Eine Figurenfolge hat in Figur 1 genau ${start + perStep} Plättchen, in Figur 2 genau ${start + 2 * perStep}, in Figur 3 genau ${start + 3 * perStep}. Wie viele Plättchen kommen je Schritt dazu? Wie viele hat Figur ${n}?`,
-            "",
-            [num("Je Schritt =", perStep, "", 0), num(`Figur ${n} =`, start + perStep * n, "", 0)],
-            "Der Unterschied zweier Figuren ist der Faktor vor n. Der Term hat die Form a · n + b.",
-            `T(n) = ${perStep} · n + ${start}.`,
-            `${start + perStep * n} Plättchen.`,
-            { perStep, start, n },
-          );
-        const target = start + perStep * n;
         return task(
-          level,
-          "",
-          `Für eine Figurenfolge gilt T(n) = ${perStep} · n + ${start} Plättchen. Tom hat ${target} Plättchen und möchte damit genau eine Figur legen. Die wievielte Figur ist das? Wie viele Plättchen braucht er für die nächste?`,
-          [num("Figur Nr. =", n, "", 0), num("Nächste Figur =", target + perStep, "", 0)],
-          "Probiere oder rechne rückwärts: erst den festen Teil abziehen, dann durch den Faktor teilen.",
-          `${target} − ${start} = ${target - start}; ${target - start} : ${perStep} = ${n}.`,
-          `Figur ${n}; die nächste braucht ${target + perStep} Plättchen.`,
+          `Eine Figurenfolge hat in Figur 1 genau ${start + perStep} Plättchen, in Figur 2 genau ${start + 2 * perStep}, in Figur 3 genau ${start + 3 * perStep}. Wie viele Plättchen kommen je Schritt dazu? Wie viele hat Figur ${n}?`,
+          [
+            num("Je Schritt =", perStep, "", 0),
+            num(`Figur ${n} =`, start + perStep * n, "", 0),
+          ],
+          "Der Unterschied zweier Figuren ist der Faktor vor n. Der Term hat die Form a · n + b.",
+          `T(n) = ${perStep} · n + ${start}.`,
+          `${start + perStep * n} Plättchen.`,
           { perStep, start, n },
         );
       },
@@ -205,64 +186,32 @@ const darstellungen = L(2, {
   exercises: [
     {
       id: "tabelle",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 6);
         const b = rng.int(0, 9);
-        if (level === 1) {
-          const x = rng.int(2, 9);
-          return task(
-            level,
-            `Fülle die Wertetabelle für T(x) = ${a} · x + ${b} an der Stelle x = ${x} aus. Um wie viel wächst T(x), wenn x um 1 wächst?`,
-            "",
-            [num(`T(${x}) =`, a * x + b, "", 0), num("Zunahme =", a, "", 0)],
-            "Setze x ein. Die Zunahme steht direkt vor dem x.",
-            `${a} · ${x} + ${b}.`,
-            `T(${x}) = ${a * x + b}, Zunahme ${a}.`,
-            { a, b, x },
-          );
-        }
-        const x0 = rng.int(1, 4);
+        const x = rng.int(2, 9);
         return task(
-          level,
-          "",
-          `Eine Wertetabelle zeigt: x = ${x0} ergibt ${a * x0 + b}, x = ${x0 + 1} ergibt ${a * (x0 + 1) + b}, x = ${x0 + 2} ergibt ${a * (x0 + 2) + b}. Bestimme den Term T(x) = a · x + b.`,
-          [num("a =", a, "", 0), num("b =", b, "", 0)],
-          "a ist die Zunahme je Schritt. Gehe dann rückwärts bis x = 0.",
-          `Zunahme ${a}; ${a * x0 + b} − ${a} · ${x0} = ${b}.`,
-          `T(x) = ${a} · x + ${b}.`,
-          { a, b, x0 },
+          `Fülle die Wertetabelle für T(x) = ${a} · x + ${b} an der Stelle x = ${x} aus. Um wie viel wächst T(x), wenn x um 1 wächst?`,
+          [num(`T(${x}) =`, a * x + b, "", 0), num("Zunahme =", a, "", 0)],
+          "Setze x ein. Die Zunahme steht direkt vor dem x.",
+          `${a} · ${x} + ${b}.`,
+          `T(${x}) = ${a * x + b}, Zunahme ${a}.`,
+          { a, b, x },
         );
       },
     },
     {
       id: "skizze",
-      make: (rng, level) => {
+      guided: (rng) => {
         const extra = rng.int(1, 6);
         const x = rng.int(2, 9);
-        if (level === 1)
-          return task(
-            level,
-            `Ein Rechteck hat die Breite x und die Länge x + ${extra}. Sein Umfang ist 2 · x + 2 · (x + ${extra}). Berechne den Umfang für x = ${x} cm.`,
-            "",
-            [num("U =", 4 * x + 2 * extra, "cm", 0)],
-            "Setze x ein. Rechne die Klammer zuerst aus.",
-            `2 · ${x} + 2 · ${x + extra}.`,
-            `${4 * x + 2 * extra} cm.`,
-            { extra, x },
-          );
-        const k = rng.int(2, 4);
         return task(
-          level,
-          "",
-          `Eine Skizze zeigt ein Rechteck mit der Breite x und der Länge ${k} · x, davor einen ${extra} m breiten Weg entlang der Länge. Gib den Faktor a im Term der Rechtecksfläche ohne Weg an (Fläche = a · x · x) und berechne die Fläche mit Weg für x = ${x} m.`,
-          [
-            num("a =", k, "", 0),
-            num("Fläche mit Weg =", k * x * (x + extra), "m²", 0),
-          ],
-          "Mit Weg ist die Breite x + Wegbreite; die Länge bleibt k · x.",
-          `(${x} + ${extra}) · ${k} · ${x}.`,
-          `a = ${k}; ${k * x * (x + extra)} m².`,
-          { k, extra, x },
+          `Ein Rechteck hat die Breite x und die Länge x + ${extra}. Sein Umfang ist 2 · x + 2 · (x + ${extra}). Berechne den Umfang für x = ${x} cm.`,
+          [num("U =", 4 * x + 2 * extra, "cm", 0)],
+          "Setze x ein. Rechne die Klammer zuerst aus.",
+          `2 · ${x} + 2 · ${x + extra}.`,
+          `${4 * x + 2 * extra} cm.`,
+          { extra, x },
         );
       },
     },
@@ -301,14 +250,19 @@ const termwerte = L(3, {
     question: "Was ist T(−2) für T(x) = 3 − x?",
     options: ["5", "1", "−5"],
     correctIndex: 0,
-    explanation: "3 − (−2) = 3 + 2 = 5. Der Wert 1 entsteht, wenn du die Klammer und das Minus vergisst.",
+    explanation:
+      "3 − (−2) = 3 + 2 = 5. Der Wert 1 entsteht, wenn du die Klammer und das Minus vergisst.",
   },
   lab: lab(
     "term-value",
     "Einsetzen mit Grundmenge",
     "Wähle Term und Grundmenge und ziehe x. Nur Zahlen aus der Grundmenge sind erlaubt.",
     [
-      c("t", "Term", TERMS.map((term) => term.name)),
+      c(
+        "t",
+        "Term",
+        TERMS.map((term) => term.name),
+      ),
       c("g", "Grundmenge", ["ℕ", "ℤ", "ℚ"]),
       r("x", "Belegung x", -4, 4, 1, 0.5),
     ],
@@ -341,21 +295,16 @@ const termwerte = L(3, {
   exercises: [
     {
       id: "belegen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 7);
         const b = rng.int(1, 12) * rng.sign();
-        const x = rng.int(1, 9) * (level === 1 ? 1 : rng.sign());
-        const xv = level === 1 ? x : x / 2;
+        const x = rng.int(1, 9) * 1;
+        const xv = x;
         const value = clean(a * xv + b);
         const term = `${a} · x ${b < 0 ? "−" : "+"} ${Math.abs(b)}`;
         return task(
-          level,
           `Berechne den Termwert von T(x) = ${term} für x = ${x}.`,
-          `Berechne T(x) = ${term} für x = ${fmt(xv)}. Liegt x in ℤ?`,
-          [
-            num("T =", value, "", 2),
-            ...(level === 2 ? [yesNo("x in ℤ?", Number.isInteger(xv))] : []),
-          ],
+          [num("T =", value, "", 2), ...[]],
           "Setze x ein; negative Zahlen in Klammern. Punkt vor Strich.",
           `${a} · ${paren(xv)} ${b < 0 ? "−" : "+"} ${Math.abs(b)}.`,
           `${fmt(value)}.`,
@@ -365,52 +314,57 @@ const termwerte = L(3, {
     },
     {
       id: "grundmenge",
-      make: (rng, level) => {
-        if (level === 1) {
-          const candidates = [
-            { value: "−2", g: 0, ok: false },
-            { value: "0,5", g: 1, ok: false },
-            { value: "4", g: 0, ok: true },
-            { value: "−3", g: 1, ok: true },
-            { value: "1,5", g: 2, ok: true },
-            { value: "0", g: 0, ok: false },
-          ];
-          const pickOne = rng.pick(candidates);
-          return task(
-            level,
-            `Darfst du x = ${pickOne.value} einsetzen, wenn die Grundmenge ${["ℕ", "ℤ", "ℚ"][pickOne.g]} ist?`,
-            "",
-            [yesNo("Erlaubt?", pickOne.ok)],
-            "ℕ enthält 1, 2, 3, …; ℤ auch 0 und negative ganze Zahlen; ℚ auch Brüche.",
-            `Prüfe, ob ${pickOne.value} in der Menge liegt.`,
-            pickOne.ok ? "Ja, erlaubt." : "Nein, nicht erlaubt.",
-            { g: pickOne.g },
-          );
-        }
-        const a = rng.int(2, 5);
-        const b = rng.int(1, 6);
-        const list = [1, 2, 3];
-        const sum = list.reduce((total, x) => total + a * x + b, 0);
-        const k = rng.int(2, 4);
+      guided: (rng) => {
+        const candidates = [
+          { value: "−2", g: 0, ok: false },
+          { value: "0,5", g: 1, ok: false },
+          { value: "4", g: 0, ok: true },
+          { value: "−3", g: 1, ok: true },
+          { value: "1,5", g: 2, ok: true },
+          { value: "0", g: 0, ok: false },
+        ];
+        const pickOne = rng.pick(candidates);
         return task(
-          level,
-          "",
-          `Für T(x; y) = x · y + ${b} ist die Grundmenge von x und y die Menge ℕ. Berechne T(${a}; ${k}). Berechne außerdem die Summe der Werte von S(x) = ${a} · x + ${b} für G = {1; 2; 3}.`,
-          [num("T =", a * k + b, "", 0), num("Summe =", sum, "", 0)],
-          "Belege beide Variablen. Bei G = {1; 2; 3} rechnest du dreimal.",
-          `${a} · ${k} + ${b}; ${a + b} + ${2 * a + b} + ${3 * a + b}.`,
-          `${a * k + b} und ${sum}.`,
-          { a, b, k },
+          `Darfst du x = ${pickOne.value} einsetzen, wenn die Grundmenge ${["ℕ", "ℤ", "ℚ"][pickOne.g]} ist?`,
+          [yesNo("Erlaubt?", pickOne.ok)],
+          "ℕ enthält 1, 2, 3, …; ℤ auch 0 und negative ganze Zahlen; ℚ auch Brüche.",
+          `Prüfe, ob ${pickOne.value} in der Menge liegt.`,
+          pickOne.ok ? "Ja, erlaubt." : "Nein, nicht erlaubt.",
+          { g: pickOne.g },
         );
       },
     },
   ],
 });
 
-const PAIRS: Array<{ left: string; right: string; l: (x: number) => number; r: (x: number) => number; equal: boolean }> = [
-  { left: "2 · (x + 3)", right: "2 · x + 6", l: (x) => 2 * (x + 3), r: (x) => 2 * x + 6, equal: true },
-  { left: "3 · x + x", right: "4 · x", l: (x) => 3 * x + x, r: (x) => 4 * x, equal: true },
-  { left: "2 · x + 3", right: "3 · x + 1", l: (x) => 2 * x + 3, r: (x) => 3 * x + 1, equal: false },
+const PAIRS: Array<{
+  left: string;
+  right: string;
+  l: (x: number) => number;
+  r: (x: number) => number;
+  equal: boolean;
+}> = [
+  {
+    left: "2 · (x + 3)",
+    right: "2 · x + 6",
+    l: (x) => 2 * (x + 3),
+    r: (x) => 2 * x + 6,
+    equal: true,
+  },
+  {
+    left: "3 · x + x",
+    right: "4 · x",
+    l: (x) => 3 * x + x,
+    r: (x) => 4 * x,
+    equal: true,
+  },
+  {
+    left: "2 · x + 3",
+    right: "3 · x + 1",
+    l: (x) => 2 * x + 3,
+    r: (x) => 3 * x + 1,
+    equal: false,
+  },
   { left: "x + x", right: "x · x", l: (x) => x + x, r: (x) => x * x, equal: false },
 ];
 
@@ -437,14 +391,19 @@ const aequivalenz = L(4, {
     question: "Welcher Term ist äquivalent zu 3 · (x + 2)?",
     options: ["3 · x + 6", "3 · x + 2", "5 · x"],
     correctIndex: 0,
-    explanation: "Beide Summanden werden mit 3 malgenommen. Bei 3x + 2 wurde die 2 vergessen.",
+    explanation:
+      "Beide Summanden werden mit 3 malgenommen. Bei 3x + 2 wurde die 2 vergessen.",
   },
   lab: lab(
     "term-equiv",
     "Zwei Terme vergleichen",
     "Wähle ein Termpaar und probiere Belegungen aus. Achte darauf: Einmal gleich heißt nicht immer gleich.",
     [
-      c("pair", "Termpaar", PAIRS.map((pair) => `${pair.left} und ${pair.right}`)),
+      c(
+        "pair",
+        "Termpaar",
+        PAIRS.map((pair) => `${pair.left} und ${pair.right}`),
+      ),
       r("x", "Belegung x", -4, 4, 1),
     ],
     [
@@ -453,10 +412,14 @@ const aequivalenz = L(4, {
       o("leftValue", "Linker Wert", (v) => PAIRS[v.pair].l(v.x), "", 0),
       o("rightValue", "Rechter Wert", (v) => PAIRS[v.pair].r(v.x), "", 0),
       o("same", "Für dieses x", (v) =>
-        PAIRS[v.pair].l(v.x) === PAIRS[v.pair].r(v.x) ? "gleicher Wert" : "verschiedene Werte: Gegenbeispiel",
+        PAIRS[v.pair].l(v.x) === PAIRS[v.pair].r(v.x)
+          ? "gleicher Wert"
+          : "verschiedene Werte: Gegenbeispiel",
       ),
       o("verdict", "Äquivalent?", (v) =>
-        PAIRS[v.pair].equal ? "Ja, das zeigt die Umformung." : "Nein, es gibt ein Gegenbeispiel.",
+        PAIRS[v.pair].equal
+          ? "Ja, das zeigt die Umformung."
+          : "Nein, es gibt ein Gegenbeispiel.",
       ),
     ],
     [
@@ -480,87 +443,45 @@ const aequivalenz = L(4, {
   exercises: [
     {
       id: "vereinfachen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 9);
         const b = rng.int(2, 9);
-        if (level === 1) {
-          const k = rng.int(1, 9);
-          return task(
-            level,
-            `Fasse zusammen: ${a} · x + ${b} · x + ${k}. Schreibe das Ergebnis als p · x + q.`,
-            "",
-            [
-              num("p =", a + b, "", 0),
-              num("q =", k, "", 0, {
-                slips: [{ value: 0, hint: "Die Zahl ohne x bleibt stehen." }],
-              }),
-            ],
-            "Nur gleichartige Glieder lassen sich zusammenfassen.",
-            `${a} · x + ${b} · x = ${a + b} · x.`,
-            `${a + b} · x + ${k}.`,
-            { a, b, k },
-          );
-        }
-        const c0 = rng.int(1, 6);
-        const d = rng.int(1, 6);
+        const k = rng.int(1, 9);
         return task(
-          level,
-          "",
-          `Vereinfache mit dem Verteilungsgesetz: ${a} · (x + ${c0}) + ${d} · x. Schreibe das Ergebnis als p · x + q.`,
+          `Fasse zusammen: ${a} · x + ${b} · x + ${k}. Schreibe das Ergebnis als p · x + q.`,
           [
-            num("p =", a + d, "", 0),
-            num("q =", a * c0, "", 0, {
-              slips: [{ value: c0, hint: "Auch der zweite Summand in der Klammer wird malgenommen." }],
+            num("p =", a + b, "", 0),
+            num("q =", k, "", 0, {
+              slips: [{ value: 0, hint: "Die Zahl ohne x bleibt stehen." }],
             }),
           ],
-          "Klammer auflösen, dann gleichartige Glieder zusammenfassen.",
-          `${a} · x + ${a * c0} + ${d} · x.`,
-          `${a + d} · x + ${a * c0}.`,
-          { a, c0, d },
+          "Nur gleichartige Glieder lassen sich zusammenfassen.",
+          `${a} · x + ${b} · x = ${a + b} · x.`,
+          `${a + b} · x + ${k}.`,
+          { a, b, k },
         );
       },
     },
     {
       id: "pruefen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 6);
         const b = rng.int(1, 6);
         const equivalent = rng.pick([true, false]);
         const right = `${a} · x + ${equivalent ? a * b : a + b}`;
         const q = equivalent ? a * b : a + b;
         const x = rng.int(0, 5);
-        if (level === 1)
-          return task(
-            level,
-            `Vergleiche ${a} · (x + ${b}) und ${right}. Berechne beide Werte für x = ${x}. Sind die Terme äquivalent?`,
-            "",
-            [
-              num("Linker Wert =", a * (x + b), "", 0),
-              num("Rechter Wert =", a * x + q, "", 0),
-              yesNo("Äquivalent?", a * b === q),
-            ],
-            "Rechne die Werte aus und forme den linken Term um.",
-            `${a} · (x + ${b}) = ${a} · x + ${a * b}.`,
-            `${a * (x + b)} und ${a * x + q}; ${a * b === q ? "äquivalent" : "nicht äquivalent"}.`,
-            { a, b, x },
-          );
-        const s = rng.int(2, 5);
-        const t = rng.int(2, 6);
-        // s · x + t and (s + 1) · x + (t − k) meet exactly at x = k.
-        const k = rng.int(1, t - 1);
         return task(
-          level,
-          "",
-          `Max sagt: „${s} · x + ${t} und ${s + 1} · x + ${fmt(t - k)} sind äquivalent, denn für x = ${k} kommt dasselbe heraus.“ Berechne den Wert beider Terme für x = 0 und entscheide.`,
+          `Vergleiche ${a} · (x + ${b}) und ${right}. Berechne beide Werte für x = ${x}. Sind die Terme äquivalent?`,
           [
-            num("Erster Term =", t, "", 0),
-            num("Zweiter Term =", t - k, "", 0),
-            pick("Hat Max recht?", ["nein, ein Gegenbeispiel reicht", "ja, eine Übereinstimmung genügt"], 0),
+            num("Linker Wert =", a * (x + b), "", 0),
+            num("Rechter Wert =", a * x + q, "", 0),
+            yesNo("Äquivalent?", a * b === q),
           ],
-          "Für Äquivalenz müssten die Werte für jede Belegung gleich sein.",
-          `Für x = 0 ergeben sich ${t} und ${fmt(t - k)}.`,
-          "Max hat nicht recht.",
-          { s, t, k },
+          "Rechne die Werte aus und forme den linken Term um.",
+          `${a} · (x + ${b}) = ${a} · x + ${a * b}.`,
+          `${a * (x + b)} und ${a * x + q}; ${a * b === q ? "äquivalent" : "nicht äquivalent"}.`,
+          { a, b, x },
         );
       },
     },
@@ -582,10 +503,12 @@ const strategien = L(5, {
     },
   ],
   quiz: {
-    question: "Welche Gleichung passt zu: „Die Hälfte einer Zahl, vermindert um 3, ergibt 5“?",
+    question:
+      "Welche Gleichung passt zu: „Die Hälfte einer Zahl, vermindert um 3, ergibt 5“?",
     options: ["x : 2 − 3 = 5", "(x − 3) : 2 = 5", "2 · x − 3 = 5"],
     correctIndex: 0,
-    explanation: "Zuerst wird die Zahl halbiert, danach 3 abgezogen. Die Reihenfolge im Text ist entscheidend.",
+    explanation:
+      "Zuerst wird die Zahl halbiert, danach 3 abgezogen. Die Reihenfolge im Text ist entscheidend.",
   },
   lab: lab(
     "equation-try",
@@ -599,7 +522,11 @@ const strategien = L(5, {
     ],
     [
       o("left", "Linke Seite", (v) => v.a * v.x + v.b, "", 0),
-      o("back", "Rückwärts gerechnet", (v) => `(${v.c} − ${v.b}) : ${v.a} = ${fmt((v.c - v.b) / v.a)}`),
+      o(
+        "back",
+        "Rückwärts gerechnet",
+        (v) => `(${v.c} − ${v.b}) : ${v.a} = ${fmt((v.c - v.b) / v.a)}`,
+      ),
     ],
     [
       {
@@ -622,69 +549,43 @@ const strategien = L(5, {
   exercises: [
     {
       id: "uebersetzen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 6);
         const x = rng.int(2, 15);
         const b = rng.int(1, 20);
         const c0 = a * x + b;
-        const name: Record<number, string> = { 2: "Das Doppelte", 3: "Das Dreifache", 4: "Das Vierfache", 5: "Das Fünffache", 6: "Das Sechsfache" };
-        if (level === 1)
-          return task(
-            level,
-            `${name[a]} einer Zahl, vermehrt um ${b}, ergibt ${c0}. Welche Zahl ist es?`,
-            "",
-            [num("x =", x, "", 0)],
-            `Gleichung ${a} · x + ${b} = ${c0}. Rechne rückwärts.`,
-            `${c0} − ${b} = ${c0 - b}; ${c0 - b} : ${a} = ${x}.`,
-            `x = ${x}.`,
-            { a, b, x },
-          );
+        const name: Record<number, string> = {
+          2: "Das Doppelte",
+          3: "Das Dreifache",
+          4: "Das Vierfache",
+          5: "Das Fünffache",
+          6: "Das Sechsfache",
+        };
         return task(
-          level,
-          "",
-          `Lena denkt sich eine Zahl, nimmt sie mal ${a} und addiert ${b}. Sie erhält ${c0}. Ihr Bruder rechnet (${c0} : ${a}) − ${b}. Warum ist das falsch? Gib Lenas Zahl an und das Ergebnis, das der Bruder ausrechnet (auf zwei Stellen gerundet).`,
-          [
-            num("Lenas Zahl =", x, "", 0),
-            num("Rechnung des Bruders =", clean(c0 / a - b), "", 2),
-            pick("Der Fehler", ["Die Reihenfolge wurde nicht umgekehrt.", "Er hat falsch geteilt.", "Es gibt keine Lösung."], 0),
-          ],
-          "Beim Rückwärtsrechnen kehrst du auch die Reihenfolge um.",
-          `Richtig: (${c0} − ${b}) : ${a} = ${x}.`,
-          `${x}; der Bruder rechnet ${fmt(clean(c0 / a - b))}.`,
+          `${name[a]} einer Zahl, vermehrt um ${b}, ergibt ${c0}. Welche Zahl ist es?`,
+          [num("x =", x, "", 0)],
+          `Gleichung ${a} · x + ${b} = ${c0}. Rechne rückwärts.`,
+          `${c0} − ${b} = ${c0 - b}; ${c0 - b} : ${a} = ${x}.`,
+          `x = ${x}.`,
           { a, b, x },
         );
       },
     },
     {
       id: "probe",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 7);
         const x = rng.int(1, 12);
         const b = rng.int(1, 15);
         const test = rng.pick([x, x + 1, x - 1]);
         const c0 = a * x + b;
-        if (level === 1)
-          return task(
-            level,
-            `Prüfe durch Einsetzen: Ist ${fmt(test)} eine Lösung von ${a} · x + ${b} = ${c0}?`,
-            "",
-            [num("Linke Seite =", a * test + b, "", 0), yesNo("Lösung?", test === x)],
-            "Setze die Zahl ein und vergleiche beide Seiten.",
-            `${a} · ${paren(test)} + ${b} = ${a * test + b}.`,
-            test === x ? "Ja, das ist die Lösung." : "Nein, keine Lösung.",
-            { a, b, x, test },
-          );
-        const age = rng.int(9, 14);
-        const parentGap = rng.int(24, 34);
         return task(
-          level,
-          "",
-          `Mira ist ${age} Jahre alt. Ihre Mutter ist ${parentGap} Jahre älter. In wie vielen Jahren ist die Mutter genau doppelt so alt wie Mira? Teste mit einer Gleichung: 2 · (${age} + x) = ${age + parentGap} + x.`,
-          [num("x =", parentGap - age, "Jahre", 0), num("Alter von Mira dann =", parentGap, "Jahre", 0)],
-          "Zerlege den Text oder probiere verschiedene Werte für x.",
-          `Der Altersunterschied bleibt ${parentGap}. Doppelt so alt bedeutet: Mira ist dann ${parentGap}.`,
-          `In ${parentGap - age} Jahren; Mira ist dann ${parentGap}.`,
-          { age, parentGap },
+          `Prüfe durch Einsetzen: Ist ${fmt(test)} eine Lösung von ${a} · x + ${b} = ${c0}?`,
+          [num("Linke Seite =", a * test + b, "", 0), yesNo("Lösung?", test === x)],
+          "Setze die Zahl ein und vergleiche beide Seiten.",
+          `${a} · ${paren(test)} + ${b} = ${a * test + b}.`,
+          test === x ? "Ja, das ist die Lösung." : "Nein, keine Lösung.",
+          { a, b, x, test },
         );
       },
     },
@@ -773,7 +674,8 @@ const umformungen = L(6, {
       {
         id: "mal",
         text: "Löse 3 · x = −12 mit G = ℤ bis x allein steht.",
-        check: (v) => v.mode === 1 && v.k === 3 && v.c === -12 && v.g === 1 && v.d === 3,
+        check: (v) =>
+          v.mode === 1 && v.k === 3 && v.c === -12 && v.g === 1 && v.d === 3,
       },
       {
         id: "leer",
@@ -785,81 +687,40 @@ const umformungen = L(6, {
   exercises: [
     {
       id: "plus",
-      make: (rng, level) => {
+      guided: (rng) => {
         const b = rng.int(2, 25);
         const x = rng.int(2, 30);
-        if (level === 1)
-          return task(
-            level,
-            `Löse die Gleichung x + ${b} = ${x + b} mit G = ℕ.`,
-            "",
-            [
-              num("x =", x, "", 0, {
-                slips: [{ value: x + 2 * b, hint: "Hier muss abgezogen werden: Umkehrrechnung von + ist −." }],
-              }),
-            ],
-            `Auf beiden Seiten ${b} abziehen.`,
-            `x + ${b} = ${x + b} | − ${b}.`,
-            `L = {${x}}.`,
-            { b, x },
-          );
-        const small = rng.int(2, 20);
-        const big = small + rng.int(3, 20);
-        const decimal = rng.pick([0.5, 1.5, 2.25, 3.75]);
-        const useSet = rng.int(0, 1);
-        const right = useSet === 0 ? small : clean(small + decimal);
-        const value = clean(right - big);
-        const options = useSet === 0
-          ? [`L = {${fmt(value)}}`, "L = { }", `L = {${fmt(-value)}}`]
-          : ["L = { }", `L = {${fmt(value)}}`, `L = {${fmt(-value)}}`];
         return task(
-          level,
-          "",
-          `Löse x + ${big} = ${fmt(right)} mit G = ℤ. Gib die Lösungsmenge an.`,
-          [pick("Lösungsmenge", options, 0)],
-          "Erst umformen, dann prüfen, ob die Zahl in G liegt.",
-          `x = ${fmt(right)} − ${big} = ${fmt(value)}.`,
-          `${options[0]}.`,
-          { big, right },
+          `Löse die Gleichung x + ${b} = ${x + b} mit G = ℕ.`,
+          [
+            num("x =", x, "", 0, {
+              slips: [
+                {
+                  value: x + 2 * b,
+                  hint: "Hier muss abgezogen werden: Umkehrrechnung von + ist −.",
+                },
+              ],
+            }),
+          ],
+          `Auf beiden Seiten ${b} abziehen.`,
+          `x + ${b} = ${x + b} | − ${b}.`,
+          `L = {${x}}.`,
+          { b, x },
         );
       },
     },
     {
       id: "mal",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 9);
-        const x = rng.int(1, 12) * (level === 1 ? 1 : rng.sign());
-        if (level === 1)
-          return task(
-            level,
-            `Löse die Gleichung ${a} · x = ${a * x} mit G = ℕ.`,
-            "",
-            [num("x =", x, "", 0)],
-            `Beide Seiten durch ${a} teilen.`,
-            `${a} · x = ${a * x} | : ${a}.`,
-            `L = {${x}}.`,
-            { a, x },
-          );
-        const fractional = rng.pick([true, false]);
-        const c0 = fractional ? a * x + 1 : a * x;
-        const exact = c0 / a;
-        const whole = Number.isInteger(exact);
-        const value = ratioText(c0, a);
-        const setInt = whole ? `L = {${value}}` : "L = { }";
-        const distractor = `L = {${ratioText(a, c0 === 0 ? 1 : c0)}}`;
-        const options = [setInt, whole ? "L = { }" : `L = {${value}}`, distractor];
+        const x = rng.int(1, 12) * 1;
         return task(
-          level,
-          "",
-          `Löse ${a} · x = ${fmt(c0)} mit G = ℤ. Gib die Lösungsmenge an und notiere die Lösung über ℚ als Zahl.`,
-          [
-            pick("Lösungsmenge über ℤ", [...new Set(options)], 0),
-            num("Lösung über ℚ =", exact, "", 3),
-          ],
-          "Teile durch den Faktor. In ℤ zählt die Lösung nur, wenn sie ganz ist.",
-          `x = ${fmt(c0)} : ${a} = ${value}.`,
-          `${setInt}; über ℚ ist x = ${value}.`,
-          { a, c0 },
+          `Löse die Gleichung ${a} · x = ${a * x} mit G = ℕ.`,
+          [num("x =", x, "", 0)],
+          `Beide Seiten durch ${a} teilen.`,
+          `${a} · x = ${a * x} | : ${a}.`,
+          `L = {${x}}.`,
+          { a, x },
         );
       },
     },
@@ -888,7 +749,8 @@ const sachaufgaben = L(7, {
       "Es sind 7 Schüler, denn man rundet immer ab.",
     ],
     correctIndex: 0,
-    explanation: "Personen sind nur ganzzahlig. Das Ergebnis zeigt also einen Fehler oder unpassende Angaben.",
+    explanation:
+      "Personen sind nur ganzzahlig. Das Ergebnis zeigt also einen Fehler oder unpassende Angaben.",
   },
   lab: lab(
     "word-equation",
@@ -904,7 +766,9 @@ const sachaufgaben = L(7, {
       o("xText", "x als Zahl", (v) => ratioText(v.T - v.f, v.p)),
       o("verdict", "Bewertung", (v) => {
         const x = (v.T - v.f) / v.p;
-        return Number.isInteger(x) && x >= 0 ? "Eine ganze Anzahl: Das passt zur Sache." : "Keine ganze Anzahl: Das passt nicht zur Sache.";
+        return Number.isInteger(x) && x >= 0
+          ? "Eine ganze Anzahl: Das passt zur Sache."
+          : "Keine ganze Anzahl: Das passt nicht zur Sache.";
       }),
     ],
     [
@@ -928,68 +792,37 @@ const sachaufgaben = L(7, {
   exercises: [
     {
       id: "aufstellen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const p = rng.int(2, 9);
         const x = rng.int(3, 15);
-        const f = rng.int(2, 15);
-        if (level === 1)
-          return task(
-            level,
-            `Hefte kosten ${p} € pro Stück. Du zahlst für x Hefte insgesamt ${p * x} €. Stelle die Gleichung ${p} · x = ${p * x} auf und löse sie. Wie viele Hefte sind es?`,
-            "",
-            [num("x =", x, "Hefte", 0)],
-            "Teile beide Seiten durch den Preis pro Stück.",
-            `${p * x} : ${p} = ${x}.`,
-            `${x} Hefte.`,
-            { p, x },
-          );
         return task(
-          level,
-          "",
-          `Ein Klassenausflug kostet insgesamt ${p * x + f} €: ${f} € Buchung und ${p} € je Kind. Stelle eine Gleichung auf. Wie viele Kinder fahren mit? Wie viel würde es kosten, wenn ${x + 2} Kinder mitführen?`,
-          [num("Kinder =", x, "", 0), num("Kosten =", p * (x + 2) + f, "€", 0)],
-          "Gleichung: p · x + Buchung = Gesamtpreis. Rechne rückwärts.",
-          `${p} · x + ${f} = ${p * x + f}; ${p * x} : ${p} = ${x}.`,
-          `${x} Kinder; ${p * (x + 2) + f} €.`,
-          { p, x, f },
+          `Hefte kosten ${p} € pro Stück. Du zahlst für x Hefte insgesamt ${p * x} €. Stelle die Gleichung ${p} · x = ${p * x} auf und löse sie. Wie viele Hefte sind es?`,
+          [num("x =", x, "Hefte", 0)],
+          "Teile beide Seiten durch den Preis pro Stück.",
+          `${p * x} : ${p} = ${x}.`,
+          `${x} Hefte.`,
+          { p, x },
         );
       },
     },
     {
       id: "bewerten",
-      make: (rng, level) => {
+      guided: (rng) => {
         const p = rng.pick([3, 4, 6, 8]);
         const x = rng.int(3, 12);
         const off = rng.int(0, 1);
         const total = p * x + off;
         const fits = off === 0;
         const quotient = roundSchool(total / p, 2);
-        if (level === 1)
-          return task(
-            level,
-            `Eintrittskarten kosten ${p} € pro Stück. Eine Gruppe bezahlt angeblich ${total} €. Löse ${p} · x = ${total}. Runde auf zwei Stellen. Passt das Ergebnis zur Sache?`,
-            "",
-            [num("x =", quotient, "", 2), yesNo("Passt es zur Sache?", fits)],
-            "Karten gibt es nur als ganze Anzahl.",
-            `${total} : ${p} ≈ ${fmt(quotient)}.`,
-            fits ? `${x} Karten, das passt.` : "Das passt nicht: Die Anzahl ist nicht ganz.",
-            { p, total },
-          );
-        const side = rng.int(3, 12);
-        const perimeter = 4 * side + off * 2;
         return task(
-          level,
-          "",
-          `Ein quadratisches Beet soll mit ${perimeter} m Zaun umgeben werden. Stelle eine Gleichung für die Seitenlänge auf und löse sie. Wie groß ist die Fläche des Beets? Ist auch eine Seitenlänge mit Komma sinnvoll?`,
-          [
-            num("Seite =", perimeter / 4, "m", 2),
-            num("Fläche =", (perimeter / 4) ** 2, "m²", 2),
-            pick("Bewertung", ["Ja, Längen dürfen auch Dezimalzahlen sein.", "Nein, Längen müssen ganzzahlig sein."], 0),
-          ],
-          "4 · x = Umfang. Bei Längen ist ℚ als Grundmenge sinnvoll, anders als bei Anzahlen.",
-          `4 · x = ${perimeter}; x = ${fmt(perimeter / 4)}.`,
-          `${fmt(perimeter / 4)} m und ${fmt((perimeter / 4) ** 2)} m².`,
-          { perimeter },
+          `Eintrittskarten kosten ${p} € pro Stück. Eine Gruppe bezahlt angeblich ${total} €. Löse ${p} · x = ${total}. Runde auf zwei Stellen. Passt das Ergebnis zur Sache?`,
+          [num("x =", quotient, "", 2), yesNo("Passt es zur Sache?", fits)],
+          "Karten gibt es nur als ganze Anzahl.",
+          `${total} : ${p} ≈ ${fmt(quotient)}.`,
+          fits
+            ? `${x} Karten, das passt.`
+            : "Das passt nicht: Die Anzahl ist nicht ganz.",
+          { p, total },
         );
       },
     },
@@ -1002,5 +835,13 @@ export const STAGE_TERME_GLEICHUNGEN = makeStage(
   "Zusammenhänge mit Variablen beschreiben und Gleichungen lösen",
   "#be185d",
   "⚖️",
-  [termeAufstellen, darstellungen, termwerte, aequivalenz, strategien, umformungen, sachaufgaben],
+  [
+    termeAufstellen,
+    darstellungen,
+    termwerte,
+    aequivalenz,
+    strategien,
+    umformungen,
+    sachaufgaben,
+  ],
 );

@@ -1,6 +1,6 @@
 import type { Rng } from "../exercises/rng";
 
-/** Level 1 gives formula and values; Level 2 is a transfer task in words. */
+/** Generator versions for the guided and bonus places of one row. */
 export type DifficultyLevel = 1 | 2;
 
 export interface QuizQuestion {
@@ -132,9 +132,9 @@ export interface ExerciseTask {
   prompt: string;
   /** Given values, one per line, as HTML. */
   given: string[];
-  /** Shown in Level 1 only, as HTML. */
+  /** Shown on required tasks only, as HTML. */
   formulaHint?: string;
-  /** Topic-specific guidance after a wrong attempt, including on Level 2. */
+  /** Topic-specific guidance after a wrong attempt, including on the optional bonus. */
   feedbackHint?: string;
   fields: AnswerField[];
   /** Indices of number fields that may be filled in any order (the two solutions x₁ and x₂). */
@@ -176,7 +176,7 @@ export interface Lesson {
   quiz: QuizQuestion;
   lab: LabDefinition;
   exercises: ExerciseGenerator[];
-  /** Correct exercises per level that complete the lesson. */
+  /** Guided exercises needed in addition to the quick check and workshop. */
   requiredCorrect: number;
   celebrationMessage: string;
   /** Teacher explainer video, e.g. by Daniel Jung. */

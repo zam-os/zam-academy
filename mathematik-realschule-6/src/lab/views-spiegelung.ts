@@ -21,7 +21,24 @@ const box = { x: 20, y: 10, w: 480, h: 320 };
 export const BASE_B = { x: -3, y: -2 };
 export const BASE_C = { x: -1, y: -3.5 };
 
-const mirrorPlot = new Plot(-7.5, 7.5, -5, 5, box);
+// Use equal scales, also when a diagonal reflection swaps the coordinates.
+const mirrorPlot = new Plot(-12, 12, -8, 8, box);
+function pointLabel(p: Plot, q: Pt, name: string, cls: string) {
+  const x = p.X(q.x),
+    y = p.Y(q.y);
+  // Label the base vertices outside the triangle. A white outline keeps
+  // a letter legible when its leader crosses a grid line.
+  const base = name.startsWith("B") || name.startsWith("C");
+  const left = base ? q.x < 0 : x > 456;
+  const dy = base ? (q.y < 0 ? 18 : -10) : y < 35 ? 22 : -10;
+  return text(
+    x + (left ? -10 : 10),
+    y + dy,
+    name,
+    cls + " lab-point-label",
+    left ? "end" : "start",
+  );
+}
 const AXIS_ANGLES = [90, 0, 45, 135];
 
 const mirrorTriangle: LabView = {
@@ -40,21 +57,39 @@ const mirrorTriangle: LabView = {
       `<defs>${p.clip("mirror")}</defs>` +
       clipped(
         "mirror",
-        line(p.X(-far * Math.cos(t)), p.Y(-far * Math.sin(t)), p.X(far * Math.cos(t)), p.Y(far * Math.sin(t)), "lab-curve-2") +
-          corners.map((c, i) => line(p.X(c.x), p.Y(c.y), p.X(images[i].x), p.Y(images[i].y), "lab-dashed")).join("") +
+        line(
+          p.X(-far * Math.cos(t)),
+          p.Y(-far * Math.sin(t)),
+          p.X(far * Math.cos(t)),
+          p.Y(far * Math.sin(t)),
+          "lab-curve-2",
+        ) +
+          corners
+            .map((c, i) =>
+              line(
+                p.X(c.x),
+                p.Y(c.y),
+                p.X(images[i].x),
+                p.Y(images[i].y),
+                "lab-dashed",
+              ),
+            )
+            .join("") +
           polygon(corners.map(P), "lab-fill-a") +
           polygon(images.map(P), "lab-fill-b"),
       );
     const names = ["A", "B", "C"];
     corners.forEach((c, i) => {
-      out += text(p.X(c.x) + 8, p.Y(c.y) - 8, names[i], "lab-text-a");
-      out += text(p.X(images[i].x) + 8, p.Y(images[i].y) - 8, `${names[i]}'`, "lab-text-b");
+      const name = names[i],
+        image = images[i];
+      if (Math.hypot(c.x - image.x, c.y - image.y) < 1e-8)
+        out += pointLabel(p, c, `${name} = ${name}′`, "lab-text-a");
+      else
+        out +=
+          pointLabel(p, c, name, "lab-text-a") +
+          pointLabel(p, image, name + "′", "lab-text-b");
     });
-    return (
-      out +
-      handle("a", p.X(v.ax), p.Y(v.ay), "Punkt A") +
-      "</svg>"
-    );
+    return out + handle("a", p.X(v.ax), p.Y(v.ay), "Punkt A") + "</svg>";
   },
   handles: {
     a: {
@@ -65,32 +100,40 @@ const mirrorTriangle: LabView = {
   },
 };
 
-const coordsPlot = new Plot(-7.5, 7.5, -5, 5, box);
+// Keep the scale fixed during a drag. A shifted axis can send P′ past 7.
+const coordsPlot = (axis: number) =>
+  axis >= 2 ? new Plot(-16.5, 16.5, -11, 11, box) : new Plot(-7.5, 7.5, -5, 5, box);
 
 const mirrorCoords: LabView = {
   render(v, r) {
-    const p = coordsPlot;
+    const p = coordsPlot(v.axis);
     const px = Number(r.imageX);
     const py = Number(r.imageY);
     const vertical = v.axis === 0 || v.axis === 2;
     const c = v.axis === 0 || v.axis === 1 ? 0 : v.c;
     let out =
       open("Punkt und Bildpunkt im Koordinatensystem") +
-      p.grid(1, 1) +
+      p.grid(1, v.axis >= 2 ? 3 : 1) +
       (vertical
-        ? line(p.X(c), p.Y(-5), p.X(c), p.Y(5), "lab-curve-2")
-        : line(p.X(-7.5), p.Y(c), p.X(7.5), p.Y(c), "lab-curve-2")) +
+        ? line(p.X(c), p.Y(-p.ymax), p.X(c), p.Y(p.ymax), "lab-curve-2")
+        : line(p.X(-p.xmax), p.Y(c), p.X(p.xmax), p.Y(c), "lab-curve-2")) +
       line(p.X(v.x), p.Y(v.y), p.X(px), p.Y(py), "lab-dashed");
-    out += circle(p.X(px), p.Y(py), 7, "lab-point-b");
-    out += text(p.X(px) + 10, p.Y(py) - 10, "P'", "lab-text-b");
-    out += text(p.X(v.x) + 10, p.Y(v.y) - 10, "P", "lab-text-a");
+    const fixed = v.x === px && v.y === py;
+    if (!fixed)
+      out +=
+        circle(p.X(px), p.Y(py), 7, "lab-point-b") +
+        pointLabel(p, { x: px, y: py }, "P′", "lab-text-b");
+    out += pointLabel(p, { x: v.x, y: v.y }, fixed ? "P = P′" : "P", "lab-text-a");
     return out + handle("p", p.X(v.x), p.Y(v.y), "Punkt P") + "</svg>";
   },
   handles: {
     p: {
       x: "x",
       y: "y",
-      drag: (q) => ({ x: coordsPlot.invX(q.x), y: coordsPlot.invY(q.y) }),
+      drag: (q, v) => {
+        const p = coordsPlot(v.axis);
+        return { x: p.invX(q.x), y: p.invY(q.y) };
+      },
     },
   },
 };
@@ -159,7 +202,10 @@ const constructPerp: LabView = {
     if (v.mode === 0) {
       const A = { x: -3, y: -1 };
       const B = { x: 3, y: -1 };
-      out += line(p.X(A.x), p.Y(A.y), p.X(B.x), p.Y(B.y), "lab-axis") + mark(A, "A") + mark(B, "B");
+      out +=
+        line(p.X(A.x), p.Y(A.y), p.X(B.x), p.Y(B.y), "lab-axis") +
+        mark(A, "A") +
+        mark(B, "B");
       if (v.step >= 1) out += C(A, v.r, "lab-thin");
       if (v.step >= 2) out += C(B, v.r, "lab-thin");
       const meet = circlesMeet(A, B, v.r);
@@ -171,7 +217,10 @@ const constructPerp: LabView = {
     } else {
       // The line g is horizontal; the point lies above it (Lot) or on it (Senkrechte).
       const P = { x: 0, y: v.mode === 1 ? 1.5 : LINE_Y };
-      out += line(p.X(-7.5), p.Y(LINE_Y), p.X(7.5), p.Y(LINE_Y), "lab-axis") + text(p.X(-7.2), p.Y(LINE_Y) - 8, "g", "lab-text") + mark(P, "P");
+      out +=
+        line(p.X(-7.5), p.Y(LINE_Y), p.X(7.5), p.Y(LINE_Y), "lab-axis") +
+        text(p.X(-7.2), p.Y(LINE_Y) - 8, "g", "lab-text") +
+        mark(P, "P");
       if (v.step >= 1) out += C(P, v.r, "lab-thin");
       const figure = perpendicularFigure(v.mode, v.r);
       if (figure) {
@@ -236,8 +285,26 @@ const constructBisector: LabView = {
 
 /** Figures centred on the axis point (0 | 0), so every axis runs through the origin. */
 export const FIGURES: Array<{ name: string; points: Pt[]; axes: number }> = [
-  { name: "Rechteck", axes: 2, points: [{ x: -3, y: -1.5 }, { x: 3, y: -1.5 }, { x: 3, y: 1.5 }, { x: -3, y: 1.5 }] },
-  { name: "Quadrat", axes: 4, points: [{ x: -2, y: -2 }, { x: 2, y: -2 }, { x: 2, y: 2 }, { x: -2, y: 2 }] },
+  {
+    name: "Rechteck",
+    axes: 2,
+    points: [
+      { x: -3, y: -1.5 },
+      { x: 3, y: -1.5 },
+      { x: 3, y: 1.5 },
+      { x: -3, y: 1.5 },
+    ],
+  },
+  {
+    name: "Quadrat",
+    axes: 4,
+    points: [
+      { x: -2, y: -2 },
+      { x: 2, y: -2 },
+      { x: 2, y: 2 },
+      { x: -2, y: 2 },
+    ],
+  },
   {
     name: "gleichseitiges Dreieck",
     axes: 3,
@@ -246,9 +313,35 @@ export const FIGURES: Array<{ name: string; points: Pt[]; axes: number }> = [
       y: 3 * Math.sin((deg * Math.PI) / 180),
     })),
   },
-  { name: "gleichschenkliges Dreieck", axes: 1, points: [{ x: -2.5, y: -1.5 }, { x: 2.5, y: -1.5 }, { x: 0, y: 3 }] },
-  { name: "gleichschenkliges Trapez", axes: 1, points: [{ x: -3.5, y: -1.5 }, { x: 3.5, y: -1.5 }, { x: 1.5, y: 1.5 }, { x: -1.5, y: 1.5 }] },
-  { name: "Parallelogramm", axes: 0, points: [{ x: -3.5, y: -1.5 }, { x: 1.5, y: -1.5 }, { x: 3.5, y: 1.5 }, { x: -1.5, y: 1.5 }] },
+  {
+    name: "gleichschenkliges Dreieck",
+    axes: 1,
+    points: [
+      { x: -2.5, y: -1.5 },
+      { x: 2.5, y: -1.5 },
+      { x: 0, y: 3 },
+    ],
+  },
+  {
+    name: "gleichschenkliges Trapez",
+    axes: 1,
+    points: [
+      { x: -3.5, y: -1.5 },
+      { x: 3.5, y: -1.5 },
+      { x: 1.5, y: 1.5 },
+      { x: -1.5, y: 1.5 },
+    ],
+  },
+  {
+    name: "Parallelogramm",
+    axes: 0,
+    points: [
+      { x: -3.5, y: -1.5 },
+      { x: 1.5, y: -1.5 },
+      { x: 3.5, y: 1.5 },
+      { x: -1.5, y: 1.5 },
+    ],
+  },
   {
     name: "regelmäßiges Sechseck",
     axes: 6,
@@ -271,11 +364,36 @@ const symmetryAxes: LabView = {
     const on = r.isAxis === "ja";
     return (
       open(`${fig.name} mit prüfbarer Spiegelachse`) +
-      polygon(fig.points.map((q) => p.P(q.x, q.y)), "lab-fill-a") +
-      polygon(image.map((q) => p.P(q.x, q.y)), on ? "lab-fill-ok" : "lab-fill-b") +
-      line(p.X(-4.25 * Math.cos(t)), p.Y(-4.25 * Math.sin(t)), p.X(4.25 * Math.cos(t)), p.Y(4.25 * Math.sin(t)), "lab-curve-2") +
-      handle("theta", p.X(AXIS_REACH * Math.cos(t)), p.Y(AXIS_REACH * Math.sin(t)), "Spiegelachse drehen") +
-      text(260, 24, on ? "Bild und Figur decken sich: Symmetrieachse!" : "Bild und Figur decken sich nicht.", "lab-text", "middle") +
+      polygon(
+        fig.points.map((q) => p.P(q.x, q.y)),
+        "lab-fill-a",
+      ) +
+      polygon(
+        image.map((q) => p.P(q.x, q.y)),
+        on ? "lab-fill-ok" : "lab-fill-b",
+      ) +
+      line(
+        p.X(-4.25 * Math.cos(t)),
+        p.Y(-4.25 * Math.sin(t)),
+        p.X(4.25 * Math.cos(t)),
+        p.Y(4.25 * Math.sin(t)),
+        "lab-curve-2",
+      ) +
+      handle(
+        "theta",
+        p.X(AXIS_REACH * Math.cos(t)),
+        p.Y(AXIS_REACH * Math.sin(t)),
+        "Spiegelachse drehen",
+      ) +
+      text(
+        260,
+        24,
+        on
+          ? "Bild und Figur decken sich: Symmetrieachse!"
+          : "Bild und Figur decken sich nicht.",
+        "lab-text",
+        "middle",
+      ) +
       "</svg>"
     );
   },
@@ -283,7 +401,8 @@ const symmetryAxes: LabView = {
     theta: {
       x: "theta",
       drag: (q) => {
-        const deg = (Math.atan2(axisPlot.invY(q.y), axisPlot.invX(q.x)) * 180) / Math.PI;
+        const deg =
+          (Math.atan2(axisPlot.invY(q.y), axisPlot.invX(q.x)) * 180) / Math.PI;
         const folded = ((deg % 180) + 180) % 180;
         return { theta: folded > 172.5 ? 0 : folded };
       },
@@ -327,7 +446,10 @@ const special: LabView = {
     const points = familyPoints(v.family, v.a, v.b, v.s);
     let out =
       open("Figur aus einer Familie mit ihren Symmetrieachsen") +
-      polygon(points.map((q) => p.P(q.x, q.y)), "lab-fill-a");
+      polygon(
+        points.map((q) => p.P(q.x, q.y)),
+        "lab-fill-a",
+      );
     const axes = String(r.axesList);
     if (axes.includes("senkrecht"))
       out += line(p.X(0), p.Y(-4.3), p.X(0), p.Y(4.1), "lab-curve-2");
@@ -341,7 +463,13 @@ const special: LabView = {
       const mid = { x: (other.x + C.x) / 2, y: (other.y + C.y) / 2 };
       const dx = mid.x - corner.x;
       const dy = mid.y - corner.y;
-      out += line(p.X(corner.x - dx), p.Y(corner.y - dy), p.X(corner.x + 3 * dx), p.Y(corner.y + 3 * dy), "lab-curve-2");
+      out += line(
+        p.X(corner.x - dx),
+        p.Y(corner.y - dy),
+        p.X(corner.x + 3 * dx),
+        p.Y(corner.y + 3 * dy),
+        "lab-curve-2",
+      );
     }
     if (r.axes === 4) {
       // Both kinds of square have two slanted axes through the centre.
@@ -350,8 +478,20 @@ const special: LabView = {
     }
     return (
       out +
-      text(260, 32, `${r.name}: ${r.axes} Symmetrieachse${r.axes === 1 ? "" : "n"}`, "lab-text", "middle") +
-      text(260, 320, `Maße: ${fmt(v.a)} und ${fmt(v.b)}, Versatz ${fmt(v.s)}`, "lab-text-small", "middle") +
+      text(
+        260,
+        32,
+        `${r.name}: ${r.axes} Symmetrieachse${r.axes === 1 ? "" : "n"}`,
+        "lab-text",
+        "middle",
+      ) +
+      text(
+        260,
+        320,
+        `Maße: ${fmt(v.a)} und ${fmt(v.b)}, Versatz ${fmt(v.s)}`,
+        "lab-text-small",
+        "middle",
+      ) +
       "</svg>"
     );
   },

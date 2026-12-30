@@ -7,10 +7,10 @@ import {
   previousLesson,
 } from "../src/curriculum";
 import {
-  isLessonComplete,
-  isStageComplete,
-  overallStats,
-  type LearnerProgress,
+  freshProgress,
+  isComplete,
+  recordGoal,
+  recordTask,
 } from "../src/storage/progress";
 import { lessonLink, parseTrainingDeepLink } from "../src/zam/zam-link";
 import source from "../src/curriculum/source.json";
@@ -24,7 +24,9 @@ import teacherVideoIds from "./fixtures/teacher-video-ids.json";
 // Thomas approved the mapping on 2026-11-08 (cell 2026.11.2): each A successor
 // declares `replaces` on exactly its one old card, and no other card does.
 const approvedReplaces = new Map(
-  mapping.rows.filter((row) => row.category === "A").map((row) => [row.academy_slug, [row.de_by_id]]),
+  mapping.rows
+    .filter((row) => row.category === "A")
+    .map((row) => [row.academy_slug, [row.de_by_id]]),
 );
 const replacesOf = (item: object): string[] =>
   (item as { replaces?: string[] }).replaces ?? [];
@@ -61,17 +63,6 @@ const cell = rawCell as unknown as {
   retired_items?: unknown;
 };
 const IDS = ALL_LESSONS.map((l) => l.id);
-const blank = (): LearnerProgress => ({
-  activeLessonId: IDS[0],
-  difficultyLevel: 1,
-  quizDone: [],
-  labGoals: {},
-  solved: {},
-  attempts: {},
-  celebratedStageIds: [],
-  celebratedLessonIds: [],
-});
-
 describe("Lehrplan und Umfang", () => {
   it("covers all six areas in one shared path with substantive lessons", () => {
     expect(STAGES).toHaveLength(6);
@@ -82,7 +73,9 @@ describe("Lehrplan und Umfang", () => {
     for (const stage of STAGES)
       stage.lessons.forEach((lesson, index) => {
         expect(lesson.stepNumber).toBe(index + 1);
-        expect(lesson.title.startsWith(`${stage.stageNumber}.${index + 1} `)).toBe(true);
+        expect(lesson.title.startsWith(`${stage.stageNumber}.${index + 1} `)).toBe(
+          true,
+        );
         expect(lesson.lehrplan).toBe(stage.lehrplanLabel);
       });
     for (const lesson of ALL_LESSONS) {
@@ -115,7 +108,9 @@ describe("Lehrplan und Umfang", () => {
       source.areas.flatMap((a) => a.competences.map((c) => `${a.lb}:${c}`)),
     );
     for (const row of coverage.rows) {
-      expect(row.status).toBe("implemented");
+      expect(row.status).toBe(
+        row.competence.includes("Zirkel und Lineal") ? "supported" : "implemented",
+      );
       expect(row.lessons.length).toBeGreaterThan(0);
       expect(row.evidence.length).toBeGreaterThan(40);
       for (const id of row.lessons) {
@@ -180,16 +175,11 @@ describe("Lehrervideos", () => {
       scope,
     });
     for (const lesson of ALL_LESSONS) {
-      expect(lesson.teacherVideo, lesson.id).toEqual(
-        expectedVideo(pinned[lesson.id]),
-      );
+      expect(lesson.teacherVideo, lesson.id).toEqual(expectedVideo(pinned[lesson.id]));
       expect(lesson.additionalTeacherVideos, lesson.id).toEqual(
         (pinned[lesson.id].additional ?? []).map(expectedVideo),
       );
-      const videos = [
-        lesson.teacherVideo!,
-        ...(lesson.additionalTeacherVideos ?? []),
-      ];
+      const videos = [lesson.teacherVideo!, ...(lesson.additionalTeacherVideos ?? [])];
       expect(new Set(videos.map((video) => video.url)).size, lesson.id).toBe(
         videos.length,
       );
@@ -217,30 +207,19 @@ describe("Lehrervideos", () => {
 });
 
 describe("Fortschritt und Links", () => {
-  it("requires every goal, quiz and three correct tasks at each level", () => {
-    const p = blank();
-    const l = ALL_LESSONS[0];
-    p.quizDone.push(l.id);
-    p.labGoals[l.id] = l.lab.goals.map((g) => g.id);
-    p.solved[l.id] = { 1: 3, 2: 2 };
-    expect(isLessonComplete(p, l)).toBe(false);
-    p.solved[l.id][2] = 3;
-    expect(isLessonComplete(p, l)).toBe(true);
-    p.labGoals[l.id].pop();
-    expect(isLessonComplete(p, l)).toBe(false);
-  });
-  it("counts stages and the whole path", () => {
-    const p = blank();
-    expect(overallStats(p, STAGES).total).toBe(47);
-    expect(isStageComplete(p, STAGES[1])).toBe(false);
+  it("counts completed stages after the workshop and required row", () => {
+    const p = freshProgress();
     for (const l of STAGES[1].lessons) {
-      p.quizDone.push(l.id);
-      p.labGoals[l.id] = l.lab.goals.map((g) => g.id);
-      p.solved[l.id] = { 1: 3, 2: 3 };
+      for (const g of l.lab.goals) recordGoal(p, l.id, g.id);
+      for (const n of [0, 1, 2]) recordTask(p, l, n);
+      expect(isComplete(p, l.id)).toBe(false);
+      recordTask(p, l, 3);
+      expect(isComplete(p, l.id)).toBe(true);
     }
-    expect(isStageComplete(p, STAGES[1])).toBe(true);
-    expect(overallStats(p, STAGES).completed).toBe(6);
-    expect(overallStats(p, STAGES).completedStages).toBe(1);
+    expect(ALL_LESSONS.filter((l) => isComplete(p, l.id))).toHaveLength(6);
+    expect(STAGES.filter((s) => s.lessons.every((l) => isComplete(p, l.id)))).toEqual([
+      STAGES[1],
+    ]);
   });
   it("resolves every card deep link and ignores malformed fragments", () => {
     for (const l of ALL_LESSONS) {
@@ -249,7 +228,6 @@ describe("Fortschritt und Links", () => {
     }
     expect(parseTrainingDeepLink(`#lesson=${IDS[0]}&level=2`)).toEqual({
       lessonId: IDS[0],
-      level: 2,
     });
     expect(parseTrainingDeepLink("#lesson=%3Cscript%3E")).toEqual({});
   });
@@ -328,14 +306,18 @@ describe("ZAM-Karten", () => {
     expect(mapping.rows.filter((r) => r.category === "B")).toHaveLength(0);
     expect(mapping.rows.filter((r) => r.action === "keep-active")).toHaveLength(10);
     const items = cell.atoms.flatMap((a) => a.practice_items);
-    const successors = mapping.rows.filter((r) => r.category === "A").map((r) => r.academy_slug);
+    const successors = mapping.rows
+      .filter((r) => r.category === "A")
+      .map((r) => r.academy_slug);
     expect(new Set(successors).size).toBe(6);
     for (const r of mapping.rows) {
       expect(r.reason.length).toBeGreaterThan(15);
       if (r.category === "A") {
         expect(items.some((i) => i.slug === r.academy_slug)).toBe(true);
         expect(r.action).toBe("replace");
-        expect(replacesOf(items.find((i) => i.slug === r.academy_slug)!)).toEqual([r.de_by_id]);
+        expect(replacesOf(items.find((i) => i.slug === r.academy_slug)!)).toEqual([
+          r.de_by_id,
+        ]);
       } else {
         expect(r.category).toBe("C");
         expect(r.academy_slug).toBeNull();

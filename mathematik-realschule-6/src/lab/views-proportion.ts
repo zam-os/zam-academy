@@ -63,7 +63,7 @@ const proportionCheck: LabView = {
     }
     out += text(118, 276, String(r.verdict), "lab-text-small", "middle");
     out += p.grid(1, 1, "x", "y", 5, 5);
-    out += `<defs>${p.clip("check")}</defs>` + clipped("check", line(p.X(0), p.Y(f(0)), p.X(9), p.Y(f(9)), "lab-curve"));
+    out += `<defs>${p.clip("proportion-plot")}</defs>` + clipped("proportion-plot", line(p.X(0), p.Y(f(0)), p.X(9), p.Y(f(9)), "lab-curve"));
     return out + handle("x", p.X(v.x), p.Y(f(v.x)), "Punkt auf dem Graphen") + "</svg>";
   },
   handles: { x: { x: "x", drag: (q) => ({ x: checkPlot.invX(q.x) }) } },

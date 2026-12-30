@@ -1,4 +1,18 @@
-# Mathematik 6 Realschule: Lehrplan, Umfang und Kartenabgleich
+# Grade 6 mathematics for Realschule
+
+## Version 0.1 review on 30 December 2026
+
+The [current ISB page](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/mathematik) still contains all 32 statements from the original review. The [coverage file](../mathematik-realschule-6/coverage.json) marks 31 as implemented. One is supported in class. The screen demonstrates the four constructions, but learners must perform them with a compass and straightedge. A teacher still needs to check their drawings. The six learning areas, 47 lessons and 141 card identifiers are unchanged.
+
+Each building introduces a model. For instance, the angle bisector starts with a right angle, adds equally spaced points and two arcs, then draws the ray through the intersection. The workshop uses other angles. A learner can explain why the two angles are equal and compare the explanation to a sample. Opening the original lesson gives the complete derivation and formulas.
+
+[Original opening](mathematik-realschule-6/before.jpg) · [New opening](mathematik-realschule-6/after.jpg) · [Bisector construction](mathematik-realschule-6/bisector.jpg)
+
+The same Chrome measurement at 1280 × 800 counted visible HTML words on the 47 old pages and 705 new lesson states. The median fell from 470 to 68 and the maximum from 572 to 117. For the 47 entry states per build, words before the first action fell from 254 to 26 at the median and from 354 to 29 at the maximum. The corresponding median and maximum shares of HTML text nodes below 14 px fell from 22% and 33% to zero. A separate layout check measures rendered SVG labels. Small atlas previews open a full-size model.
+
+[Reproduction commands](../mathematik-realschule-6/README.md) include a live curriculum comparison, checks for both task variants, offline release verification and browser checks. The independent bonus tests parse the operands in the prompt for 300 seeds for each of the 95 generators. They check every requested result, including units converted in intermediate steps. This package update changes neither the mapping nor any card content.
+
+## Original curriculum and card review
 
 Stand: 6. November 2026.
 

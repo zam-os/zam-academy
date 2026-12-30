@@ -31,7 +31,7 @@ export function clamp(value: number, min: number, max: number): number {
 }
 
 export function open(label: string): string {
-  return `<svg class="lab-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}" preserveAspectRatio="xMidYMid meet">`;
+  return `<svg class="lab-svg scene" viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(label)}" preserveAspectRatio="xMidYMid meet">`;
 }
 
 export function text(

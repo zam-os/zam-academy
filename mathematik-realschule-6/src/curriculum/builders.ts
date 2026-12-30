@@ -1,4 +1,7 @@
+import { transfer } from "./bonus";
+import type { Rng } from "../exercises/rng";
 import type {
+  ExerciseGenerator,
   DifficultyLevel,
   ExerciseTask,
   LabDefinition,
@@ -40,12 +43,7 @@ export const range = (
   unit,
   digits: step < 1 ? 2 : 0,
 });
-export const choice = (
-  key: string,
-  label: string,
-  labels: string[],
-  value = 0,
-) => ({
+export const choice = (key: string, label: string, labels: string[], value = 0) => ({
   type: "choice" as const,
   key,
   label,
@@ -66,21 +64,38 @@ export function makeLesson(
   step: number,
   content: Omit<
     Lesson,
+    | "exercises"
     | "stageId"
     | "stepNumber"
     | "lehrplan"
     | "requiredCorrect"
     | "celebrationMessage"
-  >,
+  > & {
+    exercises: (
+      | ExerciseGenerator
+      | { id: string; guided: (rng: Rng) => ExerciseTask }
+    )[];
+  },
 ): Lesson {
+  // Generators with an existing transfer version already handle both tasks.
+  const guided = content.exercises.filter((g) => "guided" in g);
   return {
     ...content,
+    exercises: content.exercises.map((g) => {
+      if ("make" in g) return g;
+      const index = guided.indexOf(g);
+      return {
+        id: g.id,
+        make: (rng, level) =>
+          level === 1 ? g.guided(rng) : transfer(content.lab.kind, index, rng),
+      };
+    }),
     stageId: `stage-${stage}`,
     stepNumber: step,
     lehrplan: curriculumLabel(stage),
     requiredCorrect: 3,
     celebrationMessage:
-      "Du hast Schnellcheck, Labor und beide Aufgabenstufen bearbeitet.",
+      "Du hast die Werkstatt, den Schnellcheck und die drei Aufgaben mit Tipp geschafft.",
   };
 }
 
@@ -118,6 +133,24 @@ export function lab(
 
 /** Shared task envelope; each generator supplies its own model and reasoning. */
 export function task(
+  prompt: string,
+  fields: ExerciseTask["fields"],
+  hint: string,
+  reason: string,
+  result: string,
+  meta: ExerciseTask["meta"] = {},
+): ExerciseTask {
+  return {
+    prompt,
+    fields,
+    feedbackHint: hint,
+    formulaHint: hint,
+    steps: [reason, `<strong>${result}</strong>`],
+    given: [],
+    meta,
+  };
+}
+export function twoVersions(
   level: DifficultyLevel,
   guided: string,
   transfer: string,
@@ -142,11 +175,7 @@ export function task(
  * Numerator and denominator as two whole-number fields, so a task can insist
  * on the fully reduced form. An unreduced result gets its own hint.
  */
-export function fractionFields(
-  n: number,
-  d: number,
-  prefix = "",
-): NumberField[] {
+export function fractionFields(n: number, d: number, prefix = ""): NumberField[] {
   const [z, m] = reduce(n, d);
   // A whole number needs no denominator of 1.
   if (m === 1) return [numberField(`${prefix}Ergebnis =`, z, "", 0)];
