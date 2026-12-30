@@ -109,7 +109,9 @@ const problems: Record<string, [Story, Story]> = {
     (n, m) =>
       problem(
         `Das Messgerät zeigt ${fmt(n, 4)} Einer und ${fmt(m, 4)} Tausendstel. Dazu kommen ${fmt(n, 4)} Hundertstel. Welche Zahl zeigt es jetzt?`,
-        "Halte die Zehntelstelle frei.",
+        n === 10
+          ? "Bündle zehn Hundertstel zu einem Zehntel. Behalte die Tausendstel bei."
+          : "Schreibe die Hundertstel vor die Tausendstel. Die Zehntelstelle bleibt 0.",
         "Anzeige",
         "",
         n + m / 1000 + n / 100,

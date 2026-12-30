@@ -123,3 +123,17 @@ describe("Transfer problems", () => {
     }
   }
 });
+
+it("explains the carry for ten hundredths in the place value bonus", () => {
+  const lesson = ALL_LESSONS.find((l) => l.lab.kind === "place-value")!;
+  const branches = new Set<boolean>();
+  for (let seed = 1; seed <= 400; seed++) {
+    const task = makeTask(lesson, 4, seed);
+    const carry = task.prompt.includes("10 Hundertstel");
+    expect(task.feedbackHint).toContain(
+      carry ? "zu einem Zehntel" : "Zehntelstelle bleibt 0",
+    );
+    branches.add(carry);
+  }
+  expect(branches.size).toBe(2);
+});

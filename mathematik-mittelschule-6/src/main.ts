@@ -199,6 +199,16 @@ function showDialog(title: string, html: string): void {
 	element("#close-dialog").addEventListener("click", () => dialog.close());
 	dialog.showModal();
 }
+main.addEventListener("click", (event) => {
+	const button = (event.target as Element).closest<HTMLElement>("button[data-plan]");
+	const drawing = button?.querySelector("svg");
+	const lesson = findLessonById(button?.dataset.plan ?? "")?.lesson;
+	if (drawing && lesson)
+		showDialog(
+			lesson.title,
+			`<div class="plan-detail" tabindex="0" role="region" aria-label="Plan, auf schmalen Bildschirmen seitlich verschiebbar">${drawing.outerHTML}</div>`,
+		);
+});
 function applyRoute(): void {
 	const link = parseTrainingDeepLink(location.hash, location.search);
 	const hash = new URLSearchParams(location.hash.replace(/^#/, ""));

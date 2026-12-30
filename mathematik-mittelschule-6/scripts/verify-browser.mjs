@@ -299,7 +299,41 @@ async function play() {
 		await evaluate("document.querySelectorAll('.album .plan-page').length"),
 		lessons.length,
 	);
+	for (const width of [1280, 768, 320]) {
+		await send("Emulation.setDeviceMetricsOverride", {
+			width,
+			height: 800,
+			deviceScaleFactor: 1,
+			mobile: width < 500,
+		});
+		const wrong =
+			await evaluate(`[...document.querySelectorAll('.album .page-art')].filter(el=>{
+ el.scrollIntoView({block:"center",inline:"center",behavior:"instant"});
+ const svg=el.querySelector('svg').getBoundingClientRect(), box=el.getBoundingClientRect();
+ return !svg.width||!svg.height||svg.left<box.left-1||svg.right>box.right+1||svg.bottom>box.bottom+1||svg.top<box.top-1||el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight+1;
+ }).map(el=>el.dataset.plan)`);
+		assert.deepEqual(wrong, [], "clipped plan at " + width + ": " + wrong);
+		await evaluate(
+			"document.querySelector('.album .page-art').scrollIntoView({block:'center',inline:'start',behavior:'instant'})",
+		);
+		await pause(150);
+		assert(
+			await evaluate(
+				`(() => {const e=document.querySelector(".album .page-art"); const r=e.getBoundingClientRect();return r.left>=0 && r.right<=innerWidth && r.height>=100 && e.checkVisibility({contentVisibilityAuto:true})})()`,
+			),
+			"first plan visible at " + width,
+		);
+		await shotIf("atlas-" + width);
+		await click(".album .page-art");
+		assert(
+			await evaluate(
+				"document.querySelector('dialog[open] .plan-detail svg').getBoundingClientRect().width>=520",
+			),
+		);
+		await click("#close-dialog");
+	}
 	report.push({
+		atlas: lessons.length * 3,
 		played: surfaces.length,
 		workshop: surfaces.length * 3,
 		wrongAndCorrect: surfaces.length * 6,
