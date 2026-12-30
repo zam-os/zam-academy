@@ -737,11 +737,19 @@ export const STAGE_DATEISYSTEM: Stage = {
             const totalEdges = totalNodes - 1;
 
             if (askLeaves) {
+              const splitSentence =
+                verzweigt === 1
+                  ? `Genau 1 dieser Hauptkapitel teilt sich weiter in ${unter} Unterkapitel auf`
+                  : `Genau ${verzweigt} dieser Hauptkapitel teilen sich jeweils weiter in ${unter} Unterkapitel auf`;
+              const splitGiven =
+                verzweigt === 1
+                  ? `Geteiltes Kapitel: 1 mit ${unter} Unterkapiteln`
+                  : `Geteilte Kapitel: ${verzweigt} mit je ${unter} Unterkapiteln`;
               return {
-                prompt: `Ein Schulbuch hat eine Titelseite als Wurzel und direkt darunter ${haupt} Hauptkapitel. Genau ${verzweigt} dieser Hauptkapitel teilen sich jeweils weiter in ${unter} Unterkapitel auf; die übrigen Hauptkapitel bleiben ungeteilt. Wie viele Blätter hat dieser Gliederungsbaum insgesamt?`,
+                prompt: `Ein Schulbuch hat eine Titelseite als Wurzel und direkt darunter ${haupt} Hauptkapitel. ${splitSentence}; die übrigen Hauptkapitel bleiben ungeteilt. Wie viele Blätter hat dieser Gliederungsbaum insgesamt?`,
                 given: [
                   `Hauptkapitel: ${haupt}`,
-                  `Geteilte Kapitel: ${verzweigt} mit je ${unter} Unterkapiteln`,
+                  splitGiven,
                 ],
                 feedbackHint: "Blätter sind alle Endknoten ohne Nachfolger: die ungeteilten Hauptkapitel plus alle Unterkapitel.",
                 fields: [
@@ -759,8 +767,12 @@ export const STAGE_DATEISYSTEM: Stage = {
               };
             }
 
+            const clubSplit =
+              verzweigt === 1
+                ? `Von diesen Abteilungen besitzt 1 Abteilung genau ${unter} Untergruppen`
+                : `Von diesen Abteilungen besitzen ${verzweigt} jeweils genau ${unter} Untergruppen`;
             return {
-              prompt: `Eine Vereinsstruktur hat 1 Vorsitz als Wurzel, direkt darunter ${haupt} Abteilungen. Von diesen Abteilungen besitzen ${verzweigt} jeweils genau ${unter} Untergruppen; alle anderen Abteilungen bleiben ungeteilt. Wie viele Kanten hat das zugehörige Baumdiagramm?`,
+              prompt: `Eine Vereinsstruktur hat 1 Vorsitz als Wurzel, direkt darunter ${haupt} Abteilungen. ${clubSplit}; alle anderen Abteilungen bleiben ungeteilt. Wie viele Kanten hat das zugehörige Baumdiagramm?`,
               given: [
                 `Wurzel + Abteilungen: 1 + ${haupt}`,
                 `Untergruppen: ${verzweigt} · ${unter}`,
@@ -787,21 +799,21 @@ export const STAGE_DATEISYSTEM: Stage = {
             cc(
               "Wie viele direkte Vorgänger (Elternknoten) hat die Wurzel eines Baumdiagramms?",
               "Keinen (0) – sie bildet die oberste Ebene der Hierarchie",
-              ["Immer mindestens zwei", "Genau einen direkten Vorgänger"],
+              ["Immer mindestens zwei Vorgänger", "Genau einen direkten Vorgänger"],
               "Die Wurzel steht als eindeutiger Ausgangspunkt ganz oben und besitzt keinen übergeordneten Knoten.",
               "Wo liegt die Wurzel in einer Hierarchie?",
             ),
             cc(
               "Ein Stammbaum zeigt die Großeltern ganz oben, darunter ihre Kinder und darunter ihre Enkel. Wie nennt man die Kinder-Knoten mit eigenen Nachkommen?",
               "Innere Knoten",
-              ["Blätter", "Isolierte Kanten"],
+              ["Endknoten (Blätter)", "Zweite Wurzelknoten"],
               "Jeder Knoten, der selbst mindestens einen Nachfolger hat (einschließlich der Wurzel bei Verzweigungen), heißt innerer Knoten.",
               "Enden diese Knoten ohne Kinder oder verzweigen sie weiter?",
             ),
             cc(
               "Welches Alltagsbeispiel lässt sich besonders natürlich als Baumdiagramm darstellen?",
-              "Die Gliederung eines Fachbuchs in Teile, Kapitel und Unterabschnitte",
-              ["Ein Kreisverkehr, bei dem man endlos im Kreis fährt", "Ein ungeordneter Haufen loser Lose ohne Themen"],
+              "Gliederung eines Fachbuchs in Kapitel und Abschnitte",
+              ["Ein Straßennetz mit Kreisverkehren und Querverbindungen", "Ein ungeordneter Haufen loser Zettel"],
               "Kapitel unterordnen sich eindeutig genau einem übergeordneten Abschnitt – eine klassische Baumhierarchie.",
               "Bei welchem Beispiel gibt es klare Über- und Unterordnung ohne Kreise?",
             ),
@@ -811,8 +823,8 @@ export const STAGE_DATEISYSTEM: Stage = {
               "In einer Zeichnung verläuft plötzlich ein Querstrich zwischen zwei verschiedenen Unterzweigen derselben Familie, sodass ein geschlossener Ring entsteht. Handelt es sich noch um ein Baumdiagramm der Informatik?",
               "Nein, ein geschlossener Kreis ist verboten.",
               [
-                "Ja, Bäume dürfen beliebig viele geschlossene Kreise und Querverbindungen enthalten",
-                "Ja, solange alle Kanten dünn sind",
+                "Ja, solange alle Kanten von oben nach unten laufen.",
+                "Ja, wenn nur eine Wurzel existiert.",
               ],
               "In einem echten Baum führt von der Wurzel zu jedem Knoten genau ein eindeutiger Pfad – geschlossene Kreise sind ausgeschlossen.",
               "Wie viele eindeutige Wege führen in einem Baum von der Wurzel zu einem Knoten?",
@@ -821,18 +833,18 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Du entfernst aus einem Baum alle Kanten und fügst einen neuen Knoten hinzu, ohne ihn irgendwo anzuschließen. Bleibt das ein einzelner Baum?",
               "Nein, der Baum verliert seinen Zusammenhang.",
               [
-                "Ja, ein Baum kann aus mehreren getrennten Inseln ohne jede Kantenverbindung bestehen",
-                "Ja, wenn er ‚Blatt‘ heißt",
+                "Ja, ein Baum darf aus mehreren getrennten Knoten bestehen.",
+                "Ja, solange der neue Knoten als Blatt markiert wird.",
               ],
               "Von der Wurzel aus muss jeder Knoten des Baums über einen Pfad aus Kanten erreichbar sein.",
               "Muss jeder Knoten von der Wurzel aus erreichbar sein?",
             ),
             cc(
               "Warum ist in einem Turnierbaum mit K.-o.-System die Gesamtanzahl aller Pfade von der Wurzel zu einem Blatt gleich der Anzahl der Blätter?",
-              "Zu jedem Blatt führt genau ein eindeutiger Pfad.",
+              "Von der Wurzel führt zu jedem Blatt genau ein eindeutiger Pfad.",
               [
-                "Weil jedes Blatt drei verschiedene Wurzeln gleichzeitig besitzt und mehrere Kanten teilt",
-                "Weil Kanten doppelt so breit sind",
+                "Weil sich zwei Blätter immer denselben Pfad teilen.",
+                "Weil jedes Blatt zwei eigene Wurzeln besitzt.",
               ],
               "Durch die eindeutigen Eltern-Kind-Verbindungen korrespondiert jedes Blatt umkehrbar eindeutig mit genau einem Pfad ab der Wurzel.",
               "Wie viele Wege führen von der Wurzel zu einem bestimmten Blatt?",
@@ -864,8 +876,8 @@ export const STAGE_DATEISYSTEM: Stage = {
       ],
       quiz: [
         "Warum zeigt im Klassendiagramm des Dateisystems ein ‚enthält‘-Pfeil von der Klasse ORDNER wieder zurück auf die Klasse ORDNER?",
-        "Ein Ordner kann weitere Unterordner enthalten.",
-        "Weil jede einzelne Textdatei automatisch einen kompletten neuen Ordner in sich trägt.",
+        "Ein Ordner kann im Dateisystem weitere Unterordner enthalten.",
+        "Jede Textdatei enthält automatisch einen eigenen Ordner.",
         "Ein Dateimanager kopiert nur gleichnamige Ordner.",
         "Ordner lassen sich beliebig in anderen Ordnern verschachteln – genau das beschreibt eine rekursive Enthält-Beziehung.",
       ],
@@ -878,28 +890,28 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Was unterscheidet ein Objekt der Klasse DATEI im Baumdiagramm grundlegend von einem Objekt der Klasse ORDNER?",
               "DATEI ist stets ein Blatt ohne Unterknoten.",
               [
-                "Eine Datei besitzt als Einzige eine rekursive Enthält-Beziehung auf sich selbst",
-                "Eine Datei bildet immer die Wurzel",
+                "DATEI besitzt als Einzige eine rekursive Enthält-Beziehung.",
+                "DATEI bildet stets die oberste Wurzel.",
               ],
               "Dateien speichern konkrete Daten und beenden einen Zweig; nur Ordner bilden Container für weitere Knoten.",
               "Kannst du in einem Bild ‚Zelle.png‘ einen weiteren Unterordner ablegen?",
             ),
             cc(
-              "Wofür steht die ‚rekursive Enthält-Beziehung‘ im Klassendiagramm des Dateisystems?",
-              "Ein ORDNER kann weitere ORDNER enthalten.",
+              "Welche typischen Attribute trägt die Objektkarte einer Datei ‚Plakat.svg : DATEI‘?",
+              "Name, Dateityp und Dateigröße",
               [
-                "Beim Löschen einer Datei wird automatisch das gesamte Betriebssystem geleert",
-                "Dateinamen werden doppelt gespeichert",
+                "Anzahl der enthaltenen Unterordner und Blätter",
+                "Zeilenabstand, Schriftart und Seitenränder",
               ],
-              "Rekursiv bedeutet hier ‚auf sich selbst bezogen‘: Ordner enthalten nicht nur Dateien, sondern auch wiederum Ordner.",
-              "Wie entstehen Unterordner innerhalb eines Ordners im Klassenmodell?",
+              "Eine Datei speichert Merkmale wie Name, Dateityp und Dateigröße; Unterordner gibt es nur bei Objekten der Klasse ORDNER.",
+              "Welche Eigenschaften siehst du im Dateimanager direkt zu einer einzelnen Datei?",
             ),
             cc(
               "Welches Diagramm zeigt konkret ‚Informatik : ORDNER‘ mit ‚Name = Informatik‘ und ‚Referat : DATEI‘, und welches abstrahiert das Prinzip auf zwei Kästchen?",
-              "Objektdiagramm konkret, Klassendiagramm abstrakt",
+              "Das Objektdiagramm zeigt die Einzelfälle, das Klassendiagramm den Bauplan.",
               [
-                "Beide Diagramme müssen immer exakt dieselbe Anzahl Kästchen für alle 500 Dateien tragen",
-                "Klassendiagramm konkret, Objektdiagramm abstrakt",
+                "Beide Diagramme enthalten für jede einzelne Datei ein eigenes Kästchen.",
+                "Das Klassendiagramm ist konkret, das Objektdiagramm abstrakt.",
               ],
               "Objektdiagramme bilden einen konkreten Momentanzustand ab; Klassendiagramme fassen die allgemeine Bauplan-Struktur zusammen.",
               "Konkret = Objektkarte/Objektdiagramm, allgemeiner Bauplan = ?",
@@ -910,18 +922,18 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Ein Verzeichnis enthält 300 konkrete Dateien verteilt über fünf Ebenen. Wie viele Klassen braucht man mindestens, um diese Grundstruktur im Klassendiagramm abzubilden?",
               "Zwei Klassen (ORDNER und DATEI) dank Rekursion",
               [
-                "Fünf unterschiedliche Klassen namens ‚Ordner_Ebene_1‘ bis ‚Ordner_Ebene_5‘ plus Dateien",
-                "Genau 300 verschiedene Klassen",
+                "Fünf Ordner-Klassen für die fünf Ebenen plus DATEI",
+                "Genau 300 Klassen – eine je Datei",
               ],
               "Genau deshalb abstrahiert die OOP auf Klassenebene: zwei Klassen plus Rekursion beschreiben beliebig große Bäume.",
               "Wofür spart die rekursive Enthält-Beziehung bei der Modellierung von Ebenen?",
             ),
             cc(
               "Du verschiebst im Dateimanager die Datei ‚Vortrag.odp‘ aus dem Ordner ‚Downloads‘ in den Ordner ‚Referate‘. Was ändert sich im Objektdiagramm?",
-              "Die ‚enthält‘-Kante geht neu von ‚Referate‘ aus.",
+              "Der ‚enthält‘-Pfeil zur Datei geht nun von ‚Referate‘ statt von ‚Downloads‘ aus.",
               [
-                "Es entsteht eine Kopie, sodass genau derselbe Pfeil gleichzeitig von beiden Ordnern ausgeht",
-                "DATEI wird zu ORDNER umgewandelt",
+                "Es entsteht automatisch eine zweite Datei mit zwei Pfeilen.",
+                "Die Datei wird dabei zu einem Ordner-Objekt umgewandelt.",
               ],
               "Beim Verschieben (anders als beim Kopieren!) wandert das Objekt an eine neue Stelle unter einem neuen Elternordner.",
               "Unterscheide Verschieben von Kopieren: bleibt das Objekt zweimal erhalten oder wechselt es seinen Elternordner?",
@@ -930,8 +942,8 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Darf ein Unterordner A gleichzeitig einen Ordner B enthalten UND von genau diesem selben Ordner B wieder direkt als Unterordner enthalten sein?",
               "Nein – sonst entsteht ein verbotener Kreis.",
               [
-                "Ja, jeder Ordner ist im Dateisystem immer automatisch sein eigener Unterordner",
-                "Ja, bei gleicher Ordnerfarbe",
+                "Ja, weil ORDNER eine rekursive Enthält-Beziehung besitzt.",
+                "Ja, solange beide Ordner unterschiedliche Namen tragen.",
               ],
               "Ein echtes Dateisystem bleibt durch Über- und Unterordnung baumartig: jeder Ordner hat außer der Wurzel genau einen direkten Elternordner.",
               "Prüfe an der Baumregel: Sind gegenseitige Kreise im Baum erlaubt?",
@@ -945,8 +957,8 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Du speicherst ein Biologie-Arbeitsblatt ab. Welcher Dateiname hilft dir Monate später im Dateimanager am schnellsten?",
               "‚2026-11_Bio_Zellaufbau.pdf‘",
               [
-                "Alle Arbeitsblätter genau gleich ‚Aufgabe.pdf‘ nennen und bunt verstreuen",
-                "‚neu_final_2_aaa‘ ohne Fachangabe",
+                "‚Aufgabe.pdf‘ genauso wie alle anderen Blätter",
+                "‚neu_final_2_version.pdf‘ ohne Fachangabe",
               ],
               "Sprechende Namen mit Thema (und optional Datum/Fach) machen Dateien auch ohne Öffnen sofort erkennbar.",
               "Woran erkennst du in einer Ordnerliste auf den ersten Blick, was drinsteckt?",
@@ -955,18 +967,18 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Wann wählst du im Dateimanager ‚Kopieren und Einfügen‘ statt ‚Ausschneiden (Verschieben)‘?",
               "Original bleibt, zusätzlich eine zweite Kopie",
               [
-                "Wenn der Dateityp einer Grafik von Pixel auf Vektor umgewandelt werden soll",
-                "Zum endgültigen Löschen",
+                "Wenn die Datei an genau einen neuen Ort umziehen soll",
+                "Wenn du die Datei umbenennen willst",
               ],
               "Kopieren verdoppelt das Objekt (neues unabhängiges Dateiobjekt am Zielort); Verschieben verlagert das Original.",
               "Bleibt die Datei am Startort bestehen oder verschwindet sie dort?",
             ),
             cc(
               "Warum solltest du bei Dateinamen auf dem Schulrechner Leerzeichen und Sonderzeichen wie ?, *, / oder : möglichst meiden?",
-              "Zeichen wie / oder : trennen Pfade und stören.",
+              "Zeichen wie / oder : trennen Pfade und führen zu Fehlern.",
               [
-                "Weil jede Ziffer im Dateinamen die Schriftgröße im gesamten Textdokument vergrößert",
-                "Weil der Monitor sonst ausschaltet",
+                "Man kann solche Dateien im Ordner nicht verschieben.",
+                "Sie machen die Datei unnötig groß.",
               ],
               "Bindestrich oder Unterstrich (z. B. ‚Referat_Biene.odt‘) funktionieren zuverlässig auf jedem Betriebssystem und Netzlaufwerk.",
               "Welche Aufgabe haben Schrägstriche und Doppelpunkte bereits im Dateisystem?",
@@ -977,18 +989,18 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Lea kopiert die Datei ‚Skizze.svg‘ in einen zweiten Ordner und ändert später nur dort die Farben. Was sieht sie beim Öffnen der ursprünglichen Datei im ersten Ordner?",
               "Den alten Stand – Kopieren schafft zwei Objekte.",
               [
-                "Die ursprüngliche Datei wurde beim Kopieren im ersten Ordner automatisch gelöscht",
-                "Beide ändern sich gleichzeitig",
+                "Die neue Farbe, weil beide Dateien verbunden bleiben.",
+                "Die Datei wurde dort gelöscht.",
               ],
               "Kopieren erstellt eine eigenständige Dublette: Änderungen am einen Objekt verändern das andere nicht.",
               "Sind Kopie und Original danach zwei getrennte Datei-Objekte?",
             ),
             cc(
               "Auf dem Klassenlaufwerk suchen zwanzig Schülerinnen und Schüler gleichzeitig ihre Referate. Welche Ordner-Strategie ist am saubersten?",
-              "Unterordner je Fach + Namen ‚Thema_Vorname.odp‘",
+              "Unterordner je Fach und eindeutige Namen wie ‚Thema_Vorname.odp‘",
               [
-                "Für jeden Buchstaben des Alphabets einen leeren Ordner anlegen und alles in ‚Sonstiges‘ werfen",
-                "Alle als ‚Praesentation.odp‘ ablegen",
+                "Alle zwanzig Dateien direkt im Hauptordner speichern",
+                "Jede Datei einfach ‚Referat.odp‘ nennen",
               ],
               "Klare Gruppierung nach Ebenen plus eindeutiger Benennung verhindert Überschreiben und erleichtert das Wiederfinden.",
               "Wie findet eine Gruppe ihre eigene Datei sofort ohne Suchen?",
@@ -997,8 +1009,8 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Ein Mitschüler löscht im Dateimanager den noch vollen Unterordner ‚Grafiken‘, der drei Bilder enthält. Was passiert mit diesen drei Bilddateien?",
               "Sie werden mit dem Ordner entfernt.",
               [
-                "Nur der Ordnername verschwindet, alle enthaltenen Dateien vervielfachen sich dreifach",
-                "Sie landen im Ordner ‚Musik‘",
+                "Sie rutschen automatisch in den übergeordneten Ordner hoch.",
+                "Nur der leere Ordner verschwindet, die Bilder bleiben liegen.",
               ],
               "Wer einen Container löscht, entfernt damit auch den Teilbaum seiner Inhalte.",
               "Was gehört im Dateisystem alles zum Teilbaum eines Ordners?",
@@ -1030,9 +1042,9 @@ export const STAGE_DATEISYSTEM: Stage = {
       ],
       quiz: [
         "Worin liegt der sichere Unterschied zwischen einem absoluten und einem relativen Dateipfad?",
-        "Absolut ab Wurzel, relativ ab aktuellem Ordner",
-        "Ein absoluter Pfad enthält nur den Dateinamen ohne Endung, ein relativer nennt auch die Uhrzeit.",
-        "Absolute Pfade gibt es nur für Vektorgrafiken.",
+        "Ein absoluter Pfad startet an der Wurzel, ein relativer am aktuellen Ordner.",
+        "Ein absoluter Pfad nennt nur den Dateinamen, ein relativer die Uhrzeit.",
+        "Absolute Pfade gelten nur für Vektorgrafiken.",
         "Der Ausgangspunkt entscheidet: Die Wurzel macht den absoluten Pfad weltweit/systemweit eindeutig, der aktuelle Ordner dient als Start beim relativen Pfad.",
       ],
       lab: pfadLab,
@@ -1043,7 +1055,7 @@ export const STAGE_DATEISYSTEM: Stage = {
             cc(
               "Du öffnest im Schulnetz die Datei ‚T:\\Klasse6b\\NT\\Versuch.pdf‘. Wo befindet sich das oberste Startverzeichnis (die Wurzel) dieses Pfades?",
               "Beim Netzlaufwerk ‚T:\\‘",
-              ["Direkt bei der Datei ‚Versuch.pdf‘ am Ende", "Immer beim Ordner ‚NT‘"],
+              ["Bei ‚Versuch.pdf‘ ganz am Ende", "Beim Ordner ‚NT‘"],
               "Der Laufwerksbuchstabe ganz links am Anfang markiert bei absoluten Windows-Pfaden die Wurzel des Verzeichnisbaums.",
               "Lies den Pfad von links nach rechts: Welcher Knoten steht ganz am Anfang?",
             ),
@@ -1051,18 +1063,18 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Welche Angabe beschreibt einen relativen Pfad, wenn du dich bereits im Ordner ‚C:\\Schule\\Informatik‘ befindest?",
               "‚Projekte\\Roboter.svg‘",
               [
-                "‚C:\\Schule\\Informatik\\Projekte\\Roboter.svg‘ (startet ganz oben an C:\\)",
-                "‚C:\\‘ (nur die Wurzel)",
+                "‚C:\\Schule\\Informatik\\Projekte\\Roboter.svg‘",
+                "‚C:\\Schule\\Informatik‘ (aktueller Ordner)",
               ],
               "Der relative Pfad lässt die Wurzel und die bereits betretenen übergeordneten Ordner weg.",
               "Was steht beim relativen Pfad nicht mehr am Anfang?",
             ),
             cc(
               "Wozu dienen Trennzeichen wie ‚\\‘ oder ‚/‘ in einem Dateipfad?",
-              "Sie trennen Ordnernamen und Dateinamen.",
+              "Sie trennen die einzelnen Ordnernamen und den Dateinamen.",
               [
-                "Sie teilen die Dateigröße durch zwei oder zerlegen Text in Spalten",
-                "Sie wechseln die Grafikart",
+                "Sie legen fest, welches Programm die Datei öffnet.",
+                "Sie zeigen die Dateigröße in Kilobyte an.",
               ],
               "Jedes Trennzeichen entspricht dem Schritt über eine Kante eine Ebene tiefer in den nächsten Unterordner.",
               "Woran erkennt der Rechner, wo ein Ordnername endet und der nächste anfängt?",
@@ -1073,8 +1085,8 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Zwei Klassen arbeiten über das Schulnetz gleichzeitig am selben Tauschordner ‚T:\\Klassen\\Info6‘. Tim ruft eine Datei relativ mit ‚Blatt.pdf‘ auf, liegt selbst aber in ‚H:\\Privat‘. Warum findet der Rechner das Arbeitsblatt nicht?",
               "Relativ sucht in H:\\Privat, nicht in T:\\.",
               [
-                "Weil PDF-Dateien im Schulnetz grundsätzlich niemals über Pfade geöffnet werden können",
-                "Weil Schrägstriche gesperrt sind",
+                "Auf Netzlaufwerken darf man gar keine PDF-Dateien öffnen.",
+                "Relative Pfade funktionieren nur für Bilder, nicht für PDF.",
               ],
               "Relative Pfade beziehen sich streng auf den momentanen Standort; laufwerksübergreifend braucht man den absoluten Pfad.",
               "Prüfe, von welchem aktuellen Ordner aus ‚Blatt.pdf‘ gesucht wird!",
@@ -1083,18 +1095,18 @@ export const STAGE_DATEISYSTEM: Stage = {
               "Ein Programm sucht unter ‚/home/lena/musik/lied.mp3‘ vergeblich, weil der Benutzer im Dateimanager ‚musik‘ in ‚audio‘ umbenannt hat. Warum hilft der alte Pfad nicht mehr?",
               "Der Ordnername ‚musik‘ im Baum existiert nicht mehr.",
               [
-                "Weil Linux überhaupt keine Unterordner mit reinen Kleinbuchstaben im Namen zulässt",
-                "Weil Musik direkt an ‚/‘ liegen muss",
+                "Unter Linux sind Kleinbuchstaben in Ordnernamen verboten.",
+                "Die Datei ‚lied.mp3‘ wurde dabei gelöscht.",
               ],
               "Ein Pfad folgt exakten Knoten- und Ordnernamen; benennt oder verschiebt man einen Knoten auf dem Weg, ändert sich auch der gültige Pfad.",
               "Welche Auswirkung hat das Umbenennen eines übergeordneten Ordners auf die Pfade darunter?",
             ),
             cc(
               "Du stehst im Ordner ‚H:\\Klasse6\\Biologie‘ und siehst die Pfadangabe ‚..\\Informatik\\Plan.odt‘. Wohin führt dieser relative Pfad?",
-              "Eine Ebene hoch (Klasse6), dann Informatik\\Plan.odt",
+              "Eine Ebene hoch in ‚Klasse6‘, dann weiter zu ‚Informatik\\Plan.odt‘",
               [
-                "Noch zwei Ebenen tiefer in den neuen Unterordner ‚Biologie\\..‘ auf dem Server",
-                "Direkt auf Laufwerk C:\\",
+                "Eine Ebene tiefer in einen Unterordner von ‚Biologie‘",
+                "Ganz nach oben direkt zur Wurzel ‚H:\\‘",
               ],
               "Das Symbol ‚..‘ steht im Pfadsystem immer für den direkten Elternordner über dem aktuellen Ordner.",
               "Wofür steht ‚..‘ beim Navigieren in Verzeichnisbäumen?",

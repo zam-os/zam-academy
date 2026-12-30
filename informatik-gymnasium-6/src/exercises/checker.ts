@@ -187,10 +187,23 @@ function normalizeFieldText(raw: string, field: TextField): string {
     : normalizeText(raw, field.caseSensitive);
 }
 
+const isAbsolutePath = (normalized: string): boolean =>
+  /^(?:[A-Za-z]:|\/)/.test(normalized);
+
+function sameFieldValue(typed: string, expected: string, field: TextField): boolean {
+  if (typed === expected) return true;
+  if (field.pathInput && !isAbsolutePath(expected) && typed.startsWith("./")) {
+    return typed.slice(2) === expected;
+  }
+  return false;
+}
+
 function checkText(field: TextField, raw: string): FieldResult {
   const typed = normalizeFieldText(raw, field);
   if (!typed) return { status: "invalid", parsed: null };
-  const hit = field.answers.some((answer) => normalizeFieldText(answer, field) === typed);
+  const hit = field.answers.some((answer) =>
+    sameFieldValue(typed, normalizeFieldText(answer, field), field),
+  );
   return { status: hit ? "correct" : "wrong", parsed: null, typed };
 }
 
@@ -260,7 +273,7 @@ export function wrongAnswerHint(task: ExerciseTask, result: TaskResult): string 
     if (field.kind === "text") {
       const typed = result.fields[index].typed ?? "";
       for (const slip of field.slips ?? []) {
-        if (normalizeFieldText(slip.value, field) === typed) return slip.hint;
+        if (sameFieldValue(typed, normalizeFieldText(slip.value, field), field)) return slip.hint;
       }
       if (field.pathInput && /\s/.test(typed)) {
         return "In diesem Dateipfad stehen keine Leerzeichen vor oder nach den Trennzeichen.";

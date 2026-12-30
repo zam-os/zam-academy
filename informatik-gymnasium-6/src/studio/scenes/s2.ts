@@ -191,22 +191,22 @@ export const PIC_DATEISYSTEM: Picture = {
         line(400, 102, 574, 168, INDIGO, 6) +
         line(232, 224, 232, 264, GREEN, 6) +
         plate(400, 72, "Schule", INDIGO_SOFT, INDIGO) +
-        plate(232, 194, "Info", TEAL_SOFT, TEAL) +
-        plate(574, 194, "Bio", TEAL_SOFT, TEAL) +
+        plate(232, 194, "Informatik", TEAL_SOFT, TEAL) +
+        plate(574, 194, "Biologie", TEAL_SOFT, TEAL) +
         plate(232, 286, "Plakat.svg", PAPER, INK) +
         plate(400, 354, "Ordner innen · Dateien außen", GREEN_SOFT, GREEN),
     ) +
     when(
       "2",
-      box(34, 62, 326, 212, PAPER, 16, `stroke="${INDIGO}" stroke-width="4"`) +
-        box(34, 62, 326, 62, INDIGO_SOFT, 14, `stroke="${INDIGO}" stroke-width="3"`) +
-        text(197, 93, "info : ORDNER", 36, INDIGO) +
-        text(197, 178, "name = Info", 36, INK) +
-        arrow(360, 168, 444, 168, INDIGO, 8) +
-        box(444, 62, 326, 212, PAPER, 16, `stroke="${TEAL}" stroke-width="4"`) +
-        box(444, 62, 326, 62, TEAL_SOFT, 14, `stroke="${TEAL}" stroke-width="3"`) +
-        text(607, 93, "plakat : DATEI", 36, TEAL) +
-        text(607, 178, "typ = svg", 36, INK) +
+      box(22, 62, 356, 212, PAPER, 16, `stroke="${INDIGO}" stroke-width="4"`) +
+        box(22, 62, 356, 62, INDIGO_SOFT, 14, `stroke="${INDIGO}" stroke-width="3"`) +
+        text(200, 93, "Schule : ORDNER", 36, INDIGO) +
+        text(200, 178, "Name = Schule", 36, INK) +
+        arrow(378, 168, 434, 168, INDIGO, 8) +
+        box(434, 62, 344, 212, PAPER, 16, `stroke="${TEAL}" stroke-width="4"`) +
+        box(434, 62, 344, 62, TEAL_SOFT, 14, `stroke="${TEAL}" stroke-width="3"`) +
+        text(606, 93, "Plakat : DATEI", 36, TEAL) +
+        text(606, 178, "Dateityp = svg", 36, INK) +
         plate(400, 352, "Objektdiagramm: konkret", INDIGO_SOFT, INDIGO),
     ) +
     when(
@@ -230,37 +230,43 @@ export const PIC_PFADE: Picture = {
     backdrop("indigo", 400) +
     when(
       "0",
-      arrow(156, 84, 216, 120, SLATE, 6) +
-        arrow(356, 166, 424, 198, SLATE, 6) +
-        arrow(536, 234, 580, 256, SLATE, 6) +
-        plate(108, 72, "H:", INDIGO_SOFT, INDIGO) +
-        plate(298, 144, "Klasse6", PANEL, INK) +
-        plate(486, 214, "Info", PANEL, INK) +
-        plate(654, 282, "Logo.svg", PAPER, INK) +
-        plate(400, 354, "Weg durch den Dateibaum", PAPER, INK),
+      arrow(136, 78, 194, 78, SLATE, 6) +
+        arrow(382, 78, 442, 78, SLATE, 6) +
+        arrow(526, 110, 388, 176, SLATE, 6) +
+        arrow(416, 212, 488, 212, SLATE, 6) +
+        plate(94, 78, "H:", INDIGO_SOFT, INDIGO) +
+        plate(288, 78, "Klasse6", PANEL, INK) +
+        plate(566, 78, "Informatik", PANEL, INK) +
+        plate(336, 212, "Bilder", PANEL, INK) +
+        plate(596, 212, "Logo.svg", PAPER, INK) +
+        plate(400, 344, "Weg durch den Dateibaum", PAPER, INK),
     ) +
     when(
       "1",
-      arrow(156, 84, 216, 120, GREEN, 8) +
-        arrow(356, 166, 424, 198, GREEN, 8) +
-        arrow(536, 234, 580, 256, GREEN, 8) +
-        plate(108, 72, "H:", GREEN_SOFT, GREEN) +
-        plate(298, 144, "Klasse6", GREEN_SOFT, GREEN) +
-        plate(486, 214, "Info", GREEN_SOFT, GREEN) +
-        plate(654, 282, "Logo.svg", GREEN_SOFT, GREEN) +
-        plate(400, 354, "H:\\Klasse6\\Info\\Logo.svg", GREEN_SOFT, GREEN),
+      arrow(136, 78, 194, 78, GREEN, 8) +
+        arrow(382, 78, 442, 78, GREEN, 8) +
+        arrow(526, 110, 388, 176, GREEN, 8) +
+        arrow(416, 212, 488, 212, GREEN, 8) +
+        plate(94, 78, "H:", GREEN_SOFT, GREEN) +
+        plate(288, 78, "Klasse6", GREEN_SOFT, GREEN) +
+        plate(566, 78, "Informatik", GREEN_SOFT, GREEN) +
+        plate(336, 212, "Bilder", GREEN_SOFT, GREEN) +
+        plate(596, 212, "Logo.svg", GREEN_SOFT, GREEN) +
+        plate(400, 344, "H:\\Klasse6\\Informatik\\Bilder\\Logo.svg", GREEN_SOFT, GREEN),
     ) +
     when(
       "2",
-      arrow(156, 84, 216, 120, SLATE, 4) +
-        arrow(356, 166, 424, 198, TEAL, 8) +
-        arrow(536, 234, 580, 256, TEAL, 8) +
-        plate(108, 72, "H:", PANEL, SLATE) +
-        plate(298, 144, "Klasse6", AMBER_SOFT, AMBER_INK) +
-        plate(486, 214, "Info", TEAL_SOFT, TEAL) +
-        plate(654, 282, "Logo.svg", TEAL_SOFT, TEAL) +
-        dot(298, 92, 10, AMBER) +
-        plate(400, 354, "Relativ: Info\\Logo.svg", TEAL_SOFT, TEAL),
+      arrow(136, 78, 194, 78, SLATE, 4) +
+        arrow(382, 78, 442, 78, TEAL, 8) +
+        arrow(526, 110, 388, 176, TEAL, 8) +
+        arrow(416, 212, 488, 212, TEAL, 8) +
+        plate(94, 78, "H:", PANEL, SLATE) +
+        plate(288, 78, "Klasse6", AMBER_SOFT, AMBER_INK) +
+        plate(566, 78, "Informatik", TEAL_SOFT, TEAL) +
+        plate(336, 212, "Bilder", TEAL_SOFT, TEAL) +
+        plate(596, 212, "Logo.svg", TEAL_SOFT, TEAL) +
+        dot(288, 34, 10, AMBER) +
+        plate(400, 344, "Relativ: Informatik\\Bilder\\Logo.svg", TEAL_SOFT, TEAL),
     ) +
     when(
       "3",

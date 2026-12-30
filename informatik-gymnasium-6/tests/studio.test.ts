@@ -243,8 +243,150 @@ describe("practice tasks & choice-length balance", () => {
     }
   });
 
-  it("prevents the correct option from mostly being the longest across quick checks and tasks", () => {
-    const rank = (opts: string[], ci: number): "short" | "mid" | "long" => {
+  it("binds every quick-check slip to its exact wrong option and avoids Werkstatt leaks in tips", () => {
+    const bindings: Record<
+      string,
+      {
+        tipForbidden: string[];
+        slips: [[string, string], [string, string]];
+      }
+    > = {
+      "inf6-darstellungsformen": {
+        tipForbidden: ["diagramm"],
+        slips: [
+          ["Pantomime", "Pantomime"],
+          ["Audioaufnahme", "Audioaufnahme"],
+        ],
+      },
+      "inf6-objekte-attribute-punktnotation": {
+        tipForbidden: ["erhält den wert"],
+        slips: [
+          ["abstrakte Klasse", "neue Klasse"],
+          ["gelöscht", "gelöscht"],
+        ],
+      },
+      "inf6-klassen-diagramme": {
+        tipForbidden: ["ohne konkrete werte"],
+        slips: [
+          ["Instanz mit Werten", "Objektkarte"],
+          ["Methoden", "Methoden"],
+        ],
+      },
+      "inf6-vektor-pixelgrafik": {
+        tipForbidden: ["neu berechnet"],
+        slips: [
+          ["unendlich viele", "Unendlich viele"],
+          ["Bildschirm", "Bildschirm"],
+        ],
+      },
+      "inf6-vektorgrafik-ebenen": {
+        tipForbidden: ["ebene nach vorne"],
+        slips: [
+          ["gruppieren", "Gruppieren"],
+          ["Pixelgrafik", "Dateiformat"],
+        ],
+      },
+      "inf6-textdokumente": {
+        tipForbidden: ["absatz"],
+        slips: [
+          ["ZEICHEN", "Buchstabe"],
+          ["Bildern", "Bilder"],
+        ],
+      },
+      "inf6-multimediadokumente": {
+        tipForbidden: ["vorführmodus"],
+        slips: [
+          ["Bearbeitungsmodus", "Bearbeitungsmodus"],
+          ["Papier", "Papier"],
+        ],
+      },
+      "inf6-praesentation-qualitaet": {
+        tipForbidden: ["24 pt"],
+        slips: [
+          ["12 pt", "12 pt"],
+          ["Hüpf-Effekt", "Hüpf-Effekte"],
+        ],
+      },
+      "inf6-urheberrecht-quellen": {
+        tipForbidden: ["google", "karte"],
+        slips: [
+          ["Fotografin", "vollständigen Quelle"],
+          ["Eigenes Foto", "eigenes Foto"],
+        ],
+      },
+      "inf6-baumstrukturen": {
+        tipForbidden: ["keinen einzigen nachfolger"],
+        slips: [
+          ["ganz oben", "Wurzel"],
+          ["Kanten nach unten", "Kanten nach unten"],
+        ],
+      },
+      "inf6-dateisystem-oop": {
+        tipForbidden: ["unterordner"],
+        slips: [
+          ["Textdatei", "DATEI"],
+          ["kopiert", "Kopierregel"],
+        ],
+      },
+      "inf6-pfade-dateizugriff": {
+        tipForbidden: ["startet an der wurzel"],
+        slips: [
+          ["Uhrzeit", "Uhrzeit"],
+          ["Vektorgrafiken", "Dateityp"],
+        ],
+      },
+    };
+    expect(Object.keys(bindings)).toEqual(ALL_LESSONS.map((l) => l.id));
+    for (const { id, studio, lesson } of pages) {
+      const rule = bindings[id];
+      const wrong = lesson.quiz.options.filter(
+        (_, i) => i !== lesson.quiz.correctIndex,
+      );
+      expect(studio.slips).toHaveLength(wrong.length);
+      const tipLower = studio.tip.toLowerCase();
+      expect(tipLower, `${id} tip`).not.toMatch(
+        /karte direkt|antippen|regler|ziehe den/,
+      );
+      for (const word of rule.tipForbidden) {
+        expect(tipLower, `${id} tip must not leak "${word}"`).not.toContain(
+          word,
+        );
+      }
+      for (let i = 0; i < wrong.length; i++) {
+        const [wrongKey, slipKey] = rule.slips[i];
+        const slip = studio.slips[i];
+        expect(wrong[i], `${id} wrong[${i}]`).toContain(wrongKey);
+        expect(slip, `${id} slip[${i}] must address "${wrong[i]}"`).toContain(
+          slipKey,
+        );
+        expect(slip.length, `${id} slip[${i}]`).toBeGreaterThanOrEqual(45);
+        expect(slip, `${id} slip[${i}]`).toMatch(/[.!]$/);
+        expect(slip, `${id} slip[${i}]`).not.toMatch(
+          /^(Verwechseln|Vergessen|Kein |Keine )/,
+        );
+        expect(slip).not.toBe(lesson.quiz.explanation);
+      }
+    }
+  });
+
+  it("keeps Pfade lesson consistent with Informatik (never Info)", () => {
+    const pfade = studioLesson("inf6-pfade-dateizugriff");
+    const serialized = JSON.stringify({
+      hook: pfade.hook,
+      found: pfade.found,
+      pieces: pfade.pieces,
+      job: pfade.job,
+      sample: pfade.sample,
+      points: pfade.points,
+    });
+    expect(serialized).not.toMatch(/\\Info\\|\/Info\/|Info\\Logo|Info\\Bilder/);
+    for (const look of ["0", "1", "2"]) {
+      expect(artOf(pfade.picture, look)).not.toMatch(/\\Info\\|Info\\Logo/);
+    }
+  });
+
+  it("balances shortest, middle and longest correct answers across quick checks, required and bonus tasks", () => {
+    const rankStrict = (opts: string[], ci: number): "short" | "mid" | "long" => {
       const len = opts[ci].length;
       const sorted = [...opts.map((o) => o.length)].sort((a, b) => a - b);
       if (len === sorted[0] && len < sorted[1]) return "short";
@@ -252,12 +394,24 @@ describe("practice tasks & choice-length balance", () => {
         return "long";
       return "mid";
     };
+    const rankLoose = (opts: string[], ci: number): "short" | "mid" | "long" => {
+      const len = opts[ci].length;
+      const sorted = [...opts.map((o) => o.length)].sort((a, b) => a - b);
+      if (len === sorted[0]) return "short";
+      if (len === sorted[sorted.length - 1]) return "long";
+      return "mid";
+    };
     const q = { short: 0, mid: 0, long: 0 };
     const l1 = { short: 0, mid: 0, long: 0 };
     const l2 = { short: 0, mid: 0, long: 0 };
     const seen = new Set<string>();
     for (const lesson of ALL_LESSONS) {
-      q[rank(lesson.quiz.options, lesson.quiz.correctIndex)] += 1;
+      const rq = rankStrict(lesson.quiz.options, lesson.quiz.correctIndex);
+      expect(
+        rq,
+        `${lesson.id} quiz tie between right and wrong length`,
+      ).toBe(rankLoose(lesson.quiz.options, lesson.quiz.correctIndex));
+      q[rq] += 1;
       for (const g of lesson.exercises) {
         for (const lv of [1, 2] as const) {
           for (let s = 1; s <= 40; s++) {
@@ -270,16 +424,25 @@ describe("practice tasks & choice-length balance", () => {
             const key = `${lesson.id}|${g.id}|${lv}|${task.prompt}`;
             if (seen.has(key)) continue;
             seen.add(key);
-            (lv === 1 ? l1 : l2)[rank(f.options, f.correctIndex)] += 1;
+            const r = rankStrict(f.options, f.correctIndex);
+            expect(r, `${key} has length tie`).toBe(
+              rankLoose(f.options, f.correctIndex),
+            );
+            (lv === 1 ? l1 : l2)[r] += 1;
           }
         }
       }
     }
-    expect(q.long).toBeLessThanOrEqual(4);
+    for (const count of [q.short, q.mid, q.long]) {
+      expect(count).toBeGreaterThanOrEqual(3);
+      expect(count).toBeLessThanOrEqual(5);
+    }
     for (const bucket of [l1, l2]) {
       const total = bucket.short + bucket.mid + bucket.long;
-      expect(bucket.long / total).toBeLessThan(0.35);
-      expect(bucket.short / total).toBeLessThan(0.45);
+      for (const count of [bucket.short, bucket.mid, bucket.long]) {
+        expect(count / total).toBeGreaterThanOrEqual(0.24);
+        expect(count / total).toBeLessThanOrEqual(0.44);
+      }
     }
   });
 });

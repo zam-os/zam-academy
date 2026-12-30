@@ -10,7 +10,13 @@ import { auditPositions, auditStudio } from "./audit-studio.mjs";
 import { loadLessons } from "./load-lessons.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const { ALL_LESSONS: lessons, STAGES, STUDIO } = await loadLessons();
+const {
+  ALL_LESSONS: lessons,
+  STAGES,
+  STUDIO,
+  makeTask,
+  richPlain,
+} = await loadLessons();
 const STORE = "informatik_gym6_academy_progress_v1";
 const out =
   process.env.BROWSER_QA_DIR ?? mkdtempSync(join(tmpdir(), "zam-inf-gym6-qa-"));
@@ -83,7 +89,17 @@ async function evaluate(expression) {
   return r.result.value;
 }
 const plain = (text) =>
-  text.replaceAll("\u00a0", " ").replaceAll("\u00ad", "").trim();
+  text
+    .replace(/<[^>]+>/g, "")
+    .replaceAll("\u00a0", " ")
+    .replaceAll("\u00ad", "")
+    .replace(/&shy;/g, "")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/\s+/g, " ")
+    .trim();
 const bare = (text) => text.replaceAll("*", "");
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
 async function go(url, title) {
@@ -361,9 +377,173 @@ async function qa() {
     assert.equal(await evaluate(`document.querySelector('#dialog').open`), true);
     await shot("mobile-dialog");
     await evaluate(`document.querySelector('#dialog').close()`);
+
+    // Solve every practice task (12 quick checks + 36 required + 24 bonus = 72) once wrong and once right.
+    await send("Emulation.setDeviceMetricsOverride", {
+      width: 1280,
+      height: 1000,
+      deviceScaleFactor: 1,
+      mobile: false,
+    });
+    await evaluate("localStorage.clear(); document.documentElement.dataset.theme='light'; document.documentElement.dataset.motion='calm'");
+    let tasksWrong = 0;
+    let tasksRight = 0;
+    for (const lesson of lessons) {
+      await go(`${base}#lesson=${lesson.id}&step=practice`, lesson.title);
+      for (let page = 0; page < 6; page++) {
+        await evaluate(`document.querySelector('[data-page="${page}"]')?.click()`);
+        await pause(15);
+        if (page === 0) {
+          const wrongIdx = lesson.quiz.options.findIndex(
+            (_, idx) => idx !== lesson.quiz.correctIndex,
+          );
+          const wrongText = plain(richPlain(lesson.quiz.options[wrongIdx]));
+          const rightText = plain(
+            richPlain(lesson.quiz.options[lesson.quiz.correctIndex]),
+          );
+          const wrongTone = await evaluate(`(() => {
+            const b = [...document.querySelectorAll('.answer')].find(x => x.textContent.replace(/\\u00a0/g,' ').replace(/\\u00ad/g,'').replace(/\\s+/g,' ').trim() === ${JSON.stringify(wrongText)});
+            if (!b) return 'missing';
+            b.click();
+            return document.querySelector('#say')?.dataset.tone;
+          })()`);
+          assert.equal(wrongTone, "hint", `${lesson.id} quiz wrong`);
+          tasksWrong++;
+          const rightTone = await evaluate(`(() => {
+            const b = [...document.querySelectorAll('.answer')].find(x => x.textContent.replace(/\\u00a0/g,' ').replace(/\\u00ad/g,'').replace(/\\s+/g,' ').trim() === ${JSON.stringify(rightText)});
+            if (!b) return 'missing';
+            b.click();
+            return document.querySelector('#say')?.dataset.tone;
+          })()`);
+          assert.equal(rightTone, "good", `${lesson.id} quiz right`);
+          tasksRight++;
+          continue;
+        }
+        const ui = await evaluate(`({
+          q: document.querySelector('.question')?.textContent ?? '',
+          given: [...document.querySelectorAll('.given-list li')].map(x => x.textContent),
+          opts: [...document.querySelectorAll('[data-answer],[data-choice]')].map(x => x.textContent),
+        })`);
+        const qClean = plain(ui.q);
+        const gClean = ui.given.map(plain).join("|");
+        const oClean = ui.opts.map(plain);
+        const task = Array.from({ length: 40 }, (_, i) =>
+          makeTask(lesson, page, i + 1),
+        ).find(
+          (t) =>
+            plain(t.prompt) === qClean &&
+            t.given.map(plain).join("|") === gClean &&
+            t.fields.every(
+              (f) =>
+                f.kind !== "choice" ||
+                f.options.every((o) => oClean.includes(plain(richPlain(o)))),
+            ),
+        );
+        assert.ok(task, `Could not match task for ${lesson.id} page ${page}`);
+        const f0 = task.fields[0];
+        if (f0.kind === "choice") {
+          const wt = plain(
+            richPlain(f0.options[(f0.correctIndex + 1) % f0.options.length]),
+          );
+          const rt = plain(richPlain(f0.options[f0.correctIndex]));
+          const wTone = await evaluate(`(() => {
+            const b = [...document.querySelectorAll('[data-answer],[data-choice]')].find(x => x.textContent.replace(/\\u00a0/g,' ').replace(/\\u00ad/g,'').replace(/\\s+/g,' ').trim() === ${JSON.stringify(wt)});
+            b.click();
+            return document.querySelector('#say')?.dataset.tone;
+          })()`);
+          assert.equal(wTone, "hint", `${lesson.id} p${page} wrong choice`);
+          tasksWrong++;
+          const rTone = await evaluate(`(() => {
+            const b = [...document.querySelectorAll('[data-answer],[data-choice]')].find(x => x.textContent.replace(/\\u00a0/g,' ').replace(/\\u00ad/g,'').replace(/\\s+/g,' ').trim() === ${JSON.stringify(rt)});
+            b.click();
+            return document.querySelector('#say')?.dataset.tone;
+          })()`);
+          assert.equal(rTone, "good", `${lesson.id} p${page} right choice`);
+          tasksRight++;
+        } else {
+          const wrongVal =
+            f0.kind === "number"
+              ? String(f0.answer + 999)
+              : "falsche eingabe 99";
+          const rightVal =
+            f0.kind === "number"
+              ? String(f0.answer).replace(".", ",")
+              : f0.answers[0];
+          const wTone = await evaluate(`(() => {
+            const inp = document.querySelector('[data-field="0"]');
+            inp.value = ${JSON.stringify(wrongVal)};
+            inp.dispatchEvent(new Event('input', { bubbles: true }));
+            document.querySelector('#task-form [type="submit"]').click();
+            return document.querySelector('#say')?.dataset.tone;
+          })()`);
+          assert.equal(wTone, "hint", `${lesson.id} p${page} wrong input`);
+          tasksWrong++;
+          const rTone = await evaluate(`(() => {
+            const inp = document.querySelector('[data-field="0"]');
+            inp.value = ${JSON.stringify(rightVal)};
+            inp.dispatchEvent(new Event('input', { bubbles: true }));
+            document.querySelector('#task-form [type="submit"]').click();
+            return document.querySelector('#say')?.dataset.tone;
+          })()`);
+          assert.equal(rTone, "good", `${lesson.id} p${page} right input`);
+          tasksRight++;
+        }
+      }
+    }
+    assert.equal(tasksWrong, lessons.length * 6);
+    assert.equal(tasksRight, lessons.length * 6);
+
+    // Drag all 8 SVG handles with mouse AND touch, followed by an immediate tap.
+    const DRAG_SPECS = [
+      { lessonId: "inf6-objekte-attribute-punktnotation", handle: "banner", dx: 120, dy: 70 },
+      { lessonId: "inf6-vektor-pixelgrafik", handle: "zoomHandle", dx: 140, dy: 0 },
+      { lessonId: "inf6-vektorgrafik-ebenen", handle: "kreis", dx: 160, dy: 55 },
+      { lessonId: "inf6-textdokumente", handle: "einzug", dx: 130, dy: 0 },
+      { lessonId: "inf6-praesentation-qualitaet", handle: "wordsHandle", dx: -150, dy: 0 },
+      { lessonId: "inf6-praesentation-qualitaet", handle: "sizeHandle", dx: 0, dy: -90 },
+      { lessonId: "inf6-baumstrukturen", handle: "depthHandle", dx: 0, dy: 110 },
+      { lessonId: "inf6-pfade-dateizugriff", handle: "stepHandle", dx: 0, dy: 110 },
+    ];
+    for (const spec of DRAG_SPECS) {
+      const targetLesson = lessons.find((l) => l.id === spec.lessonId);
+      await go(`${base}#lesson=${spec.lessonId}&step=workshop`, targetLesson.title);
+      await evaluate(`(async () => {
+        document.documentElement.dataset.motion = 'calm';
+        document.querySelector('[data-handle="${spec.handle}"]').scrollIntoView({ block: 'center', behavior: 'instant' });
+        await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+      })()`);
+      const getBox = () =>
+        evaluate(`(() => {
+          const g = document.querySelector('[data-handle="${spec.handle}"]');
+          const r = g.querySelector('circle').getBoundingClientRect();
+          return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+        })()`);
+      const m0 = await getBox();
+      await send("Input.dispatchMouseEvent", { type: "mousePressed", x: m0.x, y: m0.y, button: "left", clickCount: 1 });
+      await send("Input.dispatchMouseEvent", { type: "mouseMoved", x: m0.x + spec.dx * 0.5, y: m0.y + spec.dy * 0.5, button: "left", buttons: 1 });
+      await send("Input.dispatchMouseEvent", { type: "mouseMoved", x: m0.x + spec.dx, y: m0.y + spec.dy, button: "left", buttons: 1 });
+      await send("Input.dispatchMouseEvent", { type: "mouseReleased", x: m0.x + spec.dx, y: m0.y + spec.dy, button: "left", clickCount: 1 });
+      await evaluate("new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))");
+      const m1 = await getBox();
+      assert.ok(Math.hypot(m1.x - m0.x, m1.y - m0.y) > 8, `Mouse drag failed on ${spec.lessonId}/${spec.handle}`);
+      await send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: m1.x, y: m1.y, id: 1 }] });
+      await send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x: m1.x - spec.dx * 0.6, y: m1.y - spec.dy * 0.6, id: 1 }] });
+      await send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+      await evaluate("new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))");
+      const t1 = await getBox();
+      assert.ok(Math.hypot(t1.x - m1.x, t1.y - m1.y) > 8, `Touch drag failed on ${spec.lessonId}/${spec.handle}`);
+      const tapOk = await evaluate(`(() => {
+        document.querySelector('#check').click();
+        return document.querySelector('#say').textContent.trim().length > 0;
+      })()`);
+      assert.equal(tapOk, true, `Tap after touch failed on ${spec.lessonId}/${spec.handle}`);
+    }
+
     report.push({
       lessons: lessons.length,
       states,
+      tasksSolvedWrongAndRight: tasksRight,
+      dragHandlesMouseTouchTap: DRAG_SPECS.length,
       storedAndReloaded: true,
       mobileOverflow: false,
       themeAccentsVerified: true,

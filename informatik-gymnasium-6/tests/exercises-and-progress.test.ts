@@ -186,6 +186,22 @@ describe("All exercise generators across varied seeds and both levels", () => {
       const res = checkTask(task, [spaced]);
       expect(res.status).toBe("wrong");
       expect(wrongAnswerHint(task, res)).toContain("Leerzeichen");
+      expect(checkTask(task, [`.\\${right}`]).status).toBe("wrong");
+    }
+
+    const relTask = gen.make(createRng(seedFrom("path-rel-check")), 2);
+    const relField = relTask.fields[0];
+    expect(relField.kind).toBe("text");
+    if (relField.kind === "text") {
+      const rightRel = relField.answers[0];
+      expect(checkTask(relTask, [rightRel]).status).toBe("correct");
+      expect(checkTask(relTask, [`.\\${rightRel}`]).status).toBe("correct");
+      expect(
+        checkTask(relTask, [`./${rightRel.replaceAll("\\", "/")}`]).status,
+      ).toBe("correct");
+      const spacedRel = checkTask(relTask, [`.\\ ${rightRel}`]);
+      expect(spacedRel.status).toBe("wrong");
+      expect(wrongAnswerHint(relTask, spacedRel)).toContain("Leerzeichen");
     }
 
     const punktLesson = ALL_LESSONS.find(

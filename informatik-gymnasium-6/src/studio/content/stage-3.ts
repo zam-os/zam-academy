@@ -96,10 +96,10 @@ export const STUDIO_STAGE_3: StudioLesson[] = [
         done: "Perfekt! Alle Knoten mit mindestens einem Kind sind hervorgehoben.",
       },
     ],
-    tip: "Merke dir für die Kantenregel: Nur die eine Wurzel hat keine Kante von oben – daher immer n − 1 Kanten.",
+    tip: "Schau auf ein Baumdiagramm von oben nach unten: Wo sitzen Wurzel, innere Knoten und Blätter?",
     slips: [
-      "Anzahl der Knoten und Anzahl der Kanten gleichsetzen statt n − 1 zu rechnen.",
-      "Die Wurzel vergessen: Sie zählt zu den inneren Knoten, sobald sie Kinder hat.",
+      "Das beschreibt die Wurzel ganz oben im Baum – Blätter sitzen dagegen immer am unteren Ende eines Zweigs.",
+      "Knoten mit Kanten nach unten verzweigen weiter und sind innere Knoten – bei einem Blatt endet der Weg.",
     ],
     job: "Erkläre an einem Stammbaum oder Turnierbaum alle fünf Fachbegriffe: Wurzel, innerer Knoten, Blatt, Kante und Pfad.",
     start: "Im Turnierbaum steht ganz oben das Finale als einzige Wurzel …",
@@ -158,7 +158,7 @@ export const STUDIO_STAGE_3: StudioLesson[] = [
       },
       {
         title: "Objektdiagramm und Dateimanager-Regeln",
-        text: "Im *Objektdiagramm* stehen konkrete Karten wie *Schule : ORDNER*, *Info : ORDNER* und *Plakat : DATEI*. Im Dateimanager helfen *klare thematische Unterordner* und *sprechende Namen* ohne Sonderzeichen wie / oder :.",
+        text: "Im *Objektdiagramm* stehen konkrete Karten wie *Schule : ORDNER*, *Informatik : ORDNER* und *Plakat : DATEI*. Im Dateimanager helfen *klare thematische Unterordner* und *sprechende Namen* ohne Sonderzeichen wie / oder :.",
         look: "2",
         chips: [
           [
@@ -183,15 +183,15 @@ export const STUDIO_STAGE_3: StudioLesson[] = [
         done: "Perfekt! Der grüne Pfeil von ORDNER auf ORDNER macht beliebig tiefe Bäume möglich.",
       },
     ],
-    tip: "Unterscheide im Kopf: Hunderte Dateien ergeben viele Objektkarten, aber immer nur zwei Klassen (ORDNER und DATEI).",
+    tip: "Lies den Pfeil laut mit Anfang und Ziel: Was liegt in einem ORDNER, wenn der Pfeil wieder auf ORDNER zeigt?",
     slips: [
-      "Für jede Ordnerebene eine eigene Klasse erfinden statt die rekursive Beziehung zu nutzen.",
-      "Glauben, eine Datei könne selbst wieder Unterordner enthalten.",
+      "Der Pfeil startet und endet bei ORDNER, nicht bei DATEI – Dateien sind immer Blätter und enthalten keine Ordner.",
+      "Der ‚enthält‘-Pfeil beschreibt keine Kopierregel, sondern welche Objekte in einem Ordner liegen dürfen.",
     ],
-    job: "Stelle ein Verzeichnis (Schule → Info → Plakat.svg) als Objektdiagramm und Klassendiagramm vor und nenne zwei Dateimanager-Regeln.",
-    start: "Im Objektdiagramm stehen drei konkrete Karten: Schule : ORDNER, Info : ORDNER und Plakat : DATEI …",
+    job: "Stelle ein Verzeichnis (Schule → Informatik → Plakat.svg) als Objektdiagramm und Klassendiagramm vor und nenne zwei Dateimanager-Regeln.",
+    start: "Im Objektdiagramm stehen drei konkrete Karten: Schule : ORDNER, Informatik : ORDNER und Plakat : DATEI …",
     sample:
-      "Im Objektdiagramm stehen die konkreten Objektkarten Schule : ORDNER, Info : ORDNER und Plakat : DATEI, verbunden durch enthält-Pfeile. Im Klassendiagramm abstrahiert man auf zwei Klassen: ORDNER enthält DATEI und über eine rekursive Enthält-Beziehung wieder ORDNER. Gute Dateimanager-Regeln sind klare thematische Unterordner (z. B. nach Fach) und sprechende Dateinamen ohne problematische Sonderzeichen.",
+      "Im Objektdiagramm stehen die konkreten Objektkarten Schule : ORDNER, Informatik : ORDNER und Plakat : DATEI, verbunden durch enthält-Pfeile. Im Klassendiagramm abstrahiert man auf zwei Klassen: ORDNER enthält DATEI und über eine rekursive Enthält-Beziehung wieder ORDNER. Gute Dateimanager-Regeln sind klare thematische Unterordner (z. B. nach Fach) und sprechende Dateinamen ohne problematische Sonderzeichen.",
     points: [
       "Unterscheide konkrete Objektkarten vom abstrakten Zwei-Klassen-Modell mit Rekursion.",
       "Nenne zwei klare Ordnungsregeln für den Dateimanager.",
@@ -211,8 +211,8 @@ export const STUDIO_STAGE_3: StudioLesson[] = [
         "Trennzeichen vergleichen",
       ],
       lines: [
-        "Der absolute Pfad startet ganz oben an der Wurzel H: und gilt von überall: H:\\Klasse6\\Info\\Logo.svg.",
-        "Stehst du schon in Klasse6, startet der relative Pfad direkt dort: Info\\Logo.svg.",
+        "Der absolute Pfad startet ganz oben an der Wurzel H: und gilt von überall: H:\\Klasse6\\Informatik\\Bilder\\Logo.svg.",
+        "Stehst du schon in Klasse6, startet der relative Pfad direkt dort: Informatik\\Bilder\\Logo.svg.",
         "Windows trennt Ordner mit Backslash \\, Linux, macOS und das Netzwerk mit Schrägstrich /.",
       ],
     },
@@ -223,7 +223,7 @@ export const STUDIO_STAGE_3: StudioLesson[] = [
     pieces: [
       {
         title: "Absoluter Pfad ab der Wurzel",
-        text: "Ein *absoluter Pfad* beginnt immer ganz oben an der *Wurzel* – z. B. `H:\\Klasse6\\Info\\Bilder\\Logo.svg`. Er zeigt unabhängig vom aktuellen Ordner eindeutig auf die Datei.",
+        text: "Ein *absoluter Pfad* beginnt immer ganz oben an der *Wurzel* – z. B. `H:\\Klasse6\\Informatik\\Bilder\\Logo.svg`. Er zeigt unabhängig vom aktuellen Ordner eindeutig auf die Datei.",
         look: "1",
         chips: [
           [
@@ -234,12 +234,12 @@ export const STUDIO_STAGE_3: StudioLesson[] = [
       },
       {
         title: "Relativer Pfad ab aktuellem Ordner",
-        text: "Ein *relativer Pfad* startet in deinem *aktuellen Ordner*. Stehst du schon in `Klasse6`, kürzt du oben ab und schreibst nur `Info\\Bilder\\Logo.svg` (ohne `H:\\Klasse6\\`).",
+        text: "Ein *relativer Pfad* startet in deinem *aktuellen Ordner*. Stehst du schon in `Klasse6`, kürzt du oben ab und schreibst nur `Informatik\\Bilder\\Logo.svg` (ohne `H:\\Klasse6\\`).",
         look: "2",
         chips: [
           [
             { role: "first", text: "Relativ", label: "ab aktuellem Ordner" },
-            { role: "result", text: "Info\\Bilder\\Logo.svg" },
+            { role: "result", text: "Informatik\\Bilder\\Logo.svg" },
           ],
         ],
       },
@@ -273,15 +273,15 @@ export const STUDIO_STAGE_3: StudioLesson[] = [
         done: "Perfekt! Ab dem Ordner Klasse6 reicht der kürzere relative Pfad.",
       },
     ],
-    tip: "Schau auf den Anfang des Pfades: Steht dort ein Laufwerk (H:\\) oder /, ist er absolut – sonst relativ.",
+    tip: "Vergleiche jeweils den Startpunkt ganz links: Wo beginnt der Weg durch den Dateibaum?",
     slips: [
-      "Beim relativen Pfad den aktuellen Ordner noch einmal vorne dazuschreiben.",
-      "Leerzeichen rund um Backslash \\ oder Schrägstrich / tippen.",
+      "Dateipfade nennen weder die Uhrzeit noch lassen sie die Ordner weg – sie unterscheiden sich am Startpunkt im Baum.",
+      "Die Pfadart hängt nicht vom Dateityp ab – für jede Datei gibt es beide Wege, je nach Startpunkt.",
     ],
-    job: "Du stehst im Ordner H:\\Klasse6 auf dem Netzlaufwerk. Gib den absoluten und den relativen Pfad zu Logo.svg in Info\\Bilder an und erkläre den Nutzen im Schulnetz.",
+    job: "Du stehst im Ordner H:\\Klasse6 auf dem Netzlaufwerk. Gib den absoluten und den relativen Pfad zu Logo.svg in Informatik\\Bilder an und erkläre den Nutzen im Schulnetz.",
     start: "Der absolute Pfad startet an der Wurzel H: und lautet …",
     sample:
-      "Der absolute Pfad startet an der Netzlaufwerk-Wurzel und lautet H:\\Klasse6\\Info\\Bilder\\Logo.svg (oder mit Schrägstrich /). Da ich mich schon im Ordner Klasse6 befinde, verkürzt der relative Pfad den Anfang zu Info\\Bilder\\Logo.svg. Durch eindeutige Pfade kann jeder Schulrechner im Netzwerk gezielt auf dieselben Dateien auf dem zentralen Server zugreifen.",
+      "Der absolute Pfad startet an der Netzlaufwerk-Wurzel und lautet H:\\Klasse6\\Informatik\\Bilder\\Logo.svg (oder mit Schrägstrich /). Da ich mich schon im Ordner Klasse6 befinde, verkürzt der relative Pfad den Anfang zu Informatik\\Bilder\\Logo.svg. Durch eindeutige Pfade kann jeder Schulrechner im Netzwerk gezielt auf dieselben Dateien auf dem zentralen Server zugreifen.",
     points: [
       "Schreibe sowohl den absoluten als auch den relativen Pfad exakt auf.",
       "Erkläre den eindeutigen Zugriff auf zentrale Serverdateien im Schulnetz.",

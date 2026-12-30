@@ -139,4 +139,52 @@ describe("bonus tasks verified independently from their wording", () => {
       }
     }
   });
+
+  it("never leaks task-specific answer identifiers in text input placeholders", () => {
+    for (const lesson of ALL_LESSONS) {
+      for (const gen of lesson.exercises) {
+        for (const level of [1, 2] as const) {
+          for (let seed = 1; seed <= 30; seed++) {
+            const task = gen.make(
+              createRng(seedFrom(`${lesson.id}:${gen.id}:ph:${level}:${seed}`)),
+              level,
+            );
+            for (const f of task.fields) {
+              if (f.kind !== "text" || !f.placeholder) continue;
+              const ph = f.placeholder.toLowerCase();
+              const answerTokens = f.answers[0]
+                .toLowerCase()
+                .split(/[^a-zäöüß0-9_]+/)
+                .filter((t) => t.length >= 4);
+              for (const tok of answerTokens) {
+                expect(
+                  ph,
+                  `${lesson.id}/${gen.id} L${level} placeholder "${f.placeholder}" leaks "${tok}"`,
+                ).not.toContain(tok);
+              }
+            }
+          }
+        }
+      }
+    }
+  });
+
+  it("uses grammatical singular when exactly 1 chapter or department splits in inf6-baum-zaehlen", () => {
+    const gen = ALL_LESSONS.find((l) => l.id === "inf6-baumstrukturen")!
+      .exercises.find((g) => g.id === "inf6-baum-zaehlen")!;
+    let sawSingularLeaf = false;
+    let sawSingularEdge = false;
+    for (let seed = 1; seed <= 120; seed++) {
+      const task = gen.make(createRng(seedFrom(`baum-sg:${seed}`)), 2);
+      const text = strip(task.prompt);
+      expect(text).not.toMatch(/1 dieser Hauptkapitel teilen/);
+      expect(text).not.toMatch(/besitzen 1\b/);
+      for (const g of task.given) expect(g).not.toMatch(/1 mit je/);
+      if (text.includes("Genau 1 dieser Hauptkapitel teilt sich"))
+        sawSingularLeaf = true;
+      if (text.includes("besitzt 1 Abteilung genau")) sawSingularEdge = true;
+    }
+    expect(sawSingularLeaf).toBe(true);
+    expect(sawSingularEdge).toBe(true);
+  });
 });
