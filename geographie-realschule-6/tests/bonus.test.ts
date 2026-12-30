@@ -215,24 +215,21 @@ describe("independent recalculation of bonus calculations from wording", () => {
 		expect(t.diagram).toBeDefined();
 		expect(26 - 9 - (18 - 5)).toBe(Number(t.answers[0]));
 	});
-	it("klimadiagramm/b2: 30 + 35 + 40 = 105 mm", () => {
+	it("klimadiagramm/b2: (21 - (-5)) - (22 - 4) = 26 - 18 = 8 °C", () => {
 		const t = bonusOf<TypeTask>("klimadiagramm/b2", "type");
-		const [jan, feb, mar] = numbers(t.question);
-		expect(jan + feb + mar).toBe(Number(t.answers[0]));
+		const [cMin, cMax, iMinAbs, iMax] = numbers(t.question);
+		expect(iMax + iMinAbs - (cMax - cMin)).toBe(Number(t.answers[0]));
 	});
-	it("verkehr-zaehlen/b1: 18 + 12 + 2 = 32 Fahrzeuge", () => {
+	it("verkehr-zaehlen/b1: (18 + 12 + 2) * (60 / 15) = 128 Fahrzeuge/h", () => {
 		const t = bonusOf<TypeTask>("verkehr-zaehlen/b1", "type");
 		expect(t.diagram).toBeDefined();
-		const [, cars, bikes, buses] = numbers(t.question);
-		expect(cars + bikes + buses).toBe(Number(t.answers[0]));
+		expect((18 + 12 + 2) * (60 / 15)).toBe(Number(t.answers[0]));
 	});
-	it("energie-vor-ort/b1: 0,30 kWh - 0,05 kWh = 0,25 kWh", () => {
+	it("energie-vor-ort/b1: (60 W - 10 W) * 5 h = 0,25 kWh", () => {
 		const t = bonusOf<TypeTask>("energie-vor-ort/b1", "type");
 		expect(t.diagram).toBeDefined();
-		const [w1, h1, e1, w2, h2, e2] = numbers(t.question);
-		expect((w1 / 1000) * h1).toBeCloseTo(e1);
-		expect((w2 / 1000) * h2).toBeCloseTo(e2);
-		expect(e1 - e2).toBeCloseTo(
+		const [w1, w2, h] = numbers(t.question);
+		expect(((w1 - w2) / 1000) * h).toBeCloseTo(
 			Number(t.answers[0].replace(" kWh", "").replace(",", ".")),
 		);
 	});
@@ -273,18 +270,64 @@ describe("independent recalculation of bonus calculations from wording", () => {
 		).toBeLessThanOrEqual(Math.ceil(taps.length * 0.7));
 	});
 
-	it("accepts typed answers without a space before units and with decimal point or comma", () => {
+	it("accepts typed answers without a space before units, natural German variants, and decimal point or comma", () => {
 		const cases: [string, string[], string][] = [
-			["europa-natur/p1", ["Ural", "der Ural", "Uralgebirge"], "Alpen"],
-			["europa-alltag/p1", ["Schengen", "Schengen-Abkommen"], "Euro"],
-			["wetter-messen/p2", ["8l", "8 l", "8", "8 Liter"], "16 l"],
-			["klimadiagramm/p2", ["30", "30 Jahre"], "7 Jahre"],
+			[
+				"europa-natur/p1",
+				["Ural", "der Ural", "Uralgebirge", "das Uralgebirge", "Ural-Gebirge"],
+				"Alpen",
+			],
+			[
+				"europa-alltag/p1",
+				[
+					"Schengen",
+					"Schengen-Abkommen",
+					"das Schengen-Abkommen",
+					"Schengen Abkommen",
+					"Schengenabkommen",
+					"das Schengener Abkommen",
+				],
+				"Euro",
+			],
+			[
+				"wetter-messen/p2",
+				[
+					"8l",
+					"8 l",
+					"8",
+					"8 Liter",
+					"8 Litern",
+					"8 l/m²",
+					"8 l/m2",
+					"8 Liter pro m²",
+					"8 l pro m²",
+					"8 Liter pro Quadratmeter",
+				],
+				"16 l",
+			],
+			["klimadiagramm/p2", ["30", "30 Jahre", "30 Jahren"], "7 Jahre"],
 			["klimadiagramm/b1", ["4°C", "4 °C", "4°c", "4"], "13 °C"],
-			["klimadiagramm/b2", ["105mm", "105 mm", "105"], "75 mm"],
-			["klimaraeume/p1", ["Nordatlantikstrom", "der Nordatlantikstrom"], "Labradorstrom"],
-			["verkehr-zaehlen/b1", ["32", "32 Fahrzeuge"], "30"],
-			["energie-vor-ort/p2", ["0,3kWh", "0,3 kWh", "0.3kWh", "0,30 kWh", "0,3"], "0,6 kWh"],
-			["energie-vor-ort/b1", ["0,25kWh", "0,25 kWh", "0.25kWh", "0.25 kWh", "0,25"], "0,30 kWh"],
+			["klimadiagramm/b2", ["8°C", "8 °C", "8 Grad", "8"], "18 °C"],
+			[
+				"klimaraeume/p1",
+				["Nordatlantikstrom", "der Nordatlantikstrom", "Nordatlantik-Strom"],
+				"Labradorstrom",
+			],
+			[
+				"verkehr-zaehlen/b1",
+				["128", "128 Fahrzeuge", "128 Fahrzeuge/h", "128 Fahrzeuge pro Stunde"],
+				"32",
+			],
+			[
+				"energie-vor-ort/p2",
+				["0,3kWh", "0,3 kWh", "0.3kWh", "0,30 kWh", "0,3"],
+				"0,6 kWh",
+			],
+			[
+				"energie-vor-ort/b1",
+				["0,25kWh", "0,25 kWh", "0.25kWh", "0.25 kWh", "0,25"],
+				"0,30 kWh",
+			],
 		];
 		const byKey = new Map(
 			[...ALL_REQUIRED, ...ALL_BONUS].map((x) => [x.key, x.task]),

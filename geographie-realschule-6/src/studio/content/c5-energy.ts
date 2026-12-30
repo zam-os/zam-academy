@@ -298,7 +298,7 @@ export const ENERGY_LESSONS: StudioLesson[] = [
 						[
 							["Dann kann norwegische Wasserkraft umgekehrt Strom nach Deutschland liefern.", "Perfekt! Genau dieser wechselseitige Ausgleich macht die Leitung wertvoll.", true],
 							["Dann muss erst ein neues Kabel in Gegenrichtung gebaut werden.", "Dasselbe Kabel tauscht Strom in beide Richtungen aus."],
-							["Dann transportiert das Kabel statt Strom plötzlich Kohle.", "Elektrische Kabel leiten ausschließlich elektrischen Strom."],
+							["Dann speist das Seekabel statt Strom plötzlich Erdgas ins Netz.", "Elektrische Kabel leiten ausschließlich elektrischen Strom."],
 						],
 					],
 				],
@@ -323,7 +323,7 @@ export const ENERGY_LESSONS: StudioLesson[] = [
 						"Für eine faire Entscheidung am Landanschluss verbinde ich Versorgung und Kosten mit",
 						[
 							["Naturschutz und Beteiligung der Anwohnenden", "Genau: So treffen ökonomische, ökologische und soziale Sicht zusammen.", true],
-							["ausschließlich der Farbe der Strommasten", "Farbe ersetzt keine sachliche Abwägung aller drei Bereiche."],
+							["ausschließlich der maximalen Kabelspannung", "Technische Werte allein ersetzen keine Abwägung von Natur und Anwohnenden."],
 							["dem Verzicht auf jegliche Planungsunterlagen", "Ohne Planungsunterlagen und Alternativen bleibt das Urteil schwach."],
 						],
 						".",
@@ -333,7 +333,7 @@ export const ENERGY_LESSONS: StudioLesson[] = [
 						[
 							["Pipelines oder Tankschiffe", "Richtig: Verschiedene Energieträger brauchen passende Netze.", true],
 							["Hochspannungs-Freileitungen", "Freileitungen leiten Strom, kein Gas oder Öl."],
-							["reine Fahrradwege", "Fahrradwege transportieren kein Erdgas."],
+							["regionale Eisenbahngleise ohne Tankwagen", "Für große Mengen Gas oder Öl sind Pipelines oder Tanker ausgelegt."],
 						],
 						".",
 					],
@@ -575,7 +575,7 @@ export const ENERGY_LESSONS: StudioLesson[] = [
 				[
 					"Gleich langer Beobachtungszeitraum",
 					"Blick auf die Außentemperatur in beiden Wochen",
-					"Farbe der Heizkörper im Flur",
+					"Baujahr der Schulmöbel im Klassenraum",
 					"Unterschiedliche Länge der verglichenen Wochen",
 				],
 				[0, 1],
@@ -586,10 +586,10 @@ export const ENERGY_LESSONS: StudioLesson[] = [
 		bonus: [
 			bonusType(
 				"b1",
-				"Im Balkenvergleich läuft eine 60-W-Lampe 5 h (0,30 kWh) und eine 10-W-Lampe 5 h (0,05 kWh). Wie viel Energie in kWh spart der Wechsel?",
+				"Eine Klasse tauscht eine 60-W-Lampe gegen eine 10-W-Lampe. Beide leuchten 5 Stunden am Tag (siehe Balkenvergleich). Wie viele kWh spart der Wechsel an einem Tag?",
 				["0,25 kWh", "0,25"],
-				"0,30 kWh − 0,05 kWh = *0,25 kWh* Ersparnis in fünf Stunden!",
-				"Ziehe den kleineren Verbrauch (0,05 kWh) vom größeren (0,30 kWh) ab.",
+				"60 W = 0,06 kW → 0,06 · 5 h = 0,30 kWh; 10 W = 0,01 kW → 0,01 · 5 h = 0,05 kWh; Ersparnis: *0,25 kWh*!",
+				"Wandle zuerst Watt in Kilowatt um (1 000 W = 1 kW), multipliziere mit der Laufzeit und bilde den Unterschied.",
 				bonusLampDiagram,
 			),
 			bonusChoice(

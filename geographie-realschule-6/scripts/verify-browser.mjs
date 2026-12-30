@@ -292,6 +292,28 @@ async function qa() {
 		await pause(40);
 		await shot("state-europe-ural");
 		await go(
+			`${base}#lesson=klimadiagramm&step=show`,
+			lessons[6].title,
+		);
+		const climateTableCheck = await evaluate(`(() => {
+			const d = document.querySelector('#climate-table');
+			if (!d) return null;
+			d.setAttribute('open', '');
+			const txt = d.textContent ?? '';
+			return {
+				hasMonths: ['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'].every(m => txt.includes(m)),
+				hasSums: txt.includes('608 mm') && txt.includes('1.002 mm') && txt.includes('675 mm'),
+				overflow: document.documentElement.scrollWidth > innerWidth,
+			};
+		})()`);
+		assert.deepEqual(climateTableCheck, {
+			hasMonths: true,
+			hasSums: true,
+			overflow: false,
+		});
+		await shot("state-climate-table");
+
+		await go(
 			`${base}#lesson=klimadiagramm&step=practice`,
 			lessons[6].title,
 		);
@@ -681,14 +703,14 @@ async function qa() {
 }
 
 const TYPE_ANSWERS = {
-	"europa-natur:1": "Ural",
-	"europa-alltag:1": "Schengen",
-	"wetter-messen:2": "8l",
+	"europa-natur:1": "das Uralgebirge",
+	"europa-alltag:1": "das Schengen-Abkommen",
+	"wetter-messen:2": "8 l/m²",
 	"klimadiagramm:2": "30 Jahre",
 	"klimadiagramm:4": "4°C",
-	"klimadiagramm:5": "105mm",
-	"klimaraeume:1": "Nordatlantikstrom",
-	"verkehr-zaehlen:4": "32 Fahrzeuge",
+	"klimadiagramm:5": "8 °C",
+	"klimaraeume:1": "Nordatlantik-Strom",
+	"verkehr-zaehlen:4": "128 Fahrzeuge/h",
 	"energie-vor-ort:2": "0,3kWh",
 	"energie-vor-ort:4": "0,25kWh",
 };

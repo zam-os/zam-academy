@@ -2,6 +2,7 @@
 // One step is on screen at a time and each can be opened freely.
 import { SOURCES, STAGES } from "../curriculum";
 import type { Lesson, WritingSlot } from "../model/types";
+import { CLIMATE_PROFILES, climateSummary, fmt, MONTHS } from "../models";
 import { calm, replay } from "../motion";
 import { canAccept, canReview, esc } from "../practice";
 import {
@@ -295,7 +296,7 @@ class LessonApp {
 		this.explore(
 			this.studio.explore,
 			bubble(this.guide, this.studio.hook),
-			`<div id="found" class="found" role="status"></div>`,
+			`<div id="found" class="found" role="status"></div>${this.climateTable()}`,
 		);
 	}
 	private reveal(): void {
@@ -501,8 +502,25 @@ class LessonApp {
 	}
 
 	/* ---------- 3 Werkstatt ---------- */
+	private climateTable(): string {
+		if (this.lesson.model !== "klima") return "";
+		const profiles = [
+			CLIMATE_PROFILES.inland,
+			CLIMATE_PROFILES.atlantic,
+			CLIMATE_PROFILES.mediterranean,
+		];
+		const header = `<tr><th scope="col">Profil</th>${MONTHS.map((m) => `<th scope="col">${m}</th>`).join("")}<th scope="col">Spanne / Jahr</th></tr>`;
+		const body = profiles
+			.map((p) => {
+				const sum = climateSummary(p.temperature, p.rain);
+				const name = p.label.split(" · ")[0];
+				return `<tr><th scope="row">${esc(name)} (°C)</th>${p.temperature.map((t) => `<td>${fmt(t)}</td>`).join("")}<td>${fmt(sum.range)} °C</td></tr><tr><th scope="row">${esc(name)} (mm)</th>${p.rain.map((r) => `<td>${fmt(r)}</td>`).join("")}<td>${fmt(sum.rain)} mm</td></tr>`;
+			})
+			.join("");
+		return `<details class="story climate-table" id="climate-table"><summary>Alle Monatswerte (Tabelle)</summary><p class="small">Fiktive Übungsprofile für den fairen Vergleich (Monatsmittel in °C und mm):</p><div class="table-wrap"><table><thead>${header}</thead><tbody>${body}</tbody></table></div></details>`;
+	}
 	private material(): string {
-		return `<details class="story"><summary>Alles noch einmal lesen</summary><p><b>${esc(this.lesson.intro)}</b></p>${this.lesson.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}</details>`;
+		return `${this.climateTable()}<details class="story"><summary>Alles noch einmal lesen</summary><p><b>${esc(this.lesson.intro)}</b></p>${this.lesson.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}</details>`;
 	}
 	private workshop(): void {
 		const { lesson, studio } = this;

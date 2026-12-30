@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import { findLesson, LESSONS, STAGES } from "../src/curriculum";
 import type { Lesson } from "../src/model/types";
+import { CLIMATE_PROFILES, climateSummary } from "../src/models";
 import { STUDIO_LESSONS, studioLesson } from "../src/studio/content";
 import {
 	answerTalk,
@@ -365,6 +366,33 @@ describe("reactive pictures, icons, passport and expedition map", () => {
 				if (b.diagram) checkState(`${s.id}/${b.id}`, "0", b.diagram);
 		}
 		expect(overlaps).toEqual([]);
+	});
+
+	it("keeps climate diagram scales, exact annual precipitation sums and Brenner under-construction wording accurate", () => {
+		const klima = studioLesson("klimadiagramm");
+		const inlandSum = climateSummary(
+			CLIMATE_PROFILES.inland.temperature,
+			CLIMATE_PROFILES.inland.rain,
+		).rain;
+		const atlanticSum = climateSummary(
+			CLIMATE_PROFILES.atlantic.temperature,
+			CLIMATE_PROFILES.atlantic.rain,
+		).rain;
+		const medSum = climateSummary(
+			CLIMATE_PROFILES.mediterranean.temperature,
+			CLIMATE_PROFILES.mediterranean.rain,
+		).rain;
+		expect([inlandSum, atlanticSum, medSum]).toEqual([608, 1002, 675]);
+		const klimaText = JSON.stringify(klima);
+		expect(klimaText).toContain("608 mm");
+		expect(klimaText).not.toContain("606 mm");
+		for (const marker of ["30", "10", "−10", "120", "60", "Jan", "Apr", "Jul", "Okt", "Dez"])
+			expect(klima.picture.art).toContain(`>${marker}<`);
+
+		// Brenner Base Tunnel is under construction (not open yet).
+		const brennerText = JSON.stringify(studioLesson("brenner"));
+		expect(brennerText).toContain("im Bau");
+		expect(brennerText).not.toMatch(/Basistunnel.*verbindet Innsbruck|fahren längere, schwerere Güterzüge viel flacher/);
 	});
 
 	it("gives every lesson a pure-vector icon, unique passport stamp and spaced stop inside its band", () => {

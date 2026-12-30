@@ -125,8 +125,8 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 						"Im Seehafen Rotterdam wird der Container vom Seeschiff umgeladen auf",
 						[
 							["die Güterbahn Richtung Bayern", "Genau: Auf langen Hauptstrecken bündelt die Schiene schwere Lasten.", true],
-							["ein kleines Ruderboot", "Für Seecontainer ist ein Ruderboot völlig ungeeignet."],
-							["eine Skipiste durch die Alpen", "Gütercontainer fahren nicht über Skipisten."],
+							["ein kleines Binnenboot für Einzelpakete", "Für schwere Seecontainer auf langen Landstrecken ist die Güterbahn effizienter."],
+							["ein Kurzstrecken-Frachtflugzeug", "Für Standardcontainer zwischen Rotterdam und Bayern ist Luftfracht zu teuer und emissionsstark."],
 						],
 						".",
 					],
@@ -135,7 +135,7 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 						[
 							["ein Lkw", "Richtig: Straßen erreichen einzelne Betriebe direkt bis vor die Tür.", true],
 							["ein großes Hochseeschiff", "In Bayern gibt es keinen direkten Meereshafen am Betrieb."],
-							["ein Heißluftballon", "Schwere Container liefert kein Heißluftballon aus."],
+							["ein weiteres Frachtflugzeug", "Für die kurze Feinverteilung ab dem Güterbahnhof eignet sich der Lkw."],
 						],
 						".",
 					],
@@ -243,7 +243,7 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 				},
 				{
 					text: "Basistunnel",
-					say: "Zwischen *Innsbruck* (AT) und *Franzensfeste* (IT) fahren längere, schwerere Güterzüge viel flacher!",
+					say: "Zwischen *Innsbruck* (AT) und *Franzensfeste* (IT) sollen künftig längere, schwerere Güterzüge viel flacher fahren!",
 				},
 				{
 					text: "Bau vs. Betrieb",
@@ -254,7 +254,7 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 		pieces: [
 			{
 				title: "Flach durch die Alpen: Innsbruck–Franzensfeste",
-				text: "Die Alpen bündeln viele Verkehrswege in engen Tälern und an Pässen. Der *Brenner-Basistunnel* verbindet *Innsbruck* (Österreich) und *Franzensfeste* (Italien) deutlich flacher, sodass längere und schwerere Güterzüge leichter fahren können.",
+				text: "Die Alpen bündeln viele Verkehrswege in engen Tälern und an Pässen. Der im Bau befindliche *Brenner-Basistunnel* soll *Innsbruck* (Österreich) und *Franzensfeste* (Italien) deutlich flacher verbinden, sodass künftig längere und schwerere Güterzüge leichter fahren können.",
 				look: "2",
 				chips: [
 					[
@@ -322,7 +322,7 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 						"Woran könnten meine Spedition und die Familien im Tal später gemeinsam prüfen, ob der Tunnel hilft?",
 						[
 							["An verlässlichen Zugzeiten und messbar sinkenden Lkw-Zahlen in Verkehrszählungen.", "Stark! Das ist konkret, fair und messbar für beide Seiten.", true],
-							["Allein an der Farbe der neuen Tunnelportale.", "Farbe sagt nichts über Lärm oder Verlagerung aus."],
+							["Allein an der Höchstgeschwindigkeit eines einzelnen Personenzugs.", "Für Lärm und Verlagerung zählen Güterzugangebot und reale Lkw-Zahlen."],
 							["Man kann Verlagerung grundsätzlich niemals messen oder zählen.", "Verkehrszählungen und Frachtmengen machen sie überprüfbar."],
 						],
 					],
@@ -336,7 +336,7 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 				"Tippe die zwei fachlich ZUTREFFENDEN Aussagen an.",
 				[
 					["Auf einer flacheren Strecke benötigen schwere Güterzüge weniger Zugkraft als über steile Gebirgspässe.", "Genau! Genau darin liegt der technische Hauptvorteil.", true],
-					["Der Brenner-Basistunnel verbindet Hamburg direkt mit Palermo ohne Zwischenhalt.", "Falsch: Er verbindet Innsbruck (Österreich) mit Franzensfeste (Italien)."],
+					["Der Brenner-Basistunnel soll München direkt mit Mailand ohne Zwischenhalt verbinden.", "Falsch: Der im Bau befindliche Tunnel soll Innsbruck (Österreich) und Franzensfeste (Italien) verbinden."],
 					["Eine Prognose zur Verkehrsverlagerung prüft man mit Angaben zu Zugangebot, Auslastung und Zufahrten.", "Genau! Ohne diese Daten bleibt jede Prognose unsicher.", true],
 					["Tunnelbau verbraucht weder Geld noch Baumaterial noch Fläche.", "Falsch: Der Bau ist teuer, braucht Material und erzeugt viel Aushub."],
 				],
@@ -362,13 +362,13 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 			),
 			choice(
 				"p2",
-				"Welche zwei Orte verbindet der Brenner-Basistunnel direkt durch die Alpen?",
+				"Welche zwei Orte soll der im Bau befindliche Brenner-Basistunnel durch die Alpen verbinden?",
 				"Innsbruck und Franzensfeste.",
 				[
 					["Rotterdam und Basel.", "Das ist die Wasserstraße Rhein, nicht der Brenner."],
 					["München und Berlin.", "Beide Städte liegen nördlich der Alpen."],
 				],
-				"Der *Brenner-Basistunnel* verläuft zwischen *Innsbruck* (Österreich) und *Franzensfeste* (Italien).",
+				"Der im Bau befindliche *Brenner-Basistunnel* soll *Innsbruck* (Österreich) und *Franzensfeste* (Italien) verbinden.",
 				"Welche österreichische Landeshauptstadt und welcher Südtiroler Ort liegen an beiden Portalen?",
 			),
 			tap(
@@ -391,8 +391,8 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 				"Ein Werbeflyer verspricht: „Mit der Tunnelöffnung halbiert sich der Lkw-Verkehr über den Brenner sofort.“ Welche Frage prüft diese Prognose am treffendsten?",
 				"Sind Zufahrten ausgebaut und genug Güterzüge bezahlbar?",
 				[
-					["Wie viele Fenster haben die Häuser in Innsbruck im Durchschnitt?", "Hausfenster beeinflussen die Güterverlagerung nicht."],
-					["Liegt Italien wirklich südlich von Österreich auf der Europakarte?", "Die Lage ist bekannt, prüft aber keine Verkehrsverlagerung."],
+					["Wie hoch liegt der höchste Berggipfel über der Tunnelröhre?", "Die Gipfelhöhe entscheidet nicht über die tatsächliche Güterverlagerung."],
+					["Wurde der gesamte Aushub komplett innerhalb eines Jahres abtransportiert?", "Aushub betrifft die Bauphase, prüft aber nicht das spätere Bahnangebot."],
 				],
 				"Ob Güter wechseln, lässt sich nur mit *Anschlussstrecken*, *Zugangebot*, *Auslastung* und späteren *Zählungen* prüfen.",
 			),
@@ -557,8 +557,8 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 				"Was musst du neben der Fahrzeugzahl erheben, um die Zahl der beförderten Menschen zu vergleichen?",
 				"Die Auslastung je Fahrzeug.",
 				[
-					["Die Farbe der Fahrzeuge.", "Farbe und Marke sagen nichts über die Zahl der Mitfahrenden."],
-					["Die Breite der Straße.", "Die Straßenbreite verrät nicht, wie viele Menschen in einem Bus sitzen."],
+					["Die Leistung der Motoren.", "Motorleistung sagt nichts darüber aus, wie viele Menschen mitfahren."],
+					["Die Breite der Fahrbahn.", "Die Fahrbahnbreite verrät nicht, wie viele Personen im Bus sitzen."],
 				],
 				"Erst mit der *Auslastung* (Personen je Fahrzeug) kannst du von Fahrzeugen auf beförderte Menschen schließen.",
 				"Wie viele Menschen sitzen in einem leeren versus einem vollen Bus?",
@@ -591,10 +591,10 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 		bonus: [
 			bonusType(
 				"b1",
-				"Im Balkendiagramm wurden morgens in 15 Min. 18 Autos, 12 Räder und 2 Busse gezählt. Wie viele Fahrzeuge fuhren insgesamt vorbei?",
-				["32", "32 Fahrzeuge"],
-				"18 + 12 + 2 = *32 Fahrzeuge* (Verkehrsaufkommen in 15 Minuten) – die Personenzahl kennst du erst mit der Auslastung!",
-				"Addiere alle drei Balkenwerte aus dem Diagramm: 18 + 12 + 2.",
+				"Lies die drei Balkenwerte aus dem 15-Minuten-Diagramm ab und berechne das gesamte Verkehrsaufkommen pro Stunde, wenn der Verkehr gleich stark bleibt.",
+				["128", "128 Fahrzeuge", "128 Fahrzeuge/h", "128 Fahrzeuge pro Stunde"],
+				"In 15 Min. fahren 18 + 12 + 2 = 32 Fahrzeuge; auf eine volle Stunde (4 × 15 Min.) hochgerechnet sind das *128 Fahrzeuge*!",
+				"Addiere zuerst alle drei Fahrzeugwerte aus dem 15-Minuten-Diagramm und rechne dann auf eine volle Stunde (60 Min.) hoch.",
 				bonusTrafficDiagram,
 			),
 			bonusChoice(
@@ -766,7 +766,7 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 				"Warum kann die Verspätung eines einzigen Zulieferers eine ganze Automontage bremsen?",
 				"Weil das fehlende Bauteil am Band gebraucht wird.",
 				[
-					["Das Auto wird ohne Räder verkauft.", "Ohne wesentliche Bauteile wird ein Fahrzeug nicht fertig."],
+					["Es wird sofort ein anderer Fahrzeugtyp gebaut.", "Ein Montageband lässt sich nicht spontan ohne fehlendes Teil umbauen."],
 					["Weil jedes Werk in Europa alle Rohstoffe im eigenen Hof abbaut.", "Gerade durch Arbeitsteilung liefern viele Betriebe Teile zu."],
 				],
 				"In einer *arbeitsteiligen Produktionskette* hängen Montage und Absatz direkt von pünktlichen *Zulieferungen* ab.",
@@ -800,10 +800,10 @@ export const TRANSPORT_LESSONS: StudioLesson[] = [
 			bonusTap(
 				"b2",
 				"Tippe die zwei Standorte an, die im Lernpaket als Beispiele für die europäische Autoindustrie genannt werden.",
-				["Dingolfing", "Turin", "Toulouse (Flugzeuge)", "Tonstad (Wasserkraft)"],
+				["Dingolfing", "Turin", "Toulouse", "Tonstad"],
 				[0, 1],
-				"*Dingolfing*, *Wolfsburg* und *Turin* sind bekannte Standorte der *Autoindustrie*; Toulouse steht für Flugzeuge.",
-				"Achte auf die Klammern: Gesucht sind zwei Standorte der Autoindustrie.",
+				"*Dingolfing*, *Wolfsburg* und *Turin* sind bekannte Standorte der *Autoindustrie*; Toulouse steht für Flugzeuge, Tonstad für Wasserkraft.",
+				"Zwei Orte stehen für Flugzeugbau oder Wasserkraft – gesucht sind zwei Standorte der Autoindustrie.",
 			),
 		],
 		jobs: [

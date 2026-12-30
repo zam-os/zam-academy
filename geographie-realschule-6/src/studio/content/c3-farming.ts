@@ -108,8 +108,8 @@ export const FARMING_LESSONS: StudioLesson[] = [
 						"Gleiche Jahresniederschläge bedeuten nicht gleiche Ernten, weil entscheidend ist,",
 						[
 							["wann der Regen fällt", "Genau: Winterregen allein hilft trockenem Sommergetreide kaum.", true],
-							["welcher Wochentag es ist", "Pflanzen richten sich nach Jahreszeit, nicht nach Wochentagen."],
-							["wie viele Straßen im Ort liegen", "Straßen ändern die Regenverteilung nicht."],
+							["wie hoch der gesamte Jahresregen ist", "Die Jahressumme allein zeigt nicht, ob im Sommer genug Regen fällt."],
+							["wie groß der einzelne Betrieb ist", "Die Betriebsgröße ändert die zeitliche Regenverteilung nicht."],
 						],
 						".",
 					],
@@ -126,8 +126,8 @@ export const FARMING_LESSONS: StudioLesson[] = [
 						"Im trockenen Südspanien ermöglicht der milde Winter frühen Gemüseanbau, verlangt aber oft",
 						[
 							["künstliche Bewässerung", "Genau: Fehlt Regen in der Wachstumszeit, muss bewässert werden.", true],
-							["Schneepflüge auf jedem Feld", "Südspanien hat gerade milde Winter."],
-							["völlige Dunkelheit", "Pflanzen brauchen Sonnenlicht zum Wachsen."],
+							["besonders lange Ruhezeiten im Winter", "Gerade der milde Winter erlaubt frühe Ernten – das Problem ist sommerliche Trockenheit."],
+							["Schutz gegen Dauerfrost im Juli", "Im Sommer herrschen in Südspanien hohe Temperaturen, kein Frost."],
 						],
 						".",
 					],
@@ -158,8 +158,8 @@ export const FARMING_LESSONS: StudioLesson[] = [
 				"Warum führen gleiche jährliche Niederschlagssummen an zwei Orten oft zu ganz verschiedenen Anbaubedingungen?",
 				"Weil sich die Verteilung des Regens über die Wachstumsmonate unterscheidet.",
 				[
-					["Weil Regenwasser in Südeuropa chemisch kein Wasser ist.", "Regenwasser ist überall Wasser; der Zeitpunkt macht den Unterschied."],
-					["Weil nur die Anzahl der Traktoren das Klima eines Ortes festlegt.", "Maschinen ersetzen weder Wärme noch Regen zur rechten Zeit."],
+					["Weil die jährliche Regenmenge in Europa überall exakt gleich hoch ist.", "Jahressummen unterscheiden sich stark – und selbst bei gleicher Summe zählt die Verteilung."],
+					["Weil Getreide und Gemüse im Sommer gar kein Wasser aus dem Boden brauchen.", "Gerade während der Wachstumszeit brauchen Kulturpflanzen ausreichend Wasser."],
 				],
 				"Entscheidend ist die *Niederschlagsverteilung*: Fällt der Regen im Winter, fehlt er Kulturen im Sommer.",
 				"Vergleiche einen Ort mit Sommerregen und einen Ort mit trockenem Sommer.",
@@ -386,8 +386,8 @@ export const FARMING_LESSONS: StudioLesson[] = [
 				"Nach starkem Regen bilden sich auf einem gepflügten Hang tiefe Rinnen, obwohl es auf der Nachbarwiese kaum Abtrag gibt. Welche zwei Ursachen wirken hier zusammen?",
 				"Offener Boden und schnelles Ablaufen am Hang.",
 				[
-					["Zu viel Sonnenschein auf der Wiese und zu kühler Wind auf dem Acker.", "Wasserabfluss am offenen Hang verursacht die Rinnen, nicht Sonnenschein."],
-					["Zu viele Regenwürmer im Acker.", "Regenwürmer lockern den Boden sogar günstig auf."],
+					["Zu wenig Niederschlag auf dem Hang und zu flaches Gelände auf der Wiese.", "Gerade starker Regen auf unbedecktem Gefälle löst Rinnen aus."],
+					["Zu hohe Bodenverdichtung auf der Wiese.", "Auf der bewachsenen Wiese hielten Graswurzeln den Boden gerade fest."],
 				],
 				"Ohne *Bedeckung* lösen Regentropfen Teilchen, und am *Gefälle* reißt schneller Abfluss tiefe Erosionsrinnen.",
 			),
@@ -501,7 +501,7 @@ export const FARMING_LESSONS: StudioLesson[] = [
 						[
 							["Nicht automatisch: Ein beheiztes Gewächshaus braucht im Winter oft sehr viel Energie!", "Genau! Kurzer Weg allein reicht zur Bewertung nicht.", true],
 							["Ja, der Transportweg ist das einzige Kriterium, das zählt.", "Heizenergie, Wasserbedarf und Lagerung zählen genauso mit."],
-							["In Bayern wachsen Tomaten im Januar ganz ohne Heizung im Schnee.", "Tomaten vertragen keinen Frost und brauchen im Winter Heizung."],
+							["In Bayern wachsen Tomaten im Winter im Freiland genauso wie im Juli.", "Tomaten sind frostempfindlich und brauchen im Winter geschützte, beheizte Anlagen."],
 						],
 					],
 					[
@@ -551,8 +551,8 @@ export const FARMING_LESSONS: StudioLesson[] = [
 				"Welche Angabe am Wochenmarkt- oder Supermarktschild verrät dir, ob ein Apfel wirklich aus der Nähe kommt?",
 				"Das angegebene Herkunftsland bzw. die Anbauregion.",
 				[
-					["Allein die Größe der Holzkiste am Verkaufsstand.", "Die Kiste zeigt nicht, wo das Obst gewachsen ist."],
-					["Nur ob der Apfel rot oder grün ist.", "Die Farbe ist eine Sorteneigenschaft, keine Herkunftsangabe."],
+					["Der Verkauf auf einem lokalen Wochenmarkt allein.", "Auch Wochenmarktstände bieten oft zugekaufte Ware aus anderen Regionen an."],
+					["Der Hinweis „frisch geerntet“ ohne Angabe des Ortes.", "Frische verrät nicht, wie weit oder wie die Ware erzeugt wurde."],
 				],
 				"Erst das *Herkunftsschild* (Staat/Region) zeigt zuverlässig, wo ein Produkt erzeugt wurde.",
 				"Woran erkennst du objektiv den Ursprung einer Ware im Laden?",
@@ -768,8 +768,8 @@ export const FARMING_LESSONS: StudioLesson[] = [
 				"In einer Fischzucht werden Raubfische mit Fischmehl aus wild gefangenen Kleinfischen gefüttert. Warum entlastet diese Zucht die wilden Meeresbestände nur begrenzt?",
 				"Für das Futter werden weiter Wildfische gefangen.",
 				[
-					["Weil Raubfische durch Fischmehl plötzlich zu Muscheln werden.", "Die Tierart ändert sich nicht; entscheidend ist der Wildfang fürs Futter."],
-					["Fischmehl besteht aus Landalgen.", "Fischmehl stammt oft aus wilden Meeresfischen."],
+					["Weil Zuchtfische im Gehege deutlich mehr Meerwasser verbrauchen als Wildfische.", "Entscheidend ist der Wildfischanteil im Futter, nicht der Wasserverbrauch."],
+					["Fischmehl besteht aus Landpflanzen.", "Fischmehl wird häufig aus wild gefangenen Meeresfischen hergestellt."],
 				],
 				"Wird *Wildfisch zu Futter* für Zuchtfische verarbeitet, bleibt der Druck auf wilde Bestände bestehen!",
 			),
@@ -778,8 +778,8 @@ export const FARMING_LESSONS: StudioLesson[] = [
 				"Warum reicht es beim Meeresschutz nicht aus, Müll nur an Badestränden einzusammeln?",
 				"Weil weiter Plastik über Flüsse und Netze nachströmt.",
 				[
-					["Weil Plastik an Stränden schwerer ist als Gold und sofort in den Erdkern sinkt.", "Plastik treibt teils weit im Meer und zerfällt zu Mikroplastik."],
-					["Weil Strandsammeln gesetzlich verboten ist.", "Sammeln hilft lokal, ersetzt aber keine Vermeidung an der Quelle."],
+					["Weil gesammelter Kunststoff an Stränden gar nicht recycelt oder entsorgt werden kann.", "Sammeln hilft lokal, stoppt aber den neuen Eintrag über Flüsse und Netze nicht."],
+					["Weil die Strandsäuberung kaum Tiere erreicht.", "Sie hilft lokal am Strand, ersetzt aber keine Vermeidung an der Quelle."],
 				],
 				"Wirksamer Meeresschutz setzt *an der Quelle* an: weniger Einwegplastik, sichere Entsorgung und bessere Fanggeräte.",
 			),

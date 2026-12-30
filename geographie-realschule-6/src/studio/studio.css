@@ -312,6 +312,32 @@
 .album h2 {
 	margin: 2rem 0 0.6rem;
 }
+.climate-table .table-wrap {
+	overflow-x: auto;
+	max-width: 100%;
+	margin-top: 0.6rem;
+}
+.climate-table table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.9rem;
+	font-variant-numeric: tabular-nums;
+}
+.climate-table th,
+.climate-table td {
+	padding: 0.35rem 0.45rem;
+	border: 1px solid var(--line);
+	text-align: right;
+	white-space: nowrap;
+}
+.climate-table th[scope="row"] {
+	text-align: left;
+	font-weight: 600;
+}
+.climate-table thead th {
+	background: var(--accent-soft);
+	color: var(--ink);
+}
 .other-star {
 	display: flex;
 	flex-wrap: wrap;

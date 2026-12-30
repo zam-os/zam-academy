@@ -135,8 +135,8 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				"Wie begründest du eine passende Reiseform für eine Region anhand einer Karte?",
 				"Mit sichtbaren Merkmalen wie Küste, Höhe oder Stadtdichte.",
 				[
-					["Nach der Farbe des Kartenrahmens.", "Der Kartenrahmen hat nichts mit den Merkmalen des Raums zu tun."],
-					["Ohne Karte einfach Badeurlaub raten.", "Ohne Kartenmerkmale lässt sich keine Reiseform fachlich begründen."],
+					["Nach dem Buchungsweg der Reise.", "Ob pauschal oder individuell gebucht wird, steht nicht im Raummerkmal der Karte."],
+					["Nach dem Namen der Landeswährung.", "Währungen verraten keine Natur- oder Kulturmerkmale für Urlaubsformen."],
 				],
 				"Nenne konkrete *Kartenmerkmale* (Küste, Höhenlage, Nationalparks, Stadtgröße) und erkläre, welche Aktivitäten sie ermöglichen.",
 				"Worauf zeigst du auf der Karte, um deine Wahl zu belegen?",
@@ -158,8 +158,8 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				[
 					"Ein erreichbarer See zum Baden und Spazieren",
 					"Wälder und Wanderwege in der näheren Umgebung",
-					"Eine internationale Weltraumstation im Orbit",
-					"Ein entfernter Kontinent am anderen Ende der Erde",
+					"Ein ausländisches Fernziel in Übersee",
+					"Eine reine Industrie- oder Hafenanlage ohne Erholungsfläche",
 				],
 				[0, 1],
 				"Als *Erholungsräume* dienen neben Fernzielen auch *Seen, Wälder und Berge* in der eigenen Region!",
@@ -172,8 +172,8 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				"Ein kleiner Bergort möchte im Sommer mehr Wanderer gewinnen. Welche Kartenangaben solltest du neben Wanderwegen unbedingt prüfen?",
 				"Höhenunterschiede, ÖPNV und Schutzgebiete.",
 				[
-					["Nur Landesflagge und Vorwahl.", "Damit prüfst du weder Gelände noch Naturschutz oder Anreise."],
-					["Ausschließlich die Lage der nächsten Containerhäfen an der Nordsee.", "Nordseehäfen helfen bei der Sommerplanung im Bergort nicht."],
+					["Nur Landeswährung und Grenzen.", "Damit prüfst du weder Gelände noch Naturschutz oder Anreise."],
+					["Ausschließlich die Lage großer Güterhäfen und Autobahndreiecke im Nachbarland.", "Güterhäfen helfen bei der Planung verträglicher Sommerwege im Bergort nicht."],
 				],
 				"Eine gute Standortprüfung kombiniert *Relief* (Höhen), *Erreichbarkeit* (Haltestellen) und *Schutzflächen*!",
 			),
@@ -331,7 +331,7 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 						"Woran messen wir nach zwei Jahren, ob unsere Alternative wirklich erfolgreich ist?",
 						[
 							["Am Wasserverbrauch und daran, ob mehr Menschen ganzjährig Arbeit finden.", "Stark! So prüfst du ökologische UND ökonomische Wirkung messbar.", true],
-							["Daran, ob wir ein besonders buntes Werbeplakat drucken.", "Werbung ersetzt keinen messbaren Maßstab für Erfolg."],
+							["Daran, ob möglichst viele neue Parkplätze asphaltiert wurden.", "Mehr Parkfläche allein zeigt weder Ressourcenschutz noch dauerhafte Arbeitsplätze."],
 							["Erfolg im Tourismus lässt sich grundsätzlich nicht überprüfen.", "Wasserverbrauch, Gästezahlen und Arbeitsplätze sind klar messbar."],
 						],
 					],
@@ -351,7 +351,7 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				"Warum kann ein niedrigerer Wasserverbrauch pro Gast trotzdem zu einem höheren Gesamtverbrauch führen?",
 				"Wenn die Gästezahl gleichzeitig stark wächst.",
 				[
-					["Weil jeder Spar-Duschkopf heimlich Meerwasser in Trinkwasser verwandelt.", "Sparmaßnahmen senken den Einzelwert, nicht die Gästezahl."],
+					["Weil Sparmaßnahmen im Hotel grundsätzlich nur im Winterhalbjahr messbar wirken.", "Sparen senkt den Einzelwert ganzjährig – die Gästezahl entscheidet über die Summe."],
 					["Weil Touristen bei weniger Wasser pro Tag grundsätzlich länger in den Bergen bleiben.", "Es geht um das Produkt aus Verbrauch pro Gast und Gästezahl."],
 				],
 				"Steigt die *Zahl der Übernachtungen* stark an, kann der *Gesamtverbrauch* trotz Sparen pro Gast steigen!",
@@ -374,8 +374,8 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				[
 					"Ausreichend Wasser und Energie",
 					"Temperaturen, bei denen Wasser gefrieren kann",
-					"Heiße Wüstenluft über 30 °C",
-					"Weder Strom noch Wasserleitungen",
+					"Temperaturen deutlich über dem Gefrierpunkt",
+					"Betrieb ganz ohne Strom- und Wasseranschluss",
 				],
 				[0, 1],
 				"*Beschneiung* beansprucht *Wasser* und *Energie* – und gelingt nur bei geeigneten *Gefrierbedingungen*.",
@@ -398,7 +398,7 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				"Warum macht eine Wintersaison mit unzuverlässigem Schnee hohe Investitionen in neue Skilifte wirtschaftlich riskant?",
 				"Hohe Bau- und Betriebskosten stehen unsicheren Einnahmen bei kurzen Wintern gegenüber.",
 				[
-					["Weil Skilifte bei blauem Himmel sofort einstürzen.", "Es geht um fehlende Schneesicherheit und Auslastung, nicht um Sonnenschein."],
+					["Weil bestehende Bergbahnen im Sommer grundsätzlich niemals gewartet werden dürfen.", "Es geht um hohe Investitionskosten bei unsicherer Auslastung im Winter."],
 					["Weil Wanderer im Sommer grundsätzlich keine Bergbahnen betreten dürfen.", "Sommerbetrieb kann teils helfen, löst aber hohe reine Pisten- und Beschneiungskosten nicht automatisch."],
 				],
 				"Unsicherer Schnee trifft nicht nur die Natur, sondern erhöht auch das *ökonomische Risiko* für Betriebe und Gemeinden.",
@@ -526,7 +526,7 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 					["Halte bei der Reiseplanung fest, aus welcher Karte, welchem Luftbild oder Fahrplan deine Angaben stammen.", "Genau! So bleiben deine Zahlen jederzeit überprüfbar.", true],
 					["Die Luftlinie zwischen zwei Alpenorten ist immer genauso lang wie die Straße durch die Täler.", "Falsch: Kurven, Umwege und Relief machen die Fahrstrecke länger."],
 					["Für einen ehrlichen Zeitvergleich zählt die gesamte Tür-zu-Tür-Zeit inklusive Fußwegen und Umstiegen.", "Genau! Sonst fehlen wichtige Wege zum und vom Bahnhof.", true],
-					["Ein virtueller Globus taugt nur zum Spielen und kann keine Strecken messen.", "Falsch: Man kann damit Lage, Blickwinkel und Strecken prüfen."],
+					["Ein virtueller Globus zeigt nur geschätzte Fantasiekarten ohne Maßstab.", "Falsch: Man kann damit Lage, Blickwinkel und Strecken prüfen."],
 				],
 				"Top! Route, Quellen, Barrierefreiheit und Kriterien sitzen.",
 			),
@@ -554,7 +554,7 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				"Weil sich der Energiebedarf auf viele Fahrgäste verteilt.",
 				[
 					["Weil ein Zug grundsätzlich keinerlei Energie zum Fahren benötigt.", "Züge brauchen Energie (meist Strom), teilen sie aber auf viele Menschen."],
-					["Weil Autos auf Autobahnen grundsätzlich rückwärts fahren müssen.", "Entscheidend sind Auslastung, Antrieb und Strommix."],
+					["Weil Pkw grundsätzlich nur auf kurzen Ortsstrecken eingesetzt werden.", "Entscheidend sind Auslastung, Antrieb und Strommix, nicht die Ortsgrenze."],
 				],
 				"Viele Fahrgäste teilen sich den Energieverbrauch – konkret hängen Emissionen auch von *Strommix, Fahrzeug und Route* ab.",
 				"Auf wie viele Menschen verteilt sich der Energiebedarf bei Zug vs. fast leerem Pkw?",
@@ -565,7 +565,7 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				[
 					"Eine detaillierte Ortskarte",
 					"Ein Luftbild oder eine Realansicht",
-					"Ein historisches Märchenbuch",
+					"Ein veralteter Prospekt ohne Straßenplan",
 					"Eine reine Liste europäischer Währungen",
 				],
 				[0, 1],
@@ -579,8 +579,8 @@ export const TOURISM_LESSONS: StudioLesson[] = [
 				"Für eine Klassenfahrt stehen Bahn (1 Umstieg, 2 h 10 Min.) und Reisebus (direkt, 2 h 25 Min.) zur Wahl. Ein Schüler nutzt einen Rollstuhl. Was prüfst du ZUERST?",
 				"Aufzüge, stufenfreien Umstieg und Einstiegshilfen bei der Bahn sowie barrierefreien Zugang beim Bus.",
 				[
-					["Welches Fahrzeug die schönere Lackierung auf der Außenseite hat.", "Aussehen hilft niemandem beim sicheren Einsteigen."],
-					["Ob die Luftlinie zwischen Start und Ziel eine gerade Zahl in Kilometern ergibt.", "Die Luftlinie klärt keine Barrierefreiheit."],
+					["Welche Verbindung im Prospekt den niedrigsten Einzelpreis ohne Umstiege verspricht.", "Ein günstiger Preis hilft nicht, wenn ein Klassenmitglied nicht einsteigen kann."],
+					["Wie groß der Unterschied zwischen Luftlinie und Fahrstrecke in Prozent genau ist.", "Die Luftlinie klärt keine Barrierefreiheit."],
 				],
 				"Grundbedürfnisse wie *Barrierefreiheit* müssen zuerst gesichert sein, bevor Zeit, Kosten und Umwelt abgewogen werden!",
 			),

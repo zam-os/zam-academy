@@ -158,7 +158,7 @@ export const EUROPE_LESSONS: StudioLesson[] = [
 			type(
 				"p1",
 				"Welches Gebirge dient häufig als vereinbarte Orientierung für die Ostgrenze Europas?",
-				["Ural", "der Ural", "Uralgebirge"],
+				["Ural", "der Ural", "Uralgebirge", "das Uralgebirge", "Ural-Gebirge", "das Ural-Gebirge"],
 				"Der *Ural* (samt Uralfluss) wird häufig als vereinbarte Ostgrenze zwischen Europa und Asien genutzt.",
 				"Suche den Namen des langgezogenen Gebirges im Osten Russlands.",
 			),
@@ -542,7 +542,17 @@ export const EUROPE_LESSONS: StudioLesson[] = [
 			type(
 				"p1",
 				"Wie heißt das Abkommen, das regelmäßige Personenkontrollen an gemeinsamen europäischen Binnengrenzen abbaut?",
-				["Schengen", "Schengen-Abkommen", "Schengener Abkommen"],
+				[
+					"Schengen",
+					"Schengen-Abkommen",
+					"das Schengen-Abkommen",
+					"Schengen Abkommen",
+					"das Schengen Abkommen",
+					"Schengenabkommen",
+					"das Schengenabkommen",
+					"Schengener Abkommen",
+					"das Schengener Abkommen",
+				],
 				"Das *Schengen-Abkommen* regelt den weitgehenden Wegfall regelmäßiger Personenkontrollen an Binnengrenzen.",
 				"Der Name stammt von einem kleinen Ort in Luxemburg.",
 			),
@@ -588,7 +598,7 @@ export const EUROPE_LESSONS: StudioLesson[] = [
 				"Ohne klare Kriterien entscheiden verschiedene Gruppen unterschiedlich und die Balken werden unvergleichbar.",
 				[
 					["Weil Balkendiagramme grundsätzlich nur ganze Länder und keine Straßen zeigen dürfen.", "Balkendiagramme eignen sich sehr wohl für Straßenzählungen, wenn Kategorien klar sind."],
-					["Weil man sonst gar keine Farben für die einzelnen Balken auswählen könnte.", "Entscheidend sind eindeutige, vergleichbare Zählkriterien."],
+					["Weil man sonst die Werte nicht sinnvoll in einem Balkendiagramm ablesen könnte.", "Entscheidend sind eindeutige, vergleichbare Zählkriterien – nicht erst die Zeichnung."],
 				],
 				"Erst *klare Kategorien* (z. B. Partnerschaftsschild, Gastronomie, mehrsprachiger Hinweis) machen Zählungen nachvollziehbar und vergleichbar.",
 			),
@@ -689,7 +699,7 @@ export const EUROPE_LESSONS: StudioLesson[] = [
 						"Ich habe im Internet ein tolles Diagramm über Regen in Spanien gefunden – reicht es, das einfach auszudrucken?",
 						[
 							["Notiere unbedingt Ort, Urheber, Titel und Datum dazu, sonst ist es nicht prüfbar.", "Genau! Nur mit Ort und Quelle können andere deinen Befund prüfen.", true],
-							["Ja, Hauptsache die Farben passen gut zum Plakatrand.", "Schöne Farben ersetzen keine Quellenangabe."],
+							["Ja, wenn das Diagramm übersichtlich wirkt, genügt die eigene Beschreibung.", "Übersichtlichkeit ersetzt keine nachprüfbare Quellenangabe."],
 							["Schreib lieber keinen Ort dazu, dann wirkt es allgemeiner.", "Ohne Ortsbezug verliert ein geographisches Diagramm seine Aussagekraft."],
 						],
 					],
@@ -697,7 +707,7 @@ export const EUROPE_LESSONS: StudioLesson[] = [
 						"Auf zwei Karten liegen Hotels und bewässerte Felder an derselben Küste. Beweist das schon Wassermangel im Juli?",
 						[
 							["Es ist ein guter Hinweis – prüfe zusätzlich Monatsdaten zu Regen, Gästen und Bewässerung!", "Stark! So unterscheidest du Hinweis und Beleg.", true],
-							["Ja, zwei bunte Karten beweisen jede Ursache sofort ohne weitere Daten.", "Übereinstimmung auf Karten ist erst ein Hinweis, kein alleiniger Beweis."],
+							["Ja, wenn zwei Karten dieselbe Region zeigen, ist die Ursache sicher bewiesen.", "Räumliche Überschneidung auf Karten ist erst ein Hinweis, kein alleiniger Beweis."],
 							["Nein, Karten zeigen überhaupt nie räumliche Hinweise.", "Karten liefern sehr wohl wertvolle Hinweise, brauchen aber Ergänzung."],
 						],
 					],
@@ -711,7 +721,7 @@ export const EUROPE_LESSONS: StudioLesson[] = [
 				"Tippe die zwei UNVERZICHTBAREN Angaben für dein Länderplakat an.",
 				[
 					["Genauer Ort bzw. untersuchte Region", "Genau! Ohne Ortsangabe weiß niemand, worauf sich die Daten beziehen.", true],
-					["Lieblingsfarbe der Gestalterin", "Die Lieblingsfarbe hilft beim Prüfen nicht."],
+					["Persönliche Einschätzung ohne Beleg", "Eigene Vermutungen ersetzen keine nachprüfbaren Angaben."],
 					["Quelle mit Urheber, Titel und Datum", "Genau! Damit kann jeder nachschlagen, woher der Befund stammt.", true],
 					["Eine ungeprüfte Schätzung ohne Messwerte", "Vermutungen sind keine überprüfbaren Belege."],
 				],
@@ -752,7 +762,7 @@ export const EUROPE_LESSONS: StudioLesson[] = [
 				[
 					"Wo und in welchen Monaten braucht die Landwirtschaft an der Küste Bewässerung?",
 					"Wie verbinden Bahnstrecken und Häfen wichtige Industrieregionen des Landes?",
-					"Welche Farbe hat der beliebteste Schulranzen in meiner Klasse?",
+					"Welches Urlaubsziel fanden meine Mitschüler im letzten Sommer am schönsten?",
 					"Wie viele Seiten hat mein eigenes Geographieheft am Ende des Jahres?",
 				],
 				[0, 1],

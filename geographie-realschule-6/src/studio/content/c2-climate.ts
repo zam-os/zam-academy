@@ -141,7 +141,7 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 				"Tippe die zwei UNVERZICHTBAREN Angaben neben dem Messwert an.",
 				[
 					["Ort und feste Uhrzeit der Messung", "Genau! Nur gleiche Orte und Messzeiten sind vergleichbar.", true],
-					["Die Farbe der Jacke beim Ablesen", "Die Kleidung hat keinen Einfluss auf den Messwert."],
+					["Die genaue Größe des Messprotokoll-Hefts", "Das Papierformat beeinflusst keine Messwerte."],
 					["Messgröße mit passender Einheit (°C, mm)", "Genau! Eine Zahl ohne Einheit ist nicht eindeutig.", true],
 					["Ein geschätzter Wert vom Vortag ohne Messung", "Geschätzte Werte ersetzen keine echte Messung."],
 				],
@@ -168,7 +168,7 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 			type(
 				"p2",
 				"Im frei stehenden Regenmesser stehen nach 24 Stunden genau 8 mm Wasser. Wie viele Liter Regen sind das auf 1 m²?",
-				["8", "8 l", "8 Liter"],
+				["8", "8 l", "8 Liter", "8 l/m2"],
 				"1 mm Niederschlag entspricht genau 1 Liter auf 1 m² – bei 8 mm sind es also *8 l*.",
 				"Wie viele Liter pro Quadratmeter entsprechen 1 mm im Regenmesser?",
 			),
@@ -384,7 +384,7 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 				"Gelten beide Angaben für exakt denselben Talort oder für verschiedene Höhenlagen?",
 				[
 					["Welche der beiden Webseiten mehr Werbebanner anzeigt?", "Werbung ändert nichts an der meteorologischen Aussage."],
-					["Ob beide Berichte denselben Wochentag auf Englisch nennen?", "Sprache ist nebensächlich; entscheidend sind Ort, Höhe, Stunde und Stand."],
+					["Ob beide Berichte genau dasselbe Wolkensymbol für Schauer verwenden?", "Symbole variieren je nach Anbieter; entscheidend sind Ort, Höhe, Stunde und Stand."],
 				],
 				"Im Gebirge unterscheiden sich *Talort* und *Gipfellage* oft stark – ein fairer Vergleich prüft den exakten Ort und Zeitraum.",
 			),
@@ -413,9 +413,9 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 			to: "Mittelmeer",
 			label: "Übungs-Klimaprofil auswählen",
 			stops: [
-				"Binnenland (fiktiv): Jan −4 °C, Jul 22 °C → große Spanne von 26 °C, Sommerregen (606 mm/Jahr).",
+				"Binnenland (fiktiv): Jan −4 °C, Jul 22 °C → große Spanne von 26 °C, Sommerregen (608 mm/Jahr).",
 				"Atlantik (fiktiv): Jan 5 °C, Jul 18 °C → geringe Spanne von 13 °C, ganzjährig Regen (1 002 mm/Jahr).",
-				"Mittelmeer (fiktiv): Jan 9 °C, Jul 26 °C → Spanne 17 °C, trockener Sommer und regenreicher Winter!",
+				"Mittelmeer (fiktiv): Jan 9 °C, Jul 26 °C → Spanne 17 °C, trockener Sommer und regenreicher Winter (675 mm/Jahr)!",
 			],
 			goal: 2,
 		},
@@ -485,9 +485,9 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 				[0],
 				([p]) =>
 					[
-						"Binnenland: −4 °C bis 22 °C (Spanne 26 °C) · 606 mm.",
+						"Binnenland: −4 °C bis 22 °C (Spanne 26 °C) · 608 mm.",
 						"Atlantik: 5 °C bis 18 °C (Spanne 13 °C) · 1 002 mm.",
-						"Mittelmeer: 9 °C bis 26 °C (Spanne 17 °C) · Sommer trocken.",
+						"Mittelmeer: 9 °C bis 26 °C (Spanne 17 °C) · 675 mm (Sommer trocken).",
 					][p],
 				[
 					[
@@ -528,7 +528,7 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 				"Welche zwei Monatsgrößen zeigt ein typisches Klimadiagramm gemeinsam?",
 				"Mittlere Temperatur (°C) und mittlere Niederschlagssumme (mm).",
 				[
-					["Windrichtung in Himmelsrichtungen und Zahl der Flugzeuge.", "Flugzeuge und Windrichtung gehören nicht in ein Standard-Klimadiagramm."],
+					["Vorherrschende Windrichtung und mittlere Windstärke in km/h.", "Windwerte stehen nicht in einem Standard-Klimadiagramm."],
 					["Tageshöchstwert eines einzelnen Montags und Luftdruck in Pascal.", "Ein Klimadiagramm zeigt langjährige Monatsmittel, keine Einzelwerte."],
 				],
 				"Ein Klimadiagramm verknüpft die monatliche *Mitteltemperatur (°C)* mit der monatlichen *Niederschlagssumme (mm)*.",
@@ -564,10 +564,10 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 			),
 			bonusType(
 				"b2",
-				"In den drei Winter-/Frühlingsmonaten Jan, Feb und Mär des Binnenland-Profils fallen 30 mm, 35 mm und 40 mm Regen. Wie viele Millimeter sind das zusammen?",
-				["105", "105 mm", "105 Millimeter"],
-				"30 mm + 35 mm + 40 mm = *105 mm* Niederschlag in den ersten drei Monaten.",
-				"Addiere alle drei Monatswerte Schritt für Schritt: 30 + 35 + 40.",
+				"Ein Küstenort meldet im Winter 4 °C und im Sommer 22 °C; ein Binnenlandort meldet −5 °C und 21 °C. Um wie viele °C ist die Jahrestemperaturspanne im Binnenland größer?",
+				["8", "8 °C", "8 Grad"],
+				"Binnenland: 21 °C − (−5 °C) = *26 °C*; Küste: 22 °C − 4 °C = *18 °C*; Unterschied: 26 °C − 18 °C = *8 °C*!",
+				"Berechne erst für beide Orte den Abstand zwischen kältestem und wärmstem Monat – achte beim Binnenlandort auf das Minuszeichen.",
 			),
 		],
 		jobs: [
@@ -719,7 +719,12 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 			type(
 				"p1",
 				"Wie heißt die warme Meeresströmung, die zum milden Klima in Nordwesteuropa beiträgt?",
-				["Nordatlantikstrom", "der Nordatlantikstrom"],
+				[
+					"Nordatlantikstrom",
+					"der Nordatlantikstrom",
+					"Nordatlantik-Strom",
+					"der Nordatlantik-Strom",
+				],
 				"Der *Nordatlantikstrom* transportiert vergleichsweise warmes Wasser Richtung Nordwesteuropa.",
 				"Ihr Name nennt den nördlichen Teil des Ozeans westlich von Europa.",
 			),
@@ -728,7 +733,7 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 				"Warum haben viele Atlantikküsten kleinere jährliche Temperaturschwankungen als das Binnenland gleicher Breite?",
 				"Weil das Meer sich langsamer erwärmt und langsamer abkühlt als Land.",
 				[
-					["Weil über dem Atlantik die Sonne im Winter doppelt so lange scheint.", "Auf gleicher Breitenlage ist die Tageslänge gleich."],
+					["Weil die Sonnenstrahlung an Küsten im Winter steiler einfällt als im Binnenland.", "Auf derselben Breitenlage ist der Sonnenstand gleich."],
 					["Weil an Küsten keine Winde vom Meer ins Landesinnere wehen können.", "Gerade feuchte Westwinde tragen die mildere Luft an Land."],
 				],
 				"Wasser speichert Wärme länger als Land – daher mildert das *Meer* Winterkälte und Sommerhitze.",
@@ -740,7 +745,7 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 				[
 					"Steineichen begrenzen am Mittelmeer mit festen Blättern ihren Wasserverlust",
 					"Im Norden Skandinaviens geht Nadelwald wegen kurzer Wachstumszeit in offene Vegetation über",
-					"Im Hochgebirge wachsen tropische Palmen bis über die Schneegrenze",
+					"Im Hochgebirge verlängert sich mit zunehmender Höhe die Wachstumszeit der Bäume",
 					"Am Mittelmeer wächst wegen Dauerfrosts überhaupt keine Vegetation",
 				],
 				[0, 1],
@@ -920,7 +925,7 @@ export const CLIMATE_LESSONS: StudioLesson[] = [
 				"Welche Wirkung – und welche Grenze – hat eine rechtzeitige Hochwasserwarnung mit Straßensperrung?",
 				"Sie schützt Menschen vor Gefahr, verhindert aber keine Gebäudeschäden.",
 				[
-					["Sie stoppt den Flusspegel sofort, lässt Gebäude aber ohne Vorwarnung einstürzen.", "Eine Warnung senkt den Pegel nicht, sondern schützt Menschen."],
+					["Sie senkt den Flusspegel sofort, weil weniger Wasser ins Tal nachfließt.", "Eine Warnung verändert die Wassermenge im Fluss nicht, sondern schützt Menschen."],
 					["Sie schützt Häuser vollständig, hilft Autofahrern aber überhaupt nicht.", "Gerade Menschen im Verkehr und vor Ort werden durch Warnungen geschützt."],
 				],
 				"*Warnungen* und *Sperrungen* bringen Menschen rechtzeitig in Sicherheit, können bauliche Schäden allein aber nicht verhindern.",

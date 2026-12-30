@@ -35,7 +35,7 @@ export const europeMapScene: Picture = {
 		${geoPath([[9.5, 46.7], [7.6, 47.6], [8.2, 49.4], [4.4, 52]], EU, `stroke="${BLUE}" stroke-width="7" stroke-linecap="round"`)}
 		${geoPath([[58, 52], [59.3, 57], [59.5, 62], [63.5, 67]], EU, `stroke="${RED}" stroke-width="9" stroke-dasharray="14 8" stroke-linecap="round"`)}
 		${label(178, 52, "Atlantik", BLUE_SOFT, BLUE)}
-		${label(400, 354, "Tippe eine Kartenebene an!", PAPER, INK)}`,
+		${label(160, 354, "Mittelmeer", BLUE_SOFT, BLUE)}`,
 	)}
 	${when(
 		"1",
@@ -67,8 +67,8 @@ export const europeMapScene: Picture = {
 	${when(
 		"4",
 		`${geoPath([[58, 52], [59.3, 57], [59.5, 62], [63.5, 67]], EU, `stroke="${RED}" stroke-width="12" stroke-dasharray="14 8" stroke-linecap="round"`)}
-		${label(284, 186, "Europa (Westteil Eurasiens)", GREEN_SOFT, GREEN)}
-		${label(650, 108, "Ural (vereinbart)", RED_SOFT, RED)}
+		${label(196, 182, "Europa (Westen)", GREEN_SOFT, GREEN)}
+		${label(650, 102, "Ural (vereinbart)", RED_SOFT, RED)}
 		${label(400, 356, "Ostgrenze = Vereinbarung", RED_SOFT, RED)}`,
 	)}`,
 };
@@ -96,8 +96,7 @@ export const europeRegionsScene: Picture = {
 	)}
 	${when(
 		"0",
-		`${label(400, 50, "Teilräume nach Lage einteilen", BLUE_SOFT, BLUE)}
-		${label(400, 356, "Tippe einen Teilraum an!", PAPER, INK)}`,
+		`${label(400, 50, "Teilräume nach Lage einteilen", BLUE_SOFT, BLUE)}`,
 	)}
 	${when(
 		"1",

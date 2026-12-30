@@ -86,8 +86,8 @@ export const brennerProfileScene: Picture = {
 	${when(
 		"2",
 		`<path d="M110 292H690" fill="none" stroke="${GREEN}" stroke-width="14" stroke-linecap="round"/>
-		${label(400, 62, "Brenner-Basistunnel (flacher!)", GREEN_SOFT, GREEN)}
-		${label(400, 224, "Längere, schwerere Güterzüge", BLUE_SOFT, BLUE)}
+		${label(400, 62, "Basistunnel (im Bau · flacher)", GREEN_SOFT, GREEN)}
+		${label(400, 224, "Geplant: schwere Güterzüge", BLUE_SOFT, BLUE)}
 		${label(400, 358, "Flacher = leichtere Güterzüge", GREEN_SOFT, GREEN)}`,
 	)}
 	${when(

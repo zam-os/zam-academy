@@ -115,16 +115,17 @@ function climateBars(
 	accent: string,
 ): string {
 	// Shared axis scales across all 3 profiles for fair comparison!
-	// Temp: -10..30 °C mapped to y=288..112 (4.4 px per °C); Rain: 0..120 mm mapped to y=288..112 (1.46 px per mm)
-	const x0 = 128;
-	const step = 48;
-	const yBase = 288;
-	const tY = (t: number) => Math.round(yBase - ((t + 10) / 40) * 176);
-	const rH = (r: number) => Math.round((r / 120) * 176);
+	// Temp: -10..30 °C mapped to y=268..92 (4.4 px per °C); Rain: 0..120 mm mapped to y=268..92
+	const x0 = 144;
+	const step = 46;
+	const yTop = 92;
+	const yBase = 268;
+	const tY = (t: number) => Math.round(yBase - ((t + 10) / 40) * (yBase - yTop));
+	const rH = (r: number) => Math.round((r / 120) * (yBase - yTop));
 	const bars = rains
 		.map(
 			(r, i) =>
-				`<rect x="${x0 + i * step - 14}" y="${yBase - rH(r)}" width="28" height="${rH(r)}" rx="3" fill="#4fa4d8" opacity=".82"/>`,
+				`<rect x="${x0 + i * step - 13}" y="${yBase - rH(r)}" width="26" height="${rH(r)}" rx="3" fill="#4fa4d8" opacity=".82"/>`,
 		)
 		.join("");
 	const line = temps
@@ -133,25 +134,45 @@ function climateBars(
 	const dots = temps
 		.map(
 			(t, i) =>
-				`<circle cx="${x0 + i * step}" cy="${tY(t)}" r="5.5" fill="${RED}" stroke="${PAPER}" stroke-width="2"/>`,
+				`<circle cx="${x0 + i * step}" cy="${tY(t)}" r="5" fill="${RED}" stroke="${PAPER}" stroke-width="2"/>`,
 		)
 		.join("");
-	return `${box(28, 18, 744, 304, PAPER, 16, `stroke="${accent}" stroke-width="4"`)}
-		<path d="M96 112V288H704V112" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
-		<path d="M96 ${tY(0)}H704" stroke="#9aa8b8" stroke-width="3" stroke-dasharray="7 6"/>
+	const tick = (
+		x: number,
+		y: number,
+		value: string,
+		colour: string,
+		anchor: "start" | "middle" | "end" = "middle",
+	) =>
+		`<text x="${x}" y="${y}" font-size="36" font-weight="700" font-family="system-ui,sans-serif" text-anchor="${anchor}" fill="${colour}">${value}</text>`;
+	return `${box(14, 12, 772, 322, PAPER, 16, `stroke="${accent}" stroke-width="4"`)}
+		<path d="M114 ${yTop}H686M114 ${tY(10)}H686" stroke="#d5dee6" stroke-width="2"/>
+		<path d="M114 ${tY(0)}H686" stroke="#8c9cab" stroke-width="3" stroke-dasharray="7 6"/>
+		<path d="M114 ${yTop}V${yBase}H686V${yTop}" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
 		${bars}
 		<path d="${line}" fill="none" stroke="${RED}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 		${dots}
-		${label(122, 56, "°C", RED_SOFT, RED)}
-		${label(678, 56, "mm", BLUE_SOFT, BLUE)}
-		${label(400, 56, title, tint, accent)}
-		${label(400, 358, summary, PAPER, INK)}`;
+		${tick(104, 108, "30", RED, "end")}
+		${tick(104, 194, "10", RED, "end")}
+		${tick(104, 274, "−10", RED, "end")}
+		${tick(696, 108, "120", BLUE, "start")}
+		${tick(696, 194, "60", BLUE, "start")}
+		${tick(696, 274, "0", BLUE, "start")}
+		${tick(144, 316, "Jan", INK)}
+		${tick(282, 316, "Apr", INK)}
+		${tick(420, 316, "Jul", INK)}
+		${tick(558, 316, "Okt", INK)}
+		${tick(654, 316, "Dez", INK)}
+		${label(68, 46, "°C", RED_SOFT, RED)}
+		${label(732, 46, "mm", BLUE_SOFT, BLUE)}
+		${label(400, 46, title, tint, accent)}
+		${label(400, 366, summary, PAPER, INK)}`;
 }
 
 /** Lesson 7 (klimadiagramm): Shared-axis climate diagrams for Inland, Atlantic & Mediterranean profiles. */
 export const climateChartScene: Picture = {
 	label:
-		"Drei vergleichbare Klimadiagramme (Binnenland, Atlantik, Mittelmeer) mit gemeinsamer °C-Temperaturlinie und mm-Niederschlagsbalken",
+		"Drei vergleichbare Klimadiagramme (Binnenland, Atlantik, Mittelmeer) mit gemeinsamer °C-Temperaturlinie, mm-Niederschlagsbalken, Achsenwerten und Monaten",
 	art: `${deskBg("#e8f2f5", "#b79973")}
 	${when(
 		"0",
@@ -159,7 +180,7 @@ export const climateChartScene: Picture = {
 			[-4, -2, 3, 9, 15, 19, 22, 21, 16, 10, 4, -1],
 			[30, 35, 40, 43, 58, 75, 85, 70, 51, 42, 42, 37],
 			"Binnenland",
-			"−4 bis 22 °C · Spanne 26 °C",
+			"−4 bis 22 °C · 608 mm",
 			AMBER_SOFT,
 			AMBER,
 		),
@@ -170,7 +191,7 @@ export const climateChartScene: Picture = {
 			[5, 5, 7, 9, 12, 15, 18, 17, 15, 12, 8, 6],
 			[96, 80, 77, 65, 64, 64, 70, 79, 92, 108, 104, 103],
 			"Atlantik",
-			"5 bis 18 °C · Spanne 13 °C",
+			"5 bis 18 °C · 1 002 mm",
 			BLUE_SOFT,
 			BLUE,
 		),
@@ -181,7 +202,7 @@ export const climateChartScene: Picture = {
 			[9, 10, 12, 15, 18, 22, 26, 26, 23, 18, 13, 10],
 			[81, 72, 60, 50, 39, 20, 8, 13, 51, 90, 103, 88],
 			"Mittelmeer",
-			"9 bis 26 °C · Spanne 17 °C",
+			"9 bis 26 °C · 675 mm",
 			RED_SOFT,
 			RED,
 		),
@@ -209,8 +230,7 @@ export const climateZonesScene: Picture = {
 	${when(
 		"0",
 		`${geoPath([[-18, 48], [-10, 55], [0, 61], [10, 66]], EU, `stroke="${RED}" stroke-width="11" stroke-linecap="round"`)}
-		${label(226, 76, "Nordatlantikstrom", RED_SOFT, RED)}
-		${label(400, 358, "Tippe einen Klimaraum an!", PAPER, INK)}`,
+		${label(226, 76, "Nordatlantikstrom", RED_SOFT, RED)}`,
 	)}
 	${when(
 		"1",

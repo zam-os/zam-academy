@@ -132,8 +132,8 @@ export const CURRENT_LESSONS: StudioLesson[] = [
 				"Welche Angaben machen eine aktuelle Nachricht geographisch überprüfbar?",
 				"Ort, Datum, Urheber und prüfbare Belege.",
 				[
-					["Möglichst viele Ausrufezeichen und eine besonders bunte Schriftart.", "Aufmachung ersetzt weder Ort noch Datum noch Belege."],
-					["Dass die Nachricht völlig ohne Ortsnamen und ohne Datum auskommt.", "Ohne Ort und Datum lässt sich nichts auf einer Karte überprüfen."],
+					["Eine möglichst zugespitzte Überschrift ohne genannte Einzelquelle.", "Zuspitzung ersetzt weder Ort noch Datum noch nachprüfbare Belege."],
+					["Dass der Text eine persönliche Meinung ohne Kartenbezug wiedergibt.", "Ohne Ort, Datum und Belege lässt sich eine Meldung nicht überprüfen."],
 				],
 				"*Ort*, *Zeitpunkt*, *Urheber* und *überprüfbare Belege* (z. B. Karte mit Legende oder Messwerte) machen eine Nachricht prüfbar.",
 				"Was musst du wissen, um eine Meldung mit einer Karte abzugleichen?",
@@ -169,8 +169,8 @@ export const CURRENT_LESSONS: StudioLesson[] = [
 				"Welche der drei Fragen ist für eine aktuelle Überschwemmung die am besten geeignete geographische Leitfrage?",
 				"Welche Geländemerkmale begünstigten im Oktober 2026 Überflutungen an bestimmten Talstraßen auf Kreta?",
 				[
-					["Welcher Nachrichtensprecher trug beim Bericht die schönste Krawatte?", "Kleidung hat keinen räumlichen Bezug zum Ereignis."],
-					["Wie heißt das Wort „Regen“ rückwärts gelesen?", "Ein Wortspiel untersucht keinen geographischen Zusammenhang."],
+					["Wie viele Leserinnen und Leser den Online-Artikel am ersten Tag geteilt haben?", "Klick- und Teilzahlen untersuchen keinen räumlichen Zusammenhang."],
+					["Welche Schlagzeile fasst das Unwetter im Oktober am dramatischsten zusammen?", "Die Wortwahl einer Schlagzeile klärt keine räumliche Ursache oder Folge."],
 				],
 				"Die Leitfrage vereint *Ort* (Kreta, Talstraßen), *Zeitpunkt/Vorgang* (Starkregen Okt. 2026) und *räumlichen Zusammenhang* (Gelände)!",
 			),
@@ -308,8 +308,8 @@ export const CURRENT_LESSONS: StudioLesson[] = [
 						"Mein Kriterium für eine Sperrung ist",
 						[
 							["Schutz von Menschen", "Genau: Ein klares Kriterium macht dein Urteil prüfbar.", true],
-							["die Straßenfarbe", "Farbe ist kein Sicherheitskriterium."],
-							["der Ortsname", "Buchstaben helfen bei keinem Hochwasser-Urteil."],
+							["der erste Eindruck", "Ein unbenannter Eindruck ist kein nachvollziehbares Kriterium."],
+							["die Länge des Berichts", "Die Textlänge bewertet keine Schutzmaßnahme."],
 						],
 						".",
 					],
@@ -357,8 +357,8 @@ export const CURRENT_LESSONS: StudioLesson[] = [
 				"Warum beweist eine Straßensperrung nach Starkregen noch NICHT automatisch, dass die Straße überflutet war?",
 				"Weil Straßen auch vorsorglich gesperrt werden können.",
 				[
-					["Weil Straßensperrungen nur bei strahlendem Sonnenschein erlaubt sind.", "Gerade bei Unwetterwarnungen sperren Stellen Straßen oft vorsorglich."],
-					["Weil Wasser niemals über Straßen fließen kann.", "Überflutungen kommen vor – aber die Sperrung allein belegt sie noch nicht."],
+					["Weil Sperrungen erst nach dem vollständigen Ende des Regens verhängt werden.", "Gerade bei Unwetterwarnungen sperren Stellen Straßen oft schon vorsorglich."],
+					["Weil Talstraßen bei Starkregen grundsätzlich nicht überflutet werden können.", "Überflutungen kommen vor – aber die Sperrung allein belegt sie noch nicht."],
 				],
 				"Gesichert ist erst einmal nur die *Sperrung*; für eine Überflutung braucht es *Begründung, Zeit und unabhängige Belege*.",
 				"Aus welchem Grund sperren Behörden gefährdete Talstraßen oft schon früh?",
