@@ -1,38 +1,51 @@
-# Mathematik 6 Gymnasium
+# Mathematics 6 for Bavarian Gymnasium
 
-LehrplanPLUS Bayern, Gymnasium, Jahrgangsstufe 6: **47 Lektionen**, **141 ZAM-Karten**. Jeder Lernbereich hat einen eigenen Akzent und jede Lektion Erklärung, Beispiel, Merksatz, Schnellcheck, Labor mit drei Aufträgen und mindestens zwei Aufgabengeneratoren auf zwei Stufen.
+Nora and Tariq build a town along a river. Each of the 47 lessons adds a building and an entry in the learner’s illustrated atlas. The three districts follow the [official grade 6 curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik). All students follow the same route. The package has no track selector.
 
-| Lernbereich | Stunden | Erwartungen | Lektionen |
-| --- | --- | --- | --- |
-| LB 1 Rationale Zahlen | 68 | 19 | 27 |
-| LB 2 Flächeninhalt und Volumen | 24 | 9 | 12 |
-| LB 3 Prozentrechnung, Daten und Diagramme | 20 | 5 | 8 |
+| District | Subject | Hours | Competences | Lessons |
+| --- | --- | ---: | ---: | ---: |
+| Zahlenufer | Rational numbers | 68 | 19 | 27 |
+| Bauinsel | Area and volume | 24 | 9 | 12 |
+| Datenkai | Percentages, data and charts | 20 | 5 | 8 |
 
-Am Gymnasium gibt es in Jahrgangsstufe 6 keine Zweige. Darum gibt es hier keine Zweigauswahl, und die Atome der Zelle tragen keinen `track`.
+## How a lesson works
 
-Ein Abschluss verlangt Schnellcheck, alle drei Laboraufträge und je drei richtige Aufgaben auf **beiden** Stufen. Fortschritt bleibt lokal im Browser. Zeichnen, Messen, Recherche und das Präsentieren geschehen auf Papier oder im Unterricht; die App erläutert und überprüft die zugehörigen Begriffe und Rechnungen. Lehrervideos folgen in einem späteren Schritt.
+1. **Entdecken** changes a drawing twice. Each change reveals a mathematical relationship.
+2. **Verstehen** uses three short explanations and a rule. The original explanation, example and formulas remain available under *Alles noch einmal lesen*.
+3. **Werkstatt** offers three challenges with a live model. Drag a handle, use its arrow keys or adjust the controls beside the model.
+4. **Üben** starts with a quick check and three guided problems. Two voluntary transfer problems follow. Help on those appears after an incorrect answer.
+5. **Zeigen** invites the learner to write a short explanation, compare it with a sample and check two criteria. The app does not grade the text.
 
-## Lehrplan und Nachbarjahrgänge
+The three workshop challenges, the quick check and all three guided tasks complete a lesson. The bonus adds a third star. The original storage key is `mathe_gy6_academy_progress_v1`. Old links with `&level=` still open their lesson. The migration keeps old completions and distinguishes previous level 2 results from new bonus work. Drafts stay in this browser.
 
-Der aktuelle offizielle [Fachlehrplan M6](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik) wurde am 08.11.2026 direkt gelesen. [source.json](src/curriculum/source.json) hält Lernbereiche, Stunden und alle 33 Kompetenzerwartungen wortgleich fest, [coverage.json](coverage.json) ordnet sie den Lektionen zu.
+[Curriculum evidence and screenshots](../docs/mathematik-gymnasium-6-coverage.md) describe the classroom activities and grade boundaries. The [cell](cell.json) keeps 47 atoms and 141 items. The [approved mapping](replaces-de-by.json) and [public contract](tests/fixtures/public-contract.json) remain in force.
 
-Aus der Grundschule und aus Mathematik 5 am Gymnasium kommen das Rechteck, die Primfaktorzerlegung und das Rechnen mit ganzen Zahlen. Mathematik 7 wird nicht vorgezogen: keine Terme mit Variablen, keine binomischen Formeln, keine Achsenspiegelung, keine Winkelpaare, keine linearen Gleichungen, kein Zinseszins, kein Median und keine allgemeinen Prismen.
+## Local checks
 
-## Karten und alte Historien
+Use `npm ci` and `npm run dev` to start the app at [localhost on port 5225](http://localhost:5225/mathematik-gymnasium-6/). Run the following in the package directory.
 
-Eine Lektion hat ein Atom mit drei Karten in [cell.json](cell.json): zwei kurze Abrufe und eine Transferfrage mit Musterlösung. Alle Kennungen sind einmal erzeugte ULIDs und in [public-contract.json](tests/fixtures/public-contract.json) festgehalten.
-
-Zwei alte Zellen enthalten 16 Karten. Bytegleiche Schnappschüsse, Herkunftscommit und SHA-256 stehen in [replaces-de-by.json](replaces-de-by.json). Die Zuordnung hat sieben A-Karten, keine B-Karte und neun C-Karten, die aktiv bleiben. Thomas hat sie am 8. November 2026 freigegeben. Ab `2026.11.2` trägt jeder A-Nachfolger ein `replaces` auf seine alte Karte; `retired_items` gibt es nicht.
-
-## Lokal starten und prüfen
-
-```bash
-npm ci
-npm run dev        # http://localhost:5225/mathematik-gymnasium-6/
+```sh
 npx tsc --noEmit
 npm test
-npm run build      # eine Datei in dist/index.html
+npx vitest run tests/studio.test.ts --reporter=verbose --silent=false
+npm run build
 npm run package:zip
+npm run verify:release
+curl -fsSL --compressed -A 'Mozilla/5.0' https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik -o /tmp/mathematik-gy6.html
+LIVE=/tmp/mathematik-gy6.html npm run check:curriculum
+for part in play studio positions drag lessons measure
+do
+  BROWSER_QA_PART="$part" npm run verify:browser
+done
 ```
 
-Vom Wurzelordner aus prüft `node mathematik-gymnasium-6/scripts/validate-migration.mjs` die Historien in Wegwerf-Datenbanken; `ZAM_CORE` zeigt dabei auf das in CI festgelegte `zam-core`.
+Each browser run starts a fresh headless Chrome profile. For a comparison run `measure` again with `BROWSER_QA_BASELINE` pointing to a saved single-file build from before the upgrade.
+
+At the repository root, set `ZAM_CORE` to the file URL of `dist/index.js` from the version of zam-core pinned in CI.
+
+```sh
+node --test scripts/*.test.mjs
+node scripts/package-version.mjs check origin/main
+node scripts/validate-cells.mjs mathematik-gymnasium-6
+node mathematik-gymnasium-6/scripts/validate-migration.mjs
+```

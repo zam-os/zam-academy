@@ -1,7 +1,20 @@
-import type { ExerciseGenerator, FormulaEntry, Lesson, QuizQuestion } from "../model/types";
+import type {
+  ExerciseGenerator,
+  ExerciseTask,
+  FormulaEntry,
+  Lesson,
+  QuizQuestion,
+} from "../model/types";
+import { transfer } from "./bonus";
+import type { Rng } from "../exercises/rng";
 import { makeLesson } from "./builders";
 import { familyLab, type GoalSpec, type LabKind } from "./labs";
 
+/** A required problem. The lesson pairs it with its transfer problem below. */
+export interface Guided {
+  id: string;
+  make: (rng: Rng) => ExerciseTask;
+}
 export const F = (name: string, html: string, quantities: string): FormulaEntry => ({
   name,
   html,
@@ -24,6 +37,14 @@ export const Q = (
 export const ex = (body: string, example: string, merke: string): string =>
   `<p>${body}</p><div class="example">${example}</div><div class="merke"><strong>Merke:</strong> ${merke}</div>`;
 
+/** Compare the given numbers even when the question uses different wording. */
+const operands = (html: string) =>
+  html
+    .replace(/<\/span><span>/g, "/")
+    .replace(/<[^>]+>/g, " ")
+    .match(/−?\d+(?:,\d+)?/g)
+    ?.join("|");
+
 export function lesson(
   stage: number,
   step: number,
@@ -39,8 +60,9 @@ export function lesson(
   labTitle: string,
   intro: string,
   goals: GoalSpec[],
-  exercises: ExerciseGenerator[],
+  exercises: Guided[],
 ): Lesson {
+  const quizNumbers = operands(quiz.question);
   return makeLesson(stage, step, section, {
     id,
     title,
@@ -50,6 +72,19 @@ export function lesson(
     formulas,
     quiz,
     lab: familyLab(id, kind, labTitle, intro, goals),
-    exercises,
+    exercises: exercises.map(
+      ({ id, make }, index): ExerciseGenerator => ({
+        id,
+        make: (rng, variant) => {
+          if (variant !== 1) return transfer(kind, index, rng);
+          let task = make(rng);
+          if (!quizNumbers) return task;
+          // Draw from the same seed stream, so replaying the attempt stays deterministic.
+          for (let i = 0; i < 12 && operands(task.prompt) === quizNumbers; i++)
+            task = make(rng);
+          return task;
+        },
+      }),
+    ),
   });
 }

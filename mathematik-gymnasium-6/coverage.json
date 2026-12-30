@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-11-08",
+  "checked": "2026-12-30",
   "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik",
   "school_type": "gymnasium",
   "grade": 6,
@@ -186,8 +186,8 @@
         "vb-4-anteile",
         "vb-5-sachaufgaben"
       ],
-      "evidence": "Labore compare-anteil und tenth2-sach. Aufgaben anteil-von-anteil und sach-bruch-prozent. Skizze, Prüfung und Überschlag; die Recherche bleibt im Unterricht.",
-      "status": "implemented"
+      "evidence": "The comparison in compare-anteil and the changing quantities in tenth2-sach support sketches, estimation and checking a result. Learners research missing data and draw their own sketches in class.",
+      "status": "supported"
     },
     {
       "lb": 2,
@@ -224,8 +224,8 @@
       "lessons": [
         "fl-6-oberflaeche"
       ],
-      "evidence": "Labor box-oberflaeche. Aufgaben oberflaeche-quader und rechteck-im-netz. Netz und Präsentation bleiben im Unterricht, die Rechnung prüft die App.",
-      "status": "implemented"
+      "evidence": "The face pairs, box-oberflaeche and oberflaeche-quader support the calculation. Learners draw a net and present the reasoning to their class.",
+      "status": "supported"
     },
     {
       "lb": 2,
@@ -300,8 +300,8 @@
         "da-1-haeufigkeit",
         "da-2-diagramme"
       ],
-      "evidence": "Labore bars-haeufig und bars-diagramm. Aufgaben relativ-prozent, absolut-summe und mittelpunktswinkel. Ein Tabellenprogramm zeichnet später; die App bestimmt Anteil und Winkel.",
-      "status": "implemented"
+      "evidence": "The charts, bars-haeufig and bars-diagramm support reading counts and comparing shares. Learners make charts in a spreadsheet and discuss the choice of chart in class.",
+      "status": "supported"
     },
     {
       "lb": 3,
@@ -309,8 +309,8 @@
       "lessons": [
         "da-3-manipulation"
       ],
-      "evidence": "Labor bars-trick. Aufgaben achse-summe und anteil-trotz-bild. Eine Achse über null verändert den Eindruck, nicht die Daten.",
-      "status": "implemented"
+      "evidence": "In bars-trick and the guided tasks, learners compare the visible heights of cropped columns with the actual vote counts and percentage increase. Learners discuss claims and questions about the chart in class.",
+      "status": "supported"
     },
     {
       "lb": 3,
@@ -318,8 +318,9 @@
       "lessons": [
         "da-4-mittelwert"
       ],
-      "evidence": "Labor bars-mittel. Aufgaben mittelwert und mittel-und-anteil. Ein Tabellenprogramm kann den Mittelwert bilden; die Rechnung wird von Hand geprüft.",
-      "status": "implemented"
+      "evidence": "The model in bars-mittel and the mittelwert problems show how to balance counts and interpret the mean. Learners apply the spreadsheet function to their own data in class.",
+      "status": "supported"
     }
-  ]
+  ],
+  "curriculum_sha256": "88ec7b531a21acd10adcdaa10689a411bcf5ff4731551c35f874f2d7046ca100"
 }
