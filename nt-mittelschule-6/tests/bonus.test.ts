@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { findLesson, LESSONS } from "../src/curriculum";
 import type { Lesson } from "../src/model/types";
-import { optionsOf, solves } from "../src/studio/engine";
+import { optionsOf, shuffleIndices, solves } from "../src/studio/engine";
 import {
 	bonusTasks,
 	isBonus,
@@ -260,5 +260,82 @@ describe("independent recalculation of bonus calculations from wording", () => {
 				expect((task as TapTask).retry?.length ?? 0, key).toBeGreaterThan(15);
 				expect((task as TapTask).answers.length, key).toBeGreaterThanOrEqual(2);
 			}
+	});
+
+	it("shuffles tap segments so display slot 0 is not always right", () => {
+		const taps = [...ALL_REQUIRED, ...ALL_BONUS].filter(
+			(x): x is { key: string; task: TapTask } => x.task.kind === "tap",
+		);
+		expect(taps.length).toBeGreaterThanOrEqual(25);
+		const slotHits = [0, 0, 0, 0];
+		for (const { key, task } of taps) {
+			const [lessonId, taskId] = key.split("/");
+			const order = shuffleIndices(
+				`${lessonId}:${taskId}:tap`,
+				task.segments.length,
+			);
+			expect([...order].sort((a, b) => a - b)).toEqual(
+				task.segments.map((_, i) => i),
+			);
+			order.forEach((origIdx, displaySlot) => {
+				if (task.answers.includes(origIdx)) slotHits[displaySlot]++;
+			});
+		}
+		for (const pos of [0, 1, 2, 3])
+			expect(slotHits[pos], `tap display slot ${pos}`).toBeGreaterThanOrEqual(
+				Math.floor(taps.length * 0.25),
+			);
+		expect(slotHits[0], `slot 0 hits ${slotHits[0]}/${taps.length}`).toBeLessThanOrEqual(
+			Math.ceil(taps.length * 0.7),
+		);
+	});
+
+	it("accepts typed answers without a space before the unit and accepts x/× for magnification", () => {
+		const cases: [string, string[], string][] = [
+			["c6-forschen/b1", ["80s", "80 s", "80"], "79s"],
+			["c6-wasser-eigenschaften/p1", ["0°C", "0 °C", "0°c"], "1°C"],
+			["c6-wasseranomalie/p1", ["4°C", "4 °C", "4°c"], "0°C"],
+			["c6-molekuele/p2", ["4H", "4 H", "4"], "3H"],
+			["c6-wasserzerlegung/p2", ["24ml", "24 ml", "24"], "12ml"],
+			["c6-wasserzerlegung/b1", ["30ml", "30 ml", "30"], "15ml"],
+			[
+				"nt6-mikroskop-zelle/p3",
+				["400x", "400×", "400 x", "400 ×", "400fach", "400-fach"],
+				"50x",
+			],
+			[
+				"nt6-mikroskop-zelle/b1",
+				["10x", "10×", "10 x", "10 ×", "10fach", "10-fach"],
+				"40x",
+			],
+			["nt6-kraftmesser/b1", ["3,5N", "3.5N", "3,5 N", "3.5 N"], "7N"],
+			["nt6-arbeit-energie/b1", ["60J", "60 J", "60Nm", "60 Nm"], "15J"],
+			["nt6-hebel/b1", ["4N", "4 N", "4"], "36N"],
+			["nt6-kraftwandler/b1", ["20N", "20 N", "20"], "320N"],
+			["nt6-geschwindigkeit/p2", ["18km/h", "18 km/h", "18"], "5km/h"],
+			["nt6-geschwindigkeit/b1", ["100m", "100 m", "100"], "4m"],
+			["nt6-weg-zeit/p3", ["24m", "24 m", "24"], "11m"],
+			["nt6-weg-zeit/b2", ["6m/s", "6 m/s", "6"], "3m/s"],
+			["nt6-anhalteweg/b1", ["28m", "28 m", "28"], "16m"],
+		];
+		const byKey = new Map(
+			[...ALL_REQUIRED, ...ALL_BONUS].map((x) => [x.key, x.task]),
+		);
+		for (const [key, good, bad] of cases) {
+			const task = byKey.get(key);
+			expect(task?.kind, key).toBe("type");
+			if (!task) continue;
+			for (const val of good) expect(solves(task, val), `${key}: ${val}`).toBe(true);
+			expect(solves(task, bad), `${key} bad: ${bad}`).toBe(false);
+		}
+	});
+
+	it("keeps tips without a task diagram free of invisible-picture or step references", () => {
+		const forbidden =
+			/im bild|aus dem bild|entdeckerbild|verstehen-stück|schritt\s*\d|ansicht\s*\d|chips|hubmodell|balken-modell|bodenlupe|waldbild|kondom-bild|körper-bild|schema|bildsymbol|blickfeld|unserem\s+\w*bild/i;
+		for (const { key, task } of ALL_REQUIRED) {
+			if (!task.diagram && task.tip)
+				expect(task.tip, key).not.toMatch(forbidden);
+		}
 	});
 });

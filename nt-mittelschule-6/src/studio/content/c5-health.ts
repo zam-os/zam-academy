@@ -164,7 +164,7 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Nur sehr wenige Menschen erleben die Pubertät.", "Jeder Mensch durchläuft diese Entwicklungsphase, aber im eigenen Tempo."],
 				],
 				"Die Pubertät verläuft *individuell* – sowohl der Beginn als auch das Tempo unterscheiden sich.",
-				"Vergleiche die verschieden hohen Balken im Körper-Bild.",
+				"Überlege: Beginnen Wachstum und Veränderungen bei allen Gleichaltrigen exakt gleichzeitig?",
 			),
 			tap(
 				"p3",
@@ -183,23 +183,23 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 		bonus: [
 			bonusChoice(
 				"b1",
-				"In einer fiktiven Sportgruppe sagt jemand: „Wenn ich nach dem Training mein T-Shirt anlasse und kräftig Deo sprühe, ist das genauso hygienisch wie Duschen und Wechseln.“ Wie beurteilst du das?",
-				"Falsch: Schweiß bleibt; Deo überdeckt nur kurz Geruch.",
+				"Nach dem Sport trocknet ein verschwitztes T-Shirt im Spind rasch wieder. Warum reicht bloßes Auslüften auf Dauer nicht aus?",
+				"Schweißreste bleiben im Stoff und fördern Geruch und Hautreizungen.",
 				[
-					["Das stimmt, solange das Deo besonders frisch riecht.", "Geruch überdecken ersetzt keine Reinigung von Haut und Kleidung."],
-					["Das stimmt, weil Jugendliche erst ab 18 Jahren schwitzen.", "Gerade in der Pubertät nimmt die Schweißbildung oft zu."],
+					["Weil getrockneter Schweiß jeden Baumwollstoff nach einem Tag auflöst.", "Stoff löst sich nicht auf, aber Schweißrückstände und Geruch bleiben darin."],
+					["Weil Jugendliche in der Pubertät nach dem Sport gar nicht schwitzen.", "Gerade in der Pubertät nimmt die Schweißbildung oft deutlich zu."],
 				],
-				"Erst *Waschen* und *frische Kleidung* entfernen Schweiß und beugen Hautreizungen und Geruch vor.",
+				"Erst *Waschen* und *frische Kleidung* entfernen Schweißreste wirklich statt nur kurz zu lüften.",
 			),
 			bonusChoice(
 				"b2",
-				"Warum ist es wichtig, im Unterricht nur allgemeine oder fiktive Beispiele zur Pubertät zu besprechen?",
-				"So werden Privatsphäre und persönliche Grenzen aller geschützt.",
+				"Zwei gleichaltrige 12-Jährige sind unterschiedlich groß und haben verschieden starke Hautunreinheiten. Welche fachliche Einschätzung stimmt?",
+				"Beides ist normal, weil die Pubertät individuell unterschiedlich verläuft.",
 				[
-					["Weil allgemeine Beispiele bedeuten, dass es körperliche Veränderungen gar nicht gibt.", "Die Veränderungen sind real, aber Privatsphäre bleibt geschützt."],
-					["Weil Hygiene nur für erfundene Figuren gilt.", "Hygiene ist im echten Alltag wichtig – niemand muss aber Persönliches über den eigenen Körper preisgeben."],
+					["Wer mit 12 kleiner ist, entwickelt sich sicher krankhaft und braucht sofort Medikamente.", "Unterschiedliches Wachstumstempo ist in der Pubertät völlig normal."],
+					["Hautunreinheiten zeigen immer mangelnde Sauberkeit, nicht hormonelle Veränderungen.", "In der Pubertät verändert sich die Haut durch Hormone; Pflege hilft, aber Pickel heißen nicht fehlende Sauberkeit."],
 				],
-				"Sachliches Lernen mit allgemeinen Beispielen respektiert *Privatsphäre* und *persönliche Grenzen*.",
+				"Die Pubertät beginnt und verläuft *individuell* – Vergleiche oder Abwertungen passen fachlich nicht.",
 			),
 		],
 		jobs: [
@@ -336,7 +336,7 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Sie filtern Urin direkt aus dem Blut wie die Nieren.", "Hoden bilden Samenzellen und gehören nicht zum Ausscheiden von Urin."],
 				],
 				"In den beiden *Hoden* entstehen die männlichen Keimzellen (*Samenzellen*).",
-				"Schau auf das untere Organ im männlichen Schema.",
+				"Überlege: Welches männliche Organ liegt im Hodensack und bildet Samenzellen?",
 			),
 			choice(
 				"p2",
@@ -528,7 +528,7 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Die Eizelle teilt sich bereits, bevor überhaupt eine Samenzelle eintrifft.", "Bei der Befruchtung vereinen sich die Zellkerne von Ei- und Samenzelle."],
 				],
 				"Bei der *Befruchtung* vereinigen sich die *Zellkerne* (und damit die Erbinformation) von Ei- und Samenzelle.",
-				"Was passiert in Schritt 2 des Bildes im Inneren der Eizelle?",
+				"Überlege: Was vereinigt sich bei der Befruchtung im Inneren der Eizelle?",
 			),
 			choice(
 				"p2",
@@ -539,7 +539,7 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Befruchtung in der Blase; Einnistung im Samenleiter.", "Blase und Samenleiter sind dafür nicht zuständig."],
 				],
 				"Die *Befruchtung* erfolgt meist im *Eileiter*, die spätere *Einnistung* in der *Gebärmutterschleimhaut*.",
-				"Schau auf Anfang und Ende des Weges im Bild.",
+				"Überlege: Wo treffen Ei- und Samenzelle meist aufeinander, und wo nistet sich der Keim später ein?",
 			),
 			choice(
 				"p3",
@@ -550,19 +550,19 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Nichts, sie teilt sich erst nach der Geburt.", "Die Zellteilungen beginnen schon kurz nach der Befruchtung."],
 				],
 				"Durch wiederholte *Zellteilungen* entsteht unterwegs ein *mehrzelliger früher Entwicklungsstand*.",
-				"Zähle die Zellen in Schritt 3 des Bildes!",
+				"Überlege: Bleibt es unterwegs bei einer einzigen Zelle oder entstehen durch Teilungen viele?",
 			),
 		],
 		bonus: [
 			bonusChoice(
 				"b1",
-				"Warum ist es biologisch ungenau, „Befruchtung“ und „Einnistung“ als ein und dasselbe Ereignis zu bezeichnen?",
-				"Sie finden an verschiedenen Orten und zu verschiedenen Zeitpunkten statt, getrennt durch erste Zellteilungen.",
+				"Warum entsteht direkt nach der Verschmelzung der Zellkerne im Eileiter nicht sofort ein fertiges Baby?",
+				"Die befruchtete Zelle teilt sich unterwegs erst mehrfach zum Mehrzeller und nistet sich später ein.",
 				[
-					["Weil die Einnistung in der Gebärmutter immer Wochen vor der Befruchtung stattfindet.", "Die Befruchtung liegt immer vor den Zellteilungen und der Einnistung."],
-					["Weil bei der Befruchtung gar keine Erbinformation aus Zellkernen zusammenkommt.", "Genau das geschieht bei der Befruchtung."],
+					["Weil die Samenzelle erst monatelang im Eierstock ruht.", "Die Zellteilungen beginnen schon bald nach der Befruchtung im Eileiter."],
+					["Weil Befruchtung, Einnistung und Organbildung am selben Tag ablaufen.", "Zwischen Befruchtung, Einnistung und Organentwicklung vergehen Tage bis Monate."],
 				],
-				"*Befruchtung* (meist Eileiter), *Zellteilungen* (Weg) und *Einnistung* (Gebärmutterschleimhaut) sind getrennte Schritte.",
+				"Nach der *Befruchtung* folgen frühe *Zellteilungen* unterwegs, die spätere *Einnistung* und schrittweise Entwicklung.",
 			),
 			bonusTap(
 				"b2",
@@ -734,7 +734,7 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Vollständiges Fernhalten jedes einzelnen Schadstoffs bei direkter Blutvermischung.", "Blutkreisläufe bleiben getrennt, und nicht jeder Schadstoff wird aufgehalten."],
 				],
 				"*Plazenta* und *Nabelschnur* liefern *Sauerstoff und Nährstoffe* und führen *Abfallstoffe* ab.",
-				"Schau auf die beiden Pfeile (hin und zurück) in Bild 3.",
+				"Überlege: Welche lebenswichtigen Stoffe gelangen zum Kind und was wird wieder abgeführt?",
 			),
 			choice(
 				"p2",
@@ -745,7 +745,7 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Alle Organe bilden sich erst nach der Geburt.", "Organanlage, Wachstum und Reifung geschehen bereits vor der Geburt."],
 				],
 				"In der vorgeburtlichen Entwicklung durchläuft das Kind *Organanlage*, *Wachstum* und *Reifung*.",
-				"Was stand in Schritt 1 und 2 unseres Entdeckerbildes?",
+				"Überlege: Ist ein Embryo schon ein winziger fertiger Mensch, oder bilden sich Organe erst nach und nach?",
 			),
 			choice(
 				"p3",
@@ -756,7 +756,7 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Weil die Blutkreisläufe nur dann getrennt sind, wenn man gar nichts isst.", "Die Blutkreisläufe sind normalerweise getrennt, trotzdem lassen sich bestimmte Schadstoffe nicht abhalten."],
 				],
 				"Da die Plazenta *keine lückenlose Barriere* ist, können bestimmte *schädigende Stoffe* das ungeborene Kind erreichen.",
-				"Welche Grenze der Plazenta zeigt der rote Balken im Bild?",
+				"Überlege: Kann die Plazenta absolut alle schädigenden Stoffe sicher fernhalten?",
 			),
 		],
 		bonus: [
@@ -945,7 +945,7 @@ export const HEALTH_LESSONS: StudioLesson[] = [
 					["Es löst bereits befruchtete Zellen erst Wochen später wieder auf.", "Das Kondom verhindert als Barriere, dass Samenzellen die Eizelle erreichen."],
 				],
 				"Das *Kondom* wirkt als *mechanische Barriere* und verringert zugleich Infektionsrisiken.",
-				"Schau auf das Schutzschild-Symbol im Kondom-Bild.",
+				"Überlege: Welche Methode hält Samenzellen mechanisch zurück und senkt zugleich Infektionsrisiken?",
 			),
 			choice(
 				"p2",

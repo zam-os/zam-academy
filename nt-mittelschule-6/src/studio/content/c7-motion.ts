@@ -163,7 +163,7 @@ export const MOTION_LESSONS: StudioLesson[] = [
 					["Weg und Zeit miteinander multiplizieren und durch 100 teilen.", "Für v teilst du einfach den Weg s durch die Zeit t."],
 				],
 				"Bei gleichförmiger Bewegung gilt *v = s : t* (Weg durch Zeit).",
-				"Schau auf die Formel unter der Messstrecke.",
+				"Überlege: Durch welche Größe teilst du den zurückgelegten Weg s für die Geschwindigkeit v?",
 			),
 			type(
 				"p2",
@@ -352,7 +352,7 @@ export const MOTION_LESSONS: StudioLesson[] = [
 					["Einen dauerhaften Stillstand ohne jede Bewegung.", "Stillstand wäre waagerecht."],
 				],
 				"Eine *schräge Gerade* zeigt gleiche Wegzuwächse in gleichen Zeiten – also *gleichförmige Bewegung*.",
-				"Prüfe das Beispiel 3 m/s im ersten Bild.",
+				"Überlege: Bei gleichförmiger Bewegung wächst der Weg in gleichen Zeitabschnitten immer gleich stark.",
 			),
 			choice(
 				"p2",
@@ -535,7 +535,7 @@ export const MOTION_LESSONS: StudioLesson[] = [
 					["Aus Geschwindigkeit geteilt durch die Masse des Gepäcks.", "Der Anhalteweg ist die Summe aus Reaktionsweg und Bremsweg."],
 				],
 				"*Anhalteweg = Reaktionsweg + Bremsweg*.",
-				"Schau auf die gelbe und die rote Balkenhälfte im Bild.",
+				"Überlege: Aus welchen zwei Teilwegen setzt sich der gesamte Anhalteweg zusammen?",
 			),
 			choice(
 				"p2",
@@ -557,7 +557,7 @@ export const MOTION_LESSONS: StudioLesson[] = [
 					["Weil Autos in Wirklichkeit immer sofort nach 1 m stehen.", "Echte Fahrzeuge brauchen je nach Tempo und Untergrund viele Meter."],
 				],
 				"*Reaktionszeit* und *Bremsbedingungen* (Nässe, Laub, Müdigkeit) können vom Idealmodell abweichen.",
-				"Was stand in Schritt 4 unseres Balken-Modells?",
+				"Überlege: Welche äußeren Einflüsse können Reaktions- und Bremsweg im echten Verkehr deutlich verlängern?",
 			),
 		],
 		bonus: [
@@ -922,7 +922,7 @@ export const MOTION_LESSONS: StudioLesson[] = [
 					["Weil parkende Autos den Anhalteweg automatisch verdreifachen, selbst im Stand.", "Die Gefahr entsteht durch überraschendes Auftauchen aus dem verdeckten Bereich."],
 				],
 				"In *verdeckten Bereichen* können Menschen oder Fahrzeuge sein, die du noch nicht siehst.",
-				"Was siehst du zwischen den beiden geparkten Autos im Bild gerade NICHT?",
+				"Überlege: Was schränkt die Sicht zwischen geparkten Autos an einer Ausfahrt besonders ein?",
 			),
 			choice(
 				"p2",

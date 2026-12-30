@@ -357,7 +357,7 @@ export const METHODS_LESSONS: StudioLesson[] = [
 					["Ein geprüftes Lebensmittel für die Pause.", "Gefahrstoffsymbole warnen vor Risiken, sie kennzeichnen keine Lebensmittel."],
 				],
 				"Die rote Raute mit Flamme warnt vor *entzündbaren Stoffen*; die genauen Hinweise stehen auf dem Etikett.",
-				"Schau auf das Bildsymbol in der Raute: Eine Flamme weist auf Brandgefahr hin.",
+				"Überlege: Woran erinnert das Flammen-Warnzeichen auf einer Chemikalienflasche?",
 			),
 			choice(
 				"p2",

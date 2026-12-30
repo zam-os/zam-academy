@@ -13,7 +13,13 @@ import {
 	updateDraft,
 	writingKey,
 } from "../storage/progress";
-import { optionsOf, type RoundState, solves, startRound } from "./engine";
+import {
+	optionsOf,
+	type RoundState,
+	shuffleIndices,
+	solves,
+	startRound,
+} from "./engine";
 import { exhibitCard } from "./exhibits";
 import { type Mood, NAMES, portrait, type Who } from "./people";
 import { narrow, plain, praise, rich, segmentClass } from "./rich";
@@ -568,7 +574,16 @@ class LessonApp {
 						`<button type="button" class="answer" data-answer="${esc(o)}">${rich(o)}</button>`,
 				)
 				.join("")}</div>`;
-		return `<div class="sheet text${task.retry ? " bonus-options" : ""}">${task.segments.map((s, i) => `<button type="button" class="${segmentClass(s)}" data-segment="${i}" aria-pressed="false">${rich(s)}</button>`).join(" ")}</div>${task.answers.length > 1 ? '<div class="center"><button type="button" class="button secondary" id="check">Prüfen</button></div>' : ""}`;
+		const order = shuffleIndices(
+			`${this.lesson.id}:${task.id}:tap`,
+			task.segments.length,
+		);
+		return `<div class="sheet text${task.retry ? " bonus-options" : ""}">${order
+			.map((i) => {
+				const s = task.segments[i];
+				return `<button type="button" class="${segmentClass(s)}" data-segment="${i}" aria-pressed="false">${rich(s)}</button>`;
+			})
+			.join(" ")}</div>${task.answers.length > 1 ? '<div class="center"><button type="button" class="button secondary" id="check">Prüfen</button></div>' : ""}`;
 	}
 	private row(tasks: PracticeTask[], solved: boolean[]): string {
 		const firstBonus = requiredTasks(this.lesson).length;

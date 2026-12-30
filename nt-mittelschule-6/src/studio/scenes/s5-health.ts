@@ -94,22 +94,22 @@ export const organsScene: Picture = {
 	${when(
 		"2",
 		`<!-- Neutral front-view schematic: male reproductive organs (scrotum & two testes below penis root) -->
-		<ellipse cx="280" cy="96" rx="44" ry="26" fill="#d6ebfa" stroke="${BLUE}" stroke-width="5"/>
-		<ellipse cx="280" cy="144" rx="26" ry="15" fill="#bfd9f0" stroke="${BLUE}" stroke-width="5"/>
-		<path d="M254 274C202 254 202 142 254 144M306 274C358 254 358 142 306 144" fill="none" stroke="${TEAL}" stroke-width="7"/>
-		<path d="M242 246C236 298 254 326 280 326C306 326 324 298 318 246" fill="#f5e3e8" stroke="${PLUM}" stroke-width="5"/>
-		<ellipse cx="260" cy="286" rx="15" ry="22" fill="#d989a4" stroke="${PLUM}" stroke-width="4"/>
-		<ellipse cx="300" cy="286" rx="15" ry="22" fill="#d989a4" stroke="${PLUM}" stroke-width="4"/>
-		<rect x="262" y="160" width="36" height="92" rx="16" fill="#f0d7dd" stroke="${PLUM}" stroke-width="5"/>
-		<path d="M280 122V250" stroke="${BLUE}" stroke-width="7" stroke-linecap="round"/>
-		${arrow(182, 92, 232, 94, BLUE, 6)}${arrow(212, 184, 218, 184, TEAL, 6)}
-		${arrow(176, 286, 240, 286, PLUM, 6)}${arrow(524, 144, 312, 144, BLUE, 6)}
-		${arrow(464, 224, 304, 220, PLUM, 6)}
+		<ellipse cx="332" cy="96" rx="44" ry="26" fill="#d6ebfa" stroke="${BLUE}" stroke-width="5"/>
+		<ellipse cx="332" cy="144" rx="26" ry="15" fill="#bfd9f0" stroke="${BLUE}" stroke-width="5"/>
+		<path d="M306 274C254 254 254 142 306 144M358 274C410 254 410 142 358 144" fill="none" stroke="${TEAL}" stroke-width="7"/>
+		<path d="M294 246C288 298 306 326 332 326C358 326 376 298 370 246" fill="#f5e3e8" stroke="${PLUM}" stroke-width="5"/>
+		<ellipse cx="312" cy="286" rx="15" ry="22" fill="#d989a4" stroke="${PLUM}" stroke-width="4"/>
+		<ellipse cx="352" cy="286" rx="15" ry="22" fill="#d989a4" stroke="${PLUM}" stroke-width="4"/>
+		<rect x="314" y="160" width="36" height="92" rx="16" fill="#f0d7dd" stroke="${PLUM}" stroke-width="5"/>
+		<path d="M332 122V250" stroke="${BLUE}" stroke-width="7" stroke-linecap="round"/>
+		${arrow(182, 92, 282, 94, BLUE, 6)}${arrow(228, 184, 260, 184, TEAL, 6)}
+		${arrow(184, 286, 290, 286, PLUM, 6)}${arrow(544, 144, 364, 144, BLUE, 6)}
+		${arrow(478, 224, 356, 220, PLUM, 6)}
 		${label(112, 90, "Blase", BLUE_SOFT, BLUE)}
-		${label(112, 184, "Samenleiter", TEAL_SOFT, TEAL)}
+		${label(118, 184, "Samenleiter", TEAL_SOFT, TEAL)}
 		${label(112, 286, "Hoden", PLUM_SOFT, PLUM)}
-		${label(624, 144, "Prostata", BLUE_SOFT, BLUE)}
-		${label(624, 224, "Penis · Harnröhre", PAPER, INK)}
+		${label(636, 144, "Prostata", BLUE_SOFT, BLUE)}
+		${label(632, 224, "Penis · Harnröhre", PAPER, INK)}
 		${label(400, 358, "Hoden im Hodensack → Samenzellen", PAPER, INK)}`,
 	)}
 	${when(
@@ -198,14 +198,14 @@ export const pregnancyScene: Picture = {
 	)}
 	${when(
 		"2",
-		`${box(36, 114, 210, 178, "#f5ccd9", 18, `stroke="${PLUM}" stroke-width="6"`)}
-		<path d="M246 202C304 176 356 234 420 202" fill="none" stroke="#e088a8" stroke-width="22" stroke-linecap="round"/>
-		${box(420, 114, 344, 178, BLUE_SOFT, 18, `stroke="${BLUE}" stroke-width="6"`)}
-		${arrow(264, 162, 404, 162, GREEN, 8)}${arrow(404, 244, 264, 244, AMBER, 8)}
-		${label(141, 166, "Plazenta", PAPER, PLUM)}
-		${label(141, 238, "getrennt", PAPER, INK)}
-		${label(592, 166, "Nabelschnur", PAPER, BLUE)}
-		${label(592, 238, "O₂ · Nährst. ↔ Abfall", PAPER, INK)}
+		`${box(26, 114, 198, 178, "#f5ccd9", 18, `stroke="${PLUM}" stroke-width="6"`)}
+		<path d="M224 202C276 176 314 234 362 202" fill="none" stroke="#e088a8" stroke-width="22" stroke-linecap="round"/>
+		${box(362, 114, 412, 178, BLUE_SOFT, 18, `stroke="${BLUE}" stroke-width="6"`)}
+		${arrow(238, 162, 348, 162, GREEN, 8)}${arrow(348, 244, 238, 244, AMBER, 8)}
+		${label(125, 166, "Plazenta", PAPER, PLUM)}
+		${label(125, 238, "getrennt", PAPER, INK)}
+		${label(568, 166, "Nabelschnur", PAPER, BLUE)}
+		${label(568, 238, "Stoffaustausch", PAPER, INK)}
 		${label(400, 50, "Versorgung · keine Schutzmauer!", RED_SOFT, RED)}
 		${label(400, 358, "Schadstoffe können durchkommen", RED_SOFT, RED)}`,
 	)}

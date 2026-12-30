@@ -14,6 +14,7 @@ import {
 	placeCard,
 	type RoundState,
 	roundDone,
+	shuffleIndices,
 	type SpotState,
 	type TalkState,
 	tapTarget,
@@ -141,7 +142,14 @@ function drawMark(host: RoundHost, round: MarkRound, state: MarkState): void {
 		const on = state.marked.includes(i);
 		return `<button type="button" class="${segmentClass(text, on)}" data-segment="${i}" ${on ? `aria-label="Gefunden: ${esc(plain(text.trim()))}"` : ""}>${rich(text.trim())}</button>`;
 	};
-	const inside = round.segments.map((_, i) => button(i)).join(" ");
+	const order =
+		round.layout === "notes"
+			? shuffleIndices(
+					`${round.title}:${round.segments[0]?.text ?? ""}`,
+					round.segments.length,
+				)
+			: round.segments.map((_, i) => i);
+	const inside = order.map((i) => button(i)).join(" ");
 	body.innerHTML = `<div class="sheet ${round.layout}">${inside}</div><p class="tally" aria-hidden="true">${Array.from({ length: round.need }, (_, i) => `<i class="${i < state.marked.length ? "on" : ""}"></i>`).join("")}</p>`;
 	for (const segment of all(body, "[data-segment]"))
 		segment.addEventListener("click", () => {

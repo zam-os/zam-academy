@@ -11,6 +11,7 @@ import {
 	placeCard,
 	type RoundState,
 	roundDone,
+	shuffleIndices,
 	startRound,
 	tapTarget,
 } from "../src/studio/engine";
@@ -197,6 +198,30 @@ describe("workshop rounds", () => {
 						expect(r.targets.map((t) => t.id)).toContain(call.target);
 			}
 		}
+	});
+
+	it("shuffles notes mark rounds so target positions vary across rounds", () => {
+		const marks = STUDIO_LESSONS.flatMap((s) =>
+			s.rounds.filter(
+				(r): r is Extract<Round, { kind: "mark" }> =>
+					r.kind === "mark" && r.layout === "notes",
+			),
+		);
+		expect(marks.length).toBeGreaterThanOrEqual(8);
+		const patterns = new Set<string>();
+		let firstRight = 0;
+		for (const r of marks) {
+			const order = shuffleIndices(
+				`${r.title}:${r.segments[0]?.text ?? ""}`,
+				r.segments.length,
+			);
+			const pat = order.map((i) => (r.segments[i].target ? "R" : "W")).join("");
+			patterns.add(pat);
+			if (r.segments[order[0]].target) firstRight++;
+		}
+		expect(patterns.size).toBeGreaterThanOrEqual(3);
+		expect(firstRight).toBeGreaterThanOrEqual(2);
+		expect(firstRight).toBeLessThanOrEqual(marks.length - 2);
 	});
 });
 

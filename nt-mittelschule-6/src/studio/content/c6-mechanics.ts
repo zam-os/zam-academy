@@ -183,7 +183,7 @@ export const MECHANICS_LESSONS: StudioLesson[] = [
 					["Aus Kilogramm automatisch Liter machen und die Temperatur verdoppeln.", "Kräfte ändern keine Einheitenarten, sondern Bewegung oder Form."],
 				],
 				"Eine Kraft kann eine *Bewegung ändern* (Tempo oder Richtung) oder einen *Körper verformen*.",
-				"Schau noch einmal auf die beiden ersten Chips in Schritt 2.",
+				"Überlege: Was unterscheidet den physikalischen Kraftbegriff in Newton von bloßer Muskelstärke oder Körpermasse?",
 			),
 			choice(
 				"p3",
@@ -546,7 +546,7 @@ export const MECHANICS_LESSONS: StudioLesson[] = [
 					["Ausschließlich von der Farbe und Form des gehobenen Kartons.", "Entscheidend sind allein Kraft und Weg in Kraftrichtung."],
 				],
 				"Mechanische Arbeit hängt von *Kraft* und *Weg* entlang ihrer Wirkung ab (*W = F · s*).",
-				"Schau auf die beiden Regler in unserem Hubmodell.",
+				"Überlege: Welche zwei physikalischen Größen zusammen ergeben mechanische Arbeit (W = F · s)?",
 			),
 			choice(
 				"p2",
@@ -732,7 +732,7 @@ export const MECHANICS_LESSONS: StudioLesson[] = [
 					["Die nötige Kraft bleibt immer genau gleich groß wie die Lastkraft.", "Nur bei gleich langem Kraft- und Lastarm sind beide Kräfte gleich."],
 				],
 				"Bei festem Lastarm gilt ideal: *Je länger der Kraftarm, desto kleiner die nötige Kraft*.",
-				"Schau auf die Kraftwerte bei 20 cm, 40 cm und 60 cm.",
+				"Überlege: Brauchst du am längeren Kraftarm mehr oder weniger Kraft als am kurzen?",
 			),
 			choice(
 				"p2",
@@ -947,7 +947,7 @@ export const MECHANICS_LESSONS: StudioLesson[] = [
 					["Sie verkürzt die Seillänge auf die Hälfte der Hubhöhe.", "Ziehweg und Hubhöhe sind bei der festen Rolle gleich."],
 				],
 				"Eine einzelne *feste Rolle* ändert die *Richtung der Zugkraft*.",
-				"Schau auf den gelben Pfeil in Ansicht 4 (Feste Rolle).",
+				"Überlege: Spart eine einzelne feste Rolle Kraft, oder ändert sie nur die Zugrichtung?",
 			),
 			choice(
 				"p3",
@@ -1142,7 +1142,7 @@ export const MECHANICS_LESSONS: StudioLesson[] = [
 					["Immer dasselbe Werkzeug für jede beliebige Aufgabe benutzen.", "Unpassendes Werkzeug erhöht Kraftaufwand und Unfallgefahr."],
 				],
 				"*Passung zur Aufgabe*, *sicherer Zustand* und *sachgerechte Handhabung* bestimmen eine gute Wahl.",
-				"Schau auf die drei Begriffe in Verstehen-Stück 1.",
+				"Überlege: Auf welche drei Prüfpunkte achtest du, bevor du ein Werkzeug auswählst?",
 			),
 			choice(
 				"p2",

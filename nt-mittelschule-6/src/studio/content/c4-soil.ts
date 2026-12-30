@@ -177,7 +177,7 @@ export const SOIL_LESSONS: StudioLesson[] = [
 					["Fische, Wasserkraftwerke und Regenwolken.", "Das sind keine drei ökologischen Gruppen des Wald-Stoffkreislaufs."],
 				],
 				"*Erzeuger* (Pflanzen), *Verbraucher* (Tiere) und *Zersetzer* bilden den Stoffkreislauf.",
-				"Denke an die drei Kästchen in unserem Waldbild.",
+				"Überlege: Welche drei großen Gruppen arbeiten im Wald zusammen (bauen auf, fressen, bauen ab)?",
 			),
 			tap(
 				"p3",
@@ -372,7 +372,7 @@ export const SOIL_LESSONS: StudioLesson[] = [
 					["Ja, Licht wird direkt zu festem Holz.", "Ausgangsstoffe sind Wasser und Kohlenstoffdioxid; Licht liefert die Energie."],
 				],
 				"*Licht* ist kein Stoff, sondern die *Energiezufuhr* für die Fotosynthese.",
-				"Steht Licht im Bild als Stoff-Box oder als Energie-Pfeil?",
+				"Überlege: Ist Licht ein wägbarer Stoff oder liefert es die Energie für die Umwandlung?",
 			),
 			choice(
 				"p2",
@@ -383,7 +383,7 @@ export const SOIL_LESSONS: StudioLesson[] = [
 					["Mineralstoffe und trockene Bodenkrümel.", "Mineralstoffe stammen aus dem Boden; schau rechts vom Pfeil auf die beiden neu gebildeten Produkte."],
 				],
 				"Rechts vom Pfeil entstehen *Traubenzucker* und *Sauerstoff*.",
-				"Schau auf die rechte Seite der vereinfachten Wortgleichung!",
+				"Überlege: Welche zwei Stoffe entstehen bei der Fotosynthese als Produkte?",
 			),
 			tap(
 				"p3",
@@ -569,7 +569,7 @@ export const SOIL_LESSONS: StudioLesson[] = [
 					["Sieben Beinpaare – Krebstiere.", "Sieben Beinpaare kennzeichnen die Landassel."],
 				],
 				"Der *Regenwurm* hat einen *geringelten Körper ohne Beine* und gehört zu den *Ringelwürmern*.",
-				"Schau auf das linke Tier unter der Bodenlupe.",
+				"Überlege: Welches bekannte Bodentier hat einen weichen, geringelten Körper ganz ohne Beine?",
 			),
 			choice(
 				"p2",
@@ -785,7 +785,7 @@ export const SOIL_LESSONS: StudioLesson[] = [
 				],
 				[0, 1],
 				"Offene, bepflanzte Flächen erhalten *Lebensraum* und ermöglichen die *Aufnahme und Speicherung von Wasser*.",
-				"Welche zwei Vorteile hatte der offene Boden im Entdeckerbild?",
+				"Überlege: Was leistet unversiegelter, lockerer Boden bei starkem Regen und für Kleintiere?",
 			),
 		],
 		bonus: [

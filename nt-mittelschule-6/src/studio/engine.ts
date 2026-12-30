@@ -218,3 +218,21 @@ export function optionsOf(
 	const offset = seed % options.length;
 	return [...options.slice(offset), ...options.slice(0, offset)];
 }
+
+/**
+ * Deterministic Fisher-Yates index permutation so multi-select tap tasks and
+ * workshop mark rounds never put the right items in a predictable slot.
+ */
+export function shuffleIndices(id: string, length: number): number[] {
+	const out = Array.from({ length }, (_, i) => i);
+	let seed = 2166136261;
+	for (const character of id)
+		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
+	for (let i = length - 1; i > 0; i--) {
+		seed = Math.imul(seed ^ (seed >>> 15), 2246822507) >>> 0;
+		seed = (seed ^ (seed >>> 13)) >>> 0;
+		const j = seed % (i + 1);
+		[out[i], out[j]] = [out[j], out[i]];
+	}
+	return out;
+}

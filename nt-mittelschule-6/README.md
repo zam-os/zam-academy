@@ -65,9 +65,11 @@ deletes all drafts as well. Storage restrictions fall back to session-only mode.
 
 All 38 lesson ids, 38 atom ULIDs and 114 item ULIDs/slugs are frozen and pinned
 by `tests/fixtures/public-contract.json`. `cell.json` (version `2026.11.2`),
-`coverage.json`, `source-checks.json` and `replaces-de-by.json` (empty
-proposal-only mapping with `approved: null`) remain unchanged. Cards live only
-in `cell.json` and link to their lesson under `/nt-mittelschule-6/`.
+`source-checks.json` and `replaces-de-by.json` (empty proposal-only mapping with
+`approved: null`) remain unchanged; `coverage.json` keeps all 40 verbatim
+expectations and status counts (26 implemented, 14 supported) with `evidence`
+updated for v0.1. Cards live only in `cell.json` and link to their lesson under
+`/nt-mittelschule-6/`.
 
 ## Publication and verification
 

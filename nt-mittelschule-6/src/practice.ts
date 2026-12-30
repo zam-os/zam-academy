@@ -21,7 +21,13 @@ export const normalise = (value: string): string =>
 		.replace(/[’‘]/g, "'")
 		.replace(/[−–]/g, "-")
 		.replace(/(\d)\.(\d)/g, "$1,$2")
-		.replace(/(\d)\s+(%|°c|kg|g|ml|l|cm|m|m²|km\/h|m\/s|min|s|n|j|nm)\b/gi, "$1 $2")
+		.replace(/×/g, "x")
+		.replace(/°\s*c(?=$|[\s.,;!?])/gi, "°c")
+		.replace(/(\d)\s*-?\s*fach(?=$|[\s.,;!?])/gi, "$1 fach")
+		.replace(
+			/(\d)\s*(km\/h|m\/s|m²|°c|%|kg|ml|cm|mm|min|nm|g|l|m|s|n|j|x|h|meter|milliliter|sekunden|newton|joule|atome|beine|grad)(?=$|[\s.,;!?])/gi,
+			"$1 $2",
+		)
 		.trim()
 		.toLocaleLowerCase("de")
 		.replace(/\s+/g, " ")

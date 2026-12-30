@@ -158,7 +158,7 @@ export const AQUATIC_LESSONS: StudioLesson[] = [
 					["Du nimmst automatisch den Namen der seltensten Art aus dem Buch.", "Eine Bestimmung folgt systematisch den beobachteten Merkmalen."],
 				],
 				"Du vergleichst *mehrere sichtbare Merkmale* (z. B. Beine, Schwanzfäden, Körperbau) mithilfe einer Bestimmungshilfe.",
-				"Worauf hast du beim Unterscheiden der drei Larven im Bild geachtet?",
+				"Denke an Körpermerkmale wie Schwanzfäden und Beinzahl – und ob ein einzelnes Tier ausreicht.",
 			),
 			choice(
 				"p2",
@@ -356,7 +356,7 @@ export const AQUATIC_LESSONS: StudioLesson[] = [
 					["Kiemen, Schwimmblase und Flossen.", "Das sind Körperteile eines Fisches, keine Bestandteile einer Zelle."],
 				],
 				"Zum Grundbauplan gehören *Zellmembran*, *Zellplasma* und *Zellkern*.",
-				"Schau noch einmal auf die drei Begriffe unter dem Blickfeld.",
+				"Überlege: Welche drei Grundbestandteile gehören zu jeder tierischen und pflanzlichen Zelle?",
 			),
 			choice(
 				"p2",
@@ -721,7 +721,7 @@ export const AQUATIC_LESSONS: StudioLesson[] = [
 					["Nur bei Pflanzen, weil Algen gleichzeitig Raubfische fressen.", "Algen sind Produzenten und fressen keine Fische."],
 				],
 				"Ja! Ein *Jungfisch* frisst z. B. Kleinkrebse und wird selbst von Raubfischen gefressen.",
-				"Schau im Bild auf die Pfeile links und rechts vom Jungfisch.",
+				"Überlege: Wer wird vom Jungfisch gefressen und wer frisst den Jungfisch?",
 			),
 			choice(
 				"p2",
@@ -732,7 +732,7 @@ export const AQUATIC_LESSONS: StudioLesson[] = [
 					["Jede Wind- und Temperaturmessung am See.", "Ein Nahrungsnetz zeigt ausgewählte Fressbeziehungen."],
 				],
 				"Ein *Nahrungsnetz* verknüpft *mehrere miteinander verbundene Nahrungsbeziehungen*.",
-				"Was kam im Bild beim Wechsel von Kette zu Netz hinzu?",
+				"Überlege: Was unterscheidet ein verzweigtes Netz von einer einfachen linearen Kette?",
 			),
 			choice(
 				"p3",
@@ -743,7 +743,7 @@ export const AQUATIC_LESSONS: StudioLesson[] = [
 					["Sie beweist, dass im Gewässer niemals andere Arten vorkommen.", "Es ist nur ein Ausschnitt, keine vollständige Artenliste."],
 				],
 				"Jedes Modell wählt *bestimmte Beziehungen* aus und lässt viele weitere Einflüsse weg.",
-				"Vergleiche die vier Kästchen im Bild mit einem echten See!",
+				"Überlege: Welche Faktoren aus einem echten See fehlen in einer stark vereinfachten Darstellung?",
 			),
 		],
 		bonus: [
@@ -946,7 +946,7 @@ export const AQUATIC_LESSONS: StudioLesson[] = [
 					["Sie ersetzen jede weitere Prüfung auf eingeleitete Schadstoffe.", "Gute Struktur allein schließt Schadstoffbelastungen nicht aus."],
 				],
 				"*Strukturreiche Teilräume* bieten Jungfischen, Larven und Pflanzen passende Lebensbedingungen.",
-				"Vergleiche Betonkanal und naturnahes Ufer im Bild.",
+				"Vergleiche ein begradigtes Betonufer mit einem vielfältig bewachsenen, naturnahen Ufer.",
 			),
 			tap(
 				"p3",

@@ -616,9 +616,10 @@ async function qa() {
 					);
 					const rightCls = await evaluate(`(() => {
 						const want = new Set(${JSON.stringify(rightIdxs)});
-						document.querySelectorAll('.segment').forEach((b, idx) => {
+						document.querySelectorAll('.segment').forEach((b) => {
 							const on = b.getAttribute('aria-pressed') === 'true';
-							if (on !== want.has(idx)) b.click();
+							const seg = Number(b.dataset.segment);
+							if (on !== want.has(seg)) b.click();
 						});
 						document.querySelector('#check').click();
 						return document.querySelector('#say')?.className ?? '';

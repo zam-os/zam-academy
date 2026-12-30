@@ -191,9 +191,11 @@ accessible under „Alles noch einmal lesen“.
 
 Curriculum coverage and published contracts remain unchanged:
 
-- `coverage.json` (40 verbatim expectations: 26 implemented, 14 supported),
-  `source-checks.json`, `cell.json` (38 atoms, 114 recall items, pinned ULIDs),
-  `replaces-de-by.json` (`approved: null`), and all 38 lesson ids are untouched.
+- `coverage.json` preserves all 40 verbatim expectations (26 implemented, 14
+  supported) and snapshot hashes, with its `evidence` texts updated to reflect
+  the v0.1 mandatory workshop/practice structure; `source-checks.json`,
+  `cell.json` (38 atoms, 114 recall items, pinned ULIDs), `replaces-de-by.json`
+  (`approved: null`), and all 38 lesson ids are untouched.
 - Automated studio tests verify that every one of the 114 ZAM recall cards'
   key facts remains visible in the upgraded five-step lesson content, and that
   legacy `v0.0` progress, `chemie_ms6_academy_progress_v1` migration, reset

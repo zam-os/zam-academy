@@ -562,7 +562,7 @@ export const WATER_B_LESSONS: StudioLesson[] = [
 					["Reine Kälte aus einem Eiswürfelbecher.", "Kälte gefriert Wasser nur zu Eis."],
 				],
 				"Die Wasserzerlegung erfolgt durch *elektrische Energie*.",
-				"Woran waren die beiden Rohre im Bild angeschlossen?",
+				"Überlege: Welche Energiequelle spaltet Wasser bei der Elektrolyse in zwei neue Gase?",
 			),
 			type(
 				"p2",
@@ -959,7 +959,7 @@ export const WATER_B_LESSONS: StudioLesson[] = [
 					["Starke Sonnenwärme bläst trockene Luft durch die Staumauer.", "Im Wasserkraftwerk treibt strömendes Wasser die Turbine an."],
 				],
 				"Fließendes Wasser treibt die *Turbine* an; sie überträgt ihre Drehbewegung als *mechanische Energie* weiter.",
-				"Was trifft im Bild direkt aus dem Fallrohr auf das Schaufelrad?",
+				"Überlege: Was treibt die Turbine im Wasserkraftwerk direkt an?",
 			),
 			choice(
 				"p2",
@@ -983,7 +983,7 @@ export const WATER_B_LESSONS: StudioLesson[] = [
 				],
 				[0, 1],
 				"Erst *Lageenergie*, dann *Bewegungsenergie* – erst danach folgen Turbine und elektrische Energie.",
-				"Schau auf Schritt 1 und Schritt 2 der Kette im Bild.",
+				"Überlege: Welche Energieform hat hoch gestautes Wasser – und wohin wandelt sie sich beim Herabfallen?",
 			),
 		],
 		bonus: [

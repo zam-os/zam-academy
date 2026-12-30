@@ -159,7 +159,7 @@ export const WATER_A_LESSONS: StudioLesson[] = [
 					["Nur Kühlmittel in großen Kraftwerken.", "Das nennt nur eine technische Nutzung, nicht die drei Hauptaufgaben."],
 				],
 				"Wasser dient als *Lebensraum*, *Lebensmittel* und *Transportmittel*.",
-				"Denke an Fisch, Trinkglas und Schiff aus dem Bild.",
+				"Denke an drei verschiedene Rollen: Wo leben Tiere, was trinkst du und was bewegt Schiffe oder Stoffe?",
 			),
 			choice(
 				"p2",
@@ -189,13 +189,13 @@ export const WATER_A_LESSONS: StudioLesson[] = [
 		bonus: [
 			bonusChoice(
 				"b1",
-				"Nach starkem Regen wird ein Bach trüb, zwei Tage später ist er wieder glasklar. Darfst du ihn jetzt bedenkenlos trinken?",
-				"Nein, unsichtbare Keime und Stoffe bleiben möglich.",
+				"Ein Fluss führt im trockenen Sommer extrem wenig, sehr warmes Wasser. Warum trifft das Tiere, Pflanzen UND die Schifffahrt zugleich?",
+				"Wasser fehlt zugleich als Lebensraum, für die Versorgung und als Transportweg.",
 				[
-					["Ja, denn sobald der Sand abgesunken ist, ist das Wasser keimfrei.", "Absinkender Sand entfernt weder gelöste Stoffe noch Krankheitserreger."],
-					["Ja, wenn das Wasser kühl schmeckt und nicht unangenehm riecht.", "Auch farb- und geruchlose Verunreinigungen können gesundheitsschädlich sein."],
+					["Nur Fische brauchen Flusswasser; Pflanzen und Schiffe sind vom Pegelstand unabhängig.", "Auch Uferpflanzen, Landwirtschaft und Schiffe hängen direkt vom Wasserstand ab."],
+					["Niedrigwasser bremst höchstens Schiffe, schadet aber keinen Lebewesen im Fluss.", "Wenig und sehr warmes Wasser belastet auch Fische und Kleintiere stark."],
 				],
-				"Klares Aussehen schließt weder gelöste Verunreinigungen noch Krankheitserreger aus.",
+				"Wasser erfüllt mehrere Aufgaben zugleich: *Lebensraum*, *Versorgung* und *Transportweg*.",
 			),
 			bonusTap(
 				"b2",
@@ -403,16 +403,16 @@ export const WATER_A_LESSONS: StudioLesson[] = [
 			),
 			bonusTap(
 				"b2",
-				"Tippe beide Angaben an, die zusammen in einen sauberen Wassersteckbrief gehören.",
+				"Tippe beide Aussagen an, die für einen vollständigen Wassersteckbrief fachlich stimmen.",
 				[
-					"Siedepunkt ≈ 100 °C bei normalem Luftdruck",
-					"Füllmenge genau 250 ml im Schulbecher",
-					"Schmelzpunkt ≈ 0 °C bei normalem Luftdruck",
-					"steht im dritten Schrank links",
+					"Reines Wasser ist bei 20 °C und normalem Luftdruck flüssig",
+					"Wasser im 250-ml-Glas hat andere Stoffeigenschaften als im Eimer",
+					"Reines Wasser ist farblos, geruchlos und geschmacklos",
+					"Siedepunkt gilt unabhängig vom Luftdruck immer exakt gleich",
 				],
 				[0, 2],
-				"Schmelz- und Siedepunkt samt Druckbedingung sind echte Stoffeigenschaften; Menge und Schrankort sind es nicht.",
-				"Suche die zwei Angaben, die für jede Portion reines Wasser bei normalem Luftdruck gelten.",
+				"Zustand bei genannter Temperatur/Druck sowie Farb-, Geruchs- und Geschmacklosigkeit sind echte Stoffeigenschaften; Gefäßgröße nicht, und der Siedepunkt hängt vom Luftdruck ab.",
+				"Suche die zwei echten, von der Gefäßgröße unabhängigen Eigenschaften von reinem Wasser.",
 			),
 		],
 		jobs: [
@@ -592,7 +592,7 @@ export const WATER_A_LESSONS: StudioLesson[] = [
 					["Sand mit reinem Wasser nach kurzem Umrühren.", "Sand löst sich nicht und macht Wasser nicht gut leitfähig."],
 				],
 				"*Kochsalzlösung* leitet deutlich besser als reine Zuckerlösung oder reines Wasser.",
-				"Welche der vier Proben im Entdeckerbild ließ die Lampe aufleuchten?",
+				"Überlege: Welcher der Stoffe löst sich in Wasser und ermöglicht elektrischen Stromfluss?",
 			),
 			tap(
 				"p3",
@@ -605,7 +605,7 @@ export const WATER_A_LESSONS: StudioLesson[] = [
 				],
 				[0, 2],
 				"Sowohl *reines Wasser* als auch *Zuckerlösung* sind klar und leiten kaum; Kochsalz würde gut leiten, Sand wäre trüb.",
-				"Welche zwei Proben sind klar UND lassen die Lampe aus?",
+				"Welche zwei Flüssigkeiten sind klar und leiten elektrischen Strom kaum?",
 			),
 		],
 		bonus: [
@@ -621,13 +621,13 @@ export const WATER_A_LESSONS: StudioLesson[] = [
 			),
 			bonusChoice(
 				"b2",
-				"Eine klare Flüssigkeit leitet im Versuch kaum Strom. Darf ein Protokoll daraus schließen: „Die Probe ist garantiert rein“?",
-				"Nein, es könnte etwa Zucker gelöst sein.",
+				"Leitungswasser ist genauso klar wie destilliertes Wasser, leitet elektrischen Strom aber deutlich besser. Welche Erklärung passt?",
+				"Im Leitungswasser sind geringe Mengen Salze (Mineralstoffe) unsichtbar gelöst.",
 				[
-					["Ja, denn jeder gelöste Stoff würde das Wasser sofort trüb oder leitfähig machen.", "Zucker verursacht weder Trübung noch gute Leitfähigkeit."],
-					["Ja, wenn das Gefäß vorher mit einem sauberen Tuch getrocknet wurde.", "Ein sauberes Glas schließt gelöste Stoffe wie Zucker in der Probe nicht aus."],
+					["Leitungswasser enthält winzige Sandkörner, die den Strom zwischen den Elektroden tragen.", "Sand löst sich nicht und macht Wasser nicht leitfähig."],
+					["Nur gefärbte oder trübe Flüssigkeiten können elektrischen Strom gut leiten.", "Auch völlig klare Salzlösungen leiten elektrischen Strom gut."],
 				],
-				"Auch *gelöster Zucker* kann enthalten sein, ohne Trübung oder gute Leitfähigkeit zu verursachen.",
+				"Gelöste *Mineralstoffe (Salze)* bleiben unsichtbar, verbessern aber die *Leitfähigkeit* von Wasser.",
 			),
 		],
 		jobs: [
@@ -812,7 +812,7 @@ export const WATER_A_LESSONS: StudioLesson[] = [
 				],
 				[0, 2],
 				"Spülmittel verringert die Oberflächenspannung: Tropfen laufen breit und vorher getragene Körper sinken ein.",
-				"Was passiert im Bild unmittelbar nach dem Spülmitteltropfen?",
+				"Überlege: Wie verändert Spülmittel die straffe Wasseroberfläche?",
 			),
 		],
 		bonus: [
@@ -977,7 +977,7 @@ export const WATER_A_LESSONS: StudioLesson[] = [
 					["Sie kleben als schwerer Tropfen am Boden.", "Gasteilchen verteilen sich frei im ganzen verfügbaren Raum."],
 				],
 				"Im *gasförmigen* Zustand liegen die Wasserteilchen weit auseinander und bewegen sich frei.",
-				"Schau noch einmal auf 110 °C im Teilchenmodell.",
+				"Überlege: Wie bewegen sich Wasserteilchen oberhalb des Siedepunkts bei 110 °C?",
 			),
 			choice(
 				"p2",

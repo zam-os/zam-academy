@@ -60,15 +60,17 @@ export const inquiryScene: Picture = {
 	)}
 	${when(
 		"chart",
-		`${box(92, 26, 616, 336, PAPER, 16, 'stroke="#7e94a4" stroke-width="4"')}
-		<path d="M180 78V292H648" fill="none" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>
-		<path d="M180 120H630M180 185H630M180 250H630" stroke="#d9e2ea" stroke-width="3"/>
-		<path d="M260 120L420 185L580 250" fill="none" stroke="${TEAL}" stroke-width="8" stroke-linecap="round"/>
-		<g fill="${TEAL}"><circle cx="260" cy="120" r="12"/><circle cx="420" cy="185" r="12"/><circle cx="580" cy="250" r="12"/></g>
-		${label(248, 70, "Lösezeit (s)", TEAL_SOFT, TEAL)}
-		${label(524, 332, "Temperatur (°C)", BLUE_SOFT, BLUE)}
-		${label(280, 166, "20 °C: 120 s", PAPER, INK)}
-		${label(564, 210, "60 °C: 40 s", PAPER, INK)}`,
+		`${box(44, 18, 712, 354, PAPER, 16, 'stroke="#7e94a4" stroke-width="4"')}
+		<path d="M132 82V298H698" fill="none" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>
+		<path d="M132 114H682M132 170H682M132 226H682" stroke="#d9e2ea" stroke-width="3"/>
+		<path d="M206 114L398 170L590 226" fill="none" stroke="${TEAL}" stroke-width="8" stroke-linecap="round"/>
+		<path d="M218 110L280 100M410 166L474 156M590 236V244" fill="none" stroke="#7e94a4" stroke-width="3" stroke-dasharray="5 5"/>
+		<g fill="${TEAL}"><circle cx="206" cy="114" r="11"/><circle cx="398" cy="170" r="11"/><circle cx="590" cy="226" r="11"/></g>
+		${label(176, 50, "Lösezeit (s)", TEAL_SOFT, TEAL)}
+		${label(306, 338, "Temperatur (°C)", BLUE_SOFT, BLUE)}
+		${label(402, 100, "20 °C: 120 s", PAPER, INK)}
+		${label(584, 156, "40 °C: 75 s", PAPER, INK)}
+		${label(584, 266, "60 °C: 40 s", PAPER, INK)}`,
 	)}`,
 };
 
