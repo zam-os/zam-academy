@@ -166,10 +166,44 @@ export function normalizeText(raw: string, caseSensitive = false): string {
   return caseSensitive ? text : text.toUpperCase();
 }
 
+/**
+ * Normalises a file path: trims outer whitespace, rejects spaces inside folder
+ * or file segments (unlike `normalizeText`), normalises `\` and `/` to `/` so
+ * Windows and Unix/network paths match, and compares case-insensitively.
+ */
+export function normalizePath(raw: string, caseSensitive = false): string {
+  const trimmed = raw
+    .normalize("NFKC")
+    .trim()
+    .replace(/[−–]/g, "-");
+  if (!trimmed) return "";
+  const unified = trimmed.replace(/\\/g, "/");
+  return caseSensitive ? unified : unified.toUpperCase();
+}
+
+function normalizeFieldText(raw: string, field: TextField): string {
+  return field.pathInput
+    ? normalizePath(raw, field.caseSensitive)
+    : normalizeText(raw, field.caseSensitive);
+}
+
+const isAbsolutePath = (normalized: string): boolean =>
+  /^(?:[A-Za-z]:|\/)/.test(normalized);
+
+function sameFieldValue(typed: string, expected: string, field: TextField): boolean {
+  if (typed === expected) return true;
+  if (field.pathInput && !isAbsolutePath(expected) && typed.startsWith("./")) {
+    return typed.slice(2) === expected;
+  }
+  return false;
+}
+
 function checkText(field: TextField, raw: string): FieldResult {
-  const typed = normalizeText(raw, field.caseSensitive);
+  const typed = normalizeFieldText(raw, field);
   if (!typed) return { status: "invalid", parsed: null };
-  const hit = field.answers.some((answer) => normalizeText(answer, field.caseSensitive) === typed);
+  const hit = field.answers.some((answer) =>
+    sameFieldValue(typed, normalizeFieldText(answer, field), field),
+  );
   return { status: hit ? "correct" : "wrong", parsed: null, typed };
 }
 
@@ -235,13 +269,16 @@ export function wrongAnswerHint(task: ExerciseTask, result: TaskResult): string 
   for (const [index, field] of task.fields.entries()) {
     if (result.fields[index].status !== "wrong") continue;
     if (field.kind === "choice")
-      return `Prüfe die Auswahl bei „${plain(field.label)}“. Vergleiche sie mit dem Merksatz der Lektion.`;
+      return task.feedbackHint ?? `Prüfe die Auswahl bei „${plain(field.label)}“. Vergleiche sie mit dem Merksatz der Lektion.`;
     if (field.kind === "text") {
       const typed = result.fields[index].typed ?? "";
       for (const slip of field.slips ?? []) {
-        if (normalizeText(slip.value, field.caseSensitive) === typed) return slip.hint;
+        if (sameFieldValue(typed, normalizeFieldText(slip.value, field), field)) return slip.hint;
       }
-      return `Prüfe deine Eingabe bei „${plain(field.label)}“ Zeichen für Zeichen.`;
+      if (field.pathInput && /\s/.test(typed)) {
+        return "In diesem Dateipfad stehen keine Leerzeichen vor oder nach den Trennzeichen.";
+      }
+      return task.feedbackHint ?? `Prüfe deine Eingabe bei „${plain(field.label)}“ Zeichen für Zeichen.`;
     }
     const value = result.fields[index].parsed;
     for (const slip of field.slips ?? []) {
@@ -252,6 +289,7 @@ export function wrongAnswerHint(task: ExerciseTask, result: TaskResult): string 
         return slip.hint;
     }
   }
+  if (task.feedbackHint) return task.feedbackHint;
   const correct = result.fields.filter((field) => field.status === "correct").length;
   return correct
     ? "Ein Teil stimmt schon. Prüfe die übrigen Felder und die Einheiten."

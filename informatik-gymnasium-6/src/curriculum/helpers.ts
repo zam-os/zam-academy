@@ -8,7 +8,7 @@ import type {
   NumberField,
   TextField,
 } from "../model/types";
-import { toleranceOf } from "../exercises/checker";
+import { normalizePath, normalizeText, toleranceOf } from "../exercises/checker";
 import { MINUS } from "../exercises/format";
 import type { Rng } from "../exercises/rng";
 
@@ -57,11 +57,10 @@ export function textField(
   placeholder: string,
   slips: Array<[string, string]> = [],
   caseSensitive = false,
+  pathInput = false,
 ): TextField {
-  const norm = (text: string) => {
-    const plain = text.replace(/\s+/g, "");
-    return caseSensitive ? plain : plain.toUpperCase();
-  };
+  const norm = (text: string) =>
+    pathInput ? normalizePath(text, caseSensitive) : normalizeText(text, caseSensitive);
   const accepted = new Set(answers.map(norm));
   const kept = slips
     .filter(([value]) => !accepted.has(norm(value)))
@@ -72,6 +71,7 @@ export function textField(
     answers,
     placeholder,
     ...(caseSensitive ? { caseSensitive } : {}),
+    ...(pathInput ? { pathInput } : {}),
     ...(kept.length ? { slips: kept } : {}),
   };
 }
@@ -117,7 +117,8 @@ export function cases(id: string, guided: ChoiceCase[], transfer: ChoiceCase[]):
       return {
         prompt: level === 1 ? `${item.prompt} Wähle die passende Antwort.` : item.prompt,
         given: [],
-        formulaHint: item.hint,
+        ...(level === 1 ? { formulaHint: item.hint } : {}),
+        feedbackHint: item.hint,
         fields: [choiceField(rng, "Deine Entscheidung", item.answer, item.others)],
         steps: [item.hint, item.why, `<strong>${item.answer}</strong>`],
       };

@@ -294,9 +294,9 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
       ],
       quiz: [
         "Welche Gestaltung entspricht den Qualitätskriterien einer guten Präsentationsfolie am besten?",
-        "Maximal fünf knappe Stichpunkte in 24 pt, hoher Hell-Dunkel-Kontrast und gezieltes Einblenden",
+        "Knappe Stichpunkte in 24 pt, hoher Kontrast, ruhiges Einblenden",
         "Ein ganzer Aufsatz in 12 pt Schriftgröße, damit man nichts auswendig lernen muss",
-        "Sieben verschiedene Schriftarten und jedes Wort einzeln mit Hüpf-Effekt einfliegen lassen",
+        "Sieben Schriftarten mit Hüpf-Effekt für jedes Wort",
         "Knappe Stichpunkte in großer, kontrastreicher Schrift sind schnell erfassbar und lenken den Blick auf das Wesentliche.",
       ],
       lab: praesentationLab,
@@ -306,30 +306,30 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
           [
             cc(
               "Eine Gruppenfolie enthält drei kurze Absätze Fließtext mit zusammen 95 Wörtern in Schriftgröße 14 pt.",
-              "Text radikal auf knappe Stichpunkte kürzen und die Schriftgröße auf mindestens 20–24 pt erhöhen",
+              "Kürzen auf Stichpunkte und Schrift ab 20–24 pt",
               [
-                "Die Schrift auf 10 pt verkleinern, damit noch ein weiterer Absatz auf dieselbe Folie passt",
-                "Alle Wörter rot einfärben und blinken lassen, ohne den Text zu kürzen",
+                "Schrift auf 10 pt verkleinern, damit noch mehr Text auf die Folie passt",
+                "Alle Wörter rot hervorheben ohne zu kürzen",
               ],
               "Fließtext in 14 pt überfordert die Augen aus der letzten Reihe; Stichpunkte und größere Schrift schaffen Überblick.",
               "Wie müssen Textanteil und Schriftgröße geändert werden, damit man sofort folgen kann?",
             ),
             cc(
               "Wann ist eine Animation beim Einblenden von vier Stichpunkten sinnvoll eingesetzt?",
-              "Wenn jeder Stichpunkt genau dann erscheint, wenn er im Vortrag angesprochen wird",
+              "Einzeln passend zum Vortrag einblenden",
               [
-                "Wenn alle Buchstaben einzeln zehn Sekunden lang über die Folie wirbeln",
-                "Wenn auf einer leeren Deko-Folie dauerhaft ein Blitz animiert wird",
+                "Jeden Buchstaben einzeln bunt über die Folie wirbeln lassen",
+                "Alle vier Punkte dauerhaft blinken lassen",
               ],
               "Schrittweises Einblenden verhindert, dass Zuhörer vorab alles lesen, und unterstützt den Gedankengang.",
               "Zielgerichtete Animationen dienen dem Verstehen, nicht der Show.",
             ),
             cc(
               "Welche Farbkombination bietet im Klassenraum die zuverlässigste Lesbarkeit?",
-              "Sehr dunkle Schrift (z. B. Dunkelblau) auf einem hellen, ruhigen Hintergrund",
+              "Dunkle Schrift auf einem hellen, ruhigen Hintergrund",
               [
-                "Hellgelbe Schrift auf einem grell weißen Hintergrund",
-                "Hellrote Schrift direkt über einem bunten Urlaubsfoto ohne Rahmen",
+                "Hellrote Schrift direkt auf einem bunten Foto",
+                "Hellgelbe Schrift auf weißem Grund",
               ],
               "Hoher Helligkeitskontrast auf ruhigem Hintergrund bleibt auch bei Tageslicht im Klassenzimmer scharf.",
               "Achte auf möglichst großen Helligkeitsunterschied zwischen Text und Fläche.",
@@ -338,30 +338,30 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
           [
             cc(
               "Jonas erstellt zehn vollgeschriebene Folien für ein Drei-Minuten-Referat. Im Probelauf muss er nach der Hälfte abbrechen. Welcher Planungsfehler liegt vor?",
-              "Folienzahl und Textmenge je Folie passten nicht zum vorgegebenen Zeitrahmen",
+              "Folienzahl und Textmenge passen nicht zur Zeit.",
               [
-                "Er hat zu wenige blinkende Folienübergänge verwendet",
-                "Seine Schrift war mit 24 pt viel zu groß gewählt",
+                "Er hat zu wenige animierte Folienübergänge eingebaut.",
+                "Seine Schrift war mit 24 pt zu groß.",
               ],
               "Für drei Minuten (180 s) reichen meist drei bis vier klare Folien mit rund 45–60 s je Folie.",
               "Vergleiche die zur Verfügung stehende Gesamtzeit mit der Zahl der Folien.",
             ),
             cc(
               "Auf einer Beamerfläche ist ein hellgraues Diagramm auf weißem Hintergrund aus der fünften Reihe kaum zu erkennen. Was bessert dies am wirksamsten?",
-              "Kräftige Farben mit hohem Kontrast zum Hintergrund und stärkere Linien wählen",
+              "Hoher Kontrast und kräftigere Linien",
               [
-                "Einen schnellen Wirbel-Übergang vor der Diagrammfolie einstellen",
-                "Den erklärenden Satz dreimal unter das Diagramm schreiben",
+                "Einen auffälligen Übergangseffekt vor der Folie einbauen",
+                "Zusätzlichen Fließtext in kleiner Schrift daruntersetzen",
               ],
               "Beamer schwächen helle Töne oft zusätzlich ab; deutlicher Farbkontrast stellt die Erkennbarkeit wieder her.",
               "Warum verschwinden blasse Farbtöne über den Beamer schnell?",
             ),
             cc(
               "Für einen fünfstufigen Wasserkreislauf möchtest du auf einer Folie schrittweise erklären, was nacheinander passiert. Welche Lösung ist am überzeugendsten?",
-              "Ein übersichtliches Schaubild, bei dem die einzelnen Pfeile und Beschriftungen Schritt für Schritt eingeblendet werden",
+              "Übersichtliches Schaubild mit schrittweisem Einblenden",
               [
-                "Fünf lange Absätze ohne Abbildung mit einer sehr kleinen Schriftgröße",
-                "Jede Beschriftung mit einer anderen lauten Sound- und Drehanimation versehen",
+                "Fünf vollständige Textabsätze ohne Abbildung",
+                "Laute Sound- und Dreheffekte an jedem Pfeil",
               ],
               "Gezieltes schrittweises Einblenden entlang einer Skizze verbindet Information mit der passenden Reihenfolge.",
               "Welche Kombination aus Darstellung und Animation unterstützt einen schrittweisen Ablauf?",
@@ -382,6 +382,7 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
                   `Anzahl Folien: ${slides}`,
                 ],
                 formulaHint: "Teile die Gesamtzeit durch die Anzahl der Folien.",
+                feedbackHint: "Teile die gesamte Zeit in Sekunden durch die Anzahl der Folien.",
                 fields: [
                   withSlips(
                     numberField("Zeit pro Folie", secPerSlide, "s", 0),
@@ -410,7 +411,7 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
                 `Rahmenfolien: ${frameSec} s`,
                 `Inhaltsfolien: ${slides}`,
               ],
-              formulaHint: "Rechne zuerst die Minuten in Sekunden um, ziehe die Rahmenfolien ab und teile dann durch die Inhaltsfolien.",
+              feedbackHint: "Rechne zuerst die Minuten in Sekunden um, ziehe die Rahmenfolien ab und teile dann durch die Inhaltsfolien.",
               fields: [
                 withSlips(
                   numberField("Zeit je Inhaltsfolie", perSlide, "s", 0),
@@ -447,7 +448,7 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
       ],
       quiz: [
         "Welche Angabe genügt unter einem Foto aus dem Internet auf einer Präsentationsfolie sicher NICHT als Quellenangabe?",
-        "„Quelle: Google Bilder“ ohne Urheber, Link und Lizenz",
+        "„Quelle: Google Bilder“ ohne Urheber, Titel, Link und Lizenz",
         "Name der Fotografin, genauer Titel, Lizenz ‚CC BY‘ und komplette Webseite mit Abrufdatum",
         "„Eigenes Foto, aufgenommen am 10. Oktober im Schulgarten“",
         "Google ist nur eine Suchmaschine, kein Rechteinhaber und kein Fundort des Originalbildes.",
@@ -459,30 +460,30 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
           [
             cc(
               "Du findest über eine Suchmaschine ein schönes Tierfoto ohne Lizenzhinweis auf der Seite eines Profifotografen. Darfst du es einfach in eine öffentlich verfügbare Schul-Präsentation kopieren?",
-              "Nein, fremde Fotos sind automatisch urheberrechtlich geschützt und brauchen Erlaubnis oder eine freie Lizenz",
+              "Nein, es ist automatisch geschützt.",
               [
-                "Ja, denn alles im Internet ohne ©-Zeichen ist automatisch frei für jeden",
-                "Ja, solange du unter das Bild schreibst: ‚Aus dem Internet‘",
+                "Ja, solange kein kleines ©-Zeichen neben dem Bild steht.",
+                "Ja, wenn man ‚Aus dem Internet‘ darunter schreibt.",
               ],
               "Das Urheberrecht gilt sofort mit der Erstellung des Fotos, auch ohne besonderes Symbol.",
               "Schützt das Urheberrecht ein Werk erst nach Anmeldung oder automatisch?",
             ),
             cc(
               "Was bedeutet die Lizenzbezeichnung ‚CC BY‘ bei einer Grafik aus einem freien Medienarchiv?",
-              "Du darfst das Werk nutzen und einbinden, musst aber den Urheber und die Lizenz korrekt nennen",
+              "Nutzbar mit Nennung von Urheber und Lizenz",
               [
-                "Das Bild darf nur gegen hohe Bezahlung beim Verlag gedruckt werden",
-                "Das Bild gehört niemandem und man muss gar keine Quelle angeben",
+                "Nur gegen Bezahlung direkt beim Verlag nutzbar",
+                "Ohne jede Quellenangabe nutzbar",
               ],
               "Das Kürzel ‚BY‘ steht im Creative-Commons-System für die verpflichtende Namensnennung des Urhebers.",
               "Überlege, wofür ‚BY‘ (englisch ‚by‘ = ‚von‘) bei Creative Commons steht.",
             ),
             cc(
               "Welche Möglichkeit umgeht fremde Urheberrechte bei Grafiken und Fotos von Anfang an am zuverlässigsten?",
-              "Selbst fotografieren oder Vektorgrafiken und Schaubilder selbst zeichnen",
+              "Eigene Fotos aufnehmen oder Grafiken selbst zeichnen",
               [
-                "Von fremden Bildern lediglich die weißen Ränder abschneiden",
-                "Eine Grafik abfotografieren und als eigenes Foto ausgeben",
+                "Bei fremden Fotos einfach den Rand zuschneiden",
+                "Fremde Grafiken vom Bildschirm abfotografieren",
               ],
               "Am eigenen Foto und an der eigenen Zeichnung hältst du alle Nutzungsrechte selbst.",
               "Wann bist du selbst Urheberin oder Urheber eines Mediums?",
@@ -491,30 +492,30 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
           [
             cc(
               "Marie möchte ihre Präsentation für das Schulfest auf der öffentlichen Schulhomepage veröffentlichen. Sie enthält fünf fremde Grafiken aus alten Lehrbüchern ohne freie Lizenz. Was muss passieren?",
-              "Die unlizenzierten Grafiken müssen entfernt und durch eigene Zeichnungen oder frei lizenzierte Bilder mit Lizenzangabe ersetzt werden",
+              "Durch eigene oder frei lizenzierte Bilder ersetzen",
               [
-                "Es reicht, ‚Für ein Schulprojekt‘ auf die Titelfolie zu schreiben",
-                "Sie muss lediglich eine andere Schriftart unter den Bildern verwenden",
+                "Den Hinweis ‚Für ein Schulprojekt‘ auf die Titelfolie schreiben",
+                "Die Grafiken lediglich kleiner ziehen",
               ],
               "Die gesetzliche Unterrichts-Ausnahme gilt nur für geschlossene Lerngruppen, nicht für die freie Veröffentlichung im Internet.",
               "Beachte den Unterschied zwischen geschlossenem Klassenraum und öffentlichem Internet.",
             ),
             cc(
               "Ein Mitschüler schlägt vor, einfach einen kleinen aktuellen Popsong per MP3 in eure Video-Präsentation zu schneiden und auf der Klassen-Cloud hochzuladen, wenn man den Bandnamen nennt. Stimmt das?",
-              "Nein, bloßes Nennen des Bandnamens ersetzt bei geschützter Musik keine Nutzungserlaubnis",
+              "Nein, Quellenangabe ersetzt keine Erlaubnis.",
               [
-                "Ja, sobald die Quellenangabe vollständig ist, darf man jede Musik einbauen",
-                "Ja, solange der Song kürzer als die gesamte Präsentation ist",
+                "Ja, sobald der Bandname genannt ist, darf jedes Lied online stehen.",
+                "Ja, solange der Ausschnitt kürzer als eine Minute bleibt.",
               ],
               "Eine korrekte Quellenangabe macht ein unfreies Werk nicht frei nutzbar – es braucht eine passende Lizenz oder gemeinfreie Musik.",
               "Trennen zwischen Zitier-/Quellenpflicht und der eigentlichen Erlaubnis zur Nutzung!",
             ),
             cc(
               "Warum darfst du in einer Vektorgrafik einen einfachen Sonnenverlauf selbst nachbauen, solltest aber kein fremdes Comic-Maskottchen abzeichnen und veröffentlichen?",
-              "Weil stark geprägte kreative Figuren selbst urheberrechtlich geschützt sind, einfache Sachinformationen dagegen nicht",
+              "Eigene kreative Figuren sind geschützt, reine Naturfakten nicht.",
               [
-                "Weil Vektorgrafikprogramme keine gelbe Farbe speichern können",
-                "Weil Sonnen keine Urheber haben, Comics aber immer nur als Pixelgrafik vorliegen",
+                "Abgezeichnete Figuren gelten immer als eigene Werke.",
+                "Fakten zum Sonnenverlauf stehen unter strenger Lizenz.",
               ],
               "Fakten und einfache Naturphänomene sind frei; geschützte künstlerische Gestaltungen bleiben auch bei Bearbeitung geschützt.",
               "Denke an den Unterschied zwischen frei darstellbaren Fakten und geschützten fremden Schöpfungen.",
@@ -526,30 +527,30 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
           [
             cc(
               "Welche Bestandteile gehören zu einer vollständigen Quellenangabe für ein Online-Foto?",
-              "Urheber/Rechteinhaber, Bildtitel, genaue Webseite (URL), Abrufdatum und gegebenenfalls Lizenz",
+              "Urheber, Titel, genaue URL, Datum, Lizenz",
               [
-                "Nur das Wort ‚Wikipedia‘ oder ‚Internet‘ in kleiner Schrift",
-                "Ausschließlich die Dateigröße in Megabyte und das Dateiformat",
+                "Dateigröße in Megabyte, Bildauflösung und Dateiformat",
+                "Name der Suchmaschine und Titel",
               ],
               "Erst mit Urheber, Titel, genauer Adresse, Datum und Lizenz kann jede nachprüfen, woher das Bild stammt und warum es genutzt werden darf.",
               "Welche Angaben braucht eine Leserin, um genau dieses Bild wiederzufinden?",
             ),
             cc(
               "Wo notierst du die Quellenangaben in einer Multimediapräsentation am sinnvollsten?",
-              "Direkt klein am jeweiligen Bild oder kompakt gesammelt und zugeordnet auf einer Schluss- bzw. Quellenfolie",
+              "Klein am Bild oder auf einer Quellenfolie",
               [
-                "Gar nicht in der Präsentation, sondern versteckt als Kommentar in einer leeren Datei",
-                "Als sehr großes Wasserzeichen quer über jede Grafik, damit niemand es übersehen kann",
+                "Als großes Wasserzeichen quer über jede Grafik gelegt",
+                "Nur in einer eigenen Datei, die niemand öffnet",
               ],
               "Direkt am Bild oder sauber sortiert pro Folie am Ende bleibt die Quelle erkennbar, ohne die Folie zu überladen.",
               "Wie bleiben Folien übersichtlich und Quellen trotzdem eindeutig zugeordnet?",
             ),
             cc(
               "Warum ist das Abrufdatum in der Internet-Quellenangabe wichtig?",
-              "Weil Webseiten später geändert, aktualisiert oder gelöscht werden können",
+              "Webseiten können nachträglich geändert oder gelöscht werden.",
               [
-                "Weil das Präsentationsprogramm Dateien sonst nach dem Tag löscht",
-                "Weil der Kontrast einer Folie vom Kalenderdatum abhängt",
+                "Ohne Datum funktionieren Links in Präsentationen nicht.",
+                "Es zeigt, wann der Computer zuletzt gestartet wurde.",
               ],
               "Das Abrufdatum dokumentiert den Stand der Internetseite an genau dem Tag, an dem du sie eingesehen hast.",
               "Bleibt eine Webseite über Jahre immer exakt gleich?",
@@ -558,30 +559,30 @@ export const STAGE_PRAESENTATION_PROJEKT: Stage = {
           [
             cc(
               "Welche der drei Quellenangaben unter einem Foto aus Wikimedia Commons ist fachlich vollständig?",
-              "Foto: ‚Sonnenblume‘ von Lukas Bauer, CC BY, commons.wikimedia.org/wiki/File:Sonnenblume.jpg (abgerufen am 14. November 2026)",
+              "‚Sonnenblume‘, Lukas Bauer, CC BY, commons.wikimedia.org/…, 14.11.2026",
               [
-                "Foto: ‚Sonnenblume‘ – gefunden im Internet",
-                "commons.wikimedia.org, abgerufen irgendwann im November",
+                "Foto: ‚Sonnenblume‘ – aus Wikimedia Commons, November 2026",
+                "commons.wikimedia.org, abgerufen im November",
               ],
               "Die vollständige Angabe vereint Motiv/Titel, Urheber, Lizenz, konkreten Pfad und genaues Abrufdatum.",
               "Prüfe jede Angabe darauf, ob alle fünf Bausteine (Urheber, Titel, Lizenz, genaue URL, Datum) vorkommen.",
             ),
             cc(
               "In einem gedruckten Lexikon schlägst du eine Zahl für die Einwohnerzahl Münchens nach. Wie gibst du diese Quelle richtig an?",
-              "Autor/Herausgeber, Buchtitel, Erscheinungsjahr und Seitenzahl nennen",
+              "Autor, Buchtitel, Jahr und Seitenzahl",
               [
-                "Schreiben: ‚Aus einem blauen Buch in der Schulbibliothek‘",
-                "Eine beliebige Internetadresse erfinden, die ähnlich klingt",
+                "Den Verlag zusammen mit der Farbe des Einbands nennen",
+                "Eine ähnliche Internetadresse zum gleichen Thema suchen",
               ],
               "Auch bei gedruckten Büchern muss die genaue Fundstelle eindeutig benannt werden.",
               "Welche Angaben ermöglichen das exakte Wiederauffinden in einem gedruckten Buch?",
             ),
             cc(
               "Du passt eine fremde CC-BY-Grafik leicht farblich an, um den Kontrast auf deiner dunklen Folie zu erhöhen. Was gilt für die Quellenangabe?",
-              "Urheber, Titel, Link und Lizenz bleiben angegeben – ergänzt um den Hinweis, dass du die Farben bearbeitet hast",
+              "Originalquelle bleibt, Bearbeitung kurz nennen",
               [
-                "Durch das Umfärben erlischt das fremde Urheberrecht sofort und es braucht keine Quelle",
-                "Du darfst dich selbst als alleinigen ursprünglichen Ersteller der Grafik ausgeben",
+                "Durch das Umfärben erlischt die Pflicht zur Quellenangabe.",
+                "Nur dich selbst als Urheber nennen",
               ],
               "Eine bloße Farbanpassung macht ein fremdes Werk nicht komplett zu deinem; Ursprung und Änderung werden transparent angegeben.",
               "Wird eine Grafik durch Umfärben komplett zu einer Neuschöpfung?",

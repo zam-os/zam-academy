@@ -69,9 +69,10 @@ SOFORT-START OHNE INSTALLATION
 Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: Hinweise und Zwischenschritte helfen) und
-- 🦅 Level 2 (Transfer: Aufgaben ohne Hilfe, wie im Leistungsnachweis).
+Jede Lektion führt in fünf kurzen Schritten durch deine Objekt-Werkstatt:
+Entdecken, Verstehen, Werkstatt, Üben (Schnellcheck, drei Pflichtaufgaben mit
+Tipp und zwei freiwillige Bonusaufgaben ohne Tipp) und Zeigen.
+Dein Fortschritt und deine eigenen Texte bleiben lokal im Browser gespeichert.
 
 Behalten mit ZAM: Die Zelle "Informatik 6 Gymnasium (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.
