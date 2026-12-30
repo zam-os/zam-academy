@@ -216,8 +216,8 @@ function paramsOf(family: Family) {
       ];
     case "hole":
       return [
-        slider("la", "Länge außen", 6, "cm"),
-        slider("lb", "Breite außen", 4, "cm"),
+        { ...slider("la", "Länge außen", 6, "cm"), min: 2 },
+        { ...slider("lb", "Breite außen", 4, "cm"), min: 2 },
         slider("lc", "Höhe", 2, "cm"),
         slider("cut", "Länge der Aussparung", 2, "cm"),
         slider("cb", "Breite der Aussparung", 2, "cm"),
@@ -250,14 +250,22 @@ function readoutsOf(family: Family): LabDefinition["readouts"] {
       return [
         o("bruch", "Bruch", (v) => rawFrac(v.num, v.den)),
         o("wert", "Wert", (v) => v.num / v.den, "", 3),
-        o("endlich", "Dezimalbruch", (v) => (isTerminating(v.num, v.den) ? "endlich" : "periodisch")),
+        o("endlich", "Dezimalbruch", (v) =>
+          isTerminating(v.num, v.den) ? "endlich" : "periodisch",
+        ),
       ];
     case "compare":
       return [
         o("links", "links", (v) => rawFrac(v.n1, v.d1)),
         o("rechts", "rechts", (v) => rawFrac(v.n2, v.d2)),
         o("produkt", "Produkt", (v) => (v.n1 / v.d1) * (v.n2 / v.d2), "", 4),
-        o("quotient", "Quotient", (v) => (v.n2 === 0 ? "nicht definiert" : (v.n1 / v.d1) / (v.n2 / v.d2)), "", 4),
+        o(
+          "quotient",
+          "Quotient",
+          (v) => (v.n2 === 0 ? "nicht definiert" : v.n1 / v.d1 / (v.n2 / v.d2)),
+          "",
+          4,
+        ),
       ];
     case "unlike":
       return [
@@ -300,21 +308,36 @@ function readoutsOf(family: Family): LabDefinition["readouts"] {
       return [
         o("wert", "Wert", (v) => safePow(v.base, v.exp), "", 4),
         o("bruch", "bei negativem Exponenten", (v) =>
-          v.exp < 0 && v.base !== 0 ? fracText(v.base < 0 && v.exp % 2 !== 0 ? -1 : 1, Math.abs(v.base) ** Math.abs(v.exp)) : "—",
+          v.exp < 0 && v.base !== 0
+            ? fracText(
+                v.base < 0 && v.exp % 2 !== 0 ? -1 : 1,
+                Math.abs(v.base) ** Math.abs(v.exp),
+              )
+            : "—",
         ),
       ];
     case "round":
       return [
         o("zahl", "Zahl", (v) => v.tick / 10, "", 1),
-        o("gerundet", "gerundet", (v) => {
-          const digits = v.stelle === 0 ? 0 : v.stelle === 1 ? 1 : 2;
-          return roundTo(v.tick / 10, digits);
-        }, "", 2),
+        o(
+          "gerundet",
+          "gerundet",
+          (v) => {
+            const digits = v.stelle === 0 ? 0 : v.stelle === 1 ? 1 : 2;
+            return roundTo(v.tick / 10, digits);
+          },
+          "",
+          2,
+        ),
       ];
     case "para":
       return [
         o("flaeche", "Flächeninhalt", (v) => v.g * v.h, "cm²", 0),
-        o("rechteck", "gleich großes Rechteck", (v) => `${fmt(v.g, 0)} cm · ${fmt(v.h, 0)} cm`),
+        o(
+          "rechteck",
+          "gleich großes Rechteck",
+          (v) => `${fmt(v.g, 0)} cm · ${fmt(v.h, 0)} cm`,
+        ),
       ];
     case "tri":
       return [o("flaeche", "Flächeninhalt", (v) => (v.g * v.h) / 2, "cm²", 1)];
@@ -326,17 +349,37 @@ function readoutsOf(family: Family): LabDefinition["readouts"] {
     case "box":
       return [
         o("volumen", "Volumen", (v) => v.la * v.lb * v.lc, "cm³", 0),
-        o("oberflaeche", "Oberfläche", (v) => 2 * (v.la * v.lb + v.la * v.lc + v.lb * v.lc), "cm²", 0),
+        o(
+          "oberflaeche",
+          "Oberfläche",
+          (v) => 2 * (v.la * v.lb + v.la * v.lc + v.lb * v.lc),
+          "cm²",
+          0,
+        ),
       ];
     case "cut":
       return [
-        o("links", "linker Quader", (v) => Math.min(v.cut, v.ca - 1) * v.cb * v.cc, "cm³", 0),
-        o("rechts", "rechter Quader", (v) => (v.ca - Math.min(v.cut, v.ca - 1)) * v.cb * v.cc, "cm³", 0),
+        o(
+          "links",
+          "linker Quader",
+          (v) => Math.min(v.cut, v.ca - 1) * v.cb * v.cc,
+          "cm³",
+          0,
+        ),
+        o(
+          "rechts",
+          "rechter Quader",
+          (v) => (v.ca - Math.min(v.cut, v.ca - 1)) * v.cb * v.cc,
+          "cm³",
+          0,
+        ),
         o("volumen", "zusammen", (v) => v.ca * v.cb * v.cc, "cm³", 0),
       ];
     case "hole": {
       const opening = (v: LabValues) =>
-        Math.min(v.cut, Math.max(1, v.la - 1)) * Math.min(v.cb, Math.max(1, v.lb - 1)) * v.lc;
+        Math.min(v.cut, Math.max(1, v.la - 1)) *
+        Math.min(v.cb, Math.max(1, v.lb - 1)) *
+        v.lc;
       return [
         o("gross", "großer Quader", (v) => v.la * v.lb * v.lc, "cm³", 0),
         o("loch", "Aussparung", opening, "cm³", 0),
@@ -391,13 +434,18 @@ export function familyLab(
     seen.add(goal.id);
     const witness = { ...defaults, ...goal.at };
     for (const param of params) {
-      if (witness[param.key] === undefined) throw new Error(`${lessonId}/${goal.id} misses ${param.key}`);
+      if (witness[param.key] === undefined)
+        throw new Error(`${lessonId}/${goal.id} misses ${param.key}`);
       if (clampParam(param, witness[param.key]) !== witness[param.key]) {
-        throw new Error(`${lessonId}/${goal.id}: ${param.key}=${witness[param.key]} is off the slider`);
+        throw new Error(
+          `${lessonId}/${goal.id}: ${param.key}=${witness[param.key]} is off the slider`,
+        );
       }
     }
-    if (!goal.check(witness)) throw new Error(`${lessonId}/${goal.id} witness does not reach the goal`);
-    if (goal.check(defaults)) throw new Error(`${lessonId}/${goal.id} is already reached at the start`);
+    if (!goal.check(witness))
+      throw new Error(`${lessonId}/${goal.id} witness does not reach the goal`);
+    if (goal.check(defaults))
+      throw new Error(`${lessonId}/${goal.id} is already reached at the start`);
     WITNESSES[lessonId][goal.id] = witness;
   }
   if (goals.length !== 3) throw new Error(`${lessonId} needs exactly 3 goals`);
@@ -407,7 +455,11 @@ export function familyLab(
     intro,
     params,
     readoutsOf(family),
-    goals.map((goal) => ({ id: goal.id, text: goal.text, check: (values) => goal.check(values) })),
+    goals.map((goal) => ({
+      id: goal.id,
+      text: goal.text,
+      check: (values) => goal.check(values),
+    })),
   );
 }
 

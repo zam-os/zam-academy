@@ -1,10 +1,4 @@
-import type {
-  DifficultyLevel,
-  ExerciseTask,
-  LabDefinition,
-  Lesson,
-  Stage,
-} from "../model/types";
+import type { ExerciseTask, LabDefinition, Lesson, Stage } from "../model/types";
 
 /** The three Lernbereiche of Fachlehrplan M6 (Gymnasium) and their sections, verbatim. */
 const TOPICS = [
@@ -74,7 +68,7 @@ export function makeLesson(
       : `M6 LB ${stage}: ${TOPICS[stage]}`,
     requiredCorrect: 3,
     celebrationMessage:
-      "Du hast Schnellcheck, Labor und beide Aufgabenstufen bearbeitet.",
+      "Du hast Werkstatt, Schnellcheck und alle drei Aufgaben geschafft.",
   };
 }
 
@@ -111,9 +105,7 @@ export function lab(
 
 /** Shared task envelope; each generator supplies its own model and reasoning. */
 export function task(
-  level: DifficultyLevel,
   guided: string,
-  transfer: string,
   fields: ExerciseTask["fields"],
   hint: string,
   reasoning: string,
@@ -121,11 +113,11 @@ export function task(
   meta: ExerciseTask["meta"] = {},
 ): ExerciseTask {
   return {
-    prompt: level === 1 ? guided : transfer,
+    prompt: guided,
     given: [],
     fields,
     feedbackHint: hint,
-    ...(level === 1 ? { formulaHint: hint } : {}),
+    formulaHint: hint,
     steps: [reasoning, `<strong>${result}</strong>`],
     meta,
   };

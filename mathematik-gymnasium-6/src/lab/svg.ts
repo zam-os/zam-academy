@@ -238,7 +238,7 @@ export interface HandleSpec {
 }
 
 export interface LabView {
-  render: (values: LabValues, readouts: ReadoutValues) => string;
+  render: (values: LabValues, readouts: ReadoutValues,round?:number) => string;
   handles?: Record<string, HandleSpec>;
 }
 

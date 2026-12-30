@@ -1,6 +1,6 @@
 import type { Rng } from "../exercises/rng";
 
-/** Level 1 gives formula and values; Level 2 is a transfer task in words. */
+/** Generator variant 1 is guided, variant 2 is an optional transfer. */
 export type DifficultyLevel = 1 | 2;
 
 export interface QuizQuestion {
@@ -176,7 +176,7 @@ export interface Lesson {
   quiz: QuizQuestion;
   lab: LabDefinition;
   exercises: ExerciseGenerator[];
-  /** Correct exercises per level that complete the lesson. */
+  /** Correct guided exercises that complete the lesson. */
   requiredCorrect: number;
   celebrationMessage: string;
   /** Plain teacher video link; added and checked in a later step, not by the package author. */
