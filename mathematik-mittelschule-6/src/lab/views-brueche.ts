@@ -98,16 +98,14 @@ const fractionBar: LabView = {
     for (let i = 0; i < v.n; i++) {
       const a0 = 90 - (i * 360) / v.n;
       const a1 = 90 - ((i + 1) * 360) / v.n;
-      out += path(
-        sectorPath(cx, cy, R, a1, a0),
-        i < v.z ? "lab-fill-b" : "lab-cell",
-      );
+      out += path(sectorPath(cx, cy, R, a1, a0), i < v.z ? "lab-fill-b" : "lab-cell");
     }
     out +=
+      (v.z > v.n ? text(410, 197, "erstes Ganzes", "lab-text-small", "middle") : "") +
       text(
         40,
-        212,
-        `Ein Ganzes in ${v.n} gleich große Teile, davon ${v.z} genommen.`,
+        218,
+        `Je ${v.n} Teile bilden ein Ganzes. ${v.z} Teile sind gewählt.`,
         "lab-text-small",
       ) +
       text(
@@ -162,22 +160,10 @@ const partWhole: LabView = {
     );
     for (let i = 0; i < v.z; i++)
       out += rect(x + i * unit, 160, unit, 45, "lab-fill-b");
-    out += text(
-      x,
-      232,
-      `Ein ${v.n}-tel: ${fmt(whole / v.n)}`,
-      "lab-text-small",
-    );
+    out += text(x, 232, `Ein ${v.n}-tel: ${fmt(whole / v.n)}`, "lab-text-small");
     return (
       out +
-      rail(
-        "a",
-        v.mode === 0 ? "Das Ganze" : "Der Bruchteil",
-        v.a,
-        6,
-        120,
-        300,
-      ) +
+      rail("a", v.mode === 0 ? "Das Ganze" : "Der Bruchteil", v.a, 6, 120, 300) +
       "</svg>"
     );
   },
@@ -256,21 +242,12 @@ const representations: LabView = {
     const R = 88;
     out += circle(cx, cy, R, "lab-cell");
     if (v.p > 0)
-      out += path(
-        sectorPath(cx, cy, R, 90 - (v.p * 360) / 100, 90),
-        "lab-fill-b",
-      );
+      out += path(sectorPath(cx, cy, R, 90 - (v.p * 360) / 100, 90), "lab-fill-b");
     const tip = polar(cx, cy, R, 90);
     out += line(cx, cy, tip.x, tip.y, "lab-thin");
     return (
       out +
-      text(
-        cx,
-        250,
-        `Winkel: ${fmt(v.p * 3.6, 1)}°`,
-        "lab-text-small",
-        "middle",
-      ) +
+      text(cx, 250, `Winkel: ${fmt(v.p * 3.6, 1)}°`, "lab-text-small", "middle") +
       rail("p", "Prozent", v.p, 0, 100, 300) +
       "</svg>"
     );
@@ -289,32 +266,21 @@ const compare: LabView = {
       line(40, 160, 480, 160, "lab-axis");
     for (let t = -8; t <= 8; t++) {
       const x = lineX(t / 4);
-      out += line(
-        x,
-        t % 4 === 0 ? 150 : 155,
-        x,
-        t % 4 === 0 ? 170 : 165,
-        "lab-axis",
-      );
-      if (t % 4 === 0)
-        out += text(x, 188, fmt(t / 4), "lab-text-tick", "middle");
+      out += line(x, t % 4 === 0 ? 150 : 155, x, t % 4 === 0 ? 170 : 165, "lab-axis");
+      if (t % 4 === 0) out += text(x, 188, fmt(t / 4), "lab-text-tick", "middle");
     }
-    const clampX = (value: number) => lineX(Math.max(-2, Math.min(2, value)));
-    out +=
-      circle(clampX(p), 135, 8, "lab-point-a") +
-      text(clampX(p), 118, ft(v.a, v.b), "lab-text-a", "middle");
-    out +=
-      circle(clampX(q), 200, 8, "lab-point-b") +
-      text(clampX(q), 228, ft(v.c, v.d), "lab-text-b", "middle");
+    const clampX = (value: number) => lineX(value);
+    if (Math.abs(p) <= 2)
+      out +=
+        circle(clampX(p), 135, 8, "lab-point-a") +
+        text(clampX(p), 118, ft(v.a, v.b), "lab-text-a", "middle");
+    if (Math.abs(q) <= 2)
+      out +=
+        circle(clampX(q), 200, 8, "lab-point-b") +
+        text(clampX(q), 228, ft(v.c, v.d), "lab-text-b", "middle");
     return (
       out +
-      text(
-        260,
-        270,
-        `Hauptnenner ${r.common}: ${r.ext}`,
-        "lab-text-small",
-        "middle",
-      ) +
+      text(260, 270, `Hauptnenner ${r.common}: ${r.ext}`, "lab-text-small", "middle") +
       (Math.abs(p) > 2 || Math.abs(q) > 2
         ? text(
             260,
@@ -385,17 +351,7 @@ const addFractionsView: LabView = {
         `Ergebnis: ${result < 0 ? "−" : ""}${Math.abs(result)}/${common}`,
         "lab-text",
       ) +
-      strips(
-        Math.max(0, result),
-        cells,
-        40,
-        225,
-        440,
-        42,
-        "lab-fill-ok",
-        6,
-        1,
-      ) +
+      strips(Math.max(0, result), cells, 40, 225, 440, 42, "lab-fill-ok", 6, 1) +
       text(
         260,
         295,
@@ -437,18 +393,8 @@ const multFractions: LabView = {
     out += rect(x, y, cw * v.b, ch * v.d, "lab-unit");
     return (
       out +
-      text(
-        310,
-        90,
-        `${v.a} Spalten, ${v.b} ergeben ein Ganzes`,
-        "lab-text-small",
-      ) +
-      text(
-        310,
-        115,
-        `${v.c} Zeilen, ${v.d} ergeben ein Ganzes`,
-        "lab-text-small",
-      ) +
+      text(310, 90, `${v.a} Spalten (Einheit ${v.b})`, "lab-text-small") +
+      text(310, 115, `${v.c} Zeilen (Einheit ${v.d})`, "lab-text-small") +
       text(310, 150, `Doppelt gefärbt: ${v.a * v.c}`, "lab-text-small") +
       text(310, 175, `Das Ganze hat ${v.b * v.d} Teile`, "lab-text-small") +
       text(310, 210, `${v.a * v.c}/${v.b * v.d} = ${r.result}`, "lab-text") +
@@ -475,13 +421,7 @@ const divFractions: LabView = {
       out += rect(x + i * unit * scale, 160, unit * scale, 46, "lab-fill-b");
     const rest = total / unit - times;
     if (rest > 1e-9)
-      out += rect(
-        x + times * unit * scale,
-        160,
-        rest * unit * scale,
-        46,
-        "lab-fill-c",
-      );
+      out += rect(x + times * unit * scale, 160, rest * unit * scale, 46, "lab-fill-c");
     return (
       out +
       text(

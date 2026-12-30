@@ -13,8 +13,7 @@ export const bauten = makeLesson(5, 5, null, {
     {
       name: "Würfelzahl",
       html: "Anzahl = Summe aller Stapelhöhen",
-      quantities:
-        "Voraussetzung: jeder Stapel ist vom Boden an lückenlos gebaut.",
+      quantities: "Voraussetzung: jeder Stapel ist vom Boden an lückenlos gebaut.",
     },
   ],
   quiz: {
@@ -70,35 +69,25 @@ export const bauten = makeLesson(5, 5, null, {
   exercises: [
     {
       id: "bauplan",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(1, 4),
           b = rng.int(1, 4),
           c0 = rng.int(1, 4),
-          d = rng.int(1, 4),
+          d = rng.int(2, 4),
           total = a + b + c0 + d;
         return task(
-          level,
           `Ein lückenloser Würfelbau hat im Bauplan vorne die Höhen ${a} | ${b} und hinten ${c0} | ${d}. Wie viele Einheitswürfel sind verbaut?`,
-          `Ein lückenloser 2 × 2-Würfelbau hat vorne ${a} | ${b} und hinten ${c0} | ${d} als Stapelhöhen. Zähle alle Würfel und gib die beiden Höhen seiner Vorderansicht an.`,
-          [
-            num("Würfel:", total, "", 0),
-            ...(level === 2
-              ? [
-                  num("Vorderansicht links:", Math.max(a, c0), "", 0),
-                  num("Vorderansicht rechts:", Math.max(b, d), "", 0),
-                ]
-              : []),
-          ],
+          [num("Würfel:", total, "", 0)],
           "Addiere alle Höhen. In einer Ansicht zählt je Blicklinie nur die größte Höhe.",
           `${a} + ${b} + ${c0} + ${d} = ${total}. Vorne: Maximum aus ${a} und ${c0}; aus ${b} und ${d}.`,
-          `${total} Würfel${level === 2 ? `, Vorderansicht ${Math.max(a, c0)} | ${Math.max(b, d)}` : ""}.`,
+          `${total} Würfel.`,
           { a, b, c: c0, d },
         );
       },
     },
     {
       id: "erganzen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const height = rng.int(2, 5),
           a = rng.int(0, height),
           b = rng.int(0, height),
@@ -107,15 +96,8 @@ export const bauten = makeLesson(5, 5, null, {
           present = a + b + c0 + d,
           missing = 4 * height - present;
         return task(
-          level,
           `Ein Bauplan hat die Höhen ${a}, ${b}, ${c0}, ${d}. Auf allen vier Feldern soll ein Stapel der Höhe ${height} stehen. Wie viele Würfel fehlen?`,
-          `Ein lückenloser Bau mit Höhen ${a}, ${b}, ${c0}, ${d} soll zu einem Quader mit Grundfläche 2 × 2 und Höhe ${height} ergänzt werden. Wie viele Würfel werden ergänzt, und wie viele hat der fertige Quader?`,
-          [
-            num("Ergänzen:", missing, "", 0),
-            ...(level === 2
-              ? [num("Fertiger Quader:", 4 * height, "", 0)]
-              : []),
-          ],
+          [num("Ergänzen:", missing, "", 0)],
           "Berechne zuerst die Würfelzahl des ganzen Quaders, dann ziehe die vorhandenen Würfel ab.",
           `Ganz: 4 · ${height} = ${4 * height}. Vorhanden: ${present}. Fehlend: ${4 * height} − ${present}.`,
           `${missing} Würfel ergänzen.`,

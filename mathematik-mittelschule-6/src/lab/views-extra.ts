@@ -281,30 +281,25 @@ const rational: LabView = {
 
 const repeated: LabView = {
   render(v) {
-    const x = (a: number) => 260 + a * 17;
+    const distance = v.a * v.k;
+    const step = 380 / v.k;
+    const origin = distance < 0 ? 450 : distance > 0 ? 70 : 260;
+    const x = (i: number) => origin + i * Math.sign(distance) * step;
     let out =
-      open("Wiederholte Änderungen mit gleich langen Pfeilen") +
+      open("Wiederholte Änderungen auf der Zahlengeraden") +
       title(`${v.k} gleiche Schritte von ${fmt(v.a)}`) +
-      arrow(30, 220, 490, 220, "lab-axis") +
-      text(260, 248, "0", "lab-text-tick", "middle");
-    for (let i = 0; i < v.k; i++)
-      out += arrow(
-        x(i * v.a),
-        110 + (i % 2) * 36,
-        x((i + 1) * v.a),
-        110 + (i % 2) * 36,
-        "lab-curve",
-        3,
-      );
+      arrow(30, 210, 490, 210, "lab-axis");
+    for (let i = 0; i <= (distance ? v.k : 0); i++) {
+      out +=
+        line(x(i), 154, x(i), 204, "lab-grid") +
+        line(x(i), 203, x(i), 218, "lab-axis") +
+        text(x(i), 240, fmt(i * v.a), "lab-text-tick", "middle");
+      if (i) out += arrow(x(i - 1), 145, x(i), 145, "lab-curve", 3);
+    }
+    out += circle(x(v.k), 210, 6, "lab-fill-b");
     return (
       out +
-      text(
-        260,
-        285,
-        `Gesamtänderung ${fmt(v.a * v.k)}`,
-        "lab-text-big",
-        "middle",
-      ) +
+      text(260, 285, `Gesamtänderung ${fmt(v.a * v.k)}`, "lab-text-big", "middle") +
       "</svg>"
     );
   },

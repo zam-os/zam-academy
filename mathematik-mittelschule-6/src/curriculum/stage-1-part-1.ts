@@ -21,7 +21,7 @@ import {
   range as r,
   task,
 } from "./builders";
-import { numberField as num, choiceField as pick, yesNo } from "./helpers";
+import { numberField as num, choiceField as pick } from "./helpers";
 
 const L = (step: number, content: Parameters<typeof makeLesson>[3]) =>
   makeLesson(1, step, null, content);
@@ -35,8 +35,7 @@ function properFraction(rng: Rng, denominators: number[]): [number, number] {
 }
 
 /** A money amount with both decimals, as on a price tag: "0,60". */
-const euro = (value: number) =>
-  roundSchool(value, 2).toFixed(2).replace(".", ",");
+const euro = (value: number) => roundSchool(value, 2).toFixed(2).replace(".", ",");
 
 const ratio = (n: number, d: number) => {
   const [z, m] = reduce(n, d);
@@ -81,7 +80,7 @@ const grundvorstellungen = L(1, {
     [
       o("share", "Bruch", (v) => `${v.z}/${v.n}`),
       o("value", "Als Dezimalzahl", (v) => v.z / v.n, "", 3),
-      o("of", "Davon von 120 €", (v) => (120 * v.z) / v.n, "€"),
+      o("of", "Anteil von 120 €", (v) => (120 * v.z) / v.n, "€"),
     ],
     [
       {
@@ -104,55 +103,40 @@ const grundvorstellungen = L(1, {
   exercises: [
     {
       id: "anteil",
-      make: (rng, level) => {
+      guided: (rng) => {
         const n = rng.pick([4, 5, 6, 8, 10, 12]);
         const z = rng.int(1, n - 1);
         return task(
-          level,
           `Ein Rechteck ist in ${n} gleich große Teile geteilt, ${z} davon sind gefärbt. Welcher Anteil ist gefärbt? Gib den gekürzten Bruch an.`,
-          `In einer Klasse mit ${n * 2} Kindern kommen ${z * 2} mit dem Fahrrad, alle anderen zu Fuß. Welcher Anteil kommt zu Fuß? Gib den gekürzten Bruch an.`,
-          level === 1 ? fractionFields(z, n) : fractionFields(n - z, n),
+          fractionFields(z, n),
           "Anteil = gesuchte Teile : alle Teile, danach kürzen.",
-          level === 1
-            ? `${z} von ${n} Teilen sind ${frac(z, n)}.`
-            : `Zu Fuß kommen ${2 * n} − ${2 * z} = ${2 * (n - z)} Kinder, also ${frac(2 * (n - z), 2 * n)}.`,
-          `Der Anteil ist ${ratio(level === 1 ? z : n - z, n)}.`,
+          `${z} von ${n} Teilen sind ${frac(z, n)}.`,
+          `Der Anteil ist ${ratio(z, n)}.`,
           { n, z },
         );
       },
     },
     {
       id: "befehl",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [z, n] = properFraction(rng, [3, 4, 5, 6, 8]);
         const g = n * rng.int(2, 12);
         const part = (g * z) / n;
         return task(
-          level,
           `Berechne ${frac(z, n)} von ${g} €.`,
-          `${g} Kinder sind in der Jahrgangsstufe. ${frac(z, n)} von ihnen fahren mit dem Bus. Wie viele Kinder fahren nicht mit dem Bus?`,
           [
-            level === 1
-              ? num("Bruchteil =", part, "€", 2, {
-                  slips: [
-                    {
-                      value: g / n,
-                      hint: "Das ist erst ein Teil. Nimm ihn noch mit dem Zähler mal.",
-                    },
-                  ],
-                })
-              : num("Anzahl =", g - part, "Kinder", 0, {
-                  slips: [
-                    {
-                      value: part,
-                      hint: "So viele fahren mit dem Bus. Gesucht sind die anderen.",
-                    },
-                  ],
-                }),
+            num("Bruchteil =", part, "€", 2, {
+              slips: [
+                {
+                  value: g / n,
+                  hint: "Das ist erst ein Teil. Nimm ihn noch mit dem Zähler mal.",
+                },
+              ],
+            }),
           ],
           "Durch den Nenner teilen, mit dem Zähler malnehmen.",
-          `${g} : ${n} = ${g / n}, ${g / n} · ${z} = ${part}.${level === 2 ? ` ${g} − ${part} = ${g - part}.` : ""}`,
-          level === 1 ? `${part} €.` : `${g - part} Kinder.`,
+          `${g} : ${n} = ${g / n}, ${g / n} · ${z} = ${part}.`,
+          `${part} €.`,
           { z, n, g },
         );
       },
@@ -178,8 +162,7 @@ const bruchformen = L(2, {
     question: "Welcher Bruch ist ein unechter Bruch?",
     options: ["9/4", "4/9", "1/9"],
     correctIndex: 0,
-    explanation:
-      "Bei 9/4 ist der Zähler größer als der Nenner; der Wert liegt über 1.",
+    explanation: "Bei 9/4 ist der Zähler größer als der Nenner; der Wert liegt über 1.",
   },
   lab: lab(
     "mixed",
@@ -211,51 +194,29 @@ const bruchformen = L(2, {
   exercises: [
     {
       id: "umwandeln",
-      make: (rng, level) => {
+      guided: (rng) => {
         const n = rng.pick([3, 4, 5, 6, 8]);
         const g = rng.int(1, 5);
         let rest = rng.int(1, n - 1);
         while (gcd(rest, n) !== 1) rest = rng.int(1, n - 1);
         const z = g * n + rest;
-        return level === 1
-          ? task(
-              level,
-              `Schreibe ${frac(z, n)} als gemischten Bruch.`,
-              "",
-              [
-                num("Ganze =", g, "", 0),
-                num("Zähler =", rest, "", 0),
-                num("Nenner =", n, "", 0),
-              ],
-              "Zähler durch Nenner: Ergebnis sind die Ganzen, der Rest ist der neue Zähler.",
-              `${z} : ${n} = ${g} Rest ${rest}.`,
-              `${g} ${rest}/${n}.`,
-              { z, n },
-            )
-          : task(
-              level,
-              "",
-              `In einem Krug sind ${g} ${frac(rest, n)} Liter Saft. Du füllst ihn in Gläser mit je ${frac(1, n)} Liter. Wie viele Gläser kannst du füllen?`,
-              [
-                num("Anzahl =", z, "Gläser", 0, {
-                  slips: [
-                    {
-                      value: g + rest,
-                      hint: "Rechne die Ganzen erst in Teile um: Ganze mal Nenner.",
-                    },
-                  ],
-                }),
-              ],
-              "Schreibe den gemischten Bruch als unechten Bruch.",
-              `${g} ${frac(rest, n)} = ${frac(`${g} · ${n} + ${rest}`, n)} = ${frac(z, n)}.`,
-              `${z} Gläser.`,
-              { z, n },
-            );
+        return task(
+          `Schreibe ${frac(z, n)} als gemischten Bruch.`,
+          [
+            num("Ganze =", g, "", 0),
+            num("Zähler =", rest, "", 0),
+            num("Nenner =", n, "", 0),
+          ],
+          "Zähler durch Nenner: Ergebnis sind die Ganzen, der Rest ist der neue Zähler.",
+          `${z} : ${n} = ${g} Rest ${rest}.`,
+          `${g} ${rest}/${n}.`,
+          { z, n },
+        );
       },
     },
     {
       id: "erkennen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const n = rng.pick([3, 4, 5, 6, 7, 8]);
         const type = rng.int(0, 2);
         const z =
@@ -270,15 +231,8 @@ const bruchformen = L(2, {
           "unechter Bruch, genau ganze Zahl",
         ];
         return task(
-          level,
           `Um welche Art von Bruch handelt es sich bei ${frac(z, n)}?`,
-          `Ordne ${frac(z, n)} ein und gib an, wie viele ganze Einheiten darin stecken. Wäre der Bruch weniger als ein Ganzes, wären es 0.`,
-          [
-            pick("Art des Bruchs", options, type),
-            ...(level === 2
-              ? [num("Ganze Einheiten =", Math.floor(z / n), "", 0)]
-              : []),
-          ],
+          [pick("Art des Bruchs", options, type)],
           "Vergleiche Zähler und Nenner, dann teile den Zähler durch den Nenner.",
           `${z} : ${n} = ${Math.floor(z / n)} Rest ${z % n}.`,
           `${options[type]} (${mixedText(z, n)}).`,
@@ -350,61 +304,44 @@ const bruchteile = L(3, {
   exercises: [
     {
       id: "bruchteil",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [z, n] = properFraction(rng, [3, 4, 5, 8, 10]);
         const g = n * rng.int(3, 20);
         const part = (g * z) / n;
         const unit = rng.pick(["kg", "m", "€"]);
         return task(
-          level,
           `Berechne ${frac(z, n)} von ${g} ${unit}.`,
-          `Lena hat ${g} € gespart. Sie gibt ${frac(z, n)} davon für ein Spiel aus. Wie viel Geld bleibt ihr?`,
-          [
-            level === 1
-              ? num("Bruchteil =", part, unit, 2)
-              : num("Rest =", g - part, "€", 2, {
-                  slips: [
-                    {
-                      value: part,
-                      hint: "Das hat sie ausgegeben. Gesucht ist, was übrig bleibt.",
-                    },
-                  ],
-                }),
-          ],
+          [num("Bruchteil =", part, unit, 2)],
           "Ganzes durch Nenner, dann mal Zähler.",
-          `${g} : ${n} · ${z} = ${part}.${level === 2 ? ` Übrig: ${g} − ${part} = ${g - part}.` : ""}`,
-          level === 1 ? `${part} ${unit}.` : `${g - part} €.`,
+          `${g} : ${n} · ${z} = ${part}.`,
+          `${part} ${unit}.`,
           { z, n, g },
         );
       },
     },
     {
       id: "ganzes",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [z, n] = properFraction(rng, [3, 4, 5, 8]);
         const unitValue = rng.int(2, 15);
         const whole = n * unitValue;
         const part = z * unitValue;
-        const rest = whole - part;
+
         return task(
-          level,
           `${frac(z, n)} einer Strecke sind ${part} km. Wie lang ist die ganze Strecke?`,
-          `Mia hat ${frac(z, n)} ihres Geldes ausgegeben und noch ${rest} € übrig. Wie viel Geld hatte sie am Anfang?`,
           [
-            num("Das Ganze =", whole, level === 1 ? "km" : "€", 2, {
+            num("Das Ganze =", whole, "km", 2, {
               slips: [
                 {
-                  value: level === 1 ? (part * z) / n : (rest * z) / n,
+                  value: (part * z) / n,
                   hint: "Du hast noch einmal den Bruchteil berechnet. Gehe rückwärts: erst durch den Zähler, dann mal den Nenner.",
                 },
               ],
             }),
           ],
           "Bruchteil durch Zähler ergibt einen Teil; mal Nenner ergibt das Ganze.",
-          level === 1
-            ? `${part} : ${z} · ${n} = ${whole}.`
-            : `Übrig sind ${frac(n - z, n)}. ${rest} : ${n - z} · ${n} = ${whole}.`,
-          `${whole} ${level === 1 ? "km" : "€"}.`,
+          `${part} : ${z} · ${n} = ${whole}.`,
+          `${whole} ${"km"}.`,
           { z, n, whole },
         );
       },
@@ -465,7 +402,7 @@ const erweitern = L(4, {
       },
       {
         id: "kuerzbar",
-        text: "Stelle 4/6 ein: Im Bruch steckt noch ein gemeinsamer Teiler, gekürzt ist er 2/3.",
+        text: "Stelle 4/6 mit Faktor 1 ein.",
         check: (v) => v.z === 4 && v.n === 6 && v.k === 1,
       },
     ],
@@ -473,14 +410,12 @@ const erweitern = L(4, {
   exercises: [
     {
       id: "erweitern",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [z, n] = properFraction(rng, [2, 3, 4, 5, 6]);
-        if (level === 1) {
+        {
           const k = rng.int(2, 8);
           return task(
-            level,
             `Erweitere ${frac(z, n)} mit ${k}.`,
-            "",
             [num("Zähler =", z * k, "", 0), num("Nenner =", n * k, "", 0)],
             "Zähler und Nenner mit derselben Zahl malnehmen.",
             `${z} · ${k} = ${z * k}, ${n} · ${k} = ${n * k}.`,
@@ -488,50 +423,23 @@ const erweitern = L(4, {
             { z, n, k },
           );
         }
-        const target = n * rng.int(4, 9);
-        return task(
-          level,
-          "",
-          `In einem Lostopf sind ${frac(z, n)} aller Lose Gewinne. Es sind ${target} Lose. Schreibe den Anteil als Bruch mit dem Nenner ${target}. Wie viele Gewinnlose sind es also?`,
-          [num("Gewinnlose =", (z * target) / n, "", 0)],
-          "Welcher Faktor macht aus dem Nenner den gewünschten Nenner?",
-          `${n} · ${target / n} = ${target}, also auch ${z} · ${target / n} = ${(z * target) / n}.`,
-          `${(z * target) / n} Gewinnlose.`,
-          { z, n, target },
-        );
       },
     },
     {
       id: "kuerzen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [z, n] = properFraction(rng, [3, 4, 5, 7, 8, 9]);
-        const k = rng.int(2, 9);
+        const k = rng.int(z === 3 && n === 4 ? 3 : 2, 9);
         const top = z * k;
         const bottom = n * k;
-        return level === 1
-          ? task(
-              level,
-              `Kürze ${frac(top, bottom)} vollständig.`,
-              "",
-              fractionFields(top, bottom),
-              "Teile Zähler und Nenner durch ihren größten gemeinsamen Teiler.",
-              `Der ggT von ${top} und ${bottom} ist ${gcd(top, bottom)}.`,
-              `${ratio(top, bottom)}.`,
-              { top, bottom },
-            )
-          : task(
-              level,
-              "",
-              `Bei einem Quiz hat Jonas ${top} von ${bottom} Fragen richtig beantwortet. Gib seinen Anteil richtiger Antworten vollständig gekürzt an. War es mehr als die Hälfte?`,
-              [
-                ...fractionFields(top, bottom),
-                yesNo("Mehr als die Hälfte?", 2 * z > n),
-              ],
-              "Anteil aufstellen, kürzen, dann mit 1/2 vergleichen.",
-              `${frac(top, bottom)} = ${ratio(top, bottom)}.`,
-              `${ratio(top, bottom)}, ${2 * z > n ? "mehr" : "nicht mehr"} als die Hälfte.`,
-              { top, bottom },
-            );
+        return task(
+          `Kürze ${frac(top, bottom)} vollständig.`,
+          fractionFields(top, bottom),
+          "Teile Zähler und Nenner durch ihren größten gemeinsamen Teiler.",
+          `Der ggT von ${top} und ${bottom} ist ${gcd(top, bottom)}.`,
+          `${ratio(top, bottom)}.`,
+          { top, bottom },
+        );
       },
     },
   ],
@@ -569,9 +477,7 @@ const stellenwerte = L(5, {
       r("c", "Tausendstel", 0, 9, 0),
     ],
     [
-      o("number", "Zahl", (v) =>
-        fmt(v.e + v.a / 10 + v.b / 100 + v.c / 1000, 3),
-      ),
+      o("number", "Zahl", (v) => fmt(v.e + v.a / 10 + v.b / 100 + v.c / 1000, 3)),
       o("fraction", "Als Bruch", (v) => {
         const top = v.e * 1000 + v.a * 100 + v.b * 10 + v.c;
         return ratio(top, 1000);
@@ -598,70 +504,36 @@ const stellenwerte = L(5, {
   exercises: [
     {
       id: "stelle",
-      make: (rng, level) => {
+      guided: (rng) => {
         const e = rng.int(1, 9);
         const digits = rng.shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, 3);
         const value = e + digits[0] / 10 + digits[1] / 100 + digits[2] / 1000;
         const place = rng.int(0, 2);
-        const names = [
-          "Zehntelstelle",
-          "Hundertstelstelle",
-          "Tausendstelstelle",
-        ];
-        return level === 1
-          ? task(
-              level,
-              `Welche Ziffer steht in ${fmt(value, 3)} an der ${names[place]}?`,
-              "",
-              [num("Ziffer =", digits[place], "", 0)],
-              "Nach dem Komma: Zehntel, Hundertstel, Tausendstel.",
-              `Die Stellen nach dem Komma sind ${digits[0]}, ${digits[1]} und ${digits[2]}.`,
-              `${digits[place]}.`,
-              { value },
-            )
-          : task(
-              level,
-              "",
-              `Schreibe als Dezimalzahl: ${e} Einer, ${digits[2]} Tausendstel und ${digits[0]} Zehntel. Achte auf die fehlende Stelle.`,
-              [num("Zahl =", e + digits[0] / 10 + digits[2] / 1000, "", 3)],
-              "Trage die Ziffern in die Stellenwerttafel ein; leere Stellen füllst du mit 0.",
-              `E = ${e}, z = ${digits[0]}, h = 0, t = ${digits[2]}.`,
-              `${fmt(e + digits[0] / 10 + digits[2] / 1000, 3)}.`,
-              { e },
-            );
+        const names = ["Zehntelstelle", "Hundertstelstelle", "Tausendstelstelle"];
+        return task(
+          `Welche Ziffer steht in ${fmt(value, 3)} an der ${names[place]}?`,
+          [num("Ziffer =", digits[place], "", 0)],
+          "Nach dem Komma: Zehntel, Hundertstel, Tausendstel.",
+          `Die Stellen nach dem Komma sind ${digits[0]}, ${digits[1]} und ${digits[2]}.`,
+          `${digits[place]}.`,
+          { value },
+        );
       },
     },
     {
       id: "als-bruch",
-      make: (rng, level) => {
+      guided: (rng) => {
         const top = rng.pick([
-          5, 15, 25, 35, 45, 55, 65, 75, 85, 95, 2, 4, 6, 8, 12, 14, 16, 18, 22,
-          24,
+          5, 15, 25, 35, 45, 55, 65, 75, 85, 95, 2, 4, 6, 8, 12, 14, 16, 18, 22, 24,
         ]);
         const value = top / 100;
-        if (level === 1)
-          return task(
-            level,
-            `Schreibe ${fmt(value)} als vollständig gekürzten Bruch.`,
-            "",
-            fractionFields(top, 100),
-            "Lies die letzte Stelle ab: Hundertstel. Dann kürzen.",
-            `${fmt(value)} = ${frac(top, 100)}.`,
-            `${ratio(top, 100)}.`,
-            { top },
-          );
-        const a = rng.int(1, 9);
-        const b = rng.int(1, 9);
-        const c0 = rng.int(1, 9);
         return task(
-          level,
-          "",
-          `Berechne im Kopf ${frac(a, 10)} + ${frac(b, 100)} + ${frac(c0, 1000)} und schreibe das Ergebnis als Dezimalzahl.`,
-          [num("Summe =", a / 10 + b / 100 + c0 / 1000, "", 3)],
-          "Jeder Bruch gehört an genau eine Stelle nach dem Komma.",
-          `z = ${a}, h = ${b}, t = ${c0}.`,
-          `${fmt(a / 10 + b / 100 + c0 / 1000, 3)}.`,
-          { a, b, c0 },
+          `Schreibe ${fmt(value)} als vollständig gekürzten Bruch.`,
+          fractionFields(top, 100),
+          "Lies die letzte Stelle ab: Hundertstel. Dann kürzen.",
+          `${fmt(value)} = ${frac(top, 100)}.`,
+          `${ratio(top, 100)}.`,
+          { top },
         );
       },
     },
@@ -724,72 +596,42 @@ const darstellungen = L(6, {
   exercises: [
     {
       id: "wechsel",
-      make: (rng, level) => {
-        const [z, n] = properFraction(rng, [2, 4, 5, 10, 20, 25]);
+      guided: (rng) => {
+        const [given, n] = properFraction(rng, [2, 4, 5, 10, 20, 25]);
+        const z = given === 2 && n === 5 ? 3 : given;
         const p = (100 * z) / n;
-        if (level === 1)
-          return task(
-            level,
-            `Schreibe ${frac(z, n)} als Dezimalzahl und in Prozent.`,
-            "",
-            [num("Dezimalzahl =", z / n, "", 2), num("Prozent =", p, "%", 0)],
-            "Erweitere auf den Nenner 100: Der Zähler ist dann der Prozentwert.",
-            `${frac(z, n)} = ${frac(p, 100)}.`,
-            `${fmt(z / n)} = ${fmt(p)} %.`,
-            { z, n },
-          );
-        const f = rng.int(2, 6);
         return task(
-          level,
-          "",
-          `Von ${n * f} befragten Kindern lesen ${z * f} gern Comics. Gib den Anteil als gekürzten Bruch, als Dezimalzahl und in Prozent an.`,
-          [
-            ...fractionFields(z * f, n * f),
-            num("Dezimalzahl =", z / n, "", 2),
-            num("Prozent =", p, "%", 0),
-          ],
-          "Anteil aufstellen, kürzen, auf den Nenner 100 erweitern.",
-          `${frac(z * f, n * f)} = ${ratio(z, n)} = ${frac(p, 100)}.`,
-          `${ratio(z, n)} = ${fmt(z / n)} = ${fmt(p)} %.`,
-          { z, n, f },
+          `Schreibe ${frac(z, n)} als Dezimalzahl und in Prozent.`,
+          [num("Dezimalzahl =", z / n, "", 2), num("Prozent =", p, "%", 0)],
+          "Erweitere auf den Nenner 100: Der Zähler ist dann der Prozentwert.",
+          `${frac(z, n)} = ${frac(p, 100)}.`,
+          `${fmt(z / n)} = ${fmt(p)} %.`,
+          { z, n },
         );
       },
     },
     {
       id: "kreissektor",
-      make: (rng, level) => {
+      guided: (rng) => {
         const p = rng.pick([5, 10, 15, 20, 25, 30, 40, 45, 50, 60, 75]);
         const angle = p * 3.6;
-        return level === 1
-          ? task(
-              level,
-              `Ein Kreisdiagramm zeigt ${p} %. Wie groß ist der Winkel des Kreissektors?`,
-              "",
-              [
-                num("Winkel =", angle, "°", 0, {
-                  slips: [
-                    {
-                      value: p,
-                      hint: "Prozent sind noch keine Grad. 100 % entsprechen 360°.",
-                    },
-                  ],
-                }),
+        return task(
+          `Ein Kreisdiagramm zeigt ${p} %. Wie groß ist der Winkel des Kreissektors?`,
+          [
+            num("Winkel =", angle, "°", 0, {
+              slips: [
+                {
+                  value: p,
+                  hint: "Prozent sind noch keine Grad. 100 % entsprechen 360°.",
+                },
               ],
-              "100 % sind 360°, also 1 % sind 3,6°.",
-              `${p} · 3,6° = ${fmt(angle)}°.`,
-              `${fmt(angle)}°.`,
-              { p },
-            )
-          : task(
-              level,
-              "",
-              `In einem Kreisdiagramm zur Lieblingssportart hat der Sektor für Fußball einen Winkel von ${fmt(angle)}°. Welchem Anteil entspricht das? Gib die Prozent und den gekürzten Bruch an.`,
-              [num("Prozent =", p, "%", 0), ...fractionFields(p, 100)],
-              "Winkel durch 360° ergibt den Anteil.",
-              `${fmt(angle)} : 360 = ${fmt(p / 100)}.`,
-              `${p} % = ${ratio(p, 100)}.`,
-              { p },
-            );
+            }),
+          ],
+          "100 % sind 360°, also 1 % sind 3,6°.",
+          `${p} · 3,6° = ${fmt(angle)}°.`,
+          `${fmt(angle)}°.`,
+          { p },
+        );
       },
     },
   ],
@@ -806,8 +648,7 @@ const addieren = L(7, {
     {
       name: "Gleichnamige Brüche",
       html: `${frac("a", "n")} + ${frac("b", "n")} = ${frac("a + b", "n")}`,
-      quantities:
-        "der Nenner bleibt gleich; bei − werden die Zähler subtrahiert",
+      quantities: "der Nenner bleibt gleich; bei − werden die Zähler subtrahiert",
     },
     {
       name: "Ungleichnamige Brüche",
@@ -819,8 +660,7 @@ const addieren = L(7, {
     question: "Was ergibt 1/4 + 1/2?",
     options: ["3/4", "2/6", "2/4"],
     correctIndex: 0,
-    explanation:
-      "1/2 = 2/4, also 1/4 + 2/4 = 3/4. Die Nenner addiert man nicht.",
+    explanation: "1/2 = 2/4, also 1/4 + 2/4 = 3/4. Die Nenner addiert man nicht.",
   },
   lab: lab(
     "add-fractions",
@@ -847,59 +687,41 @@ const addieren = L(7, {
       {
         id: "summe",
         text: "Berechne 1/2 + 1/3.",
-        check: (v) =>
-          v.a === 1 && v.b === 2 && v.c === 1 && v.d === 3 && v.op === 0,
+        check: (v) => v.a === 1 && v.b === 2 && v.c === 1 && v.d === 3 && v.op === 0,
       },
       {
         id: "differenz",
         text: "Berechne 3/4 − 1/2.",
-        check: (v) =>
-          v.a === 3 && v.b === 4 && v.c === 1 && v.d === 2 && v.op === 1,
+        check: (v) => v.a === 3 && v.b === 4 && v.c === 1 && v.d === 2 && v.op === 1,
       },
       {
         id: "zwoelftel",
         text: "Berechne 1/4 + 1/6 mit dem Hauptnenner 12.",
-        check: (v) =>
-          v.a === 1 && v.b === 4 && v.c === 1 && v.d === 6 && v.op === 0,
+        check: (v) => v.a === 1 && v.b === 4 && v.c === 1 && v.d === 6 && v.op === 0,
       },
     ],
   ),
   exercises: [
     {
       id: "summe",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [a, b] = properFraction(rng, [2, 3, 4, 5, 6, 8]);
-        const [c0, d] = properFraction(rng, [3, 4, 5, 6, 8, 10]);
+        const [c0, d] = properFraction(rng, [3, 5, 6, 8, 10]);
         const [z, m] = addFractions(a, b, c0, d);
         const h = lcm(b, d);
-        if (level === 1)
-          return task(
-            level,
-            `Berechne ${frac(a, b)} + ${frac(c0, d)} und kürze vollständig.`,
-            "",
-            fractionFields(a * d + c0 * b, b * d),
-            `Bringe beide Brüche auf den Hauptnenner.`,
-            `Hauptnenner ${h}: ${frac((a * h) / b, h)} + ${frac((c0 * h) / d, h)} = ${frac((a * h) / b + (c0 * h) / d, h)}.`,
-            `${ratio(z, m)}.`,
-            { a, b, c0, d },
-          );
-        const [ga, gb] = [rng.int(1, 3), rng.int(1, 3)];
-        const [zz, mm] = addFractions(ga * b + a, b, gb * d + c0, d);
         return task(
-          level,
-          "",
-          `Für ein Rezept brauchst du ${ga} ${frac(a, b)} Tassen Mehl und ${gb} ${frac(c0, d)} Tassen Zucker. Wie viele Tassen sind das zusammen? Gib einen gekürzten unechten Bruch an.`,
-          fractionFields(zz, mm),
-          "Schreibe beide gemischten Brüche als unechte Brüche.",
-          `${frac(ga * b + a, b)} + ${frac(gb * d + c0, d)} mit dem Hauptnenner ${h}.`,
-          `${ratio(zz, mm)} = ${mixedText(zz, mm)} Tassen.`,
-          { a, b, c0, d, ga, gb },
+          `Berechne ${frac(a, b)} + ${frac(c0, d)} und kürze vollständig.`,
+          fractionFields(a * d + c0 * b, b * d),
+          `Bringe beide Brüche auf den Hauptnenner.`,
+          `Hauptnenner ${h}: ${frac((a * h) / b, h)} + ${frac((c0 * h) / d, h)} = ${frac((a * h) / b + (c0 * h) / d, h)}.`,
+          `${ratio(z, m)}.`,
+          { a, b, c0, d },
         );
       },
     },
     {
       id: "differenz",
-      make: (rng, level) => {
+      guided: (rng) => {
         let [a, b] = properFraction(rng, [2, 3, 4, 5, 6]);
         let [c0, d] = properFraction(rng, [3, 4, 6, 8, 10]);
         if (a * d === c0 * b) c0 = c0 === d - 1 ? 1 : d - 1;
@@ -907,28 +729,13 @@ const addieren = L(7, {
         if (a * d < c0 * b) [a, b, c0, d] = [c0, d, a, b];
         const [z, m] = subFractions(a, b, c0, d);
         const h = lcm(b, d);
-        if (level === 1)
-          return task(
-            level,
-            `Berechne ${frac(a, b)} − ${frac(c0, d)} und kürze vollständig.`,
-            "",
-            fractionFields(a * d - c0 * b, b * d),
-            "Hauptnenner suchen, erweitern, Zähler subtrahieren.",
-            `Hauptnenner ${h}: ${frac((a * h) / b, h)} − ${frac((c0 * h) / d, h)}.`,
-            `${ratio(z, m)}.`,
-            { a, b, c0, d },
-          );
-        const x = rng.pick([3, 5, 6, 8]);
-        const [restZ, restM] = subFractions(3, 4, 1, x);
         return task(
-          level,
-          "",
-          `Im Schulgarten ist ${frac(1, 4)} der Fläche mit Tomaten und ${frac(1, x)} mit Salat bepflanzt. Welcher Anteil bleibt frei? Gib den gekürzten Bruch an.`,
-          fractionFields(restZ, restM),
-          "Das Ganze ist 1. Ziehe beide Anteile davon ab.",
-          `1 − ${frac(1, 4)} − ${frac(1, x)} = ${ratio(restZ, restM)}.`,
-          `${ratio(restZ, restM)}.`,
-          { restZ, restM },
+          `Berechne ${frac(a, b)} − ${frac(c0, d)} und kürze vollständig.`,
+          fractionFields(a * d - c0 * b, b * d),
+          "Hauptnenner suchen, erweitern, Zähler subtrahieren.",
+          `Hauptnenner ${h}: ${frac((a * h) / b, h)} − ${frac((c0 * h) / d, h)}.`,
+          `${ratio(z, m)}.`,
+          { a, b, c0, d },
         );
       },
     },
@@ -994,14 +801,12 @@ const multiplizieren = L(8, {
   exercises: [
     {
       id: "bruch-mal-bruch",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [a, b] = properFraction(rng, [2, 3, 4, 5, 6, 8]);
-        const [c0, d] = properFraction(rng, [3, 4, 5, 6, 7, 9]);
+        const [c0, d] = properFraction(rng, [3, 6, 7, 9]);
         const [z, m] = mulFractions(a, b, c0, d);
         return task(
-          level,
           `Berechne ${frac(a, b)} · ${frac(c0, d)} und kürze vollständig.`,
-          `${frac(c0, d)} eines Beets sind bepflanzt, davon sind ${frac(a, b)} Karotten. Welcher Anteil des ganzen Beets besteht aus Karotten?`,
           fractionFields(a * c0, b * d),
           "Zähler mal Zähler, Nenner mal Nenner, dann kürzen.",
           `${frac(`${a} · ${c0}`, `${b} · ${d}`)} = ${frac(a * c0, b * d)}.`,
@@ -1012,34 +817,17 @@ const multiplizieren = L(8, {
     },
     {
       id: "mit-ganzen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [a, b] = properFraction(rng, [2, 3, 4, 5, 8]);
         const k = rng.int(2, 9);
         const [z, m] = mulFractions(k, 1, a, b);
-        if (level === 1)
-          return task(
-            level,
-            `Berechne ${k} · ${frac(a, b)}. Gib das Ergebnis als Dezimalzahl oder Bruch an.`,
-            "",
-            [num("Ergebnis =", (k * a) / b, "", 3)],
-            "Nur den Zähler mit der ganzen Zahl malnehmen.",
-            `${k} · ${a} = ${k * a}, also ${frac(k * a, b)}.`,
-            `${ratio(z, m)} = ${fmt((k * a) / b, 3)}.`,
-            { k, a, b },
-          );
-        const g = rng.int(1, 3);
-        const top = g * b + a;
-        const [e, f] = properFraction(rng, [3, 4, 5]);
-        const [zz, mm] = mulFractions(top, b, e, f);
         return task(
-          level,
-          "",
-          `Eine Strecke ist ${g} ${frac(a, b)} km lang. Nach ${frac(e, f)} der Strecke machst du Pause. Wie viele Kilometer hast du dann zurückgelegt? Gib einen gekürzten Bruch an.`,
-          fractionFields(top * e, b * f),
-          "Schreibe den gemischten Bruch als unechten Bruch, „von“ heißt „mal“.",
-          `${g} ${frac(a, b)} = ${frac(top, b)}. ${frac(top, b)} · ${frac(e, f)}.`,
-          `${ratio(zz, mm)} km.`,
-          { top, b, e, f },
+          `Berechne ${k} · ${frac(a, b)}. Gib einen Bruch an oder runde auf Tausendstel.`,
+          [num("Ergebnis =", (k * a) / b, "", 3)],
+          "Nur den Zähler mit der ganzen Zahl malnehmen.",
+          `${k} · ${a} = ${k * a}, also ${frac(k * a, b)}.`,
+          `${ratio(z, m)} ${(k * a * 1000) % b === 0 ? "=" : "≈"} ${fmt((k * a) / b, 3)}.`,
+          { k, a, b },
         );
       },
     },
@@ -1111,77 +899,42 @@ const dezimalMult = L(9, {
   exercises: [
     {
       id: "mal",
-      make: (rng, level) => {
-        const a = rng.int(2, 99) / 10;
+      guided: (rng) => {
+        const a = rng.int(7, 99) / 10;
         const b = rng.int(2, 9) / 10;
         const product = clean(a * b);
-        if (level === 1)
-          return task(
-            level,
-            `Berechne das Produkt ${fmt(a, 1)} · ${fmt(b, 1)}. Achte auf die Nachkommastellen.`,
-            "",
-            [
-              num("Produkt =", product, "", 2, {
-                slips: [
-                  {
-                    value: clean(product * 10),
-                    hint: "Zähle die Stellen nach dem Komma beider Faktoren zusammen.",
-                  },
-                ],
-              }),
-            ],
-            "Ohne Komma rechnen, dann die Stellen nach dem Komma zusammenzählen.",
-            `${Math.round(a * 10)} · ${Math.round(b * 10)} = ${Math.round(a * 10) * Math.round(b * 10)}; zwei Stellen nach dem Komma.`,
-            `${fmt(product)}.`,
-            { a, b },
-          );
-        const metres = rng.pick([1.5, 2.5, 3.5, 4.5]);
-        const price = rng.int(120, 480) / 100;
-        const cost = clean(metres * price);
         return task(
-          level,
-          "",
-          `Stoff kostet ${fmt(price)} € pro Meter. Du kaufst ${fmt(metres)} m. Wie viel kostet das? Runde auf Cent.`,
-          [num("Preis =", roundSchool(cost, 2), "€", 2)],
-          "Meter mal Preis pro Meter; Geld auf zwei Stellen nach dem Komma.",
-          `${fmt(metres)} · ${fmt(price)} = ${fmt(cost, 3)}.`,
-          `${fmt(roundSchool(cost, 2), 2)} €.`,
-          { metres, price },
+          `Berechne das Produkt ${fmt(a, 1)}${Number.isInteger(a) ? ",0" : ""} · ${fmt(b, 1)}. Achte auf die Nachkommastellen.`,
+          [
+            num("Produkt =", product, "", 2, {
+              slips: [
+                {
+                  value: clean(product * 10),
+                  hint: "Zähle die Stellen nach dem Komma beider Faktoren zusammen.",
+                },
+              ],
+            }),
+          ],
+          "Ohne Komma rechnen, dann die Stellen nach dem Komma zusammenzählen.",
+          `${Math.round(a * 10)} · ${Math.round(b * 10)} = ${Math.round(a * 10) * Math.round(b * 10)}; zwei Stellen nach dem Komma.`,
+          `${fmt(product)}.`,
+          { a, b },
         );
       },
     },
     {
       id: "durch",
-      make: (rng, level) => {
+      guided: (rng) => {
         const divisor = rng.pick([0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 0.9, 1.2, 1.5]);
         const q = rng.int(2, 12);
         const dividend = clean(divisor * q);
-        if (level === 1)
-          return task(
-            level,
-            `Berechne den Quotienten ${fmt(dividend)} : ${fmt(divisor)}. Mache den Divisor zuerst ganz.`,
-            "",
-            [num("Quotient =", q, "", 0)],
-            "Verschiebe beide Kommas gleich weit, bis der Divisor ganz ist.",
-            `${fmt(dividend * 10)} : ${fmt(divisor * 10)}.`,
-            `${q}.`,
-            { dividend, divisor },
-          );
-        const glass = rng.pick([0.2, 0.25, 0.3, 0.4]);
-        const n = rng.int(4, 18);
-        const total = clean(glass * n);
         return task(
-          level,
-          "",
-          `Ein Krug fasst ${fmt(total)} l. Wie viele Gläser mit je ${fmt(glass)} l kannst du daraus füllen? Wie viele Gläser wären es mit einem doppelt so großen Krug?`,
-          [
-            num("Gläser =", n, "", 0),
-            num("Beim doppelten Krug =", 2 * n, "", 0),
-          ],
-          "Teile durch die Glasgröße; der doppelte Krug füllt doppelt so viele Gläser.",
-          `${fmt(total)} : ${fmt(glass)} = ${n}.`,
-          `${n} und ${2 * n} Gläser.`,
-          { total, glass },
+          `Berechne den Quotienten ${fmt(dividend)} : ${fmt(divisor)}. Mache den Divisor zuerst ganz.`,
+          [num("Quotient =", q, "", 0)],
+          "Verschiebe beide Kommas gleich weit, bis der Divisor ganz ist.",
+          `${fmt(dividend * 10)} : ${fmt(divisor * 10)}.`,
+          `${q}.`,
+          { dividend, divisor },
         );
       },
     },
@@ -1245,77 +998,39 @@ const sachaufgaben = L(10, {
   exercises: [
     {
       id: "einkauf",
-      make: (rng, level) => {
+      guided: (rng) => {
         const kg = rng.pick([0.5, 1.5, 2.5, 0.75, 1.25]);
         const price = rng.int(12, 48) / 10;
         const cost = clean(kg * price);
-        if (level === 1)
-          return task(
-            level,
-            `${fmt(kg)} kg Äpfel kosten ${fmt(price)} € pro kg. Wie viel musst du bezahlen? Runde auf Cent.`,
-            "",
-            [num("Preis =", roundSchool(cost, 2), "€", 2)],
-            "Menge mal Preis pro kg.",
-            `${fmt(kg)} · ${fmt(price)} = ${fmt(cost, 3)}.`,
-            `${fmt(roundSchool(cost, 2), 2)} €.`,
-            { kg, price },
-          );
-        const grams = rng.pick([250, 400, 600, 750]);
-        const second = roundSchool((grams / 1000) * price, 2);
-        const total = roundSchool(cost, 2) + second;
         return task(
-          level,
-          "",
-          `Du kaufst ${fmt(kg)} kg und später noch ${grams} g derselben Äpfel zu ${fmt(price)} € pro kg. Wie viel kostet alles? Runde jeden Einkauf auf Cent. Wie viel Geld bleibt dir von 20 €?`,
-          [
-            num("Zusammen =", clean(total), "€", 2),
-            num("Rest =", clean(20 - total), "€", 2),
-          ],
-          "Rechne die Gramm in kg um, bevor du mit dem Preis pro kg multiplizierst.",
-          `${grams} g = ${fmt(grams / 1000)} kg.`,
-          `${fmt(clean(total), 2)} € und ${fmt(clean(20 - total), 2)} € Rest.`,
-          { kg, grams, price },
+          `${fmt(kg)} kg Äpfel kosten ${fmt(price)} € pro kg. Wie viel musst du bezahlen? Runde auf Cent.`,
+          [num("Preis =", roundSchool(cost, 2), "€", 2)],
+          "Menge mal Preis pro kg.",
+          `${fmt(kg)} · ${fmt(price)} = ${fmt(cost, 3)}.`,
+          `${fmt(roundSchool(cost, 2), 2)} €.`,
+          { kg, price },
         );
       },
     },
     {
       id: "zeit-weg",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [z, n] = rng.pick([
           [1, 4],
           [1, 2],
-          [3, 4],
+          [5, 6],
           [1, 3],
           [2, 3],
           [1, 6],
         ] as const);
         const minutes = (60 * z) / n;
-        if (level === 1)
-          return task(
-            level,
-            `Wie viele Minuten sind ${frac(z, n)} h?`,
-            "",
-            [num("Zeit =", minutes, "min", 0)],
-            "Eine Stunde hat 60 Minuten: durch den Nenner, mal den Zähler.",
-            `60 : ${n} · ${z} = ${minutes}.`,
-            `${minutes} min.`,
-            { z, n },
-          );
-        const hours = rng.int(1, 2);
-        const speed = rng.pick([4, 12, 15, 18]);
-        const distance = clean(speed * (hours + z / n));
         return task(
-          level,
-          "",
-          `Auf einer Radtour fährst du ${hours} ${frac(z, n)} h lang mit ${speed} km pro Stunde. Wie weit kommst du (auf zwei Stellen gerundet), und wie viele Minuten bist du unterwegs?`,
-          [
-            num("Strecke =", distance, "km", 2),
-            num("Zeit =", hours * 60 + minutes, "min", 0),
-          ],
-          "Strecke = Kilometer pro Stunde mal Stunden.",
-          `${speed} · ${frac(hours * n + z, n)} = ${fmt(distance)}.`,
-          `${fmt(distance)} km in ${hours * 60 + minutes} min.`,
-          { hours, z, n, speed },
+          `Wie viele Minuten sind ${frac(z, n)} h?`,
+          [num("Zeit =", minutes, "min", 0)],
+          "Eine Stunde hat 60 Minuten: durch den Nenner, mal den Zähler.",
+          `60 : ${n} · ${z} = ${minutes}.`,
+          `${minutes} min.`,
+          { z, n },
         );
       },
     },
@@ -1375,74 +1090,33 @@ const dezimalAdd = L(11, {
   exercises: [
     {
       id: "addieren",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(10, 400) / 10;
         const b = rng.int(100, 900) / 100;
         const sum = clean(a + b);
-        if (level === 1)
-          return task(
-            level,
-            `Berechne die Summe ${fmt(a)} + ${fmt(b)}. Schreibe Komma unter Komma.`,
-            "",
-            [num("Summe =", sum, "", 2)],
-            "Komma unter Komma, leere Stellen mit 0 füllen.",
-            `${a.toFixed(2).replace(".", ",")} + ${b.toFixed(2).replace(".", ",")}.`,
-            `${fmt(sum)}.`,
-            { a, b },
-          );
-        const c0 = rng.int(50, 500) / 100;
-        const total = clean(a + b + c0);
-        const paid = Math.ceil(total / 10) * 10;
         return task(
-          level,
-          "",
-          `Dein Einkauf: ${fmt(a)} €, ${fmt(b)} € und ${fmt(c0)} €. Wie viel musst du bezahlen, und wie viel bekommst du zurück, wenn du mit ${paid} € zahlst?`,
-          [
-            num("Summe =", total, "€", 2),
-            num("Rückgeld =", clean(paid - total), "€", 2),
-          ],
-          "Erst alle Beträge addieren, dann die Summe vom bezahlten Betrag abziehen.",
-          `${fmt(a)} + ${fmt(b)} + ${fmt(c0)} = ${fmt(total)}.`,
-          `${fmt(total)} € und ${fmt(clean(paid - total))} € zurück.`,
-          { a, b, c0 },
+          `Berechne die Summe ${fmt(a)} + ${fmt(b)}. Schreibe Komma unter Komma.`,
+          [num("Summe =", sum, "", 2)],
+          "Komma unter Komma, leere Stellen mit 0 füllen.",
+          `${a.toFixed(2).replace(".", ",")} + ${b.toFixed(2).replace(".", ",")}.`,
+          `${fmt(sum)}.`,
+          { a, b },
         );
       },
     },
     {
       id: "subtrahieren",
-      make: (rng, level) => {
+      guided: (rng) => {
         const big = rng.int(300, 2000) / 100;
         const small = rng.int(10, 290) / 100;
         const diff = clean(big - small);
-        if (level === 1)
-          return task(
-            level,
-            `Berechne die Differenz ${fmt(big)} − ${fmt(small)}. Beachte die Stellenwerte.`,
-            "",
-            [num("Differenz =", diff, "", 2)],
-            "Komma unter Komma, dann von rechts nach links subtrahieren.",
-            `${big.toFixed(2).replace(".", ",")} − ${small.toFixed(2).replace(".", ",")}.`,
-            `${fmt(diff)}.`,
-            { big, small },
-          );
-        const first = rng.int(300, 520) / 100;
-        const second = clean(
-          first + (rng.pick([-1, 1]) * rng.int(2, 60)) / 100,
-        );
-        const best = Math.max(first, second);
-        const gap = rng.int(11, 60) / 100;
         return task(
-          level,
-          "",
-          `Beim Weitsprung schafft Ada ${fmt(first)} m und Ben ${fmt(second)} m. Der Rekord der Schule liegt bei ${fmt(clean(best + gap))} m. Wie groß ist der Unterschied zwischen den beiden, und wie viel fehlt dem Besseren zum Rekord?`,
-          [
-            num("Unterschied =", clean(Math.abs(first - second)), "m", 2),
-            num("Zum Rekord =", gap, "m", 2),
-          ],
-          "Immer die kleinere von der größeren Länge abziehen.",
-          `${fmt(best)} m ist die bessere Weite.`,
-          `Unterschied ${fmt(clean(Math.abs(first - second)))} m; zum Rekord ${fmt(gap)} m.`,
-          { first, second },
+          `Berechne die Differenz ${fmt(big)} − ${fmt(small)}. Beachte die Stellenwerte.`,
+          [num("Differenz =", diff, "", 2)],
+          "Komma unter Komma, dann von rechts nach links subtrahieren.",
+          `${big.toFixed(2).replace(".", ",")} − ${small.toFixed(2).replace(".", ",")}.`,
+          `${fmt(diff)}.`,
+          { big, small },
         );
       },
     },

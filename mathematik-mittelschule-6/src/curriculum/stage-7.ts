@@ -1,11 +1,4 @@
-import {
-  lab,
-  makeLesson,
-  makeStage,
-  output as o,
-  range as r,
-  task,
-} from "./builders";
+import { lab, makeLesson, makeStage, output as o, range as r, task } from "./builders";
 import { goal } from "./extra-helpers";
 import { numberField as num } from "./helpers";
 
@@ -20,8 +13,7 @@ const volumen = makeLesson(7, 1, null, {
     {
       name: "Unbekannte Höhe",
       html: "h = V : (a · b)",
-      quantities:
-        "a, b und h Längen; V Volumen; Grundfläche a · b ist nicht 0.",
+      quantities: "a, b und h Längen; V Volumen; Grundfläche a · b ist nicht 0.",
     },
   ],
   quiz: {
@@ -45,11 +37,11 @@ const volumen = makeLesson(7, 1, null, {
       o("volumen", "Volumen", (v) => v.a * v.b * v.h, "dm³", 0),
     ],
     [
-      goal(
-        "sechzig",
-        "Finde bei Länge 4 dm und Breite 3 dm die Höhe für 60 dm³.",
-        { a: 4, b: 3, h: 5 },
-      ),
+      goal("sechzig", "Finde bei Länge 4 dm und Breite 3 dm die Höhe für 60 dm³.", {
+        a: 4,
+        b: 3,
+        h: 5,
+      }),
       goal(
         "achtundvierzig",
         "Finde bei Länge 4 dm und Breite 3 dm die Höhe für 48 dm³.",
@@ -65,57 +57,34 @@ const volumen = makeLesson(7, 1, null, {
   exercises: [
     {
       id: "hoehe",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 8),
           b = rng.int(2, 7),
-          h = rng.int(2, 9),
+          h = a * b === 12 ? rng.pick([2, 3, 5, 6, 7, 8, 9]) : rng.int(2, 9),
           v = a * b * h;
         return task(
-          level,
           `Ein Quader hat V = ${v} dm³, a = ${a} dm und b = ${b} dm. Bestimme die Höhe durch die Umkehraufgabe.`,
-          `Ein rechteckiger Behälter mit Innenmaßen ${a} dm × ${b} dm am Boden soll ${v} l Wasser fassen. Wie hoch muss er innen mindestens sein? Gib die Höhe in cm an.`,
-          [
-            num(
-              "Höhe:",
-              level === 1 ? h : h * 10,
-              level === 1 ? "dm" : "cm",
-              0,
-            ),
-          ],
+          [num("Höhe:", h, "dm", 0)],
           "1 l = 1 dm³. Teile das Volumen durch die Grundfläche.",
-          `${a} · ${b} = ${a * b} dm²; ${v} : ${a * b} = ${h} dm.${level === 2 ? ` Das sind ${h * 10} cm.` : ""}`,
-          `${level === 1 ? h : h * 10} ${level === 1 ? "dm" : "cm"}. Probe: ${a} · ${b} · ${h} = ${v}.`,
+          `${a} · ${b} = ${a * b} dm²; ${v} : ${a * b} = ${h} dm.`,
+          `${h} dm. Probe: ${a} · ${b} · ${h} = ${v}.`,
           { a, b, h, v },
         );
       },
     },
     {
       id: "raetsel",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 6),
           b = rng.int(2, 6),
           x = rng.int(2, 12),
           result = a * b * x;
         return task(
-          level,
           `Eine Zahl wird mit ${a} und danach mit ${b} multipliziert. Das Ergebnis ist ${result}. Welche Zahl ist gesucht?`,
-          `Eine Kiste hat das Volumen ${result} cm³. Zwei ihrer Innenkanten sind ${a} cm und ${b} cm lang. Finde die dritte Kante und prüfe, ob die Kiste ein Würfel ist.`,
-          [
-            num("Gesuchte Zahl / Kante:", x, level === 1 ? "" : "cm", 0),
-            ...(level === 2
-              ? [
-                  {
-                    kind: "choice" as const,
-                    label: "Würfel?",
-                    options: ["ja", "nein"],
-                    correctIndex: a === b && b === x ? 0 : 1,
-                  },
-                ]
-              : []),
-          ],
+          [num("Gesuchte Zahl / Kante:", x, "", 0)],
           "Mache die beiden Multiplikationen durch Division rückgängig.",
           `${result} : ${b} = ${a * x}; ${a * x} : ${a} = ${x}. Probe: ${a} · ${b} · ${x} = ${result}.`,
-          `Gesucht ist ${x}${level === 2 ? ` cm. ${a === b && b === x ? "Alle Kanten sind gleich." : "Die Kanten sind nicht alle gleich."}` : "."}`,
+          `Gesucht ist ${x}${"."}`,
           { a, b, x, result },
         );
       },

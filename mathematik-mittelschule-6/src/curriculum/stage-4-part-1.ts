@@ -1,5 +1,4 @@
-const surface = (v: Record<string, number>) =>
-  2 * (v.a * v.b + v.a * v.c + v.b * v.c);
+const surface = (v: Record<string, number>) => 2 * (v.a * v.b + v.a * v.c + v.b * v.c);
 import { lab, makeLesson, output as o, range as r, task } from "./builders";
 import { numberField as num } from "./helpers";
 
@@ -26,8 +25,7 @@ const oberflaeche = L(1, {
     },
   ],
   quiz: {
-    question:
-      "Wie viele Flächen musst du bei einem Karton ohne Deckel berechnen?",
+    question: "Wie viele Flächen musst du bei einem Karton ohne Deckel berechnen?",
     options: ["5", "6", "4"],
     correctIndex: 0,
     explanation: "Ein Quader hat 6 Flächen. Ohne Deckel bleiben 5.",
@@ -43,9 +41,7 @@ const oberflaeche = L(1, {
     ],
     [
       o("surface", "Oberfläche", surface, "cm²", 0),
-      o("kind", "Körper", (v) =>
-        v.a === v.b && v.b === v.c ? "Würfel" : "Quader",
-      ),
+      o("kind", "Körper", (v) => (v.a === v.b && v.b === v.c ? "Würfel" : "Quader")),
     ],
     [
       {
@@ -68,84 +64,49 @@ const oberflaeche = L(1, {
   exercises: [
     {
       id: "quader",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 15);
         const b = rng.int(2, 10);
         const c0 = rng.int(1, 8);
         const O = surface({ a, b, c: c0 });
-        if (level === 1)
-          return task(
-            level,
-            `Ein Quader hat die Kanten a = ${a} cm, b = ${b} cm und c = ${c0} cm. Berechne den Oberflächeninhalt.`,
-            "",
-            [
-              num("O =", O, "cm²", 0, {
-                slips: [
-                  {
-                    value: O / 2,
-                    hint: "Jede Fläche kommt zweimal vor. Nimm die Summe mal 2.",
-                  },
-                ],
-              }),
-            ],
-            "O = 2 · (a · b + a · c + b · c)",
-            `2 · (${a * b} + ${a * c0} + ${b * c0}).`,
-            `${O} cm².`,
-            { a, b, c0 },
-          );
         return task(
-          level,
-          "",
-          `Ein Karton ohne Deckel hat die Grundfläche ${a} dm · ${b} dm und ist ${c0} dm hoch. Wie viel Pappe wird mindestens gebraucht?`,
+          `Ein Quader hat die Kanten a = ${a} cm, b = ${b} cm und c = ${c0} cm. Berechne den Oberflächeninhalt.`,
           [
-            num("Pappe =", O - a * b, "dm²", 0, {
+            num("O =", O, "cm²", 0, {
               slips: [
                 {
-                  value: O,
-                  hint: "Der Deckel fehlt. Ziehe ihn von der Oberfläche ab.",
+                  value: O / 2,
+                  hint: "Jede Fläche kommt zweimal vor. Nimm die Summe mal 2.",
                 },
               ],
             }),
           ],
-          "Oberfläche minus Deckelfläche a · b.",
-          `${O} − ${a * b}.`,
-          `${O - a * b} dm².`,
+          "O = 2 · (a · b + a · c + b · c)",
+          `2 · (${a * b} + ${a * c0} + ${b * c0}).`,
+          `${O} cm².`,
           { a, b, c0 },
         );
       },
     },
     {
       id: "wuerfel",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 12);
-        if (level === 1)
-          return task(
-            level,
-            `Ein Würfel hat die Kantenlänge ${a} cm. Berechne seine Oberfläche.`,
-            "",
-            [
-              num("O =", 6 * a * a, "cm²", 0, {
-                slips: [
-                  {
-                    value: a * a,
-                    hint: "Das ist nur eine Fläche. Der Würfel hat sechs.",
-                  },
-                ],
-              }),
-            ],
-            "O = 6 · a²",
-            `6 · ${a} · ${a}.`,
-            `${6 * a * a} cm².`,
-            { a },
-          );
         return task(
-          level,
-          "",
-          `Ein Würfel hat die Oberfläche ${6 * a * a} cm². Wie groß ist eine einzelne Fläche, und wie lang ist seine Kante?`,
-          [num("Eine Fläche =", a * a, "cm²", 0), num("a =", a, "cm", 0)],
-          "Teile durch 6. Welche Quadratzahl ist das?",
-          `${6 * a * a} : 6 = ${a * a} = ${a} · ${a}.`,
-          `${a * a} cm² und ${a} cm.`,
+          `Ein Würfel hat die Kantenlänge ${a} cm. Berechne seine Oberfläche.`,
+          [
+            num("O =", 6 * a * a, "cm²", 0, {
+              slips: [
+                {
+                  value: a * a,
+                  hint: "Das ist nur eine Fläche. Der Würfel hat sechs.",
+                },
+              ],
+            }),
+          ],
+          "O = 6 · a²",
+          `6 · ${a} · ${a}.`,
+          `${6 * a * a} cm².`,
           { a },
         );
       },
