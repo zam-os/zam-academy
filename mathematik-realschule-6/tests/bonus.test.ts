@@ -17,7 +17,10 @@ const solve: Record<string, Solve[]> = {
     (a, b, c) => a + (b + c * 10) / 1000,
     (a, b) => (a * 1000 + b) / 1000,
   ],
-  "long-division": [(a) => (a / 3) * 2000, (a, b) => 1000 * (b / 3 - a * b)],
+  "long-division": [
+    (a, b) => [b / a, [4, 8].includes(b / a) ? 0 : 1],
+    (a, b) => 1000 * (b / 3 - a * b),
+  ],
   rounding: [(a, b) => Math.ceil(b / a) * a - b, (a, b) => Math.ceil(a / b) * b - a],
   representations: [
     (a, b, c) => (100 * (a - b - c)) / a,
@@ -114,7 +117,10 @@ const solve: Record<string, Solve[]> = {
     (a, b) => (b * 2 - a) / 2,
     (a, b, c, d, e) => 2 * [a, b, c].find((x) => 3 * x + d === e)!,
   ],
-  balance: [(a, b) => 2 * (b - a), (a, b, c) => c / (b / a)],
+  balance: [
+    (a, b) => [b - a, Number(!Number.isInteger(b - a))],
+    (a, b, c) => c / (b / a),
+  ],
   "word-equation": [(a, b, c) => (a + c) / b, (a, b, c, d) => (c + d - a) % b],
   "fill-graph": [(_a, b, c, d, e) => d + ((d - b) * e) / c, (a, b) => (a * b) / 2],
   "proportion-check": [
@@ -167,7 +173,10 @@ describe("Transfer problems", () => {
           const values = [expected].flat();
           expect(task.fields.length, task.prompt).toBe(values.length);
           const input = task.fields.map((field, i) => {
-            if (field.kind !== "number") throw Error(task.prompt);
+            if (field.kind === "choice") {
+              expect(field.correctIndex, task.prompt).toBe(values[i]);
+              return String(values[i]);
+            }
             const scale = 10 ** (field.digits ?? 4);
             const value = Math.round((values[i] + 1e-10) * scale) / scale;
             expect(field.answer, task.prompt).toBeCloseTo(value, 7);
@@ -195,4 +204,38 @@ it("explains the carry for ten hundredths in the place value bonus", () => {
     branches.add(carry);
   }
   expect(branches.size).toBe(2);
+});
+
+it("keeps all generated filling curves physically possible", () => {
+  const g = ALL_LESSONS.find((l) => l.lab.kind === "fill-graph")!.exercises[0];
+  const pairs = new Set<string>();
+  for (let seed = 1; seed <= 300; seed++) {
+    const t = g.make(createRng(seed), 2);
+    const [minutes, height, interval, next] = t.prompt.match(/\d+/g)!.map(Number);
+    const rate = (next - height) / interval;
+    expect(rate).toBeGreaterThan(0);
+    expect(height - minutes * rate).toBeGreaterThanOrEqual(0);
+    pairs.add(minutes + "/" + height);
+  }
+  expect(pairs.size).toBe(12);
+});
+it("covers both empty and singleton integer solution sets and both decimal expansions", () => {
+  for (const kind of ["balance", "long-division"]) {
+    const g = ALL_LESSONS.find((l) => l.lab.kind === kind)!.exercises[0];
+    const outcomes = new Set<number>();
+    for (let seed = 1; seed <= 100; seed++) {
+      const field = g.make(createRng(seed), 2).fields[1];
+      if (field.kind === "choice") outcomes.add(field.correctIndex);
+    }
+    expect(outcomes.size).toBe(2);
+  }
+});
+it("formats the cash calculation consistently down to cents", () => {
+  const g = ALL_LESSONS.find((l) => l.lab.kind === "decimal-add")!.exercises[0];
+  for (let seed = 1; seed <= 100; seed++) {
+    const t = g.make(createRng(seed), 2);
+    const amounts = [t.prompt, ...t.steps].join(" ").match(/[\d,]+ €/g)!;
+    expect(amounts.length).toBe(7);
+    for (const amount of amounts) expect(amount).toMatch(/,\d{2} €/);
+  }
 });

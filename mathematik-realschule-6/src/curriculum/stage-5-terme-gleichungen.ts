@@ -298,7 +298,7 @@ const termwerte = L(3, {
       guided: (rng) => {
         const a = rng.int(2, 7);
         const b = rng.int(1, 12) * rng.sign();
-        const x = rng.int(1, 9) * 1;
+        const x = rng.int(1, 9);
         const xv = x;
         const value = clean(a * xv + b);
         const term = `${a} · x ${b < 0 ? "−" : "+"} ${Math.abs(b)}`;
@@ -713,7 +713,7 @@ const umformungen = L(6, {
       id: "mal",
       guided: (rng) => {
         const a = rng.int(2, 9);
-        const x = rng.int(1, 12) * 1;
+        const x = rng.int(1, 12);
         return task(
           `Löse die Gleichung ${a} · x = ${a * x} mit G = ℕ.`,
           [num("x =", x, "", 0)],

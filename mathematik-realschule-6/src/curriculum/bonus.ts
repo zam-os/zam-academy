@@ -1,8 +1,11 @@
 import type { ExerciseTask } from "../model/types";
 import { fmt, round } from "../exercises/format";
+import { choiceField, numberField } from "./helpers";
 import type { Rng } from "../exercises/rng";
 type Story = (n: number, m: number) => ExerciseTask;
 
+const money = (value: number) =>
+  value.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 /** Generated from exact measures. Every unknown has its own numeric entry. */
 function problem(
   prompt: string,
@@ -19,7 +22,7 @@ function problem(
     fields: [{ kind: "number", label, unit, answer: round(answer, 4), digits: 4 }],
     steps: [
       reason,
-      `<strong>${label} = ${fmt(answer, 4)}${unit ? " " + unit : ""}</strong>`,
+      `<strong>${label} = ${unit === "€" ? money(answer) : fmt(answer, 4)}${unit ? " " + unit : ""}</strong>`,
     ],
   };
 }
@@ -37,12 +40,12 @@ const problems: Record<string, Story[]> = {
       ),
     (n, m) =>
       problem(
-        `Für ${fmt(n + 3, 4)} Kinder soll es je ein halbes Brot geben. Wie viele ganze Brote brauchst du zusätzlich, wenn schon ${fmt(m - 2, 4)} Brote da sind?`,
+        `Für ${fmt(n + 7, 4)} Kinder soll es je ein halbes Brot geben. Wie viele ganze Brote brauchst du zusätzlich, wenn schon ${fmt(m, 4)} Brote da sind?`,
         "Auch für das letzte halbe Brot brauchst du einen ganzen Laib.",
         "Einkauf",
         "Brote",
         n / 2 + 4 - m,
-        `Für alle brauchst du ${fmt(n / 2 + 2, 4)} ganze Brote. Ziehe deinen Vorrat ab.`,
+        `Für alle brauchst du ${fmt(n / 2 + 4, 4)} ganze Brote. Ziehe deinen Vorrat ab.`,
       ),
   ],
   "fraction-bar": [
@@ -148,15 +151,25 @@ const problems: Record<string, Story[]> = {
       ),
   ],
   "long-division": [
-    (n) =>
-      problem(
-        `Ein Rundweg ist ${fmt(n * 3, 4)} km lang. Nach einem Drittel zeigt der Tacho die Strecke in Kilometern. Wie viele Meter fehlen noch zur vollen Runde?`,
-        "Nutze den genauen Bruch, bevor du umrechnest.",
-        "Rest",
-        "m",
-        n * 2000,
-        `Zwei Drittel von ${fmt(n * 3, 4)} km sind ${fmt(n * 2, 4)} km. Rechne in Meter um.`,
-      ),
+    (n, m) => {
+      const d = n === 10 ? 12 : n;
+      const finite = d === 4 || d === 8;
+      const factor = 3 * m;
+      return {
+        prompt: `Kürze ${factor}/${factor * d} vollständig. Welcher Nenner bleibt? Entscheide daran, ob die Dezimalzahl endet.`,
+        given: [],
+        fields: [
+          numberField("Nenner", d, "", 0),
+          choiceField("Dezimalzahl", ["endlich", "periodisch"], finite ? 0 : 1),
+        ],
+        feedbackHint:
+          "Teile beide Zahlen durch ihren größten gemeinsamen Teiler. Prüfe dann die Primfaktoren des Nenners.",
+        steps: [
+          `Nach dem Kürzen durch ${factor} bleibt 1/${d}.`,
+          `<strong>${finite ? "Nur der Primfaktor 2 bleibt. Die Dezimalzahl endet." : "Der Faktor 3 bleibt. Die Dezimalzahl ist periodisch."}</strong>`,
+        ],
+      };
+    },
     (n) =>
       problem(
         `Du rechnest mit 0,33 statt genau einem Drittel. Um wie viele Meter ist das Ergebnis bei ${fmt(n * 3, 4)} km zu klein?`,
@@ -310,12 +323,12 @@ const problems: Record<string, Story[]> = {
   "decimal-add": [
     (n, m) =>
       problem(
-        `Du bezahlst ${fmt(n + 0.7, 4)} €, ${fmt(m + 0.85, 4)} € und 1,95 € mit 20 €. Wie viel bekommst du zurück?`,
+        `Du bezahlst ${money(n + 0.7)} €, ${money(m + 0.85)} € und 1,95 € mit 20,00 €. Wie viel bekommst du zurück?`,
         "Stelle alle Beträge mit zwei Nachkommastellen untereinander.",
         "Rest",
         "€",
         16.5 - n - m,
-        `Zusammen kosten die Waren ${fmt(n + m + 3.5, 4)} €. Ziehe die Summe von 20 € ab.`,
+        `Zusammen kosten die Waren ${money(n + m + 3.5)} €. Ziehe die Summe von 20,00 € ab.`,
       ),
     (n, m) =>
       problem(
@@ -550,7 +563,7 @@ const problems: Record<string, Story[]> = {
   "volume-units": [
     (n, m) =>
       problem(
-        `Ein Tank enthält ${fmt(n, 4)} l und ${fmt(m * 100, 4)} ml. Nach der Abfüllung von 750 ml bleiben wie viele Kubikzentimeter übrig?`,
+        `Ein Tank enthält ${fmt(n, 4)} l und ${fmt(m * 100, 4)} ml. Du füllst 750 ml ab. Wie viele Kubikzentimeter bleiben im Tank?`,
         "Rechne in Milliliter um. Jeder Milliliter entspricht einem Kubikzentimeter.",
         "Rest",
         "cm³",
@@ -579,7 +592,7 @@ const problems: Record<string, Story[]> = {
       ),
     (n, m) =>
       problem(
-        `Ein würfelförmiger Behälter mit ${fmt(n, 4)} dm Innenkante ist randvoll. Sein Wasser kommt in einen Tank mit ${fmt(n * m, 4)} dm² Grundfläche gegossen. Wie hoch steht das Wasser? Der Tank ist anfangs leer.`,
+        `Ein würfelförmiger Behälter mit ${fmt(n, 4)} dm Innenkante ist randvoll. Das Wasser wird in einen Tank mit ${fmt(n * m, 4)} dm² Grundfläche gegossen. Wie hoch steht das Wasser? Der Tank ist anfangs leer.`,
         "Berechne das Würfelvolumen und verteile es auf die neue Grundfläche.",
         "Höhe",
         "dm",
@@ -699,15 +712,26 @@ const problems: Record<string, Story[]> = {
       ),
   ],
   balance: [
-    (n, m) =>
-      problem(
-        `Eine Waage ist im Gleichgewicht. Links liegen ein Beutel und ${fmt(m, 4)} g, rechts ${fmt(n + m, 4)} g. Wie viel muss rechts insgesamt liegen, wenn links nur zwei solche Beutel liegen?`,
-        "Bestimme zuerst die Masse eines Beutels.",
-        "Masse rechts",
-        "g",
-        2 * n,
-        `Ziehe auf beiden Seiten ${fmt(m, 4)} g ab. Ein Beutel wiegt ${fmt(n, 4)} g. Verdopple diese Masse.`,
-      ),
+    (n, m) => {
+      const b = n + m;
+      const c = m === 5 ? m : m + 0.5;
+      const x = c - b;
+      const integer = Number.isInteger(x);
+      return {
+        prompt: `Löse x + ${b} = ${fmt(c)} zuerst mit G = ℚ. Welche Lösungsmenge hat dieselbe Gleichung mit G = ℤ?`,
+        given: [],
+        fields: [
+          numberField("x in ℚ", x, "", 1),
+          choiceField("L in ℤ", ["dieselbe wie in ℚ", "leere Menge"], integer ? 0 : 1),
+        ],
+        feedbackHint:
+          "Ziehe auf beiden Seiten den Summanden ab. Ist das Ergebnis eine ganze Zahl?",
+        steps: [
+          `x = ${fmt(c)} − ${b} = ${fmt(x)}. In ℚ gilt L = {${fmt(x)}}.`,
+          `<strong>${integer ? "Auch in ℤ gilt L = {" + fmt(x) + "}." : "Das Ergebnis ist keine ganze Zahl. In ℤ gilt L = ∅."}</strong>`,
+        ],
+      };
+    },
     (n, m) =>
       problem(
         `${fmt(m, 4)} gleiche Pakete wiegen zusammen ${fmt(n * m, 4)} kg. Wie viele dieser Pakete gleichen auf der Waage ein Gewicht von ${fmt(n * (m + 1), 4)} kg aus?`,
@@ -741,11 +765,11 @@ const problems: Record<string, Story[]> = {
   "fill-graph": [
     (n, m) =>
       problem(
-        `Nach ${fmt(m, 4)} Minuten steht das Wasser in einer geraden Röhre bei ${fmt(n, 4)} cm, nach weiteren ${fmt(m, 4)} Minuten bei ${fmt(n + 2 * m, 4)} cm. Der Zufluss bleibt konstant. Welche Höhe hat es nach weiteren 3 Minuten?`,
+        `Nach ${fmt(m, 4)} Minuten steht das Wasser in einer geraden Röhre bei ${fmt(n + 2 * m, 4)} cm, nach weiteren ${fmt(m, 4)} Minuten bei ${fmt(n + 4 * m, 4)} cm. Der Zufluss bleibt konstant. Welche Höhe hat es nach weiteren 3 Minuten?`,
         "Lies die Zunahme je Minute ab.",
         "Höhe",
         "cm",
-        n + 2 * m + 6,
+        n + 4 * m + 6,
         `In ${fmt(m, 4)} Minuten kommen ${fmt(2 * m, 4)} cm hinzu. Gehe noch drei Schritte zu je zwei Zentimetern weiter.`,
       ),
     (n, m) =>

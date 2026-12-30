@@ -413,13 +413,21 @@ const scenes: Record<string, Scene> = {
 	"mirror-triangle": graphic(
 		(s) =>
 			midline() +
-			poly("165,234 292,66 342,234", BLUE) +
-			(s ? poly("605,234 478,66 428,234", TEAL) : "") +
+			poly("174,214 280,91 341,214", BLUE) +
+			text(174, 245, "A") +
+			text(280, 64, "B") +
+			text(340, 245, "C") +
+			(s
+				? poly("596,214 490,91 429,214", TEAL) +
+					text(596, 245, "A′") +
+					text(490, 64, "B′") +
+					text(430, 245, "C′")
+				: "") +
 			(s === 2
-				? stroke(
-						"M227 201h74l-14 -14M301 201l-14 14M543 201h-74l14 -14M469 201l14 14",
-						"white",
-						6,
+				? times(
+						2,
+						(i) =>
+							`<g transform="${i ? "translate(770 0) scale(-1 1)" : ""}">${stroke("M217 195L275 128L313 195ZM239 169L264 140L246 144M264 140L264 159M287 150L303 177L285 168M303 177L305 157M281 195H246L258 183M246 195L258 207", "white", 5)}</g>`,
 					)
 				: ""),
 		["Eine Achse", "Gleiche Form", "Anderer Umlaufsinn"],

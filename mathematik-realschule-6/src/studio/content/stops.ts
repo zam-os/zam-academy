@@ -556,7 +556,7 @@ export const stops: Record<string, Stop> = {
 	"as-1-eigenschaften": {
 		house: "Spiegelhaus",
 		topic: "Im Spiegel",
-		hook: "Wie läuft der Pfeil im Spiegelbild um das Dreieck?",
+		hook: "Wie ändert sich der Weg von A über B nach C beim Spiegeln?",
 		calls: ["Dreieck spiegeln", "Richtung prüfen"],
 		captions: [
 			"Die gestrichelte Gerade ist die Spiegelachse.",
@@ -912,7 +912,7 @@ export const stops: Record<string, Stop> = {
 			"Drei Schichten ergeben 18 Kisten. Die hinteren und unteren Kisten zählen mit.",
 		],
 		transfer:
-			"Das Volumen misst den Rauminhalt. Lege lückenlos mit gleichen Würfeln aus. Zähle je Richtung, wie viele Kanten hineinpassen. Bei 9 cm und 3 cm Würfelkante sind das drei. Ein Würfel fasst 3 · 3 · 3 = 27 cm³.",
+			"Das Volumen misst den Rauminhalt. Lege lückenlos mit gleichen Würfeln aus. Zähle je Richtung, wie viele Kanten hineinpassen. An eine 9 cm lange Kistenkante passen drei Würfel mit je 3 cm Kantenlänge. Jeder dieser kleinen Würfel hat ein Volumen von 3 · 3 · 3 = 27 cm³.",
 		tip: "Wähle für einen Raum einen handlichen Einheitswürfel.",
 		slips: [
 			"Mit Zentimeterwürfeln bräuchtest du sehr große Zahlen.",
