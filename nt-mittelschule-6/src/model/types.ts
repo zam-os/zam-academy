@@ -1,46 +1,6 @@
-export type Level = 1 | 2;
-
-export type ExtendedKind =
-	| "aquaticKey"
-	| "microscope"
-	| "fish"
-	| "aquaticWeb"
-	| "habitat"
-	| "puberty"
-	| "organs"
-	| "fertilisation"
-	| "pregnancy"
-	| "contraception"
-	| "forces"
-	| "forceMeter"
-	| "work"
-	| "lever"
-	| "machines"
-	| "ergonomics"
-	| "speed"
-	| "motionGraph"
-	| "stopping"
-	| "inertia"
-	| "traffic";
-
-export type LabKind =
-	| ExtendedKind
-	| "inquiry"
-	| "safety"
-	| "waterUse"
-	| "properties"
-	| "solutions"
-	| "tension"
-	| "particles"
-	| "anomaly"
-	| "molecules"
-	| "electrolysis"
-	| "gases"
-	| "hydro"
-	| "foodweb"
-	| "photosynthesis"
-	| "soilLife"
-	| "soil";
+export type WritingSlot = 1 | 2;
+/** Alias kept for deep-link parsing of older `&level=1|2` addresses. */
+export type Level = WritingSlot;
 
 export interface Source {
 	id: string;
@@ -55,29 +15,10 @@ export interface Check {
 	explanation: string;
 }
 
-/** A deliberately authored task; reconstructed material is never called an original. */
 export interface Workshop {
 	kind: "timeline" | "classify";
 	title: string;
 	instruction: string;
-	material?: string;
-	materialLabel?: string;
-	sourceExcerpt?: {
-		title: string;
-		author: string;
-		date: string;
-		audience: string;
-		text: string;
-		sourceId: string;
-		context: string;
-	};
-	dataTable?: {
-		title: string;
-		unit: string;
-		rows: Array<{ label: string; value: number }>;
-		sourceId: string;
-		note: string;
-	};
 	categories: string[];
 	entries: Array<{ text: string; target: number; feedback: string }>;
 	conclusion: string;
@@ -102,12 +43,10 @@ export interface Lesson {
 	sourceIds: string[];
 	quiz: Check;
 	workshop: Workshop;
-	tasks: Record<Level, WrittenTask>;
-	/** Ids of the drawings in src/figures that the lesson shows. */
-	figures: string[];
-	/** Optional interactive SVG model embedded in the lesson. */
-	lab?: LabKind;
-	/** Earlier school knowledge this lesson repeats, e.g. "Wiederholung aus HSU 3/4". */
+	tasks: Record<WritingSlot, WrittenTask>;
+	figures?: string[];
+	lab?: string;
+	/** Earlier school knowledge this lesson repeats, e.g. "Wiederholung aus NT 5". */
 	review?: string;
 }
 

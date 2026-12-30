@@ -1,0 +1,422 @@
+import { describe, expect, it } from "vitest";
+import cell from "../cell.json";
+import { findLesson, LESSONS, STAGES } from "../src/curriculum";
+import type { Lesson } from "../src/model/types";
+import { STUDIO_LESSONS, studioLesson } from "../src/studio/content";
+import {
+	answerTalk,
+	checkOrder,
+	chooseOption,
+	markSegment,
+	placeCard,
+	type RoundState,
+	roundDone,
+	shuffleIndices,
+	startRound,
+	tapTarget,
+} from "../src/studio/engine";
+import { EXHIBITS, exhibitIcon } from "../src/studio/exhibits";
+import { ICONS } from "../src/studio/icons";
+import { labHtml, PLACES, ROOMS } from "../src/studio/lab";
+import { plain, rich } from "../src/studio/rich";
+import { type Picture, pictureHtml } from "../src/studio/scenes/picture";
+import type { Control, Explore, Round } from "../src/studio/types";
+
+const lessonOf = (id: string): Lesson => {
+	const lesson = findLesson(id);
+	if (!lesson) throw new Error(`Missing lesson ${id}`);
+	return lesson;
+};
+const rounds = STUDIO_LESSONS.flatMap((s) =>
+	s.rounds.map((round, i) => ({ name: `${s.id} #${i + 1}`, round })),
+);
+
+const settings = (controls: Control[]): number[][] =>
+	controls.reduce<number[][]>(
+		(all, control) =>
+			all.flatMap((start) => control.stops.map((_, i) => [...start, i])),
+		[[]],
+	);
+const lookOf = (
+	way: { controls: Control[]; look?: (setting: number[]) => string },
+	setting: number[],
+): string =>
+	way.look?.(setting) ??
+	way.controls.map((control, i) => `${control.id}${setting[i]}`).join(" ");
+
+function play(round: Round): RoundState[] {
+	const states: RoundState[] = [startRound(round)];
+	const last = () => states[states.length - 1];
+	if (round.kind === "place")
+		for (const card of round.cards.filter((c) => c.zone)) {
+			const state = last();
+			if (state.kind !== "place") throw new Error("state");
+			states.push(placeCard(round, state, card.id, card.zone).state);
+		}
+	if (round.kind === "mark")
+		round.segments.forEach((segment, i) => {
+			const state = last();
+			if (state.kind !== "mark") throw new Error("state");
+			if (segment.target && !roundDone(round, state))
+				states.push(markSegment(round, state, i).state);
+		});
+	if (round.kind === "mixer")
+		round.lines.forEach((line, i) => {
+			const state = last();
+			if (state.kind !== "mixer") throw new Error("state");
+			const strong = line.options.findIndex((o) => o.strong);
+			states.push(chooseOption(round, state, i, strong).state);
+		});
+	if (round.kind === "tune")
+		for (const order of round.orders) {
+			const state = last();
+			if (state.kind !== "tune") throw new Error("state");
+			const setting = settings(round.controls).find(order.fits);
+			if (!setting) throw new Error(`No setting for ${order.text}`);
+			states.push(checkOrder(round, { ...state, setting }).state);
+		}
+	if (round.kind === "spot")
+		for (const call of round.calls) {
+			const state = last();
+			if (state.kind !== "spot") throw new Error("state");
+			states.push(tapTarget(round, state, call.target).state);
+		}
+	if (round.kind === "talk")
+		for (const turn of round.turns) {
+			const state = last();
+			if (state.kind !== "talk") throw new Error("state");
+			const right = turn.options.findIndex((o) => o.strong);
+			states.push(answerTalk(round, state, right).state);
+		}
+	return states;
+}
+
+describe("workshop rounds", () => {
+	it("defines exactly one studio entry for every curriculum lesson", () => {
+		expect(STUDIO_LESSONS.map((s) => s.id)).toEqual(LESSONS.map((l) => l.id));
+	});
+
+	it("varies workshop round types per lesson (never 3 identical or dropdown-only)", () => {
+		for (const s of STUDIO_LESSONS) {
+			const kinds = new Set(s.rounds.map((r) => r.kind));
+			expect(kinds.size, s.id).toBeGreaterThanOrEqual(2);
+			expect(s.rounds.every((r) => r.kind === "mixer"), s.id).toBe(false);
+		}
+	});
+
+	it.each(rounds)("$name: open at start, reachable at end", ({ round }) => {
+		const states = play(round);
+		expect(roundDone(round, states[0])).toBe(false);
+		for (const state of states.slice(0, -1))
+			expect(roundDone(round, state)).toBe(false);
+		expect(roundDone(round, states[states.length - 1])).toBe(true);
+	});
+
+	it.each(rounds)("$name: wrong move gives hint and leaves state unchanged", ({
+		round,
+	}) => {
+		const start = startRound(round);
+		if (round.kind === "place" && start.kind === "place")
+			for (const card of round.cards)
+				for (const zone of round.zones) {
+					const result = placeCard(round, start, card.id, zone.id);
+					const fits = round.cards.some(
+						(c) => c.text === card.text && c.zone === zone.id,
+					);
+					expect(result.ok).toBe(fits);
+					if (!result.ok) {
+						expect(result.state).toEqual(start);
+						expect(result.say.length).toBeGreaterThan(10);
+					}
+				}
+		if (round.kind === "mark" && start.kind === "mark")
+			round.segments.forEach((segment, i) => {
+				const result = markSegment(round, start, i);
+				expect(result.ok).toBe(segment.target);
+				expect(result.say.length).toBeGreaterThan(10);
+			});
+		if (round.kind === "mixer" && start.kind === "mixer")
+			round.lines.forEach((line, i) => {
+				expect(line.options.filter((o) => o.strong)).toHaveLength(1);
+				line.options.forEach((option, k) => {
+					const result = chooseOption(round, start, i, k);
+					expect(result.ok).toBe(option.strong);
+					expect(result.say.length).toBeGreaterThan(10);
+				});
+			});
+		if (round.kind === "tune" && start.kind === "tune") {
+			expect(round.orders[0].fits(round.start)).toBe(false);
+			round.orders.forEach((order, done) => {
+				expect(order.hint.length).toBeGreaterThan(10);
+				for (const setting of settings(round.controls)) {
+					const now = { ...start, setting, done };
+					const result = checkOrder(round, now);
+					expect(result.ok).toBe(order.fits(setting));
+					if (!result.ok) expect(result.state).toEqual(now);
+				}
+			});
+		}
+		if (round.kind === "spot" && start.kind === "spot")
+			for (const target of round.targets) {
+				const result = tapTarget(round, start, target.id);
+				expect(result.ok).toBe(target.id === round.calls[0].target);
+				if (!result.ok) expect(result.state).toEqual(start);
+			}
+		if (round.kind === "talk")
+			round.turns.forEach((turn, said) => {
+				const now = { kind: "talk" as const, said };
+				expect(turn.options.filter((o) => o.strong)).toHaveLength(1);
+				turn.options.forEach((option, k) => {
+					const result = answerTalk(round, now, k);
+					expect(result.ok).toBe(option.strong);
+					expect(result.say.length).toBeGreaterThan(10);
+					if (!result.ok) expect(result.state).toEqual(now);
+				});
+			});
+	});
+
+	it("never leaves a zone empty or references an unseen picture", () => {
+		const names =
+			/(^|[^\p{L}])(Karte|Schaubild|Bild|Zeichnung|Plan|Foto)(?!\p{L})/u;
+		for (const s of STUDIO_LESSONS) {
+			for (const [i, r] of s.rounds.entries()) {
+				if (r.kind === "place") {
+					expect(
+						r.zones.filter((z) => !r.cards.some((c) => c.zone === z.id)),
+						`${s.id} #${i + 1}`,
+					).toEqual([]);
+					expect(names.test(`${r.title} ${r.prompt}`), `${s.id} #${i + 1}`).toBe(
+						false,
+					);
+				}
+				if (r.kind === "mark")
+					expect(
+						r.segments.filter((seg) => seg.target).length,
+					).toBeGreaterThanOrEqual(r.need);
+				if (r.kind === "spot")
+					for (const call of r.calls)
+						expect(r.targets.map((t) => t.id)).toContain(call.target);
+			}
+		}
+	});
+
+	it("shuffles notes mark rounds so target positions vary across rounds", () => {
+		const marks = STUDIO_LESSONS.flatMap((s) =>
+			s.rounds.filter(
+				(r): r is Extract<Round, { kind: "mark" }> =>
+					r.kind === "mark" && r.layout === "notes",
+			),
+		);
+		expect(marks.length).toBeGreaterThanOrEqual(8);
+		const patterns = new Set<string>();
+		let firstRight = 0;
+		for (const r of marks) {
+			const order = shuffleIndices(
+				`${r.title}:${r.segments[0]?.text ?? ""}`,
+				r.segments.length,
+			);
+			const pat = order.map((i) => (r.segments[i].target ? "R" : "W")).join("");
+			patterns.add(pat);
+			if (r.segments[order[0]].target) firstRight++;
+		}
+		expect(patterns.size).toBeGreaterThanOrEqual(3);
+		expect(firstRight).toBeGreaterThanOrEqual(2);
+		expect(firstRight).toBeLessThanOrEqual(marks.length - 2);
+	});
+});
+
+describe("reactive pictures, icons and lab house", () => {
+	const looksOf = (way: Explore): string[] => {
+		if (way.kind === "beats")
+			return Array.from({ length: way.calls.length + 1 }, (_, i) => `${i}`);
+		if (way.kind === "choose")
+			return ["0", ...way.options.map((_, i) => `${i + 1}`)];
+		if (way.kind === "slide") return way.stops.map((_, i) => `${i}`);
+		if (way.kind === "tune")
+			return [
+				...new Set(settings(way.controls).map((setting) => lookOf(way, setting))),
+			];
+		return way.spots.map((_, i) =>
+			["0", ...way.spots.slice(0, i + 1).map((sp) => sp.id)].join(" "),
+		);
+	};
+
+	const drawings: { id: string; picture: Picture }[] = STUDIO_LESSONS.flatMap(
+		(s) => [
+			{ id: s.id, picture: s.picture },
+			...s.bonus.flatMap((b) =>
+				b.diagram ? [{ id: `${s.id}/${b.id}`, picture: b.diagram }] : [],
+			),
+		],
+	);
+
+	it("gives every lesson its own unique reactive 800x400 picture", () => {
+		expect(new Set(STUDIO_LESSONS.map((s) => s.picture.art)).size).toBe(38);
+		expect(new Set(STUDIO_LESSONS.map((s) => s.picture.label)).size).toBe(38);
+		for (const s of STUDIO_LESSONS) {
+			const looks = looksOf(s.explore);
+			const rendered = looks.map((look) => pictureHtml(s.picture, look));
+			expect(new Set(rendered).size, s.id).toBe(looks.length);
+			if (s.explore.kind === "tune") {
+				expect(s.explore.goal(s.explore.start), s.id).toBe(false);
+				expect(settings(s.explore.controls).some(s.explore.goal), s.id).toBe(
+					true,
+				);
+			}
+			if (s.explore.kind === "beats")
+				expect(s.explore.captions).toHaveLength(s.explore.calls.length + 1);
+			if (s.explore.kind === "slide") {
+				expect(s.explore.goal).toBeGreaterThan(0);
+				expect(s.explore.goal).toBeLessThan(s.explore.stops.length);
+			}
+		}
+	});
+
+	it.each(drawings)(
+		"$id: well-formed SVG, font-size >= 36, all labels inside frame",
+		({ id, picture }) => {
+			const { art, label } = picture;
+			expect(art).not.toMatch(/NaN|undefined|\bnull\b|\[object/);
+			expect(label).not.toMatch(/[<>"]/);
+			const open: string[] = [];
+			for (const [, close, tag, self] of art.matchAll(
+				/<(\/?)([a-z][\w-]*)[^>]*?(\/?)>/gi,
+			)) {
+				if (close) expect(open.pop(), id).toBe(tag);
+				else if (!self) open.push(tag);
+			}
+			expect(open, id).toEqual([]);
+			for (const [, size] of art.matchAll(/font-size="([\d.]+)"/g))
+				expect(Number(size), id).toBeGreaterThanOrEqual(36);
+		},
+	);
+
+	it("gives every lesson a pure-vector exhibit icon and spaced shelf slot inside its room", () => {
+		expect(Object.keys(ICONS).sort()).toEqual(LESSONS.map((l) => l.id).sort());
+		expect(Object.keys(EXHIBITS).sort()).toEqual(
+			LESSONS.map((l) => l.id).sort(),
+		);
+		expect(new Set(Object.values(EXHIBITS)).size).toBe(38);
+		for (const id of LESSONS.map((l) => l.id)) {
+			expect(ICONS[id]).not.toMatch(/<text|NaN|undefined/);
+			expect(exhibitIcon(id)).toContain('viewBox="-54 -54 108 108"');
+		}
+		expect(PLACES).toHaveLength(38);
+		LESSONS.forEach((lesson, i) => {
+			const [x, y] = PLACES[i];
+			const room = ROOMS[lesson.lb];
+			expect(room, lesson.id).toBeDefined();
+			expect(y - 17, lesson.id).toBeGreaterThanOrEqual(room.from);
+			expect(y + 17, lesson.id).toBeLessThanOrEqual(room.to);
+			expect(x, lesson.id).toBeGreaterThanOrEqual(36);
+			expect(x, lesson.id).toBeLessThanOrEqual(384);
+			for (const [ox, oy] of PLACES.slice(0, i))
+				expect(Math.hypot(x - ox, y - oy), lesson.id).toBeGreaterThan(42);
+		});
+		const html = labHtml({
+			stages: STAGES,
+			lessons: LESSONS,
+			done: (id) => id === LESSONS[0].id,
+			stars: () => "",
+			next: LESSONS[1],
+			begun: true,
+			open: "1",
+			notice: "",
+		});
+		expect(html).toContain("Dein Versuchslabor · Klasse 6");
+		expect(html).toContain("Dein Versuchstisch");
+	});
+});
+
+describe("quick-check slips, text conventions and ZAM card visibility", () => {
+	const strings = (value: unknown, key = ""): string[] =>
+		key === "art" || key === "answers"
+			? []
+			: typeof value === "string"
+				? [value]
+				: value && typeof value === "object"
+					? Object.entries(value).flatMap(([k, v]) => strings(v, k))
+					: [];
+
+	it("binds distinct non-leaking slips and genuine tips to every quick check", () => {
+		for (const lesson of LESSONS) {
+			const s = studioLesson(lesson.id);
+			expect(s.tip.length, lesson.id).toBeGreaterThan(15);
+			expect(s.tip, lesson.id).not.toContain(lesson.quiz.answer);
+			expect(s.tip, lesson.id).not.toMatch(/Werkstatt|Kärtchen|Runde/i);
+			expect(s.slips).toHaveLength(2);
+			expect(s.slips[0]).not.toBe(s.slips[1]);
+			for (const slip of s.slips) {
+				expect(slip.length, lesson.id).toBeGreaterThan(20);
+				expect(slip, lesson.id).not.toContain(lesson.quiz.answer);
+			}
+		}
+	});
+
+	it("keeps German text rules: decimal comma, real minus, paired asterisks, short hooks", () => {
+		expect(rich("bei *4 °C* oder 3,6 km/h")).toBe(
+			'bei <b class="term">4\u00a0°C</b> oder 3,6\u00a0km/h',
+		);
+		expect(plain("20 N · 3 m = *60 J*")).toBe("20\u00a0N · 3\u00a0m = 60\u00a0J");
+		for (const s of STUDIO_LESSONS) {
+			expect(s.hook.split(/\s+/).length, s.id).toBeLessThanOrEqual(22);
+			expect(s.pieces).toHaveLength(3);
+			for (const piece of s.pieces)
+				expect(piece.text.split(/\s+/).length, `${s.id} ${piece.title}`).toBeLessThanOrEqual(
+					48,
+				);
+			for (const text of [
+				...strings(s),
+				...[...s.picture.art.matchAll(/<text[^>]*>([^<]*)</g)].map((m) => m[1]),
+			]) {
+				expect(text, s.id).not.toMatch(/\d\.\d/);
+				expect(text, s.id).not.toMatch(/(?<![\p{L}\d])-\d/u);
+				expect(text, s.id).not.toMatch(/100\s*%/);
+				expect((text.match(/\*/g) ?? []).length % 2, `${s.id}: ${text}`).toBe(0);
+			}
+		}
+	});
+
+	it("keeps the key concepts of all 114 ZAM recall cards visible in Entdecken + Verstehen + Merkkarte", () => {
+		const STOP = new Set(
+			"aber alle allem allen aller alles also auch beim damit dann dass denn deren derer dieser dieses doch durch eine einem einen einer eines erst etwa ganz gibt haben hätte hier ihrer ihren immer kein keine keinen keinem kann können macht mehr muss müssen nicht noch oder ohne schon sehr sein seine seinem seinen seiner sich sind über unter viele wenn werden wird worden wurde zum zur zwar zwei drei vier fünf sechs sieben acht".split(
+				" ",
+			),
+		);
+		for (const atom of cell.atoms) {
+			const lesson = lessonOf(atom.slug);
+			const s = studioLesson(atom.slug);
+			const visible = [
+				s.hook,
+				s.found,
+				s.note,
+				lesson.takeaway,
+				...s.pieces.flatMap((p) => [
+					p.title,
+					p.text,
+					...(p.chips?.flat().map((ch) => `${ch.text} ${ch.label ?? ""}`) ?? []),
+				]),
+				...(s.explore.kind === "beats" ? s.explore.captions : []),
+				...(s.explore.kind === "choose"
+					? s.explore.options.map((o) => `${o.text} ${o.say}`)
+					: []),
+				...(s.explore.kind === "slide" ? s.explore.stops : []),
+			]
+				.join(" ")
+				.toLowerCase();
+			for (const item of atom.practice_items) {
+				const words = item.concept
+					.toLowerCase()
+					.split(/[^a-zäöüß0-9]+/)
+					.filter((w) => w.length >= 5 && !STOP.has(w))
+					.map((w) => w.slice(0, 5));
+				if (!words.length) continue;
+				const matched = words.filter((stem) => visible.includes(stem));
+				expect(
+					matched.length,
+					`${atom.slug} card ${item.slug}: none of [${words.join(", ")}] visible`,
+				).toBeGreaterThan(0);
+			}
+		}
+	});
+});

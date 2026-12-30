@@ -1,33 +1,23 @@
 import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
-import mapping from "../replaces-de-by.json";
 import publication from "../publication.json";
+import mapping from "../replaces-de-by.json";
 import checks from "../source-checks.json";
-import contract from "./fixtures/public-contract.json";
-import { LESSONS, findLesson, STAGES, SOURCES } from "../src/curriculum";
-import { LABS, freshLab, renderLab } from "../src/labs";
+import { findLesson, LESSONS, SOURCES, STAGES } from "../src/curriculum";
+import { canAccept, canReview } from "../src/practice";
 import {
-	checkWorkshop,
-	canAcceptSelfAssessment,
-	canReviewDraft,
-} from "../src/workshop";
-import {
-	completion,
-	confirmWriting,
-	freshProgress,
-	isComplete,
+	LEGACY_STORAGE_KEY,
 	parseProgress,
-	recordQuizAnswer,
-	recordWorkshopAnswer,
 	STORAGE_KEY,
-	updateDraft,
+	freshProgress,
 } from "../src/storage/progress";
 import {
 	lessonLink,
 	parseTrainingDeepLink,
 	ZAM_CELL_ID,
 } from "../src/zam/zam-link";
+import contract from "./fixtures/public-contract.json";
 
 describe("Complete Mittelschule Natur und Technik 6", () => {
 	it("maps all 40 official expectations to 38 lessons with explicit practical boundaries", () => {
@@ -87,7 +77,7 @@ describe("Complete Mittelschule Natur und Technik 6", () => {
 	});
 
 	it.each(LESSONS)(
-		"has a worked example, three model goals and two substantial tasks: $id",
+		"has full reference prose, quick check and two written tasks: $id",
 		(lesson) => {
 			expect(lesson.id).toMatch(/^(?:c6|nt6)-[a-z0-9-]+$/);
 			expect(lesson.paragraphs).toHaveLength(3);
@@ -96,32 +86,15 @@ describe("Complete Mittelschule Natur und Technik 6", () => {
 			expect(lesson.takeaway.length).toBeGreaterThan(60);
 			expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
 			expect(lesson.quiz.explanation.length).toBeGreaterThan(60);
-			expect(lesson.lab).toBeDefined();
-			expect(LABS[lesson.lab!].choices).toHaveLength(3);
-			expect(renderLab(lesson.lab!, freshLab())).toContain("Modellgrenze:");
-			expect(lesson.workshop.entries.length).toBeGreaterThanOrEqual(4);
-			expect(checkWorkshop(lesson.workshop, [])).toEqual(
-				lesson.workshop.entries.map(() => false),
-			);
-			expect(
-				checkWorkshop(
-					lesson.workshop,
-					lesson.workshop.entries.map((e) => e.target),
-				).every(Boolean),
-			).toBe(true);
-			expect(new Set(lesson.workshop.entries.map((e) => e.target)).size).toBe(
-				lesson.workshop.categories.length,
-			);
 			expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
 			expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);
 			for (const task of Object.values(lesson.tasks)) {
 				expect(task.model.length).toBeGreaterThan(200);
 				expect(task.hints).toHaveLength(2);
 				expect(task.criteria).toHaveLength(3);
-				expect(canReviewDraft(task.model)).toBe(true);
-				expect(canAcceptSelfAssessment(task.model, [true, false, true])).toBe(
-					false,
-				);
+				expect(canReview(task.model)).toBe(true);
+				expect(canAccept(task.model, [true, false, true])).toBe(false);
+				expect(canAccept(task.model, [true, true, true])).toBe(true);
 			}
 			expect("teacherVideo" in lesson).toBe(false);
 			const prose = [
@@ -144,8 +117,8 @@ describe("Cell and identifier contract", () => {
 	it("pins every real ULID, lesson link, prerequisite and the 114 card identities", () => {
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
 		expect(cell.atoms).toHaveLength(38);
-		const ids = new Set<string>(),
-			seenAtoms = new Set<string>();
+		const ids = new Set<string>();
+		const seenAtoms = new Set<string>();
 		const add = (id: string) => {
 			expect(id).toMatch(/^[0-7][0-9A-HJKMNP-TV-Z]{25}$/);
 			expect(ids.has(id)).toBe(false);
@@ -247,47 +220,15 @@ describe("Curriculum and prerequisite metadata", () => {
 	});
 });
 
-describe("Learning progress and deep links", () => {
-	it("requires both independent self-assessments and invalidates only an edited level", () => {
-		const p = freshProgress(),
-			l = LESSONS[0];
-		recordQuizAnswer(p, l.id, true);
-		recordWorkshopAnswer(p, l.id, true);
-		updateDraft(p, l.id, 1, l.tasks[1].model);
-		expect(confirmWriting(p, l.id, 1, l.tasks[1].model)).toBe(true);
-		expect(isComplete(p, l.id)).toBe(false);
-		updateDraft(p, l.id, 2, l.tasks[2].model);
-		expect(
-			confirmWriting(p, l.id, 2, "A different and no longer current draft."),
-		).toBe(false);
-		expect(confirmWriting(p, l.id, 2, l.tasks[2].model)).toBe(true);
-		expect(isComplete(p, l.id)).toBe(true);
-		expect(completion(p)).toEqual({ completed: 1, total: 38, percent: 3 });
-		expect(isComplete(parseProgress(JSON.stringify(p)), l.id)).toBe(true);
-		updateDraft(p, l.id, 2, "Eine neue selbst formulierte Begründung.");
-		expect(isComplete(p, l.id)).toBe(false);
-		expect(p.writingDone).toContain(`${l.id}:1`);
-		expect(p.writingDone).not.toContain(`${l.id}:2`);
-	});
-	it("isolates storage, validates untrusted persisted values and parses both task levels", () => {
+describe("Storage keys and deep links", () => {
+	it("pins storage keys and parses legacy &level=2 links cleanly", () => {
 		expect(STORAGE_KEY).toBe("nt_ms6_academy_progress_v1");
+		expect(LEGACY_STORAGE_KEY).toBe("chemie_ms6_academy_progress_v1");
 		expect(parseTrainingDeepLink("#lesson=c6-molekuele&level=2")).toEqual({
 			lessonId: "c6-molekuele",
 			level: 2,
 		});
 		expect(parseTrainingDeepLink("#lesson=<script>&level=99")).toEqual({});
 		expect(parseProgress("broken")).toEqual(freshProgress());
-		const p = parseProgress(
-			JSON.stringify({
-				activeLessonId: "missing",
-				level: 3,
-				quizDone: [LESSONS[0].id, "missing"],
-				drafts: { "missing:1": "x" },
-				writingDone: [`${LESSONS[0].id}:1`],
-			}),
-		);
-		expect(p.quizDone).toEqual([LESSONS[0].id]);
-		expect(p.writingDone).toEqual([]);
-		expect(p.drafts).toEqual({});
 	});
 });

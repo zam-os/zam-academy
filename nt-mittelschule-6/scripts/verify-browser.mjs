@@ -1,46 +1,27 @@
-import { spawn } from "node:child_process";
-import {
-	mkdirSync,
-	mkdtempSync,
-	readFileSync,
-	rmSync,
-	writeFileSync,
-} from "node:fs";
+// Opens the built single-file app in headless Chrome with an empty profile and
+// runs positions, studio and lessons checks (including solving all 228 tasks
+// wrong + right, mouse & touch drag + wrong touch drop + immediate tap, legacy
+// storage migration, &level=2 deep links, and zero external requests).
 import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-const root = fileURLToPath(new URL("../", import.meta.url));
-const output = process.env.BROWSER_QA_DIR ?? "/private/tmp/zam-nt6-browser";
-mkdirSync(output, { recursive: true });
-const lessons = [
-	"methods",
-	"water",
-	"aquatic",
-	"soil",
-	"health",
-	"forces",
-	"tools",
-	"motion",
-].flatMap((name) =>
-	JSON.parse(readFileSync(`${root}/src/curriculum/lessons-${name}.json`)),
-);
-const extendedModels = JSON.parse(
-	readFileSync(`${root}/src/curriculum/extended-models.json`),
-);
-const investigations = JSON.parse(
-	readFileSync(`${root}/src/curriculum/investigations.json`),
-);
-const modelActions = JSON.parse(
-	readFileSync(`${root}/src/curriculum/model-actions.json`),
-);
-// A fresh browser profile keeps the verification independent of previous runs.
-const profile = mkdtempSync(join(tmpdir(), "zam-nt6-browser-"));
+import { auditPositions, auditStudio } from "./audit-studio.mjs";
+import { loadLessons } from "./load-lessons.mjs";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const { LESSONS: lessons, STAGES } = await loadLessons();
+const STORE = "nt_ms6_academy_progress_v1";
+const LEGACY_STORE = "chemie_ms6_academy_progress_v1";
+const out =
+	process.env.BROWSER_QA_DIR ?? mkdtempSync(join(tmpdir(), "zam-nt-ms6-qa-"));
+mkdirSync(out, { recursive: true });
+const profile = mkdtempSync(join(tmpdir(), "zam-nt-ms6-profile-"));
 const chrome = spawn(
 	process.env.CHROME_BIN ??
-		(process.platform === "darwin"
-			? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-			: "google-chrome"),
+		"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
 	[
 		"--headless=new",
 		"--remote-debugging-pipe",
@@ -50,891 +31,702 @@ const chrome = spawn(
 		"--disable-sync",
 		"--disable-default-apps",
 		"--no-default-browser-check",
+		"--disable-ipc-flooding-protection",
 		`--user-data-dir=${profile}`,
 		"about:blank",
 	],
-	{ stdio: ["ignore", "ignore", "pipe", "pipe", "pipe"] },
+	{ stdio: ["ignore", "ignore", "ignore", "pipe", "pipe"] },
 );
-let seq = 0,
-	buffer = "";
+const closed = new Promise((done) => chrome.once("close", done));
 const pending = new Map();
-const closed = new Promise((resolve) => chrome.once("exit", resolve));
+const exceptions = [];
+const external = [];
+let nextId = 0;
+let buffer = "";
+let sessionId;
 chrome.on("error", (error) => {
 	for (const job of pending.values()) job.reject(error);
 });
-const errors = [];
-const requests = [];
 chrome.stdio[4].on("data", (chunk) => {
-	buffer += chunk.toString();
-	while (buffer.includes("\0")) {
-		const index = buffer.indexOf("\0");
-		const line = buffer.slice(0, index);
-		buffer = buffer.slice(index + 1);
-		if (!line) continue;
-		const msg = JSON.parse(line);
-		if (msg.id) {
-			const job = pending.get(msg.id);
-			pending.delete(msg.id);
-			if (!job) continue;
-			if (msg.error) job.reject(Error(JSON.stringify(msg.error)));
-			else job.resolve(msg.result);
-		} else {
-			if (msg.method === "Runtime.exceptionThrown")
-				errors.push(msg.params.exceptionDetails);
-			if (msg.method === "Network.requestWillBeSent")
-				requests.push(msg.params.request.url);
-		}
+	buffer += chunk;
+	const lines = buffer.split("\0");
+	buffer = lines.pop();
+	for (const line of lines) {
+		const m = JSON.parse(line);
+		if (m.id) {
+			const job = pending.get(m.id);
+			pending.delete(m.id);
+			if (m.error) job?.reject(new Error(JSON.stringify(m.error)));
+			else job?.resolve(m.result);
+		} else if (m.method === "Runtime.exceptionThrown")
+			exceptions.push(m.params.exceptionDetails);
+		else if (
+			m.method === "Network.requestWillBeSent" &&
+			/^https?:/.test(m.params.request.url)
+		)
+			external.push(m.params.request.url);
 	}
 });
-function send(method, params = {}, sessionId) {
+function send(method, params = {}) {
 	return new Promise((resolve, reject) => {
-		const id = ++seq;
-		const timer = setTimeout(() => {
-			pending.delete(id);
-			reject(Error(`Chrome timed out: ${method}`));
-		}, 15000);
-		pending.set(id, {
-			resolve: (value) => {
-				clearTimeout(timer);
-				resolve(value);
-			},
-			reject: (error) => {
-				clearTimeout(timer);
-				reject(error);
-			},
-		});
+		const id = ++nextId;
+		pending.set(id, { resolve, reject });
 		chrome.stdio[3].write(
-			`${JSON.stringify({
-				id,
-				method,
-				params,
-				...(sessionId ? { sessionId } : {}),
-			})}\0`,
+			`${JSON.stringify({ id, method, params, ...(sessionId ? { sessionId } : {}) })}\0`,
 		);
 	});
 }
-let session;
-const page = (method, params) => send(method, params, session);
-const evaluate = async (expression) => {
-	const value = await page("Runtime.evaluate", {
+async function evaluate(expression) {
+	const r = await send("Runtime.evaluate", {
 		expression,
-		returnByValue: true,
 		awaitPromise: true,
+		returnByValue: true,
 	});
-	if (value.exceptionDetails)
-		throw Error(JSON.stringify(value.exceptionDetails));
-	return value.result.value;
-};
-const screenshot = async (name) => {
-	const layout = await page("Page.getLayoutMetrics");
-	const result = await page("Page.captureScreenshot", {
-		format: "png",
+	if (r.exceptionDetails) throw new Error(JSON.stringify(r.exceptionDetails));
+	return r.result.value;
+}
+const plain = (text) =>
+	text
+		.replace(/<[^>]+>/g, "")
+		.replaceAll("\u00a0", " ")
+		.replaceAll("\u00ad", "")
+		.replace(/&shy;/g, "")
+		.replace(/\s+/g, " ")
+		.trim();
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+async function go(url, title) {
+	await send("Page.navigate", { url });
+	for (let i = 0; i < 120; i++) {
+		if (
+			await evaluate(
+				`document.querySelector('main h1')?.textContent.replaceAll('\u00a0',' ').replaceAll('\u00ad','').trim()===${JSON.stringify(title)}`,
+			)
+		) {
+			await evaluate(
+				"new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))",
+			);
+			return;
+		}
+		await pause(20);
+	}
+	throw new Error(`Page did not render: ${url}`);
+}
+async function shot(name) {
+	const metrics = await send("Page.getLayoutMetrics");
+	const height = Math.ceil(metrics.cssContentSize.height);
+	const { data } = await send("Page.captureScreenshot", {
+		format: "jpeg",
+		quality: 68,
 		captureBeyondViewport: true,
 		clip: {
 			x: 0,
 			y: 0,
-			width: layout.cssContentSize.width,
-			height: layout.cssContentSize.height,
+			width: await evaluate("innerWidth"),
+			height,
 			scale: 1,
 		},
 	});
-	writeFileSync(`${output}/${name}.png`, Buffer.from(result.data, "base64"));
-};
-const screenshotElement = async (name, selector) => {
-	const clip = await evaluate(
-		`(()=>{const r=document.querySelector(${JSON.stringify(selector)}).getBoundingClientRect();return {x:r.x+scrollX,y:r.y+scrollY,width:r.width,height:r.height,scale:1};})()`,
+	writeFileSync(`${out}/${name}.jpg`, Buffer.from(data, "base64"));
+}
+function contrast(foreground, background) {
+	const rgb = (value) =>
+		value.startsWith("#")
+			? [1, 3, 5].map((i) => parseInt(value.slice(i, i + 2), 16))
+			: value
+					.match(/[\d.]+/g)
+					.slice(0, 3)
+					.map(Number);
+	const luminance = (value) =>
+		rgb(value)
+			.map((n) => n / 255)
+			.map((n) => (n <= 0.04045 ? n / 12.92 : ((n + 0.055) / 1.055) ** 2.4))
+			.reduce((sum, n, i) => sum + n * [0.2126, 0.7152, 0.0722][i], 0);
+	const a = luminance(foreground);
+	const b = luminance(background);
+	return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+}
+async function stageColours() {
+	return evaluate(
+		`Array.from(document.querySelectorAll('.stage')).map(stage => ({id:stage.dataset.stage,icon:getComputedStyle(stage.querySelector('h3')).color,border:getComputedStyle(stage).borderTopColor,surface:getComputedStyle(stage).getPropertyValue('--surface').trim()}))`,
 	);
-	const result = await page("Page.captureScreenshot", {
-		format: "png",
-		captureBeyondViewport: true,
-		clip,
-	});
-	writeFileSync(`${output}/${name}.png`, Buffer.from(result.data, "base64"));
-};
-const frame = () =>
-	evaluate(
-		"new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))",
-	);
-const route = async (hash) => {
-	await evaluate(`location.hash=${JSON.stringify(hash)}`);
-	await frame();
-};
-// Compare with the requested device width, because mobile emulation may expand innerWidth.
-const assertLayout = async (width, context) => {
-	const bounds = await evaluate(
-		`({documentWidth:document.documentElement.scrollWidth,innerWidth,heading:Array.from(document.querySelectorAll('main h1')).map(h=>({scroll:h.scrollWidth,client:h.clientWidth}))})`,
-	);
-	assert.ok(
-		bounds.documentWidth <= width + 1,
-		`document overflow ${context}: ${bounds.documentWidth} > ${width}`,
-	);
-	assert.ok(
-		bounds.innerWidth <= width + 1,
-		`viewport expansion ${context}: ${bounds.innerWidth} > ${width}`,
-	);
-	for (const heading of bounds.heading)
-		assert.ok(
-			heading.scroll <= heading.client + 1,
-			`heading overflow ${context}: ${heading.scroll} > ${heading.client}`,
-		);
-};
-const assertDiagramLabels = async (context) => {
-	const clipped = await evaluate(
-		`(()=>{return Array.from(document.querySelectorAll('[data-lab-stage] svg.extended-diagram,[data-model-action] svg.action-diagram')).flatMap(svg=>{const v=svg.viewBox.baseVal;return Array.from(svg.querySelectorAll('text')).filter(t=>t.closest('svg')===svg).flatMap(t=>{const b=t.getBBox();return b.x < v.x-1 || b.y < v.y-1 || b.x+b.width > v.x+v.width+1 || b.y+b.height > v.y+v.height+1 ? [t.textContent] : [];});});})()`,
-	);
-	assert.deepEqual(clipped, [], `clipped model labels: ${context}`);
-};
-const contrast = (a, b) => {
-	const luminance = (colour) =>
-		colour
-			.match(/[\d.]+/g)
-			.slice(0, 3)
-			.map(Number)
-			.map((v) => {
-				const c = v / 255;
-				return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
-			})
-			.reduce((n, c, i) => n + c * [0.2126, 0.7152, 0.0722][i], 0);
-	const first = luminance(a),
-		second = luminance(b);
-	return (Math.max(first, second) + 0.05) / (Math.min(first, second) + 0.05);
-};
-const assertSelectedContrast = async () => {
-	const colours = await evaluate(
-		`Array.from(document.querySelectorAll('.lab-controls .chip[aria-pressed=true],.lab-investigation .chip[aria-pressed=true],.action-marker.filled,.action-node[aria-pressed=true]')).map(el=>{const css=getComputedStyle(el);return {text:el.textContent,foreground:css.color,background:css.backgroundColor};})`,
-	);
-	assert.ok(colours.length > 0);
-	for (const c of colours)
-		assert.ok(
-			contrast(c.foreground, c.background) >= 4.5,
-			`selected chip contrast ${c.text}: ${contrast(c.foreground, c.background)}`,
-		);
-};
-const nativeClick = async (selector) => {
-	const position = await evaluate(
-		`(()=>{const e=document.querySelector(${JSON.stringify(selector)});if(!e||e.disabled)throw Error('Unavailable control: '+${JSON.stringify(selector)});e.scrollIntoView({block:'center',inline:'center'});const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2};})()`,
-	);
-	await page("Input.dispatchMouseEvent", {
-		type: "mousePressed",
-		button: "left",
-		clickCount: 1,
-		...position,
-	});
-	await page("Input.dispatchMouseEvent", {
-		type: "mouseReleased",
-		button: "left",
-		clickCount: 1,
-		...position,
-	});
-};
-const nativeKey = async (key) => {
-	await page("Input.dispatchKeyEvent", { type: "keyDown", key, code: key });
-	await page("Input.dispatchKeyEvent", { type: "keyUp", key, code: key });
-};
-const firstGoalMet = () =>
-	evaluate(
-		`document.querySelector('[data-lab-goals] li').classList.contains('met')`,
-	);
-const solveAction = async (kind) => {
-	const def = modelActions[kind];
-	await nativeClick("[data-action-check]");
-	assert.equal(
-		await firstGoalMet(),
-		false,
-		`${kind}: empty construction must fail`,
-	);
-	if (def.type === "order") {
-		for (let target = 0; target < def.items.length; target++) {
-			let index = (
-				await evaluate(
-					`Array.from(document.querySelectorAll('.action-order li>span')).map(e=>e.textContent)`,
-				)
-			).indexOf(def.items[target]);
-			while (index > target) {
-				await nativeClick(`[data-action-move="${index}"][data-delta="-1"]`);
-				index--;
-			}
-		}
-	} else if (def.type === "labels") {
-		// A full set of labels can still be wrong; submission must check the mapping.
-		const first = def.targets[0],
-			wrong = def.labels.find((label) => label !== first.label);
-		await nativeClick(`[data-action-label="${def.labels.indexOf(wrong)}"]`);
-		await nativeClick(`[data-action-target="${first.id}"]`);
-		await nativeClick("[data-action-check]");
-		assert.equal(await firstGoalMet(), false);
-		for (const target of def.targets) {
-			await nativeClick(
-				`[data-action-label="${def.labels.indexOf(target.label)}"]`,
-			);
-			await nativeClick(`[data-action-target="${target.id}"]`);
-		}
-		const labels = await evaluate(
-			`Array.from(document.querySelectorAll('.action-label-list strong')).map(e=>e.textContent)`,
-		);
-		assert.deepEqual(
-			labels,
-			def.targets.map((t) => t.label),
-		);
-	} else if (def.type === "network") {
-		const [from, to] = def.edges[0];
-		await nativeClick(`[data-action-node="${to}"]`);
-		await nativeClick(`[data-action-node="${from}"]`);
-		await nativeClick("[data-action-check]");
-		assert.equal(await firstGoalMet(), false);
-		await nativeClick(`[data-action-node="${to}"]`);
-		await nativeClick(`[data-action-node="${from}"]`);
-		assert.equal(
-			await evaluate(
-				`document.querySelectorAll('.action-edge-list li').length`,
-			),
-			0,
-		);
-		for (const [a, b] of def.edges) {
-			await nativeClick(`[data-action-node="${a}"]`);
-			await nativeClick(`[data-action-node="${b}"]`);
-		}
-		assert.equal(
-			await evaluate(
-				`document.querySelectorAll('.action-edge-list li').length`,
-			),
-			def.edges.length,
-		);
-	} else if (def.type === "molecule") {
-		for (const element of ["H", "H", "O"])
-			await nativeClick(`[data-action-atom="${element}"][data-delta="1"]`);
-		assert.deepEqual(
-			await evaluate(
-				`['H','O'].map(e=>document.querySelectorAll('[data-model-action] .atom-'+e).length)`,
-			),
-			[2, 1],
-		);
-	} else if (def.type === "scenario") {
-		const before = await evaluate(
-			`document.querySelector('.action-diagram').innerHTML`,
-		);
-		for (const f of def.features)
-			if (f.initial !== f.desired)
-				await nativeClick(`[data-action-feature="${f.id}"]`);
-		assert.notEqual(
-			await evaluate(`document.querySelector('.action-diagram').innerHTML`),
-			before,
-		);
-	} else if (def.type === "experiment") {
-		for (const t of def.trials)
-			assert.equal(
-				await evaluate(
-					`document.querySelector('[data-action-run="${t.id}"]').disabled`,
-				),
-				true,
-			);
-		for (const t of def.trials) {
-			const index = def.outcomes.indexOf(t.outcome);
-			await evaluate(
-				`(()=>{const e=document.querySelector('[data-action-predict="${t.id}"]');e.value='${index}';e.dispatchEvent(new Event('change',{bubbles:true}));})()`,
-			);
-			await nativeClick(`[data-action-run="${t.id}"]`);
-			assert.ok(
-				(
-					await evaluate(
-						`document.querySelector('[data-action-run="${t.id}"]').parentElement.innerText`,
-					)
-				).includes(`Modellbeobachtung: ${t.outcome}`),
-			);
-		}
-	} else if (def.type === "point") {
-		// Native pointer capture must survive the child diagram being redrawn during a drag.
-		const geometry = await evaluate(
-			`(()=>{const c=document.querySelector('[data-action-canvas]');c.scrollIntoView({block:'center',inline:'center'});const r=c.getBoundingClientRect(),h=document.querySelector('[data-action-point]').getBoundingClientRect();return {left:r.x,top:r.y,width:r.width,height:r.height,startX:h.x+h.width/2,startY:h.y+h.height/2};})()`,
-		);
-		const target = kind === "forces" ? { x: 300, y: 100 } : { x: 400, y: 80 };
-		await page("Input.dispatchMouseEvent", {
-			type: "mousePressed",
-			button: "left",
-			buttons: 1,
-			clickCount: 1,
-			x: geometry.startX,
-			y: geometry.startY,
-		});
-		for (const point of [{ x: 100, y: 250 }, target])
-			await page("Input.dispatchMouseEvent", {
-				type: "mouseMoved",
-				button: "left",
-				buttons: 1,
-				x: geometry.left + (point.x / 600) * geometry.width,
-				y: geometry.top + (point.y / 360) * geometry.height,
-			});
-		await page("Input.dispatchMouseEvent", {
-			type: "mouseReleased",
-			button: "left",
-			buttons: 0,
-			clickCount: 1,
-			x: geometry.left + (target.x / 600) * geometry.width,
-			y: geometry.top + (target.y / 360) * geometry.height,
-		});
-		const x = await evaluate(
-			`parseFloat(document.querySelector('[data-action-point]').style.left)*6`,
-		);
-		assert.ok(
-			Math.abs(x - target.x) < 1,
-			`${kind}: native drag follows the pointer`,
-		);
-		assert.equal(
-			await evaluate(
-				`document.activeElement.hasAttribute('data-action-point')`,
-			),
-			true,
-		);
-		await nativeKey("ArrowLeft");
-		assert.ok(
-			Math.abs(
-				(await evaluate(
-					`parseFloat(document.querySelector('[data-action-point]').style.left)*6`,
-				)) -
-					(target.x - 20),
-			) < 1,
-			`${kind}: native keyboard moves the handle`,
-		);
-		assert.equal(
-			await evaluate(
-				`document.activeElement.hasAttribute('data-action-point')`,
-			),
-			true,
-		);
-	}
-	assert.equal(
-		await firstGoalMet(),
-		false,
-		`${kind}: construction must be checked`,
-	);
-	await nativeClick("[data-action-check]");
-	assert.equal(await firstGoalMet(), true, `${kind}: correct construction`);
-};
+}
 
-const setQuantity = (key, value) =>
-	evaluate(
-		`var el=document.querySelector('[data-quantity="${key}"]');el.value=${value};el.dispatchEvent(new Event('input',{bubbles:true}))`,
-	);
+const part = process.env.BROWSER_QA_PART ?? "all";
+const base = pathToFileURL(join(root, "dist/index.html")).href;
+const report = [];
 
-try {
+async function qa() {
 	const { targetId } = await send("Target.createTarget", {
 		url: "about:blank",
 	});
-	session = (await send("Target.attachToTarget", { targetId, flatten: true }))
-		.sessionId;
-	await page("Page.enable");
-	await page("Runtime.enable");
-	await page("Network.enable");
-	await page("Emulation.setDeviceMetricsOverride", {
+	({ sessionId } = await send("Target.attachToTarget", {
+		targetId,
+		flatten: true,
+	}));
+	await send("Page.enable");
+	await send("Runtime.enable");
+	await send("Network.enable");
+	await send("Emulation.setDeviceMetricsOverride", {
 		width: 1280,
-		height: 1100,
+		height: 900,
 		deviceScaleFactor: 1,
 		mobile: false,
 	});
-	await page("Page.navigate", {
-		url: pathToFileURL(join(root, "dist/index.html")).href,
-	});
-	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector(".hero")')) break;
-		await new Promise((resolve) => setTimeout(resolve, 25));
-	}
-	assert.equal(
-		await evaluate('document.querySelectorAll(".lesson-link").length'),
-		lessons.length,
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector(".zam-version").innerText')
-		).match(/^· Version\s0\.\d+ · Lehrkraftprüfung\soffen$/),
-	);
-	let states = 0,
-		controls = 0,
-		goalChecks = 0,
-		contrastChecks = 0,
-		constructionChecks = 0,
-		directGoalChecks = 0;
-	for (const theme of ["light", "dark"]) {
-		await evaluate(
-			`document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
-		);
-		await route("");
-		await screenshot(`path-${theme}`);
-		for (const l of lessons)
-			for (const level of [1, 2]) {
-				await route(`#lesson=${l.id}&level=${level}`);
-				const result = await evaluate(
-					`({title:document.querySelector('main h1')?.textContent,prompt:document.querySelector('.task-prompt')?.textContent,text:document.querySelector('main')?.innerText,quiz:document.querySelectorAll('[data-choice]').length,model:document.querySelectorAll('[data-lab-choice]').length,svg:document.querySelectorAll('.chem-diagram').length,over:document.documentElement.scrollWidth>innerWidth})`,
-				);
-				assert.equal(result.title, l.title);
-				assert.equal(result.prompt, l.tasks[level].prompt);
-				assert.equal(result.quiz, 3);
-				assert.equal(result.model, 3);
-				assert.equal(result.svg, 1);
-				assert.equal(result.over, false, `${l.id} desktop overflow`);
-				assert.ok(!/NaN|undefined/.test(result.text));
-				await evaluate(`document.querySelector('[data-choice="1"]').click()`);
-				assert.ok(
-					!(
-						await evaluate(
-							'document.querySelector(".quiz .feedback").textContent',
-						)
-					).includes(l.quiz.explanation),
-				);
-				await evaluate(
-					`var d=document.querySelector('#draft');d.value=${JSON.stringify(l.tasks[level].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click()`,
-				);
-				assert.equal(
-					await evaluate('document.querySelectorAll("[data-rubric]").length'),
-					3,
-				);
-				assert.equal(
-					await evaluate('document.querySelector("#accept-writing").disabled'),
-					true,
-				);
-				assert.ok(
-					(
-						await evaluate('document.querySelector(".model-answer").innerText')
-					).includes(l.tasks[level].model),
-				);
-				await screenshot(`${l.id}-level${level}-${theme}`);
-				states++;
-			}
-		await route("#view=reference");
-		assert.equal(
-			await evaluate('document.querySelectorAll(".reference dt").length'),
-			lessons.length,
-		);
-		await screenshot(`reference-${theme}`);
-	}
-	for (const theme of ["light", "dark", "system-dark"]) {
-		await page("Emulation.setEmulatedMedia", {
-			features: [
-				{
-					name: "prefers-color-scheme",
-					value: theme === "system-dark" ? "dark" : "light",
-				},
-			],
-		});
-		await evaluate(
-			theme === "system-dark"
-				? "delete document.documentElement.dataset.theme"
-				: `document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
-		);
-		for (const l of lessons) {
-			await route(`#lesson=${l.id}&level=1`);
-			const choices = await evaluate(
-				'Array.from(document.querySelectorAll("[data-lab-choice]")).map(b=>b.dataset.labChoice)',
-			);
-			for (const id of choices) {
-				await evaluate(
-					`document.querySelector('[data-lab-choice="${id}"]').click()`,
-				);
-				assert.equal(
-					await evaluate(
-						'document.querySelectorAll("[data-lab-choice][aria-pressed=true]").length',
-					),
-					1,
-				);
-				assert.ok(
-					(
-						await evaluate(
-							'document.querySelector("[data-lab-count]").textContent',
-						)
-					).includes("0 / 3"),
-				);
-				assert.ok(
-					(
-						await evaluate(
-							'document.querySelector("[data-lab-detail]").textContent',
-						)
-					).length > 60,
-				);
-				await assertSelectedContrast();
-				await assertDiagramLabels(`${l.id}/${id}/${theme}`);
-				if (theme === "light" && extendedModels[l.lab])
-					await screenshotElement(`${l.id}-${id}-diagram`, "[data-lab-stage]");
-				contrastChecks++;
-				controls++;
-			}
-		}
-	}
-	for (const l of lessons) {
-		await route(`#lesson=${l.id}&level=1`);
-		await evaluate(`document.querySelector('.lab-investigation').open=true`);
-		if (modelActions[l.lab]) {
-			await solveAction(l.lab);
-			constructionChecks++;
-			await assertDiagramLabels(`${l.id}/constructed`);
-		}
-		if (extendedModels[l.lab]?.control) {
-			const control = extendedModels[l.lab].control;
-			await evaluate(
-				`var el=document.querySelector("[data-model-parameter]");el.value=${control.initial};el.dispatchEvent(new Event("input",{bubbles:true}))`,
-			);
-			assert.equal(
-				await evaluate(
-					'document.querySelectorAll("[data-lab-goals] li")[0].classList.contains("met")',
-				),
-				false,
-			);
-			await evaluate(
-				`var el=document.querySelector("[data-model-parameter]");el.value=${control.target};el.dispatchEvent(new Event("input",{bubbles:true}))`,
-			);
-			const expected = {
-				microscope: "scharf",
-				forceMeter: "6 cm",
-				work: "60 J",
-				lever: "2 N",
-				machines: "20 N",
-				speed: "18 km/h",
-				motionGraph: "24 m",
-				stopping: "40 m",
-			};
-			assert.ok(
-				(
-					await evaluate(
-						'document.querySelector("[data-model-readout]").textContent',
-					)
-				).includes(expected[l.lab]),
-				`${l.id}: independent numerical readout`,
-			);
-		}
-		if (l.lab === "particles") {
-			for (const value of [0, 100])
-				await evaluate(
-					`var el=document.querySelector('[data-temperature-range]');el.value=${value};el.dispatchEvent(new Event('input',{bubbles:true}))`,
-				);
-		}
-		if (l.lab === "electrolysis") {
-			await setQuantity("hydrogenCount", 2);
-			assert.ok(
-				!(await evaluate(
-					'document.querySelectorAll("[data-lab-goals] li")[0].classList.contains("met")',
-				)),
-			);
-			await setQuantity("oxygenCount", 1);
-			await setQuantity("hydrogenVolume", 20);
-			assert.ok(
-				(
-					await evaluate(
-						'document.querySelector("[data-atom-count]").textContent',
-					)
-				).includes("rechts: 4 H und 2 O"),
-			);
-			await setQuantity("oxygenCount", 2);
-			assert.ok(
-				!(
-					await evaluate(
-						'document.querySelectorAll("[data-investigation-feedback]")[0].textContent',
-					)
-				).startsWith("✓"),
-			);
-			await setQuantity("oxygenCount", 1);
-		}
-		if (l.lab === "anomaly") {
-			await setQuantity("densityTemperature", 3);
-			assert.equal(
-				await evaluate(
-					'document.querySelectorAll("[data-lab-goals] li")[0].classList.contains("met")',
-				),
-				false,
-			);
-			await setQuantity("densityTemperature", 4);
-		}
-		if (l.lab === "hydro")
-			for (const index of [0, 1, 0, 2])
-				await evaluate(
-					`document.querySelector('[data-energy-move="${index}"][data-delta="1"]').click()`,
-				);
-		for (const [index, q] of investigations[l.lab].entries()) {
-			const custom =
-				(index === 0 &&
-					(!!extendedModels[l.lab]?.control || !!modelActions[l.lab])) ||
-				((l.lab === "particles" || l.lab === "electrolysis") && index < 2) ||
-				((l.lab === "anomaly" || l.lab === "hydro") && index === 0);
-			if (custom) directGoalChecks++;
-			if (!custom) {
-				await evaluate(
-					`document.querySelector('[data-investigation-answer="${index}"][data-answer="${(q.correct + 1) % 3}"]').click()`,
-				);
-				assert.equal(
-					await evaluate(
-						`document.querySelectorAll('[data-lab-goals] li')[${index}].classList.contains('met')`,
-					),
-					false,
-				);
-				await evaluate(
-					`document.querySelector('[data-investigation-answer="${index}"][data-answer="${q.correct}"]').click()`,
-				);
-				await assertSelectedContrast();
-				contrastChecks++;
-			}
-			assert.equal(
-				await evaluate(
-					`document.querySelectorAll('[data-lab-goals] li')[${index}].classList.contains('met')`,
-				),
-				true,
-			);
-			goalChecks++;
-		}
-		assert.ok(
-			(
-				await evaluate('document.querySelector("[data-lab-count]").textContent')
-			).includes("3 / 3"),
-		);
 
-		if (modelActions[l.lab])
-			for (const theme of ["light", "dark"]) {
-				await evaluate(
-					`document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
-				);
-				await assertSelectedContrast();
-				contrastChecks++;
-				await screenshotElement(
-					`${l.id}-construction-${theme}`,
-					"[data-model-action]",
-				);
-			}
-		if (l.lab === "organs")
-			for (const theme of ["light", "dark"]) {
-				await evaluate(
-					`document.documentElement.dataset.theme=${JSON.stringify(theme)};document.querySelector('[data-lab-choice="male"]').click()`,
-				);
-				await assertDiagramLabels(`male anatomy/${theme}`);
-				await screenshotElement(`male-anatomy-${theme}`, "[data-lab-stage]");
-			}
-		await screenshot(`${l.id}-investigated`);
-		await screenshotElement(`${l.id}-model-detail`, ".lab");
-		for (const [index, e] of l.workshop.entries.entries())
-			await evaluate(
-				`document.querySelector('button[data-assign="${index}"][data-value="${e.target}"]').click()`,
-			);
-		await evaluate(
-			`document.querySelector('#check-workshop').click();document.querySelector('[data-choice="0"]').click()`,
-		);
-		assert.ok(
-			(
-				await evaluate(
-					'document.querySelector(".workshop .feedback").innerText',
-				)
-			).includes(l.workshop.conclusion),
-		);
+	if (part === "all" || part === "positions") {
+		await send("Page.navigate", { url: base });
+		await pause(250);
+		const audit = await auditPositions({
+			send,
+			evaluate,
+			ids: lessons.map((l) => l.id),
+		});
+		console.log(JSON.stringify(audit, null, 1));
+		report.push({ positions: audit.summary });
+		assert.deepEqual(audit.problems, []);
 	}
-	await route("#lesson=c6-teilchen-zustaende");
-	for (const temperature of [-10, 0, 4, 99, 100, 110]) {
-		await evaluate(
-			`var r=document.querySelector('[data-temperature-range]');r.value=${temperature};r.dispatchEvent(new Event('input',{bubbles:true}))`,
-		);
-		assert.equal(
-			await evaluate(
-				'document.querySelector("[data-temperature-range]").value',
-			),
-			String(temperature),
-		);
-		assert.ok(
-			!(
-				await evaluate('document.querySelector("[data-lab-stage]").innerHTML')
-			).includes("NaN"),
-		);
-		if (temperature === 0 || temperature === 100)
-			assert.ok(
-				(
-					await evaluate(
-						'document.querySelector("[data-lab-detail]").textContent',
-					)
-				).includes("zwei Zustände"),
-			);
+
+	if (part === "all" || part === "studio") {
+		await send("Page.navigate", { url: base });
+		await pause(150);
+		const audit = await auditStudio({
+			send,
+			evaluate,
+			go,
+			shot,
+			base,
+			lessons,
+		});
+		console.log(JSON.stringify(audit, null, 1));
+		report.push({ studio: audit.summary });
+		assert.deepEqual(audit.problems, []);
 	}
-	const first = lessons[0];
-	for (const level of [1, 2]) {
-		await route(`#lesson=${first.id}&level=${level}`);
-		await evaluate(
-			`document.querySelector('#compare').click();document.querySelectorAll('[data-rubric]').forEach(e=>{e.checked=true;e.dispatchEvent(new Event('change',{bubbles:true}))});document.querySelector('#accept-writing').click()`,
-		);
-		await frame();
-		assert.ok(
-			(
-				await evaluate('document.querySelector("#progress-label").textContent')
-			).startsWith(`${level === 1 ? 0 : 1} / ${lessons.length}`),
-		);
-	}
-	await page("Page.reload");
-	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector("#draft")')) break;
-		await new Promise((resolve) => setTimeout(resolve, 20));
-	}
-	assert.equal(
-		await evaluate('document.querySelector("#draft").value'),
-		first.tasks[2].model,
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-label").textContent')
-		).startsWith(`1 / ${lessons.length}`),
-	);
-	await evaluate(
-		`var d=document.querySelector('#draft');d.value='Ein geänderter eigener Entwurf zur neuen Begründung.';d.dispatchEvent(new Event('input',{bubbles:true}))`,
-	);
-	await frame();
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-label").textContent')
-		).startsWith(`0 / ${lessons.length}`),
-	);
-	await evaluate(`document.querySelector('#zam').click()`);
-	assert.ok(
-		(await evaluate('document.querySelector("dialog").innerText')).includes(
-			`${lessons.length * 3} Karten`,
-		),
-	);
-	assert.ok(
-		(await evaluate('document.querySelector("dialog").innerText')).includes(
-			"Lehrkraftprüfung und ergänzende Erklärvideos stehen noch aus",
-		),
-	);
-	await evaluate(`document.querySelector('dialog [data-close]').click()`);
-	for (const width of [320, 390, 720]) {
-		await page("Emulation.setDeviceMetricsOverride", {
-			width,
+
+	if (part === "all" || part === "lessons") {
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 1280,
 			height: 900,
 			deviceScaleFactor: 1,
-			mobile: width < 500,
+			mobile: false,
 		});
+		const themeColours = {};
 		for (const theme of ["light", "dark"]) {
+			await send("Page.navigate", { url: base });
+			await pause(150);
 			await evaluate(
 				`document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
 			);
-			for (const id of ["", ...lessons.map((l) => l.id), "reference"]) {
-				await route(
-					id === "reference"
-						? "#view=reference"
-						: id
-							? `#lesson=${id}&level=2`
-							: "",
+			await evaluate(`document.querySelector('#all-rooms')?.click()`);
+			assert.equal(
+				await evaluate(`document.querySelectorAll('.lesson-link').length`),
+				lessons.length,
+			);
+			const colours = await stageColours();
+			assert.equal(new Set(colours.map((c) => c.icon)).size, STAGES.length);
+			for (const colour of colours) {
+				assert.equal(colour.icon, colour.border);
+				assert.ok(
+					contrast(colour.icon, colour.surface) >= 4.5,
+					`Stage ${colour.id} has insufficient contrast in ${theme}`,
 				);
-				assert.equal(
-					await evaluate("document.documentElement.scrollWidth > " + width),
-					false,
-					`overflow ${width} ${theme} ${id}`,
-				);
-				await assertLayout(width, `${theme} ${id}`);
-				if (id && id !== "reference") {
-					await evaluate(
-						"document.querySelector('.lab-investigation').open=true",
-					);
-					await frame();
-					await assertLayout(width, `${theme} ${id}, research task open`);
+			}
+			themeColours[theme] = colours.map((c) => c.icon);
+			await shot(`${theme}-path`);
+
+			await go(`${base}#view=reference`, "Merksätze & Praxis");
+			assert.equal(
+				await evaluate(`document.querySelectorAll('main details').length`),
+				STAGES.length,
+			);
+			await shot(`${theme}-reference`);
+		}
+
+		assert.notDeepEqual(themeColours.light, themeColours.dark);
+		await send("Page.navigate", { url: base });
+		await pause(120);
+		await send("Emulation.setEmulatedMedia", {
+			features: [{ name: "prefers-color-scheme", value: "dark" }],
+		});
+		await evaluate("delete document.documentElement.dataset.theme");
+		assert.deepEqual(
+			(await stageColours()).map((c) => c.icon),
+			themeColours.dark,
+		);
+		await evaluate("document.documentElement.dataset.theme='light'");
+		assert.deepEqual(
+			(await stageColours()).map((c) => c.icon),
+			themeColours.light,
+		);
+		await send("Emulation.setEmulatedMedia", { features: [] });
+
+		// Verify legacy chemie_ms6 migration in real browser storage.
+		await evaluate(`(() => {
+			localStorage.clear();
+			localStorage.setItem(${JSON.stringify(LEGACY_STORE)}, JSON.stringify({
+				resetAt: 0,
+				activeLessonId: 'c6-molekuele',
+				level: 2,
+				quizDone: ['c6-forschen'],
+				workshopDone: ['c6-forschen'],
+				writingDone: ['c6-forschen:1', 'c6-forschen:2'],
+				drafts: {
+					'c6-forschen:1': 'Bei 60 °C löst sich das Salz in 40 s, deutlich schneller als bei 20 °C.',
+					'c6-forschen:2': 'Temperatur und Rühren wurden zugleich geändert, deshalb war der Vergleich unfair.'
 				}
-				if (
-					[
-						"",
-						"c6-molekuele",
-						"c6-oberflaeche",
-						"c6-wasserzerlegung",
-						"c6-bodenschutz",
-						"reference",
-					].includes(id)
-				)
-					await screenshot(`mobile-${width}-${id || "path"}-${theme}`);
+			}));
+		})()`);
+		await send("Page.navigate", { url: base });
+		await pause(200);
+		const migrated = await evaluate(
+			`({ tray: document.querySelector('.tray')?.textContent?.trim(), hasAlbum: !!document.querySelector('.album .exhibit') })`,
+		);
+		assert.equal(migrated.tray, "1 von 38 Versuchen auf dem Tisch");
+		assert.equal(migrated.hasAlbum, true);
+		await shot("light-with-exhibit");
+
+		// Capture critical secondary states (female/male organ schematics, placenta,
+		// electrolysis atom balance, inquiry chart, and bonus diagrams) for visual QA.
+		await evaluate("document.documentElement.dataset.motion='calm'");
+		await go(
+			`${base}#lesson=nt6-geschlechtsorgane&step=understand`,
+			lessons[23].title,
+		);
+		await shot("state-organs-female");
+		await evaluate(`document.querySelector('[data-page="1"]')?.click()`);
+		await pause(40);
+		await shot("state-organs-male");
+		await evaluate(`document.querySelector('[data-page="2"]')?.click()`);
+		await pause(40);
+		await shot("state-organs-gametes");
+		await go(
+			`${base}#lesson=nt6-schwangerschaft&step=understand`,
+			lessons[25].title,
+		);
+		await evaluate(`document.querySelector('[data-page="1"]')?.click()`);
+		await pause(40);
+		await shot("state-pregnancy-placenta");
+		await go(
+			`${base}#lesson=c6-wasserzerlegung&step=understand`,
+			lessons[10].title,
+		);
+		await evaluate(`document.querySelector('[data-page="2"]')?.click()`);
+		await pause(40);
+		await shot("state-electrolysis-atoms");
+		await go(`${base}#lesson=c6-forschen&step=understand`, lessons[0].title);
+		await evaluate(`document.querySelector('[data-page="2"]')?.click()`);
+		await pause(40);
+		await shot("state-inquiry-chart");
+		await go(`${base}#lesson=nt6-weg-zeit&step=practice`, lessons[34].title);
+		await evaluate(`document.querySelector('[data-page="4"]')?.click()`);
+		await pause(40);
+		await shot("state-bonus-graph");
+		await go(`${base}#lesson=nt6-anhalteweg&step=practice`, lessons[35].title);
+		await evaluate(`document.querySelector('[data-page="4"]')?.click()`);
+		await pause(40);
+		await shot("state-bonus-stop");
+
+		// Legacy &level=2 link, 6-task row tips (4 guided with tip, 2 bonus without tip),
+		// leading-newline textarea preservation, and reload persistence.
+		const target = lessons[9]; // c6-molekuele
+		await evaluate("localStorage.clear()");
+		await go(
+			`${base}#lesson=${target.id}&level=2&step=practice`,
+			target.title,
+		);
+		const row = await evaluate(
+			`[0,1,2,3,4,5].map(i=>{const b=document.querySelectorAll('.dots [data-page]')[i];b.click();return [i,!!document.querySelector('#step .tip')]})`,
+		);
+		assert.deepEqual(row, [
+			[0, true],
+			[1, true],
+			[2, true],
+			[3, true],
+			[4, false],
+			[5, false],
+		]);
+
+		await go(`${base}#lesson=${target.id}&step=show`, target.title);
+		const draftVal = `\n${target.tasks[1].model}`;
+		await evaluate(`(() => {
+			const d = document.querySelector('#draft');
+			d.value = ${JSON.stringify(draftVal)};
+			d.dispatchEvent(new Event('input', { bubbles: true }));
+			document.querySelector('#compare').click();
+			document.querySelectorAll('.criterion').forEach(x => { x.checked = true; x.dispatchEvent(new Event('change')); });
+			document.querySelector('#accept').click();
+		})()`);
+		await pause(120);
+		await send("Page.reload");
+		await pause(220);
+		assert.equal(
+			await evaluate("document.querySelector('#draft').value"),
+			draftVal,
+		);
+		const stored = await evaluate(
+			`JSON.parse(localStorage.getItem(${JSON.stringify(STORE)}))`,
+		);
+		assert.ok(stored.writingDone.includes(`${target.id}:1`));
+
+		// Mobile 375x700 layout + ZAM dialog check.
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 375,
+			height: 700,
+			deviceScaleFactor: 1,
+			mobile: true,
+		});
+		await send("Page.navigate", { url: base });
+		await pause(150);
+		assert.equal(
+			await evaluate(`document.documentElement.scrollWidth>innerWidth`),
+			false,
+		);
+		await shot("mobile-path");
+		await go(`${base}#lesson=${target.id}&step=discover`, target.title);
+		assert.equal(
+			await evaluate(`document.documentElement.scrollWidth>innerWidth`),
+			false,
+		);
+		await shot("mobile-lesson");
+		await evaluate(`document.querySelector('#zam').click()`);
+		assert.equal(await evaluate(`document.querySelector('#dialog').open`), true);
+		await shot("mobile-dialog");
+		await evaluate(`document.querySelector('#dialog').close()`);
+
+		// Mouse AND touch drag test on workshop place round: right drop, wrong touch drop,
+		// then immediate tap (verifying fixed drag.ts never swallows next tap!).
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 1280,
+			height: 900,
+			deviceScaleFactor: 1,
+			mobile: false,
+		});
+		await evaluate(
+			"localStorage.clear(); document.documentElement.dataset.theme='light'; document.documentElement.dataset.motion='calm'",
+		);
+		await go(`${base}#lesson=c6-forschen&step=workshop`, lessons[0].title);
+		await evaluate(`(async () => {
+			document.querySelector('[data-page="0"]')?.click();
+			await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+		})()`);
+		const dragCoords = () =>
+			evaluate(`(() => {
+				const card = document.querySelector('[data-card]');
+				const zones = [...document.querySelectorAll('[data-zone]')];
+				card.scrollIntoView({ block: 'center', behavior: 'instant' });
+				const cr = card.getBoundingClientRect();
+				return {
+					id: card.dataset.card,
+					text: card.textContent.trim(),
+					cx: cr.left + cr.width / 2,
+					cy: cr.top + cr.height / 2,
+					zones: zones.map(z => {
+						const r = z.getBoundingClientRect();
+						return { id: z.dataset.zone, x: r.left + r.width / 2, y: r.top + r.height / 2 };
+					}),
+				};
+			})()`);
+		// Wait 2 frames after scroll, then find a wrong zone + right zone for first card.
+		await dragCoords();
+		await evaluate(
+			"new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))",
+		);
+		const d0 = await dragCoords();
+		const isBeob = /40 s|120 s/.test(d0.text);
+		const rightZone = d0.zones.find((z) => z.id === (isBeob ? "beob" : "folg"));
+		const wrongZone = d0.zones.find((z) => z.id !== rightZone.id);
+		// 1) Wrong TOUCH drag -> hint shown, card remains on table
+		await send("Input.dispatchTouchEvent", {
+			type: "touchStart",
+			touchPoints: [{ x: d0.cx, y: d0.cy, id: 1 }],
+		});
+		await send("Input.dispatchTouchEvent", {
+			type: "touchMove",
+			touchPoints: [
+				{ x: (d0.cx + wrongZone.x) / 2, y: (d0.cy + wrongZone.y) / 2, id: 1 },
+			],
+		});
+		await send("Input.dispatchTouchEvent", {
+			type: "touchMove",
+			touchPoints: [{ x: wrongZone.x, y: wrongZone.y, id: 1 }],
+		});
+		await send("Input.dispatchTouchEvent", {
+			type: "touchEnd",
+			touchPoints: [],
+		});
+		await pause(40);
+		const afterWrongTouch = await evaluate(
+			`({ tone: document.querySelector('#say')?.className ?? '', cards: document.querySelectorAll('[data-card]').length })`,
+		);
+		assert.ok(
+			afterWrongTouch.tone.includes("hint"),
+			"Wrong touch drop should show hint",
+		);
+		assert.equal(afterWrongTouch.cards, 4);
+		// 2) Immediate tap on the same card right after wrong touch drop MUST select it!
+		const tappedAfterWrongTouch = await evaluate(`(() => {
+			const card = document.querySelector('[data-card]');
+			card.click();
+			return card.getAttribute('aria-pressed');
+		})()`);
+		assert.equal(
+			tappedAfterWrongTouch,
+			"true",
+			"Tap immediately after wrong touch drop must not be swallowed",
+		);
+		// Deselect card and do a RIGHT MOUSE drag onto rightZone!
+		await evaluate(`document.querySelector('[data-card]').click()`);
+		const d1 = await dragCoords();
+		await send("Input.dispatchMouseEvent", {
+			type: "mousePressed",
+			x: d1.cx,
+			y: d1.cy,
+			button: "left",
+			clickCount: 1,
+		});
+		await send("Input.dispatchMouseEvent", {
+			type: "mouseMoved",
+			x: (d1.cx + rightZone.x) / 2,
+			y: (d1.cy + rightZone.y) / 2,
+			button: "left",
+			buttons: 1,
+		});
+		await send("Input.dispatchMouseEvent", {
+			type: "mouseMoved",
+			x: rightZone.x,
+			y: rightZone.y,
+			button: "left",
+			buttons: 1,
+		});
+		await send("Input.dispatchMouseEvent", {
+			type: "mouseReleased",
+			x: rightZone.x,
+			y: rightZone.y,
+			button: "left",
+			clickCount: 1,
+		});
+		await pause(40);
+		const afterRightMouse = await evaluate(
+			`document.querySelectorAll('[data-card]').length`,
+		);
+		assert.equal(afterRightMouse, 3, "Right mouse drag should place card");
+
+		// Solve EVERY ONE of the 38 * 6 = 228 practice + bonus tasks once WRONG and once RIGHT!
+		await evaluate(
+			"localStorage.clear(); document.documentElement.dataset.theme='light'; document.documentElement.dataset.motion='calm'",
+		);
+		let tasksWrong = 0;
+		let tasksRight = 0;
+		for (const lesson of lessons) {
+			await go(`${base}#lesson=${lesson.id}&step=practice`, lesson.title);
+			for (let page = 0; page < 6; page++) {
+				await evaluate(
+					`document.querySelector('.dots [data-page="${page}"]')?.click()`,
+				);
+				await pause(10);
+				const kind = await evaluate(`(() => {
+					if (document.querySelector('#short')) return 'type';
+					if (document.querySelector('.segment')) return 'tap';
+					return 'choice';
+				})()`);
+				if (kind === "choice") {
+					const count = await evaluate(
+						`document.querySelectorAll('.answer').length`,
+					);
+					assert.ok(count >= 3, `${lesson.id} p${page} missing choice buttons`);
+					let hitWrong = false;
+					let hitRight = false;
+					for (let k = 0; k < count; k++) {
+						const res = await evaluate(`(() => {
+							const b = document.querySelectorAll('.answer')[${k}];
+							b.click();
+							const say = document.querySelector('#say');
+							return { cls: say?.className ?? '', text: say?.textContent?.trim() ?? '' };
+						})()`);
+						if (res.cls.includes("good")) {
+							hitRight = true;
+							break;
+						}
+						if (res.cls.includes("hint")) hitWrong = true;
+					}
+					if (!hitWrong) {
+						await evaluate(
+							`document.querySelector('.dots [data-page="${page}"]')?.click()`,
+						);
+						const res = await evaluate(`(() => {
+							document.querySelectorAll('.answer')[1].click();
+							return document.querySelector('#say')?.className ?? '';
+						})()`);
+						assert.ok(
+							res.includes("hint"),
+							`${lesson.id} p${page} wrong choice gave no hint`,
+						);
+						hitWrong = true;
+						await evaluate(`document.querySelectorAll('.answer')[0].click()`);
+					}
+					assert.ok(hitWrong && hitRight, `${lesson.id} p${page} choice`);
+					tasksWrong++;
+					tasksRight++;
+				} else if (kind === "type") {
+					const wrongCls = await evaluate(`(() => {
+						const inp = document.querySelector('#short');
+						inp.value = 'falsche-antwort-99999';
+						inp.dispatchEvent(new Event('input', { bubbles: true }));
+						document.querySelector('#typed [type="submit"]').click();
+						return document.querySelector('#say')?.className ?? '';
+					})()`);
+					assert.ok(
+						wrongCls.includes("hint"),
+						`${lesson.id} p${page} wrong type gave no hint`,
+					);
+					tasksWrong++;
+					const rightVal = TYPE_ANSWERS[`${lesson.id}:${page}`];
+					assert.ok(
+						rightVal,
+						`Missing TYPE_ANSWERS entry for ${lesson.id}:${page}`,
+					);
+					const rightCls = await evaluate(`(() => {
+						const inp = document.querySelector('#short');
+						inp.value = ${JSON.stringify(rightVal)};
+						inp.dispatchEvent(new Event('input', { bubbles: true }));
+						document.querySelector('#typed [type="submit"]').click();
+						return document.querySelector('#say')?.className ?? '';
+					})()`);
+					assert.ok(
+						rightCls.includes("good"),
+						`${lesson.id} p${page} right type "${rightVal}" rejected`,
+					);
+					tasksRight++;
+				} else if (kind === "tap") {
+					const wrongCls = await evaluate(`(() => {
+						document.querySelectorAll('.segment').forEach(b => {
+							if (b.getAttribute('aria-pressed') !== 'true') b.click();
+						});
+						document.querySelector('#check').click();
+						return document.querySelector('#say')?.className ?? '';
+					})()`);
+					assert.ok(
+						wrongCls.includes("hint"),
+						`${lesson.id} p${page} wrong tap gave no hint`,
+					);
+					tasksWrong++;
+					const rightIdxs = TAP_ANSWERS[`${lesson.id}:${page}`];
+					assert.ok(
+						rightIdxs,
+						`Missing TAP_ANSWERS entry for ${lesson.id}:${page}`,
+					);
+					const rightCls = await evaluate(`(() => {
+						const want = new Set(${JSON.stringify(rightIdxs)});
+						document.querySelectorAll('.segment').forEach((b) => {
+							const on = b.getAttribute('aria-pressed') === 'true';
+							const seg = Number(b.dataset.segment);
+							if (on !== want.has(seg)) b.click();
+						});
+						document.querySelector('#check').click();
+						return document.querySelector('#say')?.className ?? '';
+					})()`);
+					assert.ok(
+						rightCls.includes("good"),
+						`${lesson.id} p${page} right tap rejected`,
+					);
+					tasksRight++;
+				}
 			}
 		}
+		assert.equal(tasksWrong, lessons.length * 6);
+		assert.equal(tasksRight, lessons.length * 6);
+
+		report.push({
+			lessons: lessons.length,
+			tasksSolvedWrongAndRight: tasksRight,
+			dragMouseAndTouchPlusTapAfterWrongDrop: true,
+			legacyChemieMigrationVerified: true,
+			legacyLevel2DeepLinkVerified: true,
+			storedAndReloaded: true,
+			mobileOverflow: false,
+			themeAccentsVerified: true,
+		});
 	}
-	await page("Emulation.setDeviceMetricsOverride", {
-		width: 320,
-		height: 900,
-		deviceScaleFactor: 1,
-		mobile: true,
-	});
-	await route("#lesson=c6-oberflaeche");
-	await evaluate(
-		`var style=document.createElement('style');style.id='regression-probe';style.textContent='main h1{overflow-wrap:normal!important;hyphens:none!important;font-size:32px!important}';document.head.append(style)`,
-	);
-	await assert.rejects(
-		() => assertLayout(320, "intentional regression"),
-		/overflow|expansion/,
-	);
-	await evaluate(`document.querySelector('#regression-probe').remove()`);
-	await frame();
-	await assertLayout(320, "repaired surface-tension heading");
-	await evaluate(
-		`document.querySelector('[data-lab-choice="strider"]').click();var style=document.createElement('style');style.id='regression-probe';style.textContent='.lab-controls .chip[aria-pressed=true]{color:white!important;background:#95cafa!important}';document.head.append(style)`,
-	);
-	await assert.rejects(() => assertSelectedContrast(), /contrast/);
-	await evaluate(`document.querySelector('#regression-probe').remove()`);
-	await assertSelectedContrast();
-	await route("#lesson=c6-molekuele");
-	assert.ok(
-		await evaluate(`document.querySelector('[data-lab-stage]').scrollLeft>0`),
-	);
-	// Navigation preserves the currently selected task level in the copied URL.
-	await route("#lesson=c6-forschen&level=2");
-	await evaluate(
-		`document.querySelector('.lesson-navigation [data-open]').click()`,
-	);
-	await frame();
-	assert.ok((await evaluate("location.hash")).includes("level=2"));
-	await route("");
-	await evaluate(
-		`document.querySelector('#reset').click();document.querySelector('#confirm-reset').click()`,
-	);
-	await frame();
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-label").textContent')
-		).startsWith(`0 / ${lessons.length}`),
-	);
-	assert.deepEqual(errors, []);
-	assert.deepEqual(
-		requests.filter((url) => /^https?:/.test(url)),
-		[],
-	);
+}
+
+// Exact solutions for every type & tap task across all 38 lessons (pages 1..5).
+const TYPE_ANSWERS = {
+	"c6-forschen:4": "80 s",
+	"c6-wasser-eigenschaften:1": "0 °C",
+	"c6-zustandswechsel:3": "Verdunsten",
+	"c6-wasseranomalie:1": "4 °C",
+	"c6-molekuele:2": "4",
+	"c6-molekuele:4": "9",
+	"c6-wasserzerlegung:2": "24 ml",
+	"c6-wasserzerlegung:4": "30 ml",
+	"nt6-mikroskop-zelle:3": "400",
+	"nt6-mikroskop-zelle:4": "10",
+	"c6-bodenleben:3": "8",
+	"c6-bodenleben:4": "14",
+	"nt6-kraefte-wirkungen:1": "Newton",
+	"nt6-kraftmesser:4": "3,5 N",
+	"nt6-arbeit-energie:3": "Joule",
+	"nt6-arbeit-energie:4": "60 J",
+	"nt6-hebel:4": "4 N",
+	"nt6-kraftwandler:4": "20 N",
+	"nt6-geschwindigkeit:2": "18 km/h",
+	"nt6-geschwindigkeit:4": "100 m",
+	"nt6-weg-zeit:3": "24 m",
+	"nt6-weg-zeit:5": "6 m/s",
+	"nt6-anhalteweg:4": "28 m",
+};
+const TAP_ANSWERS = {
+	"c6-forschen:2": [0, 2],
+	"c6-sicherheit:3": [0, 2],
+	"c6-sicherheit:5": [0, 2],
+	"c6-wasser-bedeutung:3": [0, 2],
+	"c6-wasser-bedeutung:5": [0, 2],
+	"c6-wasser-eigenschaften:5": [0, 2],
+	"c6-loesen-leiten:3": [0, 2],
+	"c6-oberflaeche:3": [0, 2],
+	"c6-teilchen-zustaende:3": [0, 2],
+	"c6-gasnachweise:3": [0, 1],
+	"c6-wasserkraft:3": [0, 1],
+	"c6-wasserkraft:5": [0, 2],
+	"nt6-gewaesser-bestimmen:3": [0, 1],
+	"nt6-fische:3": [0, 1],
+	"nt6-gewaesser-nahrungsnetz:5": [0, 2],
+	"nt6-gewaesserschutz:3": [0, 1],
+	"c6-waldnetz:3": [0, 1],
+	"c6-fotosynthese:3": [0, 1],
+	"c6-bodenschutz:3": [0, 1],
+	"nt6-pubertaet-hygiene:3": [0, 1],
+	"nt6-geschlechtsorgane:3": [0, 1],
+	"nt6-geschlechtsorgane:5": [0, 2],
+	"nt6-befruchtung:5": [0, 1],
+	"nt6-schwangerschaft:5": [0, 1],
+	"nt6-verhuetung:5": [0, 1],
+	"nt6-kraefte-wirkungen:4": [0, 1],
+	"nt6-werkzeuge-koerper:5": [0, 1],
+	"nt6-verkehr:5": [0, 1],
+};
+
+try {
+	await qa();
+	assert.deepEqual(exceptions, []);
+	assert.deepEqual(external, []);
 	writeFileSync(
-		`${output}/report.json`,
-		JSON.stringify(
-			{
-				lessons: lessons.length,
-				states,
-				controls,
-				goalChecks,
-				constructionChecks,
-				directGoalChecks,
-				contrastChecks,
-				workshops: lessons.length,
-				themes: ["light", "dark"],
-				modelThemes: ["light", "dark", "system-dark"],
-				widths: [320, 390, 720, 1280],
-				checks: [
-					"two independent writing levels",
-					"model construction, native pointer/keyboard actions and numerical proposals",
-					"selected-chip contrast in explicit and system themes",
-					"target-width and heading overflow with negative controls",
-					"centred mobile molecule and task-level deep links",
-					"temperature boundaries",
-					"reload persistence",
-					"draft invalidation",
-					"published ZAM dialog",
-					"progress reset",
-				],
-				runtimeErrors: 0,
-				externalRequests: 0,
-			},
-			null,
-			2,
-		) + "\n",
+		`${out}/report.json`,
+		JSON.stringify({ report, exceptions, external }, null, 2),
 	);
-	console.log(
-		`ok: ${states} lesson/level/theme states, ${controls} model views, ${goalChecks} solved model goals (${constructionChecks} constructed models), ${contrastChecks} contrast checks and ${lessons.length} solved workshops; persistence, both writing levels, mobile layouts and reset pass; no runtime errors or external requests.`,
-	);
+	console.log(JSON.stringify({ report, exceptions, external, artifacts: out }));
 } finally {
 	chrome.kill();
-	const forceExit = setTimeout(() => chrome.kill("SIGKILL"), 2000);
 	await closed;
-	clearTimeout(forceExit);
-	for (const pipe of chrome.stdio) pipe?.destroy();
-	rmSync(profile, {
-		recursive: true,
-		force: true,
-		maxRetries: 5,
-		retryDelay: 100,
-	});
+	for (let attempt = 1; ; attempt++) {
+		try {
+			rmSync(profile, { recursive: true, force: true });
+			break;
+		} catch (error) {
+			if (attempt === 20) {
+				console.warn(`Temporary profile left at ${profile}: ${error.code}`);
+				break;
+			}
+			await new Promise((done) => setTimeout(done, 150));
+		}
+	}
 }
