@@ -68,7 +68,7 @@ export function parseNumberCandidates(raw: string, unit = ""): number[] {
     text = text.slice(0, -1);
   }
   // Drop a trailing unit such as "cm²" or "m³", but keep digits, signs, π and "/".
-  text = text.replace(/[a-zA-Zµμ°]+[²³]?$/u, "");
+  text = text.replace(/[a-zA-Zµμ°€]+[²³]?$/u, "");
   if (!text) return [];
 
   let values: number[];

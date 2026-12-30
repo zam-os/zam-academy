@@ -1,5 +1,5 @@
 import { fmt } from "../exercises/format";
-import { clean, roundSchool } from "../models";
+import { clean } from "../models";
 import { fillHeight } from "../lab/views-proportion";
 import { choiceField as pick, numberField as num, yesNo } from "./helpers";
 import {
@@ -10,6 +10,7 @@ import {
   output as o,
   range as r,
   task,
+  twoVersions,
 } from "./builders";
 
 const L = (step: number, content: Parameters<typeof makeLesson>[2]) =>
@@ -32,8 +33,13 @@ const zuordnungen = L(1, {
     },
   ],
   quiz: {
-    question: "Wasser läuft gleichmäßig in ein Gefäß, das unten eng und oben weit ist. Wie verläuft der Füllgraph?",
-    options: ["erst steil, dann flacher", "erst flach, dann steiler", "überall gleich steil"],
+    question:
+      "Wasser läuft gleichmäßig in ein Gefäß, das unten eng und oben weit ist. Wie verläuft der Füllgraph?",
+    options: [
+      "erst steil, dann flacher",
+      "erst flach, dann steiler",
+      "überall gleich steil",
+    ],
     correctIndex: 0,
     explanation: "Im engen Teil steigt das Wasser schnell, im weiten Teil langsam.",
   },
@@ -72,60 +78,39 @@ const zuordnungen = L(1, {
   exercises: [
     {
       id: "tabelle-lesen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const start = rng.int(4, 14);
         const steps = [0, rng.int(1, 4), rng.int(1, 4), -rng.int(1, 3)];
-        const temps = steps.map((_, i) => start + steps.slice(0, i + 1).reduce((a, b) => a + b, 0));
+        const temps = steps.map(
+          (_, i) => start + steps.slice(0, i + 1).reduce((a, b) => a + b, 0),
+        );
         const hours = [8, 10, 12, 14];
         const index = rng.int(0, 3);
-        if (level === 1)
-          return task(
-            level,
-            `Eine Tabelle ordnet der Uhrzeit die Temperatur zu: 8 Uhr: ${temps[0]} °C, 10 Uhr: ${temps[1]} °C, 12 Uhr: ${temps[2]} °C, 14 Uhr: ${temps[3]} °C. Welche Temperatur gehört zu ${hours[index]} Uhr?`,
-            "",
-            [num("Temperatur =", temps[index], "°C", 0)],
-            "Suche die Uhrzeit in der Tabelle und lies den zugeordneten Wert ab.",
-            `Zu ${hours[index]} Uhr gehören ${temps[index]} °C.`,
-            `${temps[index]} °C.`,
-            { index },
-          );
         return task(
-          level,
-          "",
-          `Eine Tabelle zeigt: 8 Uhr: ${temps[0]} °C, 10 Uhr: ${temps[1]} °C, 12 Uhr: ${temps[2]} °C, 14 Uhr: ${temps[3]} °C. Um wie viel Grad ändert sich die Temperatur zwischen 12 und 14 Uhr? Wie groß ist die höchste Temperatur?`,
-          [num("Änderung =", temps[3] - temps[2], "°C", 0), num("Höchstwert =", Math.max(...temps), "°C", 0)],
-          "Spätere Temperatur minus frühere Temperatur. Eine Abnahme ist negativ.",
-          `${temps[3]} − ${temps[2]}.`,
-          `${fmt(temps[3] - temps[2])} °C und ${Math.max(...temps)} °C.`,
-          { start },
+          `Eine Tabelle ordnet der Uhrzeit die Temperatur zu: 8 Uhr: ${temps[0]} °C, 10 Uhr: ${temps[1]} °C, 12 Uhr: ${temps[2]} °C, 14 Uhr: ${temps[3]} °C. Welche Temperatur gehört zu ${hours[index]} Uhr?`,
+          [num("Temperatur =", temps[index], "°C", 0)],
+          "Suche die Uhrzeit in der Tabelle und lies den zugeordneten Wert ab.",
+          `Zu ${hours[index]} Uhr gehören ${temps[index]} °C.`,
+          `${temps[index]} °C.`,
+          { index },
         );
       },
     },
     {
       id: "fuellgraph",
-      make: (rng, level) => {
-        const vessel = rng.int(0, 2);
-        const minutes = rng.int(2, 9);
-        const shapes = ["überall gleich steil", "erst flach, dann steil", "erst steil, dann flach"];
-        if (level === 1)
-          return task(
-            level,
-            `Wasser läuft gleichmäßig in ein Gefäß. Es ist ${VESSELS[vessel]}. Wie sieht der Füllgraph aus?`,
-            "",
-            [pick("Graph", shapes, vessel)],
-            "Enger Teil: Wasser steigt schnell und der Graph ist steil. Weiter Teil: Der Graph ist flach.",
-            `Das Gefäß ist ${VESSELS[vessel]}.`,
-            `${shapes[vessel]}.`,
-            { vessel },
-          );
+      guided: (rng) => {
+        const vessel = rng.int(0, 1);
+        const shapes = [
+          "überall gleich steil",
+          "erst flach, dann steil",
+          "erst steil, dann flach",
+        ];
         return task(
-          level,
-          "",
-          `Ein Füllgraph verläuft ${shapes[vessel]}. Welches Gefäß gehört dazu? Bei gleichmäßigem Zufluss steigt das Wasser in der Röhre in 10 min um 10 cm. Wie hoch steht es dort nach ${minutes} min?`,
-          [pick("Gefäß", VESSELS, vessel), num("Höhe =", minutes, "cm", 0)],
-          "Lies den Graphen von links nach rechts. Flach bedeutet weit, steil bedeutet eng.",
-          `In der Röhre: 1 cm pro Minute.`,
-          `${VESSELS[vessel]}; ${minutes} cm.`,
+          `Wasser läuft gleichmäßig in ein Gefäß. Form des Gefäßes: ${VESSELS[vessel]}. Wie sieht der Füllgraph aus?`,
+          [pick("Graph", shapes, vessel)],
+          "Enger Teil: Wasser steigt schnell und der Graph ist steil. Weiter Teil: Der Graph ist flach.",
+          `Gefäß: ${VESSELS[vessel]}.`,
+          `${shapes[vessel]}.`,
           { vessel },
         );
       },
@@ -149,18 +134,19 @@ const erkennen = L(2, {
     {
       name: "Quotientengleichheit",
       html: "y₁ : x₁ = y₂ : x₂ = k",
-      quantities: "gilt für alle Wertepaare",
+      quantities: "für Eingaben ungleich 0",
     },
   ],
   quiz: {
     question: "Welche Zuordnung ist direkt proportional?",
     options: [
-      "Anzahl gleicher Hefte → Gesamtpreis",
+      "Hefte zum festen Stückpreis → Gesamtpreis",
       "Alter einer Person → Körpergröße",
       "Taxistrecke → Preis mit Grundgebühr",
     ],
     correctIndex: 0,
-    explanation: "Doppelt so viele gleiche Hefte kosten doppelt so viel. Beim Taxi kommt die Grundgebühr dazu, beim Wachsen gibt es keinen festen Faktor.",
+    explanation:
+      "Doppelt so viele gleiche Hefte kosten doppelt so viel. Beim Taxi kommt die Grundgebühr dazu, beim Wachsen gibt es keinen festen Faktor.",
   },
   lab: lab(
     "proportion-check",
@@ -199,68 +185,44 @@ const erkennen = L(2, {
   exercises: [
     {
       id: "pruefen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const k = rng.pick([1.5, 2, 2.5, 3, 4]);
         const proportional = rng.pick([true, false]);
         const b = proportional ? 0 : rng.int(1, 5);
-        const xs = rng.shuffle([1, 2, 3, 4, 5, 6, 8, 10]).slice(0, 3).sort((p, q) => p - q);
+        const xs = rng
+          .shuffle([1, 2, 3, 4, 5, 6, 8, 10])
+          .slice(0, 3)
+          .sort((p, q) => p - q);
         const ys = xs.map((x) => clean(k * x + b));
         const pairs = xs.map((x, i) => `${x} → ${fmt(ys[i])}`).join("; ");
-        if (level === 1)
-          return task(
-            level,
-            `Prüfe die Wertepaare: ${pairs}. Ist die Zuordnung direkt proportional? Gib den Quotienten des ersten Paars an.`,
-            "",
-            [yesNo("Direkt proportional?", proportional), num("y : x (1. Paar) =", ys[0] / xs[0], "", 2)],
-            "Bilde y : x für jedes Paar. Alle Quotienten müssen gleich sein.",
-            `Quotienten: ${ys.map((y, i) => fmt(y / xs[i])).join("; ")}.`,
-            proportional ? `Ja, k = ${fmt(k)}.` : "Nein, die Quotienten unterscheiden sich.",
-            { k, b },
-          );
         return task(
-          level,
-          "",
-          `Ein Taxi kostet ${b === 0 ? "keine Grundgebühr" : `${b} € Grundgebühr`} und ${fmt(k)} € pro Kilometer. Berechne den Preis für ${xs[0]} km und ${2 * xs[0]} km. Ist der Preis direkt proportional zur Strecke?`,
+          `Prüfe die Wertepaare: ${pairs}. Ist die Zuordnung direkt proportional? Gib den Quotienten des ersten Paars an.`,
           [
-            num(`Preis für ${xs[0]} km =`, clean(k * xs[0] + b), "€", 2),
-            num(`Preis für ${2 * xs[0]} km =`, clean(2 * k * xs[0] + b), "€", 2),
-            yesNo("Direkt proportional?", b === 0),
+            yesNo("Direkt proportional?", proportional),
+            num("y : x (1. Paar) =", ys[0] / xs[0], "", 2),
           ],
-          "Vergleiche: Führt die doppelte Strecke zum doppelten Preis?",
-          b === 0
-            ? `${fmt(k)} · ${xs[0]} = ${fmt(k * xs[0])} und ${fmt(k)} · ${2 * xs[0]} = ${fmt(2 * k * xs[0])}.`
-            : `${fmt(k)} · ${xs[0]} + ${b} = ${fmt(k * xs[0] + b)} und ${fmt(k)} · ${2 * xs[0]} + ${b} = ${fmt(2 * k * xs[0] + b)}.`,
-          b === 0 ? "Ohne Grundgebühr ist der Preis direkt proportional." : "Nicht direkt proportional, wegen der Grundgebühr.",
+          "Bilde y : x für jedes Paar. Alle Quotienten müssen gleich sein.",
+          `Quotienten: ${ys.map((y, i) => fmt(y / xs[i])).join("; ")}.`,
+          proportional
+            ? `Ja, k = ${fmt(k)}.`
+            : "Nein, die Quotienten unterscheiden sich.",
           { k, b },
         );
       },
     },
     {
       id: "faktor",
-      make: (rng, level) => {
+      guided: (rng) => {
         const k = rng.pick([0.5, 1.2, 1.5, 2, 2.4, 3, 3.5]);
         const x = rng.int(2, 10);
         const y = clean(k * x);
         const x2 = x + rng.int(1, 8);
-        if (level === 1)
-          return task(
-            level,
-            `Eine direkt proportionale Zuordnung enthält das Paar ${x} → ${fmt(y)}. Bestimme den Proportionalitätsfaktor und den Wert zu x = ${x2}.`,
-            "",
-            [num("k =", k, "", 2), num("y =", clean(k * x2), "", 2)],
-            "k = y : x, dann y = k · x.",
-            `k = ${fmt(y)} : ${x} = ${fmt(k)}.`,
-            `k = ${fmt(k)}; y = ${fmt(k * x2)}.`,
-            { k, x, x2 },
-          );
         return task(
-          level,
-          "",
-          `Der Punkt P(${x} | ${fmt(y)}) liegt auf einer Ursprungshalbgeraden. Welchen y-Wert hat der Punkt mit x = ${x2}? Liegt Q(${2 * x} | ${fmt(2 * y + 1)}) auch darauf?`,
-          [num("y =", clean(k * x2), "", 2), yesNo("Q liegt darauf?", false)],
-          "Auf der Ursprungshalbgeraden ist y : x überall gleich.",
-          `k = ${fmt(k)}; zu ${2 * x} gehört ${fmt(2 * y)}.`,
-          `y = ${fmt(k * x2)}; Q liegt nicht darauf.`,
+          `Eine direkt proportionale Zuordnung enthält das Paar ${x} → ${fmt(y)}. Bestimme den Proportionalitätsfaktor und den Wert zu x = ${x2}.`,
+          [num("k =", k, "", 2), num("y =", clean(k * x2), "", 2)],
+          "k = y : x, dann y = k · x.",
+          `k = ${fmt(y)} : ${x} = ${fmt(k)}.`,
+          `k = ${fmt(k)}; y = ${fmt(k * x2)}.`,
           { k, x, x2 },
         );
       },
@@ -291,7 +253,8 @@ const dreisatz = L(3, {
     question: "4 Hefte kosten 6 €. Was kosten 10 Hefte?",
     options: ["15 €", "12 €", "24 €"],
     correctIndex: 0,
-    explanation: "1 Heft kostet 1,50 €, 10 Hefte kosten also 15 €. Die 12 € entstehen, wenn du einfach 6 addierst.",
+    explanation:
+      "1 Heft kostet 1,50 €, 10 Hefte kosten also 15 €. Die 12 € entstehen, wenn du einfach 6 addierst.",
   },
   lab: lab(
     "rule-of-three",
@@ -305,7 +268,11 @@ const dreisatz = L(3, {
     [
       o("unit", "Preis für 1 kg", (v) => v.b / v.a, "€"),
       o("result", "Gesuchter Preis", (v) => (v.b / v.a) * v.x, "€"),
-      o("calc", "Rechnung", (v) => `${v.b} : ${v.a} · ${v.x} = ${fmt((v.b / v.a) * v.x)} €`),
+      o(
+        "calc",
+        "Rechnung",
+        (v) => `${v.b} : ${v.a} · ${v.x} = ${fmt((v.b / v.a) * v.x)} €`,
+      ),
     ],
     [
       {
@@ -328,77 +295,41 @@ const dreisatz = L(3, {
   exercises: [
     {
       id: "dreisatz",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 9);
         const unit = rng.pick([0.5, 1.2, 1.5, 2, 2.4, 3, 3.6]);
         const b = clean(a * unit);
-        const x = rng.int(2, 15);
-        if (level === 1)
-          return task(
-            level,
-            `${a} kg kosten ${fmt(b)} €. Was kosten ${x} kg?`,
-            "",
-            [
-              num("Preis für 1 kg =", unit, "€", 2),
-              num(`Preis für ${x} kg =`, clean(unit * x), "€", 2),
-            ],
-            "Erst durch die gegebene Menge teilen, dann mit der gesuchten malnehmen.",
-            `${fmt(b)} : ${a} = ${fmt(unit)}.`,
-            `${fmt(unit * x)} €.`,
-            { a, b, x },
-          );
-        const litres = rng.pick([4.5, 5, 6, 6.5, 7, 8]);
-        const km = rng.pick([100, 200, 250]);
-        const trip = rng.int(30, 480);
-        const used = clean((litres / km) * trip);
+        const x = rng.pick(
+          Array.from({ length: 14 }, (_, i) => i + 2).filter(
+            (n) => n !== a && !(a === 4 && b === 6 && n === 10),
+          ),
+        );
         return task(
-          level,
-          "",
-          `Ein Auto verbraucht ${fmt(litres)} l auf ${km} km. Wie viel verbraucht es auf ${trip} km? Runde sinnvoll auf eine Stelle. Wie viele ganze Kilometer kommt es mit genau 30 l?`,
+          `${a} kg kosten ${fmt(b)} €. Was kosten ${x} kg?`,
           [
-            num("Verbrauch =", roundSchool(used, 1), "l", 1),
-            num("Strecke =", Math.floor((30 * km) / litres), "km", 0),
+            num("Preis für 1 kg =", unit, "€", 2),
+            num(`Preis für ${x} kg =`, clean(unit * x), "€", 2),
           ],
-          "Schließe auf 1 km. Die Strecke mit 30 l rundest du ab.",
-          `${fmt(litres)} : ${km} · ${trip} = ${fmt(used, 3)}; 30 : ${fmt(litres)} · ${km} = ${fmt((30 * km) / litres, 2)}.`,
-          `≈ ${fmt(roundSchool(used, 1), 1)} l und ${Math.floor((30 * km) / litres)} km.`,
-          { litres, km, trip },
+          "Erst durch die gegebene Menge teilen, dann mit der gesuchten malnehmen.",
+          `${fmt(b)} : ${a} = ${fmt(unit)}.`,
+          `${fmt(unit * x)} €.`,
+          { a, b, x },
         );
       },
     },
     {
       id: "verhaeltnis",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.pick([2, 3, 4, 5, 6, 8]);
         const b = rng.int(3, 20);
         const x = rng.int(2, 12) * a;
-        if (level === 1)
-          return task(
-            level,
-            `Löse die Verhältnisgleichung: y : ${x} = ${b} : ${a}.`,
-            "",
-            [num("y =", (b * x) / a, "", 2)],
-            "y = b : a · x",
-            `${b} : ${a} · ${x}.`,
-            `y = ${fmt((b * x) / a)}.`,
-            { a, b, x },
-          );
-        const portion = rng.pick([4, 6]);
-        const flour = rng.pick([300, 360, 480, 600]);
-        const milk = rng.pick([0.4, 0.5, 0.6, 0.75]);
-        const people = rng.int(3, 15);
         return task(
-          level,
-          "",
-          `Ein Rezept für ${portion} Personen braucht ${flour} g Mehl und ${fmt(milk)} l Milch. Wie viel brauchst du für ${people} Personen? Schreibe dazu eine Verhältnisgleichung auf.`,
-          [
-            num("Mehl =", (flour * people) / portion, "g", 2),
-            num("Milch =", roundSchool((milk * people) / portion, 3), "l", 3),
-          ],
-          "Mehl : Personen ist überall gleich, ebenso Milch : Personen.",
-          `x : ${people} = ${flour} : ${portion}.`,
-          `${fmt((flour * people) / portion)} g und ${fmt(roundSchool((milk * people) / portion, 3), 3)} l.`,
-          { portion, flour, milk, people },
+          `Löse die Verhältnisgleichung: y : ${x} = ${b} : ${a}.`,
+          [num("y =", (b * x) / a, "", 2)],
+          "y = b : a · x",
+          `${b} : ${a} · ${x}.`,
+          `y = ${fmt((b * x) / a)}.`,
+          { a, b, x },
         );
       },
     },
@@ -425,10 +356,12 @@ const prozentBegriffe = L(4, {
     },
   ],
   quiz: {
-    question: "„30 von 120 Kindern fahren Bus, das sind 25 %.“ Was ist hier der Grundwert?",
+    question:
+      "„30 von 120 Kindern fahren Bus, das sind 25 %.“ Was ist hier der Grundwert?",
     options: ["120 Kinder", "30 Kinder", "25 %"],
     correctIndex: 0,
-    explanation: "Das Ganze sind die 120 Kinder, sie entsprechen 100 %. 30 Kinder ist der Prozentwert.",
+    explanation:
+      "Das Ganze sind die 120 Kinder, sie entsprechen 100 %. 30 Kinder ist der Prozentwert.",
   },
   lab: lab(
     "percent-terms",
@@ -463,38 +396,19 @@ const prozentBegriffe = L(4, {
   exercises: [
     {
       id: "erkennen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const G = rng.int(2, 20) * 20;
         const p = rng.pick([5, 10, 20, 25, 50, 75]);
         const W = (G * p) / 100;
         const kinds = ["Grundwert", "Prozentwert", "Prozentsatz"];
         const ask = rng.int(0, 2);
         const shown = [`${fmt(G)} €`, `${fmt(W)} €`, `${p} %`][ask];
-        if (level === 1)
-          return task(
-            level,
-            `„${p} % von ${fmt(G)} € sind ${fmt(W)} €.“ Welche Größe ist ${shown}?`,
-            "",
-            [pick("Größe", kinds, ask)],
-            "Grundwert: das Ganze, nach „von“. Prozentsatz: mit %. Prozentwert: der Teil.",
-            "Das Ganze entspricht 100 %.",
-            `${shown} ist der ${kinds[ask]}.`,
-            { G, p },
-          );
-        const contexts = [
-          `Von ${fmt(G)} Losen sind ${fmt(W)} Gewinne, das sind ${p} %.`,
-          `Ein Rad kostet ${fmt(G)} €. Beim Rabatt von ${p} % sparst du ${fmt(W)} €.`,
-          `An der Schule mit ${fmt(G)} Kindern spielen ${fmt(W)} Kinder ein Instrument, also ${p} %.`,
-        ];
-        const shownContext = [`${fmt(G)}`, `${fmt(W)}`, `${p} %`][ask];
         return task(
-          level,
-          "",
-          `${rng.pick(contexts)} Welche Größe ist ${shownContext}? Wie groß ist der Prozentwert von 1 %?`,
-          [pick("Größe", kinds, ask), num("1 % entspricht", G / 100, "", 2)],
-          "Frage dich: Was ist das Ganze, was der Teil?",
-          `G = ${fmt(G)}; 1 % = ${fmt(G)} : 100.`,
-          `${shownContext} ist der ${kinds[ask]}; 1 % = ${fmt(G / 100)}.`,
+          `„${p} % von ${fmt(G)} € sind ${fmt(W)} €.“ Welche Größe ist ${shown}?`,
+          [pick("Größe", kinds, ask)],
+          "Grundwert: das Ganze, nach „von“. Prozentsatz: mit %. Prozentwert: der Teil.",
+          "Das Ganze entspricht 100 %.",
+          `${shown} ist der ${kinds[ask]}.`,
           { G, p },
         );
       },
@@ -507,7 +421,7 @@ const prozentBegriffe = L(4, {
         const p = rng.pick([5, 10, 20, 25, 30, 40, 50, 60, 75]);
         const W = (G * p) / 100;
         if (level === 1)
-          return task(
+          return twoVersions(
             level,
             `${fmt(W)} von ${G} Punkten: Wie viel Prozent sind das? Bestimme zuerst das Verhältnis W : G als Dezimalzahl.`,
             "",
@@ -519,14 +433,11 @@ const prozentBegriffe = L(4, {
           );
         const q = rng.pick([5, 10, 20, 25].filter((value) => p + value <= 95));
         const rest = 100 - p - q;
-        return task(
+        return twoVersions(
           level,
           "",
           `Bei einer Umfrage werden ${G} Personen gefragt. ${p} % sagen ja, ${q} % sagen nein, der Rest antwortet nicht. Wie viel Prozent sind das, und wie viele Personen antworten nicht?`,
-          [
-            num("Rest =", rest, "%", 0),
-            num("Personen =", (G * rest) / 100, "", 0),
-          ],
+          [num("Rest =", rest, "%", 0), num("Personen =", (G * rest) / 100, "", 0)],
           "Alle zusammen sind 100 %.",
           `100 % − ${p} % − ${q} %.`,
           `${rest} %, das sind ${(G * rest) / 100} Personen.`,
@@ -579,7 +490,11 @@ const prozentRechnen = L(5, {
     "Drei Aufgabentypen",
     "Wähle, was gesucht ist, und stelle die bekannten Werte ein. Die Zeilen zeigen den Dreisatz über 1 %.",
     [
-      c("mode", "Gesucht ist", ["der Prozentwert W", "der Grundwert G", "der Prozentsatz p"]),
+      c("mode", "Gesucht ist", [
+        "der Prozentwert W",
+        "der Grundwert G",
+        "der Prozentsatz p",
+      ]),
       r("a", "Erster Wert in €", 20, 400, 100, 20),
       r("b", "Zweiter Wert", 5, 100, 10, 5),
     ],
@@ -614,103 +529,58 @@ const prozentRechnen = L(5, {
   exercises: [
     {
       id: "prozentwert",
-      make: (rng, level) => {
+      guided: (rng) => {
         const G = rng.int(2, 30) * 20;
         const p = rng.pick([5, 10, 15, 20, 25, 30, 40, 50, 60, 75]);
         const W = (G * p) / 100;
-        if (level === 1)
-          return task(
-            level,
-            `Berechne ${p} % von ${fmt(G)} €.`,
-            "",
-            [
-              num("1 % =", G / 100, "€", 2),
-              num("W =", W, "€", 2),
-            ],
-            "100 % ≙ G. Teile durch 100 und nimm mal p.",
-            `${fmt(G)} : 100 = ${fmt(G / 100)}; ${fmt(G / 100)} · ${p}.`,
-            `${fmt(W)} €.`,
-            { G, p },
-          );
         return task(
-          level,
-          "",
-          `Ein Rad kostet ${fmt(G)} €. Im Sommer gibt es ${p} % Rabatt. Wie viel sparst du, und wie viel musst du noch bezahlen?`,
-          [
-            num("Ersparnis =", W, "€", 2),
-            num("Neuer Preis =", G - W, "€", 2, {
-              slips: [{ value: W, hint: "Das ist die Ersparnis. Der neue Preis ist Grundwert minus Ersparnis." }],
-            }),
-          ],
-          "Rabatt ist der Prozentwert, der neue Preis ist G − W.",
-          `${fmt(G)} : 100 · ${p} = ${fmt(W)}.`,
-          `${fmt(W)} € gespart, ${fmt(G - W)} € zu zahlen.`,
+          `Berechne ${p} % von ${fmt(G)} €.`,
+          [num("1 % =", G / 100, "€", 2), num("W =", W, "€", 2)],
+          "100 % ≙ G. Teile durch 100 und nimm mal p.",
+          `${fmt(G)} : 100 = ${fmt(G / 100)}; ${fmt(G / 100)} · ${p}.`,
+          `${fmt(W)} €.`,
           { G, p },
         );
       },
     },
     {
       id: "grundwert",
-      make: (rng, level) => {
+      guided: (rng) => {
         const G = rng.int(2, 25) * 20;
         const p = rng.pick([5, 10, 20, 25, 40, 50]);
         const W = (G * p) / 100;
-        if (level === 1)
-          return task(
-            level,
-            `${p} % sind ${fmt(W)} €. Wie groß ist der Grundwert?`,
-            "",
-            [
-              num("G =", G, "€", 2, {
-                slips: [{ value: (W * p) / 100, hint: "Du hast noch einmal den Prozentwert berechnet. Gesucht ist das Ganze, also 100 %." }],
-              }),
-            ],
-            "p % ≙ W, 1 % ≙ W : p, 100 % ≙ W : p · 100.",
-            `${fmt(W)} : ${p} = ${fmt(W / p)}; ${fmt(W / p)} · 100.`,
-            `${fmt(G)} €.`,
-            { G, p },
-          );
         return task(
-          level,
-          "",
-          `In einer Schule fahren ${fmt(W)} Kinder mit dem Rad, das sind ${p} % aller Kinder. Wie viele Kinder hat die Schule, und wie viele fahren nicht mit dem Rad?`,
-          [num("Alle Kinder =", G, "", 0), num("Nicht mit dem Rad =", G - W, "", 0)],
-          "Die Radfahrer sind der Prozentwert. Bestimme zuerst 100 %.",
-          `${fmt(W)} : ${p} · 100 = ${G}.`,
-          `${G} Kinder; ${G - W} fahren nicht mit dem Rad.`,
+          `${p} % sind ${fmt(W)} €. Wie groß ist der Grundwert?`,
+          [
+            num("G =", G, "€", 2, {
+              slips: [
+                {
+                  value: (W * p) / 100,
+                  hint: "Du hast noch einmal den Prozentwert berechnet. Gesucht ist das Ganze, also 100 %.",
+                },
+              ],
+            }),
+          ],
+          "p % ≙ W, 1 % ≙ W : p, 100 % ≙ W : p · 100.",
+          `${fmt(W)} : ${p} = ${fmt(W / p)}; ${fmt(W / p)} · 100.`,
+          `${fmt(G)} €.`,
           { G, p },
         );
       },
     },
     {
       id: "prozentsatz",
-      make: (rng, level) => {
+      guided: (rng) => {
         const G = rng.pick([20, 25, 40, 50, 80, 120, 160, 200, 250, 400]);
         const p = rng.pick([5, 10, 20, 25, 30, 40, 50, 60, 75, 80]);
         const W = (G * p) / 100;
-        if (level === 1)
-          return task(
-            level,
-            `Wie viel Prozent sind ${fmt(W)} € von ${G} €?`,
-            "",
-            [num("p =", p, "%", 2)],
-            "Verhältnisgleichung: W : G = p : 100.",
-            `${fmt(W)} : ${G} = ${fmt(p / 100)}; das sind ${p} von 100.`,
-            `${p} %.`,
-            { G, p },
-          );
-        const scored = rng.pick([16, 18, 24, 27, 30, 36]);
-        const total = rng.pick([40, 50, 60]);
-        const pct = (100 * scored) / total;
         return task(
-          level,
-          "",
-          `Ida erreicht im Test ${scored} von ${total} Punkten. Wie viel Prozent sind das? Für die Note 2 braucht sie 70 %. Hat sie die Note 2 erreicht?`,
-          [num("p =", pct, "%", 2), yesNo("Mindestens 70 %?", pct >= 70)],
-          "Teile die erreichten Punkte durch alle Punkte.",
-          `${scored} : ${total} = ${fmt(scored / total, 2)}.`,
-          `${fmt(pct)} %; ${pct >= 70 ? "erreicht" : "nicht erreicht"}.`,
-          { scored, total },
+          `Wie viel Prozent sind ${fmt(W)} € von ${G} €?`,
+          [num("p =", p, "%", 2)],
+          "Verhältnisgleichung: W : G = p : 100.",
+          `${fmt(W)} : ${G} = ${fmt(p / 100)}; das sind ${p} von 100.`,
+          `${p} %.`,
+          { G, p },
         );
       },
     },

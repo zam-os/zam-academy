@@ -1,7 +1,7 @@
 import { fmt, paren, point } from "../exercises/format";
 import { isSymmetryAxis, signedArea } from "../models";
 import { BASE_B, BASE_C, FIGURES, familyPoints } from "../lab/views-spiegelung";
-import { choiceField as pick, numberField as num, yesNo } from "./helpers";
+import { choiceField as pick, numberField as num } from "./helpers";
 import {
   choice as c,
   lab,
@@ -44,21 +44,37 @@ const eigenschaften = L(1, {
   ],
   quiz: {
     question: "Was ändert sich bei einer Achsenspiegelung?",
-    options: ["der Umlaufsinn der Figur", "die Längen der Seiten", "die Größe der Winkel"],
+    options: [
+      "der Umlaufsinn der Figur",
+      "die Längen der Seiten",
+      "die Größe der Winkel",
+    ],
     correctIndex: 0,
-    explanation: "Längen und Winkel bleiben erhalten. Nur der Umlaufsinn kehrt sich um.",
+    explanation:
+      "Längen und Winkel bleiben erhalten. Nur der Umlaufsinn kehrt sich um.",
   },
   lab: lab(
     "mirror-triangle",
     "Spiegeln und beobachten",
     "Ziehe den Punkt A und wähle die Achse. Vergleiche Dreieck und Bilddreieck, vor allem an besonderen Stellen.",
     [
-      c("axis", "Spiegelachse", ["senkrecht", "waagerecht", "steigend, 45°", "fallend, 135°"]),
+      c("axis", "Spiegelachse", [
+        "senkrecht",
+        "waagerecht",
+        "steigend, 45°",
+        "fallend, 135°",
+      ]),
       r("ax", "A, x-Wert", -7, 7, -4, 0.5),
       r("ay", "A, y-Wert", -4.5, 4.5, 2, 0.5),
     ],
     [
-      o("ab", "Länge [AB] = [A'B']", (v) => Math.hypot(v.ax - BASE_B.x, v.ay - BASE_B.y), "", 2),
+      o(
+        "ab",
+        "Länge [AB] = [A'B']",
+        (v) => Math.hypot(v.ax - BASE_B.x, v.ay - BASE_B.y),
+        "",
+        2,
+      ),
       o("sense", "Umlaufsinn", (v) => {
         const area = signedArea([{ x: v.ax, y: v.ay }, BASE_B, BASE_C]);
         return area === 0
@@ -72,13 +88,20 @@ const eigenschaften = L(1, {
       ),
       o("note", "Beobachtung", (v) => {
         const deg = AXIS_ANGLES[v.axis];
-        if (distanceToAxis(v.ax, v.ay, deg) < 1e-9) return "A liegt auf der Achse: A ist Fixpunkt, A' = A.";
+        if (distanceToAxis(v.ax, v.ay, deg) < 1e-9)
+          return "A liegt auf der Achse: A ist Fixpunkt, A' = A.";
         const dx = v.ax - BASE_B.x;
         const dy = v.ay - BASE_B.y;
         const t = (deg * Math.PI) / 180;
-        if (Math.abs(dx * Math.cos(t) + dy * Math.sin(t)) < 1e-9 && (dx !== 0 || dy !== 0))
+        if (
+          Math.abs(dx * Math.cos(t) + dy * Math.sin(t)) < 1e-9 &&
+          (dx !== 0 || dy !== 0)
+        )
           return "Die Gerade AB steht senkrecht zur Achse: Sie ist eine Fixgerade.";
-        if (Math.abs(dx * Math.sin(t) - dy * Math.cos(t)) < 1e-9 && (dx !== 0 || dy !== 0))
+        if (
+          Math.abs(dx * Math.sin(t) - dy * Math.cos(t)) < 1e-9 &&
+          (dx !== 0 || dy !== 0)
+        )
           return "Die Gerade AB ist parallel zur Achse, ihre Bildgerade auch.";
         return "Die Gerade AB und ihre Bildgerade schneiden sich auf der Achse.";
       }),
@@ -96,7 +119,10 @@ const eigenschaften = L(1, {
           const t = (AXIS_ANGLES[v.axis] * Math.PI) / 180;
           const dx = v.ax - BASE_B.x;
           const dy = v.ay - BASE_B.y;
-          return (dx !== 0 || dy !== 0) && Math.abs(dx * Math.cos(t) + dy * Math.sin(t)) < 1e-9;
+          return (
+            (dx !== 0 || dy !== 0) &&
+            Math.abs(dx * Math.cos(t) + dy * Math.sin(t)) < 1e-9
+          );
         },
       },
       {
@@ -106,7 +132,10 @@ const eigenschaften = L(1, {
           const t = (AXIS_ANGLES[v.axis] * Math.PI) / 180;
           const dx = v.ax - BASE_B.x;
           const dy = v.ay - BASE_B.y;
-          return (dx !== 0 || dy !== 0) && Math.abs(dx * Math.sin(t) - dy * Math.cos(t)) < 1e-9;
+          return (
+            (dx !== 0 || dy !== 0) &&
+            Math.abs(dx * Math.sin(t) - dy * Math.cos(t)) < 1e-9
+          );
         },
       },
     ],
@@ -114,72 +143,30 @@ const eigenschaften = L(1, {
   exercises: [
     {
       id: "laenge-winkel",
-      make: (rng, level) => {
+      guided: (rng) => {
         const length = rng.int(21, 95) / 10;
         const angle = rng.int(25, 130);
-        if (level === 1)
-          return task(
-            level,
-            `Das Dreieck ABC wird an einer Achse gespiegelt. [AB] ist ${fmt(length)} cm lang, der Winkel bei A misst ${angle}°. Gib die Länge von [A'B'] und den Winkel bei A' an.`,
-            "",
-            [num("[A'B'] =", length, "cm", 1), num("Winkel bei A' =", angle, "°", 0)],
-            "Die Achsenspiegelung ist längentreu und winkeltreu.",
-            "Längen und Winkel ändern sich beim Spiegeln nicht.",
-            `${fmt(length)} cm und ${angle}°.`,
-            { length, angle },
-          );
-        const statements = [
-          ["Ein Punkt auf der Achse ist sein eigener Bildpunkt.", true],
-          ["Eine Gerade senkrecht zur Achse wird auf sich selbst abgebildet.", true],
-          ["Parallele Geraden werden auf parallele Geraden abgebildet.", true],
-          ["Das Bild eines Kreises ist ein gleich großer Kreis.", true],
-          ["Der Umlaufsinn einer Figur bleibt erhalten.", false],
-          ["Jede Gerade wird auf sich selbst abgebildet.", false],
-          ["Ein Winkel wird beim Spiegeln doppelt so groß.", false],
-        ] as const;
-        const [text, truth] = rng.pick(statements);
         return task(
-          level,
-          "",
-          `Entscheide: „${text}“ Bedenke dazu die Eigenschaften der Achsenspiegelung. Stimmt die Aussage? Gib außerdem an, wie lang [A'B'] ist, wenn [AB] = ${fmt(length)} cm.`,
-          [yesNo("Stimmt die Aussage?", truth), num("[A'B'] =", length, "cm", 1)],
-          "Nur der Umlaufsinn ändert sich, und nur besondere Geraden bleiben an ihrem Platz.",
-          truth ? "Das folgt aus den Eigenschaften der Achsenspiegelung." : "Das widerspricht den Eigenschaften der Achsenspiegelung.",
-          `${truth ? "Die Aussage stimmt" : "Die Aussage stimmt nicht"}; [A'B'] = ${fmt(length)} cm.`,
-          { length },
+          `Das Dreieck ABC wird an einer Achse gespiegelt. [AB] ist ${fmt(length)} cm lang, der Winkel bei A misst ${angle}°. Gib die Länge von [A'B'] und den Winkel bei A' an.`,
+          [num("[A'B'] =", length, "cm", 1), num("Winkel bei A' =", angle, "°", 0)],
+          "Die Achsenspiegelung ist längentreu und winkeltreu.",
+          "Längen und Winkel ändern sich beim Spiegeln nicht.",
+          `${fmt(length)} cm und ${angle}°.`,
+          { length, angle },
         );
       },
     },
     {
       id: "abstand",
-      make: (rng, level) => {
+      guided: (rng) => {
         const d = rng.int(11, 64) / 10;
-        if (level === 1)
-          return task(
-            level,
-            `Der Punkt P hat von der Achse den Abstand ${fmt(d)} cm. Wie weit ist sein Bildpunkt P' von der Achse entfernt, und wie lang ist [PP']?`,
-            "",
-            [num("Abstand von P' =", d, "cm", 1), num("[PP'] =", 2 * d, "cm", 1)],
-            "Die Achse halbiert [PP'] und steht senkrecht darauf.",
-            `Beide Punkte haben den Abstand ${fmt(d)} cm, also [PP'] = 2 · ${fmt(d)} cm.`,
-            `${fmt(d)} cm und ${fmt(2 * d)} cm.`,
-            { d },
-          );
-        const whole = rng.int(30, 160) / 10;
         return task(
-          level,
-          "",
-          `Die Strecke [PP'] verbindet einen Punkt mit seinem Bildpunkt und ist ${fmt(whole, 1)} cm lang. Wie weit ist P von der Spiegelachse entfernt, und welchen Winkel bildet [PP'] mit der Achse?`,
-          [
-            num("Abstand =", whole / 2, "cm", 2, {
-              slips: [{ value: whole, hint: "Das ist die ganze Strecke. Die Achse halbiert sie." }],
-            }),
-            num("Winkel =", 90, "°", 0),
-          ],
-          "Die Achse ist die Mittelsenkrechte von [PP'].",
-          `${fmt(whole, 1)} cm : 2 = ${fmt(whole / 2)} cm.`,
-          `${fmt(whole / 2)} cm und 90°.`,
-          { whole },
+          `Der Punkt P hat von der Achse den Abstand ${fmt(d)} cm. Wie weit ist sein Bildpunkt P' von der Achse entfernt, und wie lang ist [PP']?`,
+          [num("Abstand von P' =", d, "cm", 1), num("[PP'] =", 2 * d, "cm", 1)],
+          "Die Achse halbiert [PP'] und steht senkrecht darauf.",
+          `Beide Punkte haben den Abstand ${fmt(d)} cm, also [PP'] = 2 · ${fmt(d)} cm.`,
+          `${fmt(d)} cm und ${fmt(2 * d)} cm.`,
+          { d },
         );
       },
     },
@@ -213,7 +200,8 @@ const abbilden = L(2, {
     },
   ],
   quiz: {
-    question: "Welcher Punkt ist das Bild von P(4 | −1) bei der Spiegelung an der x-Achse?",
+    question:
+      "Welcher Punkt ist das Bild von P(4 | −1) bei der Spiegelung an der x-Achse?",
     options: ["P'(4 | 1)", "P'(−4 | −1)", "P'(−4 | 1)"],
     correctIndex: 0,
     explanation: "An der x-Achse bleibt x gleich und y ändert sein Vorzeichen.",
@@ -223,7 +211,12 @@ const abbilden = L(2, {
     "Spiegeln im Koordinatensystem",
     "Ziehe P und wähle die Achse. Lies P' ab und vergleiche die Koordinaten.",
     [
-      c("axis", "Spiegelachse", ["y-Achse", "x-Achse", "senkrecht x = c", "waagerecht y = c"]),
+      c("axis", "Spiegelachse", [
+        "y-Achse",
+        "x-Achse",
+        "senkrecht x = c",
+        "waagerecht y = c",
+      ]),
       r("c", "Lage c", -3, 3, 1),
       r("x", "P, x-Wert", -7, 7, 2),
       r("y", "P, y-Wert", -4, 4, 3),
@@ -254,69 +247,33 @@ const abbilden = L(2, {
   exercises: [
     {
       id: "bildpunkt",
-      make: (rng, level) => {
+      guided: (rng) => {
         const x = rng.int(1, 6) * rng.sign();
-        const y = rng.int(1, 6) * rng.sign();
-        if (level === 1) {
-          const onY = rng.pick([true, false]);
-          return task(
-            level,
-            `Spiegle P${point(x, y)} an der ${onY ? "y-Achse" : "x-Achse"}. Gib die Koordinaten von P' an.`,
-            "",
-            [num("x' =", onY ? -x : x, "", 0), num("y' =", onY ? y : -y, "", 0)],
-            "An der y-Achse ändert x sein Vorzeichen, an der x-Achse y.",
-            `Die ${onY ? "y" : "x"}-Koordinate bleibt gleich.`,
-            `P'${point(onY ? -x : x, onY ? y : -y)}.`,
-            { x, y },
-          );
-        }
-        const k = rng.int(1, 4) * rng.sign();
-        const vertical = rng.pick([true, false]);
-        const ix = vertical ? 2 * k - x : x;
-        const iy = vertical ? y : 2 * k - y;
+        const y = rng.int(x === 4 ? 2 : 1, 6) * rng.sign();
+        const onY = rng.pick([true, false]);
         return task(
-          level,
-          "",
-          `Das Dreieck hat die Ecke A${point(x, y)}. Es wird an der Geraden ${vertical ? "x" : "y"} = ${fmt(k)} gespiegelt. Berechne die Koordinaten von A'.`,
-          [
-            num("x' =", ix, "", 0, { slips: vertical ? [{ value: -x, hint: "Die Achse ist nicht die y-Achse. Miss den Abstand von der Geraden." }] : [] }),
-            num("y' =", iy, "", 0, { slips: vertical ? [] : [{ value: -y, hint: "Die Achse ist nicht die x-Achse. Miss den Abstand von der Geraden." }] }),
-          ],
-          "Abstand von der Achse bestimmen und auf der anderen Seite abtragen.",
-          `Der Abstand von der Achse ist ${fmt(Math.abs((vertical ? x : y) - k))}.`,
-          `A'${point(ix, iy)}.`,
-          { x, y, k },
+          `Spiegle P${point(x, y)} an der ${onY ? "y-Achse" : "x-Achse"}. Gib die Koordinaten von P' an.`,
+          [num("x' =", onY ? -x : x, "", 0), num("y' =", onY ? y : -y, "", 0)],
+          "An der y-Achse ändert x sein Vorzeichen, an der x-Achse y.",
+          `Die ${onY ? "y" : "x"}-Koordinate bleibt gleich.`,
+          `P'${point(onY ? -x : x, onY ? y : -y)}.`,
+          { x, y },
         );
       },
     },
     {
       id: "achse-finden",
-      make: (rng, level) => {
+      guided: (rng) => {
         const k = rng.int(-3, 4);
         const d = rng.int(1, 4);
         const y = rng.int(-4, 4);
-        if (level === 1)
-          return task(
-            level,
-            `P${point(k - d, y)} und P'${point(k + d, y)} sind Punkt und Bildpunkt. Die Achse steht senkrecht. Auf welcher Geraden x = c liegt sie?`,
-            "",
-            [num("c =", k, "", 0)],
-            "Die Achse geht durch den Mittelpunkt von [PP'].",
-            `Mittelpunkt: (${paren(k - d)} + ${paren(k + d)}) : 2.`,
-            `x = ${fmt(k)}.`,
-            { k, d, y },
-          );
-        const qx = rng.int(-5, 5);
-        const qy = rng.int(-4, 4);
         return task(
-          level,
-          "",
-          `Bei einer Spiegelung an einer waagerechten Achse wird A${point(y, k - d)} auf A'${point(y, k + d)} abgebildet. Bestimme die Achse y = c und den Bildpunkt von Q${point(qx, qy)}.`,
-          [num("c =", k, "", 0), num("x von Q' =", qx, "", 0), num("y von Q' =", 2 * k - qy, "", 0)],
-          "Die Achse liegt in der Mitte von A und A'. An y = c bleibt x gleich.",
-          `c = (${paren(k - d)} + ${paren(k + d)}) : 2 = ${fmt(k)}.`,
-          `y = ${fmt(k)}; Q'${point(qx, 2 * k - qy)}.`,
-          { k, d, qx, qy },
+          `P${point(k - d, y)} und P'${point(k + d, y)} sind Punkt und Bildpunkt. Die Achse steht senkrecht. Auf welcher Geraden x = c liegt sie?`,
+          [num("c =", k, "", 0)],
+          "Die Achse geht durch den Mittelpunkt von [PP'].",
+          `Mittelpunkt: (${paren(k - d)} + ${paren(k + d)}) : 2.`,
+          `x = ${fmt(k)}.`,
+          { k, d, y },
         );
       },
     },
@@ -324,9 +281,24 @@ const abbilden = L(2, {
 });
 
 const STEP_TEXT = [
-  ["Gegeben: Strecke [AB]", "Kreis um A", "Kreis um B mit gleichem Radius", "Schnittpunkte verbinden: die Mittelsenkrechte"],
-  ["Gegeben: Gerade g und Punkt P außerhalb", "Kreis um P schneidet g in A und B", "Kreise um A und B mit gleichem Radius", "Durch P und den zweiten Schnittpunkt Q: das Lot von P auf g"],
-  ["Gegeben: Gerade g und Punkt P auf g", "Kreis um P schneidet g in A und B", "Kreise um A und B mit größerem Radius", "Schnittpunkte und P verbinden: die Senkrechte in P"],
+  [
+    "Gegeben: Strecke [AB]",
+    "Kreis um A",
+    "Kreis um B mit gleichem Radius",
+    "Schnittpunkte verbinden: die Mittelsenkrechte",
+  ],
+  [
+    "Gegeben: Gerade g und Punkt P außerhalb",
+    "Kreis um P schneidet g in A und B",
+    "Kreise um A und B mit gleichem Radius",
+    "Durch P und den zweiten Schnittpunkt Q: das Lot von P auf g",
+  ],
+  [
+    "Gegeben: Gerade g und Punkt P auf g",
+    "Kreis um P schneidet g in A und B",
+    "Kreise um A und B mit größerem Radius",
+    "Schnittpunkte und P verbinden: die Senkrechte in P",
+  ],
 ];
 
 const senkrechte = L(3, {
@@ -349,17 +321,23 @@ const senkrechte = L(3, {
     },
   ],
   quiz: {
-    question: "Welcher Radius eignet sich für die Mittelsenkrechte einer 8 cm langen Strecke?",
+    question:
+      "Welcher Radius eignet sich für die Mittelsenkrechte einer 8 cm langen Strecke?",
     options: ["5 cm", "4 cm", "3 cm"],
     correctIndex: 0,
-    explanation: "Der Radius muss größer als die halbe Strecke (4 cm) sein. Bei 4 cm berühren sich die Kreise nur.",
+    explanation:
+      "Der Radius muss größer als die halbe Strecke (4 cm) sein. Bei 4 cm berühren sich die Kreise nur.",
   },
   lab: lab(
     "construct-perp",
     "Schritt für Schritt konstruieren",
     "Wähle die Konstruktion und gehe durch die Schritte. Ändere den Radius und beobachte, wann die Konstruktion gelingt.",
     [
-      c("mode", "Konstruktion", ["Mittelsenkrechte", "Lot von P auf g", "Senkrechte in P auf g"]),
+      c("mode", "Konstruktion", [
+        "Mittelsenkrechte",
+        "Lot von P auf g",
+        "Senkrechte in P auf g",
+      ]),
       r("step", "Schritt", 0, 3, 0),
       r("r", "Radius", 2, 6, 2, 0.5, "cm"),
     ],
@@ -391,62 +369,36 @@ const senkrechte = L(3, {
   exercises: [
     {
       id: "gleich-weit",
-      make: (rng, level) => {
+      guided: (rng) => {
         const pa = rng.int(21, 79) / 10;
-        if (level === 1)
-          return task(
-            level,
-            `Der Punkt Q liegt auf der Mittelsenkrechten von [AB]. Die Strecke [QA] ist ${fmt(pa)} cm lang. Wie lang ist [QB]?`,
-            "",
-            [num("[QB] =", pa, "cm", 1)],
-            "Jeder Punkt der Mittelsenkrechten ist von A und B gleich weit entfernt.",
-            "Die Mittelsenkrechte ist eine Spiegelachse, die A auf B abbildet.",
-            `${fmt(pa)} cm.`,
-            { pa },
-          );
-        const ax = rng.int(-4, 2);
-        const len = 2 * rng.int(1, 4);
-        const y = rng.int(-3, 3);
         return task(
-          level,
-          "",
-          `Gegeben sind A${point(ax, y)} und B${point(ax + len, y)}. Wie lautet die Mittelsenkrechte x = c? Wie groß muss der Radius für die Konstruktion mindestens sein (Grenzwert, der selbst noch nicht reicht)?`,
-          [num("c =", ax + len / 2, "", 0), num("Grenzwert r =", len / 2, "LE", 0)],
-          "Die Mittelsenkrechte geht durch den Mittelpunkt. Der Radius muss größer als die halbe Strecke sein.",
-          `Mittelpunkt bei x = ${fmt(ax + len / 2)}; halbe Strecke ${fmt(len / 2)}.`,
-          `x = ${fmt(ax + len / 2)}; r muss größer als ${fmt(len / 2)} LE sein.`,
-          { ax, len, y },
+          `Der Punkt Q liegt auf der Mittelsenkrechten von [AB]. Die Strecke [QA] ist ${fmt(pa)} cm lang. Wie lang ist [QB]?`,
+          [num("[QB] =", pa, "cm", 1)],
+          "Jeder Punkt der Mittelsenkrechten ist von A und B gleich weit entfernt.",
+          "Die Mittelsenkrechte ist eine Spiegelachse, die A auf B abbildet.",
+          `${fmt(pa)} cm.`,
+          { pa },
         );
       },
     },
     {
       id: "lot",
-      make: (rng, level) => {
-        if (level === 1) {
-          const len = rng.pick([6, 8, 10, 12]);
-          const options = [len / 2 + 1, len / 2, len / 2 - 1];
-          return task(
-            level,
-            `Du konstruierst die Mittelsenkrechte einer ${len} cm langen Strecke. Welcher Radius führt zu zwei Schnittpunkten?`,
-            "",
-            [pick("Radius", options.map((value) => `${value} cm`), 0)],
-            "Der Radius muss größer als die halbe Strecke sein.",
-            `Die halbe Strecke ist ${len / 2} cm.`,
-            `${options[0]} cm.`,
-            { len },
-          );
-        }
-        const x = rng.int(-6, 6);
-        const y = rng.int(1, 5) * rng.sign();
+      guided: (rng) => {
+        const len = rng.pick([6, 10, 12, 14]);
+        const options = [len / 2 + 1, len / 2, len / 2 - 1];
         return task(
-          level,
-          "",
-          `Fälle das Lot von P${point(x, y)} auf die x-Achse. Gib den Lotfußpunkt und den Abstand von P zur x-Achse an.`,
-          [num("x des Fußpunkts =", x, "", 0), num("y des Fußpunkts =", 0, "", 0), num("Abstand =", Math.abs(y), "LE", 0)],
-          "Das Lot auf die x-Achse verläuft senkrecht. Abstände sind nie negativ.",
-          `Der Fußpunkt liegt unter oder über P auf der x-Achse.`,
-          `F${point(x, 0)}, Abstand ${Math.abs(y)} LE.`,
-          { x, y },
+          `Du konstruierst die Mittelsenkrechte einer ${len} cm langen Strecke. Welcher Radius führt zu zwei Schnittpunkten?`,
+          [
+            pick(
+              "Radius",
+              options.map((value) => `${value} cm`),
+              0,
+            ),
+          ],
+          "Der Radius muss größer als die halbe Strecke sein.",
+          `Die halbe Strecke ist ${len / 2} cm.`,
+          `${options[0]} cm.`,
+          { len },
         );
       },
     },
@@ -482,7 +434,8 @@ const winkelhalbierende = L(4, {
       "Er liegt immer auf einem Schenkel.",
     ],
     correctIndex: 0,
-    explanation: "Die Winkelhalbierende ist Symmetrieachse: Sie bildet die Schenkel aufeinander ab, also auch die Abstände.",
+    explanation:
+      "Die Winkelhalbierende ist Symmetrieachse: Sie bildet die Schenkel aufeinander ab, also auch die Abstände.",
   },
   lab: lab(
     "construct-bisector",
@@ -514,73 +467,34 @@ const winkelhalbierende = L(4, {
   exercises: [
     {
       id: "teilwinkel",
-      make: (rng, level) => {
+      guided: (rng) => {
         const alpha = 2 * rng.int(11, 85);
-        if (level === 1)
-          return task(
-            level,
-            `Ein Winkel misst ${alpha}°. Wie groß ist ein Teilwinkel nach dem Halbieren?`,
-            "",
-            [num("Teilwinkel =", alpha / 2, "°", 0)],
-            "Die Winkelhalbierende teilt den Winkel in zwei gleich große Teile.",
-            `${alpha}° : 2.`,
-            `${alpha / 2}°.`,
-            { alpha },
-          );
-        const beta = 4 * rng.int(6, 40);
         return task(
-          level,
-          "",
-          `Ein Winkel von ${beta}° wird halbiert, dann wird einer der beiden Teilwinkel noch einmal halbiert. Wie groß ist der kleinste Winkel? Wie groß ist der Nebenwinkel des ursprünglichen Winkels?`,
-          [num("Kleinster Winkel =", beta / 4, "°", 0), num("Nebenwinkel =", 180 - beta, "°", 0)],
-          "Zweimal halbieren heißt: durch 4 teilen. Nebenwinkel ergänzen sich zu 180°.",
-          `${beta}° : 4 = ${beta / 4}°; 180° − ${beta}° = ${180 - beta}°.`,
-          `${beta / 4}° und ${180 - beta}°.`,
-          { beta },
+          `Ein Winkel misst ${alpha}°. Wie groß ist ein Teilwinkel nach dem Halbieren?`,
+          [num("Teilwinkel =", alpha / 2, "°", 0)],
+          "Die Winkelhalbierende teilt den Winkel in zwei gleich große Teile.",
+          `${alpha}° : 2.`,
+          `${alpha / 2}°.`,
+          { alpha },
         );
       },
     },
     {
       id: "abstand",
-      make: (rng, level) => {
+      guided: (rng) => {
         const d = rng.int(11, 69) / 10;
-        if (level === 1)
-          return task(
-            level,
-            `Der Punkt P liegt auf der Winkelhalbierenden. Von einem Schenkel ist er ${fmt(d)} cm entfernt. Wie weit ist er vom anderen Schenkel entfernt?`,
-            "",
-            [num("Abstand =", d, "cm", 1)],
-            "Die Winkelhalbierende ist Symmetrieachse des Winkels.",
-            "Beim Spiegeln an der Winkelhalbierenden gehen die Schenkel ineinander über.",
-            `${fmt(d)} cm.`,
-            { d },
-          );
-        const half = 5 * rng.int(4, 16);
         return task(
-          level,
-          "",
-          `Die Winkelhalbierende eines Winkels bildet mit einem Schenkel ${half}°. Wie groß ist der ganze Winkel? Handelt es sich um einen spitzen Winkel?`,
-          [num("Winkel =", 2 * half, "°", 0), yesNo("Spitzer Winkel?", 2 * half < 90)],
-          "Der ganze Winkel ist das Doppelte eines Teilwinkels. Spitz heißt: kleiner als 90°.",
-          `2 · ${half}° = ${2 * half}°.`,
-          `${2 * half}°, ${2 * half < 90 ? "spitz" : "nicht spitz"}.`,
-          { half },
+          `Der Punkt P liegt auf der Winkelhalbierenden. Von einem Schenkel ist er ${fmt(d)} cm entfernt. Wie weit ist er vom anderen Schenkel entfernt?`,
+          [num("Abstand =", d, "cm", 1)],
+          "Die Winkelhalbierende ist Symmetrieachse des Winkels.",
+          "Beim Spiegeln an der Winkelhalbierenden gehen die Schenkel ineinander über.",
+          `${fmt(d)} cm.`,
+          { d },
         );
       },
     },
   ],
 });
-
-const LETTERS: Array<[string, number]> = [
-  ["H", 2],
-  ["A", 1],
-  ["F", 0],
-  ["E", 1],
-  ["T", 1],
-  ["X", 2],
-  ["M", 1],
-  ["L", 0],
-];
 
 const FIGURE_NOTE: Record<string, string> = {
   Parallelogramm: ", das weder Raute noch Rechteck ist",
@@ -603,21 +517,27 @@ const symmetrieachsen = L(5, {
     },
   ],
   quiz: {
-    question: "Warum ist die Diagonale eines Rechtecks mit verschieden langen Seiten keine Symmetrieachse?",
+    question:
+      "Warum ist die Diagonale eines Rechtecks mit verschieden langen Seiten keine Symmetrieachse?",
     options: [
       "Beim Spiegeln an ihr fallen die Ecken nicht auf die anderen Ecken.",
       "Weil sie durch den Mittelpunkt geht.",
       "Weil das Rechteck vier rechte Winkel hat.",
     ],
     correctIndex: 0,
-    explanation: "Die gespiegelten Ecken liegen außerhalb des Rechtecks. Nur beim Quadrat ist die Diagonale eine Achse.",
+    explanation:
+      "Die gespiegelten Ecken liegen außerhalb des Rechtecks. Nur beim Quadrat ist die Diagonale eine Achse.",
   },
   lab: lab(
     "symmetry-axes",
     "Achse drehen und prüfen",
     "Wähle eine Figur und drehe die Achse am runden Griff. Grün bedeutet: Das Bild deckt die Figur genau.",
     [
-      c("figure", "Figur", FIGURES.map((figure) => figure.name)),
+      c(
+        "figure",
+        "Figur",
+        FIGURES.map((figure) => figure.name),
+      ),
       r("theta", "Winkel der Achse", 0, 165, 30, 15, "°"),
     ],
     [
@@ -647,62 +567,30 @@ const symmetrieachsen = L(5, {
   exercises: [
     {
       id: "anzahl",
-      make: (rng, level) => {
-        if (level === 1) {
-          const figure = rng.pick(FIGURES);
-          return task(
-            level,
-            `Wie viele Symmetrieachsen hat ein ${figure.name}${FIGURE_NOTE[figure.name] ?? ""}?`,
-            "",
-            [num("Anzahl =", figure.axes, "", 0)],
-            "Stelle dir den Faltversuch vor: Bei welchen Geraden decken sich die Hälften?",
-            "Prüfe Mittellinien, Diagonalen und Winkelhalbierende.",
-            `${figure.axes}.`,
-            { axes: figure.axes },
-          );
-        }
-        const [letter, axes] = rng.pick(LETTERS);
-        const [other, otherAxes] = rng.pick(LETTERS.filter(([name]) => name !== letter));
+      guided: (rng) => {
+        const figure = rng.pick(FIGURES);
         return task(
-          level,
-          "",
-          `Auf einem Schild stehen die Großbuchstaben in Blockschrift ${letter} und ${other}. Wie viele Symmetrieachsen hat jeder der beiden Buchstaben?`,
-          [num(`Achsen von ${letter} =`, axes, "", 0), num(`Achsen von ${other} =`, otherAxes, "", 0)],
-          "Prüfe eine senkrechte und eine waagerechte Achse durch die Mitte.",
-          `${letter} hat ${axes}, ${other} hat ${otherAxes}.`,
-          `${axes} und ${otherAxes}.`,
-          { axes, otherAxes },
+          `Wie viele Symmetrieachsen hat ein ${figure.name}${FIGURE_NOTE[figure.name] ?? ""}?`,
+          [num("Anzahl =", figure.axes, "", 0)],
+          "Stelle dir den Faltversuch vor: Bei welchen Geraden decken sich die Hälften?",
+          "Prüfe Mittellinien, Diagonalen und Winkelhalbierende.",
+          `${figure.axes}.`,
+          { axes: figure.axes },
         );
       },
     },
     {
       id: "ergaenzen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const x = rng.int(1, 6);
         const y = rng.int(-4, 5);
-        if (level === 1)
-          return task(
-            level,
-            `Eine Figur ist symmetrisch zur y-Achse. Sie enthält den Punkt A${point(-x, y)}. Welche Koordinaten hat der Partnerpunkt?`,
-            "",
-            [num("x =", x, "", 0), num("y =", y, "", 0)],
-            "Der Partnerpunkt liegt gleich weit von der Achse entfernt, auf der anderen Seite.",
-            "An der y-Achse ändert x das Vorzeichen.",
-            `${point(x, y)}.`,
-            { x, y },
-          );
-        const c0 = rng.int(1, 5);
-        const half = rng.int(1, 4);
-        const h = rng.int(2, 6);
         return task(
-          level,
-          "",
-          `Ein gleichschenkliges Dreieck hat die Basis von A${point(c0 - half, 0)} nach B${point(c0 + half, 0)}. Seine Spitze C hat den y-Wert ${h}. Bestimme den x-Wert von C und die Gleichung der Symmetrieachse x = c.`,
-          [num("x von C =", c0, "", 0), num("c =", c0, "", 0)],
-          "Die Spitze liegt auf der Symmetrieachse, und die geht durch die Mitte der Basis.",
-          `Mitte der Basis: (${paren(c0 - half)} + ${paren(c0 + half)}) : 2 = ${fmt(c0)}.`,
-          `C${point(c0, h)}; x = ${fmt(c0)}.`,
-          { c0, half, h },
+          `Eine Figur ist symmetrisch zur y-Achse. Sie enthält den Punkt A${point(-x, y)}. Welche Koordinaten hat der Partnerpunkt?`,
+          [num("x =", x, "", 0), num("y =", y, "", 0)],
+          "Der Partnerpunkt liegt gleich weit von der Achse entfernt, auf der anderen Seite.",
+          "An der y-Achse ändert x das Vorzeichen.",
+          `${point(x, y)}.`,
+          { x, y },
         );
       },
     },
@@ -710,23 +598,44 @@ const symmetrieachsen = L(5, {
 });
 
 /** Name and axes of a member of the lab's families of figures. */
-function classify(v: Record<string, number>): { name: string; axes: number; list: string } {
+function classify(v: Record<string, number>): {
+  name: string;
+  axes: number;
+  list: string;
+} {
   if (v.family === 0) {
     if (Math.abs(v.s) >= v.a / 2)
-      return { name: "kein Drachenviereck: Der Versatz ist zu groß", axes: 1, list: "senkrecht" };
-    if (v.s !== 0) return { name: "Drachenviereck", axes: 1, list: "Diagonale senkrecht" };
+      return {
+        name: "kein Drachenviereck: Der Versatz ist zu groß",
+        axes: 1,
+        list: "senkrecht",
+      };
+    if (v.s !== 0)
+      return { name: "Drachenviereck", axes: 1, list: "Diagonale senkrecht" };
     // This square stands on a corner: its diagonals are the upright axes.
     if (v.a === v.b)
-      return { name: "Quadrat", axes: 4, list: "Diagonalen senkrecht und waagerecht, Mittellinien schräg" };
+      return {
+        name: "Quadrat",
+        axes: 4,
+        list: "Diagonalen senkrecht und waagerecht, Mittellinien schräg",
+      };
     return { name: "Raute", axes: 2, list: "Diagonalen senkrecht und waagerecht" };
   }
   if (v.family === 1) {
     if (v.s === 0 && v.a === v.b)
       return v.a === 3
-        ? { name: "Quadrat", axes: 4, list: "Mittellinien senkrecht und waagerecht, Diagonalen schräg" }
+        ? {
+            name: "Quadrat",
+            axes: 4,
+            list: "Mittellinien senkrecht und waagerecht, Diagonalen schräg",
+          }
         : { name: "Rechteck", axes: 2, list: "Mittellinien senkrecht und waagerecht" };
     if (v.s === 0)
-      return { name: "gleichschenkliges Trapez", axes: 1, list: "senkrecht durch die Seitenmitten" };
+      return {
+        name: "gleichschenkliges Trapez",
+        axes: 1,
+        list: "senkrecht durch die Seitenmitten",
+      };
     if (v.a === v.b) return { name: "Parallelogramm", axes: 0, list: "keine" };
     return { name: "allgemeines Trapez", axes: 0, list: "keine" };
   }
@@ -758,17 +667,27 @@ const besondereFiguren = L(6, {
     },
   ],
   quiz: {
-    question: "Welches Viereck hat genau zwei Symmetrieachsen, und diese sind seine Diagonalen?",
-    options: ["Raute", "Rechteck", "Drachenviereck"],
+    question:
+      "Welches Viereck hat genau zwei Symmetrieachsen, und diese sind seine Diagonalen?",
+    options: [
+      "Raute ohne rechte Winkel",
+      "Rechteck mit ungleichen Seiten",
+      "Drachenviereck mit nur einer Achse",
+    ],
     correctIndex: 0,
-    explanation: "Beim Rechteck sind die Achsen die Mittellinien, beim Drachenviereck gibt es nur eine Achse.",
+    explanation:
+      "Beim Rechteck sind die Achsen die Mittellinien, beim Drachenviereck gibt es nur eine Achse.",
   },
   lab: lab(
     "special-figures",
     "Figuren verwandeln",
     "Wähle eine Familie und verändere die Maße. Die App benennt die Figur und zeichnet ihre Achsen. Bei den Dreiecken zeigt sie nur die gleichschenklige Form.",
     [
-      c("family", "Familie", ["Diagonalen senkrecht", "zwei parallele Seiten", "Dreieck"]),
+      c("family", "Familie", [
+        "Diagonalen senkrecht",
+        "zwei parallele Seiten",
+        "Dreieck",
+      ]),
       r("a", "Maß a", 1, 7, 6),
       r("b", "Maß b", 1, 7, 4),
       r("s", "Versatz", -2, 2, 1),
@@ -778,7 +697,9 @@ const besondereFiguren = L(6, {
       o("axes", "Symmetrieachsen", (v) => classify(v).axes, "", 0),
       o("axesList", "Lage der Achsen", (v) => classify(v).list),
       o("area", "Prüfung durch Spiegeln an der y-Achse", (v) =>
-        isSymmetryAxis(familyPoints(v.family, v.a, v.b, v.s), 90) ? "fällt auf sich" : "fällt nicht auf sich",
+        isSymmetryAxis(familyPoints(v.family, v.a, v.b, v.s), 90)
+          ? "fällt auf sich"
+          : "fällt nicht auf sich",
       ),
     ],
     [
@@ -802,81 +723,58 @@ const besondereFiguren = L(6, {
   exercises: [
     {
       id: "welche-figur",
-      make: (rng, level) => {
-        const names = ["Drachenviereck", "Raute", "Rechteck", "Quadrat", "gleichschenkliges Trapez"];
+      guided: (rng) => {
+        const names = [
+          "Drachenviereck",
+          "Raute",
+          "Rechteck",
+          "Quadrat",
+          "gleichschenkliges Trapez",
+        ];
         const facts: Record<string, [string, number]> = {
           Drachenviereck: ["genau eine Diagonale ist Symmetrieachse", 1],
-          Raute: ["beide Diagonalen sind Symmetrieachsen, die Mittellinien aber nicht", 2],
-          Rechteck: ["die beiden Mittellinien sind Symmetrieachsen, die Diagonalen nicht", 2],
+          Raute: [
+            "beide Diagonalen sind Symmetrieachsen, die Mittellinien aber nicht",
+            2,
+          ],
+          Rechteck: [
+            "die beiden Mittellinien sind Symmetrieachsen, die Diagonalen nicht",
+            2,
+          ],
           Quadrat: ["Diagonalen und Mittellinien sind Symmetrieachsen", 4],
-          "gleichschenkliges Trapez": ["nur die Gerade durch die Mitten der beiden parallelen Seiten ist Symmetrieachse", 1],
+          "gleichschenkliges Trapez": [
+            "nur die Gerade durch die Mitten der beiden parallelen Seiten ist Symmetrieachse",
+            1,
+          ],
         };
         const name = rng.pick(names);
         const [fact, axes] = facts[name];
-        const options = [name, ...rng.shuffle(names.filter((entry) => entry !== name)).slice(0, 2)];
-        if (level === 1)
-          return task(
-            level,
-            `Bei einem Viereck gilt: ${fact}. Um welches Viereck handelt es sich?`,
-            "",
-            [pick("Viereck", options, 0)],
-            "Drachen und Trapez haben 1 Achse, Raute und Rechteck 2, das Quadrat 4.",
-            `Die Beschreibung passt zu ${axes} Achse${axes === 1 ? "" : "n"}.`,
-            `${name}.`,
-            { axes },
-          );
-        const base = rng.int(30, 80);
+        const options = [
+          name,
+          ...rng.shuffle(names.filter((entry) => entry !== name)).slice(0, 2),
+        ];
         return task(
-          level,
-          "",
-          `In einem gleichschenkligen Dreieck misst ein Basiswinkel ${base}°. Begründe mit der Symmetrie: Wie groß ist der andere Basiswinkel? Wie groß ist der Winkel an der Spitze? Wie viele Symmetrieachsen hat das Dreieck?`,
-          [
-            num("Anderer Basiswinkel =", base, "°", 0),
-            num("Winkel an der Spitze =", 180 - 2 * base, "°", 0),
-            num("Achsen =", base === 60 ? 3 : 1, "", 0),
-          ],
-          "Die Achse bildet die Basiswinkel aufeinander ab. Die Winkelsumme im Dreieck ist 180°.",
-          `180° − 2 · ${base}° = ${180 - 2 * base}°.`,
-          `${base}°, ${180 - 2 * base}° und ${base === 60 ? "3 Achsen, denn es ist sogar gleichseitig" : "1 Achse"}.`,
-          { base },
+          `Bei einem Viereck gilt: ${fact}. Um welches Viereck handelt es sich?`,
+          [pick("Viereck", options, 0)],
+          "Drachen und Trapez haben 1 Achse, Raute und Rechteck 2, das Quadrat 4.",
+          `Die Beschreibung passt zu ${axes} Achse${axes === 1 ? "" : "n"}.`,
+          `${name}.`,
+          { axes },
         );
       },
     },
     {
       id: "partnerpunkte",
-      make: (rng, level) => {
-        if (level === 1) {
-          const y = rng.int(2, 5);
-          const x = rng.int(1, 5);
-          return task(
-            level,
-            `Ein Drachenviereck hat die y-Achse als Symmetrieachse. Eine Ecke ist B${point(x, y)}. Gib die Koordinaten der Partnerecke D an.`,
-            "",
-            [num("x =", -x, "", 0), num("y =", y, "", 0)],
-            "An der y-Achse ändert x sein Vorzeichen, y bleibt gleich.",
-            "B und D liegen gleich weit von der Achse entfernt.",
-            `D${point(-x, y)}.`,
-            { x, y },
-          );
-        }
-        const c0 = rng.int(2, 5);
-        const bottom = rng.int(2, 4);
-        const top = rng.int(1, bottom - 1);
-        const h = rng.int(2, 5);
+      guided: (rng) => {
+        const y = rng.int(2, 5);
+        const x = rng.int(1, 5);
         return task(
-          level,
-          "",
-          `Ein gleichschenkliges Trapez ABCD hat die Symmetrieachse x = ${c0}. Es ist A${point(c0 - bottom, 0)} und D${point(c0 - top, h)}. Bestimme B und C.`,
-          [
-            num("x von B =", c0 + bottom, "", 0),
-            num("y von B =", 0, "", 0),
-            num("x von C =", c0 + top, "", 0),
-            num("y von C =", h, "", 0),
-          ],
-          "A und B sowie D und C sind Partnerpunkte. Sie liegen gleich weit von der Achse entfernt.",
-          `A liegt ${bottom} links von der Achse, D liegt ${top} links davon.`,
-          `B${point(c0 + bottom, 0)}, C${point(c0 + top, h)}.`,
-          { c0, bottom, top, h },
+          `Ein Drachenviereck hat die y-Achse als Symmetrieachse. Eine Ecke ist B${point(x, y)}. Gib die Koordinaten der Partnerecke D an.`,
+          [num("x =", -x, "", 0), num("y =", y, "", 0)],
+          "An der y-Achse ändert x sein Vorzeichen, y bleibt gleich.",
+          "B und D liegen gleich weit von der Achse entfernt.",
+          `D${point(-x, y)}.`,
+          { x, y },
         );
       },
     },
@@ -889,5 +787,12 @@ export const STAGE_ACHSENSPIEGELUNG = makeStage(
   "Spiegeln, konstruieren und Symmetrien erkennen",
   "#7c3aed",
   "🪞",
-  [eigenschaften, abbilden, senkrechte, winkelhalbierende, symmetrieachsen, besondereFiguren],
+  [
+    eigenschaften,
+    abbilden,
+    senkrechte,
+    winkelhalbierende,
+    symmetrieachsen,
+    besondereFiguren,
+  ],
 );

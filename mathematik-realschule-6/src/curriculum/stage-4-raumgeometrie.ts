@@ -9,6 +9,7 @@ import {
   output as o,
   range as r,
   task,
+  twoVersions,
 } from "./builders";
 
 const L = (step: number, content: Parameters<typeof makeLesson>[2]) =>
@@ -39,7 +40,8 @@ const rauminhalt = L(1, {
     question: "Welche Einheit passt am besten für den Rauminhalt eines Klassenzimmers?",
     options: ["m³", "cm³", "m²"],
     correctIndex: 0,
-    explanation: "Ein Zimmer misst man in Kubikmetern. m² ist eine Flächeneinheit, cm³ wäre unpraktisch klein.",
+    explanation:
+      "Ein Zimmer misst man in Kubikmetern. m² ist eine Flächeneinheit, cm³ wäre unpraktisch klein.",
   },
   lab: lab(
     "unit-cubes",
@@ -82,75 +84,40 @@ const rauminhalt = L(1, {
   exercises: [
     {
       id: "zaehlen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 9);
         const b = rng.int(2, 8);
         const h = rng.int(2, 7);
-        if (level === 1)
-          return task(
-            level,
-            `In eine Schachtel passen in der unteren Schicht ${a} · ${b} Würfel. Es gibt ${h} Schichten. Wie viele Würfel passen insgesamt hinein?`,
-            "",
-            [num("Anzahl =", a * b * h, "", 0)],
-            "Würfel je Schicht mal Anzahl der Schichten.",
-            `${a} · ${b} = ${a * b}; ${a * b} · ${h}.`,
-            `${a * b * h} Würfel.`,
-            { a, b, h },
-          );
-        const edge = rng.pick([2, 3, 5]);
         return task(
-          level,
-          "",
-          `Ein Karton ist innen ${a * edge} cm lang, ${b * edge} cm breit und ${h * edge} cm hoch. Wie viele Würfel mit der Kante ${edge} cm passen genau hinein? Wie groß ist das Volumen eines solchen Würfels?`,
-          [
-            num("Anzahl =", a * b * h, "", 0),
-            num("Volumen eines Würfels =", edge ** 3, "cm³", 0),
-          ],
-          "Wie viele Würfel passen in jede Richtung? Das Volumen eines Würfels ist Kante mal Kante mal Kante.",
-          `${a} · ${b} · ${h}; ${edge} · ${edge} · ${edge}.`,
-          `${a * b * h} Würfel, je ${edge ** 3} cm³.`,
-          { a, b, h, edge },
+          `In eine Schachtel passen in der unteren Schicht ${a} · ${b} Würfel. Es gibt ${h} Schichten. Wie viele Würfel passen insgesamt hinein?`,
+          [num("Anzahl =", a * b * h, "", 0)],
+          "Würfel je Schicht mal Anzahl der Schichten.",
+          `${a} · ${b} = ${a * b}; ${a * b} · ${h}.`,
+          `${a * b * h} Würfel.`,
+          { a, b, h },
         );
       },
     },
     {
       id: "einheit-waehlen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const items: Array<[string, number]> = [
           ["eines Radiergummis", 0],
           ["einer Streichholzschachtel", 0],
           ["eines Wassereimers", 1],
           ["eines Milchkartons", 1],
-          ["eines Klassenzimmers", 2],
+          ["einer Turnhalle", 2],
           ["eines Schwimmbeckens", 2],
         ];
         const options = ["cm³", "dm³", "m³"];
         const [item, index] = rng.pick(items);
-        if (level === 1)
-          return task(
-            level,
-            `Welche Einheit passt am besten für den Rauminhalt ${item}?`,
-            "",
-            [pick("Einheit", options, index)],
-            "Stelle dir den Einheitswürfel vor: Passt er gut in den Körper?",
-            "1 cm³ ist etwa so groß wie ein kleiner Spielwürfel, 1 dm³ wie ein Milchkarton, 1 m³ wie ein großer Schrank.",
-            `${options[index]}.`,
-            { index },
-          );
-        const countA = rng.int(10, 30);
-        const countB = countA + rng.int(1, 12);
         return task(
-          level,
-          "",
-          `Ina füllt Körper A mit ${countA} Zuckerwürfeln, Ole füllt Körper B mit ${countB} Holzwürfeln. Beide Würfelsorten sind verschieden groß. Lässt sich daraus sicher sagen, welcher Körper mehr fasst? Wie viele Zuckerwürfel fasst B, wenn ein Holzwürfel so groß ist wie 2 Zuckerwürfel?`,
-          [
-            pick("Sicherer Vergleich ohne Umrechnung?", ["nein, die Einheiten sind verschieden", "ja, B fasst mehr"], 0),
-            num("B in Zuckerwürfeln =", 2 * countB, "", 0),
-          ],
-          "Vergleichen kannst du nur mit derselben Einheit.",
-          `${countB} · 2 = ${2 * countB}.`,
-          `Nein; B fasst ${2 * countB} Zuckerwürfel.`,
-          { countA, countB },
+          `Welche Einheit passt am besten für den Rauminhalt ${item}?`,
+          [pick("Einheit", options, index)],
+          "Stelle dir den Einheitswürfel vor: Passt er gut in den Körper?",
+          "1 cm³ ist etwa so groß wie ein kleiner Spielwürfel, 1 dm³ wie ein Milchkarton, 1 m³ wie ein großer Schrank.",
+          `${options[index]}.`,
+          { index },
         );
       },
     },
@@ -183,7 +150,8 @@ const raumeinheiten = L(2, {
     question: "Wie viele cm³ sind 1 Liter?",
     options: ["1000 cm³", "100 cm³", "10 cm³"],
     correctIndex: 0,
-    explanation: "1 l = 1 dm³ = 1000 cm³. Die Umrechnungszahl bei Raumeinheiten ist 1000.",
+    explanation:
+      "1 l = 1 dm³ = 1000 cm³. Die Umrechnungszahl bei Raumeinheiten ist 1000.",
   },
   lab: lab(
     "volume-units",
@@ -197,7 +165,9 @@ const raumeinheiten = L(2, {
     [
       o("fromName", "Ausgangseinheit", (v) => FROM_NAMES[v.from]),
       o("toName", "Zieleinheit", (v) => FROM_NAMES[v.to]),
-      o("result", "Ergebnis", (v) => fmt((v.amount * FACTORS[v.from]) / FACTORS[v.to], 10)),
+      o("result", "Ergebnis", (v) =>
+        fmt((v.amount * FACTORS[v.from]) / FACTORS[v.to], 10),
+      ),
       o("steps", "Stufen", (v) => Math.abs(v.from - v.to), "", 0),
     ],
     [
@@ -221,73 +191,44 @@ const raumeinheiten = L(2, {
   exercises: [
     {
       id: "umrechnen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const value = rng.int(2, 95) / 10;
         const from = rng.int(0, 2);
         const names = FROM_NAMES;
-        if (level === 1)
-          return task(
-            level,
-            `Rechne ${fmt(value)} ${names[from]} in ${names[from + 1]} um.`,
-            "",
-            [
-              num("Ergebnis =", clean(value * 1000), names[from + 1], 0, {
-                slips: [
-                  { value: clean(value * 100), hint: "Die Umrechnungszahl bei Raumeinheiten ist 1000, nicht 100." },
-                  { value: clean(value * 10), hint: "Die Umrechnungszahl bei Raumeinheiten ist 1000, nicht 10." },
-                ],
-              }),
-            ],
-            "Zur kleineren Einheit: mal 1000.",
-            `${fmt(value)} · 1000.`,
-            `${fmt(value * 1000)} ${names[from + 1]}.`,
-            { value, from },
-          );
-        const big = rng.int(1, 9);
-        const small = rng.int(1, 999);
-        const total = big * 1000 + small;
         return task(
-          level,
-          "",
-          `Schreibe ${big} ${names[from]} ${small} ${names[from + 1]} in ${names[from + 1]} und als Dezimalzahl in ${names[from]}.`,
+          `Rechne ${fmt(value)} ${names[from]} in ${names[from + 1]} um.`,
           [
-            num(`In ${names[from + 1]} =`, total, "", 0),
-            num(`In ${names[from]} =`, total / 1000, "", 3),
+            num("Ergebnis =", clean(value * 1000), names[from + 1], 0, {
+              slips: [
+                {
+                  value: clean(value * 100),
+                  hint: "Die Umrechnungszahl bei Raumeinheiten ist 1000, nicht 100.",
+                },
+                {
+                  value: clean(value * 10),
+                  hint: "Die Umrechnungszahl bei Raumeinheiten ist 1000, nicht 10.",
+                },
+              ],
+            }),
           ],
-          "Rechne die größere Einheit um und addiere. Dann teile durch 1000.",
-          `${big} · 1000 + ${small} = ${total}.`,
-          `${fmt(total, 0)} ${names[from + 1]} = ${fmt(total / 1000, 3)} ${names[from]}.`,
-          { big, small, from },
+          "Zur kleineren Einheit: mal 1000.",
+          `${fmt(value)} · 1000.`,
+          `${fmt(value * 1000)} ${names[from + 1]}.`,
+          { value, from },
         );
       },
     },
     {
       id: "hohlmass",
-      make: (rng, level) => {
+      guided: (rng) => {
         const ml = rng.pick([125, 200, 250, 330, 500, 750, 1500, 2500]);
-        if (level === 1)
-          return task(
-            level,
-            `Eine Flasche fasst ${fmt(ml, 0)} ml. Wie viele Liter und wie viele cm³ sind das?`,
-            "",
-            [num("In Litern =", ml / 1000, "l", 3), num("In cm³ =", ml, "cm³", 0)],
-            "1 l = 1000 ml und 1 ml = 1 cm³.",
-            `${fmt(ml, 0)} : 1000 = ${fmt(ml / 1000, 3)}.`,
-            `${fmt(ml / 1000, 3)} l = ${fmt(ml, 0)} cm³.`,
-            { ml },
-          );
-        const hl = rng.pick([1.5, 2, 3, 4.5, 6]);
-        const bottle = rng.pick([0.25, 0.5, 0.75]);
-        const count = (hl * 100) / bottle;
         return task(
-          level,
-          "",
-          `Ein Tank enthält ${fmt(hl)} hl Apfelsaft. Wie viele Liter sind das, und wie viele Flaschen mit je ${fmt(bottle)} l lassen sich damit füllen?`,
-          [num("Liter =", hl * 100, "l", 0), num("Flaschen =", count, "", 0)],
-          "1 hl = 100 l. Teile dann durch die Flaschengröße.",
-          `${fmt(hl)} · 100 = ${hl * 100}; ${hl * 100} : ${fmt(bottle)} = ${count}.`,
-          `${hl * 100} l und ${count} Flaschen.`,
-          { hl, bottle },
+          `Eine Flasche fasst ${fmt(ml, 0)} ml. Wie viele Liter und wie viele cm³ sind das?`,
+          [num("In Litern =", ml / 1000, "l", 3), num("In cm³ =", ml, "cm³", 0)],
+          "1 l = 1000 ml und 1 ml = 1 cm³.",
+          `${fmt(ml, 0)} : 1000 = ${fmt(ml / 1000, 3)}.`,
+          `${fmt(ml / 1000, 3)} l = ${fmt(ml, 0)} cm³.`,
+          { ml },
         );
       },
     },
@@ -314,10 +255,12 @@ const quader = L(3, {
     },
   ],
   quiz: {
-    question: "Ein Quader hat die Grundfläche 12 cm² und die Höhe 5 cm. Wie groß ist sein Volumen?",
+    question:
+      "Ein Quader hat die Grundfläche 12 cm² und die Höhe 5 cm. Wie groß ist sein Volumen?",
     options: ["60 cm³", "17 cm³", "60 cm²"],
     correctIndex: 0,
-    explanation: "V = G · h = 12 cm² · 5 cm = 60 cm³. Ein Volumen wird in einer Kubikeinheit angegeben.",
+    explanation:
+      "V = G · h = 12 cm² · 5 cm = 60 cm³. Ein Volumen wird in einer Kubikeinheit angegeben.",
   },
   lab: lab(
     "volume-box",
@@ -354,79 +297,50 @@ const quader = L(3, {
   exercises: [
     {
       id: "volumen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(3, 15);
         const b = rng.int(2, 10);
         const h = rng.int(2, 10);
         const V = a * b * h;
-        if (level === 1)
-          return task(
-            level,
-            `Ein Quader hat die Kanten a = ${a} cm, b = ${b} cm und c = ${h} cm. Berechne das Volumen.`,
-            "",
-            [
-              num("V =", V, "cm³", 0, {
-                slips: [{ value: 2 * (a * b + a * h + b * h), hint: "Das ist die Oberfläche. Das Volumen ist das Produkt aller drei Kanten." }],
-              }),
-            ],
-            "V = a · b · c",
-            `${a} · ${b} · ${h}.`,
-            `${V} cm³.`,
-            { a, b, h },
-          );
-        const lengthCm = a * 10;
-        const fill = rng.pick([0.5, 0.25, 0.75]);
-        const litres = V * fill;
         return task(
-          level,
-          "",
-          `Ein Aquarium ist ${lengthCm} cm lang, ${b} dm breit und ${h} dm hoch. Es wird zu ${fmt(fill * 100, 0)} % mit Wasser gefüllt. Wie viele Liter fasst es, und wie viel Wasser ist darin?`,
-          [num("Fassungsvermögen =", V, "l", 0), num("Wasser =", litres, "l", 2)],
-          "Rechne zuerst alle Kanten in dm um; 1 dm³ = 1 l.",
-          `${lengthCm} cm = ${a} dm; ${a} · ${b} · ${h} = ${V}.`,
-          `${V} l und ${fmt(litres)} l.`,
-          { a, b, h, fill },
+          `Ein Quader hat die Kanten a = ${a} cm, b = ${b} cm und c = ${h} cm. Berechne das Volumen.`,
+          [
+            num("V =", V, "cm³", 0, {
+              slips: [
+                {
+                  value: 2 * (a * b + a * h + b * h),
+                  hint: "Das ist die Oberfläche. Das Volumen ist das Produkt aller drei Kanten.",
+                },
+              ],
+            }),
+          ],
+          "V = a · b · c",
+          `${a} · ${b} · ${h}.`,
+          `${V} cm³.`,
+          { a, b, h },
         );
       },
     },
     {
       id: "fehlende-kante",
-      make: (rng, level) => {
-        if (level === 1) {
-          const a = rng.int(2, 10);
-          const b = rng.int(2, 8);
-          const h = rng.int(2, 9);
-          return task(
-            level,
-            `Ein Quader hat das Volumen ${a * b * h} cm³, die Länge ${a} cm und die Breite ${b} cm. Wie hoch ist er?`,
-            "",
-            [num("c =", h, "cm", 2)],
-            "c = V : (a · b)",
-            `${a} · ${b} = ${a * b}; ${a * b * h} : ${a * b}.`,
-            `${h} cm.`,
-            { a, b, h },
-          );
-        }
-        const edge = rng.int(2, 10);
-        const V = edge ** 3;
-        const times = rng.int(2, 4);
+      guided: (rng) => {
+        const a = rng.int(2, 10);
+        const b = rng.int(2, 8);
+        const h = rng.int(2, 9);
         return task(
-          level,
-          "",
-          `Ein Würfel hat das Volumen ${fmt(V, 0)} cm³. Wie lang ist seine Kante? Wie viele Würfel dieser Größe passen in eine würfelförmige Kiste mit der Kantenlänge ${times * edge} cm?`,
-          [num("a =", edge, "cm", 0), num("Anzahl =", times ** 3, "", 0)],
-          "Suche die Zahl, die dreimal mit sich selbst multipliziert das Volumen ergibt.",
-          `${edge} · ${edge} · ${edge} = ${fmt(V, 0)}; in der Kiste ${times} · ${times} · ${times} Würfel.`,
-          `${edge} cm und ${times ** 3} Würfel.`,
-          { edge, times },
+          `Ein Quader hat das Volumen ${a * b * h} cm³, die Länge ${a} cm und die Breite ${b} cm. Wie hoch ist er?`,
+          [num("c =", h, "cm", 2)],
+          "c = V : (a · b)",
+          `${a} · ${b} = ${a * b}; ${a * b * h} : ${a * b}.`,
+          `${h} cm.`,
+          { a, b, h },
         );
       },
     },
   ],
 });
 
-const COMPOSITE = (v: Record<string, number>) =>
-  v.t * (v.a * v.d + v.c * (v.b - v.d));
+const COMPOSITE = (v: Record<string, number>) => v.t * (v.a * v.d + v.c * (v.b - v.d));
 
 const zusammengesetzt = L(4, {
   id: "rg-4-zusammengesetzte-koerper",
@@ -448,10 +362,12 @@ const zusammengesetzt = L(4, {
     },
   ],
   quiz: {
-    question: "Aus einem Würfel mit 5 cm Kante wird ein Würfel mit 2 cm Kante herausgeschnitten. Wie groß ist das Restvolumen?",
+    question:
+      "Aus einem Würfel mit 5 cm Kante wird ein Würfel mit 2 cm Kante herausgeschnitten. Wie groß ist das Restvolumen?",
     options: ["117 cm³", "133 cm³", "27 cm³"],
     correctIndex: 0,
-    explanation: "125 cm³ − 8 cm³ = 117 cm³. 133 cm³ wäre addiert, 27 cm³ wäre (5 − 2)³.",
+    explanation:
+      "125 cm³ − 8 cm³ = 117 cm³. 133 cm³ wäre addiert, 27 cm³ wäre (5 − 2)³.",
   },
   lab: lab(
     "composite-solid",
@@ -502,7 +418,7 @@ const zusammengesetzt = L(4, {
         const d2 = rng.pick([2, 2.5, 3]);
         const V = clean(width * l1 * d1 + width * l2 * d2);
         if (level === 1)
-          return task(
+          return twoVersions(
             level,
             `Ein Körper besteht aus zwei Quadern: ${l1} m · ${width} m · ${fmt(d1)} m und ${l2} m · ${width} m · ${fmt(d2)} m. Berechne das gesamte Volumen.`,
             "",
@@ -514,14 +430,11 @@ const zusammengesetzt = L(4, {
           );
         const rate = rng.pick([10, 12, 15, 20]);
         const hours = roundSchool(V / rate, 1);
-        return task(
+        return twoVersions(
           level,
           "",
           `Ein Schwimmbecken ist ${width} m breit. Auf ${l1} m Länge ist es ${fmt(d1)} m tief, auf den nächsten ${l2} m ist es ${fmt(d2)} m tief. Wie viele Kubikmeter Wasser fasst es? Wie viele Stunden dauert das Füllen bei ${rate} m³ pro Stunde? Runde auf eine Stelle.`,
-          [
-            num("V =", V, "m³", 2),
-            num("Zeit =", hours, "h", 1),
-          ],
+          [num("V =", V, "m³", 2), num("Zeit =", hours, "h", 1)],
           "Becken in zwei Quader zerlegen. Zeit = Volumen : Füllmenge pro Stunde.",
           `${fmt(width * l1 * d1)} + ${fmt(width * l2 * d2)} = ${fmt(V)}; ${fmt(V)} : ${rate}.`,
           `${fmt(V)} m³ und ≈ ${fmt(hours, 1)} h.`,
@@ -531,39 +444,29 @@ const zusammengesetzt = L(4, {
     },
     {
       id: "ausgehoehlt",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(6, 12);
         const b = rng.int(4, 8);
         const h = rng.int(4, 8);
         const hole = rng.int(1, 3);
         const full = a * b * h;
         const holeV = hole ** 3;
-        if (level === 1)
-          return task(
-            level,
-            `Aus einem Quader (${a} cm · ${b} cm · ${h} cm) wird ein Würfel mit ${hole} cm Kante herausgeschnitten. Wie groß ist das Restvolumen?`,
-            "",
-            [
-              num("V =", full - holeV, "cm³", 0, {
-                slips: [{ value: full + holeV, hint: "Der Würfel wird abgezogen, nicht addiert." }],
-              }),
-            ],
-            "Großes Volumen minus herausgeschnittenes Volumen.",
-            `${full} − ${holeV}.`,
-            `${full - holeV} cm³.`,
-            { a, b, h, hole },
-          );
-        const wall = 1;
-        const inner = (a - 2 * wall) * (b - 2 * wall) * (h - wall);
         return task(
-          level,
-          "",
-          `Ein oben offener Holzkasten ist außen ${a} cm lang, ${b} cm breit und ${h} cm hoch. Wände und Boden sind ${wall} cm dick. Wie groß ist der Innenraum? Wie viel cm³ Holz wurden verbaut?`,
-          [num("Innenraum =", inner, "cm³", 0), num("Holz =", full - inner, "cm³", 0)],
-          "Innen fehlt je eine Wanddicke auf beiden Seiten, in der Höhe nur der Boden.",
-          `(${a} − 2) · (${b} − 2) · (${h} − 1) = ${inner}; ${full} − ${inner}.`,
-          `${inner} cm³ Innenraum und ${full - inner} cm³ Holz.`,
-          { a, b, h },
+          `Aus einem Quader (${a} cm · ${b} cm · ${h} cm) wird ein Würfel mit ${hole} cm Kante herausgeschnitten. Wie groß ist das Restvolumen?`,
+          [
+            num("V =", full - holeV, "cm³", 0, {
+              slips: [
+                {
+                  value: full + holeV,
+                  hint: "Der Würfel wird abgezogen, nicht addiert.",
+                },
+              ],
+            }),
+          ],
+          "Großes Volumen minus herausgeschnittenes Volumen.",
+          `${full} − ${holeV}.`,
+          `${full - holeV} cm³.`,
+          { a, b, h, hole },
         );
       },
     },

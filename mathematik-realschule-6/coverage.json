@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-11-06",
+  "checked": "2026-12-30",
   "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/mathematik",
   "school_type": "realschule",
   "grade": 6,
@@ -35,7 +35,7 @@
         "rz-4-bruchteile"
       ],
       "status": "implemented",
-      "evidence": "rz-4-bruchteile: Das Labor part-whole wechselt zwischen bekanntem Ganzen und bekanntem Teil; die Generatoren bruchteil und ganzes rechnen beide Richtungen, auf Level 2 auch über den Rest."
+      "evidence": "The model switches between a known part and a known whole. Both directions appear in guided practice. Bonus tasks reconstruct the initial budget or the full path from the remainder."
     },
     {
       "lb": 1,
@@ -133,8 +133,8 @@
         "as-3-senkrechte-lot",
         "as-4-winkelhalbierende"
       ],
-      "status": "implemented",
-      "evidence": "as-3-senkrechte-lot und as-4-winkelhalbierende: Die Labore zeigen jede Konstruktion Schritt für Schritt, die Lektion verweist auf Euklid. Das Ausführen mit Zirkel und Lineal geschieht auf Papier; die App bewertet es nicht."
+      "status": "supported",
+      "evidence": "The two workshops demonstrate the compass arcs, intersections and final lines for all four constructions. Learners carry them out with a compass and straightedge on paper. The app cannot assess their manual work."
     },
     {
       "lb": 2,
@@ -316,7 +316,7 @@
         "dp-5-prozent-rechnen"
       ],
       "status": "implemented",
-      "evidence": "dp-4-prozent-begriffe ordnet die drei Größen in Sachtexten zu. dp-5-prozent-rechnen: Das Labor percent-calc zeigt den Dreisatz für alle drei Typen; die Generatoren prozentwert, grundwert und prozentsatz rechnen sie auf zwei Stufen."
+      "evidence": "The survey and the percentage model connect a part to its whole. Learners use the unit rate or an equation of ratios to obtain each of the three quantities. The first bonus alternates generators on repeated attempts."
     }
   ]
 }

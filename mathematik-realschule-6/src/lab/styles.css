@@ -1,0 +1,511 @@
+/* Model ink and contrast are independent of the surrounding paper. */
+.lab-svg {
+  --surface: #ffffff;
+  --elevated: #eef2f7;
+  --text: #0f172a;
+  --muted: #526071;
+  --line: #d9e0ea;
+  --brand: #2563eb;
+  --brand-text: #ffffff;
+  --success: #15803d;
+  --success-bg: #dcfce7;
+  --warning: #b45309;
+  --warning-bg: #fef3c7;
+  --danger: #b91c1c;
+  --zam: #6d4aff;
+  --accent: #2563eb;
+  --shadow: 0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px rgb(15 23 42 / 0.06);
+  /* lab drawing colours */
+  --lab-ink: #1e293b;
+  --lab-axis: #64748b;
+  --lab-grid: #e2e8f0;
+  --lab-plot-bg: #ffffff;
+  --lab-a: #2563eb;
+  --lab-b: #ea580c;
+  --lab-c: #9333ea;
+  --lab-ok: #16a34a;
+  --lab-bad: #dc2626;
+  --lab-curve: #2563eb;
+  --lab-curve-2: #ea580c;
+  --lab-fill-a: rgb(37 99 235 / 0.18);
+  --lab-fill-b: rgb(234 88 12 / 0.18);
+  --lab-fill-c: rgb(147 51 234 / 0.16);
+  --lab-fill-ok: rgb(22 163 74 / 0.2);
+  --lab-shape: #e2e8f0;
+  --lab-shape-2: #cbd5e1;
+  --lab-water: #60a5fa;
+  --lab-handle: #f59e0b;
+  --lab-ghost: #94a3b8;
+  background: #fff;
+  color: var(--text);
+  border-radius: 14px;
+  --lab-axis: #445369;
+  --lab-a: #143e8d;
+  --lab-b: #962f08;
+  --lab-c: #682596;
+  --lab-ok: #145c36;
+}
+.lab-text {
+  fill: var(--text);
+  font-size: 13px;
+  font-family: system-ui, sans-serif;
+}
+
+.lab-text-big {
+  fill: var(--text);
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.lab-text-muted {
+  fill: var(--muted);
+  font-size: 12px;
+  font-family: system-ui, sans-serif;
+}
+
+.lab-text-small {
+  fill: var(--muted);
+  font-size: 11px;
+  font-family: system-ui, sans-serif;
+}
+
+.lab-text-axis {
+  fill: var(--lab-axis);
+  font-size: 12px;
+  font-style: italic;
+  font-family: system-ui, sans-serif;
+}
+
+.lab-text-tick {
+  fill: var(--lab-axis);
+  font-size: 10px;
+  font-family: system-ui, sans-serif;
+}
+
+.lab-text-a {
+  fill: var(--lab-a);
+  font-weight: 700;
+}
+
+.lab-text-b {
+  fill: var(--lab-b);
+  font-weight: 700;
+}
+
+.lab-text-c {
+  fill: var(--lab-c);
+  font-weight: 700;
+}
+
+.lab-text-ok {
+  fill: var(--lab-ok);
+  font-weight: 700;
+}
+
+.lab-text-bad {
+  fill: var(--lab-bad);
+  font-weight: 700;
+}
+
+.lab-plot-bg {
+  fill: var(--lab-plot-bg);
+  stroke: var(--line);
+}
+
+.lab-grid {
+  stroke: var(--lab-grid);
+  stroke-width: 1;
+}
+
+.lab-axis {
+  stroke: var(--lab-axis);
+  fill: none;
+}
+
+.lab-arrowhead {
+  stroke: none;
+}
+
+.lab-axis.lab-arrowhead {
+  fill: var(--lab-axis);
+}
+
+.lab-ink {
+  fill: none;
+  stroke: var(--lab-ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.lab-thin {
+  fill: none;
+  stroke: var(--lab-axis);
+  stroke-width: 1.2;
+}
+
+.lab-dashed {
+  fill: none;
+  stroke: var(--lab-axis);
+  stroke-width: 1.4;
+  stroke-dasharray: 5 4;
+}
+
+.lab-ghost {
+  fill: none;
+  stroke: var(--lab-ghost);
+  stroke-width: 2;
+  stroke-dasharray: 6 5;
+}
+
+.lab-shape {
+  fill: var(--lab-shape);
+  stroke: var(--lab-ink);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.lab-shape-2 {
+  fill: var(--lab-shape-2);
+  stroke: var(--lab-ink);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+
+.lab-side-a,
+.lab-side-b,
+.lab-side-c {
+  fill: none;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+}
+
+.lab-side-a {
+  stroke: var(--lab-a);
+}
+
+.lab-side-b {
+  stroke: var(--lab-b);
+}
+
+.lab-side-c {
+  stroke: var(--lab-c);
+}
+
+.lab-fill-a {
+  fill: var(--lab-fill-a);
+  stroke: var(--lab-a);
+  stroke-width: 1.5;
+}
+
+.lab-fill-b {
+  fill: var(--lab-fill-b);
+  stroke: var(--lab-b);
+  stroke-width: 1.5;
+}
+
+.lab-fill-c {
+  fill: var(--lab-fill-c);
+  stroke: var(--lab-c);
+  stroke-width: 1.5;
+}
+
+.lab-fill-ok {
+  fill: var(--lab-fill-ok);
+  stroke: var(--lab-ok);
+  stroke-width: 1.5;
+}
+
+.lab-angle {
+  fill: none;
+  stroke: var(--lab-ink);
+  stroke-width: 1.4;
+}
+
+.lab-angle-ok {
+  fill: none;
+  stroke: var(--lab-ok);
+  stroke-width: 2.4;
+}
+
+.lab-dot-small {
+  fill: var(--lab-ink);
+}
+
+.lab-open {
+  fill: var(--lab-plot-bg);
+  stroke: var(--lab-ink);
+  stroke-width: 2;
+}
+
+.lab-curve {
+  fill: none;
+  stroke: var(--lab-curve);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.lab-curve-2 {
+  fill: none;
+  stroke: var(--lab-curve-2);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.lab-curve-ok {
+  fill: none;
+  stroke: var(--lab-ok);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.lab-point {
+  fill: var(--lab-ink);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.lab-point-ok {
+  fill: var(--lab-ok);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.lab-point-bad {
+  fill: var(--lab-bad);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.lab-point-a {
+  fill: var(--lab-a);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.lab-point-b {
+  fill: var(--lab-b);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.lab-target {
+  fill: none;
+  stroke: var(--lab-ok);
+  stroke-width: 2;
+  stroke-dasharray: 3 3;
+}
+
+.lab-water {
+  fill: var(--lab-water);
+  opacity: 0.75;
+}
+
+.lab-ok-stroke {
+  stroke: var(--lab-ok);
+}
+
+.lab-bad-stroke {
+  stroke: var(--lab-bad);
+}
+
+.lab-bar-a {
+  fill: var(--lab-a);
+}
+
+.lab-bar-b {
+  fill: var(--lab-b);
+}
+
+.lab-bar-c {
+  fill: var(--lab-c);
+}
+
+.lab-bar-ok {
+  fill: var(--lab-ok);
+}
+
+.lab-bar-bad {
+  fill: var(--lab-bad);
+}
+
+.lab-bar-ghost {
+  fill: var(--lab-shape-2);
+}
+
+.lab-emoji {
+  font-size: 15px;
+}
+
+.lab-handle,
+.lab-handle circle {
+  cursor: grab;
+  touch-action: none;
+  outline: none;
+}
+
+.lab-handle-hit {
+  fill: transparent;
+}
+
+.lab-handle-dot {
+  fill: var(--lab-handle);
+  stroke: var(--surface);
+  stroke-width: 2.5;
+  filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.35));
+  transition: r 0.1s;
+}
+
+.lab-handle:hover .lab-handle-dot,
+.lab-handle:focus-visible .lab-handle-dot {
+  r: 10px;
+}
+
+.lab-handle:focus-visible .lab-handle-hit {
+  stroke: var(--brand);
+  stroke-width: 2;
+  stroke-dasharray: 3 3;
+}
+.lab-sign {
+  fill: #dc2626;
+  stroke: #dc2626;
+  stroke-width: 6;
+  stroke-linejoin: round;
+}
+
+.lab-sign-inner {
+  fill: #ffffff;
+}
+
+.lab-sign-ramp {
+  fill: #0f172a;
+}
+
+.lab-sign-plate {
+  fill: #ffffff;
+  stroke: #0f172a;
+  stroke-width: 2;
+}
+
+.lab-sign-text {
+  fill: #0f172a;
+  font-size: 17px;
+  font-weight: 700;
+  font-family: system-ui, sans-serif;
+}
+
+.lab-fill-only {
+  fill: var(--lab-shape);
+  stroke: none;
+}
+
+.lab-sphere {
+  fill: var(--lab-fill-b);
+  stroke: var(--lab-b);
+  stroke-width: 2;
+}
+
+.lab-curve-c {
+  fill: none;
+  stroke: var(--lab-c);
+  stroke-width: 2.4;
+  stroke-dasharray: 7 4;
+}
+
+.lab-curve-dashed {
+  fill: none;
+  stroke: var(--lab-curve-2);
+  stroke-width: 3;
+  stroke-dasharray: 10 8;
+}
+
+.lab-handle-a .lab-handle-dot {
+  fill: var(--lab-a);
+}
+
+.lab-handle-b .lab-handle-dot {
+  fill: var(--lab-b);
+}
+
+.lab-side-ok {
+  fill: none;
+  stroke: var(--lab-ok);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.lab-fence {
+  fill: none;
+  stroke: var(--lab-b);
+  stroke-width: 4;
+  stroke-dasharray: 2 5;
+  stroke-linecap: round;
+}
+
+.lab-ball-red {
+  fill: #ef4444;
+  stroke: #991b1b;
+  stroke-width: 1.5;
+}
+
+.lab-ball-blue {
+  fill: #3b82f6;
+  stroke: #1e3a8a;
+  stroke-width: 1.5;
+}
+
+.lab-dot-tp {
+  fill: #dc2626;
+}
+
+.lab-dot-fn {
+  fill: none;
+  stroke: #dc2626;
+  stroke-width: 1.2;
+}
+
+.lab-dot-fp {
+  fill: #f59e0b;
+}
+
+.lab-dot-tn {
+  fill: var(--lab-shape-2);
+}
+
+.lab-cell {
+  fill: var(--lab-plot-bg);
+  stroke: var(--line);
+}
+
+.lab-cell-sum {
+  fill: var(--elevated);
+  stroke: var(--line);
+}
+
+.lab-fulcrum {
+  fill: var(--lab-b);
+  stroke: var(--lab-ink);
+  stroke-width: 1.2;
+}
+
+.lab-panel {
+  fill: var(--lab-plot-bg);
+  fill-opacity: 0.9;
+  stroke: var(--line);
+}
+
+/* A construction outline stays open in light and dark themes. */
+.lab-outline {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.lab-point-label {
+  paint-order: stroke fill;
+  stroke: white;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
