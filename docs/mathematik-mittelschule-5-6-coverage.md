@@ -121,6 +121,32 @@ changes how the Grade 5 lessons work, not what they teach:
   the solution names every answer, a second one that no task asks for something
   it has no field for.
 
+## Grade 6 harbour, version 0.1
+
+[First lesson in version 0.0](mathematik-mittelschule-6/before.jpg) · [First lesson in version 0.1](mathematik-mittelschule-6/after.jpg) · [Removing four cubes from a block](mathematik-mittelschule-6/volume.jpg)
+
+The live M6 page was checked again on 2026-12-29. Its title still identifies
+Mathematics in Grade 6 of the Mittelschule. The same normalisation as in
+`check-curriculum.mjs` found all 30 clauses in the new response. The repository
+retains the original snapshot, date and digest. The matrix now describes the
+specific evidence for 19 implemented clauses. The other 11 still include
+classroom work such as making models, drawing constructions and collecting
+data. The [package guide](../mathematik-mittelschule-6/README.md) lists the
+lesson counts and browser checks.
+
+Each of the 35 lessons has three illustrated states, a short explanation with a
+rule and a link to the original text, three workshop orders and a single row of
+tasks. Both generators appear in the guided row and in the two optional bonus
+problems. The tests in `tests/bonus.test.ts` extract quantities from the
+wording of the generated problems and independently calculate the answers.
+Learners can also explain an example in writing and add a model to their
+harbour atlas. The explanation and bonus are optional.
+
+Older lesson links retain their destination. The old counts, quick checks and
+workshop goals keep their meaning. A complete former second level earns the
+task credit, while a partial one can only receive bonus credit from new bonus
+work. The change leaves the Grade 6 cell and mapping proposal untouched.
+
 ## Existing histories
 
 The checked ZAM source is `zam-os/zam` at
@@ -141,8 +167,8 @@ similar content. There is no migration requiring approval.
 
 Each package ports the mathematics reference's checks for finite SVG readouts
 on sampled slider grids, concrete witnesses for all lab goals, no completed
-goal at the start, handle geometry and 80 generated tasks per lesson and version
-(Grade 5: with a tip and bonus; Grade 6: both levels).
+goal at the start, handle geometry and generated tasks in both versions
+(with a tip and bonus).
 Contract tests pin lesson ids and ULIDs, check both directions of curriculum
 coverage, and validate cell links, school bindings and prerequisite acyclicity.
 The cell validator additionally installs the cells using the CI-pinned

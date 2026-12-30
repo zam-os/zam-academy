@@ -14,35 +14,62 @@ lasting rule and one worked transfer question per lesson. Learner text is German
 | 6 | Daten | 3 |
 | 7 | Gleichungen und Formeln | 1 |
 
-Each lesson has a worked example, key rule, quick check, interactive SVG lab
-with three goals, and generated tasks at two levels. Three correct tasks per
-level are required in addition to the quick check and the three lab goals.
-Level 1 includes a hint; Level 2 applies the method in a different context.
+## Building the harbour in version 0.1
+
+Each of the seven districts belongs to one learning area. Ida and Deniz guide
+learners through five steps. Completing a lesson builds a house and adds a page
+to the harbour atlas.
+
+1. **Entdecken** changes a diagram twice. Tap the picture or use the button.
+2. **Verstehen** gives three short explanations and a rule. The original worked
+   example and formulas remain under „Alles noch einmal lesen“.
+3. **Werkstatt** sets three goals for the interactive model. Handles, arrow
+   keys, buttons and inputs offer different ways to change it. On narrow
+   screens, scroll the drawing horizontally to keep its labels readable.
+4. **Üben** starts with a quick check and three generated tasks with tips.
+   Two optional transfer problems offer help after an incorrect answer.
+5. **Zeigen** saves an optional explanation. Compare it with a sample, check
+   two criteria and optionally change the model on the atlas page.
+
+The three workshop goals, quick check and three guided tasks complete a lesson.
+The two bonus tasks add lights to the house. The writing step is voluntary.
 
 The [coverage matrix](coverage.json) maps 30 verbatim curriculum
 clauses. Rows marked `supported` identify activities that still require
-classroom work, including measuring, construction and presentation. The live
-page is preserved byte-for-byte in `tests/fixtures/curriculum.html`; its SHA-256
+classroom work, including measuring, construction and presentation. The 2026-11-11
+snapshot is preserved byte-for-byte in `tests/fixtures/curriculum.html`; its SHA-256
 and every clause are checked by `npm run check:curriculum`. The curriculum
 supplies no hour allocations. See the [curriculum and legacy audit](../docs/mathematik-mittelschule-5-6-coverage.md).
 
-The shell is adapted from Mathematics 5 Realschule, which follows the
-Mathematics 9 HTML lesson shell. Fraction and volume models in Grade 6 derive
-from Mathematics 6 Realschule. The curriculum selection and supplements are
-specific to the Mittelschule. Teacher videos are left for the separate video
-step required by the package standard.
+## Saved work
+
+The key `mathe_ms6_academy_progress_v1` stays in use. The loader maps old
+counts to solved places. All three former level 2 places still count towards
+the task requirement. New bonus work only fills the first two bonus places.
+Existing `#lesson=…&level=2` links open the lesson. Drafts, model settings
+and progress stay in the local browser profile. On a shared computer, use
+separate profiles or reset local progress before handing it over.
 
 ## Run and verify
 
 ```sh
 npm ci
 npm run dev                 # http://localhost:5229/mathematik-mittelschule-6/
-npm run typecheck
+npx tsc --noEmit
 npm test
+npm run build
 npm run check:curriculum
 npm run package:zip         # includes the production build
 npm run verify:release
+for part in studio positions lessons measure play drag; do
+  BROWSER_QA_PART=$part node scripts/verify-browser.mjs || exit 1
+done
 ```
+
+The browser checks use a fresh Chrome profile. Set `CHROME_BIN` for a
+different Chrome path. Use `BROWSER_QA_DIR` for screenshots and the report.
+The `play` run exercises each order and submits wrong and correct answers.
+The `drag` run uses mouse, emulated touch and keyboard input.
 
 The single-file production build is `dist/index.html`. The offline archive is
 `release/ZAM-Academy-Mathematik-6-Mittelschule-offline.zip`; extract it and open
@@ -61,8 +88,9 @@ ZAM source. Realschule and Gymnasium histories are not used as substitutes.
 At the Academy root, validate all cells with the CI-pinned core:
 
 ```sh
-ZAM_CORE=file:///path/to/zam-core/dist/index.js node scripts/validate-cells.mjs
-node --test scripts/build-catalog.test.mjs scripts/academy-registry.test.mjs
+ZAM_CORE=file:///path/to/zam-core/dist/index.js node scripts/validate-cells.mjs mathematik-mittelschule-6
+node --test scripts/*.test.mjs
+node scripts/package-version.mjs check origin/main
 ```
 
 The packages are registered for the existing Pages pipeline. Building them

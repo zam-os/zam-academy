@@ -90,26 +90,20 @@ const vergleichen = L(1, {
   exercises: [
     {
       id: "brueche",
-      make: (rng, level) => {
+      guided: (rng) => {
         const first = properFraction(rng, [2, 3, 4, 5, 6, 8]);
-        let a = first[0];
+        const a = first[0];
         const b = first[1];
         let [c0, d] = properFraction(rng, [3, 4, 5, 6, 8, 10]);
-        while (a * d === c0 * b)
-          [c0, d] = properFraction(rng, [3, 4, 5, 6, 8, 10]);
-        if (level === 2) {
-          a = -a;
-          c0 = -c0;
-        }
+        while (a * d === c0 * b) [c0, d] = properFraction(rng, [3, 4, 5, 6, 8, 10]);
+
         const options = ["<", ">", "="];
         const rel = RELATION(a * d, c0 * b);
         const show = (x: number, y: number) =>
           `${x < 0 ? "−" : ""}${frac(Math.abs(x), y)}`;
         const h = lcm(b, d);
         return task(
-          level,
           `Setze das richtige Zeichen: ${show(a, b)} ▢ ${show(c0, d)}.`,
-          `Am Morgen zeigt das Thermometer ${show(a, b)} °C, am Abend ${show(c0, d)} °C. Setze das Zeichen: Morgenwert ▢ Abendwert.`,
           [pick("Zeichen", options, options.indexOf(rel))],
           "Erweitere beide Brüche auf den Hauptnenner und vergleiche die Zähler.",
           `Hauptnenner ${h}: ${ratioRaw((a * h) / b, h)} und ${ratioRaw((c0 * h) / d, h)}.`,
@@ -120,34 +114,18 @@ const vergleichen = L(1, {
     },
     {
       id: "bruch-und-dezimal",
-      make: (rng, level) => {
+      guided: (rng) => {
         const [z, n] = properFraction(rng, [4, 5, 8, 10, 20]);
         let hundredths = rng.int(5, 95);
         while (hundredths * n === 100 * z) hundredths = rng.int(5, 95);
         const decimal = hundredths / 100;
         const bigger = z / n > decimal;
-        if (level === 1)
-          return task(
-            level,
-            `Welche Zahl ist größer: ${frac(z, n)} oder ${fmt(decimal)}?`,
-            "",
-            [pick("Größer ist", [`${z}/${n}`, fmt(decimal)], bigger ? 0 : 1)],
-            "Schreibe den Bruch als Dezimalzahl und vergleiche die Stellen.",
-            `${frac(z, n)} = ${fmt(z / n, 3)}.`,
-            `${bigger ? `${z}/${n}` : fmt(decimal)} ist größer.`,
-            { z, n, hundredths },
-          );
         return task(
-          level,
-          "",
-          `Saft A enthält ${frac(z, n)} Liter, Saft B enthält ${fmt(decimal)} Liter. Wie groß ist der Unterschied in Litern? Welcher Saft enthält mehr?`,
-          [
-            num("Unterschied =", Math.abs(z / n - decimal), "l", 3),
-            pick("Mehr enthält", ["Saft A", "Saft B"], bigger ? 0 : 1),
-          ],
-          "Beide Zahlen als Dezimalzahl schreiben, dann die größere minus die kleinere.",
-          `${frac(z, n)} = ${fmt(z / n, 3)}, Unterschied ${fmt(Math.abs(z / n - decimal), 3)}.`,
-          `${bigger ? "Saft A" : "Saft B"}, ${fmt(Math.abs(z / n - decimal), 3)} l mehr.`,
+          `Welche Zahl ist größer: ${frac(z, n)} oder ${fmt(decimal)}?`,
+          [pick("Größer ist", [`${z}/${n}`, fmt(decimal)], bigger ? 0 : 1)],
+          "Schreibe den Bruch als Dezimalzahl und vergleiche die Stellen.",
+          `${frac(z, n)} = ${fmt(z / n, 3)}.`,
+          `${bigger ? `${z}/${n}` : fmt(decimal)} ist größer.`,
           { z, n, hundredths },
         );
       },
@@ -181,8 +159,7 @@ const zahlengerade = L(2, {
       "Eine Einheit ist in 5 Teile geteilt. P liegt 3 Striche links von 0. Welche Zahl ist P?",
     options: ["−3/5", "3/5", "−5/3"],
     correctIndex: 0,
-    explanation:
-      "Ein Strich ist 1/5 wert; drei Striche links von 0 ergeben −3/5.",
+    explanation: "Ein Strich ist 1/5 wert; drei Striche links von 0 ergeben −3/5.",
   },
   lab: lab(
     "number-line",
@@ -220,70 +197,37 @@ const zahlengerade = L(2, {
   exercises: [
     {
       id: "ablesen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const parts = rng.pick([2, 4, 5, 10]);
-        const ticks = rng.int(1, 3 * parts) * rng.sign();
+        const drawn = rng.int(1, 3 * parts) * rng.sign();
+        const ticks = parts === 5 && drawn === -3 ? -4 : drawn;
         const value = ticks / parts;
-        if (level === 1)
-          return task(
-            level,
-            `Eine Einheit der Zahlengeraden ist in ${parts} Teile geteilt. P liegt ${Math.abs(ticks)} Striche ${ticks < 0 ? "links" : "rechts"} von 0. Welche Zahl ist P?`,
-            "",
-            [num("P =", value, "", 2)],
-            "Wert eines Strichs mal Anzahl der Striche; links von 0 ist die Zahl negativ.",
-            `Ein Strich ist ${frac(1, parts)} wert.`,
-            `P = ${fmt(value)}.`,
-            { parts, ticks },
-          );
-        const a = ticks / parts;
-        const distance = rng.int(1, 4);
-        const b = a + distance;
         return task(
-          level,
-          "",
-          `Auf einer Zahlengeraden sind A = ${fmt(a)} und B = ${fmt(b)} eingetragen. Welche Zahl liegt genau in der Mitte zwischen A und B?`,
-          [num("Mitte =", (a + b) / 2, "", 3)],
-          "Halbiere den Abstand und gehe von der kleineren Zahl aus so weit nach rechts.",
-          `Abstand ${distance}, die Hälfte ${fmt(distance / 2)}.`,
-          `${fmt((a + b) / 2, 3)}.`,
-          { a, b },
+          `Eine Einheit der Zahlengeraden ist in ${parts} Teile geteilt. P liegt ${Math.abs(ticks)} Striche ${ticks < 0 ? "links" : "rechts"} von 0. Welche Zahl ist P?`,
+          [num("P =", value, "", 2)],
+          "Wert eines Strichs mal Anzahl der Striche; links von 0 ist die Zahl negativ.",
+          `Ein Strich ist ${frac(1, parts)} wert.`,
+          `P = ${fmt(value)}.`,
+          { parts, ticks },
         );
       },
     },
     {
       id: "skalierung",
-      make: (rng, level) => {
+      guided: (rng) => {
         const options = ["2 Teile", "4 Teile", "5 Teile", "10 Teile"];
         const idx = rng.int(1, 3);
         const d = [2, 4, 5, 10][idx];
         let z = rng.int(1, d - 1);
         while (gcd(z, d) !== 1) z = rng.int(1, d - 1);
         const other = idx === 1 ? "0,5" : idx === 2 ? "0,4" : "0,7";
-        if (level === 1)
-          return task(
-            level,
-            `Du möchtest −${frac(z, d)} und ${other} eintragen. Welche Einteilung einer Einheit ist am besten geeignet?`,
-            "",
-            [pick("Einteilung", options, idx)],
-            "Schreibe beide Zahlen als Bruch mit gleichem Nenner.",
-            `${other} und −${frac(z, d)} lassen sich mit dem Nenner ${d} schreiben.`,
-            `${options[idx]}.`,
-            { d, z },
-          );
-        const length = rng.pick([2, 3, 4]);
-        const unit = rng.pick([2, 4, 5]);
         return task(
-          level,
-          "",
-          `Deine Zahlengerade soll von 0 bis ${length} reichen und jede Einheit in ${d} Teile teilen. Eine Einheit soll ${unit} cm lang sein. Wie lang ist ein Strichabstand in cm, und wie viele Strichabstände liegen zwischen 0 und ${length}?`,
-          [
-            num("Abstand =", unit / d, "cm", 2),
-            num("Strichabstände =", length * d, "", 0),
-          ],
-          "Einheitslänge durch Teile je Einheit; Einheiten mal Teile.",
-          `${unit} : ${d} = ${fmt(unit / d)} und ${length} · ${d} = ${length * d}.`,
-          `${fmt(unit / d)} cm, ${length * d} Abstände.`,
-          { d, length, unit },
+          `Du möchtest −${frac(z, d)} und ${other} eintragen. Welche Einteilung einer Einheit ist am besten geeignet?`,
+          [pick("Einteilung", options, idx)],
+          "Schreibe beide Zahlen als Bruch mit gleichem Nenner.",
+          `${other} und −${frac(z, d)} lassen sich mit dem Nenner ${d} schreiben.`,
+          `${options[idx]}.`,
+          { d, z },
         );
       },
     },
