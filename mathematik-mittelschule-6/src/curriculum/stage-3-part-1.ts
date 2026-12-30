@@ -53,9 +53,7 @@ const vierecke = L(1, {
     [
       o("name", "Name", (v) => quadrilateral(v.w, v.h, v.s, v.t).name),
       o("eigenschaft", "Parallele Seitenpaare", (v) =>
-        Math.min(v.t, Math.floor((v.w - 1) / 2)) > 0
-          ? "ein Paar"
-          : "zwei Paare",
+        Math.min(v.t, Math.floor((v.w - 1) / 2)) > 0 ? "ein Paar" : "zwei Paare",
       ),
     ],
     [
@@ -67,8 +65,7 @@ const vierecke = L(1, {
       {
         id: "parallelogramm",
         text: "Schiebe die obere Seite, sodass ein Parallelogramm entsteht.",
-        check: (v) =>
-          quadrilateral(v.w, v.h, v.s, v.t).name === "Parallelogramm",
+        check: (v) => quadrilateral(v.w, v.h, v.s, v.t).name === "Parallelogramm",
       },
       {
         id: "raute",
@@ -80,13 +77,10 @@ const vierecke = L(1, {
   exercises: [
     {
       id: "eigenschaft-name",
-      make: (rng, level) => {
+      guided: (rng) => {
         const items = [
           ["vier rechte Winkel und vier gleich lange Seiten", "Quadrat"],
-          [
-            "vier rechte Winkel, aber nicht vier gleich lange Seiten",
-            "Rechteck",
-          ],
+          ["vier rechte Winkel, aber nicht vier gleich lange Seiten", "Rechteck"],
           ["vier gleich lange Seiten, aber keine rechten Winkel", "Raute"],
           [
             "zwei Paare paralleler Seiten, aber keine rechten Winkel und nicht vier gleich lange Seiten",
@@ -103,12 +97,10 @@ const vierecke = L(1, {
           .shuffle(items.map(([, n]) => n).filter((n) => n !== name))
           .slice(0, 2);
         return task(
-          level,
           `Wie heißt ein Viereck am genauesten, das ${text} hat?`,
-          `Du spannst am Geobrett ein Viereck mit dieser Eigenschaft: ${text}. Welcher Name passt am genauesten?`,
           [pick("Name:", [name, ...others], 0)],
           "Prüfe Seiten, Parallelen und Winkel.",
-          `Das beschreibt genau die Eigenschaften dieser Figur.`,
+          `„${name}“ passt zu diesen Merkmalen: ${text}.`,
           `Die Figur heißt ${name}.`,
           {},
         );
@@ -116,51 +108,37 @@ const vierecke = L(1, {
     },
     {
       id: "wahr-falsch",
-      make: (rng, level) => {
+      guided: (rng) => {
         const items = [
-          ["Jedes Quadrat ist ein Rechteck.", true],
-          ["Jedes Rechteck ist ein Parallelogramm.", true],
-          ["Jedes Quadrat ist eine Raute.", true],
-          ["Jedes Parallelogramm ist ein Trapez.", true],
-          ["Jedes Rechteck ist ein Quadrat.", false],
-          ["Jede Raute ist ein Quadrat.", false],
-          ["Jedes Parallelogramm ist ein Rechteck.", false],
-        ] as const;
-        const [claim, truth] = rng.pick(items);
-        const w = rng.int(3, 8),
-          h = rng.int(1, 5);
-        const name = quadrilateral(w, h, 0, 0).name;
-        if (level === 1)
-          return task(
-            level,
-            `Stimmt die Aussage? ${claim}`,
-            "",
-            [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
-            "Überlege, welche Eigenschaften die erste Figur immer hat.",
-            truth
-              ? "Die erste Figur hat alle Eigenschaften der zweiten."
-              : "Die erste Figur muss nicht alle Eigenschaften der zweiten haben.",
-            truth ? "Wahr." : "Falsch.",
-            {},
-          );
-        return task(
-          level,
-          "",
-          `Du faltest ein Papier zu einer Figur mit vier rechten Winkeln. Sie ist ${w} cm breit und ${h} cm hoch. Wie heißt sie am genauesten, und wie viele rechte Winkel hat sie?`,
           [
-            pick(
-              "Name:",
-              ["Quadrat", "Rechteck", "Raute"],
-              name === "Quadrat" ? 0 : 1,
-            ),
-            num("Rechte Winkel:", 4, "", 0),
+            "Jedes Rechteck ist ein Parallelogramm.",
+            true,
+            "Die gegenüberliegenden Seiten eines Rechtecks sind paarweise parallel.",
           ],
-          "Sind alle Seiten gleich lang?",
-          w === h
-            ? "Beide Seiten sind gleich lang."
-            : "Die Seiten sind verschieden lang.",
-          `Es ist ein ${name} mit 4 rechten Winkeln.`,
-          { w, h },
+          [
+            "Jedes Quadrat ist eine Raute.",
+            true,
+            "Alle vier Seiten eines Quadrats sind gleich lang. Das genügt für eine Raute.",
+          ],
+          [
+            "Jedes Parallelogramm ist ein Trapez.",
+            true,
+            "Für ein Trapez reicht hier mindestens ein Paar paralleler Seiten. Ein Parallelogramm hat sogar zwei.",
+          ],
+          [
+            "Jedes Parallelogramm ist ein Rechteck.",
+            false,
+            "Ein Parallelogramm kann schiefe Winkel haben. Ein Rechteck braucht vier rechte Winkel.",
+          ],
+        ] as const;
+        const [claim, truth, reason] = rng.pick(items);
+        return task(
+          `Stimmt die Aussage? ${claim}`,
+          [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
+          "Prüfe, welche Seiten und Winkel die zweite Figur braucht.",
+          reason,
+          truth ? "Wahr." : "Falsch.",
+          {},
         );
       },
     },
@@ -191,18 +169,11 @@ const kreis = L(2, {
     "circle-ms",
     "Kreis untersuchen",
     "Ziehe den Radius und den Punkt P. Prüfe, ob P innerhalb, auf oder außerhalb der Kreislinie liegt.",
-    [
-      r("r", "Radius", 1, 5, 2, 1, "cm"),
-      r("p", "Abstand von P", 0, 6, 1, 0.5, "cm"),
-    ],
+    [r("r", "Radius", 1, 5, 2, 1, "cm"), r("p", "Abstand von P", 0, 6, 1, 0.5, "cm")],
     [
       o("d", "Durchmesser", (v) => 2 * v.r, "cm"),
       o("lage", "P liegt", (v) =>
-        v.p < v.r
-          ? "innerhalb"
-          : v.p > v.r
-            ? "außerhalb"
-            : "auf der Kreislinie",
+        v.p < v.r ? "innerhalb" : v.p > v.r ? "außerhalb" : "auf der Kreislinie",
       ),
     ],
     [
@@ -226,17 +197,13 @@ const kreis = L(2, {
   exercises: [
     {
       id: "radius-durchmesser",
-      make: (rng, level) => {
-        const radius = rng.int(2, level === 1 ? 12 : 40);
+      guided: (rng) => {
+        const radius = rng.pick([2, 3, 4, 6, 7, 8, 9, 10, 11, 12]);
         const askD = rng.int(0, 1) === 0;
         return task(
-          level,
           askD
             ? `Ein Kreis hat den Radius ${radius} cm. Wie groß ist sein Durchmesser?`
             : `Ein Kreis hat den Durchmesser ${2 * radius} cm. Wie groß ist sein Radius?`,
-          askD
-            ? `Eine Tischplatte soll ${radius} cm vom Mittelpunkt bis zum Rand messen. Wie breit ist die Platte an der breitesten Stelle?`
-            : `Ein rundes Becken ist an der breitesten Stelle ${2 * radius} cm breit. Wie weit ist es vom Mittelpunkt bis zum Rand?`,
           [
             num(askD ? "d =" : "r =", askD ? 2 * radius : radius, "cm", 0, {
               slips: [
@@ -256,14 +223,12 @@ const kreis = L(2, {
     },
     {
       id: "punktlage",
-      make: (rng, level) => {
+      guided: (rng) => {
         const radius = rng.int(2, 9),
           outside = rng.pick([true, false]),
           distance = radius + (outside ? 1 : -1);
         return task(
-          level,
           `Ein Punkt hat vom Mittelpunkt den Abstand ${distance} cm. Der Kreis hat den Radius ${radius} cm. Wo liegt der Punkt?`,
-          `Eine kreisrunde Scheibe hat den Durchmesser ${2 * radius} cm. Eine Markierung liegt ${distance} cm vom Mittelpunkt entfernt. Liegt die Markierung innerhalb oder außerhalb der Scheibe?`,
           [
             pick(
               "Lage:",
@@ -333,25 +298,21 @@ const koordinaten = L(3, {
       {
         id: "quadrat",
         text: "Forme ein Quadrat mit der Seitenlänge 4.",
-        check: (v) =>
-          Math.abs(v.bx - v.ax) === 4 && Math.abs(v.by - v.ay) === 4,
+        check: (v) => Math.abs(v.bx - v.ax) === 4 && Math.abs(v.by - v.ay) === 4,
       },
     ],
   ),
   exercises: [
     {
       id: "koordinaten-lesen",
-      make: (rng, level) => {
-        const x = level === 1 ? rng.int(1, 9) : rng.sign() * rng.int(1, 9);
-        const y = level === 1 ? rng.int(1, 9) : rng.sign() * rng.int(1, 9);
+      guided: (rng) => {
+        const x = rng.sign() * rng.int(1, 9);
+        const y = rng.sign() * rng.int(1, 9);
         const sideX = x < 0 ? "links" : "rechts";
         const sideY = y < 0 ? "unten" : "oben";
-        const steps = (count: number) =>
-          `${count} ${count === 1 ? "Feld" : "Felder"}`;
+
         return task(
-          level,
           `Vom Ursprung gehst du ${Math.abs(x)} ${Math.abs(x) === 1 ? "Einheit" : "Einheiten"} nach ${sideX} und ${Math.abs(y)} nach ${sideY}. Gib die Koordinaten an.`,
-          `Ein Schatz liegt ${steps(Math.abs(y))} ${sideY === "oben" ? "nördlich" : "südlich"} und ${steps(Math.abs(x))} ${sideX === "rechts" ? "östlich" : "westlich"} vom Ursprung. Rechts ist Osten, oben Norden. Gib die Koordinaten an.`,
           [
             num("x =", x, "", 0, {
               slips:
@@ -375,19 +336,13 @@ const koordinaten = L(3, {
     },
     {
       id: "vierter-punkt",
-      make: (rng, level) => {
-        const ax = rng.int(-4, 2),
-          ay = rng.int(-4, 2);
-        const w = rng.int(2, 4),
-          h = rng.int(2, 3);
-        if (level === 1) {
+      guided: (rng) => {
+        {
           const n = rng.int(1, 8),
             m = rng.int(1, 8),
             k = rng.int(2, 6);
           return task(
-            level,
             `Die Punkte A(${n}|${m}) und B(${n + k}|${m}) liegen auf einer waagrechten Linie. Wie lang ist die Strecke [AB]?`,
-            "",
             [num("Länge:", k, "LE", 0)],
             "Gleiche y-Koordinate: Abstand der x-Werte",
             `${n + k} − ${n} = ${k}.`,
@@ -395,16 +350,6 @@ const koordinaten = L(3, {
             { n, m, k },
           );
         }
-        return task(
-          level,
-          "",
-          `A(${n0(ax)}|${n0(ay)}), B(${n0(ax + w)}|${n0(ay)}) und C(${n0(ax + w)}|${n0(ay + h)}) sind Ecken eines Rechtecks. Welche Koordinaten hat die vierte Ecke D?`,
-          [num("x =", ax, "", 0), num("y =", ay + h, "", 0)],
-          "D liegt über A und auf gleicher Höhe wie C.",
-          `D hat das x von A und das y von C.`,
-          `D(${n0(ax)}|${n0(ay + h)})`,
-          { ax, ay, w, h },
-        );
       },
     },
   ],
@@ -479,7 +424,7 @@ const koerper = L(4, {
   exercises: [
     {
       id: "zaehlen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const body = rng.pick(SOLIDS.slice(0, 4));
         const pickProp = rng.pick(["Ecken", "Kanten", "Flächen"] as const);
         const value =
@@ -488,36 +433,19 @@ const koerper = L(4, {
             : pickProp === "Kanten"
               ? body.kanten
               : body.flaechen;
-        if (level === 1)
-          return task(
-            level,
-            `Wie viele ${pickProp} hat dieser Körper: ${body.name}?`,
-            "",
-            [num(`${pickProp}:`, value, "", 0)],
-            "Stelle dir den Körper vor und zähle systematisch.",
-            `${body.name}: ${body.ecken} Ecken, ${body.kanten} Kanten, ${body.flaechen} Flächen.`,
-            `${value} ${pickProp}`,
-            {},
-          );
-        const count = rng.int(2, 6);
         return task(
-          level,
-          "",
-          `Du baust ${count} Modelle dieses Körpers aus Trinkhalmen und Knetkugeln: ${body.name}. Jede Kante ist ein Halm, jede Ecke eine Kugel. Wie viele Halme und wie viele Kugeln brauchst du?`,
-          [
-            num("Halme:", count * body.kanten, "", 0),
-            num("Kugeln:", count * body.ecken, "", 0),
-          ],
-          "Kanten und Ecken eines Modells mal Anzahl der Modelle.",
-          `${count} · ${body.kanten} Halme und ${count} · ${body.ecken} Kugeln.`,
-          `${count * body.kanten} Halme, ${count * body.ecken} Kugeln`,
-          { count },
+          `Wie viele ${pickProp} hat dieser Körper: ${body.name}?`,
+          [num(`${pickProp}:`, value, "", 0)],
+          "Stelle dir den Körper vor und zähle systematisch.",
+          `${body.name}: ${body.ecken} Ecken, ${body.kanten} Kanten, ${body.flaechen} Flächen.`,
+          `${value} ${pickProp}`,
+          {},
         );
       },
     },
     {
       id: "erkennen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const body = rng.pick(SOLIDS);
         const others = rng
           .shuffle(
@@ -528,33 +456,12 @@ const koerper = L(4, {
             ),
           )
           .slice(0, 2);
-        const objects: Array<[string, string]> = [
-          ["eine Konservendose", "Zylinder"],
-          ["eine Eiswaffel", "Kegel"],
-          ["ein Fußball", "Kugel"],
-          ["eine Milchtüte", "Quader"],
-          ["ein Spielwürfel", "Würfel"],
-          ["ein Zelt mit dreieckigem Eingang", "Prisma (dreiseitig)"],
-        ];
-        const [thing, shape] = rng.pick(objects);
-        const options = [
-          shape,
-          ...rng
-            .shuffle(SOLIDS.map((s) => s.name).filter((n) => n !== shape))
-            .slice(0, 2),
-        ];
         return task(
-          level,
           `Welcher Körper hat ${body.ecken} ${body.ecken === 1 ? "Ecke" : "Ecken"}, ${body.kanten} ${body.kanten === 1 ? "Kante" : "Kanten"} und ${body.flaechen} ${body.flaechen === 1 ? "Fläche" : "Flächen"}? Seine Begrenzung: ${body.form}.`,
-          `Welche Körperform passt am genauesten zu diesem Gegenstand: ${thing}?`,
-          [
-            level === 1
-              ? pick("Körper:", [body.name, ...others.map((s) => s.name)], 0)
-              : pick("Körper:", options, 0),
-          ],
+          [pick("Körper:", [body.name, ...others.map((s) => s.name)], 0)],
           "Schau auf die Form der Flächen.",
-          level === 1 ? body.form : `${thing} hat die Form: ${shape}.`,
-          level === 1 ? `Das ist: ${body.name}.` : `Es ist: ${shape}.`,
+          body.form,
+          `Das ist: ${body.name}.`,
           {},
         );
       },
@@ -614,28 +521,25 @@ const netze = L(5, {
       },
       {
         id: "draht",
-        text: "Finde einen Quader mit drei verschiedenen Kantenlängen und 48 cm Kantenlänge insgesamt.",
+        text: "Drei verschiedene Kantenmaße, zusammen 48 cm Draht.",
         check: (v) =>
-          4 * (v.a + v.b + v.c) === 48 &&
-          v.a !== v.b &&
-          v.b !== v.c &&
-          v.a !== v.c,
+          4 * (v.a + v.b + v.c) === 48 && v.a !== v.b && v.b !== v.c && v.a !== v.c,
       },
     ],
   ),
   exercises: [
     {
       id: "kantenlaenge",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 9),
           b = rng.int(2, 9),
           d = rng.int(2, 9);
-        const cube = level === 1;
+        const cube = rng.int(0, 1) === 1;
         const value = cube ? 12 * a : 4 * (a + b + d);
         return task(
-          level,
-          `Ein Würfel hat die Kantenlänge ${a} cm. Wie lang sind alle seine Kanten zusammen?`,
-          `Für ein Kantenmodell eines Quaders mit den Maßen ${a} cm, ${b} cm und ${d} cm wird Draht gebraucht. Wie viel Draht ist das mindestens?`,
+          cube
+            ? `Ein Würfel hat die Kantenlänge ${a} cm. Wie lang sind alle seine Kanten zusammen?`
+            : `Ein Quader ist ${a} cm lang, ${b} cm breit und ${d} cm hoch. Wie viel Draht brauchst du insgesamt für seine Kanten?`,
           [
             num("Länge:", value, "cm", 0, {
               slips: [
@@ -649,9 +553,7 @@ const netze = L(5, {
             }),
           ],
           cube ? "Gesamtlänge = 12 · Kante" : "Gesamtlänge = 4 · (a + b + c)",
-          cube
-            ? `12 · ${a} cm.`
-            : `4 · (${a} + ${b} + ${d}) cm = 4 · ${a + b + d} cm.`,
+          cube ? `12 · ${a} cm.` : `4 · (${a} + ${b} + ${d}) cm = 4 · ${a + b + d} cm.`,
           `Zusammen ${value} cm`,
           { a, b, d },
         );
@@ -659,25 +561,18 @@ const netze = L(5, {
     },
     {
       id: "netzmasse",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 8),
           b = rng.int(2, 8),
           d = rng.int(1, 5);
         const width = 2 * (a + d);
-        const height = b + 2 * d;
+
         return task(
-          level,
           `Ein Quader hat die Kanten a = ${a} cm, b = ${b} cm und c = ${d} cm. Wie breit ist der Streifen aus vier Rechtecken in seinem Netz? Rechne 2 · (a + c).`,
-          `Du willst eine Schachtel mit den Maßen ${a} cm, ${b} cm (Höhe) und ${d} cm (Tiefe) falten. Wie breit und wie hoch muss das rechteckige Blatt für das Netz mindestens sein?`,
-          [
-            num("Breite:", width, "cm", 0),
-            ...(level === 2 ? [num("Höhe:", height, "cm", 0)] : []),
-          ],
+          [num("Breite:", width, "cm", 0)],
           "Breite 2 · (a + c), Höhe b + 2 · c",
-          `Breite: 2 · (${a} + ${d}) = ${width}.${level === 2 ? ` Höhe: ${b} + 2 · ${d} = ${height}.` : ""}`,
-          level === 1
-            ? `${width} cm`
-            : `${width} cm breit und ${height} cm hoch`,
+          `Breite: 2 · (${a} + ${d}) = ${width}.`,
+          `${width} cm`,
           { a, b, d },
         );
       },
@@ -704,8 +599,7 @@ const schraegbild = L(6, {
       "Ein Quader ist 6 cm tief. Wie lang zeichnest du die Tiefe im Schrägbild?",
     options: ["3 cm", "6 cm", "12 cm"],
     correctIndex: 0,
-    explanation:
-      "Kanten nach hinten werden im Schrägbild halb so lang gezeichnet.",
+    explanation: "Kanten nach hinten werden im Schrägbild halb so lang gezeichnet.",
   },
   lab: lab(
     "oblique",
@@ -742,76 +636,44 @@ const schraegbild = L(6, {
   exercises: [
     {
       id: "tiefe",
-      make: (rng, level) => {
-        const c2 = rng.int(1, 8);
+      guided: (rng) => {
+        const c2 = rng.pick([1, 2, 4, 5, 6, 7, 8]);
         const c1 = 2 * c2;
-        if (level === 1)
-          return task(
-            level,
-            `Ein Quader ist ${c1} cm tief. Wie lang zeichnest du die schräge Kante im Schrägbild?`,
-            "",
-            [
-              num("Länge:", c2, "cm", 0, {
-                slips: [
-                  {
-                    value: c1,
-                    hint: "Das ist die wahre Tiefe. Im Bild wird sie halb so lang.",
-                  },
-                ],
-              }),
-            ],
-            "Gezeichnete Tiefe = Tiefe : 2",
-            `${c1} cm : 2.`,
-            `${c2} cm`,
-            { c1 },
-          );
         return task(
-          level,
-          "",
-          `Im Schrägbild eines Quaders ist die schräge Kante ${c2} cm lang. Wie tief ist der Quader in Wirklichkeit? Und unter welchem Winkel ist die Kante gezeichnet?`,
-          [num("Tiefe:", c1, "cm", 0), num("Winkel:", 45, "°", 0)],
-          "Umgekehrt: Du verdoppelst.",
-          `${c2} cm · 2 = ${c1} cm.`,
-          `${c1} cm tief, 45°`,
-          { c2 },
+          `Ein Quader ist ${c1} cm tief. Wie lang zeichnest du die schräge Kante im Schrägbild?`,
+          [
+            num("Länge:", c2, "cm", 0, {
+              slips: [
+                {
+                  value: c1,
+                  hint: "Das ist die wahre Tiefe. Im Bild wird sie halb so lang.",
+                },
+              ],
+            }),
+          ],
+          "Gezeichnete Tiefe = Tiefe : 2",
+          `${c1} cm : 2.`,
+          `${c2} cm`,
+          { c1 },
         );
       },
     },
     {
       id: "kanten-im-bild",
-      make: (rng, level) => {
-        const a = rng.int(2, 9),
-          b = rng.int(2, 9),
-          d = rng.int(1, 8) * 2;
+      guided: (rng) => {
         const items = [
           ["verdeckte Kanten", 3],
           ["sichtbare Kanten", 9],
           ["Kanten insgesamt", 12],
         ] as const;
         const [word, count] = rng.pick(items);
-        if (level === 1)
-          return task(
-            level,
-            `Wie viele ${word} hat das Schrägbild eines Quaders, wenn du ihn von vorn oben ansiehst?`,
-            "",
-            [num("Kanten:", count, "", 0)],
-            "Ein Quader hat 12 Kanten, 3 davon sind verdeckt.",
-            "3 verdeckt + 9 sichtbar = 12.",
-            `${count} Kanten`,
-            {},
-          );
         return task(
-          level,
-          "",
-          `Du zeichnest einen Quader mit Breite ${a} cm, Höhe ${b} cm und Tiefe ${d} cm als Schrägbild. Wie lang wird im Bild jede der vier schrägen Kanten, und wie lang sind diese vier zusammen?`,
-          [
-            num("Eine Kante:", d / 2, "cm", 0),
-            num("Alle vier:", 4 * (d / 2), "cm", 0),
-          ],
-          "Jede schräge Kante ist halb so lang wie die Tiefe.",
-          `${d} cm : 2 = ${d / 2} cm, und 4 · ${d / 2} cm = ${4 * (d / 2)} cm.`,
-          `${d / 2} cm je Kante, zusammen ${4 * (d / 2)} cm`,
-          { a, b, d },
+          `Wie viele ${word} hat das Schrägbild eines Quaders, wenn du ihn von vorn oben ansiehst?`,
+          [num("Kanten:", count, "", 0)],
+          "Zähle die Kanten der Vorderseite und prüfe, welche nach hinten führen.",
+          "3 verdeckt + 9 sichtbar = 12.",
+          `${count} Kanten`,
+          {},
         );
       },
     },
@@ -887,69 +749,37 @@ const kopfgeometrie = L(7, {
   exercises: [
     {
       id: "spielwuerfel",
-      make: (rng, level) => {
-        const top = rng.int(1, 6);
-        const tosses = rng.int(2, 5);
+      guided: (rng) => {
+        const top = rng.pick([1, 3, 4, 5, 6]);
+
         const shown = `${top} ${top === 1 ? "Auge" : "Augen"}`;
-        if (level === 1)
-          return task(
-            level,
-            `Ein Spielwürfel zeigt oben ${shown}. Wie viele Augen sind unten?`,
-            "",
-            [num("Augen:", 7 - top, "", 0)],
-            "Gegenüberliegende Seiten ergeben 7.",
-            `7 − ${top} = ${7 - top}.`,
-            7 - top === 1
-              ? "Unten ist 1 Auge."
-              : `Unten sind ${7 - top} Augen.`,
-            { top },
-          );
-        const hidden = 21 - top;
         return task(
-          level,
-          "",
-          `Du kippst einen Spielwürfel ${tosses}-mal und er zeigt am Ende oben ${shown}. Wie viele Augen zeigen dann alle anderen fünf Seiten zusammen? Alle Seiten zusammen haben 21 Augen.`,
-          [num("Augen:", hidden, "", 0)],
-          "1 + 2 + 3 + 4 + 5 + 6 = 21",
-          `21 − ${top} = ${hidden}. Das Kippen ändert daran nichts.`,
-          `${hidden} Augen`,
-          { top, tosses },
+          `Ein Spielwürfel zeigt oben ${shown}. Wie viele Augen sind unten?`,
+          [num("Augen:", 7 - top, "", 0)],
+          "Gegenüberliegende Seiten ergeben 7.",
+          `7 − ${top} = ${7 - top}.`,
+          7 - top === 1 ? "Unten ist 1 Auge." : `Unten sind ${7 - top} Augen.`,
+          { top },
         );
       },
     },
     {
       id: "netz-oder-nicht",
-      make: (rng, level) => {
+      guided: (rng) => {
         const index = rng.int(0, NET_PATTERNS.length - 1);
         const pattern = NET_PATTERNS[index];
         const isNet = oppositeFace(pattern, 1) !== null;
-        if (level === 1)
-          return task(
-            level,
-            `Stelle dir das Muster „${pattern.name}“ aus sechs Quadraten vor. Du findest es im Labor dieser Lektion. Ergibt es einen Würfel?`,
-            "",
-            [pick("Antwort:", ["ja", "nein"], isNet ? 0 : 1)],
-            "Kein 2-mal-2-Block und keine Reihe aus 5 oder mehr.",
-            isNet
-              ? "Es gibt weder einen Viererblock noch eine zu lange Reihe."
-              : "Es gibt einen Viererblock oder eine zu lange Reihe.",
-            isNet
-              ? "Ja, das Muster ergibt einen Würfel."
-              : "Nein, es ergibt keinen Würfel.",
-            { index },
-          );
-        const face = rng.int(1, 6);
-        const cross = NET_PATTERNS[0];
-        const other = oppositeFace(cross, face)!;
         return task(
-          level,
-          "",
-          `Im Kreuz stehen die Flächen 2, 3, 4 und 5 in einer Reihe, die 1 über der 3 und die 6 unter der 3. Du faltest den Würfel im Kopf. Welche Fläche liegt der ${face} gegenüber?`,
-          [num("Fläche:", other, "", 0)],
-          "In der Reihe liegt zwischen Gegenüberliegenden genau eine Fläche.",
-          `Die Paare sind 1 und 6, 2 und 4, 3 und 5.`,
-          `Gegenüber liegt die ${other}.`,
-          { face },
+          `Lässt sich „${pattern.name}“ zum Würfel falten?`,
+          [pick("Antwort:", ["ja", "nein"], isNet ? 0 : 1)],
+          "Kein 2-mal-2-Block und keine Reihe aus 5 oder mehr.",
+          isNet
+            ? "Es gibt weder einen Viererblock noch eine zu lange Reihe."
+            : "Es gibt einen Viererblock oder eine zu lange Reihe.",
+          isNet
+            ? "Ja, das Muster ergibt einen Würfel."
+            : "Nein, es ergibt keinen Würfel.",
+          { index },
         );
       },
     },

@@ -1,14 +1,5 @@
 import { fmt } from "../exercises/format";
-import {
-  handle,
-  line,
-  open,
-  polygon,
-  rect,
-  text,
-  type LabView,
-  type Pt,
-} from "./svg";
+import { handle, line, open, polygon, rect, text, type LabView, type Pt } from "./svg";
 import { rail, railHandle, title } from "./view-helpers";
 
 /** Oblique drawing (Schrägbild): depth at 45° and half length. */
@@ -53,7 +44,7 @@ const unitCubes: LabView = {
     let out =
       open("Quader, schichtweise mit Einheitswürfeln gefüllt") +
       title(
-        `${v.a} · ${v.b} = ${v.a * v.b} Würfel je Schicht, ${v.l} von ${v.c} Schichten`,
+        `${v.a} · ${v.b} = ${v.a * v.b} Würfel je Schicht, ${Math.min(v.l, v.c)} von ${v.c} Schichten`,
       );
     out += cuboidFaces(0, 0, 0, v.a, v.b, v.c, u, ox, oy, "lab-ghost-fill");
     const layers = Math.min(v.l, v.c);
@@ -149,11 +140,7 @@ const volumeBox: LabView = {
     w: {
       y: "w",
       drag: (q, v) => {
-        const u = Math.min(
-          26,
-          300 / (v.a + 0.36 * v.b),
-          200 / (v.c + 0.36 * v.b),
-        );
+        const u = Math.min(26, 300 / (v.a + 0.36 * v.b), 200 / (v.c + 0.36 * v.b));
         return { w: ((275 - q.y) / u / v.c) * 100 };
       },
     },
@@ -165,48 +152,19 @@ const composite: LabView = {
     const u = Math.min(30, 300 / (v.a + 0.36 * v.t), 190 / (v.b + 0.36 * v.t));
     const ox = 70;
     const oy = 280;
-    let out =
-      open("Zusammengesetzter Körper aus Quadern") + title(String(r.calc));
+    let out = open("Zusammengesetzter Körper aus Quadern") + title(String(r.calc));
     if (v.mode === 0) {
       out += cuboidFaces(0, 0, 0, v.a, v.t, v.d, u, ox, oy, "lab-fill-a");
-      out += cuboidFaces(
-        0,
-        0,
-        v.d,
-        v.c,
-        v.t,
-        v.b - v.d,
-        u,
-        ox,
-        oy,
-        "lab-fill-b",
-      );
+      out += cuboidFaces(0, 0, v.d, v.c, v.t, v.b - v.d, u, ox, oy, "lab-fill-b");
     } else {
       out += cuboidFaces(0, 0, 0, v.a, v.t, v.b, u, ox, oy, "lab-ghost-fill");
       out += cuboidFaces(0, 0, 0, v.a, v.t, v.d, u, ox, oy, "lab-fill-a");
-      out += cuboidFaces(
-        0,
-        0,
-        v.d,
-        v.c,
-        v.t,
-        v.b - v.d,
-        u,
-        ox,
-        oy,
-        "lab-fill-a",
-      );
+      out += cuboidFaces(0, 0, v.d, v.c, v.t, v.b - v.d, u, ox, oy, "lab-fill-a");
     }
     return (
       out +
       line(ox, oy + 8, ox + v.a * u, oy + 8, "lab-axis") +
-      text(
-        ox + (v.a * u) / 2,
-        oy + 26,
-        `a = ${fmt(v.a)}`,
-        "lab-text-small",
-        "middle",
-      ) +
+      text(ox + (v.a * u) / 2, oy + 26, `a = ${fmt(v.a)}`, "lab-text-small", "middle") +
       "</svg>"
     );
   },

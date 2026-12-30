@@ -45,62 +45,53 @@ export const mittel = makeLesson(6, 3, null, {
         c: 6,
         d: 8,
       }),
-      goal(
-        "ausreisser",
-        "Ändere den letzten Wert auf 28: Das Mittel steigt auf 10.",
-        { a: 2, b: 4, c: 6, d: 28 },
-      ),
-      goal(
-        "gleich",
-        "Erzeuge denselben Mittelwert 5 mit vier gleichen Werten.",
-        { a: 5, b: 5, c: 5, d: 5 },
-      ),
+      goal("ausreisser", "Ändere den letzten Wert auf 28: Das Mittel steigt auf 10.", {
+        a: 2,
+        b: 4,
+        c: 6,
+        d: 28,
+      }),
+      goal("gleich", "Erzeuge denselben Mittelwert 5 mit vier gleichen Werten.", {
+        a: 5,
+        b: 5,
+        c: 5,
+        d: 5,
+      }),
     ],
   ),
   exercises: [
     {
       id: "berechnen",
-      make: (rng, level) => {
-        const list = Array.from({ length: level === 1 ? 4 : 5 }, () =>
-            rng.int(2, 25),
-          ),
+      guided: (rng) => {
+        const list = Array.from({ length: 4 }, () => rng.int(2, 25)),
           sum = list.reduce((a, b) => a + b, 0),
           mean = sum / list.length;
         return task(
-          level,
           `Berechne das arithmetische Mittel der Werte ${list.join("; ")}. Runde bei Bedarf auf eine Nachkommastelle.`,
-          `An fünf Tagen wurden am Fahrradständer ${list.join("; ")} Fahrräder gezählt. Wie viele waren es im Durchschnitt pro Tag? Runde auf eine Nachkommastelle.`,
-          [num("Durchschnitt:", mean, level === 2 ? "Fahrräder" : "", 1)],
+          [num("Durchschnitt:", mean, "", 1)],
           "Addiere alle Werte und teile durch ihre Anzahl.",
-          `Summe ${sum}; Anzahl ${list.length}; ${sum} : ${list.length} = ${fmt(mean, 1)}.`,
-          `Das Mittel ist ${fmt(mean, 1)}.`,
+          `Summe ${sum}; Anzahl ${list.length}; ${sum} : ${list.length} = ${fmt(mean, 2)}${(mean * 10) % 1 ? " ≈ " + fmt(mean, 1) : ""}.`,
+          `Auf eine Nachkommastelle gerundet ergibt sich ${fmt(mean, 1)}.`,
           { sum, count: list.length },
         );
       },
     },
     {
       id: "aussagekraft",
-      make: (rng, level) => {
+      guided: (rng) => {
         const low = rng.int(2, 6),
           high = low + rng.int(12, 24),
           mean = (3 * low + high) / 4;
         return task(
-          level,
           `Vier Kinder besitzen ${low}, ${low}, ${low} und ${high} Bücher. Berechne die mittlere Bücherzahl und beurteile die Aussage „Alle vier besitzen ungefähr gleich viele“.`,
-          `Drei Kinder besitzen je ${low} Bücher, ein viertes besitzt ${high}. Bestimme das Mittel über alle vier Kinder und beurteile, ob der große Einzelwert den Durchschnitt nach oben zieht.`,
           [
             num("Mittel:", mean, "Bücher", 2),
             pick(
               "Beurteilung:",
-              level === 1
-                ? [
-                    "Die Aussage passt nicht: ein Wert ist deutlich größer.",
-                    "Die Aussage passt: der Mittelwert macht alle Werte gleich.",
-                  ]
-                : [
-                    "Ja, der große Einzelwert zieht das Mittel nach oben.",
-                    "Nein, ein einzelner Wert verändert den Durchschnitt nie.",
-                  ],
+              [
+                "Die Aussage passt nicht: ein Wert ist deutlich größer.",
+                "Die Aussage passt: der Mittelwert macht alle Werte gleich.",
+              ],
               0,
             ),
           ],

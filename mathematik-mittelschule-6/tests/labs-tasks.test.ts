@@ -1,10 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ALL_LESSONS } from "../src/curriculum";
-import {
-  checkTask,
-  toleranceOf,
-  wrongAnswerHint,
-} from "../src/exercises/checker";
+import { checkTask, toleranceOf, wrongAnswerHint } from "../src/exercises/checker";
 import { shuffleTaskChoices } from "../src/exercises/choice-order";
 import { fmt } from "../src/exercises/format";
 import { createRng, seedFrom } from "../src/exercises/rng";
@@ -16,11 +12,7 @@ import {
   withChanges,
 } from "../src/lab/engine";
 import { labView } from "../src/lab/visuals";
-import type {
-  ExerciseTask,
-  LabDefinition,
-  LabValues,
-} from "../src/model/types";
+import type { ExerciseTask, LabDefinition, LabValues } from "../src/model/types";
 import { GOAL_WITNESSES } from "./witnesses";
 function labGrid(lab: LabDefinition): LabValues[] {
   const sliders = lab.params.filter((p) => p.type === "range").length;
@@ -37,18 +29,14 @@ function labGrid(lab: LabDefinition): LabValues[] {
           param,
           param.min + rng.next() * (param.max - param.min),
         );
-      if (param.type === "choice")
-        values[param.key] = rng.pick(param.options).value;
+      if (param.type === "choice") values[param.key] = rng.pick(param.options).value;
     }
     return values;
   });
 }
 
 /** Where a handle is drawn: the centre of its circles. */
-function handlePosition(
-  svg: string,
-  id: string,
-): { x: number; y: number } | null {
+function handlePosition(svg: string, id: string): { x: number; y: number } | null {
   const match = new RegExp(
     `data-handle="${id}"[^>]*>\\s*<circle cx="([-\\d.]+)" cy="([-\\d.]+)"`,
   ).exec(svg);
@@ -69,10 +57,9 @@ describe("Labore", () => {
     for (const lesson of ALL_LESSONS) {
       const values = defaultLabValues(lesson.lab);
       for (const param of lesson.lab.params) {
-        expect(
-          clampParam(param, values[param.key]),
-          `${lesson.id}.${param.key}`,
-        ).toBe(values[param.key]);
+        expect(clampParam(param, values[param.key]), `${lesson.id}.${param.key}`).toBe(
+          values[param.key],
+        );
       }
       expect(new Set(lesson.lab.params.map((p) => p.key)).size).toBe(
         lesson.lab.params.length,
@@ -100,9 +87,7 @@ describe("Labore", () => {
               `${lesson.id}.${readout.key} at ${JSON.stringify(values)}`,
             ).toBe(true);
           } else {
-            expect(value.length, `${lesson.id}.${readout.key}`).toBeGreaterThan(
-              0,
-            );
+            expect(value.length, `${lesson.id}.${readout.key}`).toBeGreaterThan(0);
           }
         }
         const svg = view.render(values, readouts);
@@ -173,9 +158,7 @@ describe("Labore", () => {
         for (const key of [spec.x, spec.y]) {
           if (key)
             expect(
-              lesson.lab.params.some(
-                (p) => p.key === key && p.type !== "state",
-              ),
+              lesson.lab.params.some((p) => p.key === key && p.type !== "state"),
               `${lesson.id}: handle ${id} steps ${key}`,
             ).toBe(true);
         }
@@ -187,10 +170,7 @@ describe("Labore", () => {
           const moved = withChanges(lesson.lab, values, changes);
           for (const key of Object.keys(changes)) {
             const param = lesson.lab.params.find((p) => p.key === key);
-            expect(
-              param,
-              `${lesson.id}: handle ${id} drags ${key}`,
-            ).toBeDefined();
+            expect(param, `${lesson.id}: handle ${id} drags ${key}`).toBeDefined();
             if (param?.type !== "range") continue;
             expect(
               Math.abs(moved[key] - values[key]),
@@ -204,14 +184,13 @@ describe("Labore", () => {
 });
 
 describe("Aufgaben", () => {
-  it("generate solvable tasks along the task streams learners get, on both levels", () => {
+  it("generate solvable tasks along the task streams learners get, with a tip and as a bonus", () => {
     for (const lesson of ALL_LESSONS) {
       for (const level of [1, 2] as const) {
-        // The app seeds task number `counter` of a lesson and level exactly so
-        // (main.ts, startTask), alternating between the lesson's generators.
+        // Sample both generators equally using the task stream seeds
+        // from studio/tasks.ts. The row itself is checked in bonus.test.ts.
         for (let counter = 1; counter <= 80; counter++) {
-          const generator =
-            lesson.exercises[(counter - 1) % lesson.exercises.length];
+          const generator = lesson.exercises[(counter - 1) % lesson.exercises.length];
           const rng = createRng(seedFrom(`${lesson.id}:${level}:${counter}`));
           const task = shuffleTaskChoices(generator.make(rng, level), rng);
           const where = `${lesson.id}/${generator.id} L${level} task ${counter}`;
@@ -221,9 +200,7 @@ describe("Aufgaben", () => {
             task.steps.length,
             `${where}: a tip and a result`,
           ).toBeGreaterThanOrEqual(2);
-          expect(task.steps[task.steps.length - 1], where).toContain(
-            "<strong>",
-          );
+          expect(task.steps[task.steps.length - 1], where).toContain("<strong>");
           if (level === 1) expect(task.formulaHint, where).toBeTruthy();
           const html = [
             task.prompt,
@@ -231,9 +208,7 @@ describe("Aufgaben", () => {
             ...task.steps,
             task.formulaHint ?? "",
           ].join(" ");
-          expect(html, where).not.toMatch(
-            /NaN|undefined|Infinity|\+ −|− −|\+ -/,
-          );
+          expect(html, where).not.toMatch(/NaN|undefined|Infinity|\+ −|− −|\+ -/);
           // Negative numbers carry a real minus sign (−), as fmt() writes them.
           expect(
             html.replace(/<[^>]+>/g, " "),
@@ -241,18 +216,15 @@ describe("Aufgaben", () => {
           ).not.toMatch(/(^|[\s(=:|,{±])-\d/);
           for (const field of task.fields) {
             if (field.kind === "number") {
-              expect(
-                Number.isFinite(field.answer),
-                `${where}: ${field.label}`,
-              ).toBe(true);
+              expect(Number.isFinite(field.answer), `${where}: ${field.label}`).toBe(
+                true,
+              );
               expect(toleranceOf(field), where).toBeLessThan(
                 Math.abs(field.answer) * 0.05 + 0.06,
               );
             } else {
               expect(field.correctIndex, where).toBeGreaterThanOrEqual(0);
-              expect(field.correctIndex, where).toBeLessThan(
-                field.options.length,
-              );
+              expect(field.correctIndex, where).toBeLessThan(field.options.length);
             }
           }
           // The learner types the rounded result with a decimal comma or point.
@@ -266,13 +238,11 @@ describe("Aufgaben", () => {
           const wrong = task.fields.map((field) =>
             field.kind === "choice"
               ? String((field.correctIndex + 1) % field.options.length)
-              : String(field.answer * 3 + 7),
+              : String(field.answer + Math.abs(field.answer) + 7),
           );
           const result = checkTask(task, wrong);
           expect(result.status, where).toBe("wrong");
-          expect(wrongAnswerHint(task, result).length, where).toBeGreaterThan(
-            10,
-          );
+          expect(wrongAnswerHint(task, result).length, where).toBeGreaterThan(10);
           // Every slip the task predicts is a wrong answer.
           for (const field of task.fields) {
             if (field.kind !== "number") continue;

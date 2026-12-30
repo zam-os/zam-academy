@@ -25,12 +25,10 @@ export const aenderungen = makeLesson(2, 3, 2, {
     },
   ],
   quiz: {
-    question:
-      "Es sind −1,5 °C, dann wird es um 2,3 Grad wärmer. Wie warm ist es?",
+    question: "Es sind −1,5 °C, dann wird es um 2,3 Grad wärmer. Wie warm ist es?",
     options: ["0,8 °C", "−3,8 °C", "3,8 °C"],
     correctIndex: 0,
-    explanation:
-      "Von −1,5 bis 0 fehlen 1,5 Grad. Von den 2,3 bleiben 0,8 Grad übrig.",
+    explanation: "Von −1,5 bis 0 fehlen 1,5 Grad. Von den 2,3 bleiben 0,8 Grad übrig.",
   },
   lab: lab(
     "rational-change",
@@ -51,40 +49,34 @@ export const aenderungen = makeLesson(2, 3, 2, {
   exercises: [
     {
       id: "thermometer",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = -rng.int(5, 45) / 10,
           b = rng.int(5, 60) / 10,
           after = a + b,
-          c0 = rng.int(5, 25) / 10,
-          answer = after - (level === 2 ? c0 : 0);
+          answer = after;
         return task(
-          level,
           `Eine Temperatur von ${fmt(a, 1)} °C steigt um ${fmt(b, 1)} Grad. Berechne die neue Temperatur.`,
-          `Morgens sind es ${fmt(a, 1)} °C. Bis mittags steigt die Temperatur um ${fmt(b, 1)} Grad und fällt danach um ${fmt(c0, 1)} Grad. Wie warm ist es am Ende?`,
           [num("Temperatur:", answer, "°C", 1)],
           "Steigen bedeutet plus; fallen bedeutet minus eines positiven Betrags.",
-          `${fmt(a, 1)} + ${fmt(b, 1)} = ${fmt(after, 1)}.${level === 2 ? ` Dann ${fmt(after, 1)} − ${fmt(c0, 1)}.` : ""}`,
+          `${fmt(a, 1)} + ${fmt(b, 1)} = ${fmt(after, 1)}.`,
           `${fmt(answer, 1)} °C.`,
-          { a, b, c: level === 2 ? c0 : 0 },
+          { a, b, c: 0 },
         );
       },
     },
     {
       id: "konto",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = -rng.int(100, 1800) / 100,
           b = rng.int(100, 2500) / 100,
-          answer = a + b,
-          expense = rng.int(100, 800) / 100;
+          answer = a + b;
         return task(
-          level,
           `Ein Konto steht bei ${fmt(a, 2)} €. Es werden ${fmt(b, 2)} € eingezahlt. Wie lautet der neue Kontostand?`,
-          `Ein Konto steht bei ${fmt(a, 2)} €. Nach einer Einzahlung von ${fmt(b, 2)} € werden ${fmt(expense, 2)} € abgebucht. Wie lautet der Endstand?`,
-          [num("Kontostand:", answer - (level === 2 ? expense : 0), "€", 2)],
+          [num("Kontostand:", answer, "€", 2)],
           "Der Start ist negativ; die Einzahlung ist ein positiver Betrag.",
-          `${fmt(a)} + ${fmt(b)} = ${fmt(answer)}.${level === 2 ? ` Danach ${fmt(expense)} abziehen.` : ""}`,
-          `${fmt(answer - (level === 2 ? expense : 0))} €.`,
-          { a, b, expense: level === 2 ? expense : 0 },
+          `${fmt(a)} + ${fmt(b)} = ${fmt(answer)}.`,
+          `${fmt(answer)} €.`,
+          { a, b, expense: 0 },
         );
       },
     },
@@ -115,10 +107,7 @@ export const wiederholen = makeLesson(2, 4, 2, {
     "repeated-change",
     "Gleiche Pfeile",
     "Wähle die Änderung je Schritt und die Zahl der Schritte. Die Pfeile beginnen bei 0.",
-    [
-      r("a", "Änderung je Schritt", -2, 2, 0.5, 0.25),
-      r("k", "Schritte", 1, 6, 2),
-    ],
+    [r("a", "Änderung je Schritt", -2, 2, 0.5, 0.25), r("k", "Schritte", 1, 6, 2)],
     [
       o("gesamt", "Gesamtänderung", (v) => v.a * v.k),
       o("probe", "Gesamt : Schritte", (v) => v.a),
@@ -138,42 +127,33 @@ export const wiederholen = makeLesson(2, 4, 2, {
   exercises: [
     {
       id: "mal",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = -rng.int(1, 8) / 4,
           k = rng.int(2, 6),
           total = a * k,
           start = rng.int(1, 6);
         return task(
-          level,
           `Berechne die Gesamtänderung von ${k} gleichen Schritten mit je ${fmt(a)}. Denke an Pfeile auf der Zahlengeraden.`,
-          `Es sind ${start} °C. In den nächsten ${k} Stunden fällt die Temperatur jede Stunde um ${fmt(-a)} Grad. Berechne Gesamtänderung und Endtemperatur.`,
-          [
-            num("Gesamtänderung:", total, level === 2 ? "Grad" : "", 2),
-            ...(level === 2
-              ? [num("Endtemperatur:", start + total, "°C", 2)]
-              : []),
-          ],
+          [num("Gesamtänderung:", total, "", 2)],
           "Multipliziere die Änderung eines Schritts mit der natürlichen Anzahl.",
-          `${k} · (${fmt(a)}) = ${fmt(total)}.${level === 2 ? ` Dann ${start} − ${fmt(-total)}.` : ""}`,
-          `Gesamt ${fmt(total)}${level === 2 ? ` Grad, Ende ${fmt(start + total)} °C` : ""}.`,
+          `${k} · (${fmt(a)}) = ${fmt(total)}.`,
+          `Gesamt ${fmt(total)}.`,
           { a, k, start },
         );
       },
     },
     {
       id: "geteilt",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = -rng.int(1, 12) / 4,
           k = rng.int(2, 6),
           total = a * k;
         return task(
-          level,
           `Berechne ${fmt(total)} : ${k}. Nutze die Umkehrung der Multiplikation.`,
-          `Ein Kontostand ändert sich in ${k} Tagen um insgesamt ${fmt(total)} €. Jeden Tag wird derselbe Betrag abgebucht. Wie lautet die Änderung pro Tag mit Vorzeichen?`,
-          [num("Je Schritt:", a, level === 2 ? "€" : "", 2)],
+          [num("Je Schritt:", a, "", 2)],
           "Teile den Betrag durch die Schrittzahl und behalte die Richtung nach links.",
           `${fmt(-total)} : ${k} = ${fmt(-a)}; die Änderung ist negativ. Probe: ${k} · (${fmt(a)}) = ${fmt(total)}.`,
-          `${fmt(a)}${level === 2 ? " € pro Tag" : ""}.`,
+          `${fmt(a)}.`,
           { a, k, total },
         );
       },

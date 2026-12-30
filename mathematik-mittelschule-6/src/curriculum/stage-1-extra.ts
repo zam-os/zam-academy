@@ -1,4 +1,4 @@
-import { fmt, frac, fracText, round } from "../exercises/format";
+import { fmt, frac, fracText } from "../exercises/format";
 import {
   choice as c,
   fractionFields,
@@ -29,18 +29,13 @@ export const teilen = makeLesson(1, 12, 2, {
     question: "Was ist 3/4 : 3?",
     options: ["1/4", "9/4", "3/7"],
     correctIndex: 0,
-    explanation:
-      "3/4 : 3 = 3/12 = 1/4. Drei solche Anteile ergeben wieder 3/4.",
+    explanation: "3/4 : 3 = 3/12 = 1/4. Drei solche Anteile ergeben wieder 3/4.",
   },
   lab: lab(
     "divide-natural",
     "Eine Menge verteilen",
     "Der obere Streifen zeigt die Gesamtmenge. Darunter siehst du den Anteil einer Person.",
-    [
-      r("z", "Zähler", 1, 8, 1),
-      r("d", "Nenner", 2, 8, 2),
-      r("k", "Personen", 2, 6, 2),
-    ],
+    [r("z", "Zähler", 1, 8, 1), r("d", "Nenner", 2, 8, 2), r("k", "Personen", 2, 6, 2)],
     [
       o("anteil", "Pro Person", (v) => fracText(v.z, v.d * v.k)),
       o("probe", "Probe: Personen · Anteil", (v) => fracText(v.z, v.d)),
@@ -54,39 +49,30 @@ export const teilen = makeLesson(1, 12, 2, {
   exercises: [
     {
       id: "verteilen",
-      make: (rng, level) => {
+      guided: (rng) => {
         const d = rng.pick([3, 4, 5, 6, 8]),
-          z = rng.int(1, d - 1),
+          z = rng.int(1, d === 4 ? 2 : d - 1),
           k = rng.int(2, 6);
         return task(
-          level,
           `Berechne ${frac(z, d)} : ${k}. Gib das Ergebnis vollständig gekürzt an.`,
-          `${frac(z, d)} l Saft werden gerecht auf ${k} gleich große Becher verteilt. Welcher Bruchteil eines Liters kommt in einen Becher? Gib den gekürzten Bruch an.`,
           fractionFields(z, d * k),
           "Multipliziere den Nenner mit der Zahl der Portionen.",
           `${frac(z, d)} : ${k} = ${frac(z, d * k)}. Jetzt vollständig kürzen.`,
-          `Jede Portion ist ${fracText(z, d * k)}${level === 2 ? " l" : ""}.`,
+          `Jede Portion ist ${fracText(z, d * k)}.`,
           { z, d, k },
         );
       },
     },
     {
       id: "probe",
-      make: (rng, level) => {
+      guided: (rng) => {
         const d = rng.pick([3, 5, 7, 8]),
           k = rng.int(2, 5),
           z = rng.int(1, 3),
           total = k * z;
         return task(
-          level,
-          `Teile ${frac(total, d)} durch ${k}. Kürze den Bruch vollständig.`,
-          `${k} Kinder teilen ${frac(total, d)} Tafeln Schokolade gerecht. Gib den Anteil pro Kind als gekürzten Bruch an und berechne zur Probe die gesamte Menge als Dezimalzahl auf drei Stellen gerundet.`,
-          [
-            ...fractionFields(z, d),
-            ...(level === 2
-              ? [num("Gesamtmenge zur Probe:", total / d, "Tafeln", 3)]
-              : []),
-          ],
+          `Verteile ${frac(total, d)} Tafeln auf ${k} Kinder. Kürze den Anteil je Kind.`,
+          [...fractionFields(z, d)],
           "Du kannst hier den Zähler direkt durch die Kinderzahl teilen.",
           `${total} : ${k} = ${z}, also ${frac(z, d)} pro Kind. Probe: ${k} · ${frac(z, d)} = ${frac(total, d)}.`,
           `${fracText(z, d)} pro Kind.`,
@@ -163,47 +149,34 @@ export const regeln = makeLesson(1, 13, 2, {
   exercises: [
     {
       id: "reihenfolge",
-      make: (rng, level) => {
-        const a = rng.int(1, 9) / 10,
+      guided: (rng) => {
+        const a = rng.pick([1, 2, 3, 4, 6, 7, 8, 9]) / 10,
           b = rng.int(2, 8),
           c0 = rng.pick([0.25, 0.5, 0.75]),
-          value = level === 1 ? a + b * c0 : (a + b) * c0;
+          value = a + b * c0;
         return task(
-          level,
           `Berechne ${fmt(a)} + ${b} · ${fmt(c0)}. Gib das Ergebnis genau an.`,
-          `Ein Rechteck ist ${fmt(a + b)} m lang und ${fmt(c0)} m breit. Seine Länge setzt sich aus ${fmt(a)} m und ${b} m zusammen. Berechne den Flächeninhalt und runde auf Hundertstel.`,
-          [
-            num(
-              "Ergebnis:",
-              level === 1 ? value : round(value, 2),
-              level === 1 ? "" : "m²",
-              level === 1 ? 3 : 2,
-            ),
-          ],
+          [num("Ergebnis:", value, "", 3)],
           "Punkt vor Strich; eine Klammer fasst die ganze Länge zusammen.",
-          level === 1
-            ? `Zuerst ${b} · ${fmt(c0)} = ${fmt(b * c0)}, dann ${fmt(a)} dazu.`
-            : `(${fmt(a)} + ${b}) · ${fmt(c0)} = ${fmt(value, 3)}. Die dritte Nachkommastelle entscheidet.`,
-          `${fmt(value, level === 1 ? 3 : 2)}${level === 2 ? " m²" : ""}.`,
+          `Zuerst ${b} · ${fmt(c0)} = ${fmt(b * c0)}, dann ${fmt(a)} dazu.`,
+          `${fmt(value, 3)}.`,
           { a, b, c: c0 },
         );
       },
     },
     {
       id: "darstellung",
-      make: (rng, level) => {
+      guided: (rng) => {
         const p = rng.pick([1, 2, 3]),
-          whole = rng.int(2, 8),
-          result = level === 1 ? 1 : whole;
+          q = rng.int(1, 5),
+          result = (p + q) / 4;
         return task(
-          level,
-          `Berechne ${fmt(p / 4)} + ${frac(4 - p, 4)}. Wähle eine günstige Darstellung.`,
-          `Für ein Rezept brauchst du ${fmt(p / 4)} kg einer Zutat und ${frac(4 - p, 4)} kg einer zweiten. Du bereitest die ${whole}-fache Menge zu. Wie viele Kilogramm beider Zutaten brauchst du zusammen?`,
-          [num("Gesamt:", result, level === 2 ? "kg" : "", 0)],
-          "Schreibe beide Anteile als Viertel. Zusammen ergeben sie ein Ganzes.",
-          `${frac(p, 4)} + ${frac(4 - p, 4)} = 1.${level === 2 ? ` Dann ${whole} · 1 kg.` : ""}`,
-          `${result}${level === 2 ? " kg" : ""}.`,
-          { p, whole },
+          `Berechne ${fmt(p / 4)} + ${frac(q, 4)}. Wähle eine günstige Darstellung.`,
+          [num("Gesamt:", result, "", 2)],
+          "Schreibe beide Anteile als Viertel. Addiere dann die Zähler.",
+          `${frac(p, 4)} + ${frac(q, 4)} = ${frac(p + q, 4)}.`,
+          `${fmt(result)}.`,
+          { p, q },
         );
       },
     },

@@ -13,8 +13,7 @@ export const kontakt = makeLesson(4, 2, null, {
     {
       name: "Kontaktfläche abziehen",
       html: "O = O₁ + O₂ − 2 · K",
-      quantities:
-        "K gemeinsame Kontaktfläche; O₁, O₂ Oberflächen vor dem Verbinden.",
+      quantities: "K gemeinsame Kontaktfläche; O₁, O₂ Oberflächen vor dem Verbinden.",
     },
   ],
   quiz: {
@@ -42,25 +41,21 @@ export const kontakt = makeLesson(4, 2, null, {
       goal("drei", "Prüfe zwei Würfel mit Kantenlänge 3 cm: zusammen 90 cm².", {
         a: 3,
       }),
-      goal(
-        "vier",
-        "Prüfe zwei Würfel mit Kantenlänge 4 cm: zusammen 160 cm².",
-        { a: 4 },
-      ),
+      goal("vier", "Prüfe zwei Würfel mit Kantenlänge 4 cm: zusammen 160 cm².", {
+        a: 4,
+      }),
       goal("eins", "Prüfe zwei Einheitswürfel: 10 cm² außen.", { a: 1 }),
     ],
   ),
   exercises: [
     {
       id: "wuerfel",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 9),
-          count = level === 1 ? 2 : 3,
+          count = 2,
           area = (6 * count - 2 * (count - 1)) * a * a;
         return task(
-          level,
           `Zwei Würfel mit Kantenlänge ${a} cm werden an einer ganzen Seitenfläche zusammengeklebt. Berechne die äußere Oberfläche.`,
-          `Drei Würfel mit Kantenlänge ${a} cm werden in einer geraden Reihe flächig zusammengeklebt. Wie groß ist die äußere Oberfläche? Zähle die Kontakte.`,
           [num("Oberfläche:", area, "cm²", 0)],
           "Jeder Kontakt nimmt zwei Flächen aus der Oberfläche weg.",
           `${count} · 6 · ${a}² − 2 · ${count - 1} · ${a}² = ${area}.`,
@@ -71,7 +66,7 @@ export const kontakt = makeLesson(4, 2, null, {
     },
     {
       id: "quader",
-      make: (rng, level) => {
+      guided: (rng) => {
         const a = rng.int(2, 8),
           b = rng.int(2, 6),
           h = rng.int(2, 5),
@@ -79,9 +74,7 @@ export const kontakt = makeLesson(4, 2, null, {
           height = h + top,
           area = 2 * (a * b + a * height + b * height);
         return task(
-          level,
           `Zwei Quader mit derselben Grundfläche ${a} cm × ${b} cm und den Höhen ${h} cm und ${top} cm stehen passgenau aufeinander. Berechne die Oberfläche des neuen Quaders.`,
-          `Zwei Schachteln ohne Zwischenraum haben dieselbe Grundfläche ${a} cm × ${b} cm, die Höhen ${h} cm und ${top} cm. Sie werden passgenau übereinandergestellt und außen vollständig mit Papier beklebt. Wie viel Papier wird ohne Überlappung benötigt?`,
           [num("Papier / Oberfläche:", area, "cm²", 0)],
           "Du kannst die beiden Höhen addieren und den entstandenen Quader berechnen.",
           `Neue Höhe: ${h} + ${top} = ${height}. Oberfläche: 2 · (${a * b} + ${a * height} + ${b * height}).`,
