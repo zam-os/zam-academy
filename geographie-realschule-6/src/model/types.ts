@@ -1,4 +1,5 @@
 export type Level = 1 | 2;
+export type WritingSlot = 1 | 2;
 export type ModelKind =
 	| "europa"
 	| "klima"

@@ -23,4 +23,11 @@ Grade 5 supplies map literacy and the physical and political geography of German
 - The former Grade 7 Europe cell, `de-by:realschule-7-geographie-europa-raum-wirtschaft`, is the legacy source for this package because the official curriculum teaches its European themes in Grade 6. The [approved mapping](../geographie-realschule-6/replaces-de-by.json) covers all eight original items. Thomas approved transferring the histories for the Ural, the North Atlantic Current and the Schengen Agreement in the Codex chat for Academy PR #152 on 18 November 2026. Cell version `2026.11.2` declares these three A matches. The five C cards stay active.
 - Overlapping Gymnasium cards serve a different school type and stay with their original cell.
 
-Package version 0.0 awaits teacher acceptance. The migration runs when the updated cell is installed in a learner library. Academy publication and ZAM bundling follow their separate release steps.
+Package version 0.1 awaits teacher acceptance. The migration runs when the updated cell is installed in a learner library. Academy publication and ZAM bundling follow their separate release steps.
+
+## Version 0.1 (five-step European expedition & single task row)
+
+- Version 0.1 restructures all 25 lessons into five short steps (*Entdecken*, *Verstehen*, *Werkstatt*, *Üben*, *Zeigen*) inside a new Grade 6 European expedition world with 25 reactive offline SVG scenes (using the existing Natural Earth Europe outlines), 3 bonus diagrams, 25 passport stamps, and seven distinct stage accents in light and dark mode.
+- The former two-level selector is replaced by a single six-task row per lesson: quick check + three guided tasks with tips (required together with the three workshop goals to finish a lesson) followed by two voluntary harder bonus tasks without upfront tips. The former Level 2 writing prompt remains available as voluntary *Extra-Text*, and the cumulative country dossier (LB 1) and current-event research worksheet (LB 7) remain available in *Zeigen*.
+- Existing `v0.0` learner saves under `geographie_rs6_academy_progress_v1` migrate automatically (`earlier`), keeping finished lessons finished, preserving all drafts (`:1`, `:2`) and project worksheet fields, and accepting legacy `#lesson=…&level=1|2` deep links.
+- Frozen contracts (`cell.json`, `replaces-de-by.json`, `coverage.json`, `tests/fixtures/*`, lesson IDs, and card IDs) remain unchanged.

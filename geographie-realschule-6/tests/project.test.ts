@@ -10,7 +10,7 @@ import {
 	sourceUrl,
 	validProjectDate,
 } from "../src/project";
-import { freshProgress, isComplete, writingKey } from "../src/storage/progress";
+import { isComplete, parseProgress, writingKey } from "../src/storage/progress";
 const today = "2026-10-20";
 function filledProject(): GeoProject {
 	return {
@@ -93,17 +93,28 @@ describe("actual local research with formal validation", () => {
 		expect(p.question).toHaveLength(4000);
 		expect("unknown" in p).toBe(false);
 	});
-	it("does not complete the local project with quiz and model answers alone", () => {
-		const p = freshProgress(),
-			l = CORE_LESSONS.find((l) => l.projectStep === "judgment")!;
-		p.explored[l.id] = ["overview", "event"];
-		p.quizDone.push(l.id);
-		p.workshopDone.push(l.id);
-		p.writingDone.push(writingKey(l.id, 1));
-		expect(isComplete(p, l.id)).toBe(false);
-		p.project = filledProject();
-		expect(isComplete(p, l.id)).toBe(true);
-		p.project.findings = "";
-		expect(isComplete(p, l.id)).toBe(false);
+	it("does not migrate a legacy v0.0 project lesson as finished without a ready local project", () => {
+		const l = CORE_LESSONS.find((l) => l.projectStep === "judgment")!;
+		const base = {
+			explored: { [l.id]: ["overview", "event"] },
+			quizDone: [l.id],
+			workshopDone: [l.id],
+			writingDone: [writingKey(l.id, 1)],
+			drafts: { [writingKey(l.id, 1)]: l.tasks[1].model },
+		};
+		const withoutProject = parseProgress(JSON.stringify(base));
+		expect(isComplete(withoutProject, l.id)).toBe(false);
+
+		const withProject = parseProgress(
+			JSON.stringify({ ...base, project: filledProject() }),
+		);
+		expect(isComplete(withProject, l.id)).toBe(true);
+
+		const incompleteProject = filledProject();
+		incompleteProject.findings = "";
+		const missingFindings = parseProgress(
+			JSON.stringify({ ...base, project: incompleteProject }),
+		);
+		expect(isComplete(missingFindings, l.id)).toBe(false);
 	});
 });
