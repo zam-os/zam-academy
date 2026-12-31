@@ -7,8 +7,9 @@ const castle = `<path fill="#f3c683" d="M12 85V20h21v25h54V20h21v65Z"/>
 	<path fill="#865844" d="M47 85V66q13-19 26 0v19Z"/><path d="M22 33v11m76-11v11" stroke-width="5"/>`;
 const letter = `<path d="M22 12h76v72H22Z" fill="#ffefc8"/>
 	<path d="M32 27h42M32 40h56M32 53h42M32 66h27"/><circle cx="82" cy="68" r="13" fill="#c84333"/>`;
-const landscape = `<path d="M4 13h112v70H4z" fill="#c1e6f4"/>${at(87, 34, sun, 0.56)}
-	<path d="M4 66L35 25l49 58H4Z" fill="#597d78"/><path d="M31 83l38-39 47 28v11Z" fill="#84b373"/>`;
+const landscape = `<path d="M4 13h112v70H4z" fill="#c1e6f4"/>${at(96, 32, sun, 0.51)}
+	<path d="M4 66L35 25l49 58H4Z" fill="#597d78"/><path d="M25 83Q70 30 116 71v12Z" fill="#84b373"/>
+	${at(40, 23, castle, 0.45)}`;
 const wheel = `<circle r="19" fill="white" stroke-width="4"/><circle r="3" fill="#ea8353"/>`;
 const bike = `${at(27, 65, wheel)}${at(93, 65, wheel)}<path d="M27 65l23-30 11 30H27m34 0 20-30H50m-4-10h-6 13m-7 0 4 10m43 30L77 22h12" stroke="#15686e" stroke-width="4"/>
 	<path d="M56 59l9 13h6" stroke-width="3"/>`;
@@ -97,7 +98,11 @@ export const places = {
 		[
 			"Zauberschwert",
 			"Ein Film kann ein Schwert leuchten lassen. Das beweist keine Zauberkraft.",
-			`<path d="M15 77l62-63 25-2-2 23-63 60Z" fill="#c1ddea"/><path d="M19 48l39 39M37 68 18 87" stroke="#945827" stroke-width="8"/>
+			`<g transform="translate(60 48) rotate(45)">
+				<path d="M0-55l9 20v54H-9v-54Z" fill="#bbe0f4"/><path d="M0-34v52" stroke="white" stroke-width="4"/>
+				<rect x="-5" y="21" width="10" height="27" fill="#9d6049"/><circle cy="48" r="6" fill="#ffc34e"/>
+				<path d="M-21 25v-8h42v8l-21-2Z" fill="#ffc34e"/>
+			</g>
 			<path d="M44 9l4 10 12 4-12 3-4 12-4-12-11-3 11-4ZM93 53l4 10 11 4-11 3-4 12-4-12-11-3 11-4Z" fill="#ffc34e"/>`,
 		],
 	),
@@ -110,7 +115,12 @@ export const places = {
 		[
 			"Stadtfest",
 			"Bei einem Jubiläum feiern die Menschen zum Beispiel die Gründung ihrer Stadt.",
-			`${castle}<path d="M10 44q50 38 100 0" stroke="#bf4628" stroke-dasharray="7 7" stroke-width="8"/>`,
+			`${castle}<path d="M12 32q48 32 96 0"/>
+			${repeat(7, (i) => {
+				const x = 18 + i * 14;
+				const y = 48 - (x - 60) ** 2 / 144;
+				return `<path transform="translate(${x} ${y}) rotate(${(3 - i) * 10})" d="M-6 0H6L0 14Z" fill="${["#3ab8b4", "#ffd352", "#f06b64"][i % 3]}" stroke-width="1.6"/>`;
+			})}`,
 		],
 	),
 	compass: diagram(
@@ -169,7 +179,10 @@ export const places = {
 		],
 	),
 	districts: diagram(
-		map.districts.map((d) => [d.name, `Die Regierung von ${d.name} sitzt in ${d.seat}.`]),
+		map.districts.map((d) => [
+			d.name,
+			`Die Regierung ${d.name === "Oberpfalz" ? "der" : "von"} ${d.name} sitzt in ${d.seat}.`,
+		]),
 		(i) => bavaria(i, -1),
 	),
 	rivers: diagram(

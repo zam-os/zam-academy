@@ -1,3 +1,4 @@
+import { fireResult } from "../labs/fire";
 import type { Lesson } from "../model/types";
 
 export const LESSONS_LB3: ReadonlyArray<Lesson> = [
@@ -33,8 +34,8 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 			{
 				visual: "food",
 				title: "Nahrungskette",
-				lottaPrompt: "Der Reiher fängt einen Fisch. Wovon hat sich wohl das Futter des Fisches ernährt?",
-				text: "Pflanze (Erzeuger) → Pflanzenfresser → Fleischfresser → Zersetzer (machen daraus wieder Nährsalze).",
+				lottaPrompt: "Der Frosch frisst eine Raupe. Woher hat die Raupe ihre Energie?",
+				text: "Pflanze (Erzeuger) → Pflanzenfresser → Fleischfresser. Zersetzer bauen die Reste aller drei ab. Dabei werden Nährsalze frei.",
 			},
 		],
 		workedExample: {
@@ -788,7 +789,7 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 		storyParagraphs: [
 			"Feuer spendet Wärme und Licht, kann aber außer Kontrolle geraten. Damit überhaupt eine Verbrennung stattfindet, müssen immer genau drei Voraussetzungen gleichzeitig erfüllt sein – das berühmte Verbrennungsdreieck: 1. ein brennbarer Stoff (z. B. Holz, Wachs, Papier, Öl), 2. Sauerstoff (aus der Luft) und 3. die passende Entzündungstemperatur (Zündwärme, die bei Streichholzkopf, Papier, Holz oder Eisen ganz unterschiedlich hoch liegt).",
 			"Aus dem Verbrennungsdreieck kannst du jede Löschmethode logisch ableiten! Denn sobald auch nur EINE der drei Ecken fehlt, erlischt das Feuer sofort: Mit Wasser kühlst du brennendes Holz oder Papier unter seine Entzündungstemperatur ab. Im Versuch mit der Lehrkraft erlischt das Teelicht unter einem Glas, weil die Flamme nicht mehr genug Sauerstoff bekommt. Und wenn Waldarbeiter eine Schneise schlagen oder man das Gas abdreht, nimmt man den brennbaren Stoff weg.",
-			"Lebenswichtige Sicherheitsregel: Einen Fett- oder Ölbrand in der Küche sowie brennende Elektrogeräte darfst du NIEMALS mit Wasser löschen! Heißes Fett ist über 300 °C heiß – ein Schuss Wasser verdampft schlagartig zu einer riesigen Dampfwolke (aus 1 Liter Wasser werden rund 1 700 Liter Wasserdampf!) und reißt brennende Fetttropfen in einer gefährlichen Fettexplosion mit. Halte Abstand, warne andere, bring dich in Sicherheit und rufe 112. Versuche als Kind nie, den Brand selbst zu löschen.",
+			"Lebenswichtige Sicherheitsregel: Einen Fett- oder Ölbrand in der Küche sowie brennende Elektrogeräte darfst du NIEMALS mit Wasser löschen! Im brennenden Fett verdampft Wasser schlagartig. Der Dampf reißt brennende Fetttropfen mit. So entsteht eine gefährliche Fettexplosion. Halte Abstand, warne andere, bring dich in Sicherheit und rufe 112. Versuche als Kind nie, den Brand selbst zu löschen.",
 		],
 		factCards: [
 			{
@@ -861,9 +862,9 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 				"Wasser nimmt beim Erwärmen und Verdampfen sehr viel Wärme auf – dadurch sinkt die Temperatur des Holzes unter die Entzündungstemperatur!",
 		},
 		lab: {
-			title: "Verbrennungsdreieck- & Lösch-Labor",
+			title: "Feuer im Modell und im Notfall",
 			intro:
-				"Wähle zu jeder Brandsituation die sichere Löschmethode und beobachte, welche Ecke im Verbrennungsdreieck verschwindet!",
+				"Untersuche am Teelicht und am Holzfeuer, was eine Flamme braucht. Bei der brennenden Pfanne zählt deine Sicherheit.",
 			controls: [
 				{
 					key: "brand",
@@ -876,14 +877,15 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 				},
 				{
 					key: "loeschmittel",
-					label: "Gewählte Lösch-Aktion",
+					label: "Wie reagierst du?",
 					options: [
-						{ value: "brennenLassen", label: "Nichts tun (alle 3 Ecken aktiv)" },
-						{ value: "wasser", label: "Mit Wasser übergießen (Kühlen)" },
+						{ value: "brennenLassen", label: "Ausgangslage ansehen" },
+						{ value: "wasser", label: "Im Modell mit Wasser kühlen" },
 						{
 							value: "ersticken",
-							label: "Im Modell die Sauerstoffzufuhr unterbrechen (Ersticken)",
+							label: "Im Modell den Sauerstoff entziehen",
 						},
+						{ value: "notruf", label: "In Sicherheit gehen, andere warnen und 112 rufen" },
 					],
 				},
 			],
@@ -897,7 +899,7 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 					label: "Das Teelicht",
 					lottaPrompt: "Im Modell brennt ein Teelicht. Was passiert mit der Flamme, wenn ihr der Sauerstoff fehlt?",
 					controls: ["brand", "loeschmittel"],
-					title: "Ersticke das Teelicht durch Entzug von Sauerstoff",
+					title: "Zeige im Modell, was dem Teelicht unter dem Glas fehlt.",
 					check: (s) => s.brand === "kerze" && s.loeschmittel === "ersticken",
 					witness: { brand: "kerze", loeschmittel: "ersticken" },
 				},
@@ -906,43 +908,27 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 					label: "Das Lagerfeuer",
 					lottaPrompt: "Beim Abkühlen verändert sich eine Ecke des Verbrennungsdreiecks. Findest du sie im Modell?",
 					controls: ["brand", "loeschmittel"],
-					title: "Kühle das Holz-Lagerfeuer mit Wasser unter die Entzündungstemperatur",
+					title: "Kühle im Modell das Holzfeuer unter die Entzündungstemperatur.",
 					check: (s) => s.brand === "lagerfeuer" && s.loeschmittel === "wasser",
 					witness: { brand: "lagerfeuer", loeschmittel: "wasser" },
 				},
 				{
 					id: "g12-fett",
 					label: "Die Pfanne",
-					lottaPrompt: "In der Pfanne brennt Fett. Welche Wahl im Modell nimmt der Flamme den Sauerstoff?",
+					lottaPrompt: "In der Küche brennt Öl in einer Pfanne. Wie schützt du dich und holst Hilfe?",
 					controls: ["brand", "loeschmittel"],
-					title: "Zeige im Modell, wie Sauerstoffentzug wirkt. Bei einem echten Brand gehst du in Sicherheit und rufst 112.",
-					check: (s) =>
-						s.brand === "fettpfanne" && s.loeschmittel === "ersticken",
-					witness: { brand: "fettpfanne", loeschmittel: "ersticken" },
+					title: "Wähle die brennende Pfanne. Wie reagierst du, ohne dich in Gefahr zu bringen?",
+					check: (s) => s.brand === "fettpfanne" && s.loeschmittel === "notruf",
+					witness: { brand: "fettpfanne", loeschmittel: "notruf" },
 				},
 			],
-			readouts: (s) => [
-				{
-					label: "Verbrennungsdreieck",
-					value:
-						s.loeschmittel === "brennenLassen"
-							? "Alle 3 Ecken aktiv: Brennstoff + Sauerstoff + Entzündungstemperatur → Flamme brennt."
-							: s.brand === "fettpfanne" && s.loeschmittel === "wasser"
-								? "STOPP – LEBENSGEFAHR! Wasser verdampft im 300 °C heißen Öl schlagartig → Fettexplosion!"
-								: s.loeschmittel === "wasser"
-									? "Ecke ‚Entzündungstemperatur‘ entfernt: Wasser kühlt den Brennstoff ab → Feuer aus!"
-									: "Ecke ‚Sauerstoff‘ entfernt: Ohne genügend Sauerstoff erlischt die Flamme im Modell.",
-				},
-				{
-					label: "Feuerwehr-Urteil",
-					value:
-						s.brand === "fettpfanne" && s.loeschmittel === "wasser"
-							? "Bei brennendem Öl nie Wasser benutzen! Geh in Sicherheit und ruf 112."
-							: s.loeschmittel === "brennenLassen"
-								? "Wähle eine passende Löschmethode zum Testen."
-								: "Die Flamme im Modell erlischt. Du hast die passende Bedingung erkannt!",
-				},
-			],
+			readouts: (s) => {
+				const result = fireResult(s);
+				return [
+					{ label: result.caption, value: result.observation },
+					{ label: s.brand === "fettpfanne" ? "Im Notfall" : "Im Labor", value: result.guidance },
+				];
+			},
 		},
 		stamp: {
 			id: "stamp-feuer",

@@ -56,10 +56,10 @@ the Academy's [district sketches](../geographie-realschule-5/src/data/sketches.t
 Coordinates in `src/visuals/bavaria.json` are rounded to the same 460 by
 454 map grid. No online map service is involved.
 
-Station 12 illustrates oxygen removal in a model. In an actual kitchen fire,
-children should get to safety and call 112. The accompanying exercise follows
-[DGUV guidance on fire blankets](https://publikationen.dguv.de/widgets/pdf/download/article/3703)
-for burning cooking fat.
+Station 12 models oxygen removal with a tea light. The pan fire task rewards
+getting to safety, warning others and calling 112. See the [BBK guidance on
+fire safety](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/brandschutz_node.html)
+and [DGUV guidance on fire blankets](https://publikationen.dguv.de/widgets/pdf/download/article/3703).
 
 ## Single-pass station flow → ZAM continuation
 

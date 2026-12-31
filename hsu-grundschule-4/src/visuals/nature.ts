@@ -1,4 +1,4 @@
-import { at, call, diagram, drawing, drop, gallery, pine, repeat, sun, text } from "./art";
+import { at, call, diagram, drawing, drop, flame, gallery, pine, repeat, sun, text } from "./art";
 
 const leaf = `<path d="M23 70Q9 20 97 14 92 92 23 70Z" fill="#84c175"/>
 	<path d="M13 83L81 28M35 64l4-22m-4 22 20 1m0-16 2-17m-2 17 20-1"/>`;
@@ -41,8 +41,6 @@ const corn = (loose: boolean) => `<path d="M60 90V14" stroke="#99733a" stroke-wi
 	)}`;
 const apple = `<path d="M59 27C-12-5 25 100 60 82 96 99 129 1 59 27Z" fill="#e95740"/>
 	<path d="M60 30L55 7M59 22Q77 1 89 9 84 25 59 22" fill="#73ad63"/><path d="M34 39q-5 8-1 16" stroke="white" stroke-width="4"/>`;
-const flame = `<path d="M42 84Q9 67 34 31q2 15 11 18Q38 28 62 6q0 17 15 29l8-10q27 42-7 59Z" fill="#f36433"/>
-	<path d="M48 84q-14-20 8-36l2 13 13-15q21 34-1 38Z" fill="#ffdb59" stroke="none"/>`;
 const wood = `<g fill="#c28953"><path d="M10 55l72-27q25-2 18 21L27 77Z"/><ellipse cx="22" cy="66" rx="12" ry="13" fill="#f7d298"/><path d="M40 54l42-16M23 65h-2"/></g>`;
 const cloud = `<path fill="#fff" d="M20 63a16 16 0 0 1 0-32 19 19 0 0 1 28-11c11-24 44-15 44 12 30-7 29 31 8 31Z"/>`;
 const bulb = (
@@ -113,6 +111,14 @@ export const nature = {
 		["1 · Blatt", "Die Pflanze nutzt Sonnenlicht, um Zucker herzustellen.", leaf],
 		["2 · Raupe", "Die Raupe frisst Blätter. Sie ist eine Pflanzenfresserin.", caterpillar],
 		["3 · Frosch", "Der Frosch kann die Raupe fressen. So gelangt Energie zu ihm.", frog],
+		[
+			"4 · Zersetzer",
+			"Pilze und Bakterien zersetzen tote Pflanzen und Tiere. Die frei werdenden Nährsalze nehmen Pflanzen wieder auf.",
+			`<path d="M7 82q42-31 106-3-47 20-106 3Z" fill="#bc8849"/>
+			<path d="M34 38L27 76q12 8 24 0l-4-38ZM78 55l-5 25q9 5 18-1l-4-24Z" fill="#fff3cb"/>
+			<path d="M9 42Q37-22 72 42q-32 10-63 0ZM60 58q21-44 46 0-23 8-46 0Z" fill="#b85e36"/>
+			<path d="M22 35q4-8 12-11m39 29 5-6" stroke="#ffe0a6" stroke-width="4"/>`,
+		],
 	),
 	frog: gallery(
 		[

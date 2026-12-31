@@ -1,7 +1,7 @@
 {
 	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
 	"tile_id": "zam-academy:hsu-grundschule-4",
-	"version": "2026.12.1",
+	"version": "2026.12.2",
 	"title": "Heimat- und Sachunterricht 4 Grundschule: Lottas Bayern-Forscherbuch",
 	"description": "Zwanzig kindgerechte Entdeckerstationen und einundsechzig Lernkarten zu allen sechs Lernbereichen des bayerischen LehrplanPLUS Heimat- und Sachunterricht 3/4: Demokratie und Gesellschaft, Körper und Gesundheit, Natur und Umwelt, Zeit und Wandel, Raum und Mobilität sowie Technik und Kultur. Jede Station wird im Forscherbuch einmal erkundet und anschließend in ZAM wiederholt. Vorschau; fachliche Freigabe durch eine Grundschullehrkraft und Lehrervideos stehen noch aus.",
 	"publisher": "ZAM Academy",
@@ -1351,12 +1351,12 @@
 					"tier": "tier1_fast",
 					"bloom_level": 1,
 					"question": "Warum darf brennendes Öl in einer Pfanne nie mit Wasser gelöscht werden?",
-					"concept": "Wasser verdampft schlagartig als Fettexplosion; ein Deckel erstickt die Flamme.",
+					"concept": "Wasser verdampft schlagartig und schleudert brennende Öltropfen in die Luft.",
 					"source_link": "https://academy.zam-os.org/hsu-grundschule-4/#lesson=feuer-und-brandschutz",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"Wasser verdampft schlagartig als Fettexplosion; ein Deckel erstickt die Flamme.",
+							"Wasser verdampft schlagartig und schleudert brennende Öltropfen in die Luft.",
 							"Wasser verdünnt das Öl; danach schmeckt das Essen aus der Pfanne viel zu fade."
 						],
 						"correct_index": 0
@@ -1367,8 +1367,8 @@
 							"reason": "Wasser brennt nicht, dehnt sich beim schlagartigen Verdampfen im heißen Öl aber enorm aus."
 						},
 						{
-							"text": "Bei einem Fettbrand wedelt man kräftig frische Luft zu, damit das Öl abkühlt.",
-							"reason": "Luftzufuhr liefert noch mehr Sauerstoff und facht den Brand weiter an."
+							"text": "Wasser lässt das Öl zu einem festen Klumpen werden, der die Pfanne beschädigt.",
+							"reason": "Der Wasserdampf reißt brennendes Öl mit. Geh in Sicherheit, warne andere und ruf 112."
 						}
 					]
 				},
@@ -1380,7 +1380,7 @@
 					"bloom_level": 2,
 					"question": "Welche drei Löschmethoden folgen aus dem Verbrennungsdreieck?",
 					"concept": "Unter Zündtemperatur abkühlen, Sauerstoff entziehen oder brennbaren Stoff entfernen.",
-					"sample_solution": "Weil ein Feuer alle drei Bedingungen braucht, gibt es drei Löschwege: 1. Abkühlen unter die Zündtemperatur (z. B. Lagerfeuer mit Wasser löschen), 2. Ersticken durch Entzug von Sauerstoff (z. B. Löschdecke, Sand oder Topfdeckel), 3. Entfernen des brennbaren Stoffs (z. B. Gaszufuhr abdrehen oder Brandgut wegräumen).",
+					"sample_solution": "Die Feuerwehr kann brennendes Holz mit Wasser unter die Zündtemperatur abkühlen. Im Versuch der Lehrkraft geht das Teelicht unter einem Glas aus, weil der Sauerstoff knapp wird. In einer Brandschneise fehlt dem Feuer der Brennstoff. Bei einem echten Brand gehst du in Sicherheit, warnst andere und rufst 112.",
 					"source_link": "https://academy.zam-os.org/hsu-grundschule-4/#lesson=feuer-und-brandschutz",
 					"choice_distractors": [
 						{
@@ -1389,7 +1389,7 @@
 						},
 						{
 							"text": "Bei Rauch im Haus versteckt man sich im Schrank und nimmt später langsam den Aufzug.",
-							"reason": "Im Brandfall niemals verstecken und niemals den Aufzug benutzen, sondern gebückt ins Freie gehen."
+							"reason": "Versteck dich nie und nimm keinen Aufzug. Meide verrauchte Wege, warne andere und ruf 112."
 						}
 					]
 				}
@@ -1650,24 +1650,24 @@
 					"tier": "tier1_fast",
 					"bloom_level": 1,
 					"question": "In welchen Hauptschritten entwickelte sich das Fahrrad seit 1817?",
-					"concept": "Draisine 1817 → Hochrad um 1870 → Niederrad mit Kette und Luftreifen → modernes Rad.",
+					"concept": "Draisine 1817 → Hochrad um 1870 → Niederrad mit Kette ab 1885 → modernes Rad.",
 					"source_link": "https://academy.zam-os.org/hsu-grundschule-4/#lesson=wandel-fakten-fiktion",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"Draisine 1817 → Hochrad um 1870 → Niederrad mit Kette und Luftreifen → modernes Rad.",
-							"Hochrad 1817 → Draisine um 1870 → Niederrad mit Kette und Luftreifen → modernes Rad."
+							"Draisine 1817 → Hochrad um 1870 → Niederrad mit Kette ab 1885 → modernes Rad.",
+							"Hochrad 1817 → Draisine um 1870 → Niederrad mit Kette ab 1885 → modernes Rad."
 						],
 						"correct_index": 0
 					},
 					"choice_distractors": [
 						{
 							"text": "Schon die Draisine von 1817 besaß Kettenantrieb, Gangschaltung und Luftreifen.",
-							"reason": "Projiziert spätere Erfindungen (ab 1885/1888) zurück auf die hölzerne Laufmaschine von Karl Drais."
+							"reason": "Die Draisine war eine Laufmaschine. Der Rover von 1885 hatte eine Kette und Vollgummireifen. Luftreifen kamen später hinzu."
 						},
 						{
-							"text": "Das Hochrad war viel sturzsicherer als das Niederrad mit zwei gleichen Rädern.",
-							"reason": "Gerade der hohe Schwerpunkt über dem Vorderrad führte beim Hochrad zu schweren Kopfüber-Stürzen."
+							"text": "Auf dem Hochrad saß man tiefer und kippte seltener nach vorn als auf dem Niederrad.",
+							"reason": "Auf dem Hochrad saß man hoch über dem Vorderrad. Bei einem Hindernis konnte man leicht nach vorn kippen."
 						}
 					]
 				},

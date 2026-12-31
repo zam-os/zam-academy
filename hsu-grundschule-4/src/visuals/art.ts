@@ -44,6 +44,8 @@ export const sun = `<circle r="16" fill="#ffcd56" stroke="#ba651a"/>
 	${repeat(12, (i) => `<path transform="rotate(${i * 30})" d="M0 -21v-5" stroke="#ba651a" stroke-width="3"/>`)}`;
 export const drop = `<path d="M0 -31C-6 -19 -22 -3 -22 9a22 22 0 0 0 44 0C22 -4 5 -19 0 -31Z" fill="#66c9ef"/>
 	<path d="M-10 2q-7 11 3 17" stroke="white" stroke-width="4"/>`;
+export const flame = `<path d="M42 84Q9 67 34 31q2 15 11 18Q38 28 62 6q0 17 15 29l8-10q27 42-7 59Z" fill="#f36433"/>
+	<path d="M48 84q-14-20 8-36l2 13 13-15q21 34-1 38Z" fill="#ffdb59" stroke="none"/>`;
 export const pine = `<path d="M0 0v-20" stroke="#75472e" stroke-width="6"/>
 	<path d="M0 -64l-16 26h7l-14 25h46L9 -38h7Z" fill="#389277"/>
 	<path d="M0 -58v42h17L4 -40h7Z" fill="#236755" stroke="none"/>`;
