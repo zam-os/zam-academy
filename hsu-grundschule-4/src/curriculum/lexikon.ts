@@ -60,9 +60,9 @@ export const REFERENCE_TABLES: ReadonlyArray<ReferenceTable> = [
 		subtitle: "Fehlt nur eine Voraussetzung, erlischt das Feuer",
 		rows: [
 			{ key: "Brennbarer Stoff fehlt", value: "Brennstoff entfernen (z. B. Gashahn zudrehen, Brandgut wegräumen)" },
-			{ key: "Sauerstoff fehlt", value: "Ersticken mit Löschdecke, Sand, Schaum oder passendem Topfdeckel" },
+			{ key: "Sauerstoff fehlt", value: "Ersticken durch Sauerstoffentzug, zum Beispiel beim Teelicht unter einem Glas" },
 			{ key: "Zündtemperatur unterschritten", value: "Abkühlen mit Wasser (z. B. bei Holz-, Papier- oder Lagerfeuer)" },
-			{ key: "Achtung Fettbrand / Strom!", value: "Niemals Wasser in brennendes Öl gießen (Fettexplosion!) – Deckel drauf!" },
+			{ key: "Achtung Fettbrand / Strom!", value: "Nie mit Wasser löschen! Abstand halten, andere warnen und von einem sicheren Ort 112 rufen." },
 		],
 	},
 	{

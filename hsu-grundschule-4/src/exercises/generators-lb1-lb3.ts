@@ -1068,20 +1068,20 @@ export function generateLb1ToLb3Task(
 				{
 					contextTag: "Proben-Profi · Löschmethode begründen",
 					prompt:
-						"In der Küche entzündet sich heißes Speiseöl in einer Pfanne. Warum darf man NIEMALS mit Wasser löschen, sondern legt einen passenden Topfdeckel oder eine Löschdecke darauf?",
+						"In der Küche entzündet sich heißes Speiseöl in einer Pfanne. Warum ist Wasser hier gefährlich und warum geht die Flamme im Modell ohne Sauerstoff aus?",
 					correct:
-						"Wasser verdampft im über 300 °C heißen Öl schlagartig und reißt brennende Fetttropfen als Stichflamme mit; der Deckel entzieht dem Feuer sicher den Sauerstoff.",
+						"Wasser verdampft schlagartig und schleudert brennende Fetttropfen in die Luft. Ohne Sauerstoff fehlt eine Bedingung für das Feuer.",
 					wrongs: [
 						"Weil Wasser selbst ein brennbarer Stoff wie Benzin ist.",
-						"Weil kaltes Wasser den Topfdeckel zum Schmelzen bringt.",
+						"Weil kaltes Wasser die Pfanne zum Schmelzen bringt.",
 					],
 					wrongReasons: [
 						"Wasser brennt nicht, verdampft aber im heißen Fett explosionsartig auf das Vielfache seines Volumens!",
-						"Gefährlich ist die schlagartige Wasserdampf-Fettexplosion; Ersticken per Deckel stoppt die Sauerstoffzufuhr.",
+						"Der Wasserdampf reißt brennende Fetttropfen mit. So entsteht eine Fettexplosion.",
 					],
-					hint: "Begründe doppelt: 1. Was passiert mit Wassertropfen im siedend heißen Öl? 2. Welche Ecke des Feuerdreiecks nimmt der Deckel weg?",
+					hint: "Was passiert mit Wassertropfen in heißem Öl? An welcher Ecke des Feuerdreiecks steht die Luft?",
 					explanation:
-						"Fettbrände werden immer durch Ersticken (Sauerstoffentzug) und Abschalten des Herds bekämpft – niemals mit Wasser!",
+						"Wasser kann eine Fettexplosion auslösen. Geh in Sicherheit, warne andere und rufe 112. Versuche nie, den Brand selbst zu löschen.",
 				},
 				{
 					contextTag: "Proben-Profi · Wasser am Lagerfeuer",

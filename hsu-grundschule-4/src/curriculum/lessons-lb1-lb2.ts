@@ -19,19 +19,19 @@ export const LESSONS_LB1_LB2: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🗳️",
+				visual: "vote",
 				title: "Die 5 Wahlgrundsätze",
 				lottaPrompt: "Ben möchte wählen, ohne dass ihm jemand über die Schulter schaut. Welche Idee hast du für die Klasse?",
 				text: "Allgemein, frei, gleich, geheim und unmittelbar – so bleibt jede demokratische Wahl fair.",
 			},
 			{
-				icon: "🤝",
+				visual: "council",
 				title: "Rechte & Pflichten",
 				lottaPrompt: "Ich möchte im Klassenrat unbedingt etwas sagen. Mira spricht noch. Was wäre jetzt fair?",
 				text: "Wer das Recht hat, mitzubestimmen und gehört zu werden, hat auch die Pflicht, Regeln einzuhalten und andere zu achten.",
 			},
 			{
-				icon: "🌍",
+				visual: "rights",
 				title: "Kinderrechte & Vielfalt",
 				lottaPrompt: "Mia und Amir feiern zu Hause unterschiedliche Feste. Welche Rechte haben die beiden gemeinsam?",
 				text: "Die UN-Kinderrechtskonvention schützt jedes Kind. Verschiedene Feste, Speisen und Bräuche bereichern unser Zusammenleben.",
@@ -213,19 +213,19 @@ export const LESSONS_LB1_LB2: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🚒",
+				visual: "town",
 				title: "Pflichtaufgaben",
 				lottaPrompt: "Ich fülle meine Trinkflasche am Wasserhahn. Wer kümmert sich darum, dass dort sauberes Wasser ankommt?",
 				text: "Muss jede Gemeinde erledigen: Trinkwasser, Abwasser, Feuerwehr, Grundschulgebäude, Straßenbau.",
 			},
 			{
-				icon: "🏊",
+				visual: "leisure",
 				title: "Freiwillige Aufgaben",
 				lottaPrompt: "Im Ort ist Geld für ein neues Angebot da. Würdest du lieber ein Freibad oder eine Bücherei vorschlagen?",
 				text: "Schöne Zusatzangebote, wenn genug Geld im Haushalt ist: Freibad, Bücherei, Musikschule, Feste.",
 			},
 			{
-				icon: "🪪",
+				visual: "office",
 				title: "Übertragene Aufgaben",
 				lottaPrompt: "Für ihren neuen Ausweis geht Mia ins Rathaus. Da erledigt die Gemeinde einen Auftrag des Staates.",
 				text: "Staatliche Aufgaben im Rathaus: Einwohnermeldeamt (Pässe/Ausweise), Standesamt, Organisation von Wahlen.",
@@ -401,19 +401,19 @@ export const LESSONS_LB1_LB2: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "📱",
+				visual: "media",
 				title: "Funktionen von Medien",
 				lottaPrompt: "Ein Podcast bringt mich zum Lachen. In einem anderen lerne ich Vogelstimmen kennen. Wofür nutzt du Medien?",
 				text: "Information (lernen/wissen), Kommunikation (austauschen) und Unterhaltung (Spaß/Entspannung) – oft auch gemischt!",
 			},
 			{
-				icon: "👀",
+				visual: "shelf",
 				title: "Regal-Tricks im Markt",
 				lottaPrompt: "Vor meiner Nase steht eine bunte Müslipackung. Wo im Regal könnte ich noch nachsehen?",
 				text: "Sicht-/Griffzone = teure Markenware; Bück- und Streckzone = günstigere Ware; Kasse = Quengelware.",
 			},
 			{
-				icon: "♻️",
+				visual: "reuse",
 				title: "Nachhaltiger Konsum",
 				lottaPrompt: "Mein Rucksack hat ein Loch. Ob ich ihn mit einem Flicken noch auf die nächste Wanderung mitnehmen kann?",
 				text: "Qualität statt Wegwerfware, Mehrweg statt Einweg und vor jedem Kauf fragen: Wunsch oder echter Bedarf?",
@@ -583,19 +583,19 @@ export const LESSONS_LB1_LB2: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🛡️",
+				visual: "protection",
 				title: "Natürlicher Schutz",
 				lottaPrompt: "Ein Staubkorn fliegt auf mein Auge zu. Was tut mein Körper, bevor ich überhaupt darüber nachdenke?",
 				text: "Augenhöhle (Stöße), Augenbrauen (Schweiß), Lider & Wimpern (Staub), Tränenflüssigkeit (Reinigung).",
 			},
 			{
-				icon: "☀️",
+				visual: "pupil",
 				title: "Pupillenreflex",
 				lottaPrompt: "Eben warst du noch draußen, jetzt gehst du ins dunkle Kino. Was macht deine Pupille?",
 				text: "Helles Licht → Pupille klein (Blendungsschutz). Dunkelheit → Pupille groß (mehr Lichteinfall).",
 			},
 			{
-				icon: "🧠",
+				visual: "light",
 				title: "Der Weg des Lichts",
 				lottaPrompt: "Folge dem Licht durch das Auge. Wo entsteht das Bild, das auf dem Kopf steht?",
 				text: "Hornhaut → Pupille → Linse → Glaskörper → Netzhaut (Bild steht kopf) → Sehnerv → Gehirn.",
@@ -765,19 +765,19 @@ export const LESSONS_LB1_LB2: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🫧",
+				visual: "baby",
 				title: "Fruchtblase & Fruchtwasser",
 				lottaPrompt: "Ein Baby kann im Bauch strampeln. Was umgibt es dabei wie ein weiches Kissen?",
 				text: "Umhüllen das Baby wie ein warmes Schutzkissen gegen Stöße und ermöglichen Bewegungen.",
 			},
 			{
-				icon: "🔗",
+				visual: "supply",
 				title: "Plazenta & Nabelschnur",
 				lottaPrompt: "Ein ungeborenes Kind isst noch kein Brot. Auf welchem Weg bekommt es Nährstoffe?",
 				text: "Versorgen das ungeborene Kind 9 Monate lang zuverlässig mit Sauerstoff und Nährstoffen.",
 			},
 			{
-				icon: "🌿",
+				visual: "growing",
 				title: "Beginnende Pubertät",
 				lottaPrompt: "Mia braucht schon wieder neue Schuhe. Bens alte Schuhe passen noch. Dabei sind die beiden gleich alt!",
 				text: "Jedes Kind entwickelt sich im eigenen Tempo – Körperpflege, Geduld und Respekt helfen dabei.",
@@ -959,19 +959,19 @@ export const LESSONS_LB1_LB2: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "☎️",
+				visual: "emergency",
 				title: "Notruf 112 & 5 W-Fragen",
 				lottaPrompt: "Auf dem Schulhof braucht jemand Hilfe. Wie beschreibst du am Telefon den Ort so, dass er gut zu finden ist?",
 				text: "Wo? Was? Wie viele? Welche Art der Verletzung? Warten auf Rückfragen! Europaweit kostenlos.",
 			},
 			{
-				icon: "🩹",
+				visual: "aid",
 				title: "Kleine Verletzungen",
 				lottaPrompt: "Beim Fangenspielen hat sich Ben das Knie aufgeschürft. Was aus dem Erste-Hilfe-Kasten passt dazu?",
 				text: "Schürfwunde keimfrei mit Pflaster abdecken; Prellung/Stich am Arm kühlen; Nasenbluten: Kopf nach vorn!",
 			},
 			{
-				icon: "🛟",
+				visual: "response",
 				title: "Schock & Bewusstlosigkeit",
 				lottaPrompt: "Ein Kind antwortet nicht, als du es ansprichst. Wen kannst du sofort zu Hilfe rufen?",
 				text: "Kreislaufschwäche: Beine hochlagern & wärmen. Bewusstlos mit normaler Atmung: stabile Seitenlage + 112!",
@@ -1180,19 +1180,19 @@ export const LESSONS_LB1_LB2: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🛑",
+				visual: "boundaries",
 				title: "Mein Körper gehört mir",
 				lottaPrompt: "Mira möchte heute keine Umarmung. Mit welchen Worten könnte sie das sagen?",
 				text: "Du hast das Recht, bei unangenehmer Nähe klar ‚Nein!‘ zu sagen – und respektierst auch jedes ‚Stopp!‘ anderer.",
 			},
 			{
-				icon: "🗣️",
+				visual: "secrets",
 				title: "Gute vs. schlechte Geheimnisse",
 				lottaPrompt: "Eine Überraschung kann richtig schön sein. Und wenn ein Geheimnis plötzlich Angst macht? Wer hört dir zu?",
 				text: "Macht ein Geheimnis Angst oder Druck, darfst und sollst du es immer einer Vertrauensperson erzählen.",
 			},
 			{
-				icon: "🚲",
+				visual: "filters",
 				title: "Echt statt gefiltert",
 				lottaPrompt: "Wie sähe mein Fell wohl mit einem Fotofilter aus? Auf einem Plakat lässt sich so manches verändern.",
 				text: "Werbebilder sind bearbeitet. Bewegung, Freunde, Hobbys und Erholung schenken echtes Wohlbefinden.",

@@ -23,6 +23,44 @@ model, consult two residents and put forward a reasoned proposal. Either
 site can earn the existing common-good lab goal. Each resident's words appear
 in writing. Read-aloud is available when the device offers a local German voice.
 
+## Visual exploration
+
+Each of the 60 discovery cards has an illustrated comparison or a diagram
+with selectable details. The choices use native buttons. Changing the
+selection updates a short German observation and leaves the learner's
+quiz results, lab goals and stamps alone. The field map previews the
+first discovery at each station.
+
+In [station 15](https://academy.zam-os.org/hsu-grundschule-4/#lesson=wandel-fakten-fiktion),
+choose a bicycle to inspect the steering handle, front pedals or rear
+chain drive. The timeline dates refer to stages in bicycle development.
+The captions date the individual exhibits. The
+[Science Museum's Rover entry](https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885)
+documents the chain drive and solid rubber tyres on the 1885 bicycle.
+
+### Image credits
+
+The three Wikimedia Commons photographs are resized WebP copies. The
+yellow rings are separate overlays. The credits and source URLs also
+appear in the app, including in the offline ZIP.
+
+| File | Exhibit and photographer | Licence |
+| --- | --- | --- |
+| [draisine.webp](src/visuals/draisine.webp) | [Draisine, around 1820](https://commons.wikimedia.org/wiki/File:Draisine_or_Laufmaschine,_c._1820_-_Kurpf%C3%A4lzisches_Museum_der_Stadt_Heidelberg_-_Heidelberg,_Germany_-_DSC01526.jpg), Kurpfälzisches Museum Heidelberg, Daderot | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [hochrad.webp](src/visuals/hochrad.webp) | [Penny-farthing, around 1890](https://commons.wikimedia.org/wiki/File:Penny-farthing_%28hochrad%29,_Salzderhelden_bei_Einbeck,_c._1890_AD_-_Braunschweigisches_Landesmuseum_-_DSC04809.JPG), Braunschweigisches Landesmuseum, Daderot | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [niederrad.webp](src/visuals/niederrad.webp) | [Rover safety bicycle of 1885 (left cropped)](https://commons.wikimedia.org/wiki/File:Rover_safety_bicycle_of_1885_%28left_cropped%29.jpg), Science Museum London, Jonathan Cardy | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), retained for this copy |
+
+The schematic map in station 17 uses the Bavaria outline and rivers
+from [Natural Earth](../geographie-realschule-5/src/data/NOTICE.md) and
+the Academy's [district sketches](../geographie-realschule-5/src/data/sketches.ts).
+Coordinates in `src/visuals/bavaria.json` are rounded to the same 460 by
+454 map grid. No online map service is involved.
+
+Station 12 illustrates oxygen removal in a model. In an actual kitchen fire,
+children should get to safety and call 112. The accompanying exercise follows
+[DGUV guidance on fire blankets](https://publikationen.dguv.de/widgets/pdf/download/article/3703)
+for burning cooking fat.
+
 ## Single-pass station flow → ZAM continuation
 
 Each station is designed to be experienced **once** in Academy to build vivid

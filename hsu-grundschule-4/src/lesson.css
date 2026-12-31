@@ -26,7 +26,7 @@
 }
 .step-picker {
 	display: grid;
-	grid-template-columns: auto minmax(0, 12rem);
+	grid-template-columns: auto minmax(0, min(25vw, 18rem));
 	gap: 0.55rem;
 	align-items: center;
 }
@@ -102,19 +102,8 @@
 	font-weight: 700;
 }
 .discovery-fact {
-	padding: 1rem;
-	background: var(--stage-soft);
-	border-radius: 14px;
-	display: flex;
-	gap: 0.9rem;
-	align-items: center;
-}
-.discovery-fact span {
-	font-size: 2.1rem;
-}
-.discovery-fact p {
-	margin: 0;
-	font-size: 1.12rem;
+	margin: 0 0 1rem;
+	font-size: 1.08rem;
 }
 .reading {
 	margin-top: 0.9rem;
