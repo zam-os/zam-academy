@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { LESSONS } from "../src/curriculum";
+import { assert, describe, expect, it } from "vitest";
+import { LESSONS, LESSON_BY_ID } from "../src/curriculum";
 import {
 	applyLabOption,
 	defaultLabState,
@@ -61,6 +61,32 @@ describe("Interactive Mitmach-Labore across all 20 stations", () => {
 			}
 		});
 	}
+
+	it("Station 12 rewards only getting help for a pan fire and never shows the fire as out", () => {
+		const lesson = LESSON_BY_ID.get("feuer-und-brandschutz");
+		assert.isDefined(lesson);
+		const states = cartesianStates(lesson.lab.controls).filter((s) => s.brand === "fettpfanne");
+		expect(states.some((s) => s.loeschmittel === "notruf")).toBe(true);
+		for (const state of states) {
+			const result = evaluateLab(lesson, state);
+			const scene = renderLabSceneSvg(lesson, state);
+			const called = state.loeschmittel === "notruf";
+			expect(result.reachedGoalIds).toEqual(called ? ["g12-fett"] : []);
+			expect(scene.includes("Hilfe gerufen")).toBe(called);
+			expect(scene).not.toMatch(/gelöscht|erloschen|✅/);
+			expect(result.readouts.some((r) => r.value.includes("112"))).toBe(true);
+			if (state.loeschmittel === "wasser") expect(scene).toContain("Fettexplosion");
+		}
+	});
+
+	it("Station 12 uses water to cool wood only", () => {
+		const lesson = LESSON_BY_ID.get("feuer-und-brandschutz");
+		assert.isDefined(lesson);
+		for (const brand of ["kerze", "lagerfeuer", "fettpfanne"]) {
+			const scene = renderLabSceneSvg(lesson, { brand, loeschmittel: "wasser" });
+			expect(scene.includes("Flamme erloschen")).toBe(brand === "lagerfeuer");
+		}
+	});
 
 	it("Station 16 (orientierung-und-kartenlesen): only reports 6 cm = 1,5 km when the 1 : 25 000 hiking map is active", () => {
 		const station16 = LESSONS.find(

@@ -1,3 +1,6 @@
+import { at, call, flame } from "../visuals/art";
+import { fireResult } from "./fire";
+import { bicycles } from "../visuals/bicycles";
 import { escapeHtml } from "../model/format";
 import type { LabState, Lesson } from "../model/types";
 
@@ -362,11 +365,22 @@ function renderSceneBody(lessonId: string, s: LabState): string {
 		}
 
 		case "feuer-und-brandschutz": {
-			const greaseExplosion = s.brand === "fettpfanne" && s.loeschmittel === "wasser";
-			const extinguished =
-				(s.brand === "kerze" && (s.loeschmittel === "ersticken" || s.loeschmittel === "wasser")) ||
-				(s.brand === "lagerfeuer" && (s.loeschmittel === "wasser" || s.loeschmittel === "ersticken")) ||
-				(s.brand === "fettpfanne" && s.loeschmittel === "ersticken");
+			const { caption, extinguished } = fireResult(s);
+			if (s.brand === "fettpfanne") {
+				const safe = s.loeschmittel === "notruf";
+				return `
+					${panelCard(14, 14, 612, 212, "Brennendes Öl in der Pfanne")}
+					<g fill="none" stroke="#293e46" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+						${at(86, 38, flame)}
+						<path d="M199 127l65-19" stroke="#77899b" stroke-width="12"/>
+						<path d="M77 119h138q-6 34-34 34h-70q-28 0-34-34Z" fill="#435967"/>
+						<path d="M295 101h76l-25-23m25 23-25 23" stroke="#41958b" stroke-width="10"/>
+						${at(409, 38, call, 1.35)}
+					</g>
+					${badge(40, 174, 218, caption, false)}
+					${badge(365, 174, 250, safe ? "In Sicherheit · Hilfe gerufen ✓" : "Abstand halten · Warnen · 112 rufen", safe)}
+				`;
+			}
 			return `
 				${panelCard(14, 14, 294, 212, "Das Verbrennungsdreieck")}
 				<polygon points="161,60 76,178 246,178" fill="${extinguished ? "#dcfce7" : "#ffedd5"}" stroke="${extinguished ? "#16a34a" : "#ea580c"}" stroke-width="3"/>
@@ -375,11 +389,11 @@ function renderSceneBody(lessonId: string, s: LabState): string {
 				<text x="236" y="196" text-anchor="middle" font-size="11" font-weight="800" fill="var(--lab-ink, #9a3412)">Sauerstoff</text>
 				<text x="161" y="140" text-anchor="middle" font-size="28">${extinguished ? "✅💨" : "🔥"}</text>
 
-				${panelCard(322, 14, 304, 212, "Lösch-Prüfstand")}
-				<rect x="344" y="48" width="260" height="110" rx="10" fill="${greaseExplosion ? "#fecaca" : extinguished ? "#dcfce7" : "#fff7ed"}" stroke="${greaseExplosion ? "#dc2626" : extinguished ? "#16a34a" : "#f97316"}" stroke-width="2"/>
-				<text x="474" y="92" text-anchor="middle" font-size="28">${greaseExplosion ? "💥🔥💦" : extinguished ? "🛡️💨" : s.brand === "fettpfanne" ? "🍳🔥" : s.brand === "lagerfeuer" ? "🪵🔥" : "🕯️🔥"}</text>
-				<text x="474" y="128" text-anchor="middle" font-size="11.5" font-weight="800" fill="${greaseExplosion ? "#991b1b" : "#1e293b"}">${greaseExplosion ? "GEFAHR: Fettexplosion durch Wasser!" : extinguished ? (s.loeschmittel === "ersticken" ? "Sauerstoff entzogen (erstickt)!" : "Unter Zündtemperatur gekühlt!") : "Feuer hat alle 3 Bedingungen"}</text>
-				${badge(394, 182, 160, extinguished ? "Sicher gelöscht ✓" : greaseExplosion ? "NIEMALS Wasser auf Öl!" : "Noch nicht gelöscht", extinguished)}
+				${panelCard(322, 14, 304, 212, "Versuch im Modell")}
+				<rect x="344" y="48" width="260" height="110" rx="10" fill="${extinguished ? "#dcfce7" : "#fff7ed"}" stroke="${extinguished ? "#16a34a" : "#f97316"}" stroke-width="2"/>
+				<text x="474" y="92" text-anchor="middle" font-size="28">${extinguished ? "💨" : s.brand === "lagerfeuer" ? "🪵🔥" : "🕯️"}</text>
+				<text x="474" y="128" text-anchor="middle" font-size="13" font-weight="800" fill="#1e293b">${escapeHtml(caption)}</text>
+				${badge(394, 182, 160, extinguished ? "Flamme erloschen" : "Flamme brennt", extinguished)}
 			`;
 		}
 
@@ -445,32 +459,11 @@ function renderSceneBody(lessonId: string, s: LabState): string {
 			const rad = s.fahrradStufe;
 			const getrennt = s.ritterCheck === "getrennt";
 			const erinnern = s.gedenktag === "erinnern";
+			const bike = bicycles.find(b => b.id === rad) ?? bicycles[0];
 			return `
 				${panelCard(14, 14, 224, 212, "Fahrrad-Entwicklung")}
-				${
-					rad === "niederrad"
-						? `<g>
-							<circle cx="80" cy="132" r="24" fill="none" stroke="#15803d" stroke-width="4"/>
-							<circle cx="172" cy="132" r="24" fill="none" stroke="#15803d" stroke-width="4"/>
-							<polyline points="80,132 118,132 146,96 102,96 80,132" fill="none" stroke="#2563eb" stroke-width="3"/>
-							<line x1="146" y1="84" x2="172" y2="132" stroke="#2563eb" stroke-width="3"/>
-							<ellipse cx="99" cy="132" rx="20" ry="6" fill="none" stroke="#dc2626" stroke-width="2"/>
-							<text x="126" y="174" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">1885: Kette + Luftreifen</text>
-						</g>`
-						: rad === "hochrad"
-							? `<g>
-								<circle cx="96" cy="116" r="38" fill="none" stroke="#b45309" stroke-width="4"/>
-								<circle cx="168" cy="142" r="12" fill="none" stroke="#b45309" stroke-width="3"/>
-								<path d="M 96 78 Q 148 92 168 142" fill="none" stroke="#78350f" stroke-width="3"/>
-								<text x="126" y="174" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">1870: Hochrad (Sturzgefahr!)</text>
-							</g>`
-							: `<g>
-								<circle cx="82" cy="132" r="22" fill="none" stroke="#92400e" stroke-width="4"/>
-								<circle cx="170" cy="132" r="22" fill="none" stroke="#92400e" stroke-width="4"/>
-								<line x1="82" y1="112" x2="170" y2="112" stroke="#92400e" stroke-width="5"/>
-								<text x="126" y="174" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">1817: Draisine ohne Pedale</text>
-							</g>`
-				}
+				<image href="${bike.photo}" x="23" y="42" width="206" height="118" />
+				<text x="126" y="176" text-anchor="middle" font-size="12" font-weight="700" fill="var(--lab-ink)">${bike.era} · ${bike.name}</text>
 				${badge(46, 186, 160, rad === "niederrad" ? "Alltagssicher ✓" : "Frühe Vorstufe", rad === "niederrad")}
 
 				${panelCard(250, 14, 184, 212, "Fakt vs. Fiktion")}

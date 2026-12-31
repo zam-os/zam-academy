@@ -1,3 +1,4 @@
+import { fireResult } from "../labs/fire";
 import type { Lesson } from "../model/types";
 
 export const LESSONS_LB3: ReadonlyArray<Lesson> = [
@@ -19,22 +20,22 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🌳",
+				visual: "forest",
 				title: "5 Stockwerke des Waldes",
 				lottaPrompt: "Vom Moos bis zur Baumkrone hat der Wald Stockwerke. Auf welcher Höhe streift mein Bauch durchs Gras?",
 				text: "Von unten nach oben: Wurzelschicht, Moosschicht, Krautschicht, Strauchschicht, Baumschicht.",
 			},
 			{
-				icon: "🐟",
+				visual: "pond",
 				title: "Angepasstheit am Wasser",
 				lottaPrompt: "Eine Ente paddelt an mir vorbei. Zwischen ihren Zehen spannt sich eine Haut. Wobei hilft sie wohl?",
 				text: "Forelle: Stromlinienform & Kiemen; Stockente: Schwimmhäute & Bürzeldrüse; Seerose: Luftkanäle für Auftrieb.",
 			},
 			{
-				icon: "🔗",
+				visual: "food",
 				title: "Nahrungskette",
-				lottaPrompt: "Der Reiher fängt einen Fisch. Wovon hat sich wohl das Futter des Fisches ernährt?",
-				text: "Pflanze (Erzeuger) → Pflanzenfresser → Fleischfresser → Zersetzer (machen daraus wieder Nährsalze).",
+				lottaPrompt: "Der Frosch frisst eine Raupe. Woher hat die Raupe ihre Energie?",
+				text: "Pflanze (Erzeuger) → Pflanzenfresser → Fleischfresser. Zersetzer bauen die Reste aller drei ab. Dabei werden Nährsalze frei.",
 			},
 		],
 		workedExample: {
@@ -211,19 +212,19 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🐸",
+				visual: "frog",
 				title: "Grasfrosch-Entwicklung",
 				lottaPrompt: "Die Kaulquappe hat einen Schwanz und keine Beine. Woran erkennst du später den jungen Frosch?",
 				text: "Laich → Kaulquappe (Kiemen) → erst Hinterbeine, dann Vorderbeine → Jungfrosch an Land (Lunge & feuchte Haut).",
 			},
 			{
-				icon: "🐞",
+				visual: "beetle",
 				title: "Marienkäfer-Verwandlung",
 				lottaPrompt: "Eine Larve schnappt sich eine Blattlaus. Kaum zu glauben, dass aus diesem kleinen Jäger ein Marienkäfer wird!",
 				text: "Ei → Larve (Blattlausjäger) → Puppe (Ruhestadium mit Umbau) → erwachsener Käfer.",
 			},
 			{
-				icon: "🐕",
+				visual: "canines",
 				title: "Wolf & Haushund",
 				lottaPrompt: "Wolf und Haushund haben beide eine feine Nase. Was kann ein Hund damit bemerken, bevor du es siehst?",
 				text: "Gleiche Abstammung & feine Sinne; beim fremden Hund: ruhig stehen bleiben, Besitzer fragen, Fressplatz tabu!",
@@ -402,19 +403,19 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🥚",
+				visual: "egg",
 				title: "Eierstempel knacken",
 				lottaPrompt: "Auf dem Ei steht ein winziger Code. Welche Ziffer verrät dir, wie die Henne gehalten wurde?",
 				text: "0 = Bio, 1 = Freiland, 2 = Bodenhaltung, 3 = Käfig/Kleingruppe · DE = Deutschland · 09 = Bayern.",
 			},
 			{
-				icon: "🌾",
+				visual: "grain",
 				title: "Heimisches Getreide",
 				lottaPrompt: "Die Ähre sieht aus, als hätte sie einen Bart. Bei welchem Getreide fallen dir diese langen Borsten auf?",
 				text: "Ährengetreide: Weizen, Roggen, Gerste (lange Grannen). Rispengetreide: Hafer.",
 			},
 			{
-				icon: "🚜",
+				visual: "harvest",
 				title: "Regional & saisonal",
 				lottaPrompt: "Im Januar und im Juni gibt es Erdbeeren zu kaufen. Wann könnten sie frisch vom Feld nebenan kommen?",
 				text: "Kurze Transportwege, keine beheizten Winter-Gewächshäuser, frische Ernte aus der Umgebung.",
@@ -593,19 +594,19 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🔌",
+				visual: "conductors",
 				title: "Leiter & Nichtleiter",
 				lottaPrompt: "Eine Bleistiftmine zwischen den Metallstücken? Die hat sich bei den Leitern wohl doch nicht verirrt!",
 				text: "Leiter: Metalle (Kupfer, Eisen), Graphit (Bleistiftmine), Salzwasser. Nichtleiter: Plastik, Gummi, Holz, Glas.",
 			},
 			{
-				icon: "📐",
+				visual: "circuit",
 				title: "Geschlossener Stromkreis",
 				lottaPrompt: "Das Lämpchen im Modell bleibt dunkel. Verfolge den Weg von einem Batteriepol bis zum anderen.",
 				text: "Von Pol zu Pol ohne Lücke! Wirkungen: Licht, Wärme, Bewegung und Magnetismus.",
 			},
 			{
-				icon: "⚡",
+				visual: "energy",
 				title: "230 V Gefahr & Umwelt",
 				lottaPrompt: "Wenn ich beim Rausgehen das Licht ausschalte, spare ich Strom. Wo fällt dir noch etwas ein?",
 				text: "Steckdose (230 V) = Lebensgefahr, Wasser leitet! Erneuerbare Energien + Stromsparen schützen das Klima.",
@@ -787,27 +788,27 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 			"Aus der 1. und 2. Klasse kennst du schon Rauchmelder, Fluchtwege in der Schule und den sicheren Umgang mit Streichhölzern.",
 		storyParagraphs: [
 			"Feuer spendet Wärme und Licht, kann aber außer Kontrolle geraten. Damit überhaupt eine Verbrennung stattfindet, müssen immer genau drei Voraussetzungen gleichzeitig erfüllt sein – das berühmte Verbrennungsdreieck: 1. ein brennbarer Stoff (z. B. Holz, Wachs, Papier, Öl), 2. Sauerstoff (aus der Luft) und 3. die passende Entzündungstemperatur (Zündwärme, die bei Streichholzkopf, Papier, Holz oder Eisen ganz unterschiedlich hoch liegt).",
-			"Aus dem Verbrennungsdreieck kannst du jede Löschmethode logisch ableiten! Denn sobald auch nur EINE der drei Ecken fehlt, erlischt das Feuer sofort: Mit Wasser kühlst du brennendes Holz oder Papier unter seine Entzündungstemperatur ab. Mit einem Glas über dem Teelicht, Sand, einem Topfdeckel oder einer Löschdecke erstickst du die Flamme durch Entzug von Sauerstoff. Und wenn Waldarbeiter eine Schneise schlagen oder man das Gas abdreht, nimmt man den brennbaren Stoff weg.",
-			"Lebenswichtige Sicherheitsregel: Einen Fett- oder Ölbrand in der Küche sowie brennende Elektrogeräte darfst du NIEMALS mit Wasser löschen! Heißes Fett ist über 300 °C heiß – ein Schuss Wasser verdampft schlagartig zu einer riesigen Dampfwolke (aus 1 Liter Wasser werden rund 1 700 Liter Wasserdampf!) und reißt brennende Fetttropfen in einer gefährlichen Fettexplosion mit. Richtig: Herd ausschalten, Flamme mit einem passenden Metalldeckel oder einer Löschdecke ersticken (Sauerstoff entziehen!) und im Brandfall: Ruhe bewahren, Raum verlassen, Türen schließen (kein Aufzug!), Notruf 112!",
+			"Aus dem Verbrennungsdreieck kannst du jede Löschmethode logisch ableiten! Denn sobald auch nur EINE der drei Ecken fehlt, erlischt das Feuer sofort: Mit Wasser kühlst du brennendes Holz oder Papier unter seine Entzündungstemperatur ab. Im Versuch mit der Lehrkraft erlischt das Teelicht unter einem Glas, weil die Flamme nicht mehr genug Sauerstoff bekommt. Und wenn Waldarbeiter eine Schneise schlagen oder man das Gas abdreht, nimmt man den brennbaren Stoff weg.",
+			"Lebenswichtige Sicherheitsregel: Einen Fett- oder Ölbrand in der Küche sowie brennende Elektrogeräte darfst du NIEMALS mit Wasser löschen! Im brennenden Fett verdampft Wasser schlagartig. Der Dampf reißt brennende Fetttropfen mit. So entsteht eine gefährliche Fettexplosion. Halte Abstand, warne andere, bring dich in Sicherheit und rufe 112. Versuche als Kind nie, den Brand selbst zu löschen.",
 		],
 		factCards: [
 			{
-				icon: "🔺",
+				visual: "fire",
 				title: "Das Verbrennungsdreieck",
 				lottaPrompt: "Zum Feuer gehören drei Bedingungen. An welche davon erinnert dich die Luft um uns herum?",
 				text: "1. Brennbarer Stoff + 2. Sauerstoff + 3. Entzündungstemperatur. Fehlt eine Ecke, geht das Feuer aus!",
 			},
 			{
-				icon: "🪣",
+				visual: "extinguish",
 				title: "Drei Löschprinzipien",
 				lottaPrompt: "Welche Ecke des Verbrennungsdreiecks fehlt, wenn die Flamme keinen Sauerstoff mehr bekommt?",
-				text: "Abkühlen (Wasser bei Holz), Ersticken / Sauerstoff entziehen (Deckel, Sand, Löschdecke), Brennstoff entfernen.",
+				text: "Die Feuerwehr kann ein Feuer abkühlen, ihm Sauerstoff entziehen oder den Brennstoff entfernen.",
 			},
 			{
-				icon: "⚠️",
+				visual: "grease",
 				title: "Achtung Fettbrand!",
 				lottaPrompt: "In der Küche brennt Öl in einer Pfanne. Warum wäre Wasser hier besonders gefährlich?",
-				text: "Niemals Wasser in brennendes Öl gießen (Fettexplosion)! Immer mit Topfdeckel oder Löschdecke ersticken.",
+				text: "Brennendes Öl und Wasser führen zu einer Fettexplosion. Halte Abstand und hol Hilfe. Versuche nie, den Brand selbst zu löschen.",
 			},
 		],
 		workedExample: {
@@ -823,7 +824,7 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 				"Jede Löschmethode greift gezielt eine Voraussetzung des Verbrennungsdreiecks an.",
 		},
 		merksatz:
-			"Verbrennungsdreieck: Brennbarer Stoff + Sauerstoff + Entzündungstemperatur. Löschen heißt, mindestens eine Ecke wegzunehmen (kühlen, ersticken oder Brennstoff entfernen). Fettbrände nie mit Wasser löschen, sondern mit einem Deckel ersticken!",
+			"Verbrennungsdreieck: Brennbarer Stoff + Sauerstoff + Entzündungstemperatur. Löschen heißt, mindestens eine Ecke wegzunehmen (kühlen, ersticken oder Brennstoff entfernen). Bei einem Fettbrand Abstand halten, andere warnen und von einem sicheren Ort 112 rufen!",
 		probenWissen: [
 			{
 				term: "Verbrennungsdreieck",
@@ -843,7 +844,7 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 			{
 				term: "Löschen durch Ersticken",
 				definition:
-					"Deckel, Löschdecke, Sand oder Schaum schneiden die Sauerstoffzufuhr ab (Pflicht bei Fettbrand!).",
+					"Fehlt der Sauerstoff, erlischt die Flamme. Das siehst du im Modell am Teelicht unter einem Glas.",
 			},
 		],
 		realWorldQuest:
@@ -861,9 +862,9 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 				"Wasser nimmt beim Erwärmen und Verdampfen sehr viel Wärme auf – dadurch sinkt die Temperatur des Holzes unter die Entzündungstemperatur!",
 		},
 		lab: {
-			title: "Verbrennungsdreieck- & Lösch-Labor",
+			title: "Feuer im Modell und im Notfall",
 			intro:
-				"Wähle zu jeder Brandsituation die sichere Löschmethode und beobachte, welche Ecke im Verbrennungsdreieck verschwindet!",
+				"Untersuche am Teelicht und am Holzfeuer, was eine Flamme braucht. Bei der brennenden Pfanne zählt deine Sicherheit.",
 			controls: [
 				{
 					key: "brand",
@@ -876,14 +877,15 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 				},
 				{
 					key: "loeschmittel",
-					label: "Gewählte Lösch-Aktion",
+					label: "Wie reagierst du?",
 					options: [
-						{ value: "brennenLassen", label: "Nichts tun (alle 3 Ecken aktiv)" },
-						{ value: "wasser", label: "Mit Wasser übergießen (Kühlen)" },
+						{ value: "brennenLassen", label: "Ausgangslage ansehen" },
+						{ value: "wasser", label: "Im Modell mit Wasser kühlen" },
 						{
 							value: "ersticken",
-							label: "Glas / Metalldeckel / Löschdecke auflegen (Sauerstoff entziehen)",
+							label: "Im Modell den Sauerstoff entziehen",
 						},
+						{ value: "notruf", label: "In Sicherheit gehen, andere warnen und 112 rufen" },
 					],
 				},
 			],
@@ -897,7 +899,7 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 					label: "Das Teelicht",
 					lottaPrompt: "Im Modell brennt ein Teelicht. Was passiert mit der Flamme, wenn ihr der Sauerstoff fehlt?",
 					controls: ["brand", "loeschmittel"],
-					title: "Ersticke das Teelicht durch Entzug von Sauerstoff",
+					title: "Zeige im Modell, was dem Teelicht unter dem Glas fehlt.",
 					check: (s) => s.brand === "kerze" && s.loeschmittel === "ersticken",
 					witness: { brand: "kerze", loeschmittel: "ersticken" },
 				},
@@ -906,43 +908,27 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 					label: "Das Lagerfeuer",
 					lottaPrompt: "Beim Abkühlen verändert sich eine Ecke des Verbrennungsdreiecks. Findest du sie im Modell?",
 					controls: ["brand", "loeschmittel"],
-					title: "Kühle das Holz-Lagerfeuer mit Wasser unter die Entzündungstemperatur",
+					title: "Kühle im Modell das Holzfeuer unter die Entzündungstemperatur.",
 					check: (s) => s.brand === "lagerfeuer" && s.loeschmittel === "wasser",
 					witness: { brand: "lagerfeuer", loeschmittel: "wasser" },
 				},
 				{
 					id: "g12-fett",
 					label: "Die Pfanne",
-					lottaPrompt: "In der Pfanne brennt Fett. Welche Wahl im Modell nimmt der Flamme den Sauerstoff?",
+					lottaPrompt: "In der Küche brennt Öl in einer Pfanne. Wie schützt du dich und holst Hilfe?",
 					controls: ["brand", "loeschmittel"],
-					title: "Lösche den Fettbrand in der Pfanne sicher durch Ersticken (ohne Wasser!)",
-					check: (s) =>
-						s.brand === "fettpfanne" && s.loeschmittel === "ersticken",
-					witness: { brand: "fettpfanne", loeschmittel: "ersticken" },
+					title: "Wähle die brennende Pfanne. Wie reagierst du, ohne dich in Gefahr zu bringen?",
+					check: (s) => s.brand === "fettpfanne" && s.loeschmittel === "notruf",
+					witness: { brand: "fettpfanne", loeschmittel: "notruf" },
 				},
 			],
-			readouts: (s) => [
-				{
-					label: "Verbrennungsdreieck",
-					value:
-						s.loeschmittel === "brennenLassen"
-							? "Alle 3 Ecken aktiv: Brennstoff + Sauerstoff + Entzündungstemperatur → Flamme brennt."
-							: s.brand === "fettpfanne" && s.loeschmittel === "wasser"
-								? "STOPP – LEBENSGEFAHR! Wasser verdampft im 300 °C heißen Öl schlagartig → Fettexplosion!"
-								: s.loeschmittel === "wasser"
-									? "Ecke ‚Entzündungstemperatur‘ entfernt: Wasser kühlt den Brennstoff ab → Feuer aus!"
-									: "Ecke ‚Sauerstoff‘ entfernt: Deckel/Glas schneidet Luftzufuhr ab → Feuer erstickt sicher!",
-				},
-				{
-					label: "Feuerwehr-Urteil",
-					value:
-						s.brand === "fettpfanne" && s.loeschmittel === "wasser"
-							? "Falsch! Bei brennendem Öl immer Herd aus & Metalldeckel/Löschdecke nutzen!"
-							: s.loeschmittel === "brennenLassen"
-								? "Wähle eine passende Löschmethode zum Testen."
-								: "Sicher gelöscht – Ursache im Verbrennungsdreieck richtig erkannt!",
-				},
-			],
+			readouts: (s) => {
+				const result = fireResult(s);
+				return [
+					{ label: result.caption, value: result.observation },
+					{ label: s.brand === "fettpfanne" ? "Im Notfall" : "Im Labor", value: result.guidance },
+				];
+			},
 		},
 		stamp: {
 			id: "stamp-feuer",
@@ -969,19 +955,19 @@ export const LESSONS_LB3: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🌡️",
+				visual: "states",
 				title: "3 Zustandsformen",
 				lottaPrompt: "Ein Eiswürfel schmilzt in meinem Becher. Wie heißt Wasser in dieser neuen Form?",
 				text: "Fest (Eis unter 0 °C), flüssig (0 °C bis 100 °C), gasförmig (unsichtbarer Wasserdampf; Siedepunkt 100 °C).",
 			},
 			{
-				icon: "☁️",
+				visual: "cycle",
 				title: "Der Wasserkreislauf",
 				lottaPrompt: "Gestern war hier eine Pfütze. Heute ist der Boden trocken. Wohin könnte das Wasser gewandert sein?",
 				text: "Verdunstung → Aufsteigen & Abkühlen → Kondensation (Wolken) → Niederschlag → Versickerung → Grundwasser → Quelle → Fluss → Meer.",
 			},
 			{
-				icon: "🪨",
+				visual: "soil",
 				title: "Bodenfilter & Schutz",
 				lottaPrompt: "Ein Regentropfen versickert im Kies und trifft auf Ton. Wo kommt er schneller voran?",
 				text: "Sand & Kies lassen Wasser durch und filtern es; Ton/Lehm staut das Grundwasser. Kein Öl oder Gift ins Abwasser!",

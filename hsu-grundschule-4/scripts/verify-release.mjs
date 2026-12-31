@@ -14,6 +14,10 @@ assert.deepEqual(
 	html,
 );
 
+// Every museum photograph has to travel with the single-file edition.
+const photos = html.toString("utf8").match(/data:image\/webp;base64,[A-Za-z0-9+/=]+/g);
+assert.equal(new Set(photos).size, 3, "Missing embedded museum photos");
+
 const homeLink =
 	/<a class="zam-home-link" href="https:\/\/academy\.zam-os\.org\/">Zur ZAM Academy <span class="zam-version" title="[^"]+">· Version&nbsp;\d+\.\d+ · [^<]+<\/span><\/a>/;
 assert.match(html.toString("utf8"), homeLink);

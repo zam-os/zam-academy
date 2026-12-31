@@ -97,7 +97,7 @@ export function generateLb4ToLb6Task(
 						prompt:
 							"Warum stürzten Fahrer beim Hochrad (um 1870) so leicht gefährlich kopfüber – und was löste dieses Problem ab 1885?",
 						correct:
-							"Der Fahrer saß hoch über dem riesigen Vorderrad; ab 1885 sorgten zwei gleich große Räder mit Kettenantrieb und Luftreifen für Sicherheit.",
+							"Der Fahrer saß hoch über dem riesigen Vorderrad. Ab 1885 ermöglichten Kettenantrieb und kleineres Vorderrad einen tieferen Sitz.",
 						wrongs: [
 							"Das Hochrad hatte überhaupt kein Vorderrad; erst das Flugzeug löste das Problem.",
 							"Das Hochrad fuhr rückwärts auf Kufen aus Eis.",
@@ -108,7 +108,7 @@ export function generateLb4ToLb6Task(
 						],
 						hint: "Vergleiche im Mitmach-Labor die Radgrößen von 1870 und 1885!",
 						explanation:
-							"Das Sicherheitsniederrad mit Kettenantrieb aufs Hinterrad und Luftreifen machte das Fahrrad alltagstauglich.",
+							"Die Kette trieb nun das Hinterrad an. Mit dem kleineren Vorderrad saß man tiefer. Luftreifen kamen erst später hinzu.",
 					},
 				];
 				return materializeChoice(rng, lessonId, level, seedTag, pick(rng, pool));

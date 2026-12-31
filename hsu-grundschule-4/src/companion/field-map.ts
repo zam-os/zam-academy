@@ -61,11 +61,31 @@ const landmarks: Record<StageId, string> = {
 function landscape(): string {
 	return `<svg class="map-paper" viewBox="0 0 800 395" preserveAspectRatio="none" aria-hidden="true">
 		<defs>
-			<linearGradient id="field-paper" x2=".3" y2="1"><stop stop-color="#e9efce"/><stop offset="1" stop-color="#e6dda9"/></linearGradient>
+			<linearGradient id="field-paper" x2=".3" y2="1"><stop stop-color="#d8edbb"/><stop offset="1" stop-color="#f4e3a8"/></linearGradient>
 			<pattern id="furrows" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M1 0v8" stroke="#bea673" stroke-width="2"/></pattern>
-			<g id="spruce"><path d="m0 0-5 11h2l-5 9H7l-4-9h2z" fill="#699782"/><path d="M0 19v4" stroke="#785f4c" stroke-width="2"/></g>
+			<g id="spruce">
+				<ellipse cy="23" rx="8" ry="2" fill="#789260" opacity=".45"/>
+				<path d="M0 19v4" stroke="#785f4c" stroke-width="3"/>
+				<path d="m0 0-5 11h2l-5 9H8l-5-9h2z" fill="#408270"/><path d="M0 0v20h8l-5-9h2z" fill="#286456"/>
+			</g>
+			<g id="orchard">
+				<ellipse cy="19" rx="14" ry="3" fill="#91aa65"/>
+				<path d="M0 0v20M-6 7l6 7 6-7" stroke="#8a603e" stroke-width="2.6"/>
+				<path d="M-12 0q1-11 10-10 11-2 12 7 9 9-1 13-7 4-13 0-15 3-8-10" fill="#77a14c" stroke="#4e7e48"/>
+				<path d="M-7 0h1m11-3h1M1 6h1" stroke="#f49250" stroke-width="4" stroke-linecap="round"/>
+			</g>
+			<pattern id="meadow" width="92" height="65" patternUnits="userSpaceOnUse">
+				<path d="M18 45l3 5 2-7m0 7 5-4M75 11l2 5 4-6" fill="none" stroke="#98b369" stroke-width="1.6"/>
+				<circle cx="53" cy="33" r="2.5" fill="#fffdf3"/><circle cx="58" cy="37" r="2" fill="#eaa647"/>
+			</pattern>
+			<g id="footbridge" stroke="#7b5739" stroke-width="1.4" fill="#f3c279">
+				<rect x="-20" y="-8" width="40" height="16" rx="3"/>
+				<path d="M-14-6V6M-7-6V6M0-6V6M7-6V6M14-6V6"/>
+				<path d="M-21-9h42m-42 18h42" stroke-width="3"/>
+			</g>
 		</defs>
 		<rect width="800" height="395" fill="url(#field-paper)"/>
+		<rect width="800" height="395" fill="url(#meadow)" opacity=".6"/>
 		<path d="M0 37Q97-4 181 34T367 30T559 11T800 14V0H0z" fill="#acd0bd"/>
 		<path d="M0 62Q113 12 211 52T420 41T634 30T800 35V10Q672 11 590 23T389 23T192 31T0 28z" fill="#c5dab8"/>
 		<path d="M0 283q60-39 111-7t96 12l-39 112H0zm531-220q53-31 108-14l-39 60-80-13z" fill="#dbce92"/>
@@ -73,6 +93,20 @@ function landscape(): string {
 		<path d="M787-6c-88 60-66 94-150 133s1 68-129 82-90 60-171 75-57 90-113 122" fill="none" stroke="#a4b98c" stroke-width="23"/>
 		<path d="M787-6c-88 60-66 94-150 133s1 68-129 82-90 60-171 75-57 90-113 122" fill="none" stroke="#79b9c0" stroke-width="16"/>
 		<path d="M787-6c-88 60-66 94-150 133s1 68-129 82-90 60-171 75-57 90-113 122" fill="none" stroke="#c4ece4" stroke-width="2"/>
+		<path d="M135 18q6-8 12 0 7-8 13 0m18 13q5-6 9 0 5-6 10 0M465 52q6-9 13 0 6-9 12 0" fill="none" stroke="#456e60" stroke-width="2"/>
+		<g transform="translate(225 208)">
+			<path d="M-36 19q45-12 109 1l14 18H-20Z" fill="#a5c581"/>
+			<path d="M-18 25V3L4-12 26 3v22Z" fill="#c6714e" stroke="#87513b" stroke-width="2"/>
+			<path d="M-23 4L4-16 31 4" stroke="#77433a" stroke-width="5" fill="none"/>
+			<path d="M-6 24V6h19v18ZM-6 24 13 6M-6 6l19 18" fill="#a85c3f" stroke="#fff1cd" stroke-width="2"/>
+			<use href="#orchard" x="48" y="2"/><use href="#orchard" x="70" y="11"/>
+			<use href="#orchard" x="36" y="16"/>
+		</g>
+		<g transform="translate(515 259) rotate(-8)">
+			<ellipse rx="55" ry="27" fill="#9ebc82"/><ellipse rx="49" ry="23" fill="#69b7c8"/>
+			<path d="M-36 2h11m30 11h12M-17 8h10m28-16h12" stroke="#d7f8e9" stroke-linecap="round" stroke-width="2"/>
+			<path d="M-14-3H9L3 3h-11Z" fill="#aa5b3b"/><path d="M-4-5v-17L7-5Z" fill="#fff7d5"/>
+		</g>
 		${[
 			[24, 112],
 			[35, 121],
@@ -91,6 +125,15 @@ function landscape(): string {
 			[550, 316],
 			[568, 328],
 			[583, 321],
+			[578, 239],
+			[568, 248],
+			[587, 255],
+			[309, 370],
+			[324, 360],
+			[347, 367],
+			[98, 219],
+			[87, 206],
+			[75, 215],
 		]
 			.map(([x, y]) => `<use href="#spruce" x="${x}" y="${y}"/>`)
 			.join("")}
@@ -99,6 +142,8 @@ function landscape(): string {
 			<polyline points="${trail.map((p) => p.join(",")).join(" ")}" vector-effect="non-scaling-stroke" stroke="#f9edcb" stroke-width="7"/>
 			<polyline points="${trail.map((p) => p.join(",")).join(" ")}" vector-effect="non-scaling-stroke" stroke="#ad885d" stroke-width="2" stroke-dasharray="2 6"/>
 		</g>
+		<use href="#footbridge" transform="translate(590 165) rotate(18)"/>
+		<use href="#footbridge" transform="translate(277 326) rotate(4)"/>
 	</svg>`;
 }
 

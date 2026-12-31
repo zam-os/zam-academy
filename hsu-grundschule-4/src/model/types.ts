@@ -1,3 +1,5 @@
+import type { VisualKey } from "../visuals";
+
 export type StageId = "lb1" | "lb2" | "lb3" | "lb4" | "lb5" | "lb6";
 
 export interface Stage {
@@ -61,7 +63,7 @@ export interface QuickCheck {
 
 export interface FactCard {
 	lottaPrompt: string;
-	icon: string;
+	visual: VisualKey;
 	title: string;
 	text: string;
 }

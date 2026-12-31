@@ -19,19 +19,19 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "📏",
+				visual: "centuries",
 				title: "Jahrhundert-Trick",
 				lottaPrompt: "Auf einem alten Haus steht 1900. Gehört es noch ins 19. Jahrhundert? Zähl die letzten Jahre mit mir.",
 				text: "1 bis 100 = 1. Jh., 1801 bis 1900 = 19. Jh., 2001 bis 2100 = 21. Jh. Bei glatten Hundertern wie 1900 bleibt es noch das 19. Jahrhundert!",
 			},
 			{
-				icon: "🏺",
+				visual: "sources",
 				title: "Vier Quellenarten",
 				lottaPrompt: "Eine Münze, ein Foto und ein Brief liegen vor uns. Was verrät dir jeder Fund über früher?",
 				text: "Sachquellen (Gegenstände/Bauten), Bildquellen (Fotos/Gemälde), Textquellen (Urkunden/Briefe) und Zeitzeugenberichte.",
 			},
 			{
-				icon: "🏛️",
+				visual: "compare",
 				title: "Quellen kritisch prüfen",
 				lottaPrompt: "Zwei Menschen erinnern sich verschieden an denselben Tag. Welche zweite Spur würdest du suchen?",
 				text: "Jede Quelle hat Grenzen: Ein Gemälde verschönert manchmal die Wirklichkeit, und Erinnerungen können nach Jahrzehnten verblassen.",
@@ -230,25 +230,25 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 		foundationNote:
 			"Aus Station 14 weißt du bereits, wie historische Quellen uns helfen, echte Spuren der Vergangenheit zu untersuchen.",
 		storyParagraphs: [
-			"Alltagsgegenstände haben sich über Jahrhunderte stark verändert. Ein berühmtes Beispiel ist das Fahrrad: 1817 erfand Karl Drais die hölzerne Laufmaschine (Draisine). Sie hatte ein lenkbares Vorderrad, aber noch keine Pedale – man stieß sich mit den Füßen vom Boden ab. Um 1870 folgte das Hochrad mit Pedalen direkt am riesigen Vorderrad: Man kam schneller voran, stürzte aber leicht gefährlich kopfüber. Erst ab 1885 machten zwei gleich große Räder, der Kettenantrieb aufs Hinterrad und kurz darauf Luftreifen das Sicherheitsniederrad sicher und alltagstauglich für Arbeitswege und Ausflüge.",
+			"Alltagsgegenstände haben sich über Jahrhunderte stark verändert. Ein berühmtes Beispiel ist das Fahrrad: 1817 erfand Karl Drais die hölzerne Laufmaschine (Draisine). Sie hatte ein lenkbares Vorderrad, aber noch keine Pedale – man stieß sich mit den Füßen vom Boden ab. Um 1870 folgte das Hochrad mit Pedalen direkt am riesigen Vorderrad: Man kam schneller voran, stürzte aber leicht gefährlich kopfüber. Ab 1885 verbreitete sich das Sicherheitsniederrad. Die Kette trieb das Hinterrad an. Damit konnte das Vorderrad kleiner werden und der Sattel tiefer liegen. Der Rover auf dem Foto hatte noch Vollgummireifen. Luftreifen machten die Fahrt später bequemer.",
 			"Geschichten über früher begegnen uns oft in Sagen, Kinderbüchern, Filmen oder Videospielen. Dort mischen sich echte historische Fakten mit Fiktion (Erfundenem): Dass Ritter auf Burgen lebten und Kettenhemden trugen, ist durch Funde belegt. Dass ein Ritter gegen einen Drachen kämpfte oder Wikinger Hörnerhelme trugen, ist dagegen Fiktion zur spannenden Unterhaltung.",
 			"In vielen bayerischen Orten halten Heimatmuseen, Denkmäler, Gedenktafeln und historische Feste die Erinnerung wach. Manche Feste feiern Stadtgründungen oder Handwerkstraditionen; Gedenktage erinnern mahnend auch an Kriege und Unrecht, damit wir Frieden und Demokratie heute schützen.",
 		],
 		factCards: [
 			{
-				icon: "🚲",
-				title: "Vom Laufrad zum E-Bike",
+				visual: "bicycles",
+				title: "Wie kam das Rad in Fahrt?",
 				lottaPrompt: "Stell dir ein Fahrrad ohne Pedale vor. Wie würdest du damit vom Fleck kommen?",
-				text: "1817 Draisine (ohne Pedale) → um 1870 Hochrad (Pedale am Vorderrad) → ab 1885 Niederrad mit Kette & Luftreifen → modernes Fahrrad.",
+				text: "Vergleiche Lenker, Pedale und Kette. Wähle ein Rad auf der Zeitleiste und schau in den gelben Kreis.",
 			},
 			{
-				icon: "🐉",
+				visual: "evidence",
 				title: "Fakt oder Fiktion?",
 				lottaPrompt: "Ein Ritter zieht im Film ein Zauberschwert. Welche Spur bräuchtest du, um etwas über echte Ritter zu erfahren?",
 				text: "Fakten lassen sich durch echte Quellen belegen. Fiktion sind ausgeschmückte Sagen, Legenden oder Film-Effekte.",
 			},
 			{
-				icon: "🕯️",
+				visual: "memory",
 				title: "Erinnerungskultur",
 				lottaPrompt: "Mitten auf dem Dorfplatz steht ein Denkmal. Was würdest du über die Menschen dahinter gern wissen?",
 				text: "Museen, Denkmäler und Gedenktage helfen einer Region, ihre Wurzeln zu verstehen und aus der Geschichte zu lernen.",
@@ -277,7 +277,7 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 			{
 				term: "Sicherheitsniederrad (ab 1885)",
 				definition:
-					"Vorläufer unseres heutigen Fahrrads mit zwei gleich großen Rädern, Kettenantrieb aufs Hinterrad und Luftreifen.",
+					"Vorläufer unseres heutigen Fahrrads mit tiefem Sitz und Kettenantrieb aufs Hinterrad. Luftreifen kamen später hinzu.",
 			},
 			{
 				term: "Fakt vs. Fiktion",
@@ -297,12 +297,12 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 				"Welche Neuerung machte das Sicherheitsniederrad ab 1885 viel ungefährlicher als das Hochrad?",
 			options: [
 				"Ein noch größeres Vorderrad aus schwerem Gusseisen.",
-				"Der Verzicht auf Lenker und Pedale wie bei der Draisine.",
-				"Zwei gleich große, niedrigere Räder mit Kettenantrieb auf das Hinterrad.",
+				"Der Verzicht auf Pedale wie bei der Draisine.",
+				"Ein kleineres Vorderrad, ein tieferer Sitz und eine Kette zum Hinterrad.",
 			],
 			correctIndex: 2,
 			explanation:
-				"Durch den Kettenantrieb musste das Vorderrad nicht mehr riesig sein – man saß tief und stürzte beim Bremsen nicht mehr kopfüber.",
+				"Durch den Kettenantrieb musste das Vorderrad nicht mehr riesig sein – man saß tiefer und kippte beim Bremsen weniger leicht nach vorn.",
 		},
 		lab: {
 			title: "Erfinder- & Sagen-Prüfstand",
@@ -311,13 +311,13 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 			controls: [
 				{
 					key: "fahrradStufe",
-					label: "Technik-Meilenstein wählen",
+					label: "Fahrrad auswählen",
 					options: [
-						{ value: "draisine", label: "1817 Draisine (Abstoßen ohne Pedale)" },
-						{ value: "hochrad", label: "1870 Hochrad (hohe Sturzgefahr)" },
+						{ value: "draisine", label: "Draisine · 1817" },
+						{ value: "hochrad", label: "Hochrad · um 1870" },
 						{
 							value: "niederrad",
-							label: "1885 Niederrad (Kette + Luftreifen = alltagssicher)",
+							label: "Niederrad · ab 1885",
 						},
 					],
 				},
@@ -355,7 +355,7 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 					label: "Vom Hochrad zum Niederrad",
 					lottaPrompt: "Hoch oben auf dem Hochrad wäre mir mulmig. Bei welchem Fahrrad kann ich tiefer sitzen und trotzdem in die Pedale treten?",
 					controls: ["fahrradStufe"],
-					title: "Alltagstaugliches Sicherheitsniederrad mit Kettenantrieb auswählen",
+					title: "Finde das Rad, bei dem die Kette das Hinterrad antreibt.",
 					check: (s) => s.fahrradStufe === "niederrad",
 					witness: {
 						fahrradStufe: "niederrad",
@@ -398,10 +398,10 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 					label: "Fahrrad-Technik",
 					value:
 						s.fahrradStufe === "niederrad"
-							? "Kettenantrieb + Luftreifen: sicher im Alltag"
+							? "Die Kette treibt das Hinterrad an. Du sitzt tiefer als auf dem Hochrad."
 							: s.fahrradStufe === "hochrad"
-								? "Schnell, aber hohe Sturzgefahr"
-								: "1817: Laufmaschine ohne Pedale",
+								? "Die Pedale sitzen am großen Vorderrad. Du kannst leicht nach vorne stürzen."
+								: "Du stößt dich mit den Füßen vom Boden ab. Der Lenker bewegt das Vorderrad.",
 				},
 				{
 					label: "Medien-Prüfung",
@@ -444,19 +444,19 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🧭",
+				visual: "compass",
 				title: "8 Himmelsrichtungen",
 				lottaPrompt: "Die Hütte liegt zwischen Süden und Osten. Wie heißt die Richtung, in die wir gehen?",
 				text: "Haupthimmelsrichtungen N, O, S, W und Nebenhimmelsrichtungen NO, SO, SW, NW; die Kompassnadel zeigt nach Norden.",
 			},
 			{
-				icon: "📐",
+				visual: "scale",
 				title: "Maßstab umrechnen",
 				lottaPrompt: "Auf meiner Karte ist der Bach 1 cm entfernt. Wie weit ist das draußen beim Maßstab 1 : 25 000?",
 				text: "100 cm = 1 m und 1 000 m = 1 km. Maßstab 1 : 25 000 bedeutet: 1 cm auf der Karte sind 250 m in echt.",
 			},
 			{
-				icon: "⛰️",
+				visual: "relief",
 				title: "Höhenschichten & Legende",
 				lottaPrompt: "Ein Berg ist auf der Karte ganz flach. Welcher Hinweis in der Legende verrät seine Höhe?",
 				text: "Grün = Tiefland, Gelb/Braun = Gebirge (je höher, desto dunkler braun), Blau = Flüsse und Seen.",
@@ -650,19 +650,19 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🦁",
+				visual: "districts",
 				title: "7 Regierungsbezirke Bayerns",
 				lottaPrompt: "Oberbayern und Oberfranken klingen ähnlich. Welche weiteren Regierungsbezirke fallen dir ein?",
 				text: "Oberbayern, Niederbayern, Oberpfalz, Oberfranken, Mittelfranken, Unterfranken und Schwaben.",
 			},
 			{
-				icon: "🌊",
+				visual: "rivers",
 				title: "Donau, Main & Alpen",
 				lottaPrompt: "So nah beieinander und doch zwei verschiedene Meere! Wohin fließen Main und Donau?",
 				text: "Der Main fließt zum Rhein (Nordsee), die Donau zum Schwarzen Meer. Höchster Berg Bayerns und Deutschlands ist die Zugspitze (2 962 m).",
 			},
 			{
-				icon: "🦌",
+				visual: "tourism",
 				title: "Räume nutzen & schützen",
 				lottaPrompt: "Wir wandern durch ein Bergtal, in dem Tiere leben. Wie können wir zu Gast sein, ohne sie zu stören?",
 				text: "Wo Tourismus, Landwirtschaft und Naturschutz aufeinandertreffen, helfen Schutzgebiete, markierte Wege und Anreise per Bahn.",
@@ -857,19 +857,19 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🛑",
+				visual: "signs",
 				title: "Verkehrszeichen-Formen",
 				lottaPrompt: "Schilder erkennst du schon am Umriss. Welches hat acht Ecken?",
 				text: "Rotes Dreieck (Spitze oben) = Gefahr; runde Schilder = Vorschrift (rot: Verbot, blau: Gebot wie Radweg); Achteck = STOP.",
 			},
 			{
-				icon: "🚛",
+				visual: "blindSpot",
 				title: "Toter Winkel",
 				lottaPrompt: "Du siehst den Lkw. Sieht dich auch die Person am Steuer? Denk an den toten Winkel.",
 				text: "Rechts neben Lkw oder Bus niemals vorfahren – im toten Winkel bist du unsichtbar. Sicher wartest du schräg dahinter!",
 			},
 			{
-				icon: "🌿",
+				visual: "mobility",
 				title: "Umweltverbund",
 				lottaPrompt: "Morgen geht es zur Schule. Welche Wege fallen dir ein, für die du kein eigenes Auto brauchst?",
 				text: "Zu Fuß gehen, Radfahren, Bus und Bahn schonen Klima, Luft und Platz in der Stadt und halten deinen Körper fit.",
@@ -1063,19 +1063,19 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🔧",
+				visual: "lever",
 				title: "Hebelgesetz im Alltag",
 				lottaPrompt: "Am langen Griff lässt sich der Nussknacker leicht zudrücken. Wo sitzt dabei die Nuss?",
 				text: "Langer Kraftarm, kurzer Lastarm: So brauchst du am Flaschenöffner, Nussknacker oder an der Schubkarre viel weniger Kraft.",
 			},
 			{
-				icon: "⚙️",
+				visual: "gears",
 				title: "Zahnrad & Fliehkraft",
 				lottaPrompt: "Zwei Zahnräder greifen ineinander. Wenn sich das erste nach rechts dreht, wohin dreht sich das zweite?",
 				text: "Benachbarte Zahnräder drehen gegenläufig; großes Rad treibt kleines Rad = schneller! Schnelle Drehung erzeugt Fliehkraft.",
 			},
 			{
-				icon: "👕",
+				visual: "repair",
 				title: "Handwerk vs. Massenware",
 				lottaPrompt: "Der Reißverschluss klemmt, der Stoff ist noch gut. Welche Idee hast du für die Jacke?",
 				text: "Massenproduktion senkt Preise, verbraucht aber viele Ressourcen. Reparieren, Tauschen und langlebige Qualität schützen die Umwelt.",
@@ -1271,19 +1271,19 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 		],
 		factCards: [
 			{
-				icon: "🌉",
+				visual: "bridges",
 				title: "Vier Brückentypen",
 				lottaPrompt: "Schau bei der nächsten Brücke einmal unter die Fahrbahn und dann nach oben. Was trägt sie?",
 				text: "Balkenbrücke (Auflager), Bogenbrücke (Druck in Widerlager), Fachwerkbrücke (stabile Dreiecke), Hängebrücke (Pylone & Tragseile).",
 			},
 			{
-				icon: "📄",
+				visual: "profiles",
 				title: "Profile & Dreiecke",
 				lottaPrompt: "Mein Blatt hängt zwischen den Ufern durch. Ob es mehr trägt, wenn ich es wie eine Ziehharmonika falte?",
 				text: "Zickzack-, U-, Winkel- und Rundprofile verhindern Durchbiegen; Diagonalstreben machen wackelige Vierecke zu stabilen Dreiecken.",
 			},
 			{
-				icon: "⚖️",
+				visual: "balance",
 				title: "Wippe im Gleichgewicht",
 				lottaPrompt: "Ein leichter Luchs und ein schwerer Bär wollen wippen. Wer sollte weiter außen sitzen?",
 				text: "Halbes Gewicht braucht doppelten Abstand vom Drehpunkt: Gewicht links · Abstand links = Gewicht rechts · Abstand rechts.",

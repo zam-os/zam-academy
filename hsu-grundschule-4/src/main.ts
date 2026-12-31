@@ -1,6 +1,9 @@
 import "./styles.css";
 import "./fieldbook.css";
 import "./lesson.css";
+import "./visuals/visuals.css";
+import { explore, renderVisual, stationPreview } from "./visuals";
+import { bicycles, bikePhoto, photoCredits } from "./visuals/bicycles";
 import { firstMissingLabStep, lessonSteps, renderLottaPanel, type LessonStep, type LottaReaction } from "./lesson-steps";
 import { renderFieldMap, walkToWorld } from "./companion/field-map";
 import { CouncilMeeting, renderCouncil, updateCouncil, SITES } from "./labs/council";
@@ -375,9 +378,10 @@ export function mountApp(root: HTMLElement): { destroy: () => void } {
 									data-action="open-lesson"
 									data-lesson-id="${lesson.id}"
 								>
+									${stationPreview(lesson.factCards[0].visual)}
 									<span class="station-top">
 										<span>Station ${fmt(lesson.number)} · ${escapeHtml(lesson.sectionCode.replace("HSU 3/4 · ", ""))}</span>
-										<span>${complete ? "🏅 Stempel da!" : lesson.icon}</span>
+										${complete ? "<span>🏅 Stempel da!</span>" : ""}
 									</span>
 									<span class="station-card-title">${escapeHtml(lesson.title)}</span>
 									<span class="station-progress-dots">
@@ -540,8 +544,9 @@ export function mountApp(root: HTMLElement): { destroy: () => void } {
 		switch (step.kind) {
 			case "discover": {
 				const card = lesson.factCards[step.index];
-				return `<div class="discovery-fact"><span aria-hidden="true">${card.icon}</span>
-					<p>${escapeHtml(card.text)}</p></div>${renderReading(lesson)}`;
+				return `<p class="discovery-fact">${escapeHtml(card.text)}</p>
+					${renderVisual(card.visual)}${renderReading(lesson)}
+					${card.visual === "bicycles" ? photoCredits() : ""}`;
 			}
 			case "quiz":
 				return renderQuiz(lesson, lp.quizSolved);
@@ -552,8 +557,11 @@ export function mountApp(root: HTMLElement): { destroy: () => void } {
 			case "lab": {
 				const state = getLabState(lesson);
 				const controls = lesson.lab.controls.filter((c) => step.goal.controls.includes(c.key));
+				const bike = step.goal.id === "fahrrad-durchbruch"
+					? bicycles.find(b => b.id === state.fahrradStufe)
+					: undefined;
 				return `<p class="lab-task">${escapeHtml(step.goal.title)}</p>
-					<div class="lab-scene-wrap">${renderLabSceneSvg(lesson, state)}</div>
+					<div class="lab-scene-wrap">${bike ? bikePhoto(bike) : renderLabSceneSvg(lesson, state)}</div>
 					${controls.map((c) => renderLabSetting(c, state, controls.length > 1)).join("")}
 					${renderLabProgress(lesson, lp.goalsReached)}
 					<details class="reading" data-observations><summary>Beobachtungen im Modell</summary>
@@ -801,6 +809,7 @@ export function mountApp(root: HTMLElement): { destroy: () => void } {
 					Hinweis: Alle Angaben bleiben rein lokal im Browser Ihres Geräts (<code>localStorage</code>), ohne Konten, Tracking oder externe Serveranfragen. Das Paket zeigt sachliche Lernfortschritte, gibt aber bewusst keine Übertritts- oder Notenprognosen ab.
 				</p>
 
+				${photoCredits()}
 				<h2>Fortschritt &amp; Gesprächsimpulse nach Lernbereichen</h2>
 				<div class="fact-grid">
 					${STAGES.map((stage) => {
@@ -1025,6 +1034,10 @@ export function mountApp(root: HTMLElement): { destroy: () => void } {
 		if (!target) return;
 		const action = target.dataset.action;
 
+		if (action === "explore") {
+			explore(target);
+			return;
+		}
 		if (action === "lesson-step") {
 			goToStep(Number(target.dataset.step));
 			return;
