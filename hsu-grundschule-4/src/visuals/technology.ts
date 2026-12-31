@@ -1,4 +1,5 @@
 import { at, diagram, drawing, gallery, repeat, text } from "./art";
+import { paperBridge } from "./paper-bridge";
 
 function gear(teeth: number, radius: number, color: string) {
 	return `${repeat(teeth, (n) => `<path d="M-5 ${-radius + 3}v-11H5v11" fill="${color}" transform="rotate(${(360 * n) / teeth})"/>`)}
@@ -97,23 +98,19 @@ export const technology = {
 			),
 		],
 	),
-	profiles: gallery(
+	profiles: diagram(
 		[
-			"Flaches Blatt",
-			"Unter einer Last biegt sich das Blatt leicht durch.",
-			'<path d="M9 49Q60 84 111 49l-6-21Q60 55 15 28Z" fill="#b9dbe5"/><path d="M9 49Q60 84 111 49" stroke-width="5"/>',
+			["Flach", "Der Bauklotz drückt das flache Blatt in der Mitte nach unten."],
+			[
+				"Längs gefaltet",
+				"Fahre mit dem Finger eine Falte von Buch zu Buch entlang. Am kurzen Ende siehst du das Zickzack.",
+			],
+			[
+				"Mit Streben",
+				"Die roten Streben teilen die Vierecke im Geländer in Dreiecke. So wackelt es weniger.",
+			],
 		],
-		[
-			"Gefaltet",
-			"Beim Falten entstehen hohe Kanten. Sie machen die Papierbrücke steifer.",
-			repeat(3, (n) =>
-				at(
-					n * 34,
-					0,
-					'<path d="M7 67l17-28 17 28-5-22-12-27-12 27Z" fill="#83baca"/><path d="M24 39V18"/><path d="M7 67l17-28 17 28" stroke-width="4"/>',
-				),
-			),
-		],
+		(i) => paperBridge(i !== 0, i === 2 ? "dreieck" : undefined),
 	),
 	balance: diagram(
 		[

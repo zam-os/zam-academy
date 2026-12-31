@@ -40,6 +40,39 @@ describe("Illustrated discoveries", () => {
 		}
 	});
 
+	it("draws the zigzag across the short edge with parallel folds spanning both books", () => {
+		const drawing = visuals.profiles.diagram?.(1);
+		assert.isDefined(drawing);
+		const faces = [...drawing.matchAll(/<polygon points="([^"]+)"/g)];
+		expect(faces).toHaveLength(8);
+		// In the oblique view each panel has two long edges and a rising or falling end.
+		for (const [index, [, points]] of faces.entries()) {
+			const [a, b, c, d] = points.split(" ").map((pair) => pair.split(",").map(Number));
+			expect(b[0] - a[0]).toBeGreaterThan(180);
+			expect(c[0] - d[0]).toEqual(b[0] - a[0]);
+			expect(c[1] - d[1]).toBeCloseTo(b[1] - a[1]);
+			expect(Math.sign(d[1] - a[1])).toBe(index % 2 ? 1 : -1);
+		}
+	});
+
+	it("shows the same paper bridge in discovery and the lab, adding the frame and scale in turn", () => {
+		const lesson = LESSON_BY_ID.get("bruecken-und-balance");
+		assert.isDefined(lesson);
+		const [profile, frame, scale] = lesson.lab.goals;
+		const diagram = visuals.profiles.diagram;
+		assert.isDefined(diagram);
+		const flat = renderLabSceneSvg(lesson, lesson.lab.initialState, profile);
+		const folded = renderLabSceneSvg(lesson, profile.witness, profile);
+		const braced = renderLabSceneSvg(lesson, frame.witness, frame);
+		const balanced = renderLabSceneSvg(lesson, scale.witness, scale);
+		expect(flat).toContain(diagram(0));
+		expect(folded).toContain(diagram(1));
+		expect(braced).toContain(diagram(2));
+		expect(braced).not.toContain("Balkenwaage");
+		expect(balanced).toContain(diagram(2));
+		expect(balanced).toContain("Balkenwaage");
+	});
+
 	it("pairs each era with the same credited photograph in the timeline and lab", () => {
 		const lesson = LESSON_BY_ID.get("wandel-fakten-fiktion");
 		assert.isDefined(lesson);

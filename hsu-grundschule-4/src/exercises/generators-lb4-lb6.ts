@@ -452,7 +452,7 @@ export function generateLb4ToLb6Task(
 						prompt:
 							"Wie machst du im Modellbau ein einzelnes Blatt Papier als Brückenfahrbahn deutlich tragfähiger, ohne zusätzliches Material zu verschwenden?",
 						correct:
-							"Ich falte es zu einem Zickzack-, U- oder Winkelprofil (oder rolle Röhren) und steife Seitenteile mit Dreiecken aus.",
+							"Ich falte es längs wie eine Ziehharmonika. Die Faltkanten reichen von Ufer zu Ufer.",
 						wrongs: [
 							"Ich mache das flache Blatt nass, damit es weicher durchhängt.",
 							"Ich schneide in der Brückenmitte einen breiten Spalt quer durch das Blatt.",
@@ -461,9 +461,9 @@ export function generateLb4ToLb6Task(
 							"Nasses Papier verliert sofort seine Festigkeit und reißt.",
 							"Ein Querschnitt in der Mitte schwächt den Träger genau dort, wo die Belastung am größten ist.",
 						],
-						hint: "Erinnere dich an die Ziehharmonika-Faltung im Brücken-Labor!",
+						hint: "In welcher Richtung verliefen die Falten auf der Brücke zwischen den Büchern?",
 						explanation:
-							"Profile und Dreiecksverbindungen erhöhen die Stabilität bei minimalem Materialeinsatz (Materialökonomie).",
+							"Die langen Faltkanten wirken wie Balken. Das Papier biegt sich unter derselben Last weniger durch.",
 					},
 					{
 						contextTag: "Spürnase · Dreieck vs. Viereck im Fachwerk",

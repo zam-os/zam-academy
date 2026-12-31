@@ -38,6 +38,11 @@ The captions date the individual exhibits. The
 [Science Museum's Rover entry](https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885)
 documents the chain drive and solid rubber tyres on the 1885 bicycle.
 
+[Station 20](https://academy.zam-os.org/hsu-grundschule-4/#lesson=bruecken-und-balance)
+shows the same block on flat and folded paper. The gold edge and the end
+view show the cross section. The creases run between the books, as in the
+[Australian National University paper bridge experiment](https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes).
+
 ### Image credits
 
 The three Wikimedia Commons photographs are resized WebP copies. The

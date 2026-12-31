@@ -101,6 +101,6 @@ export const STAGES: ReadonlyArray<Stage> = [
 		probenFocus:
 			"Hebelgesetz im Alltag (Kraftarm & Lastarm), Zahnradgetriebe (Drehrichtung & Tempo), Fliehkraft, Handwerk vs. Massenproduktion, Brückenarten (Balken-, Bogen-, Fachwerk-, Hängebrücke), Papierprofile und Gleichgewicht an der Balkenwaage.",
 		parentEverydayTip:
-			"Faltet ein Blatt Papier einmal im Zickzack zwischen zwei Bücher und staunt gemeinsam, wie viele Stifte oder Münzen diese kleine Papierbrücke plötzlich trägt!",
+			"Faltet ein Blatt wie eine Ziehharmonika und legt es so auf zwei Bücher, dass die Faltkanten von Buch zu Buch laufen. Wie viele Münzen trägt die Brücke?",
 	},
 ];
