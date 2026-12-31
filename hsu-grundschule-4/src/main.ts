@@ -561,7 +561,7 @@ export function mountApp(root: HTMLElement): { destroy: () => void } {
 					? bicycles.find(b => b.id === state.fahrradStufe)
 					: undefined;
 				return `<p class="lab-task">${escapeHtml(step.goal.title)}</p>
-					<div class="lab-scene-wrap">${bike ? bikePhoto(bike) : renderLabSceneSvg(lesson, state)}</div>
+					<div class="lab-scene-wrap">${bike ? bikePhoto(bike) : renderLabSceneSvg(lesson, state, step.goal)}</div>
 					${controls.map((c) => renderLabSetting(c, state, controls.length > 1)).join("")}
 					${renderLabProgress(lesson, lp.goalsReached)}
 					<details class="reading" data-observations><summary>Beobachtungen im Modell</summary>

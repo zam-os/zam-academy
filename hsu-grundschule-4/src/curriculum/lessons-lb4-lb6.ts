@@ -1266,7 +1266,7 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 			"Aus dem Bauen mit Bauklötzen weißt du schon, wann Türme wackeln; jetzt nutzt du echte Ingenieurs-Tricks für Stabilität und Balance.",
 		storyParagraphs: [
 			"Brücken überwinden Flüsse, Täler und Straßen – je nach Landschaft wählen Fachleute die passende Bauweise: Eine einfache Balkenbrücke liegt auf Pfeilern oder Widerlagern auf, biegt sich bei großer Spannweite aber leicht durch. Eine Bogenbrücke leitet die Last über einen gewölbten Bogen seitlich in die Ufer-Widerlager ab – wie die berühmte Steinerne Brücke über die Donau in Regensburg aus dem 12. Jahrhundert. Eine Fachwerkbrücke nutzt Stäbe in Dreiecksform, und eine Hängebrücke hängt mit Tragseilen an hohen Pylonen für besonders große Spannweiten.",
-			"Im Modellbau erkennst du zwei Geheimnisse der Materialökonomie (maximale Stabilität mit möglichst wenig Material): Erstens wird ein flaches Blatt Papier enorm tragfähig, wenn du es zu einem Winkel-, U-, Zickzack- (Ziehharmonika-) oder Rundprofil faltest bzw. rollst. Zweitens lässt sich ein Vierecksrahmen seitlich verschieben, während ein Dreieck formstabil bleibt – eine diagonale Strebe steift jedes Geländer aus! Vor dem Bau helfen eine Bauzeichnung (Seitenansicht, Draufsicht) und eine klare Bauanleitung.",
+			"Im Modellbau erkennst du zwei Geheimnisse der Materialökonomie (maximale Stabilität mit möglichst wenig Material): Erstens kann dasselbe Papier als Winkel-, U-, Zickzack- oder Rundprofil mehr tragen. Falte das Blatt wie eine Ziehharmonika. Die Faltkanten sollen von einem Ufer zum anderen reichen. Das Zickzack erkennst du dann am kurzen Ende. Zweitens lässt sich ein Vierecksrahmen seitlich verschieben, während ein Dreieck formstabil bleibt – eine diagonale Strebe steift jedes Geländer aus! Vor dem Bau helfen eine Bauzeichnung (Seitenansicht, Draufsicht) und eine klare Bauanleitung.",
 			"Bei Wippe, Balkenwaage, Mobile und Baukran entscheidet das Gleichgewichtsprinzip: Gewicht mal Abstand vom Drehpunkt muss auf beiden Seiten gleich groß sein! Sitzt links ein Kind mit 40 kg genau 1 m vom Drehpunkt entfernt, hält rechts ein Kind mit 20 kg im doppelten Abstand von 2 m die Wippe exakt in der Waage (40 · 1 = 20 · 2).",
 		],
 		factCards: [
@@ -1279,8 +1279,8 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 			{
 				visual: "profiles",
 				title: "Profile & Dreiecke",
-				lottaPrompt: "Mein Blatt hängt zwischen den Ufern durch. Ob es mehr trägt, wenn ich es wie eine Ziehharmonika falte?",
-				text: "Zickzack-, U-, Winkel- und Rundprofile verhindern Durchbiegen; Diagonalstreben machen wackelige Vierecke zu stabilen Dreiecken.",
+				lottaPrompt: "Liegt der Bauklotz auf dem gefalteten Blatt höher oder tiefer als auf dem flachen?",
+				text: "Laufen die Falten von Buch zu Buch, biegt sich das Blatt weniger durch. Im Geländer geben Dreiecke zusätzlichen Halt.",
 			},
 			{
 				visual: "balance",
@@ -1290,16 +1290,16 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 			},
 		],
 		workedExample: {
-			title: "Papierbrücke für das Spielzeugauto",
+			title: "Eine Papierbrücke für den Bauklotz",
 			scenario:
-				"Zwischen zwei Wörterbüchern klafft eine Lücke von 22 cm. Ein flaches Blatt Papier biegt sich schon unter einem Holzauto sofort durch.",
+				"Zwei gleich dicke Bücher liegen 22 cm auseinander. Ein flaches Blatt Papier biegt sich unter einem kleinen Bauklotz durch. Wie können wir es stabiler machen?",
 			steps: [
-				"Wir zeichnen zuerst eine kurze Skizze und falten das Blatt im Zickzack-Profil (wie eine Ziehharmonika) mit 2 cm hohen Falten.",
-				"Für das Seitengeländer kleben wir Papierstreifen nicht als bloße Rechtecke, sondern mit schrägen Diagonalstreben als Dreiecks-Fachwerk.",
-				"Beim Belastungstest trägt dasselbe einzelne Blatt Papier nun problemlos das Holzauto und mehrere Bausteine – ganz ohne mehr Material!",
+				"Wir zeichnen auf einem DIN-A4-Blatt acht gleich breite Streifen parallel zur langen Seite ein. An den Linien falten wir das Blatt abwechselnd nach oben und nach unten.",
+				"Wir legen die kurzen Enden auf die Bücher. Jede Faltkante reicht von Buch zu Buch. Schauen wir vom Buch aus längs über die Brücke, sehen wir das Zickzack.",
+				"Wir setzen denselben Bauklotz wieder in die Mitte. Jetzt biegt sich das Papier weniger durch. Für ein stabiles Geländer teilen wir Vierecke mit schrägen Streben in Dreiecke.",
 			],
 			conclusion:
-				"Kluge Formgebung (Profil + Dreiecks-Aussteifung) schlägt bloße Materialmenge – das nennt man Materialökonomie.",
+				"Die Längsfalten machen das Blatt steifer. Mit derselben Menge Papier erreichen wir mehr Stabilität. Das nennt man Materialökonomie.",
 		},
 		merksatz:
 			"Balken-, Bogen-, Fachwerk- und Hängebrücken nutzen unterschiedliche Konstruktionsprinzipien. Profile (Winkel, U, Zickzack, Röhre) und Dreiecksverbindungen erhöhen die Stabilität; an Balancegeräten gilt: Gewicht · Abstand ist links und rechts gleich.",
@@ -1312,7 +1312,7 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 			{
 				term: "Papierprofile",
 				definition:
-					"Umformungen wie Winkel-, U-, Zickzack- und Rundprofil erhöhen die Biegefestigkeit bei gleichem Materialeinsatz.",
+					"Winkel-, U-, Zickzack- und Rundprofile machen Papier steifer. Bei der Brücke verlaufen die Faltkanten in Fahrtrichtung.",
 			},
 			{
 				term: "Aussteifung durch Dreiecke",
@@ -1326,7 +1326,7 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 			},
 		],
 		realWorldQuest:
-			"Baue zu Hause aus genau einem Blatt Altpapier zwischen zwei gleich dicken Büchern eine Brücke: Wie viele Münzen oder Stifte trägt sie flach – und wie viele als Zickzack-Profil?",
+			"Lege ein Blatt Altpapier über zwei gleich dicke Bücher. Wie viele Münzen trägt es? Falte es wie eine Ziehharmonika, sodass die Kanten von Buch zu Buch laufen. Teste es noch einmal.",
 		quickCheck: {
 			question:
 				"Warum haben Fachwerkbrücken und Baukräne fast überall schräge Streben, sodass Dreiecke entstehen?",
@@ -1342,14 +1342,14 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 		lab: {
 			title: "Brücken-Prüfstand & Balance-Waage",
 			intro:
-				"Verstärke die Papierbrücke mit Profil und Dreiecksfachwerk und bringe daneben die Balkenwaage ins exakte Gleichgewicht!",
+				"Untersuche zuerst die Fahrbahn, dann das Geländer. Bringe zum Schluss die Balkenwaage ins Gleichgewicht.",
 			controls: [
 				{
 					key: "fahrbahnProfil",
 					label: "Papierfahrbahn formen",
 					options: [
-						{ value: "flach", label: "Flaches Einzelblatt (biegt stark durch)" },
-						{ value: "zickzack", label: "Gefaltetes Zickzack-Profil mit Aufkantung" },
+						{ value: "flach", label: "Flaches Blatt" },
+						{ value: "zickzack", label: "Längs gefaltet (Zickzack-Profil)" },
 					],
 				},
 				{
@@ -1382,9 +1382,9 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 				{
 					id: "profil-stabil",
 					label: "Papierfahrbahn formen",
-					lottaPrompt: "Schau auf die Mitte der Papierbrücke. Was passiert unter dem Gewicht, wenn du das Blatt faltest?",
+					lottaPrompt: "Schau auf die gelbe Kante. Was verändert sich, wenn du das Blatt faltest?",
 					controls: ["fahrbahnProfil"],
-					title: "Durchbiegen der Fahrbahn durch ein Zickzack-Profil stoppen",
+					title: "Wie muss das Blatt geformt sein, damit es sich unter dem Bauklotz weniger durchbiegt?",
 					check: (s) => s.fahrbahnProfil === "zickzack",
 					witness: {
 						fahrbahnProfil: "zickzack",
@@ -1397,7 +1397,7 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 					label: "Dreiecke in der Brücke",
 					lottaPrompt: "Im Seitenteil siehst du Vierecke. Welche Formen entstehen, wenn eine Strebe schräg hindurchläuft?",
 					controls: ["fahrbahnProfil", "aussteifung"],
-					title: "Brücke mit Zickzack-Profil und Dreiecks-Fachwerk tragfähig machen",
+					title: "Verstärke die gefaltete Brücke mit Dreiecken im Geländer.",
 					check: (s) =>
 						s.fahrbahnProfil === "zickzack" && s.aussteifung === "dreieck",
 					witness: {
@@ -1428,10 +1428,10 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 					label: "Brücken-Tragkraft",
 					value:
 						s.fahrbahnProfil === "zickzack" && s.aussteifung === "dreieck"
-							? "Sehr stabil! Profil + Dreiecke tragen den Prüfstein"
+							? "Die Längsfalten tragen den Bauklotz. Die schrägen Streben versteifen das Geländer."
 							: s.fahrbahnProfil === "zickzack"
-								? "Fahrbahn steif, aber Geländer wackelt seitlich"
-								: "Achtung: Flaches Blatt biegt sich durch!",
+								? "Die Faltkanten reichen von Buch zu Buch. Das Blatt biegt sich unter dem Bauklotz weniger durch."
+								: "Das flache Blatt hängt unter dem Bauklotz durch.",
 				},
 				{
 					label: "Materialökonomie",

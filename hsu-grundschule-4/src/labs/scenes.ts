@@ -2,7 +2,8 @@ import { at, call, flame } from "../visuals/art";
 import { fireResult } from "./fire";
 import { bicycles } from "../visuals/bicycles";
 import { escapeHtml } from "../model/format";
-import type { LabState, Lesson } from "../model/types";
+import { paperBridge } from "../visuals/paper-bridge";
+import type { LabGoal, LabState, Lesson } from "../model/types";
 
 function badge(
 	x: number,
@@ -613,52 +614,40 @@ function renderSceneBody(lessonId: string, s: LabState): string {
 			`;
 		}
 
-		case "bruecken-und-balance": {
-			const profilOk = s.fahrbahnProfil === "zickzack";
-			const dreieckOk = s.aussteifung === "dreieck";
-			const waageOk = s.waageRechts === "feld4";
-			const rightPos = s.waageRechts === "feld4" ? 4 : s.waageRechts === "feld2" ? 2 : 1;
-			const tilt = waageOk ? 0 : rightPos === 2 ? -8 : -14;
-			return `
-				${panelCard(14, 14, 304, 212, "Papierbrücke mit Prüfgewicht")}
-				<rect x="34" y="132" width="36" height="44" rx="4" fill="#64748b"/>
-				<rect x="262" y="132" width="36" height="44" rx="4" fill="#64748b"/>
-				${
-					profilOk
-						? `<polyline points="66,132 86,122 106,132 126,122 146,132 166,122 186,132 206,122 226,132 246,122 266,132" fill="none" stroke="#15803d" stroke-width="3.5"/>`
-						: `<path d="M 66 132 Q 166 168 266 132" fill="none" stroke="#dc2626" stroke-width="3.5"/>`
-				}
-				${
-					dreieckOk
-						? `<polyline points="70,128 95,96 120,128 145,96 170,128 195,96 220,128 245,96 262,128" fill="none" stroke="#0284c7" stroke-width="2.5"/>
-						   <line x1="95" y1="96" x2="245" y2="96" stroke="#0284c7" stroke-width="2.5"/>`
-						: `<rect x="74" y="102" width="184" height="26" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/>`
-				}
-				<rect x="148" y="${profilOk ? "74" : "126"}" width="36" height="22" rx="4" fill="#b45309"/>
-				<text x="166" y="${profilOk ? "89" : "141"}" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">Buch</text>
-				${badge(86, 186, 160, profilOk && dreieckOk ? "Profil + Dreiecke stabil ✓" : "Brücke noch nachgiebig", profilOk && dreieckOk)}
-
-				${panelCard(330, 14, 296, 212, "Balkenwaage: Gewicht · Abstand")}
-				<polygon points="478,136 462,172 494,172" fill="var(--lab-muted, #64748b)"/>
-				<g transform="rotate(${tilt} 478 136)">
-					<line x1="366" y1="136" x2="590" y2="136" stroke="var(--lab-ink, #0f172a)" stroke-width="5" stroke-linecap="round"/>
-					<rect x="418" y="106" width="24" height="28" rx="4" fill="#2563eb"/>
-					<text x="430" y="124" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">4×</text>
-					<text x="430" y="152" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--lab-ink, #1e293b)">Feld 2</text>
-					<rect x="${478 + rightPos * 24 - 12}" y="114" width="24" height="20" rx="4" fill="#ea580c"/>
-					<text x="${478 + rightPos * 24}" y="128" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">2×</text>
-					<text x="${478 + rightPos * 24}" y="152" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--lab-ink, #1e293b)">Feld ${rightPos}</text>
-				</g>
-				${badge(398, 186, 160, waageOk ? "Balance: 4·2 = 2·4 ✓" : "Links schwerer als rechts", waageOk)}
-			`;
-		}
-
 		default:
 			return `<text x="320" y="125" text-anchor="middle" font-size="14" fill="var(--lab-ink, #1e293b)">Forscher-Station bereit</text>`;
 	}
 }
 
-export function renderLabSceneSvg(lesson: Lesson, state: LabState): string {
+function balance(s: LabState) {
+	const waageOk = s.waageRechts === "feld4";
+	const rightPos = s.waageRechts === "feld4" ? 4 : s.waageRechts === "feld2" ? 2 : 1;
+	const tilt = waageOk ? 0 : rightPos === 2 ? -8 : -14;
+	return `<svg viewBox="320 0 320 240" role="img" aria-label="Balkenwaage. Links vier Steine auf Feld 2, rechts zwei auf Feld ${rightPos}. ${waageOk ? "Im Gleichgewicht." : "Die linke Seite sinkt."}">
+		${panelCard(330, 14, 296, 212, "Balkenwaage: Gewicht · Abstand")}
+		<polygon points="478,136 462,172 494,172" fill="var(--lab-muted, #64748b)"/>
+		<g transform="rotate(${tilt} 478 136)">
+			<line x1="366" y1="136" x2="590" y2="136" stroke="var(--lab-ink, #0f172a)" stroke-width="5" stroke-linecap="round"/>
+			<rect x="418" y="106" width="24" height="28" rx="4" fill="#2563eb"/>
+			<text x="430" y="124" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">4×</text>
+			<text x="430" y="152" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--lab-ink, #1e293b)">Feld 2</text>
+			<rect x="${478 + rightPos * 24 - 12}" y="114" width="24" height="20" rx="4" fill="#ea580c"/>
+			<text x="${478 + rightPos * 24}" y="128" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">2×</text>
+			<text x="${478 + rightPos * 24}" y="152" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--lab-ink, #1e293b)">Feld ${rightPos}</text>
+		</g>
+		${badge(398, 186, 160, waageOk ? "Balance: 4·2 = 2·4 ✓" : "Links schwerer als rechts", waageOk)}
+	</svg>`;
+}
+
+export function renderLabSceneSvg(lesson: Lesson, state: LabState, goal?: LabGoal): string {
+	if (lesson.id === "bruecken-und-balance") {
+		const controls = goal?.controls ?? lesson.lab.controls.map((control) => control.key);
+		const frame = state.aussteifung === "dreieck" ? "dreieck" : "viereck";
+		return `<div class="lab-scene-svg bridge-lab">
+			${paperBridge(state.fahrbahnProfil === "zickzack", controls.includes("aussteifung") ? frame : undefined)}
+			${controls.includes("waageRechts") ? balance(state) : ""}
+		</div>`;
+	}
 	return `<svg class="lab-scene-svg" viewBox="0 0 640 240" role="img" aria-label="${escapeHtml(lesson.lab.title)}">
 		<title>${escapeHtml(lesson.lab.title)}</title>
 		<rect x="0" y="0" width="640" height="240" rx="18" fill="var(--lab-bg, #f1f5f9)" />
